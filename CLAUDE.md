@@ -519,24 +519,37 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   The design record is in `WORK/small-multiples/`.
 - three is pinned to 0.186.0: pnpm's minimum release age refuses a release published in
   the last days, which 0.186.1 was when this was added.
-- A paradigm's summary and description are `src/data/paradigms/<name>.md`: a YAML header with
-  `id` and `summary` between `---` lines, then the description, a blank line starting a new
-  paragraph in the panel and the lines within one joined. A file is named after its record's name as
-  a link token (`slugOf` in `model.ts`, “Chaos Theory” → `chaos-theory.md`), so renaming a paradigm
-  or person renames its file. `src/lib/prose.ts` reads both folders through Vite (the build, the
+- A paradigm's summary and description are `src/data/paradigms/<name>.md`: a YAML header with `id`
+  and `summary` between `---` lines, then the description, a blank line starting a new paragraph
+  in the panel and the lines within one joined. A file is named after its record's name as a link
+  token (`slugOf` in `model.ts`, “Chaos Theory” → `chaos-theory.md`), so renaming a paradigm or
+  person renames its file. `src/lib/prose.ts` reads both folders through Vite (the build, the
   tests and `pnpm dev`, which reloads on an edit; never the tsx scripts) and stops the build on a
   misnamed file, a header that does not parse or names no record, or a biography of more than one
   paragraph. The descriptions are drafted content; `src/data/CONTENT-DRAFT.md` lists the claims
-  still to check at the source. `tests/prose.test.ts` requires a summary and a description for
-  every paradigm, and in both folders curly quotes, no em dash and none of the common Markdown
-  marks but `*emphasis*` (headings, quotes, lists, rules, links, code, `_emphasis_`). A ` #` in a
-  header starts a YAML comment, so the loader refuses one; a summary holding ` #` or `: ` goes in
-  double quotes.
-- In descriptions, relationship `year_note`s and the notes of people and works, a book's
-  title is wrapped in asterisks (`*Cybernetics*`), which the panel sets in italics (`prose()`
-  in `details.ts`; a work's note is a native tooltip, which drops the marks); a paper's title
-  goes in curly quotes. `tests/model.test.ts` fails on a malformed mark, and on an
-  author written as "et al." (list every author; the citation shortens long lists).
+  still to check at the source. The loader sets the text as it reads it (`typeset`, with the
+  smartypants package): straight quotes and apostrophes curly, ` - ` and `--` an en dash, `...` an
+  ellipsis, so the files may be typed with a plain keyboard (a quoted bare year, '1984', and ’tis
+  still want typing curly). `tests/prose.test.ts` requires a summary and a description for every
+  paradigm, and in both folders no em dash, no backslash and none of the common Markdown marks but
+  `*emphasis*` (headings, quotes, lists, rules, links, code, `_emphasis_`). A ` #` in a header
+  starts a YAML comment, so the loader refuses one; a summary holding ` #` or `: ` goes in double
+  quotes.
+- A description follows the shape every one has: one paragraph of 70 to 170 words (median 120,
+  `tests/prose.test.ts` fails past 170) in three to six sentences (most four or five; one has
+  eight), each under about 60 words: the founding works, each with its year in parentheses and its
+  author's full name at first mention, then the turns, the spread into other fields and the
+  successors, each thread in the order of its events. It says what people did and wrote and
+  evaluates nothing; an argument is put in a clause, never staged as a question and its answer.
+  The summary is one phrase ending in a full stop, mostly a noun phrase (“Grids of cells updating
+  by local rules, …”) and sometimes a “How …” clause, of 10 to 20 words (8 to 27 now). A source
+  behind a new claim goes under the paradigm's entry in `docs/data-review.md`.
+- In descriptions, relationship `year_note`s and the notes of people and works, a book's title
+  is wrapped in asterisks (`*Cybernetics*`), which the panel sets in italics (`prose()` in
+  `details.ts`; a work's note is a native tooltip, which drops the marks); a paper's title goes
+  in curly quotes, which the JSON notes need typed and the Markdown gets from `typeset`.
+  `tests/model.test.ts` fails on a malformed mark, and on an author written as "et al." (list
+  every author; the citation shortens long lists).
 
 ## Conventions
 
@@ -544,6 +557,9 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   (`color`).
 - Comments state what the code does now, one line where possible; no JSDoc parameter
   lists, no history.
+- New prose (a description, a biography, a note) takes the measured shape of its siblings:
+  count their words, sentences and paragraphs and read three of them before writing, and match
+  their register.
 - Documentation and records (`docs/`, `WORK/`, data notes) keep historical detail only where it is
   essential: the evidence a current value rests on, or a dead end worth a warning. How a value
   used to be, earlier dates, superseded rounds and who changed what when go; git keeps them.

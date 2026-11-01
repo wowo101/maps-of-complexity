@@ -1031,7 +1031,15 @@ composed of.
   (Leadersh. Q. 18(4)) and ODI Working Paper 285 (Ramalingam, Jones, Reba & Young 2008) follow it. The
   Hertfordshire school is not split out; its critique of systems thinking is carried as edge
   142. Zimmerman's simple, complicated and complex triad (2002) predates Snowden & Boone by
-  five years.
+  five years. The description's account of the school's later work rests on Mowles, “Remembering Ralph
+  Stacey” (Group-analytic Contexts, 2021; complexityandmanagement.com, 3 December 2021: Elias's process
+  sociology, Mead's theory of mind, self and society, the complexity sciences “interpreted by analogy”),
+  the Complexity & Management Centre's statement of its approach (complexityandmanagement.com/about:
+  organisations as iterated communicative interaction in which power relations emerge, against a
+  discourse of organisations as systems) and Routledge's records of Stacey 2001 and 2010. Luoma,
+  Hämäläinen & Saarinen 2011 (J. Oper. Res. Soc. 62:3) answer that the two perspectives are
+  complementary. That Stacey dropped the Stacey matrix rests on Wikipedia alone, so the description
+  leaves it out.
 - **Chaos Theory, id 8** includes fractal geometry. Mandelbrot is among the proponents;
   self-similarity and fractal dimension are among the concepts; the fractal input to SOC is
   drawn as Chaos → SOC (id 90).
