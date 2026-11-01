@@ -1,4 +1,4 @@
-`descriptions.json`, `works.json` and the affiliations in `people.json` in this directory are drafts
+The descriptions in `paradigms/`, `works.json` and the affiliations in `people.json` in this directory are drafts
 under the author’s review; the page shows them. Every claim was checked against sources online, one
 research pass per category. The points below need a source that could not be read online, and
 none of them is settled by the author’s library (searched on 2026-10-19 and 20;

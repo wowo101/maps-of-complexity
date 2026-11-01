@@ -1,19 +1,18 @@
 // Builds what the page embeds: the validated model with its drafted summaries and
-// descriptions, the palette, and the years the indices measure; and the network's layout, which
+// descriptions and the biographies (`prose.ts`), the palette, and the years the indices measure; and the network's layout, which
 // the network view fetches as `/data/network.json`.
 
 import { CATEGORIES, CONFIG } from "../config";
 import { loadModel } from "../model";
+import { loadProse } from "../prose";
 import { loadImportance } from "../river/importance";
 import type { NetworkLayout, ViewData, ViewDetails, ViewParadigm, ViewPerson, ViewRelationship, ViewWork } from "./types";
 import { layout3d, layoutPeople } from "./layout3d";
-import descriptionsJson from "../../data/descriptions.json";
 import wikipediaJson from "../../data/wikipedia.json";
-
-const descriptions = descriptionsJson as Record<string, { summary: string; description: string }>;
 
 export function buildViewData(): ViewData {
   const model = loadModel();
+  const { descriptions, bios } = loadProse();
   const paradigms: ViewParadigm[] = model.paradigms.map((p) => ({
       id: p.id,
       name: p.name,
@@ -28,8 +27,8 @@ export function buildViewData(): ViewData {
       keyProponents: p.keyProponents,
       otherPeople: p.otherPeople,
       keyConcepts: p.keyConcepts,
-      summary: descriptions[String(p.id)]?.summary ?? "",
-      description: descriptions[String(p.id)]?.description ?? "",
+      summary: descriptions.get(p.id)?.summary ?? "",
+      description: descriptions.get(p.id)?.description ?? "",
   }));
   const relationships: ViewRelationship[] = model.relationships.map((r) => ({
       id: r.id,
@@ -56,8 +55,7 @@ export function buildViewData(): ViewData {
     id: p.id,
     name: p.name,
     slug: p.slug,
-    ...(p.bio !== undefined ? { bio: p.bio } : {}),
-    ...(p.more !== undefined ? { more: p.more } : {}),
+    ...bios.get(p.name),
     affiliations: p.affiliations.map((a) => ({ paradigmId: a.paradigm.id, key: a.key, note: a.note })),
   }));
   return {

@@ -16,9 +16,11 @@ with the selection (`#p12` on the river, which a bare URL opens, `#network`, `#n
 `#lifecycles/p12`, a person as `#network/q-reka-albert`; `#river/p12` and `#timeline/p12` open
 the river, `#3d` and `#graph`, the names the network view has carried, open it). A static site built with Astro, TypeScript, d3 v7 and, for
 the network view, three.js loaded on demand: the map, a method page (`/method/`), the river's
-two SVGs under `/river/`, and the data files served under `/data/`; the data are five JSON files
-under `src/data/`: paradigms, relationships, descriptions, people (with their affiliations to
-paradigms) and works (landmark papers, books and events), plus `importance.json`, the measured
+two SVGs under `/river/`, and the data files served under `/data/`; the data are four JSON files
+under `src/data/`: paradigms, relationships, people (with their affiliations to paradigms) and
+works (landmark papers, books and events); the prose in Markdown, each paradigm's summary and
+description in `src/data/paradigms/` and each biography in `src/data/people/`, served as
+`/data/descriptions.json` and inside `/data/people.json`; plus `importance.json`, the measured
 indices the river draws at build time, with the works per million of each programme's home
 fields that only the Lifecycles view draws (derived from `WORK/importance/`; served whole as
 `/data/importance.json`, and the four series the Lifecycles view reads as `/data/lifecycles.json`;
@@ -119,7 +121,8 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   take the theme's palette, the network canvas recolours by the palette ratio, the median over a column of pixels inside a sphere). Headless
   Chromium renders WebGL through SwiftShader, so the network checks take a few seconds longer.
 - The dataset is validated by the zod schema in `src/lib/model.ts` at load time and in
-  `tests/model.test.ts`. Invalid data breaks the page, so run the tests after editing JSON.
+  `tests/model.test.ts`, and its Markdown by `src/lib/prose.ts` and `tests/prose.test.ts`. Invalid
+  data breaks the page, so run the tests after editing JSON or Markdown.
 
 ## Gotchas
 
@@ -178,10 +181,12 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
 - Retired code (an earlier bar timeline with its layout engine and judge, removed on 2026-10-19) and
   the commit hashes, branch and tag names the records cite belong to the project's private development
   history, which this repository does not carry.
-- A person's `bio` in `src/data/people.json` is two or three sentences (at most 80 words, no em dash
-  or promotional words; `tests/model.test.ts`) written fresh from the sources recorded in
-  `WORK/people/bios.json`, and `more` the page the panel's “More on …” link opens; the panel names a
-  person without a link and falls back to their Wikipedia article.
+- A person's biography is `src/data/people/<name>.md`: its header gives `name`, `more` (the page
+  the panel's “More on …” link opens) and `sources` (the pages and notes it was written from, never
+  shown), and its body is one paragraph of two or three sentences (at most 80 words, no em dash or
+  promotional words; `tests/prose.test.ts`, which also requires one for everyone in three or more
+  paradigms). The panel names a person without a link; with no
+  biography, its “More on …” link opens their Wikipedia article.
 - `src/data/wikipedia.json` maps every person and idea to its English Wikipedia article
   title, or null where no article covers it as the paradigm means it; the panel links them.
   `tests/model.test.ts` fails when a name has no entry. For new names, `pnpm -s wikipedia >
@@ -197,7 +202,9 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   map shows, the measurement, where measurement and judgement agree, the limits, then each map, with
   screenshot details through `src/components/Shot.astro`; its headings live once, in `SECTIONS`, which the
   contents list and every `<h2>` read, `tests/method.test.ts` holding them together) and
-  `src/pages/data/[file].json.ts` serves the data files.
+  `src/pages/data/[file].json.ts` serves the data files, with the Markdown assembled into
+  `descriptions.json` (a summary and a description by paradigm id) and into `people.json` (a `bio` and
+  `more` beside the affiliations of each person who has one).
 - `src/pages/index.astro` builds the data at build time (`buildViewData` in
   `src/lib/view/data.ts`) and embeds its paradigms and relationships (`splitViewData`); the works,
   people and Wikipedia titles are `/data/details.json`, which `later.ts` fetches once the first view
@@ -512,9 +519,19 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   The design record is in `WORK/small-multiples/`.
 - three is pinned to 0.186.0: pnpm's minimum release age refuses a release published in
   the last days, which 0.186.1 was when this was added.
-- `src/data/descriptions.json` is drafted content; `src/data/CONTENT-DRAFT.md` lists the
-  claims still to check at the source. `tests/model.test.ts` requires a summary and a
-  description for every paradigm, and no entry for a paradigm the data no longer has.
+- A paradigm's summary and description are `src/data/paradigms/<name>.md`: a YAML header with
+  `id` and `summary` between `---` lines, then the description, a blank line starting a new
+  paragraph in the panel and the lines within one joined. A file is named after its record's name as
+  a link token (`slugOf` in `model.ts`, “Chaos Theory” → `chaos-theory.md`), so renaming a paradigm
+  or person renames its file. `src/lib/prose.ts` reads both folders through Vite (the build, the
+  tests and `pnpm dev`, which reloads on an edit; never the tsx scripts) and stops the build on a
+  misnamed file, a header that does not parse or names no record, or a biography of more than one
+  paragraph. The descriptions are drafted content; `src/data/CONTENT-DRAFT.md` lists the claims
+  still to check at the source. `tests/prose.test.ts` requires a summary and a description for
+  every paradigm, and in both folders curly quotes, no em dash and none of the common Markdown
+  marks but `*emphasis*` (headings, quotes, lists, rules, links, code, `_emphasis_`). A ` #` in a
+  header starts a YAML comment, so the loader refuses one; a summary holding ` #` or `: ` goes in
+  double quotes.
 - In descriptions, relationship `year_note`s and the notes of people and works, a book's
   title is wrapped in asterisks (`*Cybernetics*`), which the panel sets in italics (`prose()`
   in `details.ts`; a work's note is a native tooltip, which drops the marks); a paper's title

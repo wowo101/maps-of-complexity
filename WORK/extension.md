@@ -61,9 +61,9 @@ carries, listed under its key concepts). The four candidates land on different g
 ## Steps, per node
 
 1. **Record**: `src/data/paradigms.json` (kind, category, start/peak/end by the measured rules for
-   a programme), `descriptions.json`, `people.json` with affiliations, `works.json`,
-   `wikipedia.json` (`pnpm -s wikipedia > candidates.json` sends the GitHub username in its
-   User-Agent: ask Wolfgang first), and every influence in `relationships.json` with its year and
+   a programme), its description in `src/data/paradigms/<name>.md`, `people.json` with
+   affiliations, `works.json`, `wikipedia.json` (`pnpm -s wikipedia > candidates.json` names the
+   site's URL in its User-Agent: ask Wolfgang first), and every influence in `relationships.json` with its year and
    transmitting work; a row each in `docs/data-review.md`. Influences are judged by
    `WORK/importance/strength/judgements/BRIEF.md`; the six-source cap applies.
 2. **Measurement (programmes only)**: a search query and canon (`WORK/importance/biblio/`), its

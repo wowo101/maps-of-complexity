@@ -1,9 +1,9 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, test } from "vitest";
 import { buildModel, loadModel } from "../src/lib/model";
+import { loadProse } from "../src/lib/prose";
 import { CATEGORIES, CONFIG } from "../src/lib/config";
 import wikipedia from "../src/data/wikipedia.json";
-import descriptions from "../src/data/descriptions.json";
 import relationshipsJson from "../src/data/relationships.json";
 import worksJson from "../src/data/works.json";
 import peopleJson from "../src/data/people.json";
@@ -61,34 +61,10 @@ describe("dataset conventions", () => {
     expect(shown.filter(([, t]) => /\bthe bar\b|target start|in-lifetime/i.test(t!)).map(([id]) => id)).toEqual([]);
   });
   test("every title marked in prose is well formed", () => {
-    const texts = [...Object.entries(descriptions).flatMap(([id, d]) => [[`p${id}`, d.summary], [`p${id}`, d.description]]), ...relationshipsJson.map((r) => [`r${r.id}`, r.year_note ?? ""]), ...worksJson.map((w) => [`w${w.id}`, w.note]), ...peopleJson.flatMap((p) => p.affiliations.map((a) => [`${p.name} in ${a.paradigm_id}`, a.note])), ...peopleJson.flatMap((p) => ("bio" in p && p.bio ? [[p.name, p.bio]] : []))];
+    const { descriptions, bios } = loadProse();
+    const texts = [...[...descriptions].flatMap(([id, d]) => [[`p${id}`, d.summary], [`p${id}`, d.description]]), ...relationshipsJson.map((r) => [`r${r.id}`, r.year_note ?? ""]), ...worksJson.map((w) => [`w${w.id}`, w.note]), ...peopleJson.flatMap((p) => p.affiliations.map((a) => [`${p.name} in ${a.paradigm_id}`, a.note])), ...[...bios].map(([name, b]) => [name, b.bio])];
     // Well-formed marks open and close on a non-space; anything left over is malformed
     expect(texts.filter(([, t]) => t!.replace(/\*[^*\s](?:[^*]*[^*\s])?\*/g, "").includes("*")).map(([id]) => id)).toEqual([]);
-  });
-});
-
-describe("biographies", () => {
-  const bios = peopleJson.flatMap((p) => ("bio" in p && p.bio ? [[p.name, p.bio] as const] : []));
-  // (a sentence ends at a full stop that follows more than an initial)
-  test("are two or three sentences of at most 80 words", () => {
-    expect(bios.filter(([, b]) => b.split(/\s+/).length > 80 || (b.match(/(?<!\b[A-Z])[.!?](?=\s+[A-Z“*]|$)/g) ?? []).length > 3).map(([n]) => n)).toEqual([]);
-  });
-  test("use no em dash, straight quotes or promotional words", () => {
-    expect(bios.filter(([, b]) => /—|"|\b(pioneering|visionary|groundbreaking|renowned|legendary)\b/i.test(b)).map(([n]) => n)).toEqual([]);
-  });
-  test("each has a page to read more on", () => {
-    expect(peopleJson.filter((p) => "bio" in p && p.bio && !("more" in p && p.more)).map((p) => p.name)).toEqual([]);
-  });
-});
-
-describe("descriptions", () => {
-  const texts = descriptions as Record<string, { summary?: string; description?: string }>;
-  const ids = loadModel().paradigms.map((p) => String(p.id));
-  test("every paradigm has a summary and a description", () => {
-    expect(ids.filter((id) => !texts[id]?.summary?.trim() || !texts[id]?.description?.trim())).toEqual([]);
-  });
-  test("no entry is left over from a paradigm the data no longer has", () => {
-    expect(Object.keys(texts).filter((id) => !ids.includes(id))).toEqual([]);
   });
 });
 

@@ -7,7 +7,7 @@ and direction, with reasoning and references.
 ## Evidence
 - **Narrative**: `src/data/relationships.json` (type, strength, year, `year_note` with the
   transmitting work), `docs/data-review.md` (the sourced rationale per relationship),
-  `src/data/descriptions.json`, `src/data/works.json`, `src/data/people.json`. Where these short
+  the descriptions in `src/data/paradigms/`, `src/data/works.json`, `src/data/people.json`. Where these short
   texts leave the weight unclear, do a quick background check (a history, a review article, the
   founding work's own acknowledgements or references) and cite it.
 - **Measurement**: `WORK/importance/strength/renormalised.json` / `.md` – citation reach as a

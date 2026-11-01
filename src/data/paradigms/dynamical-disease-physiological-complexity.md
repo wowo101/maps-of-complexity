@@ -1,0 +1,6 @@
+---
+id: 71
+summary: Disease as a change in the dynamics of physiological control, and health as a complex, fractal variability that ageing and illness erode.
+---
+
+Michael Mackey and Leon Glass showed in 1977 that delay equations for breathing and blood-cell production can oscillate or behave chaotically, and read respiratory and blood disorders as dynamical diseases, illnesses marked by striking changes in the dynamics of a bodily function. Glass, Michael Guevara and Alvin Shrier found period-doubling bifurcations in stimulated heart cells (1981), and Glass and Mackey’s *From Clocks to Chaos* (1988) surveyed the rhythms of life. At Harvard Medical School, Ary Goldberger’s group turned the question round: a healthy heartbeat fluctuates in a complex, fractal way, contrary to the classical idea of homeostasis, and loses that complexity with age and disease (Lipsitz and Goldberger 1992). With H. Eugene Stanley’s physicists they measured it with scaling methods from statistical physics, such as detrended fluctuation analysis (1995), and PhysioNet (2000) made physiological recordings freely available. Plamen Ivanov’s network physiology (2012) maps how organ systems interact, and critical slowing down has been proposed as a warning of attacks in chronic disease (2016).

@@ -29,15 +29,16 @@ far away it is in the graph of influences. The view and the selection live in th
 
 ## Data
 
-The data in `src/data/` is the source of truth, validated by the schema in `src/lib/model.ts` at
-build time and by the tests:
+The data in `src/data/` is the source of truth, validated by the schema in `src/lib/model.ts` and
+the prose loader in `src/lib/prose.ts` at build time and by the tests:
 
 | file | holds |
 |---|---|
 | `paradigms.json` | each paradigm: name, family, kind (programme or discipline), start, end, peak, significance, key concepts |
 | `relationships.json` | each influence: source, target, type (Foundation, Evolution, Application, Synthesis, Critique), strength 0–10, year and the work that carried it |
-| `descriptions.json` | a summary and a description per paradigm (drafts; `src/data/CONTENT-DRAFT.md` lists claims still to check) |
+| `paradigms/<name>.md` | a summary (in the header) and a description per paradigm (drafts; `src/data/CONTENT-DRAFT.md` lists claims still to check), served as `/data/descriptions.json` |
 | `works.json`, `people.json` | landmark works and events, and people with their part in each paradigm |
+| `people/<name>.md` | a biography of the people who worked in three or more paradigms, served inside `/data/people.json` |
 | `wikipedia.json` | the Wikipedia article for each person and idea, where one fits |
 | `importance.json` | the measured indices the views draw, derived from `WORK/importance/` |
 

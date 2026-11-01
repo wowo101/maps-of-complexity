@@ -1,0 +1,6 @@
+---
+id: 72
+summary: How energy, mobility and food systems shift to sustainable configurations, through niches, regimes and landscape, and how such transitions can be governed.
+---
+
+Frank Geels’s multi-level perspective (2002) explains a transition, such as the shift from sailing ships to steamships, as innovations growing in protected niches until pressure from the wider landscape opens the dominant socio-technical regime; it draws on evolutionary economics and on science and technology studies, Bruno Latour’s and Michel Callon’s among them. René Kemp, Johan Schot and Remco Hoogma had proposed strategic niche management (1998), and Jan Rotmans, Kemp and Marjolein van Asselt transition management (2001), which Derk Loorbach set out as a “complexity-based governance framework” (2010), drawing on the theory of complex adaptive systems and on Holling’s panarchy. With technological innovation systems these are the field’s founding frameworks (Markard, Raven and Truffer 2012). Its research network was inaugurated in 2009 and its journal, *Environmental Innovation and Societal Transitions*, first appeared in 2011; it also informs the study of positive tipping points. Elizabeth Shove and Gordon Walker proposed replacing the multi-level perspective with social practice theory (2010), one of the criticisms Geels answered in 2011.

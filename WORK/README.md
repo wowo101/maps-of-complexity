@@ -28,7 +28,6 @@ Each record here opens with its current state; what follows is the evidence that
   `docs/river-design.md` is the design it was first built to.
 - **`data-review-2026-09/`** – the first data review: one note per category, the wording changes and the
   influence-type re-judgement.
-- **`people/`** – `bios.json`, the sources each person's biography on the site was written from.
 - **`copy/`** – the first copy-editing pass over the descriptions and panel texts.
 - The loose files at the top (`extension.md`, `phase-transitions-start.md`) are single decisions with their
   evidence.
@@ -45,8 +44,6 @@ The site's tests and scripts read these files, so they are part of the build's i
   figures, `tests/method.test.ts`), `ancestors.json` and `scripts/ancestors.py` (`tests/ancestors.test.ts`),
   `canon_research/` with `scripts/canon_check.py` (`tests/canon.test.ts`), and every file `composite.py`
   reads.
-
-`people/bios.json` is read by no code; `src/lib/model.ts` names it as the biographies' source.
 
 ## Who decided
 

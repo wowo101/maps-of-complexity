@@ -1,6 +1,7 @@
 // Dataset schema, validation and the linked in-memory model.
 //
-// The JSON files are the source of truth. `loadModel()` validates them with zod and
+// The JSON files are the source of truth for the records, and the Markdown under `src/data/paradigms/`
+// and `src/data/people/` for their prose (`prose.ts`). `loadModel()` validates the JSON with zod and
 // links relationships to paradigm objects, so everything downstream can rely on
 // well-formed, cross-referenced data without further checks.
 
@@ -69,8 +70,8 @@ const rawRelationshipSchema = z
     if (r.source_id === r.target_id) ctx.issues.push({ code: "custom", input: r, message: `relationship ${r.id}: source and target are the same` });
   });
 
-// A person's name as a link token: "Réka Albert" -> "reka-albert"
-const slugOf = (name: string): string =>
+// A name as a link token and a prose file's name: "Réka Albert" -> "reka-albert"
+export const slugOf = (name: string): string =>
   name
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
@@ -97,14 +98,9 @@ const rawWorkSchema = z.object({
 });
 
 // A person and every paradigm they had a documented part in; `key` marks the names the
-// panel shows first for that paradigm, in `rank` order. `bio` is a short biography (two or three
-// sentences, WORK/people/bios.json records its sources) and `more` the page the panel's “More on …”
-// link opens
-const linkSchema = z.object({ label: z.string().min(1), url: z.url() });
+// panel shows first for that paradigm, in `rank` order. A biography is in `src/data/people/`
 const rawPersonSchema = z.object({
   name: z.string().min(1),
-  bio: z.string().min(1).optional(),
-  more: linkSchema.optional(),
   affiliations: z.array(z.object({ paradigm_id: z.number().int(), key: z.boolean(), rank: z.number().int().positive().optional(), note: z.string().min(1) })).min(1),
 });
 
@@ -255,8 +251,6 @@ export interface Person {
   name: string;
   // The name as a link token, stable while the name is
   slug: string;
-  bio?: string;
-  more?: { label: string; url: string };
   affiliations: Affiliation[];
 }
 
@@ -315,8 +309,6 @@ export function buildModel(raw: unknown): Model {
     id,
     name: person.name,
     slug: slugOf(person.name),
-    ...(person.bio !== undefined ? { bio: person.bio } : {}),
-    ...(person.more !== undefined ? { more: person.more } : {}),
     affiliations: person.affiliations.map((a) => ({ paradigm: paradigmMap.get(a.paradigm_id)!, key: a.key, note: a.note })),
   }));
   return { paradigms, relationships, paradigmMap, works, people };

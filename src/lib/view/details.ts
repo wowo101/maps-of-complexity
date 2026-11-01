@@ -69,7 +69,7 @@ export function paradigmDetails(ctx: ViewContext, p: ViewParadigm): DocumentFrag
   const years = p.kind === "discipline" ? `A discipline, ${yearsOf(p)}.` : `Active ${yearsOf(p)}, at its peak ${p.peakStart}–${p.peakEnd}.`;
   if (p.summary) f.append(prose("panel-summary", p.summary));
   f.append(el("p", "panel-years", years));
-  if (p.description) f.append(prose("panel-desc", p.description));
+  for (const para of p.description.split("\n\n")) if (para) f.append(prose("panel-desc", para));
   if (p.keyProponents.length || p.otherPeople.length) f.append(el("h3", undefined, "People"), peopleList(ctx, p.keyProponents));
   // The others fold away behind a count, since some paradigms have a dozen or more
   if (p.otherPeople.length) {

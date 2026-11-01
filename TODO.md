@@ -8,7 +8,7 @@
   with their sources in `src/data/CONTENT-DRAFT.md`; each one checked either confirms the data and
   leaves the list, or changes the data and `docs/data-review.md` with it.
 - **Biographies: 42 of 629 people have one.** The 42 in three or more paradigms have a biography of
-  two or three sentences (sources in `WORK/people/bios.json`). Next: the 128 people in two paradigms.
+  two or three sentences (sources in each file's header, `src/data/people/`). Next: the 128 people in two paradigms.
   Open from the drafts: Deneubourg, Peter M. Allen and John Miller have thin sources; Pattee's death
   date wants a second source; John Miller's 2007 book is *Complex Adaptive Social Systems* on his CV
   and *Complex Adaptive Systems* in the data; Ackoff led the ISSS in 1987, which the data calls the

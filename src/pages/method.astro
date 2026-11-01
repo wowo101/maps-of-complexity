@@ -8,6 +8,7 @@ import Base from "../layouts/Base.astro";
 import Shot from "../components/Shot.astro";
 import { CATEGORIES } from "../lib/config";
 import { loadModel, RELATIONSHIP_TYPES } from "../lib/model";
+import { loadProse } from "../lib/prose";
 import { loadImportance } from "../lib/river/importance";
 
 // The sections in page order, each heading's one source: the contents list and the headings read it
@@ -205,7 +206,7 @@ const importance = loadImportance();
                 {workKinds("event")} events and {workKinds("software")} pieces
                 of software, {model.works.length} in all – and{" "}
                 {model.people.length} people, each with a note on their part in
-                a paradigm. The {model.people.filter((q) => q.bio).length}{" "}
+                a paradigm. The {loadProse().bios.size}{" "}
                 people who worked in three or more paradigms have a short
                 biography. These works are chosen for the reader. They are kept
                 apart from the lists of key works used in the measurement, so

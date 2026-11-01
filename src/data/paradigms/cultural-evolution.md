@@ -1,0 +1,6 @@
+---
+id: 68
+summary: Culture as a second system of inheritance, explained by the summed effects of individuals learning from one another, with the models of population genetics and evolutionary games.
+---
+
+Luigi Luca Cavalli-Sforza and Marcus Feldman’s *Cultural Transmission and Evolution* (1981) and Robert Boyd and Peter Richerson’s *Culture and the Evolutionary Process* (1985) brought the population thinking of genetics to culture: individuals learn from parents, teachers and peers under biases such as conformity, and the models sum their learning into the change of a population. Boyd and Richerson’s punishment model (1992) made evolutionary game theory an account of cooperation in large groups, Joseph Henrich tied the loss of skills in Tasmania to the number of people learning from one another (2004), and Peter Turchin’s cliodynamics (*Historical Dynamics*, 2003) took population dynamics to the rise and fall of states. Alex Mesoudi, Andrew Whiten and Kevin Laland set out a unified science of cultural evolution (2006). Laland, John Odling-Smee and Feldman joined gene–culture models to niche construction (2000), which the extended evolutionary synthesis took up. Critics such as Tim Ingold answer that culture is not a population of traits but grows in people’s relations with one another and with their surroundings.

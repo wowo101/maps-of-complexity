@@ -1,0 +1,6 @@
+---
+id: 14
+summary: Society as systems of communication that reproduce themselves and differentiate by function.
+---
+
+Talcott Parsons’s *The Social System* (1951) made system and function the vocabulary of sociology, and Walter Buckley’s *Sociology and Modern Systems Theory* (1967) recast it with cybernetic feedback. Niklas Luhmann worked in this functionalist line until he took up Humberto Maturana and Francisco Varela’s autopoiesis (“Autopoiesis, Handlung und kommunikative Verständigung”, 1982). *Soziale Systeme* (1984) rebuilt the theory on it, together with Heinz von Foerster’s cybernetics of observing systems, and presents the change as a paradigm shift in systems theory, from open to self-referential systems. In this account social systems consist of communications, not people. They reproduce themselves from their own communications and observe one another, and modern society is differentiated into function systems such as law, economy and science. Maturana rejected the transfer of autopoiesis to communication. *Die Gesellschaft der Gesellschaft* (1997) completed the core theory. His students continue the school, amongst them Elena Esposito who carries its concept of communication into the social science of algorithms (*Artificial Communication*, 2022).
