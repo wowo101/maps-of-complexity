@@ -1,0 +1,1012 @@
+[
+ {
+  "id": 6,
+  "source": "Complexity Science",
+  "target": "Complex Adaptive Systems",
+  "type": "Evolution",
+  "current_strength": 8,
+  "measured": 6.4,
+  "reverse_measured": 6.1,
+  "narrative": 8,
+  "decision": {
+   "strength": 8,
+   "direction": "keep",
+   "type": "Evolution"
+  },
+  "reasoning": "Re-measured on Complex Adaptive Systems' query v2: M 6.4 (6.1 on v1), reverse 6.1, partly reliable since the founding window 1986–96 holds 116 target works (10 citing). N 8: Kauffman, Gell-Mann and Holland founded the CAS programme inside Santa Fe's complexity science. Blend 0.75 × 8 + 0.25 × 6.4 = 7.6; kept at 8.",
+  "references": [
+   {
+    "cite": "SFI Complex Adaptive Systems workshop, August 1986, organised by Jack Cowan and Marc Feldman with Holland given star billing (Waldrop 1992, *Complexity: The Emerging Science at the Edge of Order and Chaos*)",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "founding corpus under 200 works"
+  ]
+ },
+ {
+  "id": 161,
+  "source": "Cellular Automata",
+  "target": "Evolutionary Computation & Swarm Intelligence",
+  "type": "Foundation",
+  "current_strength": 4,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 4,
+  "decision": {
+   "strength": 4,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Target a discipline, so no M. N 4: Holland 1962 cites von Neumann's automata and Burks's group; cellular automata are a minor root of the genetic algorithm beside population genetics (180).",
+  "references": [
+   {
+    "cite": "Holland 1962, “Outline for a Logical Theory of Adaptive Systems” (J. ACM 9:297), the root of his genetic algorithm, cites von Neumann’s automata and Burks on growing automata beside Holland’s iterative circuit computers, which Burks counts among cellular automata",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 165,
+  "source": "Population Ecology",
+  "target": "Chaos Theory",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Source a discipline, so no M. N 7: May 1974 and 1976 put the logistic map at the centre of chaos theory; May 1976 is in its canon and its description names it.",
+  "references": [
+   {
+    "cite": "May 1974, “Biological Populations with Nonoverlapping Generations: Stable Points, Stable Cycles, and Chaos” (Science 186:645), finds chaos in the simplest population model; May 1976 (Nature 261:459) reviews the logistic map for the new field",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "high",
+  "flags": []
+ },
+ {
+  "id": 166,
+  "source": "Population Ecology",
+  "target": "Evolutionary Game Theory",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Source a discipline, so no M. N 5: replicator dynamics are equivalent to Lotka–Volterra dynamics (Hofbauer 1981), a documented but secondary input to a theory founded on game theory and genetics.",
+  "references": [
+   {
+    "cite": "Hofbauer 1981, “On the occurrence of limit cycles in the Volterra-Lotka equation” (Nonlinear Anal. 5:1003), relates the replicator equation of evolutionary games to the Lotka–Volterra equations of population ecology",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 167,
+  "source": "Population Ecology",
+  "target": "Agent-Based Modelling",
+  "type": "Application",
+  "current_strength": 4,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "Source a discipline, so no M. N 5, up from 4: individual-based ecology is one of agent-based modelling's documented roots (two of its precursors of 1989 are ecology's, `WORK/importance/biblio/README.md`), and Grimm et al. 2005 brought pattern-oriented modelling, a key concept, from it.",
+  "references": [
+   {
+    "cite": "Grimm et al. 2005, “Pattern-Oriented Modeling of Agent-Based Complex Systems: Lessons from Ecology” (Science 310:987), carries the individual-based models of population ecology (Grimm & Railsback 2005) into agent-based modelling",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 168,
+  "source": "Population Genetics",
+  "target": "Evolutionary Game Theory",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Source a discipline, so no M. N 7: the founding paper argues about natural selection in game form and cites Hamilton 1967 and Price 1972; Price's covariance and Hamilton's kin selection run through the programme.",
+  "references": [
+   {
+    "cite": "Maynard Smith & Price 1973, “The Logic of Animal Conflict” (Nature 246:15), cites Hamilton 1967, “Extraordinary sex ratios” (Science 156:477), whose unbeatable strategy it generalises, and Price 1972 on the covariance mathematics of selection (Ann. Hum. Genet. 35:485)",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "high",
+  "flags": []
+ },
+ {
+  "id": 169,
+  "source": "General Systems Theory",
+  "target": "Systems Biology",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Target a discipline, so no M. N 5: Mesarović's 1968 symposium is the field's named ancestor, cited in its programmatic papers, though the data-driven field of 2000 owes it little method.",
+  "references": [
+   {
+    "cite": "Mesarović (ed.) 1968, *Systems Theory and Biology* (Springer), the proceedings of the III Systems Symposium at Case Institute of Technology, brings general systems theory to biology",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 170,
+  "source": "Cybernetics",
+  "target": "Systems Biology",
+  "type": "Foundation",
+  "current_strength": 4,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 4,
+  "decision": {
+   "strength": 4,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Both ends unmeasured (target a discipline). N 4: Kitano 2002 opens with Wiener, a gesture to an ancestor.",
+  "references": [
+   {
+    "cite": "Kitano 2002, “Systems biology: a brief overview” (Science 295:1662), opens its references with Wiener 1948, *Cybernetics*",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 171,
+  "source": "Control Theory",
+  "target": "Systems Biology",
+  "type": "Application",
+  "current_strength": 6,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "Disciplines at both ends, no M. N 6: robustness and fragility as in engineered control (Csete & Doyle 2002) are one of systems biology's organising ideas.",
+  "references": [
+   {
+    "cite": "Csete & Doyle 2002, “Reverse engineering of biological complexity” (Science 295:1664), reads robustness in cells with the tools of control engineering; cited in Kitano 2002",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 172,
+  "source": "Complexity Science",
+  "target": "Systems Biology",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Target a discipline, no M. N 5: Kauffman's cell types as attractors of gene networks, taken up by Huang et al. 2005; a real but secondary line in the field.",
+  "references": [
+   {
+    "cite": "Huang, Eichler, Bar-Yam & Ingber 2005, “Cell fates as high-dimensional attractor states of a complex gene regulatory network” (PRL 94:128701), takes up Kauffman’s cell types as attractors, citing *The Origins of Order* (1993)",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 173,
+  "source": "Network Science",
+  "target": "Systems Biology",
+  "type": "Application",
+  "current_strength": 7,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "Target a discipline, no M. N 7: network biology (Jeong et al. 2000; Barabási & Oltvai 2004) is a major strand of systems biology.",
+  "references": [
+   {
+    "cite": "Jeong, Tombor, Albert, Oltvai & Barabási 2000, “The large-scale organization of metabolic networks” (Nature 407:651), finds network science’s scale-free structure in metabolism; Barabási & Oltvai 2004 (Nat. Rev. Genet. 5:101) set out network biology",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "high",
+  "flags": []
+ },
+ {
+  "id": 174,
+  "source": "Social Network Analysis",
+  "target": "Network Science",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Source a discipline, no M. N 6: Watts & Strogatz and Barabási & Albert cite Milgram and Wasserman & Faust; documented and contested (Freeman 2008).",
+  "references": [
+   {
+    "cite": "Watts & Strogatz 1998, “Collective dynamics of ‘small-world’ networks” (Nature 393:440), cite Milgram 1967, Kochen (ed.) 1989 and Wasserman & Faust 1994; Barabási & Albert 1999 cite Wasserman & Faust and Milgram",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 175,
+  "source": "Cybernetics",
+  "target": "Cognitive Science",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Target a discipline, no M. N 6: feedback, information and the Macy circle were among cognitive science's sources, with the computer more central.",
+  "references": [
+   {
+    "cite": "the Dartmouth summer project of 1956, proposed by McCarthy, Minsky, Rochester and Shannon on 31 August 1955 (reprinted AI Mag. 27(4):12, 2006), lists neuron nets among its topics; Shannon came to it from the Macy conferences",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 176,
+  "source": "Information Theory",
+  "target": "Cognitive Science",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Disciplines at both ends, no M. N 6: Miller's bits and channel capacity in 1956.",
+  "references": [
+   {
+    "cite": "Miller 1956, “The magical number seven, plus or minus two: some limits on our capacity for processing information” (Psychol. Rev. 63:81), measures the span of judgement and memory in bits; Newell & Simon’s Logic Theory Machine appeared in IRE Trans. Inf. Theory 2(3):61 (1956)",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 177,
+  "source": "Cognitive Science",
+  "target": "Neural Networks & Deep Learning",
+  "type": "Critique",
+  "current_strength": 6,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Critique"
+  },
+  "reasoning": "Critique between disciplines, N alone: connectionism defined itself against rules and symbols (Fodor & Pylyshyn 1988 the reply).",
+  "references": [
+   {
+    "cite": "Rumelhart, McClelland & the PDP Research Group 1986, *Parallel Distributed Processing*, vol. 1 (MIT Press), sets networks of simple units against the rules and symbols of cognitive science, which Minsky & Papert’s *Perceptrons* (1969) had turned against the perceptron",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 178,
+  "source": "Cognitive Science",
+  "target": "Autopoiesis & Enactivism",
+  "type": "Critique",
+  "current_strength": 7,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Critique"
+  },
+  "reasoning": "Critique, N alone: The Embodied Mind (1991) sets enactivism against cognitivism throughout; the programme defines itself by it.",
+  "references": [
+   {
+    "cite": "Varela, Thompson & Rosch 1991, *The Embodied Mind: Cognitive Science and Human Experience* (MIT Press), defines enaction against cognitivism, the computational theory of mind",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 179,
+  "source": "Cognitive Science",
+  "target": "Dynamic Systems Approach to Development",
+  "type": "Critique",
+  "current_strength": 6,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Critique"
+  },
+  "reasoning": "Critique, N alone: Thelen & Smith 1994 and van Gelder 1995 argue the dynamic approach against computational cognitive science.",
+  "references": [
+   {
+    "cite": "van Gelder 1995, “What might cognition be, if not computation?” (J. Philos. 92:345), sets the dynamical hypothesis against the computational theory of cognition",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 180,
+  "source": "Population Genetics",
+  "target": "Evolutionary Computation & Swarm Intelligence",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Disciplines at both ends, no M. N 6: Holland 1962 cites Fisher and Wright; the genetic algorithm's population dynamics are population genetics'.",
+  "references": [
+   {
+    "cite": "Holland 1962, “Outline for a Logical Theory of Adaptive Systems” (J. ACM 9:297), cites Fisher’s *The Genetical Theory of Natural Selection* and Wright on the genetics of populations; the genetic algorithm’s populations, selection and fitness come from them",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 181,
+  "source": "Evolutionary Computation & Swarm Intelligence",
+  "target": "Complex Adaptive Systems",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Source a discipline, so no M. N 7: the genetic algorithm and classifier systems are Holland's machinery, recast as CAS at Santa Fe from 1986.",
+  "references": [
+   {
+    "cite": "Holland brings the genetic algorithm and classifier systems to the Santa Fe Institute’s workshop on complex adaptive systems in 1986; *Hidden Order* (1995) builds complex adaptive systems on them",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "high",
+  "flags": []
+ },
+ {
+  "id": 182,
+  "source": "Evolutionary Computation & Swarm Intelligence",
+  "target": "Artificial Life",
+  "type": "Application",
+  "current_strength": 5,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "Source a discipline, no M. N 5: Sims 1994 evolved virtual creatures with a genetic algorithm; evolutionary robotics continues it.",
+  "references": [
+   {
+    "cite": "Sims 1994, “Evolving virtual creatures” (SIGGRAPH ’94, pp. 15–22), evolves the bodies and controllers of artificial creatures with a genetic algorithm",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 183,
+  "source": "Artificial Life",
+  "target": "Evolutionary Computation & Swarm Intelligence",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Target a discipline, no M. N 5: Kennedy & Eberhart 1995 take the particle swarm from Reynolds's boids.",
+  "references": [
+   {
+    "cite": "Kennedy & Eberhart 1995, “Particle swarm optimization” (Proc. ICNN’95 4:1942), builds an optimiser on simulated bird flocks, citing Reynolds 1987, and relates it to artificial life",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 184,
+  "source": "Dissipative Structures & Synergetics",
+  "target": "Evolutionary Computation & Swarm Intelligence",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Target a discipline, no M. N 5: ant-colony optimisation rests on Deneubourg's self-organisation models of ant trails.",
+  "references": [
+   {
+    "cite": "Dorigo, Maniezzo & Colorni 1996, “Ant system: optimization by a colony of cooperating agents” (IEEE Trans. Syst. Man Cybern. B 26:29), cites Deneubourg & Goss 1989 on the self-organised trails of ants, the Brussels line that began with Deneubourg 1977 on order through fluctuations",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 185,
+  "source": "Evolutionary Developmental Biology",
+  "target": "Extended Evolutionary Synthesis",
+  "type": "Foundation",
+  "current_strength": 8,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 8,
+  "decision": {
+   "strength": 8,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Source a discipline, no M. N 8: Müller 2007 and the 2010 volume make evo-devo the EES's main source; developmental bias and plasticity are evo-devo's questions.",
+  "references": [
+   {
+    "cite": "Müller 2007, “Evo–devo: extending the evolutionary synthesis” (Nat. Rev. Genet. 8:943), makes evo-devo’s concepts the extension; Pigliucci & Müller (eds) 2010 build it on evolvability, facilitated variation and epigenetic innovation",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "high",
+  "flags": []
+ },
+ {
+  "id": 186,
+  "source": "Population Genetics",
+  "target": "Extended Evolutionary Synthesis",
+  "type": "Critique",
+  "current_strength": 8,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 8,
+  "decision": {
+   "strength": 8,
+   "direction": "keep",
+   "type": "Critique"
+  },
+  "reasoning": "Critique, N alone: the EES defines itself against the Modern Synthesis's population-genetic core (Pigliucci 2007; Laland et al. 2014, 2015).",
+  "references": [
+   {
+    "cite": "Pigliucci 2007, “Do we need an extended evolutionary synthesis?” (Evolution 61:2743); Laland et al. 2014, “Does evolutionary theory need a rethink?” (Nature 514:161), against the gene-centred theory of the Modern Synthesis",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "high",
+  "flags": []
+ },
+ {
+  "id": 187,
+  "source": "Systems Biology",
+  "target": "Extended Evolutionary Synthesis",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Source a discipline, no M. N 5: Noble's integrative physiology and biological relativity, the EES's radical wing.",
+  "references": [
+   {
+    "cite": "Noble 2013, “Physiology is rocking the foundations of evolutionary biology” (Exp. Physiol. 98:1235), asks for a new synthesis of evolutionary theory and experimental physiology from the multilevel view of “A theory of biological relativity” (2012)",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 188,
+  "source": "Cybernetics",
+  "target": "Biosemiotics",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": 6.5,
+  "reverse_measured": 2.3,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 6.5, reliable (founding window 2008–17, 875 target works, no single-work dependence); reverse 2.3. N 6: Bateson's difference that makes a difference, Hoffmeyer's Legacy for Living Systems presenting Bateson as precursor. Blend 6.25.",
+  "references": [
+   {
+    "cite": "Hoffmeyer (ed.) 2008, *A Legacy for Living Systems: Gregory Bateson as Precursor to Biosemiotics* (Springer), claims Bateson’s cybernetic ecology of mind for biosemiotics",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 189,
+  "source": "General Systems Theory",
+  "target": "Biosemiotics",
+  "type": "Foundation",
+  "current_strength": 4,
+  "measured": 2.6,
+  "reverse_measured": 1.0,
+  "narrative": 4,
+  "decision": {
+   "strength": 4,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 2.6, partly reliable and inside the background (64 % of citing works cite only Bertalanffy 1968). N 4: Pattee's semantic closure, a narrow line. Blend 3.7; minor, a candidate for `timeline: false`.",
+  "references": [
+   {
+    "cite": "Pattee & Kull 2009, “A biosemiotic conversation: between physics and semiotics” (Sign Syst. Stud. 37:311), brings Pattee’s physics of symbols, from his hierarchy theory, into biosemiotics",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "inside the background"
+  ]
+ },
+ {
+  "id": 190,
+  "source": "Extended Evolutionary Synthesis",
+  "target": "Biosemiotics",
+  "type": "Foundation",
+  "current_strength": 4,
+  "measured": 6.1,
+  "reverse_measured": 3.8,
+  "narrative": 4,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 6.1 (founding window 2021–24, 575 target works; 3.7 % of biosemiotics works cite the EES canon since 2010); reverse 3.8. N 4: Noble's 2021 target article in Biosemiotics and the replies. Blend 5.05, so 5.",
+  "references": [
+   {
+    "cite": "Noble 2021, “The Illusions of the Modern Synthesis” (Biosemiotics 14:5), a target article with commentaries in the same volume and Noble’s reply (14:683)",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "founding window short, from 2021"
+  ]
+ },
+ {
+  "id": 191,
+  "source": "Biosemiotics",
+  "target": "More-than-Human Anthropology",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": 1.8,
+  "reverse_measured": 5.7,
+  "narrative": 5,
+  "decision": {
+   "strength": 4,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 1.8, reliable and inside the background; the reverse is 5.7 (5 % of biosemiotics works cite the more-than-human canon). N 5: Kohn's How Forests Think builds on Peirce through Deacon; multispecies ethnography otherwise rarely cites biosemiotics. Blend 3.4, raised to 4 for the documented founding act. Direction kept: biosemiotics took up Kohn later, but the documented act runs from it.",
+  "references": [
+   {
+    "cite": "Kohn 2013, *How Forests Think* (University of California Press), builds its anthropology beyond the human on Peirce and on Terrence Deacon’s semiotics (Magnus 2014, Sign Syst. Stud. 42:157), Deacon a co-author of the theses on biosemiotics (2009)",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "reverse cited more (5.0 % against 0.2 %)"
+  ]
+ },
+ {
+  "id": 192,
+  "source": "Systems Ecology",
+  "target": "Ecological Economics",
+  "type": "Evolution",
+  "current_strength": 7,
+  "measured": 4.8,
+  "reverse_measured": 5.4,
+  "narrative": 7,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Evolution"
+  },
+  "reasoning": "M 4.8, reliable (founding window 1989–98, 475 target works); reverse 5.4, under the two-point rule. N 7: Costanza was H. T. Odum's student and energy analysis is the society's first method. Blend 5.9, so 6.",
+  "references": [
+   {
+    "cite": "Costanza, H. T. Odum’s doctoral student at Florida, opens the new journal *Ecological Economics* with “What is ecological economics?” (Ecol. Econ. 1:1, 1989)",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "reverse slightly larger"
+  ]
+ },
+ {
+  "id": 193,
+  "source": "System Dynamics",
+  "target": "Ecological Economics",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": 4.8,
+  "reverse_measured": 2.1,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 4.8, reliable; reverse 2.1. N 5: Limits to Growth and Meadows's world models are among the society's starting points. Blend 4.9.",
+  "references": [
+   {
+    "cite": "Costanza 1989, “What is ecological economics?” (Ecol. Econ. 1:1), cites Meadows et al. 1972, *The Limits to Growth*, beside Daly 1977",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 194,
+  "source": "Statistical Mechanics",
+  "target": "Ecological Economics",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Source a discipline, no M. N 5: Georgescu-Roegen's entropy law; the economy as an entropic process.",
+  "references": [
+   {
+    "cite": "Georgescu-Roegen 1971, *The Entropy Law and the Economic Process* (Harvard UP), makes the second law of thermodynamics a limit on every economic process; Kümmel 1989 (Ecol. Econ. 1:161) brings entropy into the journal’s first volume",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 195,
+  "source": "Ecological Economics",
+  "target": "Planetary Boundaries & Tipping Points",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": 4.7,
+  "reverse_measured": 6.4,
+  "narrative": 6,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 4.7, reliable (founding window 2009–18, 889 target works; top work 45 %); reverse 6.4, 1.7 points above, under the rule. N 6: Rockström et al. 2009 name ecological economics among their three branches. Blend 5.35, so 5.",
+  "references": [
+   {
+    "cite": "Rockström et al. 2009, “Planetary boundaries: exploring the safe operating space for humanity” (Ecol. Soc. 14(2):32), name ecological economics among the three branches they build on, citing Costanza (ed.) 1991",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "reverse larger, under the two-point rule"
+  ]
+ },
+ {
+  "id": 196,
+  "source": "Dissipative Structures & Synergetics",
+  "target": "Urban Complexity & Scaling",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": 4.5,
+  "reverse_measured": 2.0,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 4.5, partly reliable (the founding window rests on 4 citing works in 113). N 6: Allen's Brussels urban models and Portugali's self-organising cities. Blend 5.6.",
+  "references": [
+   {
+    "cite": "Allen & Sanglier 1979, “A dynamic model of growth in a central place system” (Geogr. Anal. 11:256), from Prigogine’s Brussels group; Portugali 2000, *Self-Organization and the City* (Springer Series in Synergetics), builds on Haken’s synergetics",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "founding window rests on fewer than 5 citing works"
+  ]
+ },
+ {
+  "id": 197,
+  "source": "Cellular Automata",
+  "target": "Urban Complexity & Scaling",
+  "type": "Application",
+  "current_strength": 6,
+  "measured": 1.4,
+  "reverse_measured": 3.7,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "M 1.4 does not measure it: Urban Complexity & Scaling's query leaves urban cellular automata to Cellular Automata (the boundary set in phase 2a), so the works that would cite the CA canon are outside the target's literature by construction. N alone, 6: White & Engelen 1993 and Batty 2005 (Cities and Complexity, with cellular automata in its title).",
+  "references": [
+   {
+    "cite": "White & Engelen 1993, “Cellular automata and fractal urban form” (Environ. Plan. A 25:1175); Batty 2005, *Cities and Complexity: Understanding Cities with Cellular Automata, Agent-Based Models, and Fractals* (MIT Press)",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "measured by construction near nil: the target query excludes the source's vocabulary"
+  ]
+ },
+ {
+  "id": 198,
+  "source": "Agent-Based Modelling",
+  "target": "Urban Complexity & Scaling",
+  "type": "Application",
+  "current_strength": 5,
+  "measured": 1.8,
+  "reverse_measured": 3.3,
+  "narrative": 5,
+  "decision": {
+   "strength": 4,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "M 1.8, reliable and inside the background (no citing work in the founding window 2005–14; the target query does not exclude agent-based modelling). N 5: Batty 2005 and the agent-based urban models of Portugali and others. Blend 3.4, raised to 4 for Batty 2005.",
+  "references": [
+   {
+    "cite": "Batty 2005, *Cities and Complexity: Understanding Cities with Cellular Automata, Agent-Based Models, and Fractals* (MIT Press), simulates the growth of cities with agent-based models",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "inside the background"
+  ]
+ },
+ {
+  "id": 199,
+  "source": "Complexity Science",
+  "target": "Urban Complexity & Scaling",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": 6.0,
+  "reverse_measured": 4.4,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 6.0, partly reliable (66 % of citing works cite only Jacobs's Death and Life of Great American Cities, in Complexity Science's canon). N 7: Bettencourt, West and Santa Fe's cities project. Blend 6.75.",
+  "references": [
+   {
+    "cite": "Bettencourt, Lobo, Helbing, Kühnert & West 2007, “Growth, innovation, scaling, and the pace of life in cities” (PNAS 104:7301), at the Santa Fe Institute, cite West, Brown & Enquist 1997 on biological scaling",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "single-work dependence (Jacobs 1961)"
+  ]
+ },
+ {
+  "id": 200,
+  "source": "Network Science",
+  "target": "Urban Complexity & Scaling",
+  "type": "Application",
+  "current_strength": 4,
+  "measured": 4.9,
+  "reverse_measured": 2.4,
+  "narrative": 4,
+  "decision": {
+   "strength": 4,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "M 4.9, reliable; reverse 2.4. N 4: Batty 2008 and the network turn in the science of cities. Blend 4.45.",
+  "references": [
+   {
+    "cite": "Batty 2008, “The size, scale, and shape of cities” (Science 319:769), ties urban theory to network science, citing Newman, Barabási & Watts, *The Structure and Dynamics of Networks*",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 201,
+  "source": "Dissipative Structures & Synergetics",
+  "target": "Collective Behaviour",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": 6.2,
+  "reverse_measured": 3.4,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 6.2, partly reliable (57 % of citing works cite only Bonabeau, Dorigo & Theraulaz's Swarm Intelligence). N 6: Deneubourg's self-organisation of animal groups and Camazine et al. 2001. Blend 6.05.",
+  "references": [
+   {
+    "cite": "Camazine, Deneubourg, Franks, Sneyd, Theraulaz & Bonabeau 2001, *Self-Organization in Biological Systems* (Princeton UP), with Deneubourg of the Brussels school; Sumpter 2006 (Phil. Trans. R. Soc. B 361:5) takes its inspiration from patterns in physical systems, citing Nicolis & Prigogine 1977",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "single-work dependence"
+  ]
+ },
+ {
+  "id": 202,
+  "source": "Phase Transitions & Critical Phenomena",
+  "target": "Collective Behaviour",
+  "type": "Foundation",
+  "current_strength": 8,
+  "measured": 4.8,
+  "reverse_measured": 3.0,
+  "narrative": 8,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 4.8, partly reliable (founding window 1995–2007: 112 target works, 5 citing). N 8: the Vicsek transition and Toner–Tu's dynamical XY model are phase-transition theory, and Parisi's group carried it to the starlings; but the programme cites the critical-phenomena canon (Ising, Onsager, the renormalisation group) little. Blend 7.2, so 7.",
+  "references": [
+   {
+    "cite": "Vicsek, Czirók, Ben-Jacob, Cohen & Shochet 1995, “Novel type of phase transition in a system of self-driven particles” (PRL 75:1226), cite Stanley 1971 and Ma 1976 on critical phenomena; Toner & Tu 1995 (PRL 75:4326) treat a flock as a dynamical XY model",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "founding corpus under 200 works"
+  ]
+ },
+ {
+  "id": 203,
+  "source": "Artificial Life",
+  "target": "Collective Behaviour",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": 8.5,
+  "reverse_measured": 4.6,
+  "narrative": 5,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 8.5, partly reliable (95 % of citing works cite only Reynolds's boids). N 5: boids is the model the animal studies start from (Couzin et al. 2002 cite it). Blend 0.75 × 5 + 0.25 × 8.5 = 5.9, so 6.",
+  "references": [
+   {
+    "cite": "Couzin, Krause, James, Ruxton & Franks 2002, “Collective memory and spatial sorting in animal groups” (J. Theor. Biol. 218:1), cite Reynolds 1987 on boids beside Vicsek’s self-propelled particles",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "single-work dependence (Reynolds 1987)"
+  ]
+ }
+]

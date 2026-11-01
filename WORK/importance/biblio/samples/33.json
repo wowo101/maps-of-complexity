@@ -1,0 +1,1435 @@
+{
+ "\"complexity economics\" OR econophysics OR \"agent-based computational economics\" OR \"minority game\" OR (\"El Farol\" AND bar) OR \"artificial stock market\" OR \"agent-based macroeconomic\" OR (\"increasing returns\" AND \"lock-in\")": {
+  "to1979": {
+   "n": 0,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"agent-based computational economics\" OR stemmed \"agent-based macroeconomic\" OR stemmed \"artificial stock market\" OR stemmed \"complexity economics\" OR stemmed \"minority game\" OR econophysics OR (stemmed \"El Farol\" AND bar) OR (stemmed \"increasing returns\" AND stemmed \"lock-in\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": []
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"agent-based computational economics\" OR stemmed \"agent-based macroeconomic\" OR stemmed \"artificial stock market\" OR stemmed \"complexity economics\" OR stemmed \"minority game\" OR econophysics OR (stemmed \"El Farol\" AND bar) OR (stemmed \"increasing returns\" AND stemmed \"lock-in\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1650475191",
+     "year": 1999,
+     "title": "Three sided complex adaptative systems",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "complex adaptive systems",
+      "minority game",
+      "commodity exchange",
+      "buyer-seller interaction",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W2129261459",
+     "year": 1989,
+     "title": "Competing Technologies, Increasing Returns, and Lock-In by Historical Events",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "competing technologies",
+      "increasing returns",
+      "lock-in",
+      "historical events",
+      "technological change"
+     ]
+    },
+    {
+     "id": "W3106355049",
+     "year": 1999,
+     "title": "Self-organization, resources and strategies in a minority game",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "minority game",
+      "self-organization",
+      "update rules",
+      "resource allocation",
+      "complex systems"
+     ]
+    },
+    {
+     "id": "W1489693942",
+     "year": 1998,
+     "title": "Network Externalities and the Dynamics of Markets",
+     "topic": "Digital Platforms and Economics",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "network effects",
+      "market dynamics",
+      "replicator dynamics",
+      "technology coexistence",
+      "lock-in"
+     ]
+    },
+    {
+     "id": "W1976329283",
+     "year": 1995,
+     "title": "The political economy of nature∗",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "political economy of nature",
+      "environmental economics",
+      "environmental ethics",
+      "utilitarianism",
+      "environmental pollution"
+     ]
+    },
+    {
+     "id": "W4245391281",
+     "year": 1999,
+     "title": "Econophysics: Can physicists contribute to the science of economics?",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "econophysics",
+      "financial fluctuations",
+      "complex systems",
+      "stock price fluctuations",
+      "power-law tails"
+     ]
+    },
+    {
+     "id": "W2078919031",
+     "year": 1999,
+     "title": "Thermal Model for Adaptive Competition in a Market",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "minority game",
+      "market dynamics",
+      "stochastic decision making",
+      "nonlinear dynamical equations",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W1987655776",
+     "year": 1999,
+     "title": "Irrelevance of memory in the minority game",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "minority game",
+      "agent memory",
+      "bounded rationality",
+      "information sharing",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W2611011638",
+     "year": 1999,
+     "title": "Introduction to Econophysics",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "econophysics",
+      "financial system",
+      "scaling",
+      "critical phenomena",
+      "fully developed turbulence"
+     ]
+    },
+    {
+     "id": "W1909975360",
+     "year": 1998,
+     "title": "TEACHING AGENT-BASED COMPUTATIONAL ECONOMICS TO GRADUATE STUDENTS",
+     "topic": "Innovative Teaching Methodologies in Social Sciences",
+     "field": "Social Sciences",
+     "keywords": [
+      "agent-based computational economics",
+      "graduate teaching",
+      "labor market models",
+      "bottom-up emergence",
+      "socio-economic institutions"
+     ]
+    },
+    {
+     "id": "W1593460163",
+     "year": 1996,
+     "title": "Asset Pricing Under Endogenous Expectation in an Artificial Stock Market",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "asset pricing",
+      "endogenous expectations",
+      "heterogeneous agents",
+      "artificial stock market",
+      "technical trading"
+     ]
+    },
+    {
+     "id": "W2017474768",
+     "year": 1999,
+     "title": "Time series properties of an artificial stock market",
+     "topic": "Financial Markets and Investment Strategies",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "artificial stock market",
+      "agent-based modeling",
+      "technical analysis",
+      "volatility persistence",
+      "leptokurtosis"
+     ]
+    },
+    {
+     "id": "W2078881041",
+     "year": 1991,
+     "title": "The protestant work ethic, the spirit of enterprise and the Siegerland mentality 1",
+     "topic": "Culture, Economy, and Development Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "Protestant ethic",
+      "cultural evolution",
+      "history of economic thought",
+      "political economy",
+      "sociocultural development"
+     ]
+    },
+    {
+     "id": "W2019323340",
+     "year": 1999,
+     "title": "Economic theory and climate change policy",
+     "topic": "Climate Change Policy and Economics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "climate policy",
+      "computable general equilibrium model",
+      "increasing returns to scale",
+      "technological learning",
+      "technological innovation"
+     ]
+    },
+    {
+     "id": "W2494008150",
+     "year": 1998,
+     "title": "Exit from Lock-in and Market Information",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "lock-in",
+      "path dependence",
+      "multiple equilibria",
+      "market information",
+      "self-reinforcing dynamics"
+     ]
+    },
+    {
+     "id": "W2396172565",
+     "year": 1997,
+     "title": "A Laboratory for Agent Based Computational Economics: The Self-development of Consistency in Agents' Behaviour",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "agent-based computational economics",
+      "agent learning",
+      "agent interaction",
+      "emergence of complexity",
+      "artificial worlds"
+     ]
+    },
+    {
+     "id": "W27480971",
+     "year": 1999,
+     "title": "Adaptive Learning by Genetic Algorithms",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "adaptive learning",
+      "genetic algorithm",
+      "agent-based computational economics",
+      "evolutionary computation",
+      "double auction markets"
+     ]
+    },
+    {
+     "id": "W2338267152",
+     "year": 1983,
+     "title": "On Competing Technologies and Historical Small Events: The Dynamics of Choice under Increasing Returns",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "increasing returns",
+      "technology adoption",
+      "market dynamics",
+      "ergodicity breaking",
+      "economic forecasting"
+     ]
+    },
+    {
+     "id": "W2185208913",
+     "year": 1997,
+     "title": "A New Algorithmic Approach to the Minority Game",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "minority game",
+      "algorithmic complexity",
+      "physical entropy",
+      "mutual information",
+      "agent memory"
+     ]
+    },
+    {
+     "id": "W3125966650",
+     "year": 1997,
+     "title": "Time Series Properties of an Artificial Stock Market",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "artificial stock market",
+      "computer simulation",
+      "time series properties",
+      "stock price prediction",
+      "market microstructure"
+     ]
+    },
+    {
+     "id": "W133212000",
+     "year": 1999,
+     "title": "Brief Signals in the Real and Artificial Stock Markets: An Approach Based on the Complexity Function.",
+     "topic": "Stock Market Forecasting Methods",
+     "field": "Decision Sciences",
+     "keywords": [
+      "stock market",
+      "complexity function",
+      "artificial stock market",
+      "financial time series",
+      "market predictability"
+     ]
+    },
+    {
+     "id": "W4232377224",
+     "year": 1988,
+     "title": "Editorial Board",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "econophysics",
+      "market dynamics",
+      "financial markets",
+      "economics as a science"
+     ]
+    },
+    {
+     "id": "W1591585192",
+     "year": 1999,
+     "title": "Algorithmic Complexity in Minority Game",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "minority game",
+      "algorithmic complexity",
+      "physical entropy",
+      "mutual information",
+      "volatility"
+     ]
+    },
+    {
+     "id": "W1497169338",
+     "year": 1999,
+     "title": "The Evolution of Trading Rules in an Artificial Stock Market",
+     "topic": "Financial Markets and Investment Strategies",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "trading rules",
+      "artificial stock market",
+      "evolutionary modeling",
+      "expectations formation",
+      "technical trading"
+     ]
+    },
+    {
+     "id": "W3125190161",
+     "year": 1999,
+     "title": "Financial Markets Can Be at Sub-Optimal Equilibria",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "financial market efficiency",
+      "agent-based modeling",
+      "prisoner's dilemma",
+      "market instability",
+      "market microstructure"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"agent-based computational economics\" OR stemmed \"agent-based macroeconomic\" OR stemmed \"artificial stock market\" OR stemmed \"complexity economics\" OR stemmed \"minority game\" OR econophysics OR (stemmed \"El Farol\" AND bar) OR (stemmed \"increasing returns\" AND stemmed \"lock-in\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3198668053",
+     "year": 2021,
+     "title": "Econophysics: making sense of a chimera",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "econophysics",
+      "heterodox economics",
+      "complex systems",
+      "history of economic thought",
+      "philosophy of economics"
+     ]
+    },
+    {
+     "id": "W2592261270",
+     "year": 2021,
+     "title": "A Review of Two Decades of Correlations, Hierarchies, Networks and Clustering in Financial Markets",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "correlation networks",
+      "interaction networks",
+      "information geometry",
+      "econophysics",
+      "statistical physics"
+     ]
+    },
+    {
+     "id": "W7210261662",
+     "year": 2026,
+     "title": "Lean 4 Confirmation and Approval Proof for Hamzah Equation. (52)",
+     "topic": "Mathematical Biology Tumor Growth",
+     "field": "Mathematics",
+     "keywords": [
+      "Hamzah equation",
+      "immune system adaptation",
+      "tumor growth modeling",
+      "carrying capacity",
+      "genetic diversity"
+     ]
+    },
+    {
+     "id": "W646077383",
+     "year": 2000,
+     "title": "Statistical physics : third Tohwa University international conference : Fukuoka, Japan 8-12 November 1999",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "statistical physics",
+      "complex systems",
+      "biophysics",
+      "econophysics",
+      "information science"
+     ]
+    },
+    {
+     "id": "W7164993807",
+     "year": 2026,
+     "title": "CEE-OS: A Computational Evolutionary Economics Operating System for Measuring Structural Fitness, Shock Propagation, and Policy Co-Evolution in the Global Trade Network",
+     "topic": "Economic and Technological Innovation",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "international trade networks",
+      "shock wave propagation",
+      "social learning",
+      "economic resilience",
+      "GDP per capita"
+     ]
+    },
+    {
+     "id": "W7213745338",
+     "year": 2026,
+     "title": "Psychobusiness: A Statistical Framework for Collective Psychological States and Economic Dynamics",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "economic dynamics",
+      "social influence",
+      "predictive information",
+      "distributional information",
+      "polarization"
+     ]
+    },
+    {
+     "id": "W2672887890",
+     "year": 2006,
+     "title": "Econophysics and Sociophysics",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "econophysics",
+      "social physics",
+      "complex systems",
+      "agent-based modeling",
+      "market dynamics"
+     ]
+    },
+    {
+     "id": "W2066845475",
+     "year": 2015,
+     "title": "Mutual Information-Based Hierarchies on Warsaw Stock Exchange",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "mutual information",
+      "stock market networks",
+      "Warsaw Stock Exchange",
+      "hierarchical networks",
+      "Pearson correlation"
+     ]
+    },
+    {
+     "id": "W1510939984",
+     "year": 2010,
+     "title": "Too Interconnected To Fail: Financial Contagion and Systemic Risk in Network Model of CDS and Other Credit Enhancement Obligations of US Banks",
+     "topic": "Banking stability, regulation, efficiency",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "credit default swaps",
+      "financial contagion",
+      "systemic risk",
+      "financial networks",
+      "credit derivatives"
+     ]
+    },
+    {
+     "id": "W3097311826",
+     "year": 2020,
+     "title": "Modelling and simulation of emotions in agent based computational economics.",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "emotions",
+      "agent-based computational economics",
+      "emotion modeling",
+      "agent-based modeling",
+      "economic agents"
+     ]
+    },
+    {
+     "id": "W2037190859",
+     "year": 2007,
+     "title": "The minority game with incomplete strategies",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "minority game",
+      "exception rules",
+      "strategy evolution",
+      "complex adaptive systems",
+      "evolutionary game theory"
+     ]
+    },
+    {
+     "id": "W1490502628",
+     "year": 2007,
+     "title": "A Diagnostic for Lock-In",
+     "topic": "Digital Platforms and Economics",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "market dominance",
+      "Pólya urn model",
+      "history dependence",
+      "positive feedback",
+      "market share"
+     ]
+    },
+    {
+     "id": "W2732529192",
+     "year": 2018,
+     "title": "Consumption & class in evolutionary macroeconomics",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "consumption",
+      "social class",
+      "agent-based modeling",
+      "Veblen effect",
+      "snob effect"
+     ]
+    },
+    {
+     "id": "W3124334811",
+     "year": 2006,
+     "title": "Complex Behaviours in Binary choice Model withGlobal or Local social influence",
+     "topic": "Opinion Dynamics and Social Influence",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "binary choice",
+      "social influence",
+      "coordination problems",
+      "interdependence",
+      "finite-size effects"
+     ]
+    },
+    {
+     "id": "W3194244786",
+     "year": 2020,
+     "title": "Estimating Volatility of German Dax From Econometric and Econophysics Perspectives",
+     "topic": "Financial Risk and Volatility Modeling",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "volatility forecasting",
+      "DAX",
+      "econometric models",
+      "econophysics",
+      "stock market risk"
+     ]
+    },
+    {
+     "id": "W3149544593",
+     "year": 2016,
+     "title": "The complementary relationship between institutional and complexity economics: The example of deep mechanismic explanations",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "institutional economics",
+      "complexity economics",
+      "social mechanisms",
+      "economic complexity",
+      "metatheory"
+     ]
+    },
+    {
+     "id": "W2155545397",
+     "year": 2001,
+     "title": "Generating functional analysis of the dynamics of the batch minority game with random external information",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "generating functional",
+      "phase transitions",
+      "market fluctuations",
+      "temporal correlation",
+      "volatility"
+     ]
+    },
+    {
+     "id": "W2083814645",
+     "year": 2011,
+     "title": "A Fair and Efficient Congestion Avoidance Scheme Based on the Minority Game",
+     "topic": "Network Traffic and Congestion Control",
+     "field": "Computer Science",
+     "keywords": [
+      "congestion avoidance",
+      "congestion control",
+      "minority game",
+      "game theory",
+      "high-speed networks"
+     ]
+    },
+    {
+     "id": "W7155047542",
+     "year": 2026,
+     "title": "Temporal Resonance Field Science Ω∞ — Full Master Specification v1.0",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "temporal resonance",
+      "continuity science",
+      "temporal persistence",
+      "identity preservation",
+      "phase alignment"
+     ]
+    },
+    {
+     "id": "W4407764149",
+     "year": 2025,
+     "title": "BeforeIT.jl: High-Performance Agent-Based Macroeconomics Made Easy",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "agent-based macroeconomics",
+      "Julia",
+      "open source software",
+      "computational efficiency",
+      "macroeconomic simulation"
+     ]
+    },
+    {
+     "id": "W2585514312",
+     "year": 2017,
+     "title": "Price Fluctuations in Econophysics",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "price fluctuations",
+      "econophysics",
+      "stock market",
+      "heavy-tailed distributions",
+      "asset price changes"
+     ]
+    },
+    {
+     "id": "W3121346413",
+     "year": 2013,
+     "title": "Do the rich get richer? An empirical analysis of the BitCoin transaction network",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "Bitcoin",
+      "transaction networks",
+      "preferential attachment",
+      "wealth distribution",
+      "econophysics"
+     ]
+    },
+    {
+     "id": "W570855489",
+     "year": 2009,
+     "title": "Estimation of Parameters from Discrete Random Nonstationary Time Series(New Perspectives,Econophysics-Physical Approach to Social and Economic Phenomena-)",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "parameter estimation",
+      "non-stationary time series",
+      "econophysics"
+     ]
+    },
+    {
+     "id": "W3171119815",
+     "year": 2021,
+     "title": "Agglomerative likelihood clustering",
+     "topic": "Advanced Clustering Algorithms Research",
+     "field": "Computer Science",
+     "keywords": [
+      "time series clustering",
+      "spin Hamiltonian",
+      "correlation-based clustering",
+      "community detection",
+      "econophysics"
+     ]
+    },
+    {
+     "id": "W3007899100",
+     "year": 2020,
+     "title": "Income Distribution Dynamics of Economic Systems: An Econophysical Approach",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "income distribution",
+      "econophysics",
+      "macroeconomic dynamics",
+      "income inequality",
+      "economic systems"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"complexity economics\" OR \"agent-based computational economics\" OR (\"El Farol\" AND bar) OR \"artificial stock market\" OR \"agent-based macroeconomic\" OR (\"increasing returns\" AND \"lock-in\")) NOT (econophysics OR econophysical OR econophysicists OR sociophysics OR sociophysical OR \"Sznajd model\" OR \"Galam model\" OR \"kinetic exchange model\" OR \"kinetic exchange models\" OR \"kinetic wealth exchange\" OR \"minority game\" OR \"minority games\" OR ((\"voter model\" OR \"voter models\") AND (opinion OR consensus OR social OR sociophysics OR \"statistical physics\" OR \"mean-field\" OR coarsening OR \"complex networks\")) OR ((\"opinion dynamics\" OR \"opinion formation\") AND (\"statistical physics\" OR \"statistical mechanics\" OR Ising OR \"phase transition\" OR \"mean-field\" OR \"bounded confidence\" OR Sznajd OR Deffuant OR Hegselmann)) OR ((\"statistical physics\" OR \"statistical mechanics\") AND (\"financial market\" OR \"financial markets\" OR \"stock market\" OR \"stock markets\" OR \"wealth distribution\" OR \"income distribution\" OR money OR \"social dynamics\")) OR (\"random matrix theory\" AND (stock OR stocks OR financial OR portfolio)) OR (multifractal AND (stock OR stocks OR \"stock market\" OR \"financial markets\" OR \"exchange rate\" OR \"exchange rates\" OR cryptocurrency OR Bitcoin)))": {
+  "to1979": {
+   "n": 0,
+   "oql": "get works where published before 1980\n  and title-abstract has ((NOT stemmed \"random matrix theory\" OR (NOT financial AND NOT portfolio AND NOT stock AND NOT stocks)) AND (NOT multifractal OR (NOT Bitcoin AND NOT stemmed \"exchange rate\" AND NOT stemmed \"exchange rates\" AND NOT stemmed \"financial markets\" AND NOT stemmed \"stock market\" AND NOT cryptocurrency AND NOT stock AND NOT stocks)) AND (stemmed \"agent-based computational economics\" OR stemmed \"agent-based macroeconomic\" OR stemmed \"artificial stock market\" OR stemmed \"complexity economics\" OR (stemmed \"El Farol\" AND bar) OR (stemmed \"increasing returns\" AND stemmed \"lock-in\")) AND ((NOT Deffuant AND NOT Hegselmann AND NOT Ising AND NOT Sznajd AND NOT stemmed \"bounded confidence\" AND NOT stemmed \"mean-field\" AND NOT stemmed \"phase transition\" AND NOT stemmed \"statistical mechanics\" AND NOT stemmed \"statistical physics\") OR (NOT stemmed \"opinion dynamics\" AND NOT stemmed \"opinion formation\")) AND ((NOT stemmed \"complex networks\" AND NOT stemmed \"mean-field\" AND NOT stemmed \"statistical physics\" AND NOT coarsening AND NOT consensus AND NOT opinion AND NOT social AND NOT sociophysics) OR (NOT stemmed \"voter model\" AND NOT stemmed \"voter models\")) AND ((NOT stemmed \"financial market\" AND NOT stemmed \"financial markets\" AND NOT stemmed \"income distribution\" AND NOT stemmed \"social dynamics\" AND NOT stemmed \"stock market\" AND NOT stemmed \"stock markets\" AND NOT stemmed \"wealth distribution\" AND NOT money) OR (NOT stemmed \"statistical mechanics\" AND NOT stemmed \"statistical physics\")) NOT (stemmed \"Galam model\" OR stemmed \"Sznajd model\" OR stemmed \"kinetic exchange model\" OR stemmed \"kinetic exchange models\" OR stemmed \"kinetic wealth exchange\" OR stemmed \"minority game\" OR stemmed \"minority games\" OR econophysical OR econophysicists OR econophysics OR sociophysical OR sociophysics));\nthen, sample 25 of those works with seed 20261012",
+   "works": []
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((NOT stemmed \"random matrix theory\" OR (NOT financial AND NOT portfolio AND NOT stock AND NOT stocks)) AND (NOT multifractal OR (NOT Bitcoin AND NOT stemmed \"exchange rate\" AND NOT stemmed \"exchange rates\" AND NOT stemmed \"financial markets\" AND NOT stemmed \"stock market\" AND NOT cryptocurrency AND NOT stock AND NOT stocks)) AND (stemmed \"agent-based computational economics\" OR stemmed \"agent-based macroeconomic\" OR stemmed \"artificial stock market\" OR stemmed \"complexity economics\" OR (stemmed \"El Farol\" AND bar) OR (stemmed \"increasing returns\" AND stemmed \"lock-in\")) AND ((NOT Deffuant AND NOT Hegselmann AND NOT Ising AND NOT Sznajd AND NOT stemmed \"bounded confidence\" AND NOT stemmed \"mean-field\" AND NOT stemmed \"phase transition\" AND NOT stemmed \"statistical mechanics\" AND NOT stemmed \"statistical physics\") OR (NOT stemmed \"opinion dynamics\" AND NOT stemmed \"opinion formation\")) AND ((NOT stemmed \"complex networks\" AND NOT stemmed \"mean-field\" AND NOT stemmed \"statistical physics\" AND NOT coarsening AND NOT consensus AND NOT opinion AND NOT social AND NOT sociophysics) OR (NOT stemmed \"voter model\" AND NOT stemmed \"voter models\")) AND ((NOT stemmed \"financial market\" AND NOT stemmed \"financial markets\" AND NOT stemmed \"income distribution\" AND NOT stemmed \"social dynamics\" AND NOT stemmed \"stock market\" AND NOT stemmed \"stock markets\" AND NOT stemmed \"wealth distribution\" AND NOT money) OR (NOT stemmed \"statistical mechanics\" AND NOT stemmed \"statistical physics\")) NOT (stemmed \"Galam model\" OR stemmed \"Sznajd model\" OR stemmed \"kinetic exchange model\" OR stemmed \"kinetic exchange models\" OR stemmed \"kinetic wealth exchange\" OR stemmed \"minority game\" OR stemmed \"minority games\" OR econophysical OR econophysicists OR econophysics OR sociophysical OR sociophysics));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1514214549",
+     "year": 1993,
+     "title": "Randomness, imitation or reason explain agents' behaviour into an artificial stock market?",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "artificial stock market",
+      "agent-based modeling",
+      "imitation",
+      "randomness",
+      "emergent behavior"
+     ]
+    },
+    {
+     "id": "W2086202190",
+     "year": 1999,
+     "title": "On the Complexities of Complex Economic Dynamics",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "nonlinear dynamics",
+      "chaos",
+      "self-organized criticality",
+      "interacting particle systems",
+      "evolutionary game theory"
+     ]
+    },
+    {
+     "id": "W53290182",
+     "year": 1990,
+     "title": "Positive Feedbacks in the Economy",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "positive feedback",
+      "increasing returns",
+      "diminishing returns",
+      "economic equilibrium",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W3122275712",
+     "year": 1997,
+     "title": "Asset Pricing Under Endogenous Expectations in an Artificial Stock Market",
+     "topic": "Financial Markets and Investment Strategies",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "asset pricing",
+      "endogenous expectations",
+      "heterogeneous agents",
+      "artificial stock market",
+      "market efficiency"
+     ]
+    },
+    {
+     "id": "W3122577137",
+     "year": 1999,
+     "title": "Competing Technologies, Technological Monopolies and the Rate of Convergence to a Stable Market Structure",
+     "topic": "Innovation Diffusion and Forecasting",
+     "field": "Decision Sciences",
+     "keywords": [
+      "technology diffusion",
+      "competing technologies",
+      "technological monopoly",
+      "market convergence",
+      "market share"
+     ]
+    },
+    {
+     "id": "W2121411140",
+     "year": 1996,
+     "title": "Path-dependence without increasing returns to scale and network externalities",
+     "topic": "Digital Platforms and Economics",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "path dependence",
+      "sunk costs",
+      "asset complementarity",
+      "increasing returns to scale",
+      "network effects"
+     ]
+    },
+    {
+     "id": "W3023398282",
+     "year": 1997,
+     "title": "Gossip, Sexual Recombination and the El Farol Bar: modelling the emergence of heterogeneity",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "El Farol bar problem",
+      "heterogeneous agents",
+      "gossip",
+      "sexual recombination",
+      "evolutionary learning"
+     ]
+    },
+    {
+     "id": "W1506586420",
+     "year": 1998,
+     "title": "Preferential partner selection in evolutionary labor markets: A study in agent-based computational economics",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "mate choice",
+      "labor market",
+      "agent-based computational economics",
+      "contract networks",
+      "market structure"
+     ]
+    },
+    {
+     "id": "W1572640607",
+     "year": 1998,
+     "title": "Gossip, Sexual Recombination and the El Farol Bar: Modelling the Emergence of Heterogeneity",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "gossip",
+      "sexual recombination",
+      "heterogeneous agents",
+      "agent learning",
+      "agent communication"
+     ]
+    },
+    {
+     "id": "W2494008150",
+     "year": 1998,
+     "title": "Exit from Lock-in and Market Information",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "lock-in",
+      "path dependence",
+      "multiple equilibria",
+      "market information",
+      "self-reinforcing dynamics"
+     ]
+    },
+    {
+     "id": "W413891240",
+     "year": 1998,
+     "title": "Increasing returns, technology lock-in, and stable market shares : evidence from the commercial aircraft industry",
+     "topic": "Firm Innovation and Growth",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "increasing returns",
+      "technological lock-in",
+      "market share stability",
+      "commercial aircraft industry",
+      "aircraft manufacturers"
+     ]
+    },
+    {
+     "id": "W1494508821",
+     "year": 1999,
+     "title": "Heterogeneous Beliefs, Intelligent Agents, and Allocative Efficiency in an Artificial Stock Market",
+     "topic": "Financial Markets and Investment Strategies",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "heterogeneous beliefs",
+      "artificial stock market",
+      "double auction",
+      "allocative efficiency",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W1607371333",
+     "year": 1991,
+     "title": "Competing Technologies and Lock-in by Random Events",
+     "topic": "Innovation Diffusion and Forecasting",
+     "field": "Decision Sciences",
+     "keywords": [
+      "technology selection",
+      "lock-in",
+      "increasing returns",
+      "hands-on learning",
+      "learning by using"
+     ]
+    },
+    {
+     "id": "W2092773742",
+     "year": 1990,
+     "title": "Nuclear Power Reactors: A Study in Technological Lock-in",
+     "topic": "Innovation Diffusion and Forecasting",
+     "field": "Decision Sciences",
+     "keywords": [
+      "nuclear power reactors",
+      "technological lock-in",
+      "increasing returns",
+      "technology diffusion",
+      "light water reactors"
+     ]
+    },
+    {
+     "id": "W1587627552",
+     "year": 1993,
+     "title": "Recent Cross-Country Studies of Growth: A Survey",
+     "topic": "Economic Growth and Productivity",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "economic growth",
+      "cross-country growth regressions",
+      "convergence",
+      "per capita output",
+      "human capital measurement"
+     ]
+    },
+    {
+     "id": "W133212000",
+     "year": 1999,
+     "title": "Brief Signals in the Real and Artificial Stock Markets: An Approach Based on the Complexity Function.",
+     "topic": "Stock Market Forecasting Methods",
+     "field": "Decision Sciences",
+     "keywords": [
+      "stock market",
+      "complexity function",
+      "artificial stock market",
+      "financial time series",
+      "market predictability"
+     ]
+    },
+    {
+     "id": "W1995541885",
+     "year": 1997,
+     "title": "“Lock-in” vs. “critical masses” — Industrial change under network externalities",
+     "topic": "Innovation Diffusion and Forecasting",
+     "field": "Decision Sciences",
+     "keywords": [
+      "technological lock-in",
+      "network effects",
+      "critical mass",
+      "technology diffusion",
+      "industrial transformation"
+     ]
+    },
+    {
+     "id": "W31660723",
+     "year": 1996,
+     "title": "Trade and growth with static and dynamic economies of scale",
+     "topic": "Global trade and economics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "international trade",
+      "economic growth",
+      "economies of scale",
+      "increasing returns to scale",
+      "technology spillovers"
+     ]
+    },
+    {
+     "id": "W2017474768",
+     "year": 1999,
+     "title": "Time series properties of an artificial stock market",
+     "topic": "Financial Markets and Investment Strategies",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "artificial stock market",
+      "agent-based modeling",
+      "technical analysis",
+      "volatility persistence",
+      "leptokurtosis"
+     ]
+    },
+    {
+     "id": "W2099815249",
+     "year": 1999,
+     "title": "Competition, efficiency and collective behavior in the “El Farol” bar model",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "agent competition",
+      "collective behavior",
+      "phase diagram",
+      "efficiency",
+      "payoff functions"
+     ]
+    },
+    {
+     "id": "W1489693942",
+     "year": 1998,
+     "title": "Network Externalities and the Dynamics of Markets",
+     "topic": "Digital Platforms and Economics",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "network effects",
+      "market dynamics",
+      "replicator dynamics",
+      "technology coexistence",
+      "lock-in"
+     ]
+    },
+    {
+     "id": "W2112141923",
+     "year": 1996,
+     "title": "The implications of potential `lock-in` markets for renewable energy",
+     "topic": "Renewable energy and sustainable power systems",
+     "field": "Energy",
+     "keywords": [
+      "technological lock-in",
+      "renewable energy market",
+      "increasing returns",
+      "market share",
+      "market predictability"
+     ]
+    },
+    {
+     "id": "W1593460163",
+     "year": 1996,
+     "title": "Asset Pricing Under Endogenous Expectation in an Artificial Stock Market",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "asset pricing",
+      "endogenous expectations",
+      "heterogeneous agents",
+      "artificial stock market",
+      "technical trading"
+     ]
+    },
+    {
+     "id": "W2166996122",
+     "year": 1999,
+     "title": "Capturing Social Embeddedness: A Constructivist Approach",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "social embeddedness",
+      "social situatedness",
+      "constructivism",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W1974925381",
+     "year": 1997,
+     "title": "Increasing returns: Competing for customers in the global market",
+     "topic": "Innovation and Knowledge Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "increasing returns",
+      "diminishing returns",
+      "market space",
+      "competitive space",
+      "intangible assets"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((NOT stemmed \"random matrix theory\" OR (NOT financial AND NOT portfolio AND NOT stock AND NOT stocks)) AND (NOT multifractal OR (NOT Bitcoin AND NOT stemmed \"exchange rate\" AND NOT stemmed \"exchange rates\" AND NOT stemmed \"financial markets\" AND NOT stemmed \"stock market\" AND NOT cryptocurrency AND NOT stock AND NOT stocks)) AND (stemmed \"agent-based computational economics\" OR stemmed \"agent-based macroeconomic\" OR stemmed \"artificial stock market\" OR stemmed \"complexity economics\" OR (stemmed \"El Farol\" AND bar) OR (stemmed \"increasing returns\" AND stemmed \"lock-in\")) AND ((NOT Deffuant AND NOT Hegselmann AND NOT Ising AND NOT Sznajd AND NOT stemmed \"bounded confidence\" AND NOT stemmed \"mean-field\" AND NOT stemmed \"phase transition\" AND NOT stemmed \"statistical mechanics\" AND NOT stemmed \"statistical physics\") OR (NOT stemmed \"opinion dynamics\" AND NOT stemmed \"opinion formation\")) AND ((NOT stemmed \"complex networks\" AND NOT stemmed \"mean-field\" AND NOT stemmed \"statistical physics\" AND NOT coarsening AND NOT consensus AND NOT opinion AND NOT social AND NOT sociophysics) OR (NOT stemmed \"voter model\" AND NOT stemmed \"voter models\")) AND ((NOT stemmed \"financial market\" AND NOT stemmed \"financial markets\" AND NOT stemmed \"income distribution\" AND NOT stemmed \"social dynamics\" AND NOT stemmed \"stock market\" AND NOT stemmed \"stock markets\" AND NOT stemmed \"wealth distribution\" AND NOT money) OR (NOT stemmed \"statistical mechanics\" AND NOT stemmed \"statistical physics\")) NOT (stemmed \"Galam model\" OR stemmed \"Sznajd model\" OR stemmed \"kinetic exchange model\" OR stemmed \"kinetic exchange models\" OR stemmed \"kinetic wealth exchange\" OR stemmed \"minority game\" OR stemmed \"minority games\" OR econophysical OR econophysicists OR econophysics OR sociophysical OR sociophysics));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3122411037",
+     "year": 2012,
+     "title": "THE TROUBLED PATH OF THE LOCK-IN MOVEMENT",
+     "topic": "Digital Platforms and Economics",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "lock-in",
+      "path dependence",
+      "increasing returns",
+      "network effects",
+      "competition law"
+     ]
+    },
+    {
+     "id": "W4392890845",
+     "year": 2024,
+     "title": "Learning from the Past: The Role of Personal Experiences in Artificial Stock Markets",
+     "topic": "Financial Markets and Investment Strategies",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "investor beliefs",
+      "personal experience",
+      "artificial stock market",
+      "agent-based modeling",
+      "overconfidence"
+     ]
+    },
+    {
+     "id": "W1512728551",
+     "year": 2001,
+     "title": "Adaptive Trust and Co-operation: An Agent-Based Simulation Approach",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "inter-firm relationships",
+      "trust",
+      "loyalty",
+      "cooperation",
+      "transaction cost economics"
+     ]
+    },
+    {
+     "id": "W2008914787",
+     "year": 2012,
+     "title": "Theorizing path dependence: a review of positive feedback mechanisms in technology markets, regional clusters, and organizations",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "path dependence",
+      "positive feedback loop",
+      "increasing returns",
+      "technology markets",
+      "regional clusters"
+     ]
+    },
+    {
+     "id": "W2032076680",
+     "year": 2005,
+     "title": "History dependence in concave economies",
+     "topic": "Economic Growth and Productivity",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "history dependence",
+      "intertemporal optimization",
+      "multiple steady states",
+      "unstable steady states",
+      "endogenous preferences"
+     ]
+    },
+    {
+     "id": "W2383054265",
+     "year": 2008,
+     "title": "Artificial Stock Market in the study of the Relationship between Holding Period and Return",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "artificial stock market",
+      "holding period",
+      "stock returns",
+      "investor behavior",
+      "stock price volatility"
+     ]
+    },
+    {
+     "id": "W3122294863",
+     "year": 2008,
+     "title": "Agent-Based Computational Economics",
+     "topic": "Electric Power System Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "agent-based modeling",
+      "electricity market",
+      "strategic bidding",
+      "oligopolistic markets",
+      "vertical integration"
+     ]
+    },
+    {
+     "id": "W2185896400",
+     "year": 2015,
+     "title": "Can High‐frequency Trading Strategies Constantly Beat the Market?",
+     "topic": "Financial Markets and Investment Strategies",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "high-frequency trading",
+      "artificial stock market",
+      "strongly typed genetic programming",
+      "trading algorithms",
+      "front-running"
+     ]
+    },
+    {
+     "id": "W4385637318",
+     "year": 2023,
+     "title": "Noise traders in an agent-based artificial stock market",
+     "topic": "Financial Markets and Investment Strategies",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "noise traders",
+      "informed traders",
+      "genetic programming",
+      "market microstructure",
+      "market volatility"
+     ]
+    },
+    {
+     "id": "W7172095914",
+     "year": 2026,
+     "title": "Quantitative Historical Analysis of Humankind: Base Raw Temporal Dimensions and Super-Invention Taxonomy",
+     "topic": "Innovation Diffusion and Forecasting",
+     "field": "Decision Sciences",
+     "keywords": [
+      "macrohistory",
+      "technological innovation",
+      "social complexity",
+      "historical epochs",
+      "complexity economics"
+     ]
+    },
+    {
+     "id": "W2490309905",
+     "year": 2015,
+     "title": "Modeling and simulation of agent decision based on prospect theory",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "prospect theory",
+      "investor decision-making",
+      "behavioral finance",
+      "artificial stock market",
+      "complex adaptive systems"
+     ]
+    },
+    {
+     "id": "W1496606174",
+     "year": 2014,
+     "title": "The J-Curve and Transaction Taxes: Insights from an Artificial Stock Market",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "J-curve",
+      "transaction tax",
+      "artificial stock market",
+      "relative returns",
+      "information inequality"
+     ]
+    },
+    {
+     "id": "W2135878788",
+     "year": 2010,
+     "title": "Social learning in stock markets: A lattice model",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "social learning",
+      "sentiment contagion",
+      "artificial stock market",
+      "agent-based modeling",
+      "lattice model"
+     ]
+    },
+    {
+     "id": "W2944714018",
+     "year": 2019,
+     "title": "Impact of Electronic Liquidity Providers Within a High-Frequency Agent-Based Modeling Framework",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "high-frequency trading",
+      "agent-based modeling",
+      "artificial stock market",
+      "flash crashes",
+      "extreme market events"
+     ]
+    },
+    {
+     "id": "W2152053886",
+     "year": 2014,
+     "title": "A Dynamic Route-Exchanging Mechanism for Anticipatory Traffic Management",
+     "topic": "Traffic control and management",
+     "field": "Engineering",
+     "keywords": [
+      "floating car data",
+      "congestion avoidance",
+      "El Farol bar problem",
+      "congestion games",
+      "traffic flow efficiency"
+     ]
+    },
+    {
+     "id": "W1600083350",
+     "year": 2007,
+     "title": "Prediction markets e approcci sperimentali alle dinamiche di mercato",
+     "topic": "Financial Markets and Investment Strategies",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "prediction markets",
+      "experimental economics",
+      "market dynamics",
+      "artificial stock market"
+     ]
+    },
+    {
+     "id": "W1545038423",
+     "year": 2002,
+     "title": "Social Simulation Using a Multi-agent Model Based on Classifier Systems: The Emergence of Vacillating Behaviour in the “El Farol” Bar Problem",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "social simulation",
+      "multi-agent systems",
+      "learning classifier systems",
+      "El Farol bar problem",
+      "emergent behavior"
+     ]
+    },
+    {
+     "id": "W2591514681",
+     "year": 2017,
+     "title": "Confidence and self-attribution bias in an artificial stock market",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "investor confidence",
+      "self-attribution bias",
+      "artificial stock market",
+      "stock price volatility",
+      "skewness and kurtosis"
+     ]
+    },
+    {
+     "id": "W984493437",
+     "year": 2008,
+     "title": "Bedingungsloses Grundeinkommen und Agent-Based Computational Economics — Eine Synthese",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "unconditional basic income",
+      "agent-based computational economics",
+      "economic growth",
+      "normative questions",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W2004251575",
+     "year": 2008,
+     "title": "The Interplay Between Two Stock Markets and a Related Foreign Exchange Market: A Simulation Approach",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "stock market",
+      "foreign exchange market",
+      "artificial stock market",
+      "agent-based modeling",
+      "trading strategies"
+     ]
+    },
+    {
+     "id": "W2592649229",
+     "year": 2017,
+     "title": "Revisiting the issue of survivability and market efficiency with the Santa Fe Artificial Stock Market",
+     "topic": "Financial Markets and Investment Strategies",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "market efficiency",
+      "risk preferences",
+      "forecast accuracy",
+      "efficient market hypothesis",
+      "market inefficiency"
+     ]
+    },
+    {
+     "id": "W3122352414",
+     "year": 2000,
+     "title": "TOWARD AN INTEGRATION OF SOCIAL LEARNING AND INDIVIDUAL LEARNING IN AGENT-BASED COMPUTATIONAL STOCK MARKETS:THE APPROACH BASED ON POPULATION GENETIC PROGRAMMING",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "artificial stock market",
+      "social learning",
+      "individual learning",
+      "simulated annealing",
+      "trading behavior"
+     ]
+    },
+    {
+     "id": "W2891532589",
+     "year": 2018,
+     "title": "Fuzzy logic-based bidding strategies in dynamic double auctions",
+     "topic": "Auction Theory and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "double auction",
+      "bidding strategy",
+      "fuzzy logic",
+      "price formation",
+      "multi-agent simulation"
+     ]
+    },
+    {
+     "id": "W4232520543",
+     "year": 2015,
+     "title": "Service Markets",
+     "topic": "Service and Product Innovation",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "service market",
+      "market engineering",
+      "service systems",
+      "service ecosystems",
+      "service exchange"
+     ]
+    },
+    {
+     "id": "W1498802814",
+     "year": 2004,
+     "title": "Managing Catastrophic Changes in a Collective",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "catastrophic change",
+      "collective behavior",
+      "endogenous dynamics",
+      "complex systems",
+      "multi-agent systems"
+     ]
+    }
+   ]
+  }
+ }
+}

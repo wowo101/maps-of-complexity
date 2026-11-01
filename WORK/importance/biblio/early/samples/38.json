@@ -1,0 +1,132 @@
+{
+ "(\"systems ecology\" OR \"emergy analysis\" OR \"emergy accounting\" OR \"emergy evaluation\" OR \"emergy synthesis\" OR (emergy AND Odum) OR \"maximum power principle\" OR (\"ecological network analysis\" NOT \"molecular ecological network\") OR \"energy systems language\" OR \"ecosystem energetics\" OR (\"energy flow\" AND (\"energy budget\" OR \"ecological efficiency\" OR \"ecosystem model\") AND (ecosystem OR community))) NOT (\"social-ecological\" OR resilience OR metabarcoding OR \"green infrastructure\" OR \"species interaction\" OR \"species interactions\")": {
+  "start": 1953,
+  "window_end": 1962,
+  "matched": 6,
+  "decades": {
+   "1840": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W4210533611",
+      "year": 1848,
+      "title": "Test for organic matter in solution in abnormal quantities in water",
+      "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+      "subfield": "Environmental Chemistry",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "nitrogen cycling",
+       "denitrification",
+       "nitrogen fluxes",
+       "Great Lakes",
+       "Lake Superior"
+      ]
+     }
+    ]
+   },
+   "1930": {
+    "count": 2,
+    "mode": "all",
+    "n": 2,
+    "works": [
+     {
+      "id": "W2751318643",
+      "year": 1934,
+      "title": "Caseous Lymphadenitis; Pseudo-Tuberculosis of Sheep; Cheesy Broncho-Pneumonia",
+      "topic": "Sustainability and Ecological Systems Analysis",
+      "subfield": "Environmental Engineering",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "caseous lymphadenitis",
+       "sheep",
+       "sheep diseases"
+      ]
+     },
+     {
+      "id": "W2160166107",
+      "year": 1936,
+      "title": "The Fish of Lake Tanganyika (other than Cichlidæ).",
+      "topic": "Fish Biology and Ecology Studies",
+      "subfield": "Aquatic Science",
+      "field": "Agricultural and Biological Sciences",
+      "top10": true,
+      "keywords": [
+       "Lake Tanganyika",
+       "freshwater fish fauna",
+       "endemic species",
+       "species distribution",
+       "Lake Victoria"
+      ]
+     }
+    ]
+   },
+   "1950": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W2597131880",
+      "year": 1954,
+      "title": "Productivity of Florida Springs: Second annual report to Biology Branch, Office of Naval Research progress from January 1 to December 31, 1954",
+      "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+      "subfield": "Environmental Chemistry",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "primary production",
+       "light intensity",
+       "photosynthesis",
+       "seasonal reproduction",
+       "Sagittaria"
+      ]
+     }
+    ]
+   },
+   "1960": {
+    "count": 2,
+    "mode": "all",
+    "n": 2,
+    "works": [
+     {
+      "id": "W1998220409",
+      "year": 1961,
+      "title": "Feeding activity by Amoeba proteus",
+      "topic": "Protist diversity and phylogeny",
+      "subfield": "Molecular Biology",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "top10": false,
+      "keywords": [
+       "Amoeba proteus",
+       "feeding activity",
+       "testate amoebae",
+       "ciliates",
+       "generation time"
+      ]
+     },
+     {
+      "id": "W2775829063",
+      "year": 1961,
+      "title": "Die Dynamik des limnischen Stoff- und Energiehaushaltes",
+      "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+      "subfield": "Environmental Chemistry",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "limnology",
+       "ecosystem dynamics",
+       "energy flow",
+       "material cycling",
+       "information theory"
+      ]
+     }
+    ]
+   }
+  },
+  "complete": true
+ }
+}

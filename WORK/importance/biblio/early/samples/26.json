@@ -1,0 +1,123 @@
+{
+ "(\"cellular automata\" OR \"cellular automaton\" OR \"self-reproducing automata\" OR \"lattice gas automata\" OR (\"game of life\" AND (Conway OR cellular OR automaton))) NOT (\"quantum-dot cellular automata\" OR \"quantum-dot cellular automaton\" OR \"quantum dot cellular automata\")": {
+  "start": 1948,
+  "window_end": 1957,
+  "matched": 5,
+  "decades": {
+   "1860": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W4244474686",
+      "year": 1868,
+      "title": "The camphor storm glass",
+      "topic": "Solidification and crystal growth phenomena",
+      "subfield": "Materials Chemistry",
+      "field": "Materials Science",
+      "top10": false,
+      "keywords": [
+       "magnesium alloys",
+       "dendritic growth",
+       "cellular automata",
+       "hcp crystal structure",
+       "solidification"
+      ]
+     }
+    ]
+   },
+   "1890": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W4242122766",
+      "year": 1896,
+      "title": "Tecnical notes",
+      "topic": "Land Use and Ecosystem Services",
+      "subfield": "Global and Planetary Change",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "land use and land cover change",
+       "cellular automata-Markov model",
+       "future land use prediction",
+       "Eastern Himalaya",
+       "forest loss"
+      ]
+     }
+    ]
+   },
+   "1900": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W4299504809",
+      "year": 1900,
+      "title": "Identification of Cellular Automata",
+      "topic": "Cellular Automata and Applications",
+      "subfield": "Computational Theory and Mathematics",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "cellular automata",
+       "identification",
+       "system identification"
+      ]
+     }
+    ]
+   },
+   "1920": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W4235383498",
+      "year": 1927,
+      "title": "More weather studies help aviation, fire fighting and lake level work",
+      "topic": "Advanced ceramic materials synthesis",
+      "subfield": "Ceramics and Composites",
+      "field": "Materials Science",
+      "top10": false,
+      "keywords": [
+       "ceramic tool materials",
+       "cellular automata model",
+       "TiC nanoparticles",
+       "toughening mechanisms",
+       "strengthening mechanisms"
+      ]
+     }
+    ]
+   },
+   "1950": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W2058211479",
+      "year": 1950,
+      "title": "Internal strains and recrystallization",
+      "topic": "Metallurgy and Material Forming",
+      "subfield": "Mechanics of Materials",
+      "field": "Engineering",
+      "top10": true,
+      "keywords": [
+       "recrystallization",
+       "cellular automata",
+       "interstitial-free steel",
+       "cold rolling",
+       "subgrain growth"
+      ]
+     }
+    ]
+   }
+  },
+  "complete": true
+ }
+}

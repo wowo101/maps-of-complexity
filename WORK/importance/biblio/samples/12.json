@@ -1,0 +1,1685 @@
+{
+ "\"active inference\" OR \"free energy principle\" OR \"free-energy principle\" OR \"expected free energy\"": {
+  "to1979": {
+   "n": 6,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"active inference\" OR stemmed \"expected free energy\" OR stemmed \"free energy principle\" OR stemmed \"free-energy principle\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2027238008",
+     "year": 1974,
+     "title": "On equilibrium and non-equilibrium peritectic transformations",
+     "topic": "Solidification and crystal growth phenomena",
+     "field": "Materials Science",
+     "keywords": [
+      "peritectic reaction",
+      "non-equilibrium phase transformation",
+      "transformation kinetics",
+      "TiAl alloys",
+      "binary alloys"
+     ]
+    },
+    {
+     "id": "W2021605788",
+     "year": 1970,
+     "title": "One-Dimensional Random Lattice Systems Including DNA",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "DNA",
+      "partition function ratios",
+      "first-order difference equations",
+      "random Ising model",
+      "free energy distribution"
+     ]
+    },
+    {
+     "id": "W1983287771",
+     "year": 1968,
+     "title": "Motion of Rotating Superfluid Helium in an Annular Channel",
+     "topic": "Quantum, superfluid, helium dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "superfluid helium II",
+      "rotating superfluid",
+      "annular channel",
+      "free energy principle",
+      "asymptotic solutions"
+     ]
+    },
+    {
+     "id": "W2048305936",
+     "year": 1976,
+     "title": "A study of equilibrium reactions in the Ga-PCl3-H2 and Ga-AsCl3-H2 epitaxial systems",
+     "topic": "Semiconductor materials and interfaces",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "equilibrium reactions",
+      "Gibbs free energy minimization",
+      "thermodynamic calculation",
+      "gap formation",
+      "Monte Carlo error analysis"
+     ]
+    },
+    {
+     "id": "W1992707753",
+     "year": 1952,
+     "title": "Antagonism of Anticoagulants Dicoumarol, Tromexan, and Phenylindandione by Vitamin K1",
+     "topic": "Blood Coagulation and Thrombosis Mechanisms",
+     "field": "Medicine",
+     "keywords": [
+      "computational psychiatry",
+      "vitamin K1",
+      "dicumarol",
+      "tromexan",
+      "anticoagulant reversal"
+     ]
+    },
+    {
+     "id": "W2009922768",
+     "year": 1976,
+     "title": "On the zero fluctuation of the ?microscopic free energy? and its potential use",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "free energy fluctuations",
+      "Ising model",
+      "square lattice",
+      "statistical mechanics"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 21,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"active inference\" OR stemmed \"expected free energy\" OR stemmed \"free energy principle\" OR stemmed \"free-energy principle\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2087461333",
+     "year": 1993,
+     "title": "Solvent and temperature effects in the electron transfer quenching of triplet states of aromatic hydrocarbons by nitrobenzenes",
+     "topic": "Photochemistry and Electron Transfer Studies",
+     "field": "Chemistry",
+     "keywords": [
+      "triplet quenching",
+      "electron transfer",
+      "nitrobenzene",
+      "anthracene",
+      "aromatic hydrocarbons"
+     ]
+    },
+    {
+     "id": "W2009820586",
+     "year": 1982,
+     "title": "New Approach to the Theory of Spin-Glasses. II. Case of the J Model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spin glass",
+      "cluster approximation",
+      "nonlinear optical susceptibility",
+      "phase diagram",
+      "transition temperature"
+     ]
+    },
+    {
+     "id": "W2001788988",
+     "year": 1987,
+     "title": "Self-reference and recursive forms",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "autopoiesis",
+      "self-reference",
+      "formal systems",
+      "Turing machines",
+      "anticipatory systems"
+     ]
+    },
+    {
+     "id": "W2484481559",
+     "year": 1988,
+     "title": "A Variational Principle to the Analysis of Large Deflections Bending of Heated Shells and its Finite Element Equation",
+     "topic": "Composite Structure Analysis and Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "large deflection bending",
+      "variational principle",
+      "membrane stress",
+      "shell deflection",
+      "finite element formulation"
+     ]
+    },
+    {
+     "id": "W2076414365",
+     "year": 1988,
+     "title": "Thermodynamics, isotope effects and hysteresis for the triple-point transition in the niobium-hydrogen system",
+     "topic": "Hydrogen Storage and Materials",
+     "field": "Materials Science",
+     "keywords": [
+      "isotope effects",
+      "hydrogenation",
+      "deuterium",
+      "phase transition hysteresis",
+      "heat of reaction"
+     ]
+    },
+    {
+     "id": "W2079435024",
+     "year": 1998,
+     "title": "Listening to clients",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "active listening",
+      "active inference",
+      "speech recognition",
+      "speech segmentation",
+      "word boundaries"
+     ]
+    },
+    {
+     "id": "W2031025813",
+     "year": 1993,
+     "title": "Application of the linear free energy principle for derivation of nonlinear quantitative structure-activity relationships. A steady-state kinetic model",
+     "topic": "Computational Drug Discovery Methods",
+     "field": "Computer Science",
+     "keywords": [
+      "linear free energy relationships",
+      "first-order reaction",
+      "rate equations",
+      "kinetic scheme"
+     ]
+    },
+    {
+     "id": "W2051083724",
+     "year": 1996,
+     "title": "Increasing specificity in the development of infants' sensitivity to two nested amodal relations",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "concept learning",
+      "grounded cognition",
+      "embodied cognition",
+      "dynamic concepts",
+      "active inference"
+     ]
+    },
+    {
+     "id": "W2032298276",
+     "year": 1999,
+     "title": "On the thermodynamic derivation of the Saha equation modified to a two-temperature plasma",
+     "topic": "Vacuum and Plasma Arcs",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Saha equation",
+      "two-temperature plasma",
+      "mass action law",
+      "thermodynamic derivation",
+      "chemical potential"
+     ]
+    },
+    {
+     "id": "W2132756966",
+     "year": 1996,
+     "title": "The generalized Laplace equation of capillarity II. Hydrostatic and thermodynamic derivations of the Laplace equation for high curvatures",
+     "topic": "Fluid Dynamics and Heat Transfer",
+     "field": "Engineering",
+     "keywords": [
+      "generalized Laplace equation",
+      "capillarity",
+      "surface tension",
+      "interfacial region",
+      "thermodynamic derivation"
+     ]
+    },
+    {
+     "id": "W2134091085",
+     "year": 1996,
+     "title": "Generalized free-energy principle and emittance growth",
+     "topic": "Particle accelerators and beam dynamics",
+     "field": "Engineering",
+     "keywords": [
+      "free energy principle",
+      "emittance growth",
+      "entropy increase",
+      "linear accelerator",
+      "phase space evolution"
+     ]
+    },
+    {
+     "id": "W2082492063",
+     "year": 1998,
+     "title": "Search for the Most Stable Structures on Potential Energy Surfaces",
+     "topic": "Advanced Chemical Physics Studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "global optimization",
+      "potential energy surface",
+      "Gaussian convolution",
+      "molecular clusters",
+      "conformational analysis"
+     ]
+    },
+    {
+     "id": "W2004977767",
+     "year": 1996,
+     "title": "Contact Line Quadrilateral Relation. Generalization of the Neumann Triangle Relation To Include Line Tension",
+     "topic": "Fluid Dynamics and Heat Transfer",
+     "field": "Engineering",
+     "keywords": [
+      "line tension",
+      "surface tension",
+      "capillary geometry",
+      "contact line dynamics"
+     ]
+    },
+    {
+     "id": "W7161758995",
+     "year": 1997,
+     "title": "A curious machine for autonomous visual exploration /",
+     "topic": "Advanced Vision and Imaging",
+     "field": "Computer Science",
+     "keywords": [
+      "active inference",
+      "active vision",
+      "modularity"
+     ]
+    },
+    {
+     "id": "W145105381",
+     "year": 1989,
+     "title": "The free energy principle, negative energy modes, and stability",
+     "topic": "Fluid Dynamics and Turbulent Flows",
+     "field": "Engineering",
+     "keywords": [
+      "free energy principle",
+      "negative energy modes",
+      "nonlinear instability",
+      "linear instability",
+      "Hamiltonian systems"
+     ]
+    },
+    {
+     "id": "W2031091395",
+     "year": 1990,
+     "title": "Fireside corrosion in pc-fired boilers",
+     "topic": "High-Temperature Coating Behaviors",
+     "field": "Engineering",
+     "keywords": [
+      "fireside corrosion",
+      "pulverized coal boiler",
+      "laser cladding coatings",
+      "silicon addition",
+      "Gibbs free energy"
+     ]
+    },
+    {
+     "id": "W2964249980",
+     "year": 1999,
+     "title": "Full length article",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "consciousness",
+      "information theory",
+      "algebraic topology",
+      "panpsychism",
+      "monads"
+     ]
+    },
+    {
+     "id": "W2154548737",
+     "year": 1997,
+     "title": "A data/knowledge paradigm for the modeling and design of operations support systems",
+     "topic": "Advanced Database Systems and Queries",
+     "field": "Computer Science",
+     "keywords": [
+      "operations support systems",
+      "declarative knowledge representation",
+      "active inference",
+      "active databases",
+      "frame-based systems"
+     ]
+    },
+    {
+     "id": "W1975370345",
+     "year": 1998,
+     "title": "Stress-state effects on the stress-induced martensitic transformation of carburized 4320 steels",
+     "topic": "Microstructure and Mechanical Properties of Steels",
+     "field": "Engineering",
+     "keywords": [
+      "stress-induced martensitic transformation",
+      "retained austenite",
+      "stress state effects",
+      "triaxial stress",
+      "low-temperature tempering"
+     ]
+    },
+    {
+     "id": "W2497427749",
+     "year": 1997,
+     "title": "A curious machine for autonomous visual exploration",
+     "topic": "Advanced Vision and Imaging",
+     "field": "Computer Science",
+     "keywords": [
+      "active inference",
+      "active vision",
+      "modularity"
+     ]
+    },
+    {
+     "id": "W2040948559",
+     "year": 1987,
+     "title": "Localization of hydrophobic ions in phospholipid bilayers using proton nuclear Overhauser effect spectroscopy",
+     "topic": "Lipid Membrane Structure and Behavior",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "phospholipid bilayers",
+      "phosphatidylcholine vesicles",
+      "tetraphenylphosphonium",
+      "tetraphenylborate",
+      "intermolecular NOE"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"active inference\" OR stemmed \"expected free energy\" OR stemmed \"free energy principle\" OR stemmed \"free-energy principle\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7203756014",
+     "year": 2026,
+     "title": "SYSTEMS ENGINEERING & INSTITUTIONAL VARIANTS: A DEFINITIVE ANALYTICAL REPORT ON DISTRIBUTED ARCHITECTURES AND BIOLOGICAL FEEDBACK LOOPS",
+     "topic": "Systems Engineering Methodologies and Applications",
+     "field": "Engineering",
+     "keywords": [
+      "systems engineering",
+      "institutional architecture",
+      "free energy principle",
+      "Karl Friston",
+      "sovereign AI"
+     ]
+    },
+    {
+     "id": "W7140378585",
+     "year": 2026,
+     "title": "The Blind Discovery Challenge: Autonomous Physics Derivation in 1,000,000 Quantum Simulations",
+     "topic": "Machine Learning in Materials Science",
+     "field": "Materials Science",
+     "keywords": [
+      "autonomous scientific discovery",
+      "artificial general intelligence",
+      "quantum simulation",
+      "free energy principle",
+      "active inference"
+     ]
+    },
+    {
+     "id": "W4296353126",
+     "year": 2022,
+     "title": "Social Media Platforms: Trading with Prediction Error Minimization for Your Attention",
+     "topic": "Digital Media and Philosophy",
+     "field": "Computer Science",
+     "keywords": [
+      "social networking sites",
+      "digital affordances",
+      "active inference",
+      "prediction error minimization",
+      "attention"
+     ]
+    },
+    {
+     "id": "W7118073151",
+     "year": 2026,
+     "title": "Precision as a Finite Physical Resource: Time–Frequency and Energetic Limits on Sustainable Inference",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "non-equilibrium thermodynamics",
+      "free energy principle",
+      "variational inference"
+     ]
+    },
+    {
+     "id": "W4205497129",
+     "year": 2022,
+     "title": "Making life & mind as clear as possible, but not clearer",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "free energy principle",
+      "theoretical neuroscience",
+      "philosophy of mind",
+      "life",
+      "metaphysics"
+     ]
+    },
+    {
+     "id": "W7110906731",
+     "year": 2025,
+     "title": "Compression-Integration-Causality: A Universal Principle Governing Intelligent Systems",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "integrated information",
+      "grokking",
+      "Lyapunov function",
+      "Platonic theory of Forms",
+      "self-reference"
+     ]
+    },
+    {
+     "id": "W7161734262",
+     "year": 2026,
+     "title": "The Language of the Universe - Geometry and the Rosetta stone that is Mathematics",
+     "topic": "History and Theory of Mathematics",
+     "field": "Mathematics",
+     "keywords": [
+      "directed acyclic graphs",
+      "fundamental theorem of arithmetic",
+      "causal sets",
+      "Atiyah-Singer index theorem",
+      "causal dynamical triangulations"
+     ]
+    },
+    {
+     "id": "W7160904716",
+     "year": 2026,
+     "title": "An Uncertainty-Aware Resilience Micro-Agent for Causal Observability in the Computing Continuum",
+     "topic": "Software System Performance and Reliability",
+     "field": "Computer Science",
+     "keywords": [
+      "fault diagnosis",
+      "epistemic uncertainty",
+      "free energy principle",
+      "Markov blanket",
+      "edge computing"
+     ]
+    },
+    {
+     "id": "W3112962544",
+     "year": 2020,
+     "title": "A Worked Example of Fokker-Planck-Based Active Inference",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "active inference",
+      "free energy principle",
+      "Fokker-Planck equation",
+      "equations of motion",
+      "Bayesian inference"
+     ]
+    },
+    {
+     "id": "W3208531278",
+     "year": 2021,
+     "title": "Epistemic Foraging and the Creative Process: Crawling Over Creation",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "creative process",
+      "creativity",
+      "free energy principle",
+      "active inference",
+      "insight"
+     ]
+    },
+    {
+     "id": "W2337698339",
+     "year": 2016,
+     "title": "Planning with Information-Processing Constraints and Model Uncertainty in Markov Decision Processes",
+     "topic": "Reinforcement Learning in Robotics",
+     "field": "Computer Science",
+     "keywords": [
+      "Markov decision process",
+      "model uncertainty",
+      "information processing constraints",
+      "Kullback-Leibler divergence",
+      "robust planning"
+     ]
+    },
+    {
+     "id": "W4225627359",
+     "year": 2021,
+     "title": "Social Neuro AI: Social Interaction as the \"dark matter\" of AI",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "social learning",
+      "cultural learning",
+      "social interaction",
+      "embodied agents",
+      "social intelligence"
+     ]
+    },
+    {
+     "id": "W4402158089",
+     "year": 2024,
+     "title": "Chemical autonomous agents: reverse-engineering artificial life under the free-energy principle",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "free energy principle",
+      "chemical reaction networks",
+      "autocatalysis",
+      "homeostasis",
+      "associative learning"
+     ]
+    },
+    {
+     "id": "W7204031693",
+     "year": 2026,
+     "title": "Making Honesty Cheap: Version Control as Epistemic Infrastructure from von Neumann to Neurodivergent Science",
+     "topic": "Academic Publishing and Open Access",
+     "field": "Decision Sciences",
+     "keywords": [
+      "replication crisis",
+      "version control",
+      "epistemic infrastructure",
+      "active inference",
+      "free energy principle"
+     ]
+    },
+    {
+     "id": "W3036730253",
+     "year": 2020,
+     "title": "On the Relationship Between Active Inference and Control as Inference",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "active inference",
+      "variational inference",
+      "action selection",
+      "reward encoding",
+      "value encoding"
+     ]
+    },
+    {
+     "id": "W7214122043",
+     "year": 2026,
+     "title": "The Good Algorithmic Regulator Theorem: Model It, Transmit It, or Leave It in the World",
+     "topic": "Computability, Logic, AI Algorithms",
+     "field": "Computer Science",
+     "keywords": [
+      "internal model principle",
+      "algorithmic information theory",
+      "information accounting",
+      "active inference",
+      "generative models"
+     ]
+    },
+    {
+     "id": "W4389303340",
+     "year": 2023,
+     "title": "From active affordance to active inference: vertical integration of cognition in the cerebral cortex through dual subcortical control systems",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "active inference",
+      "limbic system",
+      "phasic arousal",
+      "tonic arousal",
+      "reticular activating system"
+     ]
+    },
+    {
+     "id": "W4298857901",
+     "year": 2021,
+     "title": "On Solving a Stochastic Shortest-Path Markov Decision Process as Probabilistic Inference",
+     "topic": "Reinforcement Learning in Robotics",
+     "field": "Computer Science",
+     "keywords": [
+      "active inference",
+      "probabilistic inference",
+      "planning under uncertainty",
+      "online planning",
+      "offline planning"
+     ]
+    },
+    {
+     "id": "W3005213828",
+     "year": 2020,
+     "title": "Keep your interoceptive streams under control: An active inference perspective on anorexia nervosa",
+     "topic": "Eating Disorders and Behaviors",
+     "field": "Psychology",
+     "keywords": [
+      "anorexia nervosa",
+      "interoception",
+      "active inference",
+      "dietary restriction",
+      "hunger signals"
+     ]
+    },
+    {
+     "id": "W7202130245",
+     "year": 2026,
+     "title": "Active Skillference: A Validated Prerequisite Graph, Computational Claim Registry, and SkillTree Delivery Contract",
+     "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+     "field": "Computer Science",
+     "keywords": [
+      "active inference",
+      "free energy principle",
+      "reproducibility",
+      "provenance",
+      "dependency graph"
+     ]
+    },
+    {
+     "id": "W4383619615",
+     "year": 2023,
+     "title": "The Romance of Reality: How the Universe Organizes Itself to Create Life, Consciousness, and Cosmic Complexity by Bobby Azarian (review)",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "theory of everything",
+      "origin of life",
+      "consciousness",
+      "hard problem of consciousness",
+      "free will"
+     ]
+    },
+    {
+     "id": "W7162076304",
+     "year": 2026,
+     "title": "The Architecture of Intelligence: Definition, Spectrum, and Ceiling",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "intelligence",
+      "system development",
+      "intelligence profiles",
+      "limits of intelligence"
+     ]
+    },
+    {
+     "id": "W2892280284",
+     "year": 2018,
+     "title": "Conformance Testing and Inference of Embedded Components",
+     "topic": "Formal Methods in Verification",
+     "field": "Computer Science",
+     "keywords": [
+      "conformance testing",
+      "finite automata",
+      "communicating automata",
+      "embedded components",
+      "test suite generation"
+     ]
+    },
+    {
+     "id": "W7165539481",
+     "year": 2026,
+     "title": "The Mechanics of Community Foundations of Relational Thermodynamics and Social Topology",
+     "topic": "Zygmunt Bauman's Sociology",
+     "field": "Social Sciences",
+     "keywords": [
+      "social topology",
+      "liquid modernity",
+      "institutional pathology",
+      "social contract",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W7117421737",
+     "year": 2025,
+     "title": "Physics as the User Interface of Consciousness: A Kantian-Bayesian Synthesis of Zen Impermanence and Quantum Mechanics",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "QBism",
+      "free energy principle",
+      "Zen philosophy",
+      "anicca",
+      "transience"
+     ]
+    }
+   ]
+  }
+ },
+ "\"active inference\" OR ((\"free energy principle\" OR \"free-energy principle\" OR \"expected free energy\") AND (Friston OR brain OR inference OR perception OR cognition OR \"Markov blanket\" OR agent))": {
+  "to1979": {
+   "n": 1,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"active inference\" OR ((Friston OR stemmed \"Markov blanket\" OR agent OR brain OR cognition OR inference OR perception) AND (stemmed \"expected free energy\" OR stemmed \"free energy principle\" OR stemmed \"free-energy principle\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1992707753",
+     "year": 1952,
+     "title": "Antagonism of Anticoagulants Dicoumarol, Tromexan, and Phenylindandione by Vitamin K1",
+     "topic": "Blood Coagulation and Thrombosis Mechanisms",
+     "field": "Medicine",
+     "keywords": [
+      "computational psychiatry",
+      "vitamin K1",
+      "dicumarol",
+      "tromexan",
+      "anticoagulant reversal"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 7,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"active inference\" OR ((Friston OR stemmed \"Markov blanket\" OR agent OR brain OR cognition OR inference OR perception) AND (stemmed \"expected free energy\" OR stemmed \"free energy principle\" OR stemmed \"free-energy principle\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2001788988",
+     "year": 1987,
+     "title": "Self-reference and recursive forms",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "autopoiesis",
+      "self-reference",
+      "formal systems",
+      "Turing machines",
+      "anticipatory systems"
+     ]
+    },
+    {
+     "id": "W2079435024",
+     "year": 1998,
+     "title": "Listening to clients",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "active listening",
+      "active inference",
+      "speech recognition",
+      "speech segmentation",
+      "word boundaries"
+     ]
+    },
+    {
+     "id": "W2051083724",
+     "year": 1996,
+     "title": "Increasing specificity in the development of infants' sensitivity to two nested amodal relations",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "concept learning",
+      "grounded cognition",
+      "embodied cognition",
+      "dynamic concepts",
+      "active inference"
+     ]
+    },
+    {
+     "id": "W7161758995",
+     "year": 1997,
+     "title": "A curious machine for autonomous visual exploration /",
+     "topic": "Advanced Vision and Imaging",
+     "field": "Computer Science",
+     "keywords": [
+      "active inference",
+      "active vision",
+      "modularity"
+     ]
+    },
+    {
+     "id": "W2964249980",
+     "year": 1999,
+     "title": "Full length article",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "consciousness",
+      "information theory",
+      "algebraic topology",
+      "panpsychism",
+      "monads"
+     ]
+    },
+    {
+     "id": "W2154548737",
+     "year": 1997,
+     "title": "A data/knowledge paradigm for the modeling and design of operations support systems",
+     "topic": "Advanced Database Systems and Queries",
+     "field": "Computer Science",
+     "keywords": [
+      "operations support systems",
+      "declarative knowledge representation",
+      "active inference",
+      "active databases",
+      "frame-based systems"
+     ]
+    },
+    {
+     "id": "W2497427749",
+     "year": 1997,
+     "title": "A curious machine for autonomous visual exploration",
+     "topic": "Advanced Vision and Imaging",
+     "field": "Computer Science",
+     "keywords": [
+      "active inference",
+      "active vision",
+      "modularity"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"active inference\" OR ((Friston OR stemmed \"Markov blanket\" OR agent OR brain OR cognition OR inference OR perception) AND (stemmed \"expected free energy\" OR stemmed \"free energy principle\" OR stemmed \"free-energy principle\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7140378585",
+     "year": 2026,
+     "title": "The Blind Discovery Challenge: Autonomous Physics Derivation in 1,000,000 Quantum Simulations",
+     "topic": "Machine Learning in Materials Science",
+     "field": "Materials Science",
+     "keywords": [
+      "autonomous scientific discovery",
+      "artificial general intelligence",
+      "quantum simulation",
+      "free energy principle",
+      "active inference"
+     ]
+    },
+    {
+     "id": "W4296353126",
+     "year": 2022,
+     "title": "Social Media Platforms: Trading with Prediction Error Minimization for Your Attention",
+     "topic": "Digital Media and Philosophy",
+     "field": "Computer Science",
+     "keywords": [
+      "social networking sites",
+      "digital affordances",
+      "active inference",
+      "prediction error minimization",
+      "attention"
+     ]
+    },
+    {
+     "id": "W7118073151",
+     "year": 2026,
+     "title": "Precision as a Finite Physical Resource: Time–Frequency and Energetic Limits on Sustainable Inference",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "non-equilibrium thermodynamics",
+      "free energy principle",
+      "variational inference"
+     ]
+    },
+    {
+     "id": "W7161734262",
+     "year": 2026,
+     "title": "The Language of the Universe - Geometry and the Rosetta stone that is Mathematics",
+     "topic": "History and Theory of Mathematics",
+     "field": "Mathematics",
+     "keywords": [
+      "directed acyclic graphs",
+      "fundamental theorem of arithmetic",
+      "causal sets",
+      "Atiyah-Singer index theorem",
+      "causal dynamical triangulations"
+     ]
+    },
+    {
+     "id": "W7160904716",
+     "year": 2026,
+     "title": "An Uncertainty-Aware Resilience Micro-Agent for Causal Observability in the Computing Continuum",
+     "topic": "Software System Performance and Reliability",
+     "field": "Computer Science",
+     "keywords": [
+      "fault diagnosis",
+      "epistemic uncertainty",
+      "free energy principle",
+      "Markov blanket",
+      "edge computing"
+     ]
+    },
+    {
+     "id": "W3112962544",
+     "year": 2020,
+     "title": "A Worked Example of Fokker-Planck-Based Active Inference",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "active inference",
+      "free energy principle",
+      "Fokker-Planck equation",
+      "equations of motion",
+      "Bayesian inference"
+     ]
+    },
+    {
+     "id": "W3208531278",
+     "year": 2021,
+     "title": "Epistemic Foraging and the Creative Process: Crawling Over Creation",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "creative process",
+      "creativity",
+      "free energy principle",
+      "active inference",
+      "insight"
+     ]
+    },
+    {
+     "id": "W4225627359",
+     "year": 2021,
+     "title": "Social Neuro AI: Social Interaction as the \"dark matter\" of AI",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "social learning",
+      "cultural learning",
+      "social interaction",
+      "embodied agents",
+      "social intelligence"
+     ]
+    },
+    {
+     "id": "W4402158089",
+     "year": 2024,
+     "title": "Chemical autonomous agents: reverse-engineering artificial life under the free-energy principle",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "free energy principle",
+      "chemical reaction networks",
+      "autocatalysis",
+      "homeostasis",
+      "associative learning"
+     ]
+    },
+    {
+     "id": "W7204031693",
+     "year": 2026,
+     "title": "Making Honesty Cheap: Version Control as Epistemic Infrastructure from von Neumann to Neurodivergent Science",
+     "topic": "Academic Publishing and Open Access",
+     "field": "Decision Sciences",
+     "keywords": [
+      "replication crisis",
+      "version control",
+      "epistemic infrastructure",
+      "active inference",
+      "free energy principle"
+     ]
+    },
+    {
+     "id": "W3036730253",
+     "year": 2020,
+     "title": "On the Relationship Between Active Inference and Control as Inference",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "active inference",
+      "variational inference",
+      "action selection",
+      "reward encoding",
+      "value encoding"
+     ]
+    },
+    {
+     "id": "W7214122043",
+     "year": 2026,
+     "title": "The Good Algorithmic Regulator Theorem: Model It, Transmit It, or Leave It in the World",
+     "topic": "Computability, Logic, AI Algorithms",
+     "field": "Computer Science",
+     "keywords": [
+      "internal model principle",
+      "algorithmic information theory",
+      "information accounting",
+      "active inference",
+      "generative models"
+     ]
+    },
+    {
+     "id": "W4389303340",
+     "year": 2023,
+     "title": "From active affordance to active inference: vertical integration of cognition in the cerebral cortex through dual subcortical control systems",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "active inference",
+      "limbic system",
+      "phasic arousal",
+      "tonic arousal",
+      "reticular activating system"
+     ]
+    },
+    {
+     "id": "W4298857901",
+     "year": 2021,
+     "title": "On Solving a Stochastic Shortest-Path Markov Decision Process as Probabilistic Inference",
+     "topic": "Reinforcement Learning in Robotics",
+     "field": "Computer Science",
+     "keywords": [
+      "active inference",
+      "probabilistic inference",
+      "planning under uncertainty",
+      "online planning",
+      "offline planning"
+     ]
+    },
+    {
+     "id": "W3005213828",
+     "year": 2020,
+     "title": "Keep your interoceptive streams under control: An active inference perspective on anorexia nervosa",
+     "topic": "Eating Disorders and Behaviors",
+     "field": "Psychology",
+     "keywords": [
+      "anorexia nervosa",
+      "interoception",
+      "active inference",
+      "dietary restriction",
+      "hunger signals"
+     ]
+    },
+    {
+     "id": "W7202130245",
+     "year": 2026,
+     "title": "Active Skillference: A Validated Prerequisite Graph, Computational Claim Registry, and SkillTree Delivery Contract",
+     "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+     "field": "Computer Science",
+     "keywords": [
+      "active inference",
+      "free energy principle",
+      "reproducibility",
+      "provenance",
+      "dependency graph"
+     ]
+    },
+    {
+     "id": "W7162076304",
+     "year": 2026,
+     "title": "The Architecture of Intelligence: Definition, Spectrum, and Ceiling",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "intelligence",
+      "system development",
+      "intelligence profiles",
+      "limits of intelligence"
+     ]
+    },
+    {
+     "id": "W2892280284",
+     "year": 2018,
+     "title": "Conformance Testing and Inference of Embedded Components",
+     "topic": "Formal Methods in Verification",
+     "field": "Computer Science",
+     "keywords": [
+      "conformance testing",
+      "finite automata",
+      "communicating automata",
+      "embedded components",
+      "test suite generation"
+     ]
+    },
+    {
+     "id": "W7165539481",
+     "year": 2026,
+     "title": "The Mechanics of Community Foundations of Relational Thermodynamics and Social Topology",
+     "topic": "Zygmunt Bauman's Sociology",
+     "field": "Social Sciences",
+     "keywords": [
+      "social topology",
+      "liquid modernity",
+      "institutional pathology",
+      "social contract",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W7117421737",
+     "year": 2025,
+     "title": "Physics as the User Interface of Consciousness: A Kantian-Bayesian Synthesis of Zen Impermanence and Quantum Mechanics",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "QBism",
+      "free energy principle",
+      "Zen philosophy",
+      "anicca",
+      "transience"
+     ]
+    },
+    {
+     "id": "W7156772855",
+     "year": 2026,
+     "title": "From Colony to Cognition: A Unified Bio-Inspired Architecture for Autonomous LLM Agents",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "LLM agents",
+      "bio-inspired architecture",
+      "swarm coordination",
+      "ant colony optimization",
+      "active inference"
+     ]
+    },
+    {
+     "id": "W4400488001",
+     "year": 2024,
+     "title": "Multi-Modal MPPI and Active Inference for Reactive Task and Motion Planning",
+     "topic": "Robot Manipulation and Learning",
+     "field": "Engineering",
+     "keywords": [
+      "task and motion planning",
+      "reactive planning",
+      "active inference",
+      "model predictive path integral",
+      "multimodal control"
+     ]
+    },
+    {
+     "id": "W4375933850",
+     "year": 2023,
+     "title": "Decisions under uncertainty are more messy than they seem",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "decision making under uncertainty",
+      "active inference",
+      "developmental processes"
+     ]
+    },
+    {
+     "id": "W2932750930",
+     "year": 2019,
+     "title": "Obsessive Compulsive Disorder: A Pathology of Self-Confidence?",
+     "topic": "Obsessive-Compulsive Spectrum Disorders",
+     "field": "Psychology",
+     "keywords": [
+      "obsessive-compulsive disorder",
+      "deep brain stimulation",
+      "self-confidence",
+      "active inference",
+      "neurocognitive function"
+     ]
+    },
+    {
+     "id": "W7151399657",
+     "year": 2026,
+     "title": "Empirical Validation of Identity as Inference Predictions",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "free energy principle",
+      "item response theory",
+      "falsifiability",
+      "political governance",
+      "synthetic systems"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"active inference\" OR ((\"free energy principle\" OR \"free-energy principle\" OR \"expected free energy\") AND (Friston OR brain OR inference OR perception OR cognition OR \"Markov blanket\" OR agent))) NOT (\"collective classification\" OR \"network tomography\" OR \"finite state machine\" OR \"finite state machines\" OR FSM OR FSMs OR \"state machines\" OR \"anomaly detection\" OR \"semantic web\" OR OLAP)": {
+  "to1979": {
+   "n": 1,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"active inference\" OR ((Friston OR stemmed \"Markov blanket\" OR agent OR brain OR cognition OR inference OR perception) AND (stemmed \"expected free energy\" OR stemmed \"free energy principle\" OR stemmed \"free-energy principle\"))) NOT (FSM OR FSMs OR OLAP OR stemmed \"anomaly detection\" OR stemmed \"collective classification\" OR stemmed \"finite state machine\" OR stemmed \"finite state machines\" OR stemmed \"network tomography\" OR stemmed \"semantic web\" OR stemmed \"state machines\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1992707753",
+     "year": 1952,
+     "title": "Antagonism of Anticoagulants Dicoumarol, Tromexan, and Phenylindandione by Vitamin K1",
+     "topic": "Blood Coagulation and Thrombosis Mechanisms",
+     "field": "Medicine",
+     "keywords": [
+      "computational psychiatry",
+      "vitamin K1",
+      "dicumarol",
+      "tromexan",
+      "anticoagulant reversal"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 7,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"active inference\" OR ((Friston OR stemmed \"Markov blanket\" OR agent OR brain OR cognition OR inference OR perception) AND (stemmed \"expected free energy\" OR stemmed \"free energy principle\" OR stemmed \"free-energy principle\"))) NOT (FSM OR FSMs OR OLAP OR stemmed \"anomaly detection\" OR stemmed \"collective classification\" OR stemmed \"finite state machine\" OR stemmed \"finite state machines\" OR stemmed \"network tomography\" OR stemmed \"semantic web\" OR stemmed \"state machines\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7161758995",
+     "year": 1997,
+     "title": "A curious machine for autonomous visual exploration /",
+     "topic": "Advanced Vision and Imaging",
+     "field": "Computer Science",
+     "keywords": [
+      "active inference",
+      "active vision",
+      "modularity"
+     ]
+    },
+    {
+     "id": "W2079435024",
+     "year": 1998,
+     "title": "Listening to clients",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "active listening",
+      "active inference",
+      "speech recognition",
+      "speech segmentation",
+      "word boundaries"
+     ]
+    },
+    {
+     "id": "W2001788988",
+     "year": 1987,
+     "title": "Self-reference and recursive forms",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "autopoiesis",
+      "self-reference",
+      "formal systems",
+      "Turing machines",
+      "anticipatory systems"
+     ]
+    },
+    {
+     "id": "W2051083724",
+     "year": 1996,
+     "title": "Increasing specificity in the development of infants' sensitivity to two nested amodal relations",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "concept learning",
+      "grounded cognition",
+      "embodied cognition",
+      "dynamic concepts",
+      "active inference"
+     ]
+    },
+    {
+     "id": "W2964249980",
+     "year": 1999,
+     "title": "Full length article",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "consciousness",
+      "information theory",
+      "algebraic topology",
+      "panpsychism",
+      "monads"
+     ]
+    },
+    {
+     "id": "W2154548737",
+     "year": 1997,
+     "title": "A data/knowledge paradigm for the modeling and design of operations support systems",
+     "topic": "Advanced Database Systems and Queries",
+     "field": "Computer Science",
+     "keywords": [
+      "operations support systems",
+      "declarative knowledge representation",
+      "active inference",
+      "active databases",
+      "frame-based systems"
+     ]
+    },
+    {
+     "id": "W2497427749",
+     "year": 1997,
+     "title": "A curious machine for autonomous visual exploration",
+     "topic": "Advanced Vision and Imaging",
+     "field": "Computer Science",
+     "keywords": [
+      "active inference",
+      "active vision",
+      "modularity"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"active inference\" OR ((Friston OR stemmed \"Markov blanket\" OR agent OR brain OR cognition OR inference OR perception) AND (stemmed \"expected free energy\" OR stemmed \"free energy principle\" OR stemmed \"free-energy principle\"))) NOT (FSM OR FSMs OR OLAP OR stemmed \"anomaly detection\" OR stemmed \"collective classification\" OR stemmed \"finite state machine\" OR stemmed \"finite state machines\" OR stemmed \"network tomography\" OR stemmed \"semantic web\" OR stemmed \"state machines\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7140378585",
+     "year": 2026,
+     "title": "The Blind Discovery Challenge: Autonomous Physics Derivation in 1,000,000 Quantum Simulations",
+     "topic": "Machine Learning in Materials Science",
+     "field": "Materials Science",
+     "keywords": [
+      "autonomous scientific discovery",
+      "artificial general intelligence",
+      "quantum simulation",
+      "free energy principle",
+      "active inference"
+     ]
+    },
+    {
+     "id": "W4387209263",
+     "year": 2023,
+     "title": "Relative fluency (unfelt vs felt) in active inference",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "active inference",
+      "prediction precision",
+      "prediction error",
+      "selective attention",
+      "perceptual inference"
+     ]
+    },
+    {
+     "id": "W7118073151",
+     "year": 2026,
+     "title": "Precision as a Finite Physical Resource: Time–Frequency and Energetic Limits on Sustainable Inference",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "non-equilibrium thermodynamics",
+      "free energy principle",
+      "variational inference"
+     ]
+    },
+    {
+     "id": "W7161734262",
+     "year": 2026,
+     "title": "The Language of the Universe - Geometry and the Rosetta stone that is Mathematics",
+     "topic": "History and Theory of Mathematics",
+     "field": "Mathematics",
+     "keywords": [
+      "directed acyclic graphs",
+      "fundamental theorem of arithmetic",
+      "causal sets",
+      "Atiyah-Singer index theorem",
+      "causal dynamical triangulations"
+     ]
+    },
+    {
+     "id": "W7160904716",
+     "year": 2026,
+     "title": "An Uncertainty-Aware Resilience Micro-Agent for Causal Observability in the Computing Continuum",
+     "topic": "Software System Performance and Reliability",
+     "field": "Computer Science",
+     "keywords": [
+      "fault diagnosis",
+      "epistemic uncertainty",
+      "free energy principle",
+      "Markov blanket",
+      "edge computing"
+     ]
+    },
+    {
+     "id": "W3208531278",
+     "year": 2021,
+     "title": "Epistemic Foraging and the Creative Process: Crawling Over Creation",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "creative process",
+      "creativity",
+      "free energy principle",
+      "active inference",
+      "insight"
+     ]
+    },
+    {
+     "id": "W2910207897",
+     "year": 2019,
+     "title": "The epistemic and pragmatic value of non-action: a predictive coding perspective on meditation",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "mindfulness meditation",
+      "predictive processing",
+      "active inference",
+      "free energy principle",
+      "focused attention"
+     ]
+    },
+    {
+     "id": "W3017990858",
+     "year": 2020,
+     "title": "Learning action-oriented models through active inference",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "active inference",
+      "Bayesian learning",
+      "goal-directed behavior",
+      "information seeking",
+      "model convergence"
+     ]
+    },
+    {
+     "id": "W4410105902",
+     "year": 2025,
+     "title": "Hedonic Foraging: From Reward to Action",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "hedonic evaluation",
+      "active inference",
+      "free energy principle",
+      "wanting",
+      "liking"
+     ]
+    },
+    {
+     "id": "W7164095977",
+     "year": 2026,
+     "title": "Journal of Techno-Metaphysics: Dimensional Recursion, Negentropic Fusions, and the Ontological Framework of Emerging Hyperintelligence",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "negentropy",
+      "post-scarcity",
+      "integrated information theory",
+      "free energy principle",
+      "Birkhoff polytope"
+     ]
+    },
+    {
+     "id": "W7204031693",
+     "year": 2026,
+     "title": "Making Honesty Cheap: Version Control as Epistemic Infrastructure from von Neumann to Neurodivergent Science",
+     "topic": "Academic Publishing and Open Access",
+     "field": "Decision Sciences",
+     "keywords": [
+      "replication crisis",
+      "version control",
+      "epistemic infrastructure",
+      "active inference",
+      "free energy principle"
+     ]
+    },
+    {
+     "id": "W3036730253",
+     "year": 2020,
+     "title": "On the Relationship Between Active Inference and Control as Inference",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "active inference",
+      "variational inference",
+      "action selection",
+      "reward encoding",
+      "value encoding"
+     ]
+    },
+    {
+     "id": "W4409069891",
+     "year": 2025,
+     "title": "Intrinsic Motivation as Constrained Entropy Maximization",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "intrinsic motivation",
+      "active inference",
+      "empowerment",
+      "free energy principle"
+     ]
+    },
+    {
+     "id": "W7214122043",
+     "year": 2026,
+     "title": "The Good Algorithmic Regulator Theorem: Model It, Transmit It, or Leave It in the World",
+     "topic": "Computability, Logic, AI Algorithms",
+     "field": "Computer Science",
+     "keywords": [
+      "internal model principle",
+      "algorithmic information theory",
+      "information accounting",
+      "active inference",
+      "generative models"
+     ]
+    },
+    {
+     "id": "W7202130245",
+     "year": 2026,
+     "title": "Active Skillference: A Validated Prerequisite Graph, Computational Claim Registry, and SkillTree Delivery Contract",
+     "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+     "field": "Computer Science",
+     "keywords": [
+      "active inference",
+      "free energy principle",
+      "reproducibility",
+      "provenance",
+      "dependency graph"
+     ]
+    },
+    {
+     "id": "W3016041222",
+     "year": 2020,
+     "title": "An Active Inference Approach to Modeling Structure Learning: Concept Learning as an Example Case",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "active inference",
+      "structure learning",
+      "concept learning",
+      "state space expansion",
+      "model reduction"
+     ]
+    },
+    {
+     "id": "W7162076304",
+     "year": 2026,
+     "title": "The Architecture of Intelligence: Definition, Spectrum, and Ceiling",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "intelligence",
+      "system development",
+      "intelligence profiles",
+      "limits of intelligence"
+     ]
+    },
+    {
+     "id": "W2048009237",
+     "year": 2013,
+     "title": "Reflections on agranular architecture: predictive coding in the motor cortex",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "active inference",
+      "motor cortex",
+      "ascending pathways",
+      "layer 4"
+     ]
+    },
+    {
+     "id": "W2889989645",
+     "year": 2018,
+     "title": "Systems of Bounded Rational Agents with Information-Theoretic Constraints",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "bounded rationality",
+      "free energy principle",
+      "information-theoretic constraints",
+      "specialization",
+      "hierarchy"
+     ]
+    },
+    {
+     "id": "W7165539481",
+     "year": 2026,
+     "title": "The Mechanics of Community Foundations of Relational Thermodynamics and Social Topology",
+     "topic": "Zygmunt Bauman's Sociology",
+     "field": "Social Sciences",
+     "keywords": [
+      "social topology",
+      "liquid modernity",
+      "institutional pathology",
+      "social contract",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W7156772855",
+     "year": 2026,
+     "title": "From Colony to Cognition: A Unified Bio-Inspired Architecture for Autonomous LLM Agents",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "LLM agents",
+      "bio-inspired architecture",
+      "swarm coordination",
+      "ant colony optimization",
+      "active inference"
+     ]
+    },
+    {
+     "id": "W4375933850",
+     "year": 2023,
+     "title": "Decisions under uncertainty are more messy than they seem",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "decision making under uncertainty",
+      "active inference",
+      "developmental processes"
+     ]
+    },
+    {
+     "id": "W2932750930",
+     "year": 2019,
+     "title": "Obsessive Compulsive Disorder: A Pathology of Self-Confidence?",
+     "topic": "Obsessive-Compulsive Spectrum Disorders",
+     "field": "Psychology",
+     "keywords": [
+      "obsessive-compulsive disorder",
+      "deep brain stimulation",
+      "self-confidence",
+      "active inference",
+      "neurocognitive function"
+     ]
+    },
+    {
+     "id": "W7151399657",
+     "year": 2026,
+     "title": "Empirical Validation of Identity as Inference Predictions",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "free energy principle",
+      "item response theory",
+      "falsifiability",
+      "political governance",
+      "synthetic systems"
+     ]
+    },
+    {
+     "id": "W4410126195",
+     "year": 2025,
+     "title": "Active Inference and Cognitive Control: Balancing Deliberation and Habits through Precision Optimization",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "active inference",
+      "cognitive control",
+      "precision parameter",
+      "deliberative control",
+      "metacognition"
+     ]
+    }
+   ]
+  }
+ }
+}

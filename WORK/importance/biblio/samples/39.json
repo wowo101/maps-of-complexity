@@ -1,0 +1,1327 @@
+{
+ "\"diverse intelligence\" OR \"basal cognition\" OR xenobot OR xenobots OR anthrobots OR \"minimal cognition\" OR \"cognitive light cone\" OR (bioelectric AND morphogenesis)": {
+  "to1979": {
+   "n": 2,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"basal cognition\" OR stemmed \"cognitive light cone\" OR stemmed \"diverse intelligence\" OR stemmed \"minimal cognition\" OR anthrobots OR xenobot OR xenobots OR (bioelectric AND morphogenesis));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2011905369",
+     "year": 1968,
+     "title": "Wolff's law and the factor of architectonic circumstance",
+     "topic": "Bone Metabolism and Diseases",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "Wolff's law",
+      "bone remodeling",
+      "bone morphogenesis",
+      "piezoelectric properties",
+      "craniofacial development"
+     ]
+    },
+    {
+     "id": "W2022050663",
+     "year": 1970,
+     "title": "Differentiation During Regeneration Caused by Migration of Repressors in Bioelectric Fields",
+     "topic": "Planarian Biology and Electrostimulation",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "regeneration",
+      "differentiation",
+      "bioelectric fields",
+      "Tubularia",
+      "hydroids"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"basal cognition\" OR stemmed \"cognitive light cone\" OR stemmed \"diverse intelligence\" OR stemmed \"minimal cognition\" OR anthrobots OR xenobot OR xenobots OR (bioelectric AND morphogenesis));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W60216148",
+     "year": 1984,
+     "title": "Molecular Events Accompanying Morphogenesis",
+     "topic": "Developmental Biology and Gene Regulation",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "morphogenesis",
+      "embryonic development",
+      "cell growth regulation",
+      "growth factors",
+      "bioelectrical activity"
+     ]
+    },
+    {
+     "id": "W2257067548",
+     "year": 1997,
+     "title": "Wavelet Based Adaptive Resonance Theory (ART) Neural Network for the Identification of Abnormalities in Mammograms",
+     "topic": "AI in cancer detection",
+     "field": "Computer Science",
+     "keywords": [
+      "mammography",
+      "breast cancer detection",
+      "computer-aided diagnosis",
+      "Gabor wavelets",
+      "adaptive resonance theory"
+     ]
+    },
+    {
+     "id": "W2069373774",
+     "year": 1995,
+     "title": "The relationships of competitive orientations and self-efficacy to goal importance, thoughts, and performance in high school distance runners",
+     "topic": "Sport Psychology and Performance",
+     "field": "Psychology",
+     "keywords": [
+      "competitive orientation",
+      "self-efficacy",
+      "goal importance",
+      "goal orientation",
+      "normative orientation"
+     ]
+    },
+    {
+     "id": "W1998549402",
+     "year": 1999,
+     "title": "Haptic perception of shape and hollowness of deformable objects using the anthrobot‐III robot hand",
+     "topic": "Robot Manipulation and Learning",
+     "field": "Engineering",
+     "keywords": [
+      "haptic perception",
+      "deformable objects",
+      "shape recognition",
+      "cavity detection",
+      "robotic hand"
+     ]
+    },
+    {
+     "id": "W2025429547",
+     "year": 1995,
+     "title": "On representation, goals and cognition",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "representation",
+      "goals",
+      "information",
+      "philosophy of mind",
+      "cognition"
+     ]
+    },
+    {
+     "id": "W2472664554",
+     "year": 1995,
+     "title": "Body-based cognition: reasoning guided by feelings, emotions and metaphor",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "embodied reasoning",
+      "affective computing",
+      "computational agents",
+      "feelings",
+      "metaphor"
+     ]
+    },
+    {
+     "id": "W2019707755",
+     "year": 1996,
+     "title": "Knowledge-based cognition and performance assessment in the science classroom",
+     "topic": "Science Education and Pedagogy",
+     "field": "Social Sciences",
+     "keywords": [
+      "performance evaluation",
+      "science education",
+      "elementary school science",
+      "fifth grade students",
+      "electrical circuits"
+     ]
+    },
+    {
+     "id": "W209997589",
+     "year": 1983,
+     "title": "Bioelectricity and Cartilage",
+     "topic": "Osteoarthritis Treatment and Mechanisms",
+     "field": "Medicine",
+     "keywords": [
+      "bioelectricity",
+      "electric polarization",
+      "growth plate",
+      "articular cartilage",
+      "mechanical deformation"
+     ]
+    },
+    {
+     "id": "W2068086829",
+     "year": 1997,
+     "title": "Long-Term Ventilation in Children with Severe Central Nervous System Impairment",
+     "topic": "Ethics and Legal Issues in Pediatric Healthcare",
+     "field": "Medicine",
+     "keywords": [
+      "prolonged mechanical ventilation",
+      "children",
+      "permanent vegetative state",
+      "severe intellectual disability",
+      "informed consent"
+     ]
+    },
+    {
+     "id": "W2016832600",
+     "year": 1995,
+     "title": "COMPLEX BIOLOGICAL GROWTH: NEURONAL MORPHOGENESIS",
+     "topic": "Axon Guidance and Neuronal Signaling",
+     "field": "Neuroscience",
+     "keywords": [
+      "neuronal morphogenesis",
+      "dendritic branching",
+      "self-similarity",
+      "morphogens",
+      "calcium ions"
+     ]
+    },
+    {
+     "id": "W2006769369",
+     "year": 1983,
+     "title": "Morphogenesis, bioelectrical polarity and intracellular streaming in a giant cell, Acetabularia mediterranea: Studies on their recovery after prolonged dark period",
+     "topic": "Light effects on plants",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "Acetabularia mediterranea",
+      "morphogenesis",
+      "cytoplasmic streaming",
+      "dormancy",
+      "dark period"
+     ]
+    },
+    {
+     "id": "W2005375680",
+     "year": 1989,
+     "title": "Shifting media, shifting paradigms, and the growing utility of narrative as metaphor",
+     "topic": "Rhetoric and Communication Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "narrative rhetoric",
+      "orality and literacy",
+      "rhetorical theory",
+      "electronic media",
+      "speechmaking"
+     ]
+    },
+    {
+     "id": "W2117397726",
+     "year": 1997,
+     "title": "Kinematic analysis and position/force control of the Anthrobot dextrous hand",
+     "topic": "Robotic Mechanisms and Dynamics",
+     "field": "Engineering",
+     "keywords": [
+      "anthropomorphic hand",
+      "finger kinematics",
+      "hybrid position/force control",
+      "system identification",
+      "teleoperation"
+     ]
+    },
+    {
+     "id": "W2171188192",
+     "year": 1995,
+     "title": "Dilution of Stereotype-Based Cooperation in Mixed-Motive Interdependence",
+     "topic": "Social and Intergroup Psychology",
+     "field": "Social Sciences",
+     "keywords": [
+      "outcome interdependence",
+      "person perception",
+      "social judgment",
+      "cooperative behavior",
+      "prisoner's dilemma"
+     ]
+    },
+    {
+     "id": "W2166267710",
+     "year": 1999,
+     "title": "Nonhuman Primate Models of Visually Based Cognition",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "nonhuman primate model",
+      "macaque",
+      "visual perception",
+      "visual working memory",
+      "visual attention"
+     ]
+    },
+    {
+     "id": "W1577250977",
+     "year": 1999,
+     "title": "Examination of Cognitive Variables Relevant to Sunscreen Use",
+     "topic": "Skin Protection and Aging",
+     "field": "Medicine",
+     "keywords": [
+      "sunscreen use",
+      "sun protection behavior",
+      "cognitive predictors",
+      "perceived need",
+      "perceived efficacy"
+     ]
+    },
+    {
+     "id": "W2008362589",
+     "year": 1997,
+     "title": "Tropism-based cognition: a novel software architecture for agents in colonies",
+     "topic": "Modular Robots and Swarm Intelligence",
+     "field": "Engineering",
+     "keywords": [
+      "multi-agent systems",
+      "emergent behavior",
+      "group interaction",
+      "explicit communication",
+      "predators"
+     ]
+    },
+    {
+     "id": "W2050890071",
+     "year": 1989,
+     "title": "Calcium oscillations in non-excitable cells",
+     "topic": "Connexins and lens biology",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "calcium oscillations",
+      "non-excitable cells",
+      "bioelectric fields",
+      "morphogen gradients",
+      "organizing center"
+     ]
+    },
+    {
+     "id": "W7111697236",
+     "year": 1995,
+     "title": "Tracking and impacting and ill-perceived object with the anthrobot III robot hand using fuzzy dynamic programming",
+     "topic": "Robot Manipulation and Learning",
+     "field": "Engineering",
+     "keywords": [
+      "object tracking",
+      "robotic hand",
+      "fuzzy dynamic programming"
+     ]
+    },
+    {
+     "id": "W962104233",
+     "year": 1993,
+     "title": "Chapter 10 Neuropsychological Analyses of Surgical Skill",
+     "topic": "Surgical Simulation and Training",
+     "field": "Medicine",
+     "keywords": [
+      "surgical skills",
+      "surgical residents",
+      "neuropsychological assessment",
+      "nonverbal ability",
+      "psychomotor skills"
+     ]
+    },
+    {
+     "id": "W771341",
+     "year": 1996,
+     "title": "The Plasma Membrane of Acetabularia: an Integrating Function Regulated by Circadian Rhythmicity",
+     "topic": "Circadian rhythm and melatonin",
+     "field": "Neuroscience",
+     "keywords": [
+      "Acetabularia",
+      "plasma membrane",
+      "circadian rhythm",
+      "morphogenesis",
+      "photosensitivity"
+     ]
+    },
+    {
+     "id": "W1543817630",
+     "year": 1983,
+     "title": "Georgian syntax: a study in relational grammar",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "relational grammar",
+      "Georgian language",
+      "syntax",
+      "syntax-morphology interface"
+     ]
+    },
+    {
+     "id": "W1989616552",
+     "year": 1998,
+     "title": "Embedded gender expectations: A covariate analysis of conflict situations and issues",
+     "topic": "Conflict Management and Negotiation",
+     "field": "Social Sciences",
+     "keywords": [
+      "gender expectations",
+      "conflict management strategies",
+      "gender differences",
+      "conflict situations",
+      "covariate analysis"
+     ]
+    },
+    {
+     "id": "W4232846592",
+     "year": 1995,
+     "title": "BOOK REVIEWS",
+     "topic": "Flooding and Environmental Impact",
+     "field": "Social Sciences",
+     "keywords": [
+      "engineering ethics",
+      "responsible engineering",
+      "robotics",
+      "robot evolution",
+      "computer terminology"
+     ]
+    },
+    {
+     "id": "W2007151186",
+     "year": 1990,
+     "title": "Public speaking pedagogy in the media age",
+     "topic": "Rhetoric and Communication Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "electronic media",
+      "speech courses",
+      "orality",
+      "intersubjectivity",
+      "audience interaction"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"basal cognition\" OR stemmed \"cognitive light cone\" OR stemmed \"diverse intelligence\" OR stemmed \"minimal cognition\" OR anthrobots OR xenobot OR xenobots OR (bioelectric AND morphogenesis));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7125380023",
+     "year": 2026,
+     "title": "De-anthropomorphizing the mind: life as a cognitive spectrum in a unified framework for biological minds",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "basal cognition",
+      "sentience",
+      "awareness",
+      "mind",
+      "distributed cognition"
+     ]
+    },
+    {
+     "id": "W4394154962",
+     "year": 2020,
+     "title": "Supplementary table 1: Protein accession numbers and domain composition of neurosecretory proteins from Choanoflagellates and the ancestry of neurosecretory vesicles",
+     "topic": "Cellular transport and secretion",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "neurosecretory granules",
+      "synaptobrevin",
+      "choanoflagellates",
+      "Salpingoeca rosetta",
+      "Monosiga brevicollis"
+     ]
+    },
+    {
+     "id": "W7204438180",
+     "year": 2026,
+     "title": "The Universal Information Lattice: An Informational Topology Framework for Scale-Invariant Morphogenesis, Multifractal Criticality, and Non-Linear Temporal Trajectories",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "informational topology",
+      "emergent spacetime",
+      "self-organized criticality",
+      "free energy principle",
+      "scale invariance"
+     ]
+    },
+    {
+     "id": "W1838168111",
+     "year": 2002,
+     "title": "Dynamic modeling and force/position control for the Anthrobot dextrous robotic hand",
+     "topic": "Robotic Mechanisms and Dynamics",
+     "field": "Engineering",
+     "keywords": [
+      "robotic hand",
+      "dexterous hand",
+      "dynamic modeling",
+      "position control",
+      "force control"
+     ]
+    },
+    {
+     "id": "W7125752320",
+     "year": 2026,
+     "title": "FACTORES QUE DETERMINAN LA TRANSICIÓN DEL TRANSPORTE TRADICIONAL A TRANSPORTE VERDE – FASE ANTEPROYECTO [ 决定从传统交通向绿色交通转型的因素 - 初步设计阶段 ]",
+     "topic": "transportation and logistics systems",
+     "field": "Social Sciences",
+     "keywords": [
+      "sustainable transport",
+      "sustainable transport transition",
+      "multiple intelligences",
+      "Howard Gardner",
+      "student-centered learning"
+     ]
+    },
+    {
+     "id": "W7165669972",
+     "year": 2026,
+     "title": "Diverse Intelligences—The Space of Possible Minds: Commentary",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "multiple intelligences",
+      "mind",
+      "philosophy of mind",
+      "cognitive diversity",
+      "theory of mind"
+     ]
+    },
+    {
+     "id": "W95506551",
+     "year": 2011,
+     "title": "Do Cognition and Robotics Share Common Ground? Some Answers from the MCS Perspective and an RH-Y Case Study",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "human-robot interaction",
+      "machine cognition",
+      "robotics",
+      "human cognition",
+      "consciousness"
+     ]
+    },
+    {
+     "id": "W4407255864",
+     "year": 2025,
+     "title": "Ingressing Minds: Causal Patterns Beyond Genetics and Environment in Natural, Synthetic, and Hybrid Embodiments",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "embodied cognition",
+      "mind-brain relationship",
+      "Platonic mathematics",
+      "morphogenesis",
+      "evolutionary conservation"
+     ]
+    },
+    {
+     "id": "W7172501183",
+     "year": 2026,
+     "title": "SCHEPHERD: A modular, programmable, direct current platform to control cell behavior",
+     "topic": "Cellular Mechanics and Interactions",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "direct current stimulation",
+      "electrotaxis",
+      "cell migration",
+      "F-actin dynamics",
+      "multicellular spheroids"
+     ]
+    },
+    {
+     "id": "W3029365117",
+     "year": 2017,
+     "title": "Effect analysis of mindfulness-based cognition and group support on relieving the work stress and job burnout of tumor ward nurses",
+     "topic": "Occupational Health and Burnout",
+     "field": "Health Professions",
+     "keywords": [
+      "occupational stress",
+      "burnout",
+      "occupational burnout",
+      "nursing staff mental health",
+      "coping strategies"
+     ]
+    },
+    {
+     "id": "W4412446447",
+     "year": 2025,
+     "title": "A New Anthrobot: the Robotic Surrogate 4",
+     "topic": "Robotic Mechanisms and Dynamics",
+     "field": "Engineering",
+     "keywords": [
+      "parallel mechanism",
+      "commercial off-the-shelf components",
+      "model-free predictive control",
+      "humanoid robots",
+      "design evolution"
+     ]
+    },
+    {
+     "id": "W7170564057",
+     "year": 2026,
+     "title": "Xenobot",
+     "topic": "Art, Technology, and Culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "real-time interaction",
+      "interactive art",
+      "generative art"
+     ]
+    },
+    {
+     "id": "W7124529092",
+     "year": 2026,
+     "title": "Rigorous definition of \"navigation\" as it is employed in the works of Michael Levin",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "navigation",
+      "Michael Levin",
+      "goal-directed behavior",
+      "morphogenesis",
+      "morphospace"
+     ]
+    },
+    {
+     "id": "W3134267128",
+     "year": 2020,
+     "title": "\"Conscious\" Multi-Modal Perceptual Learning for Grounded Simulation-Based Cognition.",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "perceptual learning",
+      "multisensory perception",
+      "grounded cognition",
+      "conscious perception",
+      "multisensory integration"
+     ]
+    },
+    {
+     "id": "W3007040893",
+     "year": 2020,
+     "title": "Chimp optimization algorithm",
+     "topic": "Metaheuristic Optimization Algorithms Research",
+     "field": "Computer Science",
+     "keywords": [
+      "chimp optimization algorithm",
+      "metaheuristic optimization",
+      "sexual motivation",
+      "local optima avoidance",
+      "high-dimensional optimization"
+     ]
+    },
+    {
+     "id": "W2153283896",
+     "year": 2002,
+     "title": "Genetic algorithm-based optimal regrasping with the Anthrobot 5-fingered robot hand",
+     "topic": "Robot Manipulation and Learning",
+     "field": "Engineering",
+     "keywords": [
+      "regrasping",
+      "multi-fingered hand",
+      "genetic algorithm",
+      "manipulability",
+      "stability"
+     ]
+    },
+    {
+     "id": "W2335633695",
+     "year": 2015,
+     "title": "The Rediscovery of Slowness: Exploring the Timing of",
+     "topic": "Functional Brain Connectivity Studies",
+     "field": "Neuroscience",
+     "keywords": [
+      "cognitive timing",
+      "resting-state brain activity",
+      "metastability",
+      "dual-process theory",
+      "System 2"
+     ]
+    },
+    {
+     "id": "W7220438144",
+     "year": 2026,
+     "title": "Toward Controlling Biology with Language:Offline Learning of Prompt-Conditioned Interventions for Cells, Organoids, and Biobots",
+     "topic": "Multimodal Machine Learning Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "vision-language models",
+      "offline learning",
+      "organoids"
+     ]
+    },
+    {
+     "id": "W2970166989",
+     "year": 2019,
+     "title": "Plasma oxytocin and vasopressin levels in young and older men and women: Functional relationships with attachment and cognition",
+     "topic": "Neuroendocrine regulation and behavior",
+     "field": "Psychology",
+     "keywords": [
+      "oxytocin",
+      "vasopressin",
+      "plasma neuropeptide levels",
+      "attachment anxiety",
+      "attachment avoidance"
+     ]
+    },
+    {
+     "id": "W7117235366",
+     "year": 2025,
+     "title": "Disentangling the loading values of Ego‐ versus Allo‐centric navigation performance, Working memory, Error processing based cognition and cortical energy distribution for precision medicine in mild cognitively impaired patients",
+     "topic": "Spatial Cognition and Navigation",
+     "field": "Engineering",
+     "keywords": [
+      "mild cognitive impairment",
+      "egocentric navigation"
+     ]
+    },
+    {
+     "id": "W3016364321",
+     "year": 2020,
+     "title": "Theory of Mind and diverse intelligences in 4‐year‐olds: Modelling associations of false beliefs with children’s numerate‐spatial, verbal, and social intelligence",
+     "topic": "Child and Animal Learning Development",
+     "field": "Psychology",
+     "keywords": [
+      "theory of mind",
+      "false belief",
+      "social intelligence",
+      "verbal intelligence",
+      "intelligence structure"
+     ]
+    },
+    {
+     "id": "W4407743860",
+     "year": 2025,
+     "title": "Technological Approach to Mind Everywhere: A Framework for Conceptualizing Goal-Directedness in Biology and Other Domains",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "goal-directed behavior",
+      "teleology",
+      "collective intelligence",
+      "cell migration",
+      "regenerative medicine"
+     ]
+    },
+    {
+     "id": "W3135052380",
+     "year": 2021,
+     "title": "Variants in NEB and RIF1 genes on chr2q23 are associated with skeletal muscle index in Koreans: genome-wide association study",
+     "topic": "Genetic Associations and Epidemiology",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "skeletal muscle index",
+      "skeletal muscle mass",
+      "genetic association",
+      "TNFSF9",
+      "bioimpedance"
+     ]
+    },
+    {
+     "id": "W2772934038",
+     "year": 2017,
+     "title": "Slime mould: the fundamental mechanisms of cognition",
+     "topic": "Slime Mold and Myxomycetes Research",
+     "field": "Engineering",
+     "keywords": [
+      "slime molds",
+      "Physarum polycephalum",
+      "bio-inspired computing",
+      "autopoiesis",
+      "proto-consciousness"
+     ]
+    },
+    {
+     "id": "W3160765279",
+     "year": 2021,
+     "title": "Visual Deep Learning-Based Mobile Robot Control: A Novel Weighted Fitness Function-Based Image Registration Model",
+     "topic": "Advanced Vision and Imaging",
+     "field": "Computer Science",
+     "keywords": [
+      "visual servoing",
+      "mobile robot control",
+      "image registration",
+      "semantic segmentation",
+      "convolutional neural networks"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"diverse intelligence\" AND (Levin OR minds OR biology OR agency)) OR (\"basal cognition\" AND (cell OR cells OR cellular OR organisms OR bacteria OR plants OR Levin OR \"non-neural\")) OR xenobot OR xenobots OR (anthrobots AND (cells OR tracheal OR biobots OR Levin)) OR (\"minimal cognition\" NOT (patients OR children)) OR \"cognitive light cone\" OR ((bioelectric AND morphogenesis) NOT \"bioelectrical impedance\")": {
+  "to1979": {
+   "n": 2,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"cognitive light cone\" OR xenobot OR xenobots OR (bioelectric AND morphogenesis NOT stemmed \"bioelectrical impedance\") OR (stemmed \"minimal cognition\" NOT (children OR patients)) OR (stemmed \"basal cognition\" AND (Levin OR stemmed \"non-neural\" OR bacteria OR cell OR cells OR cellular OR organisms OR plants)) OR (stemmed \"diverse intelligence\" AND (Levin OR agency OR biology OR minds)) OR (anthrobots AND (Levin OR biobots OR cells OR tracheal)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2011905369",
+     "year": 1968,
+     "title": "Wolff's law and the factor of architectonic circumstance",
+     "topic": "Bone Metabolism and Diseases",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "Wolff's law",
+      "bone remodeling",
+      "bone morphogenesis",
+      "piezoelectric properties",
+      "craniofacial development"
+     ]
+    },
+    {
+     "id": "W2022050663",
+     "year": 1970,
+     "title": "Differentiation During Regeneration Caused by Migration of Repressors in Bioelectric Fields",
+     "topic": "Planarian Biology and Electrostimulation",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "regeneration",
+      "differentiation",
+      "bioelectric fields",
+      "Tubularia",
+      "hydroids"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 14,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"cognitive light cone\" OR xenobot OR xenobots OR (bioelectric AND morphogenesis NOT stemmed \"bioelectrical impedance\") OR (stemmed \"minimal cognition\" NOT (children OR patients)) OR (stemmed \"basal cognition\" AND (Levin OR stemmed \"non-neural\" OR bacteria OR cell OR cells OR cellular OR organisms OR plants)) OR (stemmed \"diverse intelligence\" AND (Levin OR agency OR biology OR minds)) OR (anthrobots AND (Levin OR biobots OR cells OR tracheal)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W60216148",
+     "year": 1984,
+     "title": "Molecular Events Accompanying Morphogenesis",
+     "topic": "Developmental Biology and Gene Regulation",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "morphogenesis",
+      "embryonic development",
+      "cell growth regulation",
+      "growth factors",
+      "bioelectrical activity"
+     ]
+    },
+    {
+     "id": "W2257067548",
+     "year": 1997,
+     "title": "Wavelet Based Adaptive Resonance Theory (ART) Neural Network for the Identification of Abnormalities in Mammograms",
+     "topic": "AI in cancer detection",
+     "field": "Computer Science",
+     "keywords": [
+      "mammography",
+      "breast cancer detection",
+      "computer-aided diagnosis",
+      "Gabor wavelets",
+      "adaptive resonance theory"
+     ]
+    },
+    {
+     "id": "W2025429547",
+     "year": 1995,
+     "title": "On representation, goals and cognition",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "representation",
+      "goals",
+      "information",
+      "philosophy of mind",
+      "cognition"
+     ]
+    },
+    {
+     "id": "W209997589",
+     "year": 1983,
+     "title": "Bioelectricity and Cartilage",
+     "topic": "Osteoarthritis Treatment and Mechanisms",
+     "field": "Medicine",
+     "keywords": [
+      "bioelectricity",
+      "electric polarization",
+      "growth plate",
+      "articular cartilage",
+      "mechanical deformation"
+     ]
+    },
+    {
+     "id": "W2016832600",
+     "year": 1995,
+     "title": "COMPLEX BIOLOGICAL GROWTH: NEURONAL MORPHOGENESIS",
+     "topic": "Axon Guidance and Neuronal Signaling",
+     "field": "Neuroscience",
+     "keywords": [
+      "neuronal morphogenesis",
+      "dendritic branching",
+      "self-similarity",
+      "morphogens",
+      "calcium ions"
+     ]
+    },
+    {
+     "id": "W2006769369",
+     "year": 1983,
+     "title": "Morphogenesis, bioelectrical polarity and intracellular streaming in a giant cell, Acetabularia mediterranea: Studies on their recovery after prolonged dark period",
+     "topic": "Light effects on plants",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "Acetabularia mediterranea",
+      "morphogenesis",
+      "cytoplasmic streaming",
+      "dormancy",
+      "dark period"
+     ]
+    },
+    {
+     "id": "W2166267710",
+     "year": 1999,
+     "title": "Nonhuman Primate Models of Visually Based Cognition",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "nonhuman primate model",
+      "macaque",
+      "visual perception",
+      "visual working memory",
+      "visual attention"
+     ]
+    },
+    {
+     "id": "W2050890071",
+     "year": 1989,
+     "title": "Calcium oscillations in non-excitable cells",
+     "topic": "Connexins and lens biology",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "calcium oscillations",
+      "non-excitable cells",
+      "bioelectric fields",
+      "morphogen gradients",
+      "organizing center"
+     ]
+    },
+    {
+     "id": "W771341",
+     "year": 1996,
+     "title": "The Plasma Membrane of Acetabularia: an Integrating Function Regulated by Circadian Rhythmicity",
+     "topic": "Circadian rhythm and melatonin",
+     "field": "Neuroscience",
+     "keywords": [
+      "Acetabularia",
+      "plasma membrane",
+      "circadian rhythm",
+      "morphogenesis",
+      "photosensitivity"
+     ]
+    },
+    {
+     "id": "W1543817630",
+     "year": 1983,
+     "title": "Georgian syntax: a study in relational grammar",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "relational grammar",
+      "Georgian language",
+      "syntax",
+      "syntax-morphology interface"
+     ]
+    },
+    {
+     "id": "W2331464686",
+     "year": 1992,
+     "title": "Study of Information Field in Morphogenesis of Plants. 1st Report. Measurement of Bioelectric Potential Distribution on Callus Surface and around Primary Root.",
+     "topic": "Plant and Biological Electrophysiology Studies",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "plant morphogenesis",
+      "bioelectric potential",
+      "callus",
+      "primary root",
+      "electric field"
+     ]
+    },
+    {
+     "id": "W2034810500",
+     "year": 1983,
+     "title": "Pavlovian conditioning of drug-induced changes in body temperature",
+     "topic": "Neurotransmitter Receptor Influence on Behavior",
+     "field": "Neuroscience",
+     "keywords": [
+      "classical conditioning",
+      "body temperature",
+      "protein pathways",
+      "gene regulatory networks",
+      "basal cognition"
+     ]
+    },
+    {
+     "id": "W644421021",
+     "year": 1986,
+     "title": "The molecular basis of sex and differentiation. a comparative study of evolution, mechanism and control in microorganisms",
+     "topic": "Bacterial Genetics and Biotechnology",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "sex determination",
+      "microbial development",
+      "morphogenesis",
+      "cell cycle",
+      "Caulobacter"
+     ]
+    },
+    {
+     "id": "W4243963317",
+     "year": 1999,
+     "title": "Introduction",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "visual system",
+      "visual research",
+      "corneal infection",
+      "retinal degeneration"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"cognitive light cone\" OR xenobot OR xenobots OR (bioelectric AND morphogenesis NOT stemmed \"bioelectrical impedance\") OR (stemmed \"minimal cognition\" NOT (children OR patients)) OR (stemmed \"basal cognition\" AND (Levin OR stemmed \"non-neural\" OR bacteria OR cell OR cells OR cellular OR organisms OR plants)) OR (stemmed \"diverse intelligence\" AND (Levin OR agency OR biology OR minds)) OR (anthrobots AND (Levin OR biobots OR cells OR tracheal)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7125380023",
+     "year": 2026,
+     "title": "De-anthropomorphizing the mind: life as a cognitive spectrum in a unified framework for biological minds",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "basal cognition",
+      "sentience",
+      "awareness",
+      "mind",
+      "distributed cognition"
+     ]
+    },
+    {
+     "id": "W4394154962",
+     "year": 2020,
+     "title": "Supplementary table 1: Protein accession numbers and domain composition of neurosecretory proteins from Choanoflagellates and the ancestry of neurosecretory vesicles",
+     "topic": "Cellular transport and secretion",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "neurosecretory granules",
+      "synaptobrevin",
+      "choanoflagellates",
+      "Salpingoeca rosetta",
+      "Monosiga brevicollis"
+     ]
+    },
+    {
+     "id": "W7204438180",
+     "year": 2026,
+     "title": "The Universal Information Lattice: An Informational Topology Framework for Scale-Invariant Morphogenesis, Multifractal Criticality, and Non-Linear Temporal Trajectories",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "informational topology",
+      "emergent spacetime",
+      "self-organized criticality",
+      "free energy principle",
+      "scale invariance"
+     ]
+    },
+    {
+     "id": "W7125752320",
+     "year": 2026,
+     "title": "FACTORES QUE DETERMINAN LA TRANSICIÓN DEL TRANSPORTE TRADICIONAL A TRANSPORTE VERDE – FASE ANTEPROYECTO [ 决定从传统交通向绿色交通转型的因素 - 初步设计阶段 ]",
+     "topic": "transportation and logistics systems",
+     "field": "Social Sciences",
+     "keywords": [
+      "sustainable transport",
+      "sustainable transport transition",
+      "multiple intelligences",
+      "Howard Gardner",
+      "student-centered learning"
+     ]
+    },
+    {
+     "id": "W7165669972",
+     "year": 2026,
+     "title": "Diverse Intelligences—The Space of Possible Minds: Commentary",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "multiple intelligences",
+      "mind",
+      "philosophy of mind",
+      "cognitive diversity",
+      "theory of mind"
+     ]
+    },
+    {
+     "id": "W4407255864",
+     "year": 2025,
+     "title": "Ingressing Minds: Causal Patterns Beyond Genetics and Environment in Natural, Synthetic, and Hybrid Embodiments",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "embodied cognition",
+      "mind-brain relationship",
+      "Platonic mathematics",
+      "morphogenesis",
+      "evolutionary conservation"
+     ]
+    },
+    {
+     "id": "W7172501183",
+     "year": 2026,
+     "title": "SCHEPHERD: A modular, programmable, direct current platform to control cell behavior",
+     "topic": "Cellular Mechanics and Interactions",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "direct current stimulation",
+      "electrotaxis",
+      "cell migration",
+      "F-actin dynamics",
+      "multicellular spheroids"
+     ]
+    },
+    {
+     "id": "W7170564057",
+     "year": 2026,
+     "title": "Xenobot",
+     "topic": "Art, Technology, and Culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "real-time interaction",
+      "interactive art",
+      "generative art"
+     ]
+    },
+    {
+     "id": "W7124529092",
+     "year": 2026,
+     "title": "Rigorous definition of \"navigation\" as it is employed in the works of Michael Levin",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "navigation",
+      "Michael Levin",
+      "goal-directed behavior",
+      "morphogenesis",
+      "morphospace"
+     ]
+    },
+    {
+     "id": "W7220438144",
+     "year": 2026,
+     "title": "Toward Controlling Biology with Language:Offline Learning of Prompt-Conditioned Interventions for Cells, Organoids, and Biobots",
+     "topic": "Multimodal Machine Learning Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "vision-language models",
+      "offline learning",
+      "organoids"
+     ]
+    },
+    {
+     "id": "W3016364321",
+     "year": 2020,
+     "title": "Theory of Mind and diverse intelligences in 4‐year‐olds: Modelling associations of false beliefs with children’s numerate‐spatial, verbal, and social intelligence",
+     "topic": "Child and Animal Learning Development",
+     "field": "Psychology",
+     "keywords": [
+      "theory of mind",
+      "false belief",
+      "social intelligence",
+      "verbal intelligence",
+      "intelligence structure"
+     ]
+    },
+    {
+     "id": "W4407743860",
+     "year": 2025,
+     "title": "Technological Approach to Mind Everywhere: A Framework for Conceptualizing Goal-Directedness in Biology and Other Domains",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "goal-directed behavior",
+      "teleology",
+      "collective intelligence",
+      "cell migration",
+      "regenerative medicine"
+     ]
+    },
+    {
+     "id": "W2772934038",
+     "year": 2017,
+     "title": "Slime mould: the fundamental mechanisms of cognition",
+     "topic": "Slime Mold and Myxomycetes Research",
+     "field": "Engineering",
+     "keywords": [
+      "slime molds",
+      "Physarum polycephalum",
+      "bio-inspired computing",
+      "autopoiesis",
+      "proto-consciousness"
+     ]
+    },
+    {
+     "id": "W7126090968",
+     "year": 2026,
+     "title": "Intelligence as a Fundamental Field: Unifying Biological Search Efficiency with KnoWellian Metabolic Conscious Cosmology",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "KnoWellian Universe Theory",
+      "memory field",
+      "fine-structure constant",
+      "scale invariance",
+      "Cairo Q-Lattice"
+     ]
+    },
+    {
+     "id": "W4410887181",
+     "year": 2025,
+     "title": "The Role of Bioelectrical Patterns in Regulative Morphogenesis: An Evolutionary Simulation and Validation in Planarian Regeneration",
+     "topic": "Planarian Biology and Electrostimulation",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "morphogenesis",
+      "planarian regeneration",
+      "evolutionary algorithms",
+      "direct encoding",
+      "indirect encoding"
+     ]
+    },
+    {
+     "id": "W7138863540",
+     "year": 2026,
+     "title": "From Shadow to Substance: The Sentient Principle as a Unified Framework for Sentience Across All Life",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "sentience",
+      "basal cognition",
+      "plant intelligence",
+      "animal consciousness",
+      "memory depth"
+     ]
+    },
+    {
+     "id": "W4393280006",
+     "year": 2024,
+     "title": "Collective intelligence: A unifying concept for integrating biology across scales and substrates",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "collective intelligence",
+      "biological swarms",
+      "collective dynamics",
+      "cellular decision-making",
+      "homeostasis"
+     ]
+    },
+    {
+     "id": "W7167074390",
+     "year": 2026,
+     "title": "RCC 2.0: From the Zero-State to the Cell - A First-Principles Reconstruction",
+     "topic": "Origins and Evolution of Life",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "modal ontology",
+      "ontology interoperability",
+      "microtubule quantum coherence",
+      "bioelectric fields",
+      "morphogenesis"
+     ]
+    },
+    {
+     "id": "W3045063558",
+     "year": 2021,
+     "title": "Origins of eukaryotic excitability",
+     "topic": "Protist diversity and phylogeny",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "eukaryotic origin",
+      "ion channels",
+      "cilia",
+      "pseudopodia",
+      "endomembranes"
+     ]
+    },
+    {
+     "id": "W2136602896",
+     "year": 2015,
+     "title": "Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs",
+     "topic": "Planarian Biology and Electrostimulation",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "limb regeneration",
+      "organ regeneration",
+      "computational neuroscience",
+      "morphogenesis",
+      "pattern formation"
+     ]
+    },
+    {
+     "id": "W2823191871",
+     "year": 2018,
+     "title": "A general framework dedicated to computational morphogenesis Part I – Constitutive equations",
+     "topic": "Developmental Biology and Gene Regulation",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "computational morphogenesis",
+      "constitutive equations",
+      "tissue regeneration",
+      "carcinogenesis",
+      "embryonic development"
+     ]
+    },
+    {
+     "id": "W2323602828",
+     "year": 2014,
+     "title": "Can Active Perception Generate Bistability? Heterogeneous Collective Dynamics and Vascular Patterning",
+     "topic": "Mathematical Biology Tumor Growth",
+     "field": "Mathematics",
+     "keywords": [
+      "active perception",
+      "bistability",
+      "angiogenesis",
+      "vascular patterning",
+      "endothelial cells"
+     ]
+    },
+    {
+     "id": "W7166850710",
+     "year": 2026,
+     "title": "Recursive Partition Cosmology and Consciousness Partition State Coherence as Bekenstein Bound Adjacent Space Projection A Falsifiable Framework Integrating Levin Bioelectric Morphogenesis, Sheldrake Morphic Resonance, and Holographic Information Bounds",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "consciousness",
+      "Bekenstein bound",
+      "falsifiable framework",
+      "morphic resonance"
+     ]
+    },
+    {
+     "id": "W7167089897",
+     "year": 2026,
+     "title": "Fungal Memory and Minimal Cognition",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "distributed memory",
+      "enactivism",
+      "cybernetics",
+      "stress priming",
+      "transgenerational memory"
+     ]
+    },
+    {
+     "id": "W3125632760",
+     "year": 2021,
+     "title": "Linking single-cell decisions to collective behaviours in social bacteria",
+     "topic": "Bacterial Genetics and Biotechnology",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "Myxococcus xanthus",
+      "bacterial motility",
+      "collective behavior",
+      "chemotaxis",
+      "signal integration"
+     ]
+    }
+   ]
+  }
+ }
+}

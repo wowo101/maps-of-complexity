@@ -1,0 +1,201 @@
+// Wires pointer, focus and keyboard events on a drawn map to two callbacks: what is
+// under the pointer or focus, and what was activated. Enter and Space activate the
+// focused band or strand the same way a click does. A work's mark or line is its own
+// hover target; activating it selects the paradigm it sits on, and never clears that selection.
+
+import type { Selected } from "./selection";
+
+// What the pointer can rest on: anything selectable, or a work
+export type Target = Selected | { kind: "work"; id: number };
+
+export interface MapHandlers {
+  onHover: (target: Target) => void;
+  // `keep`: a selection that is already made stays (a press on one of its works)
+  onActivate: (target: Selected, keep?: boolean) => void;
+}
+
+// A strand lifted over the bands (the river's `plift`) hands a point that lies on one of its own
+// bands to that band, so a press or hover meant for a band reaches it; elsewhere it is the strand
+function ownBand(conn: SVGElement, at?: { clientX: number; clientY: number }): number | null {
+  if (!at || !conn.closest(".plift")) return null;
+  const bar = document.elementsFromPoint(at.clientX, at.clientY).find((n) => n.closest(".pbody"))?.closest<SVGGElement>(".pbar");
+  return bar && (bar.dataset.id === conn.dataset.source || bar.dataset.id === conn.dataset.target) ? Number(bar.dataset.id) : null;
+}
+
+// A work's line (`.pwork-hit`, wide for the pointer) crossing a band hands a point on the band to it:
+// a press or hover there means the band beneath, the line keeping the gaps between bands
+function bandUnderLine(e: Element, at?: { clientX: number; clientY: number }): number | null {
+  if (!at || !e.matches(".pwork-hit")) return null;
+  const bar = document.elementsFromPoint(at.clientX, at.clientY).find((n) => n.closest(".pbody"))?.closest<SVGGElement>(".pbar");
+  return bar ? Number(bar.dataset.id) : null;
+}
+
+// A point on a map's background within SNAP px above or below a band goes to the nearest band (above first on a
+// tie), so a press or hover in the gap between thin bands, or a pixel off one, reaches it; farther off it is the
+// background. In the fitted river a quarter of the area between its outer bands is gap and a tenth of the bands
+// are 4 px or less, measured on 2026-10-23 (WORK/river/interaction-audit.md)
+const SNAP = 6;
+function nearBand(e: Element, at?: { clientX: number; clientY: number }): number | null {
+  if (!at || !(e instanceof SVGSVGElement)) return null;
+  for (let d = 1; d <= SNAP; d++)
+    for (const y of [at.clientY - d, at.clientY + d]) {
+      // any of a band's marks counts (its body, its thread, a halo's core), never its works' group, also
+      // beneath a strand or a work's line over it (as bandUnderLine gives a point on one to the band);
+      // anything else on top, the background or the page's own head, ends the look
+      for (const el of document.elementsFromPoint(at.clientX, y)) {
+        const bar = el.closest<SVGGElement>(".pbar:not(.pworks)");
+        if (bar) return Number(bar.dataset.id);
+        if (!el.closest(".pconn, .pwork, .pwork-links, .pworks")) break;
+      }
+    }
+  return null;
+}
+
+function targetOf(t: EventTarget | null, at?: { clientX: number; clientY: number }): Target {
+  const e = t as Element | null;
+  const under = e ? bandUnderLine(e, at) : null;
+  if (under !== null) return { kind: "paradigm", id: under };
+  const work = e?.closest<SVGGElement>(".pwork, .pwork-links");
+  if (work) return { kind: "work", id: Number(work.dataset.id) };
+  const bar = e?.closest<SVGGElement>(".pbar");
+  if (bar) return { kind: "paradigm", id: Number(bar.dataset.id) };
+  const conn = e?.closest<SVGGElement>(".pconn");
+  if (!conn) {
+    const near = e ? nearBand(e, at) : null;
+    return near !== null ? { kind: "paradigm", id: near } : null;
+  }
+  const band = ownBand(conn, at);
+  return band !== null ? { kind: "paradigm", id: band } : { kind: "relationship", id: Number(conn.dataset.id) };
+}
+
+const sameTarget = (a: Target, b: Target) => a?.kind === b?.kind && a?.id === b?.id;
+
+// A work activates the paradigm it sits on
+function selectionOf(t: EventTarget | null, at?: { clientX: number; clientY: number }, target: Target = targetOf(t, at)): Selected {
+  if (target?.kind !== "work") return target;
+  const anchor = (t as Element).closest<SVGElement>("[data-anchor]")!.dataset.anchor;
+  return { kind: "paradigm", id: Number(anchor) };
+}
+
+// `root` holds the SVGs a view draws; a press outside them activates nothing
+export function wireMap(root: HTMLElement, h: MapHandlers): void {
+  // what the pointer rests on, which the hover returns to when the focus leaves a mark (a press
+  // elsewhere moves the focus; clearing the hover then would let a lifted strand drop back
+  // beneath the bands between the press and the release)
+  let pointed: Target = null;
+  // A touch has no hover, and a focus a press gave (no focus ring) previews nothing: between a
+  // tap's mousedown and mouseup, a hover would light the mark, lift its strands over the point
+  // pressed in the river and send the click to their common ancestor, selecting nothing
+  const previews = (e: Event) => (e.type.startsWith("focus") ? (e.target as Element).matches(":focus-visible") : (e as PointerEvent).pointerType !== "touch");
+  // the hover last reported, so a repeat of it is not reported again
+  let shown: Target = null;
+  const hover = (t: Target) => {
+    clearTimeout(clearing);
+    if (sameTarget(t, shown)) return;
+    shown = t;
+    h.onHover(t);
+  };
+  // Leaving a mark for the gap between marks clears the hover only after CLEAR_DELAY, so a sweep
+  // across bands passes from one to the next without falling back to rest in each gutter
+  let clearing = 0;
+  const CLEAR_DELAY = 100;
+  const enter = (e: Event) => {
+    if (!previews(e)) return;
+    const t = targetOf(e.target, e instanceof MouseEvent ? e : undefined);
+    if (e.type === "pointerover") pointed = t;
+    if (t) hover(t);
+  };
+  // Leaving a mark for anything that is not a mark clears the hover, as does leaving the map's
+  // background, where a band's reach can have given the hover, for anything outside it
+  const leave = (e: Event & { relatedTarget?: EventTarget | null }) => {
+    if (e.type === "pointerout" && !previews(e)) return;
+    const fromReach = e.type === "pointerout" && e.target instanceof SVGSVGElement && shown !== null && !e.target.contains(e.relatedTarget as Node | null);
+    if ((!targetOf(e.target) && !fromReach) || targetOf(e.relatedTarget ?? null)) return;
+    if (e.type === "pointerout") pointed = null;
+    if (e.type === "focusout") return hover(pointed);
+    clearTimeout(clearing);
+    clearing = window.setTimeout(() => hover(null), CLEAR_DELAY);
+  };
+  // along a lifted strand the pointer passes on and off its own bands without leaving the element,
+  // and over the background it passes in and out of a band's reach, so the hover is read again
+  // there, once a frame, and follows what a press would select
+  let frame = 0;
+  root.addEventListener("pointermove", (e) => {
+    const el = e.target as Element;
+    if (frame || !previews(e) || !(el.closest(".plift .pconn") || el instanceof SVGSVGElement)) return;
+    frame = requestAnimationFrame(() => {
+      frame = 0;
+      const t = targetOf(e.target, e);
+      if (sameTarget(t, pointed)) return;
+      pointed = t;
+      if (t) hover(t);
+      else {
+        clearTimeout(clearing);
+        clearing = window.setTimeout(() => hover(null), CLEAR_DELAY);
+      }
+    });
+  });
+  root.addEventListener("pointerover", enter);
+  root.addEventListener("pointerout", leave);
+  root.addEventListener("focusin", enter);
+  root.addEventListener("focusout", leave);
+  // A press activates what it went down on: the click's own target is where the button came up,
+  // which a hand moving a pixel off a thin band, or a line the hover drew under the still pointer,
+  // can change (the click then goes to the background and would clear the selection). A press that
+  // travels CLICK_SLACK px or more activates nothing; a second click of a double one repeats the
+  // first's target and is ignored
+  const CLICK_SLACK = 5;
+  let down: { at: [number, number]; target: Selected; inSvg: boolean; work: boolean } | null = null;
+  let last: Selected | undefined;
+  root.addEventListener("pointerdown", (e) => {
+    const target = e.button === 0 ? targetOf(e.target, e) : null;
+    down = e.button === 0 ? { at: [e.clientX, e.clientY], target: selectionOf(e.target, e, target), inSvg: !!(e.target as Element).closest("svg"), work: target?.kind === "work" } : null;
+  });
+  root.addEventListener("click", (e: MouseEvent) => {
+    // (a click no press went before, as a script sends, activates its own target)
+    const d = down ?? { at: [e.clientX, e.clientY] as [number, number], target: selectionOf(e.target, e), inSvg: !!(e.target as Element).closest("svg"), work: targetOf(e.target, e)?.kind === "work" };
+    down = null;
+    if (!d.inSvg || Math.hypot(e.clientX - d.at[0], e.clientY - d.at[1]) >= CLICK_SLACK) return;
+    if (e.detail > 1 && last !== undefined && sameTarget(d.target, last)) return;
+    last = d.target;
+    // a press on a work selects its band and never clears it
+    h.onActivate(d.target, d.work);
+  });
+  root.addEventListener("keydown", (e: KeyboardEvent) => {
+    if (e.key !== "Enter" && e.key !== " ") return;
+    const t = selectionOf(e.target);
+    if (!t) return;
+    e.preventDefault();
+    h.onActivate(t);
+  });
+}
+
+// Clicks on `button[data-select]` inside `root`, and hover on `button[data-rel]`
+export function wireDetailButtons(root: HTMLElement, onSelect: (token: string) => void, onHoverEdge: (id: number | null) => void): void {
+  root.addEventListener("click", (e) => {
+    const b = (e.target as Element).closest<HTMLButtonElement>("button[data-select]");
+    if (b) onSelect(b.dataset.select!);
+  });
+  let last: number | null = null;
+  const set = (id: number | null) => {
+    if (id === last) return;
+    last = id;
+    onHoverEdge(id);
+  };
+  root.addEventListener("pointerover", (e) => {
+    const b = (e.target as Element).closest<HTMLButtonElement>("button[data-rel]");
+    set(b ? Number(b.dataset.rel) : null);
+  });
+  root.addEventListener("pointerleave", () => set(null));
+}
+
+// A polite live region for announcing selection changes to assistive technology
+export function announcer(): (text: string) => void {
+  const region = document.createElement("div");
+  region.setAttribute("aria-live", "polite");
+  region.className = "sr-only";
+  document.body.append(region);
+  return (text) => {
+    region.textContent = text;
+  };
+}

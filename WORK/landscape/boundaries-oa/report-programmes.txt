@@ -1,0 +1,130 @@
+# Programme-level boundary check from OpenAlex
+
+## The seven categories on each similarity
+
+| similarity | modularity of the seven (6-NN graph) | random partitions, mean ± sd | z | best Louvain | seven / best | consensus k | ARI at k | ARI at 7 | within / between mean |
+|---|---|---|---|---|---|---|---|---|---|
+| cocite | 0.429 | -0.023 ± 0.031 | 14.6 | 0.518 | 0.83 | 5 | 0.43 | 0.47 | 4.13 |
+| citer topics | 0.432 | -0.021 ± 0.024 | 18.6 | 0.571 | 0.76 | 5 | 0.51 | 0.54 | 3.36 |
+| query topics | 0.416 | -0.027 ± 0.027 | 16.5 | 0.531 | 0.78 | 4 | 0.34 | 0.45 | 4.95 |
+| combined | 0.386 | -0.021 ± 0.022 | 18.7 | 0.473 | 0.82 | 4 | 0.50 | 0.57 | 1.67 |
+
+## Cohesion of each category (mean similarity within, over the mean to the rest; combined)
+
+- Mind & Cognition (7): 2.16
+- Cybernetics & Systems (6): 1.67
+- Social & Organisational Complexity (4): 1.80
+- Complex Systems (11): 1.32
+- Dynamics & Self-Organisation (8): 1.80
+- Ecology & Earth Systems (7): 1.97
+- Symbiosis & Relational Ontologies (7): 1.72
+
+## Programmes whose own category is not their nearest
+
+Mean similarity to each category's other members; ranks of the own category on each similarity (cocite, citer topics, query topics, combined); the nearest category on the combined one and its margin.
+
+| programme | category | ranks | nearest (combined) | nearest / own |
+|---|---|---|---|---|
+| Network Approach to Psychopathology | CS | 2 4 3 3 | Mind | 2.00 |
+| Artificial Life | CS | 2 2 2 2 | Mind | 1.12 |
+| Extended Evolutionary Synthesis | Sym | 2 1 3 2 | Mind | 1.08 |
+| Complex Adaptive Systems | CS | 1 2 3 3 | Soc | 1.08 |
+| Cultural Evolution | CS | 2 3 2 2 | Mind | 1.07 |
+| Complexity Science | CS | 1 2 4 4 | Soc | 1.06 |
+| Actor-Network Theory | Sym | 1 1 1 2 | CybSys | 1.03 |
+| Complexity Economics | CS | 1 4 2 2 | Soc | 1.03 |
+| Urban Complexity & Scaling | CS | 1 2 1 2 | Eco | 1.01 |
+| Cellular Automata | CS | 1 1 1 2 | Dyn | 1.01 |
+| Dissipative Structures & Synergetics | Dyn | 2 1 3 2 | Soc | 1.01 |
+| Network Science | CS | 2 2 1 1 | CS | 1.00 |
+| Ecological Anthropology | Eco | 2 1 2 1 | Eco | 1.00 |
+| Collective Behaviour | Dyn | 2 2 1 1 | Dyn | 1.00 |
+| Econophysics & Sociophysics | Dyn | 2 2 2 1 | Dyn | 1.00 |
+
+## Nearest neighbours of every programme (combined; cocite share in brackets)
+
+- Cybernetics (CybSys): Second-order Cybernetics (CybSys) 0.98 [0.054]; General Systems Theory (CybSys) 0.97 [0.067]; Autopoiesis & Enactivism (Mind) 0.96 [0.082]; Systems Thinking (CybSys) 0.94 [0.043]
+- General Systems Theory (CybSys): Systems Thinking (CybSys) 0.99 [0.071]; Cybernetics (CybSys) 0.97 [0.067]; System Dynamics (CybSys) 0.97 [0.033]; Complexity & Organisation (Soc) 0.93 [0.026]
+- Systems Thinking (CybSys): System Dynamics (CybSys) 0.99 [0.087]; General Systems Theory (CybSys) 0.99 [0.071]; Cynefin (Soc) 0.97 [0.036]; Complexity & Organisation (Soc) 0.96 [0.052]
+- System Dynamics (CybSys): Systems Thinking (CybSys) 0.99 [0.087]; General Systems Theory (CybSys) 0.97 [0.033]; Cybernetics (CybSys) 0.90 [0.021]; Agent-Based Modelling (CS) 0.87 [0.030]
+- Complexity Science (CS): Dissipative Structures & Synergeti (Dyn) 0.97 [0.064]; Self-Organised Criticality (Dyn) 0.93 [0.043]; Complex Adaptive Systems (CS) 0.93 [0.057]; General Systems Theory (CybSys) 0.93 [0.031]
+- Chaos Theory (Dyn): Catastrophe Theory (Dyn) 0.91 [0.025]; Complexity Science (CS) 0.89 [0.042]; Dynamical Disease & Physiological  (Dyn) 0.89 [0.055]; Dissipative Structures & Synergeti (Dyn) 0.89 [0.042]
+- Complex Adaptive Systems (CS): Dissipative Structures & Synergeti (Dyn) 0.96 [0.040]; Complexity Science (CS) 0.93 [0.057]; Artificial Life (CS) 0.91 [0.039]; Agent-Based Modelling (CS) 0.90 [0.064]
+- Network Science (CS): Econophysics & Sociophysics (Dyn) 0.90 [0.065]; Complexity Science (CS) 0.89 [0.046]; Self-Organised Criticality (Dyn) 0.89 [0.044]; Agent-Based Modelling (CS) 0.87 [0.038]
+- Agent-Based Modelling (CS): Complexity Economics (CS) 0.97 [0.079]; Econophysics & Sociophysics (Dyn) 0.96 [0.065]; Evolutionary Game Theory (CS) 0.93 [0.066]; Complexity Science (CS) 0.90 [0.039]
+- Free Energy Principle & Active Inf (Mind): Predictive Processing (Mind) 1.00 [0.427]; Autopoiesis & Enactivism (Mind) 0.99 [0.054]; Embodied & Extended Cognition (Mind) 0.98 [0.043]; Bayesian Brain (Mind) 0.98 [0.167]
+- Second-order Cybernetics (CybSys): Cybernetics (CybSys) 0.98 [0.054]; Autopoiesis & Enactivism (Mind) 0.95 [0.069]; General Systems Theory (CybSys) 0.91 [0.019]; Social Systems Theory (CybSys) 0.88 [0.016]
+- Social Systems Theory (CybSys): General Systems Theory (CybSys) 0.90 [0.024]; Second-order Cybernetics (CybSys) 0.88 [0.016]; Complexity Sociology (Soc) 0.88 [0.015]; Cybernetics (CybSys) 0.88 [0.030]
+- Bayesian Brain (Mind): Predictive Processing (Mind) 0.99 [0.146]; Free Energy Principle & Active Inf (Mind) 0.98 [0.167]; Dynamic Systems Approach to Develo (Mind) 0.89 [0.014]; Embodied & Extended Cognition (Mind) 0.88 [0.015]
+- Dissipative Structures & Synergeti (Dyn): Complexity Science (CS) 0.97 [0.064]; Complex Adaptive Systems (CS) 0.96 [0.040]; Catastrophe Theory (Dyn) 0.94 [0.036]; Artificial Life (CS) 0.93 [0.054]
+- Predictive Processing (Mind): Free Energy Principle & Active Inf (Mind) 1.00 [0.427]; Bayesian Brain (Mind) 0.99 [0.146]; Embodied & Extended Cognition (Mind) 0.99 [0.081]; Autopoiesis & Enactivism (Mind) 0.99 [0.067]
+- Phase Transitions & Critical Pheno (Dyn): Self-Organised Criticality (Dyn) 0.98 [0.040]; Complexity Science (CS) 0.85 [0.024]; Chaos Theory (Dyn) 0.78 [0.024]; Catastrophe Theory (Dyn) 0.77 [0.007]
+- Catastrophe Theory (Dyn): Dissipative Structures & Synergeti (Dyn) 0.94 [0.036]; Chaos Theory (Dyn) 0.91 [0.025]; Complexity Science (CS) 0.90 [0.017]; Self-Organised Criticality (Dyn) 0.84 [0.011]
+- Cellular Automata (CS): Artificial Life (CS) 0.95 [0.083]; Complexity Science (CS) 0.92 [0.044]; Self-Organised Criticality (Dyn) 0.84 [0.031]; Agent-Based Modelling (CS) 0.83 [0.035]
+- Artificial Life (CS): Cellular Automata (CS) 0.95 [0.083]; Dissipative Structures & Synergeti (Dyn) 0.93 [0.054]; Collective Behaviour (Dyn) 0.93 [0.180]; Complex Adaptive Systems (CS) 0.91 [0.039]
+- Self-Organised Criticality (Dyn): Phase Transitions & Critical Pheno (Dyn) 0.98 [0.040]; Complexity Science (CS) 0.93 [0.043]; Econophysics & Sociophysics (Dyn) 0.92 [0.044]; Dissipative Structures & Synergeti (Dyn) 0.90 [0.044]
+- Autopoiesis & Enactivism (Mind): Embodied & Extended Cognition (Mind) 1.00 [0.169]; Free Energy Principle & Active Inf (Mind) 0.99 [0.054]; Predictive Processing (Mind) 0.99 [0.067]; Basal Cognition & Diverse Intellig (Mind) 0.98 [0.052]
+- Evolutionary Game Theory (CS): Commons & Polycentric Governance (Eco) 0.93 [0.070]; Cultural Evolution (CS) 0.93 [0.083]; Agent-Based Modelling (CS) 0.93 [0.066]; Extended Evolutionary Synthesis (Sym) 0.85 [0.024]
+- Resilience Thinking (Eco): Planetary Boundaries & Tipping Poi (Eco) 0.97 [0.060]; Commons & Polycentric Governance (Eco) 0.97 [0.084]; Sustainability Transitions (Eco) 0.96 [0.032]; Ecological Economics (Eco) 0.93 [0.045]
+- Complexity Economics (CS): Agent-Based Modelling (CS) 0.97 [0.079]; Econophysics & Sociophysics (Dyn) 0.97 [0.055]; Complexity Science (CS) 0.91 [0.045]; Commons & Polycentric Governance (Eco) 0.90 [0.027]
+- Systems Ecology (Eco): Ecological Economics (Eco) 0.89 [0.040]; Resilience Thinking (Eco) 0.83 [0.031]; Planetary Boundaries & Tipping Poi (Eco) 0.76 [0.009]; Gaia Theory (Sym) 0.72 [0.019]
+- Basal Cognition & Diverse Intellig (Mind): Autopoiesis & Enactivism (Mind) 0.98 [0.052]; Free Energy Principle & Active Inf (Mind) 0.98 [0.049]; Extended Evolutionary Synthesis (Sym) 0.95 [0.041]; Embodied & Extended Cognition (Mind) 0.95 [0.025]
+- Symbiogenesis & Holobiont Biology (Sym): Extended Evolutionary Synthesis (Sym) 0.88 [0.028]; Gaia Theory (Sym) 0.76 [0.028]; Basal Cognition & Diverse Intellig (Mind) 0.69 [0.007]; Biosemiotics (Sym) 0.66 [0.006]
+- Gaia Theory (Sym): Extended Evolutionary Synthesis (Sym) 0.89 [0.043]; Planetary Boundaries & Tipping Poi (Eco) 0.87 [0.022]; More-than-Human Anthropology (Sym) 0.83 [0.028]; Autopoiesis & Enactivism (Mind) 0.79 [0.032]
+- Planetary Boundaries & Tipping Poi (Eco): Resilience Thinking (Eco) 0.97 [0.060]; Ecological Economics (Eco) 0.96 [0.053]; Sustainability Transitions (Eco) 0.96 [0.043]; Commons & Polycentric Governance (Eco) 0.94 [0.043]
+- Ecological Anthropology (Eco): More-than-Human Anthropology (Sym) 0.90 [0.028]; Cultural Evolution (CS) 0.90 [0.039]; Commons & Polycentric Governance (Eco) 0.87 [0.022]; Actor-Network Theory (Sym) 0.82 [0.021]
+- Actor-Network Theory (Sym): Assemblage Theory & New Materialis (Sym) 0.98 [0.170]; More-than-Human Anthropology (Sym) 0.97 [0.106]; Cybernetics (CybSys) 0.87 [0.022]; Social Systems Theory (CybSys) 0.87 [0.018]
+- More-than-Human Anthropology (Sym): Assemblage Theory & New Materialis (Sym) 1.00 [0.185]; Actor-Network Theory (Sym) 0.97 [0.106]; Ecological Anthropology (Eco) 0.90 [0.028]; Planetary Boundaries & Tipping Poi (Eco) 0.86 [0.024]
+- Assemblage Theory & New Materialis (Sym): More-than-Human Anthropology (Sym) 1.00 [0.185]; Actor-Network Theory (Sym) 0.98 [0.170]; Autopoiesis & Enactivism (Mind) 0.83 [0.032]; Biosemiotics (Sym) 0.79 [0.018]
+- Complex Thought & Critical Complex (Soc): Complexity Sociology (Soc) 0.99 [0.097]; Complexity & Organisation (Soc) 0.94 [0.033]; Autopoiesis & Enactivism (Mind) 0.94 [0.050]; General Systems Theory (CybSys) 0.93 [0.024]
+- Complexity Sociology (Soc): Complex Thought & Critical Complex (Soc) 0.99 [0.097]; Complexity & Organisation (Soc) 0.96 [0.048]; General Systems Theory (CybSys) 0.91 [0.020]; Complexity Science (CS) 0.90 [0.027]
+- Complexity & Organisation (Soc): Cynefin (Soc) 0.97 [0.049]; Systems Thinking (CybSys) 0.96 [0.052]; Complexity Sociology (Soc) 0.96 [0.048]; Complex Thought & Critical Complex (Soc) 0.94 [0.033]
+- Cynefin (Soc): Systems Thinking (CybSys) 0.97 [0.036]; Complexity & Organisation (Soc) 0.97 [0.049]; General Systems Theory (CybSys) 0.91 [0.015]; Complexity Sociology (Soc) 0.90 [0.021]
+- Commons & Polycentric Governance (Eco): Resilience Thinking (Eco) 0.97 [0.084]; Planetary Boundaries & Tipping Poi (Eco) 0.94 [0.043]; Evolutionary Game Theory (CS) 0.93 [0.070]; Ecological Economics (Eco) 0.93 [0.045]
+- Dynamic Systems Approach to Develo (Mind): Embodied & Extended Cognition (Mind) 0.98 [0.081]; Autopoiesis & Enactivism (Mind) 0.98 [0.080]; Predictive Processing (Mind) 0.96 [0.039]; Free Energy Principle & Active Inf (Mind) 0.92 [0.019]
+- Extended Evolutionary Synthesis (Sym): Cultural Evolution (CS) 0.98 [0.106]; Basal Cognition & Diverse Intellig (Mind) 0.95 [0.041]; Biosemiotics (Sym) 0.95 [0.039]; Autopoiesis & Enactivism (Mind) 0.92 [0.041]
+- Biosemiotics (Sym): Extended Evolutionary Synthesis (Sym) 0.95 [0.039]; Autopoiesis & Enactivism (Mind) 0.93 [0.052]; Basal Cognition & Diverse Intellig (Mind) 0.88 [0.015]; Cybernetics (CybSys) 0.86 [0.028]
+- Ecological Economics (Eco): Planetary Boundaries & Tipping Poi (Eco) 0.96 [0.053]; Commons & Polycentric Governance (Eco) 0.93 [0.045]; Resilience Thinking (Eco) 0.93 [0.045]; Systems Ecology (Eco) 0.89 [0.040]
+- Urban Complexity & Scaling (CS): Complexity Science (CS) 0.90 [0.035]; Agent-Based Modelling (CS) 0.83 [0.030]; Complexity Economics (CS) 0.80 [0.020]; Resilience Thinking (Eco) 0.76 [0.019]
+- Collective Behaviour (Dyn): Artificial Life (CS) 0.93 [0.180]; Dissipative Structures & Synergeti (Dyn) 0.88 [0.020]; Self-Organised Criticality (Dyn) 0.80 [0.024]; Agent-Based Modelling (CS) 0.76 [0.019]
+- Econophysics & Sociophysics (Dyn): Complexity Economics (CS) 0.97 [0.055]; Agent-Based Modelling (CS) 0.96 [0.065]; Self-Organised Criticality (Dyn) 0.92 [0.044]; Network Science (CS) 0.90 [0.065]
+- Embodied & Extended Cognition (Mind): Autopoiesis & Enactivism (Mind) 1.00 [0.169]; Predictive Processing (Mind) 0.99 [0.081]; Free Energy Principle & Active Inf (Mind) 0.98 [0.043]; Dynamic Systems Approach to Develo (Mind) 0.98 [0.081]
+- Cultural Evolution (CS): Extended Evolutionary Synthesis (Sym) 0.98 [0.106]; Evolutionary Game Theory (CS) 0.93 [0.083]; Ecological Anthropology (Eco) 0.90 [0.039]; Agent-Based Modelling (CS) 0.81 [0.021]
+- Network Approach to Psychopatholog (CS): Dynamic Systems Approach to Develo (Mind) 0.62 [0.006]; Network Science (CS) 0.56 [0.014]; Predictive Processing (Mind) 0.55 [0.006]; Free Energy Principle & Active Inf (Mind) 0.49 [0.008]
+- Dynamical Disease & Physiological  (Dyn): Chaos Theory (Dyn) 0.89 [0.055]; Econophysics & Sociophysics (Dyn) 0.81 [0.018]; Self-Organised Criticality (Dyn) 0.76 [0.029]; Complexity Science (CS) 0.68 [0.015]
+- Sustainability Transitions (Eco): Planetary Boundaries & Tipping Poi (Eco) 0.96 [0.043]; Resilience Thinking (Eco) 0.96 [0.032]; Commons & Polycentric Governance (Eco) 0.91 [0.023]; Complexity Economics (CS) 0.82 [0.046]
+
+## Consensus in 4 groups on the combined similarity
+
+- group 0 (10): Cybernetics (CybSys), General Systems Theory (CybSys), Systems Thinking (CybSys), System Dynamics (CybSys), Second-order Cybernetics (CybSys), Social Systems Theory (CybSys), Complex Thought & Critical Complex (Soc), Complexity Sociology (Soc), Complexity & Organisation (Soc), Cynefin (Soc)
+- group 1 (16): Complexity Science (CS), Chaos Theory (Dyn), Complex Adaptive Systems (CS), Network Science (CS), Agent-Based Modelling (CS), Dissipative Structures & Synergeti (Dyn), Phase Transitions & Critical Pheno (Dyn), Catastrophe Theory (Dyn), Cellular Automata (CS), Artificial Life (CS), Self-Organised Criticality (Dyn), Complexity Economics (CS), Urban Complexity & Scaling (CS), Collective Behaviour (Dyn), Econophysics & Sociophysics (Dyn), Dynamical Disease & Physiological  (Dyn)
+- group 2 (8): Free Energy Principle & Active Inf (Mind), Bayesian Brain (Mind), Predictive Processing (Mind), Autopoiesis & Enactivism (Mind), Basal Cognition & Diverse Intellig (Mind), Dynamic Systems Approach to Develo (Mind), Embodied & Extended Cognition (Mind), Network Approach to Psychopatholog (CS)
+- group 3 (16): Evolutionary Game Theory (CS), Resilience Thinking (Eco), Systems Ecology (Eco), Symbiogenesis & Holobiont Biology (Sym), Gaia Theory (Sym), Planetary Boundaries & Tipping Poi (Eco), Ecological Anthropology (Eco), Actor-Network Theory (Sym), More-than-Human Anthropology (Sym), Assemblage Theory & New Materialis (Sym), Commons & Polycentric Governance (Eco), Extended Evolutionary Synthesis (Sym), Biosemiotics (Sym), Ecological Economics (Eco), Cultural Evolution (CS), Sustainability Transitions (Eco)
+
+## Consensus in 7 groups on the combined similarity
+
+- group 0 (10): Cybernetics (CybSys), General Systems Theory (CybSys), Systems Thinking (CybSys), System Dynamics (CybSys), Second-order Cybernetics (CybSys), Social Systems Theory (CybSys), Complex Thought & Critical Complex (Soc), Complexity Sociology (Soc), Complexity & Organisation (Soc), Cynefin (Soc)
+- group 1 (15): Complexity Science (CS), Chaos Theory (Dyn), Complex Adaptive Systems (CS), Network Science (CS), Agent-Based Modelling (CS), Dissipative Structures & Synergeti (Dyn), Phase Transitions & Critical Pheno (Dyn), Catastrophe Theory (Dyn), Cellular Automata (CS), Artificial Life (CS), Self-Organised Criticality (Dyn), Urban Complexity & Scaling (CS), Collective Behaviour (Dyn), Econophysics & Sociophysics (Dyn), Dynamical Disease & Physiological  (Dyn)
+- group 2 (8): Free Energy Principle & Active Inf (Mind), Bayesian Brain (Mind), Predictive Processing (Mind), Autopoiesis & Enactivism (Mind), Basal Cognition & Diverse Intellig (Mind), Dynamic Systems Approach to Develo (Mind), Embodied & Extended Cognition (Mind), Network Approach to Psychopatholog (CS)
+- group 3 (1): Evolutionary Game Theory (CS)
+- group 4 (6): Resilience Thinking (Eco), Systems Ecology (Eco), Planetary Boundaries & Tipping Poi (Eco), Commons & Polycentric Governance (Eco), Ecological Economics (Eco), Sustainability Transitions (Eco)
+- group 5 (1): Complexity Economics (CS)
+- group 6 (9): Symbiogenesis & Holobiont Biology (Sym), Gaia Theory (Sym), Ecological Anthropology (Eco), Actor-Network Theory (Sym), More-than-Human Anthropology (Sym), Assemblage Theory & New Materialis (Sym), Extended Evolutionary Synthesis (Sym), Biosemiotics (Sym), Cultural Evolution (CS)
+
+## Consensus in 5 groups on the cocite similarity
+
+- group 0 (12): Cybernetics (CybSys), Free Energy Principle & Active Inf (Mind), Second-order Cybernetics (CybSys), Social Systems Theory (CybSys), Bayesian Brain (Mind), Predictive Processing (Mind), Autopoiesis & Enactivism (Mind), Basal Cognition & Diverse Intellig (Mind), Dynamic Systems Approach to Develo (Mind), Biosemiotics (Sym), Embodied & Extended Cognition (Mind), Network Approach to Psychopatholog (CS)
+- group 1 (7): General Systems Theory (CybSys), Systems Thinking (CybSys), System Dynamics (CybSys), Complex Thought & Critical Complex (Soc), Complexity Sociology (Soc), Complexity & Organisation (Soc), Cynefin (Soc)
+- group 2 (16): Complexity Science (CS), Chaos Theory (Dyn), Complex Adaptive Systems (CS), Network Science (CS), Agent-Based Modelling (CS), Dissipative Structures & Synergeti (Dyn), Phase Transitions & Critical Pheno (Dyn), Catastrophe Theory (Dyn), Cellular Automata (CS), Artificial Life (CS), Self-Organised Criticality (Dyn), Complexity Economics (CS), Urban Complexity & Scaling (CS), Collective Behaviour (Dyn), Econophysics & Sociophysics (Dyn), Dynamical Disease & Physiological  (Dyn)
+- group 3 (12): Evolutionary Game Theory (CS), Resilience Thinking (Eco), Systems Ecology (Eco), Symbiogenesis & Holobiont Biology (Sym), Gaia Theory (Sym), Planetary Boundaries & Tipping Poi (Eco), Ecological Anthropology (Eco), Commons & Polycentric Governance (Eco), Extended Evolutionary Synthesis (Sym), Ecological Economics (Eco), Cultural Evolution (CS), Sustainability Transitions (Eco)
+- group 4 (3): Actor-Network Theory (Sym), More-than-Human Anthropology (Sym), Assemblage Theory & New Materialis (Sym)
+
+## Consensus in 7 groups on the cocite similarity
+
+- group 0 (11): Cybernetics (CybSys), Free Energy Principle & Active Inf (Mind), Second-order Cybernetics (CybSys), Social Systems Theory (CybSys), Bayesian Brain (Mind), Predictive Processing (Mind), Autopoiesis & Enactivism (Mind), Basal Cognition & Diverse Intellig (Mind), Dynamic Systems Approach to Develo (Mind), Biosemiotics (Sym), Embodied & Extended Cognition (Mind)
+- group 1 (3): General Systems Theory (CybSys), Systems Thinking (CybSys), System Dynamics (CybSys)
+- group 2 (16): Complexity Science (CS), Chaos Theory (Dyn), Complex Adaptive Systems (CS), Network Science (CS), Agent-Based Modelling (CS), Dissipative Structures & Synergeti (Dyn), Phase Transitions & Critical Pheno (Dyn), Catastrophe Theory (Dyn), Cellular Automata (CS), Artificial Life (CS), Self-Organised Criticality (Dyn), Complexity Economics (CS), Urban Complexity & Scaling (CS), Collective Behaviour (Dyn), Econophysics & Sociophysics (Dyn), Dynamical Disease & Physiological  (Dyn)
+- group 3 (12): Evolutionary Game Theory (CS), Resilience Thinking (Eco), Systems Ecology (Eco), Symbiogenesis & Holobiont Biology (Sym), Gaia Theory (Sym), Planetary Boundaries & Tipping Poi (Eco), Ecological Anthropology (Eco), Commons & Polycentric Governance (Eco), Extended Evolutionary Synthesis (Sym), Ecological Economics (Eco), Cultural Evolution (CS), Sustainability Transitions (Eco)
+- group 4 (3): Actor-Network Theory (Sym), More-than-Human Anthropology (Sym), Assemblage Theory & New Materialis (Sym)
+- group 5 (4): Complex Thought & Critical Complex (Soc), Complexity Sociology (Soc), Complexity & Organisation (Soc), Cynefin (Soc)
+- group 6 (1): Network Approach to Psychopatholog (CS)

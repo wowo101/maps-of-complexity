@@ -1,0 +1,1443 @@
+{
+ "\"evolutionary game theory\" OR \"evolutionary game\" OR \"evolutionarily stable strategy\" OR \"evolutionarily stable strategies\" OR (\"replicator dynamics\" AND (game OR strategy OR payoff)) OR (\"evolution of cooperation\" AND (game OR dilemma OR strategy OR reciprocity OR altruism)) OR (\"hawk-dove\" AND (game OR strategy OR strategies))": {
+  "start": 1973,
+  "window_end": 1982,
+  "matched": 122,
+  "decades": {
+   "1870": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W4237409339",
+      "year": 1877,
+      "title": "Hospital and Dispensary Management",
+      "topic": "Evolution and Genetic Dynamics",
+      "subfield": "Genetics",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "top10": false,
+      "keywords": [
+       "frequency-dependent selection",
+       "statistical queries",
+       "fitness landscape",
+       "evolutionary game theory",
+       "adaptive computation"
+      ]
+     }
+    ]
+   },
+   "1900": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W2753490017",
+      "year": 1901,
+      "title": "Tuberculosis and the Meat Supply",
+      "topic": "Tuberculosis Research and Epidemiology",
+      "subfield": "Infectious Diseases",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "tuberculosis",
+       "meat supply",
+       "evolutionarily stable strategy",
+       "basic reproduction number",
+       "host-pathogen interaction"
+      ]
+     }
+    ]
+   },
+   "1920": {
+    "count": 2,
+    "mode": "all",
+    "n": 2,
+    "works": [
+     {
+      "id": "W2109927773",
+      "year": 1920,
+      "title": "Evolutionary game theory",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "evolutionary game theory",
+       "population biology",
+       "natural selection",
+       "Nash equilibrium",
+       "multiple equilibria"
+      ]
+     },
+     {
+      "id": "W4205498995",
+      "year": 1925,
+      "title": "Necrology",
+      "topic": "Evolution and Genetic Dynamics",
+      "subfield": "Genetics",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "top10": false,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "fitness landscape",
+       "invasion fitness",
+       "host-parasite interactions",
+       "commensalism"
+      ]
+     }
+    ]
+   },
+   "1930": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W227757428",
+      "year": 1938,
+      "title": "Der indikator",
+      "topic": "Environmental Sustainability in Business",
+      "subfield": "Marketing",
+      "field": "Business, Management and Accounting",
+      "top10": false,
+      "keywords": [
+       "greenwashing",
+       "government regulation",
+       "green innovation",
+       "evolutionary game theory",
+       "evolutionarily stable strategy"
+      ]
+     }
+    ]
+   },
+   "1950": {
+    "count": 2,
+    "mode": "all",
+    "n": 2,
+    "works": [
+     {
+      "id": "W4236187537",
+      "year": 1954,
+      "title": "Step function potentiometer for toraue amplification devices",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "torque enhancement"
+      ]
+     },
+     {
+      "id": "W4254822677",
+      "year": 1954,
+      "title": "Television eye is firewatcher",
+      "topic": "Conservation, Biodiversity, and Resource Management",
+      "subfield": "Global and Planetary Change",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "joint forest management",
+       "forest resource use",
+       "illegal logging",
+       "evolutionarily stable strategy",
+       "Nash equilibrium"
+      ]
+     }
+    ]
+   },
+   "1970": {
+    "count": 45,
+    "mode": "sample",
+    "seed": 20261012,
+    "n": 40,
+    "works": [
+     {
+      "id": "W2089607730",
+      "year": 1978,
+      "title": "A model of mate desertion",
+      "topic": "Animal Behavior and Reproduction",
+      "subfield": "Ecology, Evolution, Behavior and Systematics",
+      "field": "Agricultural and Biological Sciences",
+      "top10": true,
+      "keywords": [
+       "parental investment",
+       "evolutionarily stable strategy",
+       "sex ratio",
+       "brood rearing",
+       "parental care"
+      ]
+     },
+     {
+      "id": "W2015676594",
+      "year": 1978,
+      "title": "Tree frog choruses: A mixed evolutionarily stable strategy?",
+      "topic": "Animal Behavior and Reproduction",
+      "subfield": "Ecology, Evolution, Behavior and Systematics",
+      "field": "Agricultural and Biological Sciences",
+      "top10": false,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "tree frogs",
+       "mixed strategies",
+       "population diversity",
+       "environmental variability"
+      ]
+     },
+     {
+      "id": "W2018152301",
+      "year": 1977,
+      "title": "Stable equilibrium strategies and penalty functions in a game of attrition",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "animal conflict",
+       "penalty method",
+       "display time",
+       "cost function"
+      ]
+     },
+     {
+      "id": "W2108312548",
+      "year": 1979,
+      "title": "Game theory and the evolution of behaviour",
+      "topic": "Animal Behavior and Reproduction",
+      "subfield": "Ecology, Evolution, Behavior and Systematics",
+      "field": "Agricultural and Biological Sciences",
+      "top10": true,
+      "keywords": [
+       "game theory",
+       "mixed strategies",
+       "evolutionarily stable strategy",
+       "frequency-dependent selection",
+       "conditional strategies"
+      ]
+     },
+     {
+      "id": "W2151883928",
+      "year": 1978,
+      "title": "In defence of models",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "game theory",
+       "population biology",
+       "genetic variation",
+       "population diversity"
+      ]
+     },
+     {
+      "id": "W2076271056",
+      "year": 1979,
+      "title": "Kleptoparasitism in birds",
+      "topic": "Animal Behavior and Reproduction",
+      "subfield": "Ecology, Evolution, Behavior and Systematics",
+      "field": "Agricultural and Biological Sciences",
+      "top10": true,
+      "keywords": [
+       "kleptoparasitism",
+       "birds",
+       "social parasitism",
+       "trophic interactions",
+       "frequency-dependent selection"
+      ]
+     },
+     {
+      "id": "W2069178265",
+      "year": 1978,
+      "title": "Can America compete in the world auto market?",
+      "topic": "Economic Theory and Institutions",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "automobile market",
+       "bifurcation diagrams",
+       "design standards",
+       "replicator dynamics",
+       "market competition"
+      ]
+     },
+     {
+      "id": "W2160143828",
+      "year": 1977,
+      "title": "Some observations on the evolution of reproductive rate and competitive ability in flowering plants",
+      "topic": "Evolution and Genetic Dynamics",
+      "subfield": "Genetics",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "top10": false,
+      "keywords": [
+       "flowering phenology",
+       "climate change",
+       "light competition",
+       "size-asymmetric competition",
+       "energy allocation"
+      ]
+     },
+     {
+      "id": "W2746139556",
+      "year": 1979,
+      "title": "",
+      "topic": "Action Observation and Synchronization",
+      "subfield": "Social Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "language evolution",
+       "face-to-face communication",
+       "embodied interaction",
+       "multimodal interaction",
+       "evolutionarily stable strategy"
+      ]
+     },
+     {
+      "id": "W2055618707",
+      "year": 1978,
+      "title": "A generalized war of attrition",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "war of attrition",
+       "animal conflict",
+       "evolutionarily stable strategy",
+       "contest duration",
+       "injuries"
+      ]
+     },
+     {
+      "id": "W2028993519",
+      "year": 1978,
+      "title": "Cheating in evolutionary games",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "cheating strategies",
+       "evolutionary game theory",
+       "evolutionarily stable strategy",
+       "transient evolution",
+       "orthogenesis"
+      ]
+     },
+     {
+      "id": "W2105973197",
+      "year": 1974,
+      "title": "The theory of games and the evolution of animal conflicts",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "animal conflict",
+       "evolution of behavior",
+       "game theory",
+       "evolutionarily stable strategy",
+       "display devices"
+      ]
+     },
+     {
+      "id": "W1988488661",
+      "year": 1979,
+      "title": "Evolutionary equilibrium strategies",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolutionary stability",
+       "evolutionarily stable strategy",
+       "strong stability",
+       "weak stability",
+       "war of attrition"
+      ]
+     },
+     {
+      "id": "W2076907514",
+      "year": 1978,
+      "title": "An evolutionary optimization principle",
+      "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+      "subfield": "Public Health, Environmental and Occupational Health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "evolutionary optimization",
+       "density dependence",
+       "population size",
+       "differential equation model"
+      ]
+     },
+     {
+      "id": "W1987073414",
+      "year": 1978,
+      "title": "An evaluation of Maynard Smith's models of sexual strategies",
+      "topic": "Animal Behavior and Reproduction",
+      "subfield": "Ecology, Evolution, Behavior and Systematics",
+      "field": "Agricultural and Biological Sciences",
+      "top10": false,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "sexual strategies",
+       "game theory",
+       "population biology",
+       "genetic variation"
+      ]
+     },
+     {
+      "id": "W2028798910",
+      "year": 1978,
+      "title": "Evolutionary stable strategies and game dynamics",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "matrix games",
+       "game dynamics",
+       "reproductive rate",
+       "nonlinear differential equations"
+      ]
+     },
+     {
+      "id": "W2069380001",
+      "year": 1979,
+      "title": "Putting the diluting effect into inclusive fitness",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "inclusive fitness",
+       "replicator equation",
+       "evolutionary stability",
+       "Nash equilibrium",
+       "interior equilibria"
+      ]
+     },
+     {
+      "id": "W4247856602",
+      "year": 1975,
+      "title": "Editorial board",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "evolution of cooperation",
+       "social networks",
+       "gossip",
+       "indirect reciprocity",
+       "sanctioning"
+      ]
+     },
+     {
+      "id": "W1999663998",
+      "year": 1979,
+      "title": "Models of parent-offspring conflict. III. Intra-brood conflict",
+      "topic": "Animal Behavior and Reproduction",
+      "subfield": "Ecology, Evolution, Behavior and Systematics",
+      "field": "Agricultural and Biological Sciences",
+      "top10": true,
+      "keywords": [
+       "parent-offspring conflict",
+       "sibling competition",
+       "solicitation",
+       "evolutionarily stable strategy",
+       "resource allocation"
+      ]
+     },
+     {
+      "id": "W2047462653",
+      "year": 1974,
+      "title": "Random temporal variation in selection intensities: Case of large population size",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolution of cooperation",
+       "fixation probability",
+       "multiplayer games",
+       "social dilemmas",
+       "large population size"
+      ]
+     },
+     {
+      "id": "W2053524321",
+      "year": 1979,
+      "title": "On evolutionarily stable strategies in populations with subpopulations having isolated strategy repertoires",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "subpopulations",
+       "mixed strategies",
+       "population structure"
+      ]
+     },
+     {
+      "id": "W2078475358",
+      "year": 1979,
+      "title": "An evolutionarily stable strategy approach to indiscriminate spite",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "spite",
+       "evolutionarily stable strategy",
+       "kin selection",
+       "relatedness",
+       "resource competition"
+      ]
+     },
+     {
+      "id": "W2037461446",
+      "year": 1978,
+      "title": "An ESS for the sex ratio in animals, with particular reference to the social hymenoptera",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "sex ratio",
+       "social Hymenoptera",
+       "investment rate",
+       "haplodiploidy"
+      ]
+     },
+     {
+      "id": "W1987308483",
+      "year": 1977,
+      "title": "Competition with an evolutionary stable strategy",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "competition (biology)",
+       "population stability",
+       "mutation-selection balance",
+       "contest competition"
+      ]
+     },
+     {
+      "id": "W2057316261",
+      "year": 1978,
+      "title": "Evolutionarily stable strategies and the evolution of life history strategies: I. Density dependent models",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "life history strategies",
+       "density dependence",
+       "invasion analysis",
+       "competitive stability"
+      ]
+     },
+     {
+      "id": "W1968634343",
+      "year": 1976,
+      "title": "The logic of asymmetric contests",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "asymmetric contests",
+       "evolutionarily stable strategy",
+       "behavioral strategies",
+       "mixed strategies",
+       "polymorphism"
+      ]
+     },
+     {
+      "id": "W2008721348",
+      "year": 1978,
+      "title": "On the applicability of game theory to evolution",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "game theory",
+       "population biology",
+       "genetic variation",
+       "population diversity"
+      ]
+     },
+     {
+      "id": "W2094755701",
+      "year": 1979,
+      "title": "Length and evolutionary stability of food chains",
+      "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+      "subfield": "Public Health, Environmental and Occupational Health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "food chain length",
+       "trophic levels",
+       "evolutionary stability",
+       "evolutionarily stable strategy",
+       "food webs"
+      ]
+     },
+     {
+      "id": "W2320445660",
+      "year": 1978,
+      "title": "Do Grazers Maximize Individual Plant Fitness?",
+      "topic": "Insect-Plant Interactions and Control",
+      "subfield": "Insect Science",
+      "field": "Agricultural and Biological Sciences",
+      "top10": true,
+      "keywords": [
+       "grazing",
+       "plant fitness",
+       "evolutionarily stable strategy",
+       "plant palatability",
+       "r-strategists"
+      ]
+     },
+     {
+      "id": "W4235796683",
+      "year": 1973,
+      "title": "NEW LIGHT CAST ON MOLECULAR EVOLUTION",
+      "topic": "Origins and Evolution of Life",
+      "subfield": "Astronomy and Astrophysics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "RNA bacteriophages",
+       "RNA sequence determination",
+       "RNA replication",
+       "complementary strands",
+       "molecular evolution"
+      ]
+     },
+     {
+      "id": "W1989322598",
+      "year": 1978,
+      "title": "Models of parent-offspring conflict. I. Monogamy",
+      "topic": "Animal Behavior and Reproduction",
+      "subfield": "Ecology, Evolution, Behavior and Systematics",
+      "field": "Agricultural and Biological Sciences",
+      "top10": true,
+      "keywords": [
+       "parent-offspring conflict",
+       "monogamy",
+       "parental investment",
+       "evolutionarily stable strategy",
+       "allele frequency dynamics"
+      ]
+     },
+     {
+      "id": "W2082979411",
+      "year": 1978,
+      "title": "Competition, kin selection, and evolutionary stable strategies",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "kin selection",
+       "competition theory",
+       "dynamic game model",
+       "strategic stability"
+      ]
+     },
+     {
+      "id": "W2016884377",
+      "year": 1978,
+      "title": "Some models of the evolution of altruistic behaviour between siblings",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "altruism",
+       "kin selection",
+       "parental manipulation",
+       "siblings",
+       "benefit-cost ratio"
+      ]
+     },
+     {
+      "id": "W2037584321",
+      "year": 1978,
+      "title": "Random evolutionarily stable strategies",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "competitive equilibrium",
+       "Mendelian genetics",
+       "population dynamics",
+       "genetic dynamics"
+      ]
+     },
+     {
+      "id": "W2077856214",
+      "year": 1979,
+      "title": "A note on evolutionary stable strategies and game dynamics",
+      "topic": "Climate Change Policy and Economics",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "blue carbon",
+       "carbon sequestration",
+       "evolutionary game theory",
+       "stakeholder collaboration",
+       "government subsidies"
+      ]
+     },
+     {
+      "id": "W1993118237",
+      "year": 1979,
+      "title": "Joint Nesting in a Digger Wasp as an Evolutionarily Stable Preadaptation To Social Life",
+      "topic": "Insect and Arachnid Ecology and Behavior",
+      "subfield": "Genetics",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "top10": false,
+      "keywords": [
+       "digger wasps",
+       "evolution of sociality",
+       "preadaptation",
+       "evolutionarily stable strategy",
+       "mixed strategies"
+      ]
+     },
+     {
+      "id": "W1964257800",
+      "year": 1979,
+      "title": "The hawk-dove game played between relatives",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "hawk-dove game",
+       "relatedness",
+       "evolutionarily stable strategy",
+       "kin selection",
+       "mixed strategies"
+      ]
+     },
+     {
+      "id": "W1972568322",
+      "year": 1977,
+      "title": "The evolutionary restriction of aggression within a species: A game theory analysis",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "aggression",
+       "evolutionarily stable strategy",
+       "intraspecific conflict",
+       "agonistic behavior",
+       "heterogeneous populations"
+      ]
+     },
+     {
+      "id": "W2016927256",
+      "year": 1979,
+      "title": "Evolutionarily stable nesting strategy in a digger wasp",
+      "topic": "Animal Behavior and Reproduction",
+      "subfield": "Ecology, Evolution, Behavior and Systematics",
+      "field": "Agricultural and Biological Sciences",
+      "top10": true,
+      "keywords": [
+       "digger wasps",
+       "evolutionarily stable strategy",
+       "mixed strategy equilibrium",
+       "frequency-dependent selection",
+       "burrow sharing"
+      ]
+     },
+     {
+      "id": "W2073099832",
+      "year": 1977,
+      "title": "The concept of ecotechnologies and ecocommunities",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "evolution of cooperation",
+       "product assortment",
+       "public goods game",
+       "cohabitation",
+       "social norms"
+      ]
+     }
+    ]
+   },
+   "1980": {
+    "count": 70,
+    "mode": "sample",
+    "seed": 20261012,
+    "n": 40,
+    "works": [
+     {
+      "id": "W2092631142",
+      "year": 1980,
+      "title": "An evolutionarily stable strategy model for randomly mating diploid populations",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "panmixia",
+       "diploid populations",
+       "sexual reproduction",
+       "parthenogenesis"
+      ]
+     },
+     {
+      "id": "W2009531738",
+      "year": 1981,
+      "title": "On the applicability of game theory to evolution: A response",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "game theory",
+       "population biology",
+       "genetic variation",
+       "population diversity"
+      ]
+     },
+     {
+      "id": "W170283562",
+      "year": 1982,
+      "title": "Theory of Evolution: Strategic Aspects",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "evolutionary game theory",
+       "natural selection",
+       "evolutionarily stable strategy",
+       "hawk-dove game",
+       "mixed strategies"
+      ]
+     },
+     {
+      "id": "W2009479360",
+      "year": 1982,
+      "title": "Towards a genetic theory for the evolution of the sex ratio III. Parental and sibling control of brood investment ratio under partial sib-mating",
+      "topic": "Animal Behavior and Reproduction",
+      "subfield": "Ecology, Evolution, Behavior and Systematics",
+      "field": "Agricultural and Biological Sciences",
+      "top10": true,
+      "keywords": [
+       "sex ratio evolution",
+       "parental control",
+       "sibling controls",
+       "haplodiploidy",
+       "diploidy"
+      ]
+     },
+     {
+      "id": "W2046920153",
+      "year": 1980,
+      "title": "Oscillations of frequency in batesian mimics, hawks and doves, and other simple frequency dependent polymorphisms",
+      "topic": "Evolution and Genetic Dynamics",
+      "subfield": "Genetics",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "top10": false,
+      "keywords": [
+       "frequency-dependent selection",
+       "internal equilibrium",
+       "boundary equilibrium",
+       "oscillations",
+       "limit cycles"
+      ]
+     },
+     {
+      "id": "W1964443441",
+      "year": 1982,
+      "title": "Evolutionarily stable levels of altruism in haploid and diploid species",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolution of altruism",
+       "inclusive fitness",
+       "diploid species",
+       "evolutionarily stable strategy",
+       "Hamilton's rule"
+      ]
+     },
+     {
+      "id": "W2323424255",
+      "year": 1981,
+      "title": "Multi-species population models and evolutionarily stable strategies",
+      "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+      "subfield": "Public Health, Environmental and Occupational Health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "matrix population models",
+       "population stability",
+       "intraspecific competition"
+      ]
+     },
+     {
+      "id": "W2496746093",
+      "year": 1982,
+      "title": "The basic model",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "evolutionary game theory",
+       "evolutionarily stable strategy",
+       "behavioral phenotypes",
+       "natural selection",
+       "animal behavior"
+      ]
+     },
+     {
+      "id": "W2006399376",
+      "year": 1982,
+      "title": "Recurrence of the unfit",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolutionary game theory",
+       "geometric mean",
+       "strategy frequency",
+       "population dynamics"
+      ]
+     },
+     {
+      "id": "W932002484",
+      "year": 1982,
+      "title": "Mixed strategies – I. A classification of mechanisms",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "mixed strategies",
+       "evolutionarily stable strategy",
+       "symmetric games",
+       "genetic evolution",
+       "individual learning"
+      ]
+     },
+     {
+      "id": "W1964137737",
+      "year": 1981,
+      "title": "Dynamics of the evolution of animal conflicts",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "animal conflict",
+       "evolutionarily stable strategy",
+       "structural instability",
+       "mixed strategies",
+       "pecking order"
+      ]
+     },
+     {
+      "id": "W2032290533",
+      "year": 1980,
+      "title": "GENETIC ANALYSIS OF A POPULATION OF TRIBOLIUM : VII. STABILITY: RESPONSE TO GENETIC AND DEMOGRAPHIC PERTURBATIONS",
+      "topic": "Evolution and Genetic Dynamics",
+      "subfield": "Genetics",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "top10": false,
+      "keywords": [
+       "Tribolium castaneum",
+       "population stability",
+       "ecosystem stability",
+       "genetic stability",
+       "allele frequency"
+      ]
+     },
+     {
+      "id": "W2025413052",
+      "year": 1981,
+      "title": "Evolutionary limits to the frequency of aggression between related or unrelated conspecifics in diploid species with simple mendelian inheritance",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "aggression",
+       "kin selection",
+       "relatedness",
+       "evolutionarily stable strategy",
+       "diploids"
+      ]
+     },
+     {
+      "id": "W2323208028",
+      "year": 1982,
+      "title": "Mutations, perturbations and evolutionarily stable strategies",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "mixed strategies",
+       "population diversity",
+       "third-order approximation",
+       "competitive strategy"
+      ]
+     },
+     {
+      "id": "W4230340715",
+      "year": 1980,
+      "title": "Minicomputers",
+      "topic": "Complex Network Analysis Techniques",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "vaccination strategies",
+       "SIRV model",
+       "evolutionary game theory",
+       "node importance",
+       "mandatory vaccination"
+      ]
+     },
+     {
+      "id": "W2090363546",
+      "year": 1981,
+      "title": "Ionic influence on human erythrocyte catechol-O-methyltransferase activity",
+      "topic": "Pharmacogenetics and Drug Metabolism",
+      "subfield": "Pharmacology",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "top10": false,
+      "keywords": [
+       "catechol-O-methyltransferase",
+       "human erythrocytes",
+       "ion effects",
+       "enzyme activity",
+       "cooperative behavior"
+      ]
+     },
+     {
+      "id": "W2115413512",
+      "year": 1982,
+      "title": "The Evolution of Peptide Hormones",
+      "topic": "Neuropeptides and Animal Physiology",
+      "subfield": "Cellular and Molecular Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "peptide hormones",
+       "biochemical reaction networks",
+       "brain hormones",
+       "game theory",
+       "evolution of cooperation"
+      ]
+     },
+     {
+      "id": "W2082574198",
+      "year": 1982,
+      "title": "Vertebrate Pollination and the Maintenance of Dioecism in Freycinetia",
+      "topic": "Plant and animal studies",
+      "subfield": "Ecology, Evolution, Behavior and Systematics",
+      "field": "Agricultural and Biological Sciences",
+      "top10": true,
+      "keywords": [
+       "dioecy",
+       "Pteropus samoensis",
+       "lianas",
+       "staminate inflorescence",
+       "evolutionarily stable strategy"
+      ]
+     },
+     {
+      "id": "W2326454477",
+      "year": 1980,
+      "title": "Conditions for evolutionarily stable strategies",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "necessary and sufficient conditions",
+       "game theory",
+       "matrix games",
+       "population dynamics"
+      ]
+     },
+     {
+      "id": "W1976905554",
+      "year": 1980,
+      "title": "Being honest about one's intentions: An evolutionary stable strategy for animal conflicts",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "individual recognition",
+       "animal conflict",
+       "conflict resolution",
+       "evolutionarily stable strategy",
+       "threat display"
+      ]
+     },
+     {
+      "id": "W1607626771",
+      "year": 1982,
+      "title": "Introduction",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "evolutionary game theory",
+       "scientific models",
+       "phenotypic evolution",
+       "frequency-dependent fitness",
+       "dispersal behavior"
+      ]
+     },
+     {
+      "id": "W2080429941",
+      "year": 1982,
+      "title": "The asymmetric war of attrition",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "territorial disputes",
+       "evolutionarily stable strategy",
+       "incomplete information",
+       "escalation",
+       "contest theory"
+      ]
+     },
+     {
+      "id": "W2312315180",
+      "year": 1982,
+      "title": "Strategy stability in complex randomly mating diploid populations",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "strategy stability",
+       "evolutionarily stable strategy",
+       "Lyapunov function",
+       "mean convergence",
+       "parthenogenesis"
+      ]
+     },
+     {
+      "id": "W2001928428",
+      "year": 1980,
+      "title": "Dung fly struggles: A test of the war of attrition",
+      "topic": "Animal Behavior and Reproduction",
+      "subfield": "Ecology, Evolution, Behavior and Systematics",
+      "field": "Agricultural and Biological Sciences",
+      "top10": true,
+      "keywords": [
+       "war of attrition",
+       "Scatophaga stercoraria",
+       "dung flies",
+       "contest duration",
+       "evolutionarily stable strategy"
+      ]
+     },
+     {
+      "id": "W605857605",
+      "year": 1982,
+      "title": "Asymmetric games – I. Ownership",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "asymmetric contests",
+       "ownership",
+       "territorial contests",
+       "hawk-dove game",
+       "escalation"
+      ]
+     },
+     {
+      "id": "W2075906050",
+      "year": 1982,
+      "title": "A review of selected sociobiological principles: Application to hominid evolution",
+      "topic": "Evolutionary Psychology and Human Behavior",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "hominid evolution",
+       "sociobiology",
+       "intergroup conflict",
+       "intergroup relations",
+       "weapons"
+      ]
+     },
+     {
+      "id": "W2332209591",
+      "year": 1980,
+      "title": "The behaviour of strategy-frequencies in Parker's model",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "strategy frequency",
+       "payoff matrix",
+       "regular matrices"
+      ]
+     },
+     {
+      "id": "W1993661471",
+      "year": 1980,
+      "title": "An evolutionary model of female dominance relations in primates",
+      "topic": "Primate Behavior and Ecology",
+      "subfield": "Social Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "primate social organization",
+       "rhesus monkeys",
+       "individual selection",
+       "kin selection",
+       "reproductive value"
+      ]
+     },
+     {
+      "id": "W1974781425",
+      "year": 1980,
+      "title": "A note on evolutionarily stable strategies in asymmetric animal conflicts",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "information asymmetry",
+       "pure strategies",
+       "incomplete information"
+      ]
+     },
+     {
+      "id": "W1975105320",
+      "year": 1981,
+      "title": "Learning the evolutionarily stable strategy",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "learning rules",
+       "animal learning",
+       "memory decay"
+      ]
+     },
+     {
+      "id": "W2088281658",
+      "year": 1980,
+      "title": "The evolution of territory size—some ESS models",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "territory size",
+       "evolutionarily stable strategy",
+       "frequency-dependent selection",
+       "territoriality",
+       "fecundity"
+      ]
+     },
+     {
+      "id": "W1987927501",
+      "year": 1980,
+      "title": "Do digger wasps commit the concorde fallacy?",
+      "topic": "Animal Behavior and Reproduction",
+      "subfield": "Ecology, Evolution, Behavior and Systematics",
+      "field": "Agricultural and Biological Sciences",
+      "top10": true,
+      "keywords": [
+       "digger wasps",
+       "nest defense",
+       "female competition",
+       "evolutionarily stable strategy",
+       "optimality models"
+      ]
+     },
+     {
+      "id": "W7209271782",
+      "year": 1980,
+      "title": "Interface Journal vol 7, no 1, May 1980",
+      "topic": null,
+      "subfield": null,
+      "field": null,
+      "top10": false,
+      "keywords": [
+       "phloem transport",
+       "mathematical modeling of biological systems",
+       "simulation",
+       "evolutionarily stable strategy",
+       "diploid populations"
+      ]
+     },
+     {
+      "id": "W2015587432",
+      "year": 1982,
+      "title": "Evolutionarily stable strategies for localized dispersal in two dimensions",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolutionarily stable strategy",
+       "island model",
+       "dispersal distance",
+       "seed dispersal",
+       "pollen dispersal"
+      ]
+     },
+     {
+      "id": "W2028976445",
+      "year": 1981,
+      "title": "Role assessment, reserve strategy, and acquisition of information in asymmetric animal conflicts",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "animal contests",
+       "asymmetric contests",
+       "evolutionarily stable strategy",
+       "war of attrition",
+       "information acquisition"
+      ]
+     },
+     {
+      "id": "W2062663664",
+      "year": 1981,
+      "title": "The Evolution of Cooperation",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "evolution of cooperation",
+       "reciprocity",
+       "evolutionarily stable strategy",
+       "prisoner's dilemma",
+       "invasion resistance"
+      ]
+     },
+     {
+      "id": "W3142489668",
+      "year": 1980,
+      "title": "Evolutionary Game Theory",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "evolutionary game theory",
+       "frequency-dependent fitness",
+       "phenotype evolution",
+       "evolutionary stability",
+       "breeding system"
+      ]
+     },
+     {
+      "id": "W2330009956",
+      "year": 1982,
+      "title": "Exponential Families and Game Dynamics",
+      "topic": "Game Theory and Applications",
+      "subfield": "Management Science and Operations Research",
+      "field": "Decision Sciences",
+      "top10": false,
+      "keywords": [
+       "exponential family",
+       "symmetric games",
+       "evolutionary game theory",
+       "game dynamics",
+       "payoff matrix"
+      ]
+     },
+     {
+      "id": "W2014632128",
+      "year": 1982,
+      "title": "The scanning behavior of juncos: A game-theoretical approach",
+      "topic": "Evolutionary Game Theory and Cooperation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "junco",
+       "scanning behavior",
+       "predator avoidance",
+       "feeding rate",
+       "game theory"
+      ]
+     },
+     {
+      "id": "W1999565632",
+      "year": 1980,
+      "title": "Sociobiology, culture and economic theory",
+      "topic": "Economic Theory and Institutions",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "evolutionary economics",
+       "sociobiology",
+       "bounded rationality",
+       "economic growth",
+       "economic development"
+      ]
+     }
+    ]
+   }
+  },
+  "complete": true
+ }
+}

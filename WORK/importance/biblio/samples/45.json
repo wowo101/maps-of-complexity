@@ -1,0 +1,2024 @@
+{
+ "\"actor-network theory\" OR \"actor network theory\" OR \"sociology of translation\" OR \"obligatory passage point\" OR actant OR actants": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"actor network theory\" OR stemmed \"actor-network theory\" OR stemmed \"obligatory passage point\" OR stemmed \"sociology of translation\" OR actant OR actants);\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2089942215",
+     "year": 1973,
+     "title": "Solid Phase Synthesis. Evidence for and Quantification of Intra res in Reactions",
+     "topic": "Chemical Synthesis and Analysis",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "intramolecular reactions",
+      "divinylbenzene copolymer",
+      "Dieckmann cyclization",
+      "site-site interactions",
+      "anhydride formation"
+     ]
+    },
+    {
+     "id": "W2614429873",
+     "year": 1977,
+     "title": "Structural Analysis of Narrative by Jean Calloud, and: What is Structural Exegesis? by Daniel Patte",
+     "topic": "Biblical Studies and Interpretation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "narrative structure",
+      "actantial roles",
+      "narrative characters",
+      "biblical exegesis",
+      "structuralism"
+     ]
+    },
+    {
+     "id": "W2502091533",
+     "year": 1972,
+     "title": "7. LA DÉRIVATION ET LA TAXINOMIE DES SIGNES ARTICULÉS OU LES ACTANTS DU RÉCIT GRAMMATICAL",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "derivations",
+      "taxonomic classification"
+     ]
+    },
+    {
+     "id": "W7209961444",
+     "year": 1954,
+     "title": "North American Aviation Report NAA-SR-869",
+     "topic": "Radioactive element chemistry and processing",
+     "field": "Chemistry",
+     "keywords": [
+      "thorium dioxide",
+      "thorium oxalate",
+      "thorium fluoride",
+      "peptization",
+      "electrodialysis"
+     ]
+    },
+    {
+     "id": "W4245513517",
+     "year": 1970,
+     "title": "Imagines Academiae",
+     "topic": "Philosophy, History, and Historiography",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "collective action",
+      "academic policy",
+      "social network theory",
+      "actor-network theory",
+      "historiography"
+     ]
+    },
+    {
+     "id": "W2320903812",
+     "year": 1932,
+     "title": "The autoxidation of dialuric acid",
+     "topic": "Free Radicals and Antioxidants",
+     "field": "Chemistry",
+     "keywords": [
+      "dialuric acid",
+      "autoxidation",
+      "oxidation kinetics",
+      "electrode potential",
+      "alloxan"
+     ]
+    },
+    {
+     "id": "W1980027128",
+     "year": 1979,
+     "title": "Solubilization properties of nonionic surfactant-polymeric acid complexes",
+     "topic": "Surfactants and Colloidal Systems",
+     "field": "Chemistry",
+     "keywords": [
+      "solubilization",
+      "nonionic surfactants",
+      "polyoxyethylene surfactants",
+      "poly(acrylic acid)",
+      "poly(methacrylic acid)"
+     ]
+    },
+    {
+     "id": "W4252448252",
+     "year": 1961,
+     "title": "Ion Exchange Dries Organic Liquids",
+     "topic": "Polymer Synthesis and Characterization",
+     "field": "Materials Science",
+     "keywords": [
+      "ion exchange resins",
+      "solvent drying",
+      "desiccants",
+      "water removal",
+      "polymerization solvent"
+     ]
+    },
+    {
+     "id": "W4251144045",
+     "year": 1978,
+     "title": "Correlation in statistical theory of liquid crystals",
+     "topic": "Liquid Crystal Research Advancements",
+     "field": "Materials Science",
+     "keywords": [
+      "liquid crystals",
+      "correlation",
+      "Indonesian SMEs",
+      "social media adoption",
+      "Facebook"
+     ]
+    },
+    {
+     "id": "W2620115474",
+     "year": 1970,
+     "title": "Teologi som ulike biter og deler. Ti år med trosopplæring i Den norske kirke",
+     "topic": "Contemporary Christian Leadership and Education",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Norwegian Church",
+      "religious education",
+      "actor-network theory",
+      "syncretism",
+      "autoethnography"
+     ]
+    },
+    {
+     "id": "W4253751310",
+     "year": 1961,
+     "title": "Cardiac resuscitation",
+     "topic": "Cardiac Arrest and Resuscitation",
+     "field": "Medicine",
+     "keywords": [
+      "cardiopulmonary resuscitation",
+      "cardiac arrest",
+      "history of resuscitation",
+      "patient selection for surgery",
+      "medical technology"
+     ]
+    },
+    {
+     "id": "W2323096446",
+     "year": 1933,
+     "title": "Standard states for bomb calorimetry",
+     "topic": "Chemical Thermodynamics and Molecular Structure",
+     "field": "Chemistry",
+     "keywords": [
+      "bomb calorimetry",
+      "standard states",
+      "calorific value",
+      "benzoic acid",
+      "oxygen concentration"
+     ]
+    },
+    {
+     "id": "W7115350153",
+     "year": 1911,
+     "title": "Procès-verbal d'assemblée de la commune de Morey (Haute-Saône) actant sa régénération et son unité, lors de la séance du 19 brumaire an II (9 novembre 1793)",
+     "topic": "European Political History Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "municipal assemblies",
+      "French Revolution",
+      "National Convention",
+      "Year II",
+      "local government"
+     ]
+    },
+    {
+     "id": "W2595289390",
+     "year": 1969,
+     "title": "Effect of malachite green in presence of surface actants",
+     "topic": "Antimicrobial agents and applications",
+     "field": "Chemistry",
+     "keywords": [
+      "malachite green",
+      "Neurospora crassa",
+      "mycelial growth inhibition",
+      "surfactants",
+      "Tween 40"
+     ]
+    },
+    {
+     "id": "W2321686094",
+     "year": 1959,
+     "title": "FROM MAX WEBER: ESSAYS IN SOCIOLOGY. Edited, translated, and with an introduction by H. H. Gerth and C. Wright Mills; COMMUNITY AND SOCIETY (GEMEINSCHAFT UND GESELLSCHAFT). By Ferdinand Tonnies and SYSTEMATIC SOCIOLOGY: AN INTRODUCTION TO THE STUDY OF SOCIETY. By Karl Mannheim",
+     "topic": "Weber, Simmel, Sociological Theory",
+     "field": "Social Sciences",
+     "keywords": [
+      "Max Weber",
+      "Ferdinand Tönnies",
+      "Karl Mannheim",
+      "community and society",
+      "Gemeinschaft und Gesellschaft"
+     ]
+    },
+    {
+     "id": "W2585431035",
+     "year": 1970,
+     "title": "The interactive museum and its non-human actants",
+     "topic": "Museums and Cultural Heritage",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "interactive museum",
+      "interactive learning technologies",
+      "non-human actors",
+      "power and discipline",
+      "interactive displays"
+     ]
+    },
+    {
+     "id": "W2094609651",
+     "year": 1970,
+     "title": "Salt-Bath Process for the Chemical Finishing of Cotton",
+     "topic": "Dyeing and Modifying Textile Fibers",
+     "field": "Engineering",
+     "keywords": [
+      "salt baths",
+      "chemical finishing",
+      "cotton fabric",
+      "sodium sulfate",
+      "heat transfer media"
+     ]
+    },
+    {
+     "id": "W7144177768",
+     "year": 1975,
+     "title": "Zur syntaktischen Valenz des deutschen Verbs",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "syntactic valency",
+      "German verbs",
+      "actants",
+      "Tesnière",
+      "German grammar"
+     ]
+    },
+    {
+     "id": "W645451377",
+     "year": 1979,
+     "title": "Relations prédicat-actant(s) dans des langues de types divers",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "actants",
+      "cross-linguistic comparison",
+      "verb semantics",
+      "argument structure"
+     ]
+    },
+    {
+     "id": "W7115203770",
+     "year": 1913,
+     "title": "Procès-verbal actant la réception de la renonciation du citoyen Guignet, lors de la séance du 24 frimaire an II (14 décembre 1793)",
+     "topic": "European Political History Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "nationality renunciation",
+      "French Revolution",
+      "National Convention",
+      "citizenship",
+      "Year II"
+     ]
+    },
+    {
+     "id": "W2560750498",
+     "year": 1967,
+     "title": "La Structure des actants du récit",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "actants",
+      "narrative structure",
+      "narrative theory"
+     ]
+    },
+    {
+     "id": "W4231845815",
+     "year": 1908,
+     "title": "Discussion",
+     "topic": "Water Treatment and Disinfection",
+     "field": "Environmental Science",
+     "keywords": [
+      "drinking water treatment",
+      "nitric acid purification",
+      "nitric oxide removal",
+      "water softening",
+      "bacterial survival in water"
+     ]
+    },
+    {
+     "id": "W1147918463",
+     "year": 1971,
+     "title": "The catalytic reduction of calcium sulfate",
+     "topic": "Industrial Gas Emission Control",
+     "field": "Engineering",
+     "keywords": [
+      "calcium sulfide",
+      "ferric oxide catalyst",
+      "gypsum",
+      "elemental sulfur production",
+      "carbon monoxide reduction"
+     ]
+    },
+    {
+     "id": "W2070258829",
+     "year": 1973,
+     "title": "Présentation d'un dictionnaire contextuel de français pour les sciences de la terre",
+     "topic": "Lexicography and Language Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "French language",
+      "geological terminology",
+      "concordance",
+      "distributional analysis",
+      "actants"
+     ]
+    },
+    {
+     "id": "W2786709126",
+     "year": 1970,
+     "title": "SHELTERS, RAIDS, INVASIONS: PRACTICE OF INHABITANTS COEXISTENCE WITH ALCOHOL IN CHUKOTKA VILLAGE SETTLEMENTS. STRATEGIES FOR PROBLEM MINIMIZATION",
+     "topic": "Indigenous Studies and Ecology",
+     "field": "Health Professions",
+     "keywords": [
+      "alcohol consumption",
+      "alcoholism",
+      "indigenous peoples",
+      "Chukotka",
+      "gender roles"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"actor network theory\" OR stemmed \"actor-network theory\" OR stemmed \"obligatory passage point\" OR stemmed \"sociology of translation\" OR actant OR actants);\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2726116794",
+     "year": 1991,
+     "title": "L’au-delà du réel: A propos de “La mauvaise direction” d’Alain Robbe-Grillet",
+     "topic": "French Literature and Critical Theory",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Alain Robbe-Grillet",
+      "nouvelle",
+      "short stories",
+      "dream and reality",
+      "enunciation"
+     ]
+    },
+    {
+     "id": "W1606043253",
+     "year": 1993,
+     "title": "On Salience on Nouns and Verbs",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "salience",
+      "nouns",
+      "verb",
+      "actants",
+      "argumentation"
+     ]
+    },
+    {
+     "id": "W95961319",
+     "year": 1994,
+     "title": "Meaning and the machine: Toward a semiotics of interaction",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "technical objects",
+      "Peircean semiotics",
+      "actantial model",
+      "meaning",
+      "human-machine interaction"
+     ]
+    },
+    {
+     "id": "W3199670402",
+     "year": 1996,
+     "title": "Um pouco além de Thomas Kuhn",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "history of economic thought",
+      "Thomas Kuhn",
+      "scientific revolution",
+      "actor-network theory",
+      "philosophy of science"
+     ]
+    },
+    {
+     "id": "W1591360835",
+     "year": 1996,
+     "title": "Social Shaping of Information Infrastructure: On Being Specific about the Technology",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "information infrastructure",
+      "social shaping of technology",
+      "actor-network theory",
+      "information systems",
+      "standard adoption"
+     ]
+    },
+    {
+     "id": "W2004390996",
+     "year": 1993,
+     "title": "Structure de la morphologie verbale en mordve",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "verb morphology",
+      "agreement",
+      "sentence construction",
+      "Finno-Ugric languages"
+     ]
+    },
+    {
+     "id": "W425076062",
+     "year": 1999,
+     "title": "La dynamique textuelle chez Alberto Insúa : transcription, critique génétique et analyse poetique de Ha llegado el día",
+     "topic": "Spanish Literature and Culture Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "textual dynamics",
+      "genetic criticism",
+      "transcription",
+      "Second Spanish Republic",
+      "historical fiction"
+     ]
+    },
+    {
+     "id": "W1983721377",
+     "year": 1996,
+     "title": "Actor‐network theory, technology and medical sociology: an illustrative analysis of the metered dose inhaler",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "actor-network theory",
+      "relational materialism",
+      "technology and society",
+      "medical sociology",
+      "MDI"
+     ]
+    },
+    {
+     "id": "W2124277085",
+     "year": 1997,
+     "title": "E‐mail, Power and the Constitution of Organisational Reality",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "email",
+      "actor-network theory",
+      "knowledge management",
+      "employee behavior"
+     ]
+    },
+    {
+     "id": "W424544095",
+     "year": 1998,
+     "title": "Etude du systeme verbal du bardi, langue du nord-ouest australien, avec une presentation contrastive du systeme bunuba",
+     "topic": "Australian Indigenous Culture and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "verbal system",
+      "complex verbs",
+      "verb classification",
+      "person marking",
+      "aspect"
+     ]
+    },
+    {
+     "id": "W2106117860",
+     "year": 1999,
+     "title": "Towards a Sociology of Translation",
+     "topic": "Translation Studies and Practices",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "actor-network theory",
+      "book translation",
+      "core-periphery structure",
+      "language groups",
+      "translation and power"
+     ]
+    },
+    {
+     "id": "W158479261",
+     "year": 1994,
+     "title": "Le pessimisme dans l'Éducation sentimentale de Gustave Flaubert",
+     "topic": "French Literature and Poetry",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Gustave Flaubert",
+      "L'Education sentimentale",
+      "pessimism",
+      "French Revolution",
+      "love"
+     ]
+    },
+    {
+     "id": "W4231546556",
+     "year": 1993,
+     "title": "Fonction Singuliere De Deux Actants Des Recits De Madame De Lafayette",
+     "topic": "French Literature and Criticism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Madame de Lafayette",
+      "actants",
+      "narrative discourse",
+      "17th-century French literature"
+     ]
+    },
+    {
+     "id": "W2048557479",
+     "year": 1996,
+     "title": "Constructing a constructive critique of social constructionism: Finding a narrative space for the non-human",
+     "topic": "Academic and Historical Perspectives in Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "social constructionism",
+      "critique of social constructionism",
+      "reflexivity",
+      "postmodernism",
+      "linguistic turn"
+     ]
+    },
+    {
+     "id": "W2037561596",
+     "year": 1999,
+     "title": "Wind Energy in America: A History",
+     "topic": "American Environmental and Regional History",
+     "field": "Environmental Science",
+     "keywords": [
+      "wind energy",
+      "wind turbines",
+      "history of wind power",
+      "energy policy",
+      "energy regulation"
+     ]
+    },
+    {
+     "id": "W2753646692",
+     "year": 1989,
+     "title": "Les instances enoncantes dans \"le rivage des syrtes\" de julien gracq",
+     "topic": "French Literature and Critical Theory",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "enunciative instances",
+      "Le Rivage des Syrtes",
+      "Julien Gracq",
+      "assertion",
+      "French novel"
+     ]
+    },
+    {
+     "id": "W4214824835",
+     "year": 1984,
+     "title": "Oralité et solitudes",
+     "topic": "Early Modern Spanish Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Luis de Góngora",
+      "solitude",
+      "orality",
+      "poetic unity",
+      "Peregrino"
+     ]
+    },
+    {
+     "id": "W1519504824",
+     "year": 1999,
+     "title": "Where do the actants, mangles come from?",
+     "topic": "Qualitative Comparative Analysis Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "materiality",
+      "research process",
+      "actor-network theory",
+      "mangle of practice",
+      "comparative institutionalism"
+     ]
+    },
+    {
+     "id": "W1595864857",
+     "year": 1999,
+     "title": "GIS for District-Level Administration in India: Problems and Opportunities1",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "geographic information systems",
+      "government information systems",
+      "actor-network theory",
+      "contextualism",
+      "technology adoption"
+     ]
+    },
+    {
+     "id": "W2015400829",
+     "year": 1999,
+     "title": "Agency versus identity: actor‐network theory meets public relations",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "actor-network theory",
+      "agency",
+      "identity",
+      "public relations theory",
+      "power distribution"
+     ]
+    },
+    {
+     "id": "W4378893994",
+     "year": 1996,
+     "title": "Semantic Aspects of Actant Relations with Special Reference to the Derivational System of Verbs in Arabic",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Arabic verb",
+      "verb derivation",
+      "thematic roles",
+      "Arabic syntax",
+      "argument structure"
+     ]
+    },
+    {
+     "id": "W2502886274",
+     "year": 1996,
+     "title": "Zum Problem der Gegenüberstellung von „actants“ und „circonstants“",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "actants",
+      "actantial model",
+      "German syntax"
+     ]
+    },
+    {
+     "id": "W155872533",
+     "year": 1996,
+     "title": "L'approche sémiostylistique des poèmes en vers chez Rimbaud",
+     "topic": "French Literature and Poetry",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Arthur Rimbaud",
+      "verse poetry",
+      "semiotic analysis",
+      "dialectical structure",
+      "intertextuality"
+     ]
+    },
+    {
+     "id": "W2007220450",
+     "year": 1985,
+     "title": "Nous, la langue et l'interaction",
+     "topic": "Linguistics and Discourse Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "political discourse",
+      "referential ambiguity",
+      "linguistic interaction",
+      "discourse analysis",
+      "institutional identity"
+     ]
+    },
+    {
+     "id": "W4402071434",
+     "year": 1991,
+     "title": "Alternatives to the Tradition: On Actants and Signs",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "actants",
+      "signs",
+      "semiotics",
+      "structuralism"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"actor network theory\" OR stemmed \"actor-network theory\" OR stemmed \"obligatory passage point\" OR stemmed \"sociology of translation\" OR actant OR actants);\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4393041464",
+     "year": 2024,
+     "title": "We, the King: Creating Royal Legislation in the Sixteenth-Century Spanish New World",
+     "topic": "Latin American history and culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Habsburg Spain",
+      "petition system",
+      "royal decree",
+      "colonial legislation",
+      "Spanish New World"
+     ]
+    },
+    {
+     "id": "W4399205211",
+     "year": 2024,
+     "title": "Everyday lived experience and ‘carescape’ of women street vendors: Spatial Justice in Al-Hisba Marketplace, Ramallah/Al-Bireh, Palestine",
+     "topic": "Urban and sociocultural dynamics",
+     "field": "Social Sciences",
+     "keywords": [
+      "women street vendors",
+      "spatial justice",
+      "resilience",
+      "informal markets",
+      "local markets"
+     ]
+    },
+    {
+     "id": "W2969133517",
+     "year": 2019,
+     "title": "Matter in Action: What is superconductivity?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "superconductivity",
+      "scientific objects",
+      "multiple objects",
+      "scientific practice",
+      "objectivity"
+     ]
+    },
+    {
+     "id": "W4200508081",
+     "year": 2021,
+     "title": "Actor-Network Theory and Routine Dynamics",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "actor-network theory",
+      "routine dynamics",
+      "routines",
+      "collective action",
+      "actants"
+     ]
+    },
+    {
+     "id": "W7131379697",
+     "year": 2026,
+     "title": "Applying Actor-Network Theory to Design Education Incorporating Generative AI",
+     "topic": "Design Education and Practice",
+     "field": "Engineering",
+     "keywords": [
+      "generative AI in education",
+      "design education",
+      "graphic design",
+      "actor-network theory",
+      "ChatGPT"
+     ]
+    },
+    {
+     "id": "W3030543446",
+     "year": 2017,
+     "title": "TRANSFORMASI CERITA PANTUN MUNDINGLAYA DI KUSUMAHKE DALAM NASKAH DRAMA LAYANG SALAKA KARYA HADI AKS",
+     "topic": "Folklore, Mythology, and Literature Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "pantun",
+      "drama script",
+      "literary transformation",
+      "Javanese mythology",
+      "Javanese drama"
+     ]
+    },
+    {
+     "id": "W4416233234",
+     "year": 2025,
+     "title": "“The Ties that Bind and Regulate”: Social Organisation in Yam Flour Production and Distribution",
+     "topic": "Agricultural and Food Production Studies",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "yam flour",
+      "amala",
+      "food production",
+      "food distribution",
+      "social organization"
+     ]
+    },
+    {
+     "id": "W7148609291",
+     "year": 2017,
+     "title": "La lecture du comique chez le Champenois Pierre de Larivey et les auteurs français de la fin du XVIe siècle : le renouveau de la comédie et ses modèles italiens",
+     "topic": "Renaissance Literature and Culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "French comedy",
+      "Italian comedy",
+      "Pleiades",
+      "French Renaissance theatre",
+      "translation and adaptation"
+     ]
+    },
+    {
+     "id": "W4391926664",
+     "year": 2024,
+     "title": "Networked Control: Tower Houses in Ireland",
+     "topic": "Medieval European History and Architecture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "tower house",
+      "West Cork",
+      "actor-network theory",
+      "late medieval architecture",
+      "maritime culture"
+     ]
+    },
+    {
+     "id": "W4225986680",
+     "year": 2021,
+     "title": "Toward a practice-theoretical framework on rule in international relations",
+     "topic": "International Relations and Foreign Policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "practice theory",
+      "resistance",
+      "symbolic dimension",
+      "Pierre Bourdieu",
+      "actor-network theory"
+     ]
+    },
+    {
+     "id": "W1987960759",
+     "year": 2004,
+     "title": "Business in Action",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "actor-network theory",
+      "Michel Callon",
+      "market testing",
+      "contract formation",
+      "market relations"
+     ]
+    },
+    {
+     "id": "W4295295970",
+     "year": 2014,
+     "title": "Le marquage différentiel de l'unique actant dans les langues arawak",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Arawakan languages",
+      "argument structure"
+     ]
+    },
+    {
+     "id": "W4385558270",
+     "year": 2023,
+     "title": "The Implementation of Bring Your Own Device (BYOD) at School through Actor-Network Theory (ANT)",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "Bring Your Own Device",
+      "actor-network theory",
+      "educational technology",
+      "school technology policy",
+      "human and non-human actors"
+     ]
+    },
+    {
+     "id": "W1978345674",
+     "year": 2015,
+     "title": "Rethinking agency and medical adherence technology: applying Actor Network Theory to the case study of Digital Pills",
+     "topic": "Medication Adherence and Compliance",
+     "field": "Medicine",
+     "keywords": [
+      "medication adherence",
+      "digital pills",
+      "patient agency",
+      "actor-network theory",
+      "medical technology"
+     ]
+    },
+    {
+     "id": "W1975507250",
+     "year": 2001,
+     "title": "Accounting information systems as knowledge-objects: some effects of objectualization",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "accounting information systems",
+      "actor-network theory",
+      "black box",
+      "knowledge objects",
+      "accounting system implementation"
+     ]
+    },
+    {
+     "id": "W620794459",
+     "year": 2012,
+     "title": "Persons, Masks, Personas : Abstraction, Situated Embodiment, and the Logic of the Mannequin",
+     "topic": "Fashion and Cultural Textiles",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "mannequins",
+      "fashion retail",
+      "fashion museums",
+      "embodiment",
+      "abstraction"
+     ]
+    },
+    {
+     "id": "W2565785607",
+     "year": 2016,
+     "title": "Типология компликаторов в составе семантически осложнённых простых предложений в английском языке",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "English syntax",
+      "simple sentences",
+      "semantic structure",
+      "sentence complexity"
+     ]
+    },
+    {
+     "id": "W4246634390",
+     "year": 2014,
+     "title": "Introduction",
+     "topic": "Philosophical and Theoretical Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Bruno Latour",
+      "actor-network theory",
+      "empirical philosophy",
+      "tradition",
+      "Rudolf Bultmann"
+     ]
+    },
+    {
+     "id": "W4404842462",
+     "year": 2024,
+     "title": "Discursive Strategies of a Sociotechnical Network",
+     "topic": "Linguistics and Discourse Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "sociotechnical networks",
+      "discursive strategies",
+      "actor-network theory",
+      "market expectations",
+      "technological progress"
+     ]
+    },
+    {
+     "id": "W2023161732",
+     "year": 2010,
+     "title": "Ghosts in the Hallways: Unseen Actors and Organizational Change",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "organizational change",
+      "actor-network theory",
+      "change leadership",
+      "community colleges",
+      "change implementation"
+     ]
+    },
+    {
+     "id": "W4416127252",
+     "year": 2025,
+     "title": "Combining use and provision practices in socio-ecological transitions – the case of car-sharing in swedish flexible parking standards in new residential buildings",
+     "topic": "Transportation and Mobility Innovations",
+     "field": "Engineering",
+     "keywords": [
+      "car sharing",
+      "car ownership",
+      "socio-ecological transition",
+      "mobility biographies",
+      "social practice theory"
+     ]
+    },
+    {
+     "id": "W3031078306",
+     "year": 2018,
+     "title": "Edu-preneurs in the welfare state. On how commercial actors make themselves indispensable through defining problems and offering solutions",
+     "topic": "Global Educational Policies and Reforms",
+     "field": "Social Sciences",
+     "keywords": [
+      "education governance",
+      "neoliberalism",
+      "welfare state",
+      "problem formulation",
+      "educational entrepreneurship"
+     ]
+    },
+    {
+     "id": "W4400892124",
+     "year": 2021,
+     "title": "ACTOR-NETWORK THEORY AS AN EXPRESSION OF CRISIS OF NEW TIME RATIONALITY’S FOUNDATIONS",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "actor-network theory",
+      "Bruno Latour",
+      "reductionism",
+      "relationalism",
+      "description and explanation"
+     ]
+    },
+    {
+     "id": "W4380153855",
+     "year": 2023,
+     "title": "“Isn’t Self-destruction Coded into Us, Programmed into Each Cell?”",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Alex Garland",
+      "ecocriticism",
+      "posthumanism",
+      "biopower",
+      "death in film"
+     ]
+    },
+    {
+     "id": "W7160519962",
+     "year": 2026,
+     "title": "Aave-Gauntlet: the dependent decentralisation paradox in artificial intelligence adoption within decentralised autonomous organisations",
+     "topic": "Blockchain Technology Applications and Security",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial intelligence adoption",
+      "decentralized autonomous organizations",
+      "decentralized finance",
+      "Aave",
+      "gauntlets"
+     ]
+    }
+   ]
+  }
+ },
+ "\"actor-network theory\" OR \"actor network theory\" OR \"obligatory passage point\" OR (\"sociology of translation\" AND (Callon OR Latour OR actor OR network)) OR ((actant OR actants) AND (Latour OR Callon OR nonhuman OR \"non-human\"))": {
+  "to1979": {
+   "n": 18,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"actor network theory\" OR stemmed \"actor-network theory\" OR stemmed \"obligatory passage point\" OR (stemmed \"sociology of translation\" AND (Callon OR Latour OR actor OR network)) OR ((Callon OR Latour OR stemmed \"non-human\" OR nonhuman) AND (actant OR actants)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4245513517",
+     "year": 1970,
+     "title": "Imagines Academiae",
+     "topic": "Philosophy, History, and Historiography",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "collective action",
+      "academic policy",
+      "social network theory",
+      "actor-network theory",
+      "historiography"
+     ]
+    },
+    {
+     "id": "W4251144045",
+     "year": 1978,
+     "title": "Correlation in statistical theory of liquid crystals",
+     "topic": "Liquid Crystal Research Advancements",
+     "field": "Materials Science",
+     "keywords": [
+      "liquid crystals",
+      "correlation",
+      "Indonesian SMEs",
+      "social media adoption",
+      "Facebook"
+     ]
+    },
+    {
+     "id": "W2620115474",
+     "year": 1970,
+     "title": "Teologi som ulike biter og deler. Ti år med trosopplæring i Den norske kirke",
+     "topic": "Contemporary Christian Leadership and Education",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Norwegian Church",
+      "religious education",
+      "actor-network theory",
+      "syncretism",
+      "autoethnography"
+     ]
+    },
+    {
+     "id": "W4253751310",
+     "year": 1961,
+     "title": "Cardiac resuscitation",
+     "topic": "Cardiac Arrest and Resuscitation",
+     "field": "Medicine",
+     "keywords": [
+      "cardiopulmonary resuscitation",
+      "cardiac arrest",
+      "history of resuscitation",
+      "patient selection for surgery",
+      "medical technology"
+     ]
+    },
+    {
+     "id": "W2585431035",
+     "year": 1970,
+     "title": "The interactive museum and its non-human actants",
+     "topic": "Museums and Cultural Heritage",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "interactive museum",
+      "interactive learning technologies",
+      "non-human actors",
+      "power and discipline",
+      "interactive displays"
+     ]
+    },
+    {
+     "id": "W2314043427",
+     "year": 1978,
+     "title": "Information, communication, and the paperwork explosion",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "socio-technical systems theory",
+      "actor-network theory",
+      "information and communication",
+      "interactive planning",
+      "invention and innovation"
+     ]
+    },
+    {
+     "id": "W2951283063",
+     "year": 1970,
+     "title": "Hege B. Huseby & Henrik Treimo (red.). Tingenes metode. Museene som tingsteder. Oslo: Norsk Teknisk Museum 2018. 160 s. ISBN 978-82-90115-53-6.",
+     "topic": "Libraries and Information Services",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "materiality",
+      "things",
+      "material culture",
+      "actor-network theory"
+     ]
+    },
+    {
+     "id": "W4242324042",
+     "year": 1976,
+     "title": "Editorial",
+     "topic": "Global Educational Policies and Reforms",
+     "field": "Social Sciences",
+     "keywords": [
+      "decentralization of education",
+      "general education",
+      "local government decision-making",
+      "actor-network theory",
+      "students"
+     ]
+    },
+    {
+     "id": "W4230857551",
+     "year": 1970,
+     "title": "Editorial",
+     "topic": "Qualitative Research Methods and Ethics",
+     "field": "Social Sciences",
+     "keywords": [
+      "postgraduate research students",
+      "research methodology",
+      "actor-network theory",
+      "multi-sited ethnography",
+      "mentor-student relationship"
+     ]
+    },
+    {
+     "id": "W3023330760",
+     "year": 1978,
+     "title": "Galvanomagnetic effects in graphite. I: Low field data and the densities of free carriers",
+     "topic": "Graphene research and applications",
+     "field": "Materials Science",
+     "keywords": [
+      "galvanomagnetic effects",
+      "graphite",
+      "free carrier concentration",
+      "weak magnetic field",
+      "Hall effect"
+     ]
+    },
+    {
+     "id": "W4213395560",
+     "year": 1946,
+     "title": "Security : always too much and never enough. Anthropology of a non-starter market",
+     "topic": "Information and Cyber Security",
+     "field": "Computer Science",
+     "keywords": [
+      "digital security",
+      "public key infrastructure",
+      "securities market",
+      "security paradox",
+      "security practices"
+     ]
+    },
+    {
+     "id": "W2066010289",
+     "year": 1972,
+     "title": "The structural study of narration: Sample analyses",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "organizational routines",
+      "technological determinism",
+      "narrative networks",
+      "generative systems",
+      "non-human actors"
+     ]
+    },
+    {
+     "id": "W2584028167",
+     "year": 1970,
+     "title": "Å gjøre museumsgjenstander. Åtte øgler og en maursluker i det sene 1700-tallets El Real Gabinete de Historia Natural",
+     "topic": "Diverse Historical and Scientific Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "museum objects",
+      "Madrid",
+      "natural history collections",
+      "museum exhibitions",
+      "museum outreach"
+     ]
+    },
+    {
+     "id": "W1576277464",
+     "year": 1970,
+     "title": "Internet clinical trials: examining new disciplinary experiments in health care",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "actor-network theory",
+      "sociotechnical networks",
+      "disciplinary technologies",
+      "consumer subject",
+      "physician-patient relationship"
+     ]
+    },
+    {
+     "id": "W2802961212",
+     "year": 1970,
+     "title": "Enacting affirmative critique: exploring the conjunctions and overlaps among Actor-network theory and Feminist New Materialist methodologies",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "actor-network theory",
+      "feminist new materialism",
+      "critique",
+      "curriculum documents",
+      "preschool"
+     ]
+    },
+    {
+     "id": "W2568564137",
+     "year": 1970,
+     "title": "Bjørnar Olsen: In Defense of Things. Archaeology and the Ontology of Objects",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "ontology of objects",
+      "materiality",
+      "phenomenology",
+      "actor-network theory",
+      "material culture"
+     ]
+    },
+    {
+     "id": "W2568926541",
+     "year": 1970,
+     "title": "Om mursten og minder, gråd og globalisering",
+     "topic": "Spatial and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "emotional geographies",
+      "globalization",
+      "experience economy",
+      "museums",
+      "phenomenology"
+     ]
+    },
+    {
+     "id": "W4240013773",
+     "year": 1978,
+     "title": "Vacancy-vacancy and vacancy-electron interactions in TiOx",
+     "topic": "TiO2 Photocatalysis and Solar Cells",
+     "field": "Energy",
+     "keywords": [
+      "vacancy-vacancy interaction",
+      "titanium oxide",
+      "point defects"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"actor network theory\" OR stemmed \"actor-network theory\" OR stemmed \"obligatory passage point\" OR (stemmed \"sociology of translation\" AND (Callon OR Latour OR actor OR network)) OR ((Callon OR Latour OR stemmed \"non-human\" OR nonhuman) AND (actant OR actants)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3199670402",
+     "year": 1996,
+     "title": "Um pouco além de Thomas Kuhn",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "history of economic thought",
+      "Thomas Kuhn",
+      "scientific revolution",
+      "actor-network theory",
+      "philosophy of science"
+     ]
+    },
+    {
+     "id": "W1591360835",
+     "year": 1996,
+     "title": "Social Shaping of Information Infrastructure: On Being Specific about the Technology",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "information infrastructure",
+      "social shaping of technology",
+      "actor-network theory",
+      "information systems",
+      "standard adoption"
+     ]
+    },
+    {
+     "id": "W1983721377",
+     "year": 1996,
+     "title": "Actor‐network theory, technology and medical sociology: an illustrative analysis of the metered dose inhaler",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "actor-network theory",
+      "relational materialism",
+      "technology and society",
+      "medical sociology",
+      "MDI"
+     ]
+    },
+    {
+     "id": "W2124277085",
+     "year": 1997,
+     "title": "E‐mail, Power and the Constitution of Organisational Reality",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "email",
+      "actor-network theory",
+      "knowledge management",
+      "employee behavior"
+     ]
+    },
+    {
+     "id": "W2048557479",
+     "year": 1996,
+     "title": "Constructing a constructive critique of social constructionism: Finding a narrative space for the non-human",
+     "topic": "Academic and Historical Perspectives in Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "social constructionism",
+      "critique of social constructionism",
+      "reflexivity",
+      "postmodernism",
+      "linguistic turn"
+     ]
+    },
+    {
+     "id": "W2037561596",
+     "year": 1999,
+     "title": "Wind Energy in America: A History",
+     "topic": "American Environmental and Regional History",
+     "field": "Environmental Science",
+     "keywords": [
+      "wind energy",
+      "wind turbines",
+      "history of wind power",
+      "energy policy",
+      "energy regulation"
+     ]
+    },
+    {
+     "id": "W1519504824",
+     "year": 1999,
+     "title": "Where do the actants, mangles come from?",
+     "topic": "Qualitative Comparative Analysis Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "materiality",
+      "research process",
+      "actor-network theory",
+      "mangle of practice",
+      "comparative institutionalism"
+     ]
+    },
+    {
+     "id": "W1595864857",
+     "year": 1999,
+     "title": "GIS for District-Level Administration in India: Problems and Opportunities1",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "geographic information systems",
+      "government information systems",
+      "actor-network theory",
+      "contextualism",
+      "technology adoption"
+     ]
+    },
+    {
+     "id": "W2015400829",
+     "year": 1999,
+     "title": "Agency versus identity: actor‐network theory meets public relations",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "actor-network theory",
+      "agency",
+      "identity",
+      "public relations theory",
+      "power distribution"
+     ]
+    },
+    {
+     "id": "W2290794704",
+     "year": 1997,
+     "title": "Participating in Technology Training\" (Cynthia S. Blodgett-McDe avitt); \"Applying Actor Network Theory to Curricular Change in Medical Schools\"",
+     "topic": "Innovations in Medical Education",
+     "field": "Medicine",
+     "keywords": [
+      "technology training",
+      "actor-network theory",
+      "curriculum change",
+      "medical education",
+      "medical schools"
+     ]
+    },
+    {
+     "id": "W2000015020",
+     "year": 1999,
+     "title": "Socio-scientific issues via actor network theory",
+     "topic": "Science Education and Pedagogy",
+     "field": "Social Sciences",
+     "keywords": [
+      "actor-network theory",
+      "socioscientific issues",
+      "science education",
+      "curriculum theory",
+      "epistemology of science"
+     ]
+    },
+    {
+     "id": "W1917875529",
+     "year": 1998,
+     "title": "Fuel Cells for the Future: A contribution to technology forecasting from a technology-dynamics perspective",
+     "topic": "Innovation Diffusion and Forecasting",
+     "field": "Decision Sciences",
+     "keywords": [
+      "fuel cells",
+      "technology forecasting",
+      "technological dynamics",
+      "actor-network theory",
+      "network stability"
+     ]
+    },
+    {
+     "id": "W2111917795",
+     "year": 1997,
+     "title": "Zeeuwse akkerbouw tussen verandering en continuiteit : een sociologische studie naar diversiteit in landbouwbeoefening, technologieontwikkeling en plattelandsvernieuwing",
+     "topic": "Rural Development and Agriculture",
+     "field": "Environmental Science",
+     "keywords": [
+      "Zeeland",
+      "arable farming",
+      "sociotechnical practices",
+      "rural development",
+      "rural revitalization"
+     ]
+    },
+    {
+     "id": "W4253556334",
+     "year": 1998,
+     "title": "INTELLIGENT AGENCY",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "intelligent agents",
+      "artificial intelligence",
+      "agency",
+      "actor-network theory",
+      "Deleuze and Guattari"
+     ]
+    },
+    {
+     "id": "W2083966526",
+     "year": 1999,
+     "title": "Reliable Knowledge and Unreliable Stuff: On the Practical Role of Rational Beliefs",
+     "topic": "Epistemology, Ethics, and Metaphysics",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "rational belief",
+      "reliable knowledge",
+      "social construction of technology",
+      "social constructivism",
+      "epistemic rationality"
+     ]
+    },
+    {
+     "id": "W1987861729",
+     "year": 1995,
+     "title": "Chronigami: Folding and unfolding time",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "social construction of time",
+      "actor-network theory",
+      "constructivism",
+      "organizational change",
+      "strategic planning"
+     ]
+    },
+    {
+     "id": "W2502456016",
+     "year": 1996,
+     "title": "Actor-Network Theory and Identity",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "actor-network theory",
+      "identity",
+      "identity construction",
+      "social networks",
+      "actor networks"
+     ]
+    },
+    {
+     "id": "W2054499009",
+     "year": 1998,
+     "title": "Resisting a Diagnostic Technique: the Case of Reflex Anal Dilatation",
+     "topic": "Foucault, Power, and Ethics",
+     "field": "Social Sciences",
+     "keywords": [
+      "child sexual abuse",
+      "dangerousness",
+      "visibility",
+      "actor-network theory",
+      "Michel Foucault"
+     ]
+    },
+    {
+     "id": "W4367471242",
+     "year": 1996,
+     "title": "The Mechanics of Learning by Doing: Problem Discovery during Process Machine Use",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "hands-on learning",
+      "problem finding",
+      "technological innovation",
+      "technology management",
+      "designer-user relationship"
+     ]
+    },
+    {
+     "id": "W2028181547",
+     "year": 1999,
+     "title": "Agro‐Food Studies in the ‘Age of Ecology’: Nature, Corporeality, Bio‐Politics",
+     "topic": "Agriculture, Land Use, Rural Development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "nature-society dualism",
+      "biopolitics",
+      "environmental movement",
+      "actor-network theory",
+      "food scares"
+     ]
+    },
+    {
+     "id": "W2059827197",
+     "year": 1997,
+     "title": "On the Poly/tics of Postmodern Psychology",
+     "topic": "Academic and Historical Perspectives in Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "postmodern psychology",
+      "actor-network theory",
+      "essentialism",
+      "social construction of the self",
+      "reflexivity"
+     ]
+    },
+    {
+     "id": "W2072152083",
+     "year": 1993,
+     "title": "How to be Universal: Some Cybernetic Strategies, 1943-70",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "universality",
+      "universal science",
+      "history of cybernetics",
+      "disciplinary identity"
+     ]
+    },
+    {
+     "id": "W1550863257",
+     "year": 1993,
+     "title": "Self and Other in SF: Alien Encounters",
+     "topic": "Utopian, Dystopian, and Speculative Fiction",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "alien encounters",
+      "self and other",
+      "human-alien relations",
+      "anthropocentrism",
+      "Orson Scott Card"
+     ]
+    },
+    {
+     "id": "W2519568527",
+     "year": 1994,
+     "title": "Une sociologie sans objet ? Note théorique sur l'interobjectivité",
+     "topic": "Contemporary Sociological Theory and Practice",
+     "field": "Social Sciences",
+     "keywords": [
+      "interobjectivity",
+      "intersubjectivity",
+      "Bruno Latour",
+      "actor-network theory",
+      "non-human actors"
+     ]
+    },
+    {
+     "id": "W2161040107",
+     "year": 1994,
+     "title": "The Political Construction of Space Satellite Technology",
+     "topic": "Space exploration and regulation",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "social construction of technology",
+      "actor-network theory",
+      "rhetoric of technology",
+      "meteorological satellites",
+      "Earth Observing System"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"actor network theory\" OR stemmed \"actor-network theory\" OR stemmed \"obligatory passage point\" OR (stemmed \"sociology of translation\" AND (Callon OR Latour OR actor OR network)) OR ((Callon OR Latour OR stemmed \"non-human\" OR nonhuman) AND (actant OR actants)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4393041464",
+     "year": 2024,
+     "title": "We, the King: Creating Royal Legislation in the Sixteenth-Century Spanish New World",
+     "topic": "Latin American history and culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Habsburg Spain",
+      "petition system",
+      "royal decree",
+      "colonial legislation",
+      "Spanish New World"
+     ]
+    },
+    {
+     "id": "W4399205211",
+     "year": 2024,
+     "title": "Everyday lived experience and ‘carescape’ of women street vendors: Spatial Justice in Al-Hisba Marketplace, Ramallah/Al-Bireh, Palestine",
+     "topic": "Urban and sociocultural dynamics",
+     "field": "Social Sciences",
+     "keywords": [
+      "women street vendors",
+      "spatial justice",
+      "resilience",
+      "informal markets",
+      "local markets"
+     ]
+    },
+    {
+     "id": "W2969133517",
+     "year": 2019,
+     "title": "Matter in Action: What is superconductivity?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "superconductivity",
+      "scientific objects",
+      "multiple objects",
+      "scientific practice",
+      "objectivity"
+     ]
+    },
+    {
+     "id": "W4200508081",
+     "year": 2021,
+     "title": "Actor-Network Theory and Routine Dynamics",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "actor-network theory",
+      "routine dynamics",
+      "routines",
+      "collective action",
+      "actants"
+     ]
+    },
+    {
+     "id": "W7131379697",
+     "year": 2026,
+     "title": "Applying Actor-Network Theory to Design Education Incorporating Generative AI",
+     "topic": "Design Education and Practice",
+     "field": "Engineering",
+     "keywords": [
+      "generative AI in education",
+      "design education",
+      "graphic design",
+      "actor-network theory",
+      "ChatGPT"
+     ]
+    },
+    {
+     "id": "W4416233234",
+     "year": 2025,
+     "title": "“The Ties that Bind and Regulate”: Social Organisation in Yam Flour Production and Distribution",
+     "topic": "Agricultural and Food Production Studies",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "yam flour",
+      "amala",
+      "food production",
+      "food distribution",
+      "social organization"
+     ]
+    },
+    {
+     "id": "W4391926664",
+     "year": 2024,
+     "title": "Networked Control: Tower Houses in Ireland",
+     "topic": "Medieval European History and Architecture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "tower house",
+      "West Cork",
+      "actor-network theory",
+      "late medieval architecture",
+      "maritime culture"
+     ]
+    },
+    {
+     "id": "W4225986680",
+     "year": 2021,
+     "title": "Toward a practice-theoretical framework on rule in international relations",
+     "topic": "International Relations and Foreign Policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "practice theory",
+      "resistance",
+      "symbolic dimension",
+      "Pierre Bourdieu",
+      "actor-network theory"
+     ]
+    },
+    {
+     "id": "W1987960759",
+     "year": 2004,
+     "title": "Business in Action",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "actor-network theory",
+      "Michel Callon",
+      "market testing",
+      "contract formation",
+      "market relations"
+     ]
+    },
+    {
+     "id": "W4385558270",
+     "year": 2023,
+     "title": "The Implementation of Bring Your Own Device (BYOD) at School through Actor-Network Theory (ANT)",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "Bring Your Own Device",
+      "actor-network theory",
+      "educational technology",
+      "school technology policy",
+      "human and non-human actors"
+     ]
+    },
+    {
+     "id": "W1978345674",
+     "year": 2015,
+     "title": "Rethinking agency and medical adherence technology: applying Actor Network Theory to the case study of Digital Pills",
+     "topic": "Medication Adherence and Compliance",
+     "field": "Medicine",
+     "keywords": [
+      "medication adherence",
+      "digital pills",
+      "patient agency",
+      "actor-network theory",
+      "medical technology"
+     ]
+    },
+    {
+     "id": "W1975507250",
+     "year": 2001,
+     "title": "Accounting information systems as knowledge-objects: some effects of objectualization",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "accounting information systems",
+      "actor-network theory",
+      "black box",
+      "knowledge objects",
+      "accounting system implementation"
+     ]
+    },
+    {
+     "id": "W4246634390",
+     "year": 2014,
+     "title": "Introduction",
+     "topic": "Philosophical and Theoretical Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Bruno Latour",
+      "actor-network theory",
+      "empirical philosophy",
+      "tradition",
+      "Rudolf Bultmann"
+     ]
+    },
+    {
+     "id": "W4404842462",
+     "year": 2024,
+     "title": "Discursive Strategies of a Sociotechnical Network",
+     "topic": "Linguistics and Discourse Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "sociotechnical networks",
+      "discursive strategies",
+      "actor-network theory",
+      "market expectations",
+      "technological progress"
+     ]
+    },
+    {
+     "id": "W2023161732",
+     "year": 2010,
+     "title": "Ghosts in the Hallways: Unseen Actors and Organizational Change",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "organizational change",
+      "actor-network theory",
+      "change leadership",
+      "community colleges",
+      "change implementation"
+     ]
+    },
+    {
+     "id": "W4416127252",
+     "year": 2025,
+     "title": "Combining use and provision practices in socio-ecological transitions – the case of car-sharing in swedish flexible parking standards in new residential buildings",
+     "topic": "Transportation and Mobility Innovations",
+     "field": "Engineering",
+     "keywords": [
+      "car sharing",
+      "car ownership",
+      "socio-ecological transition",
+      "mobility biographies",
+      "social practice theory"
+     ]
+    },
+    {
+     "id": "W3031078306",
+     "year": 2018,
+     "title": "Edu-preneurs in the welfare state. On how commercial actors make themselves indispensable through defining problems and offering solutions",
+     "topic": "Global Educational Policies and Reforms",
+     "field": "Social Sciences",
+     "keywords": [
+      "education governance",
+      "neoliberalism",
+      "welfare state",
+      "problem formulation",
+      "educational entrepreneurship"
+     ]
+    },
+    {
+     "id": "W4400892124",
+     "year": 2021,
+     "title": "ACTOR-NETWORK THEORY AS AN EXPRESSION OF CRISIS OF NEW TIME RATIONALITY’S FOUNDATIONS",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "actor-network theory",
+      "Bruno Latour",
+      "reductionism",
+      "relationalism",
+      "description and explanation"
+     ]
+    },
+    {
+     "id": "W4380153855",
+     "year": 2023,
+     "title": "“Isn’t Self-destruction Coded into Us, Programmed into Each Cell?”",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Alex Garland",
+      "ecocriticism",
+      "posthumanism",
+      "biopower",
+      "death in film"
+     ]
+    },
+    {
+     "id": "W7160519962",
+     "year": 2026,
+     "title": "Aave-Gauntlet: the dependent decentralisation paradox in artificial intelligence adoption within decentralised autonomous organisations",
+     "topic": "Blockchain Technology Applications and Security",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial intelligence adoption",
+      "decentralized autonomous organizations",
+      "decentralized finance",
+      "Aave",
+      "gauntlets"
+     ]
+    },
+    {
+     "id": "W2463184350",
+     "year": 2011,
+     "title": "Hjelp meg å hoste! : - en kvalitativ studie av pasienters og omsorgsyteres erfaring med bruk av hostemaskin ved amyotrofisk lateral sklerose",
+     "topic": "Assistive Technology in Communication and Mobility",
+     "field": "Health Professions",
+     "keywords": [
+      "amyotrophic lateral sclerosis",
+      "mechanical ventilation",
+      "ventilator use",
+      "patient and caregiver experiences",
+      "home care"
+     ]
+    },
+    {
+     "id": "W2704017256",
+     "year": 2016,
+     "title": "The Impact of Controversies on the Evolution of Innovation Ecosystems: Findings from the Energy Industry",
+     "topic": "Digital Platforms and Economics",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "innovation ecosystems",
+      "controversy",
+      "virtual power plants",
+      "energy sector",
+      "actor-network theory"
+     ]
+    },
+    {
+     "id": "W3029219452",
+     "year": 2020,
+     "title": "Tourism space reconstruction of a world heritage site based on actor network theory: A case study of the Shibing Karst of the South China Karst World Heritage Site",
+     "topic": "Cultural Heritage Management and Preservation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "UNESCO World Heritage",
+      "actor-network theory",
+      "World Heritage inscription",
+      "sustainable tourism development",
+      "karst tourism"
+     ]
+    },
+    {
+     "id": "W4410897866",
+     "year": 2025,
+     "title": "Controvérsias sobre as vacinas e a vacinação contra COVID-19 no meio jornalístico",
+     "topic": "Communication and COVID-19 Impact",
+     "field": "Social Sciences",
+     "keywords": [
+      "COVID-19 vaccines",
+      "vaccine controversy",
+      "media coverage",
+      "media framing",
+      "vaccine safety"
+     ]
+    },
+    {
+     "id": "W4407954286",
+     "year": 2025,
+     "title": "Theorizing media art in light of STS: Factura of ephemeralities",
+     "topic": "Art, Technology, and Culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "media art",
+      "science and technology studies",
+      "actor-network theory",
+      "non-human agency",
+      "boundary objects"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1641 @@
+{
+ "\"complex adaptive system\" OR \"complex adaptive systems\" OR \"learning classifier system\"": {
+  "to1979": {
+   "n": 8,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"complex adaptive system\" OR stemmed \"complex adaptive systems\" OR stemmed \"learning classifier system\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1595545489",
+     "year": 1977,
+     "title": "A new concept of tissue and tumor cell proliferation.",
+     "topic": "Cancer-related Molecular Pathways",
+     "field": "Medicine",
+     "keywords": [
+      "cell proliferation",
+      "cell cycle",
+      "tumor growth",
+      "tumor kinetics",
+      "cell transformation"
+     ]
+    },
+    {
+     "id": "W2320520796",
+     "year": 1942,
+     "title": "New genera of Pennsylvanian fusulinids",
+     "topic": "Paleontology and Stratigraphy of Fossils",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "new genus",
+      "fusulinids",
+      "taxonomy",
+      "complexity science",
+      "general practice"
+     ]
+    },
+    {
+     "id": "W2097368840",
+     "year": 1978,
+     "title": "Corrections, deviance, and social system stability",
+     "topic": "Criminal Justice and Penology",
+     "field": "Social Sciences",
+     "keywords": [
+      "social control",
+      "penal system",
+      "complex adaptive systems",
+      "social system stability",
+      "deviance"
+     ]
+    },
+    {
+     "id": "W240118505",
+     "year": 1954,
+     "title": "Progress in biophysics and biophysical chemistry. Vol. 3",
+     "topic": "Antibiotic Use and Resistance",
+     "field": "Immunology and Microbiology",
+     "keywords": [
+      "antimicrobial resistance",
+      "antibiotic stewardship",
+      "antibiotic pollution",
+      "drug-resistant bacteria",
+      "sustainability science"
+     ]
+    },
+    {
+     "id": "W2522212004",
+     "year": 1969,
+     "title": "Looking Through New Lenses: Complexity Theory and the Christian Life",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex adaptive systems",
+      "complexity theory",
+      "Christian life",
+      "Christian discipleship",
+      "theology and science"
+     ]
+    },
+    {
+     "id": "W597072688",
+     "year": 1977,
+     "title": "Pyramids of life",
+     "topic": "Earth Systems and Cosmic Evolution",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "complex adaptive systems",
+      "natural selection",
+      "evolution",
+      "anthropogenic impacts",
+      "emergence"
+     ]
+    },
+    {
+     "id": "W2190510577",
+     "year": 1976,
+     "title": "Perceptions of residential child care in New Zealand : a thesis presented in partial fulfilment of the requirements for the degree of Master of Arts in Education at Massey University",
+     "topic": "Child Welfare and Adoption",
+     "field": "Social Sciences",
+     "keywords": [
+      "residential care for children",
+      "out-of-home care",
+      "role interaction",
+      "complex adaptive systems",
+      "general systems theory"
+     ]
+    },
+    {
+     "id": "W2081761545",
+     "year": 1976,
+     "title": "Application of multi-regional planning models to the scheduling of large-scale water resource systems development",
+     "topic": "Water resources management and optimization",
+     "field": "Engineering",
+     "keywords": [
+      "water allocation",
+      "South-to-North Water Diversion Project",
+      "complex adaptive systems",
+      "system dynamics",
+      "NSGA-II"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"complex adaptive system\" OR stemmed \"complex adaptive systems\" OR stemmed \"learning classifier system\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1650475191",
+     "year": 1999,
+     "title": "Three sided complex adaptative systems",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "complex adaptive systems",
+      "minority game",
+      "commodity exchange",
+      "buyer-seller interaction",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W2043448501",
+     "year": 1998,
+     "title": "Understanding Medical Systems",
+     "topic": "Healthcare Quality and Management",
+     "field": "Health Professions",
+     "keywords": [
+      "medical systems",
+      "complex adaptive systems",
+      "chaos theory",
+      "complexity theory",
+      "innovation"
+     ]
+    },
+    {
+     "id": "W2109629425",
+     "year": 1997,
+     "title": "Complex Adaptive Systems in the Behavioral and Social Sciences",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex adaptive systems",
+      "complexity theory",
+      "attitude formation",
+      "majority-minority relations",
+      "social networks"
+     ]
+    },
+    {
+     "id": "W2084028892",
+     "year": 1999,
+     "title": "An Analysis of Generalization in the XCS Classifier System",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "generalization",
+      "Q-learning",
+      "exploration",
+      "DYNA",
+      "sequential decision making"
+     ]
+    },
+    {
+     "id": "W2055609303",
+     "year": 1999,
+     "title": "Modeling the trade-off between completeness and consistency in genetic-based handwritten character prototyping",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "learning classifier systems",
+      "niching",
+      "handwritten character recognition",
+      "prototype selection",
+      "genetic algorithm"
+     ]
+    },
+    {
+     "id": "W2994305278",
+     "year": 1999,
+     "title": "The Commentaries: A Summary / Reply",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "change management",
+      "organizational culture",
+      "organizational development",
+      "intangible assets",
+      "healthcare organizations"
+     ]
+    },
+    {
+     "id": "W2023381074",
+     "year": 1995,
+     "title": "Gauge theory of things alive",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "gauge theory analogy",
+      "complex adaptive systems",
+      "agent-based modeling",
+      "universal dynamics",
+      "DNA replication"
+     ]
+    },
+    {
+     "id": "W1761149804",
+     "year": 1995,
+     "title": "Analyzing Social Network Structures in the Iterated Prisoner's Dilemma with Choice and Refusal",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "iterated prisoner's dilemma",
+      "social network analysis",
+      "population structure",
+      "evolution of cooperation",
+      "mixed strategies"
+     ]
+    },
+    {
+     "id": "W2327349878",
+     "year": 1996,
+     "title": "Points of Contact between Complexity and Precision. Science of Complexity-Chaos, Complex Adaptive Systems and Self-organized Criticality.",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "complexity",
+      "chaos theory",
+      "complex adaptive systems",
+      "self-organized criticality",
+      "precision engineering"
+     ]
+    },
+    {
+     "id": "W1969676039",
+     "year": 1996,
+     "title": "Cancer as a complex adaptive system",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "cancer",
+      "complex adaptive systems",
+      "chaos theory",
+      "complexity science",
+      "carcinogenesis"
+     ]
+    },
+    {
+     "id": "W3014644946",
+     "year": 1998,
+     "title": "Complex Adaptive Systems and the Evolution of Reciprocation",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "complex adaptive systems",
+      "reciprocal altruism",
+      "evolution of cooperation",
+      "indirect reciprocity",
+      "direct reciprocity"
+     ]
+    },
+    {
+     "id": "W2171327385",
+     "year": 1999,
+     "title": "Global Behavior in a Population of Adaptive Competitive Agents",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "adaptive agents",
+      "bounded rationality",
+      "complex adaptive systems",
+      "heterogeneous agents",
+      "prediction rules"
+     ]
+    },
+    {
+     "id": "W2108889070",
+     "year": 1993,
+     "title": "Genetics-based machine learning and behavior-based robotics: a new synthesis",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "learning classifier systems",
+      "behavior-based robotics",
+      "evolutionary robotics",
+      "behavior acquisition",
+      "behavioral coordination"
+     ]
+    },
+    {
+     "id": "W1978156590",
+     "year": 1998,
+     "title": "The Stumbling Stone method",
+     "topic": "Organizational Learning and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "learning organization",
+      "shadow system",
+      "complex adaptive systems",
+      "employee creativity",
+      "organizational change"
+     ]
+    },
+    {
+     "id": "W3088704397",
+     "year": 1997,
+     "title": "Complexity Theory and Systems Theory",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "complexity theory",
+      "systems theory",
+      "general systems theory",
+      "cybernetics",
+      "Mario Bunge"
+     ]
+    },
+    {
+     "id": "W1964781914",
+     "year": 1995,
+     "title": "Evolutionary Learning for Intelligent Automation: A Case Study",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "evolutionary learning",
+      "learning classifier systems",
+      "transputer networks",
+      "industrial robots",
+      "SCARA robot"
+     ]
+    },
+    {
+     "id": "W2082515726",
+     "year": 1998,
+     "title": "Self-organization of complex adaptive systems as a society of rational agents",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "complex adaptive systems",
+      "self-organization",
+      "rational agents",
+      "multi-agent systems",
+      "collective behavior"
+     ]
+    },
+    {
+     "id": "W349759884",
+     "year": 1999,
+     "title": "Revisiting Leadership, Organizing, Generating Change, Using Sensemaking, and Influencing External Perceptions",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "entrepreneurship",
+      "entrepreneurial behavior",
+      "self-organization",
+      "organizational learning"
+     ]
+    },
+    {
+     "id": "W4232308207",
+     "year": 1996,
+     "title": "Modeling and supporting task-oriented group processes: Purposeful complex adaptive systems and Evolutionary Systems Design",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "group decision making",
+      "negotiation",
+      "formal modeling",
+      "policy making"
+     ]
+    },
+    {
+     "id": "W63944927",
+     "year": 1997,
+     "title": "A Multidimensional Psychobiological Model of Violence",
+     "topic": "Psychopathy, Forensic Psychiatry, Sexual Offending",
+     "field": "Psychology",
+     "keywords": [
+      "violence",
+      "psychobiological model",
+      "personality",
+      "reactive aggression",
+      "predatory aggression"
+     ]
+    },
+    {
+     "id": "W2075138897",
+     "year": 1996,
+     "title": "The application of genetic algorithms in a career planning environment: CAPTAINS",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "genetic algorithm",
+      "career planning",
+      "learning classifier systems",
+      "captains"
+     ]
+    },
+    {
+     "id": "W1574484625",
+     "year": 1989,
+     "title": "The emergence of default hierarchies in learning classifier systems",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "learning classifier systems",
+      "rule hierarchy",
+      "default rules",
+      "rule-based systems",
+      "genetic algorithm"
+     ]
+    },
+    {
+     "id": "W1599675443",
+     "year": 1994,
+     "title": "Gauge theory of things alive and universal dynamics",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "gauge theory",
+      "complex adaptive systems",
+      "agent-based modeling",
+      "universal dynamics",
+      "DNA replication"
+     ]
+    },
+    {
+     "id": "W4242584630",
+     "year": 1999,
+     "title": "Dynamics in Action",
+     "topic": "Free Will and Agency",
+     "field": "Neuroscience",
+     "keywords": [
+      "philosophy of action",
+      "causality",
+      "dynamical constraints",
+      "complex adaptive systems",
+      "historical narratives"
+     ]
+    },
+    {
+     "id": "W1834987291",
+     "year": 1992,
+     "title": "The Evolution of human languages : proceedings of the Workshop on the Evolution of Human Languages, held August, 1989 in Santa Fe, New Mexico",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "human language evolution",
+      "language universals",
+      "innateness",
+      "linguistic diversity",
+      "language families"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"complex adaptive system\" OR stemmed \"complex adaptive systems\" OR stemmed \"learning classifier system\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1980185062",
+     "year": 2014,
+     "title": "Developing a city-level multi-project management information system for Chinese urbanization",
+     "topic": "Construction Project Management and Performance",
+     "field": "Decision Sciences",
+     "keywords": [
+      "multi-project management",
+      "management information systems",
+      "Chinese urbanization",
+      "complex adaptive systems"
+     ]
+    },
+    {
+     "id": "W2552720605",
+     "year": 2016,
+     "title": "Understanding the Interrelationship Between Global Terrorist Attacks and the Citizen’s Wellbeing: The Complexity of Terrorism",
+     "topic": "Terrorism, Counterterrorism, and Political Violence",
+     "field": "Social Sciences",
+     "keywords": [
+      "terrorism",
+      "terrorist attacks",
+      "complex adaptive systems",
+      "counterterrorism",
+      "Iraq"
+     ]
+    },
+    {
+     "id": "W2980222770",
+     "year": 2017,
+     "title": "Risk management in complex new product development projects: the automotive industry perspective",
+     "topic": "Product Development and Customization",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "risk management",
+      "new product development",
+      "automotive industry",
+      "risk identification and assessment",
+      "analytic hierarchy process"
+     ]
+    },
+    {
+     "id": "W2340926969",
+     "year": 2010,
+     "title": "Issue 5: “What Distinguishes Complex Adaptive Systems From Other Kinds of Systems?”",
+     "topic": "Systems Engineering Methodologies and Applications",
+     "field": "Engineering",
+     "keywords": [
+      "complex adaptive systems",
+      "systems engineering"
+     ]
+    },
+    {
+     "id": "W2260842755",
+     "year": 2015,
+     "title": "Cognitive Objects as Complex Adaptive Systems",
+     "topic": "Knowledge Management and Technology",
+     "field": "Decision Sciences",
+     "keywords": [
+      "cognitive objects",
+      "complex adaptive systems",
+      "knowledge production",
+      "information to knowledge transformation",
+      "economic value of knowledge"
+     ]
+    },
+    {
+     "id": "W3196656473",
+     "year": 2021,
+     "title": "The Neuman Systems Model for Integrated Care Design",
+     "topic": "Interprofessional Education and Collaboration",
+     "field": "Health Professions",
+     "keywords": [
+      "system model",
+      "systems theory",
+      "complex adaptive systems",
+      "wicked problems",
+      "stress and coping theory"
+     ]
+    },
+    {
+     "id": "W2141365503",
+     "year": 2003,
+     "title": "EMPIRISMO EN ECONOMÍA ECOLÓGICA: UNA VISIÓN DESDE LA TEORÍA DE LOS SISTEMAS COMPLEJOS",
+     "topic": "Political Economy and Marxism",
+     "field": "Social Sciences",
+     "keywords": [
+      "empiricism",
+      "ecological economics",
+      "complexity theory",
+      "critique of economics"
+     ]
+    },
+    {
+     "id": "W1532070476",
+     "year": 2014,
+     "title": "1 A COMPLEX ADAPTIVE SYSTEMS APPROACH FOR THE GREEN GROWTH",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "green growth",
+      "complex adaptive systems",
+      "sustainable economic growth",
+      "environmental sustainability",
+      "Asia-Pacific region"
+     ]
+    },
+    {
+     "id": "W7138028527",
+     "year": 2026,
+     "title": "Living Information Theory: A Compression-Persistence Framework for Structure, Cognition, and Adaptive Systems",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "information compression",
+      "structural persistence",
+      "basins of attraction",
+      "complex adaptive systems",
+      "morphogenesis"
+     ]
+    },
+    {
+     "id": "W2769060930",
+     "year": 2016,
+     "title": "Dissemination of Cultural Norms and Values: Agent-Based Modeling",
+     "topic": "Opinion Dynamics and Social Influence",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "agent-based modeling",
+      "cultural norms",
+      "cultural values",
+      "international relations",
+      "complex adaptive systems"
+     ]
+    },
+    {
+     "id": "W2126148355",
+     "year": 2003,
+     "title": "Evidence-Based Decision-Making in Healthcare: Exploring the Issues through the Lens of Complex, Adaptive Systems Theory",
+     "topic": "Health Policy Implementation Science",
+     "field": "Health Professions",
+     "keywords": [
+      "evidence-based decision making",
+      "complex adaptive systems theory",
+      "health management",
+      "knowledge translation",
+      "participatory decision-making"
+     ]
+    },
+    {
+     "id": "W7135238613",
+     "year": 2026,
+     "title": "Emergent Physical Time in Information-Dynamic Theory: Structural Inertia, Spectral Relaxation, and a Variational Derivation",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Fisher information metric",
+      "information geometry",
+      "structural inertia",
+      "spectral relaxation",
+      "critical slowing down"
+     ]
+    },
+    {
+     "id": "W4206145666",
+     "year": 2012,
+     "title": "Forecasting, When Power Law Distributions Apply",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "power-law distribution",
+      "nonlinear systems",
+      "strategic forecasting",
+      "strategic planning",
+      "strategic thinking"
+     ]
+    },
+    {
+     "id": "W2558217526",
+     "year": 2016,
+     "title": "Adapting learning classifier systems to symbolic regression",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "learning classifier systems",
+      "symbolic regression",
+      "XCS",
+      "niching",
+      "genetic programming comparison"
+     ]
+    },
+    {
+     "id": "W4388506647",
+     "year": 2018,
+     "title": "Complex Adaptive Systems and Urban Morphogenesis",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "complex adaptive systems",
+      "urban morphogenesis",
+      "urban self-organization",
+      "urban form",
+      "material affordances"
+     ]
+    },
+    {
+     "id": "W4393860091",
+     "year": 2024,
+     "title": "Understanding Narratives that Shape Food Security and Agricultural Innovation in Sub-Saharan Africa Through Collaborative Storytelling and Model Simulation",
+     "topic": "Agricultural Innovations and Practices",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "food security",
+      "agricultural innovation",
+      "crisis narratives",
+      "collaborative storytelling",
+      "participatory modeling"
+     ]
+    },
+    {
+     "id": "W7168032164",
+     "year": 2026,
+     "title": "MDDW-CSRA: An improved FMEA model based on CAS theory and BCO-FCM approach for construction safety risk assessment",
+     "topic": "Occupational Health and Safety Research",
+     "field": "Health Professions",
+     "keywords": [
+      "construction safety risk assessment",
+      "failure mode and effects analysis",
+      "complex adaptive systems theory",
+      "bee colony optimization",
+      "fuzzy cognitive maps"
+     ]
+    },
+    {
+     "id": "W2504518739",
+     "year": 2008,
+     "title": "An Interview with John Holland",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "John Holland",
+      "complex adaptive systems",
+      "genetic algorithm",
+      "learning classifier systems",
+      "evolutionary computation"
+     ]
+    },
+    {
+     "id": "W4235114058",
+     "year": 2016,
+     "title": "Conclusion: scaling down?",
+     "topic": "Healthcare innovation and challenges",
+     "field": "Social Sciences",
+     "keywords": [
+      "social care services",
+      "microenterprises",
+      "complex adaptive systems",
+      "local government",
+      "smallness"
+     ]
+    },
+    {
+     "id": "W2508068831",
+     "year": 2009,
+     "title": "Transitions in complex adaptive systems: non-linear dynamics in the peri-urban area. A case study of Warsaw (Poland)",
+     "topic": "Urbanization and City Planning",
+     "field": "Social Sciences",
+     "keywords": [
+      "complex adaptive systems",
+      "nonlinear dynamics",
+      "peri-urban areas",
+      "urban transition",
+      "Warsaw"
+     ]
+    },
+    {
+     "id": "W7220174129",
+     "year": 2025,
+     "title": "APPLYING CYBERNETIC PRINCIPLES TO ENHANCE PRODUCTIVITY EFFICIENCY IN NIGERIAN DOMESTIC AIRLINES: A SYSTEMS APPROACH",
+     "topic": "Aviation Industry Analysis and Trends",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "cybernetics",
+      "complex adaptive systems",
+      "feedback loops",
+      "homeostasis",
+      "adaptive control"
+     ]
+    },
+    {
+     "id": "W151127369",
+     "year": 2014,
+     "title": "A theory of complex adaptive inquiring organizations: application to continuous assurance of corporate financial information",
+     "topic": "Auditing, Earnings Management, Governance",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "complex adaptive systems",
+      "continuous auditing",
+      "continuous assurance",
+      "corporate financial information",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W4403826085",
+     "year": 2024,
+     "title": "Accessible Trail Tourism: Trail Accessibility and Difficulty Rating Approach Designed for Individuals, Including With Mobility Impairments",
+     "topic": "Recreation, Leisure, Wilderness Management",
+     "field": "Psychology",
+     "keywords": [
+      "trail accessibility",
+      "mobility impairment",
+      "wheelchair accessibility",
+      "trail classification",
+      "trail management"
+     ]
+    },
+    {
+     "id": "W2598890425",
+     "year": 2017,
+     "title": "Exploring path dependence, policy interactions, and actor behavior in the German biodiesel supply chain",
+     "topic": "Bioeconomy and Sustainability Development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "biodiesel supply chain",
+      "biofuel policy",
+      "agricultural market liberalization",
+      "path dependence",
+      "policy interaction"
+     ]
+    },
+    {
+     "id": "W4240631191",
+     "year": 2008,
+     "title": "Capacity and capacity development: Breaking down the concepts and analyzing the processes",
+     "topic": "Innovation and Knowledge Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "capacity building",
+      "endogenous capacity",
+      "complex adaptive systems",
+      "emergence",
+      "incremental change"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"complex adaptive system\" OR \"complex adaptive systems\") NOT (\"complex responsive processes\" OR \"complexity leadership\" OR \"Stacey matrix\" OR (((\"complexity theory\" OR \"complexity science\") AND (\"organizational change\" OR \"organisational change\" OR \"organization theory\" OR \"organisation theory\" OR \"organization science\" OR \"organizational behavior\" OR \"strategic management\" OR \"change management\" OR \"management science\" OR leadership OR \"health care\" OR healthcare)) NOT (\"computational complexity\" OR \"cognitive complexity\")) OR (\"complex adaptive system\" AND (\"health care\" OR healthcare OR leadership OR \"organizational change\" OR \"organisational change\" OR \"strategic management\")))": {
+  "to1979": {
+   "n": 7,
+   "oql": "get works where published before 1980\n  and title-abstract has ((NOT stemmed \"complex adaptive system\" OR (NOT stemmed \"health care\" AND NOT stemmed \"organisational change\" AND NOT stemmed \"organizational change\" AND NOT stemmed \"strategic management\" AND NOT healthcare AND NOT leadership)) AND (stemmed \"cognitive complexity\" OR stemmed \"computational complexity\" OR (NOT stemmed \"change management\" AND NOT stemmed \"health care\" AND NOT stemmed \"management science\" AND NOT stemmed \"organisation theory\" AND NOT stemmed \"organisational change\" AND NOT stemmed \"organization science\" AND NOT stemmed \"organization theory\" AND NOT stemmed \"organizational behavior\" AND NOT stemmed \"organizational change\" AND NOT stemmed \"strategic management\" AND NOT healthcare AND NOT leadership) OR (NOT stemmed \"complexity science\" AND NOT stemmed \"complexity theory\")) AND (stemmed \"complex adaptive system\" OR stemmed \"complex adaptive systems\") NOT (stemmed \"Stacey matrix\" OR stemmed \"complex responsive processes\" OR stemmed \"complexity leadership\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2097368840",
+     "year": 1978,
+     "title": "Corrections, deviance, and social system stability",
+     "topic": "Criminal Justice and Penology",
+     "field": "Social Sciences",
+     "keywords": [
+      "social control",
+      "penal system",
+      "complex adaptive systems",
+      "social system stability",
+      "deviance"
+     ]
+    },
+    {
+     "id": "W1595545489",
+     "year": 1977,
+     "title": "A new concept of tissue and tumor cell proliferation.",
+     "topic": "Cancer-related Molecular Pathways",
+     "field": "Medicine",
+     "keywords": [
+      "cell proliferation",
+      "cell cycle",
+      "tumor growth",
+      "tumor kinetics",
+      "cell transformation"
+     ]
+    },
+    {
+     "id": "W2522212004",
+     "year": 1969,
+     "title": "Looking Through New Lenses: Complexity Theory and the Christian Life",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex adaptive systems",
+      "complexity theory",
+      "Christian life",
+      "Christian discipleship",
+      "theology and science"
+     ]
+    },
+    {
+     "id": "W2081761545",
+     "year": 1976,
+     "title": "Application of multi-regional planning models to the scheduling of large-scale water resource systems development",
+     "topic": "Water resources management and optimization",
+     "field": "Engineering",
+     "keywords": [
+      "water allocation",
+      "South-to-North Water Diversion Project",
+      "complex adaptive systems",
+      "system dynamics",
+      "NSGA-II"
+     ]
+    },
+    {
+     "id": "W2190510577",
+     "year": 1976,
+     "title": "Perceptions of residential child care in New Zealand : a thesis presented in partial fulfilment of the requirements for the degree of Master of Arts in Education at Massey University",
+     "topic": "Child Welfare and Adoption",
+     "field": "Social Sciences",
+     "keywords": [
+      "residential care for children",
+      "out-of-home care",
+      "role interaction",
+      "complex adaptive systems",
+      "general systems theory"
+     ]
+    },
+    {
+     "id": "W597072688",
+     "year": 1977,
+     "title": "Pyramids of life",
+     "topic": "Earth Systems and Cosmic Evolution",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "complex adaptive systems",
+      "natural selection",
+      "evolution",
+      "anthropogenic impacts",
+      "emergence"
+     ]
+    },
+    {
+     "id": "W240118505",
+     "year": 1954,
+     "title": "Progress in biophysics and biophysical chemistry. Vol. 3",
+     "topic": "Antibiotic Use and Resistance",
+     "field": "Immunology and Microbiology",
+     "keywords": [
+      "antimicrobial resistance",
+      "antibiotic stewardship",
+      "antibiotic pollution",
+      "drug-resistant bacteria",
+      "sustainability science"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((NOT stemmed \"complex adaptive system\" OR (NOT stemmed \"health care\" AND NOT stemmed \"organisational change\" AND NOT stemmed \"organizational change\" AND NOT stemmed \"strategic management\" AND NOT healthcare AND NOT leadership)) AND (stemmed \"cognitive complexity\" OR stemmed \"computational complexity\" OR (NOT stemmed \"change management\" AND NOT stemmed \"health care\" AND NOT stemmed \"management science\" AND NOT stemmed \"organisation theory\" AND NOT stemmed \"organisational change\" AND NOT stemmed \"organization science\" AND NOT stemmed \"organization theory\" AND NOT stemmed \"organizational behavior\" AND NOT stemmed \"organizational change\" AND NOT stemmed \"strategic management\" AND NOT healthcare AND NOT leadership) OR (NOT stemmed \"complexity science\" AND NOT stemmed \"complexity theory\")) AND (stemmed \"complex adaptive system\" OR stemmed \"complex adaptive systems\") NOT (stemmed \"Stacey matrix\" OR stemmed \"complex responsive processes\" OR stemmed \"complexity leadership\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2005867686",
+     "year": 1997,
+     "title": "Modeling signal transduction in normal and cancer cells using complex adaptive systems",
+     "topic": "Gene Regulatory Network Analysis",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "signal transduction",
+      "complex adaptive systems",
+      "cancer",
+      "cell types",
+      "signaling pathways"
+     ]
+    },
+    {
+     "id": "W2119444763",
+     "year": 1999,
+     "title": "Inductive reasoning and bounded rationality reconsidered",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "inductive reasoning",
+      "bounded rationality",
+      "complex adaptive systems",
+      "agent-based modeling",
+      "deterministic vs stochastic models"
+     ]
+    },
+    {
+     "id": "W1496199117",
+     "year": 1998,
+     "title": "On the Emergence of the Market Pattern",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "Karl Polanyi",
+      "market economy",
+      "rise of capitalism",
+      "complex adaptive systems",
+      "evolutionary game theory"
+     ]
+    },
+    {
+     "id": "W2588388502",
+     "year": 1998,
+     "title": "The Shared \"AH-HA Experience\": Literature Conversations and Self-Organizing Complex Adaptive Systems.",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "collective experience",
+      "self-organizing systems",
+      "complex adaptive systems"
+     ]
+    },
+    {
+     "id": "W995386999",
+     "year": 1995,
+     "title": "Organisms and Species as Complex Adaptive Systems: Linking the Biology of Populations with the Physics of Ecosystems",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "complex adaptive systems",
+      "population biology",
+      "ecosystem dynamics",
+      "biogeochemical processes",
+      "fitness"
+     ]
+    },
+    {
+     "id": "W213486508",
+     "year": 1996,
+     "title": "The new organization: Rethinking work in the age of virtuality",
+     "topic": "Organizational Learning and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "new organizations",
+      "complex adaptive systems",
+      "organizational learning",
+      "self-managing organizations",
+      "organizational flattening"
+     ]
+    },
+    {
+     "id": "W185303578",
+     "year": 1998,
+     "title": "Modelling the Dynamics of Musical Engagement",
+     "topic": "Music Technology and Sound Studies",
+     "field": "Computer Science",
+     "keywords": [
+      "music engagement",
+      "emergence",
+      "human-computer interaction",
+      "complex adaptive systems",
+      "musical behavior"
+     ]
+    },
+    {
+     "id": "W87925674",
+     "year": 1998,
+     "title": "Low doses of ionizing radiation to mammalian cells may rather control than cause DNA damage",
+     "topic": "Effects of Radiation Exposure",
+     "field": "Medicine",
+     "keywords": [
+      "low-dose radiation",
+      "DNA damage",
+      "cellular radiation response",
+      "linear no-threshold model",
+      "complex adaptive systems"
+     ]
+    },
+    {
+     "id": "W2003342198",
+     "year": 1996,
+     "title": "Quantitative linguistics and complex system studies*",
+     "topic": "Statistical Mechanics and Entropy",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Zipf's law",
+      "word frequency distribution",
+      "maximum entropy model",
+      "algorithmic information theory",
+      "content words"
+     ]
+    },
+    {
+     "id": "W2082515726",
+     "year": 1998,
+     "title": "Self-organization of complex adaptive systems as a society of rational agents",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "complex adaptive systems",
+      "self-organization",
+      "rational agents",
+      "multi-agent systems",
+      "collective behavior"
+     ]
+    },
+    {
+     "id": "W2142563095",
+     "year": 1997,
+     "title": "Temporal Organization and Disorganization in Organisms",
+     "topic": "Circadian rhythm and melatonin",
+     "field": "Neuroscience",
+     "keywords": [
+      "biological rhythms",
+      "homeodynamics",
+      "homeostasis",
+      "physiological regulation",
+      "heart rate variability"
+     ]
+    },
+    {
+     "id": "W2050963206",
+     "year": 1998,
+     "title": "Models for power law relations in linguistics and information science",
+     "topic": "Algorithms and Data Compression",
+     "field": "Computer Science",
+     "keywords": [
+      "Zipf's law",
+      "Bradford's law",
+      "power-law distribution",
+      "algorithmic information theory",
+      "Shannon information theory"
+     ]
+    },
+    {
+     "id": "W2042630675",
+     "year": 1998,
+     "title": "Capital markets research and real world complexity: The emerging challenge of chaos theory",
+     "topic": "Accounting Theory and Financial Reporting",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "chaos theory",
+      "complexity theory",
+      "Mandelbrot",
+      "fractals",
+      "financial time series"
+     ]
+    },
+    {
+     "id": "W1567469842",
+     "year": 1994,
+     "title": "Language as a Complex Adaptive System",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "usage-based linguistics",
+      "constituency",
+      "reanalysis",
+      "rule acquisition",
+      "second language acquisition"
+     ]
+    },
+    {
+     "id": "W3122790569",
+     "year": 1998,
+     "title": "Chaos Prevailing on Every Continent: Towards a New Theory of Decentralized Decision-Making in Complex Systems",
+     "topic": "Political Systems and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "decentralized decision-making",
+      "complex adaptive systems",
+      "Stuart Kauffman",
+      "competitive federalism",
+      "decentralized governance"
+     ]
+    },
+    {
+     "id": "W2243577248",
+     "year": 1994,
+     "title": "AVIATION INFRASTRUCTURE AND DEMAND AS COMPLEX ADAPTIVE SYSTEMS",
+     "topic": "Aviation Industry Analysis and Trends",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "aviation infrastructure",
+      "air travel demand",
+      "complex adaptive systems",
+      "infrastructure planning",
+      "infrastructure design"
+     ]
+    },
+    {
+     "id": "W4245556162",
+     "year": 1998,
+     "title": "Volume Contents and Index",
+     "topic": "Rangeland Management and Livestock Ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "rangeland management",
+      "complex adaptive systems",
+      "livestock grazing",
+      "ecosystem management"
+     ]
+    },
+    {
+     "id": "W186098145",
+     "year": 1992,
+     "title": "Complexity and Complex Adaptive Systems",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "complex adaptive systems",
+      "complexity",
+      "Santa Fe Institute",
+      "interdisciplinary research",
+      "emergent behavior"
+     ]
+    },
+    {
+     "id": "W2102361703",
+     "year": 1999,
+     "title": "“Niche Selection” and the Evolution of Complex Behavior in a Changing Environment—A Simulation",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "niche selection",
+      "evolution of complexity",
+      "artificial organisms",
+      "environmental change rate",
+      "fitness landscape"
+     ]
+    },
+    {
+     "id": "W1540301079",
+     "year": 1996,
+     "title": "Symbionticism and Complex Adaptive Systems I: Implications of Having Symbiosis Occur in Nature.",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "symbiosis",
+      "complex adaptive systems",
+      "evolutionary computation",
+      "computational metaphor",
+      "philosophy of biology"
+     ]
+    },
+    {
+     "id": "W2147987369",
+     "year": 1995,
+     "title": "Complex Adaptive Systems, Chaos, and Contemporary Policymaking",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex adaptive systems",
+      "chaos theory",
+      "policy making",
+      "policy analysis",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W1544677977",
+     "year": 1997,
+     "title": "Complex Adaptations and the Structure of Recombination Spaces",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "complex adaptive systems",
+      "evolutionary dynamics",
+      "genetic variation",
+      "natural selection",
+      "mathematical models of evolution"
+     ]
+    },
+    {
+     "id": "W583198723",
+     "year": 1998,
+     "title": "Alcohol and the community: a systems approach to prevention",
+     "topic": "Substance Abuse Treatment and Outcomes",
+     "field": "Medicine",
+     "keywords": [
+      "alcohol prevention",
+      "community-based prevention",
+      "ecological systems theory",
+      "complex adaptive systems",
+      "alcoholism"
+     ]
+    },
+    {
+     "id": "W2010551483",
+     "year": 1999,
+     "title": "The complexity of pain: part 1. No pain without gain: the augmentation of nociception in the CNS",
+     "topic": "Pain Mechanisms and Treatments",
+     "field": "Medicine",
+     "keywords": [
+      "pain",
+      "nociception",
+      "central sensitization",
+      "NMDA receptor",
+      "neuroplasticity"
+     ]
+    },
+    {
+     "id": "W1500087777",
+     "year": 1993,
+     "title": "An Introduction to SFI Echo",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "ECHO model",
+      "complex adaptive systems",
+      "agent-based modeling",
+      "software implementation",
+      "graphical user interface"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((NOT stemmed \"complex adaptive system\" OR (NOT stemmed \"health care\" AND NOT stemmed \"organisational change\" AND NOT stemmed \"organizational change\" AND NOT stemmed \"strategic management\" AND NOT healthcare AND NOT leadership)) AND (stemmed \"cognitive complexity\" OR stemmed \"computational complexity\" OR (NOT stemmed \"change management\" AND NOT stemmed \"health care\" AND NOT stemmed \"management science\" AND NOT stemmed \"organisation theory\" AND NOT stemmed \"organisational change\" AND NOT stemmed \"organization science\" AND NOT stemmed \"organization theory\" AND NOT stemmed \"organizational behavior\" AND NOT stemmed \"organizational change\" AND NOT stemmed \"strategic management\" AND NOT healthcare AND NOT leadership) OR (NOT stemmed \"complexity science\" AND NOT stemmed \"complexity theory\")) AND (stemmed \"complex adaptive system\" OR stemmed \"complex adaptive systems\") NOT (stemmed \"Stacey matrix\" OR stemmed \"complex responsive processes\" OR stemmed \"complexity leadership\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2129137856",
+     "year": 2006,
+     "title": "The evolution of an evolutionary perspective on B2B business",
+     "topic": "Innovation and Knowledge Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "industrial markets",
+      "business relationships",
+      "business networks",
+      "complex adaptive systems",
+      "distributed cognition"
+     ]
+    },
+    {
+     "id": "W72906925",
+     "year": 2013,
+     "title": "The Emergence of Health in Complex Adaptive Systems: A Common Ground for Āyurveda and Western Science",
+     "topic": "Traditional Chinese Medicine Studies",
+     "field": "Medicine",
+     "keywords": [
+      "complex adaptive systems",
+      "concept of health",
+      "emergence",
+      "intercultural communication"
+     ]
+    },
+    {
+     "id": "W2030437578",
+     "year": 2015,
+     "title": "Referral hospitals in the Democratic Republic of Congo as complex adaptive systems: similar program, different dynamics",
+     "topic": "Healthcare Systems and Reforms",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "complex adaptive systems",
+      "development aid",
+      "health system performance",
+      "performance-based funding",
+      "hospital planning"
+     ]
+    },
+    {
+     "id": "W2411964873",
+     "year": 2015,
+     "title": "Conceptualising the functional service economy",
+     "topic": "Service and Product Innovation",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "servitization",
+      "product-service systems",
+      "service-dominant logic",
+      "business model innovation",
+      "resource productivity"
+     ]
+    },
+    {
+     "id": "W2898677161",
+     "year": 2018,
+     "title": "The complexity continuum, part 2: modelling harmony",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "complex adaptive systems",
+      "viability theory",
+      "viable systems theory",
+      "management cybernetics",
+      "agency theory"
+     ]
+    },
+    {
+     "id": "W4232401162",
+     "year": 2020,
+     "title": "Cultivating resiliency through system shock: the Southern California metropolitan water management system as a complex adaptive system",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "water management systems",
+      "water governance",
+      "resilience",
+      "complex adaptive systems",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W2188265010",
+     "year": 2011,
+     "title": "Integrated assessment of renewable energies for decision making: A two-case analysis",
+     "topic": "Environmental and Social Impact Assessments",
+     "field": "Environmental Science",
+     "keywords": [
+      "renewable energy assessment",
+      "sustainability assessment",
+      "cost-benefit analysis",
+      "complexity theory",
+      "complex adaptive systems"
+     ]
+    },
+    {
+     "id": "W215018718",
+     "year": 2008,
+     "title": "The Democratic Peace Phenomenon, Institutional Credibility, and Path Dependency",
+     "topic": "International Relations and Foreign Policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "path dependence",
+      "institutional credibility",
+      "complex adaptive systems",
+      "civil society",
+      "public administration"
+     ]
+    },
+    {
+     "id": "W3104024323",
+     "year": 2020,
+     "title": "A flux balance approach to integrate cell metabolism into multicelluar agent-based simulations",
+     "topic": "Mathematical Biology Tumor Growth",
+     "field": "Mathematics",
+     "keywords": [
+      "cellular metabolism",
+      "flux balance analysis",
+      "agent-based modeling",
+      "multiscale modeling",
+      "tumor microenvironment"
+     ]
+    },
+    {
+     "id": "W382954280",
+     "year": 2013,
+     "title": "Shared Situational Awareness between inland actors at Port of Rotterdam",
+     "topic": "Educational Games and Gamification",
+     "field": "Psychology",
+     "keywords": [
+      "shared situational awareness",
+      "inland transport",
+      "serious games",
+      "game design",
+      "game evaluation"
+     ]
+    },
+    {
+     "id": "W4297829383",
+     "year": 2017,
+     "title": "Front Matter",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "environmental sustainability",
+      "visual mapping",
+      "complex adaptive systems",
+      "systems thinking",
+      "stakeholder perspectives"
+     ]
+    },
+    {
+     "id": "W4220839398",
+     "year": 2022,
+     "title": "The paradigm shift in science",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "paradigm shift in science",
+      "complexity",
+      "complex adaptive systems",
+      "resilience",
+      "organizational metaphors"
+     ]
+    },
+    {
+     "id": "W7161781138",
+     "year": 2026,
+     "title": "Recursive Regenerative Metastability: Experimental Explorations of Persistent Organization Under Bounded Incompleteness",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "metastability",
+      "adaptive organizations",
+      "recursive systems",
+      "adaptive coupling",
+      "complex adaptive systems"
+     ]
+    },
+    {
+     "id": "W7119373634",
+     "year": 2013,
+     "title": "Writing in english as a complex adaptive system: a collaborative approach in foreign language learning through TIC",
+     "topic": "EFL/ESL Teaching and Learning",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "complex adaptive systems",
+      "chaos theory",
+      "complexity theory",
+      "interlanguage",
+      "English as a foreign language"
+     ]
+    },
+    {
+     "id": "W4412536807",
+     "year": 2025,
+     "title": "Editorial: The Special Section on “Twin Transition and Entrepreneurial Behavior: Navigating the Path to Green and Digital Transformation for Sustainable Entrepreneurship”",
+     "topic": "Sustainability and Innovation in Business",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "twin transition",
+      "entrepreneurial behavior",
+      "green transition",
+      "digital transformation",
+      "sustainable entrepreneurship"
+     ]
+    },
+    {
+     "id": "W4389098717",
+     "year": 2023,
+     "title": "Financial Engineering in Complex Dynamic Systems",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "complex adaptive systems",
+      "efficient market hypothesis",
+      "asset price dynamics",
+      "asset price bubbles",
+      "market crashes"
+     ]
+    },
+    {
+     "id": "W2979588300",
+     "year": 2019,
+     "title": "Turn the Theory into Practice",
+     "topic": "Patient Safety and Medication Errors",
+     "field": "Health Professions",
+     "keywords": [
+      "human error",
+      "never events",
+      "complex adaptive systems",
+      "team culture",
+      "organizational practices"
+     ]
+    },
+    {
+     "id": "W93054805",
+     "year": 2008,
+     "title": "Understanding cities as social-ecological systems",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban sustainability",
+      "complex adaptive systems",
+      "nested systems",
+      "scale",
+      "resilience thinking"
+     ]
+    },
+    {
+     "id": "W2996080104",
+     "year": 2019,
+     "title": "Complexity, resilience and economics",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "resilience theory",
+      "complexity economics",
+      "social-ecological systems",
+      "economic policy design",
+      "polycentric governance"
+     ]
+    },
+    {
+     "id": "W2076648378",
+     "year": 2009,
+     "title": "Analysis of the Spatial Heterogeneity of Wheat Yield Based on Complex Adaptive Systems' Approach",
+     "topic": "Soil Geostatistics and Mapping",
+     "field": "Environmental Science",
+     "keywords": [
+      "wheat yield",
+      "spatial heterogeneity",
+      "complex adaptive systems",
+      "sampling efficiency",
+      "coefficient of variation"
+     ]
+    },
+    {
+     "id": "W7138909101",
+     "year": 2026,
+     "title": "AI Agent-Based Organizational Modeling: Dynamic Workforce Digital Twin Simulation Through Multi-Engine Composition",
+     "topic": "Simulation Techniques and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "digital twin",
+      "enterprise modeling",
+      "agent-based modeling",
+      "financial constraints",
+      "process mining"
+     ]
+    },
+    {
+     "id": "W7220778069",
+     "year": 2025,
+     "title": "Deception Against Game-Theoretic Learning in Complex Adaptive Systems",
+     "topic": "Adversarial Robustness in Machine Learning",
+     "field": "Computer Science",
+     "keywords": [
+      "deception",
+      "game-theoretic learning",
+      "complex adaptive systems",
+      "adversarial attacks",
+      "aircraft control"
+     ]
+    },
+    {
+     "id": "W2764131380",
+     "year": 2005,
+     "title": "The Institutional Learning and Change Initiative: an introduction",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "agricultural research institutions",
+      "organizational learning",
+      "organizational change",
+      "complex adaptive systems",
+      "innovation process"
+     ]
+    },
+    {
+     "id": "W2766562896",
+     "year": 2017,
+     "title": "Comparing Energy Efficiency Policies affecting Technology Adoption by Households and the Role of the Intermediary: An Agent-Based Modeling study",
+     "topic": "Energy, Environment, and Transportation Policies",
+     "field": "Energy",
+     "keywords": [
+      "energy efficiency policy",
+      "household energy consumption",
+      "intermediaries",
+      "complex adaptive systems",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W3172074899",
+     "year": 2021,
+     "title": "Anthropocene challenges for youth research: understanding agency and change through complex, adaptive systems",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "Anthropocene",
+      "youth studies",
+      "complex adaptive systems theory",
+      "youth agency",
+      "anthropocentrism"
+     ]
+    }
+   ]
+  }
+ }
+}

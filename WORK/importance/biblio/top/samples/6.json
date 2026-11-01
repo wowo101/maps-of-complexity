@@ -1,0 +1,2964 @@
+{
+ "\"system dynamics model\" OR \"system dynamics modeling\" OR \"system dynamics modelling\" OR \"system dynamics approach\" OR \"system dynamics simulation\" OR \"system dynamics methodology\" OR \"causal loop diagram\" OR \"causal loop diagrams\" OR \"group model building\" OR World3 || primary_topic.field.id:!21": {
+  "to1979": {
+   "count": 10,
+   "mode": "all",
+   "seed": null,
+   "n": 10,
+   "works": [
+    {
+     "id": "W2094886025",
+     "year": 1977,
+     "title": "A multidimensional system dynamics model of affect",
+     "topic": "Personality Traits and Psychology",
+     "subfield": "Clinical Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "affect",
+      "affective domain",
+      "extraversion-introversion",
+      "emotional stability",
+      "emotional autonomy"
+     ]
+    },
+    {
+     "id": "W1971341407",
+     "year": 1974,
+     "title": "Computational techniques for analysis of system dynamics models of social systems",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "social systems",
+      "sensitivity analysis",
+      "model validation",
+      "optimization analysis"
+     ]
+    },
+    {
+     "id": "W2058970164",
+     "year": 1976,
+     "title": "Investigations into the World3 Model: The Capital and Resource Subsystem",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "World3 model",
+      "global dynamics",
+      "system behavior analysis",
+      "world models",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W2038221084",
+     "year": 1973,
+     "title": "“Backcasting” with the World Dynamics Models",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "backcasting",
+      "system dynamics",
+      "policy analysis"
+     ]
+    },
+    {
+     "id": "W2602394543",
+     "year": 1974,
+     "title": "Thinking about the Future: A Critique of The Limits to Growth",
+     "topic": "Sustainable Development and Environmental Policy",
+     "subfield": "Management, Monitoring, Policy and Law",
+     "field": "Environmental Science",
+     "keywords": [
+      "The Limits to Growth",
+      "system dynamics modeling",
+      "resource depletion",
+      "population growth",
+      "environmental constraints"
+     ]
+    },
+    {
+     "id": "W2131383183",
+     "year": 1978,
+     "title": "Toward a multi-factor theory of styles and their relationships to cognition and affect1",
+     "topic": "Learning Styles and Cognitive Differences",
+     "subfield": "Developmental and Educational Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "style",
+      "cognitive ability",
+      "emotional characteristics",
+      "system dynamics modeling"
+     ]
+    },
+    {
+     "id": "W2091100204",
+     "year": 1974,
+     "title": "Optimization Techniques Applied to the Forrester Model of the World",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "social systems",
+      "parameter optimization",
+      "calculus of variations",
+      "model behavior"
+     ]
+    },
+    {
+     "id": "W2014758025",
+     "year": 1976,
+     "title": "Business structure, economic cycles, and national policy",
+     "topic": "Economic Theory and Policy",
+     "subfield": "General Economics, Econometrics and Finance",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "business cycles",
+      "Kuznets cycles",
+      "Kondratiev cycles",
+      "capital investment",
+      "inventory management"
+     ]
+    },
+    {
+     "id": "W1600370161",
+     "year": 1974,
+     "title": "Design Principles for Digital Autopilot Synthesis",
+     "topic": "Aerospace Engineering and Control Systems",
+     "subfield": "Aerospace Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "controller synthesis",
+      "stochastic control",
+      "state estimation",
+      "wind gusts",
+      "sensor noise"
+     ]
+    },
+    {
+     "id": "W2270450464",
+     "year": 1976,
+     "title": "Simulation Models in a Social Environment: The Need for Dequantification",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "social problem solving",
+      "World3 model",
+      "system dynamics",
+      "model precision"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "count": 112,
+   "mode": "sample",
+   "seed": 20261012,
+   "n": 25,
+   "works": [
+    {
+     "id": "W2096198223",
+     "year": 1996,
+     "title": "Knowledge and reality: some conceptual issues in system dynamics modeling",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "epistemology of modeling",
+      "naive realism",
+      "relativism",
+      "internal realism"
+     ]
+    },
+    {
+     "id": "W4236955959",
+     "year": 1995,
+     "title": "Knowledge-based risk assessment and cost estimation",
+     "topic": "Software Engineering Techniques and Practices",
+     "subfield": "Information Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "software project risk assessment",
+      "software cost estimation",
+      "expert systems",
+      "COCOMO",
+      "system dynamics modeling"
+     ]
+    },
+    {
+     "id": "W2129062686",
+     "year": 1997,
+     "title": "Group model building: adding more science to the craft",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "group model building",
+      "system dynamics",
+      "intervention design",
+      "theory development",
+      "research design"
+     ]
+    },
+    {
+     "id": "W2281188024",
+     "year": 1989,
+     "title": "Learning Laboratories: Designing a Reflective Learning Environment",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "learning laboratory",
+      "system dynamics",
+      "simulation games",
+      "systems thinking",
+      "double-loop learning"
+     ]
+    },
+    {
+     "id": "W2034591605",
+     "year": 1994,
+     "title": "Verifying key theoretical concepts in a dynamic model of distance education",
+     "topic": "Online and Blended Learning",
+     "subfield": "Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "distance education",
+      "transactional distance",
+      "structure",
+      "dialogue",
+      "system dynamics modeling"
+     ]
+    },
+    {
+     "id": "W2343954957",
+     "year": 1993,
+     "title": "Projecting the Impact of Law Enforcement on Cocaine Prevalence: A System Dynamics Approach",
+     "topic": "Crime, Illicit Activities, and Governance",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "law enforcement",
+      "drug decriminalization",
+      "drug legalization",
+      "arrests",
+      "drug seizures"
+     ]
+    },
+    {
+     "id": "W3010804165",
+     "year": 1993,
+     "title": "APPLICATION MODELLING IN HETEROGENEOUS ENVIRONMENTS USING AN OBJECT SPECIFICATION LANGUAGE",
+     "topic": "Model-Driven Software Engineering Techniques",
+     "subfield": "Software",
+     "field": "Computer Science",
+     "keywords": [
+      "heterogeneous databases",
+      "interoperability",
+      "logical formalism",
+      "conceptual modeling",
+      "distributed components"
+     ]
+    },
+    {
+     "id": "W2463103577",
+     "year": 1993,
+     "title": "The Changing Role of System Dynamics",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics",
+      "strategic management",
+      "knowledge acquisition",
+      "microworlds",
+      "archetypes"
+     ]
+    },
+    {
+     "id": "W2058668601",
+     "year": 1985,
+     "title": "Ockham and the Creation of the Beginningless World",
+     "topic": "Medieval Philosophy and Theology",
+     "subfield": "Philosophy",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "William of Ockham",
+      "creation ex nihilo",
+      "cosmological argument",
+      "Big Bang theory",
+      "Genesis creation account"
+     ]
+    },
+    {
+     "id": "W2133723320",
+     "year": 1999,
+     "title": "Adaptation costs for sustainable development and ecological transitions: a presentation of the structural model M3ED with reference to French energy?economy?carbon dioxide emission prospects*",
+     "topic": "Climate Change Policy and Economics",
+     "subfield": "Economics and Econometrics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "adaptation costs",
+      "sustainable development",
+      "green transition",
+      "CO2 emissions",
+      "energy input-output analysis"
+     ]
+    },
+    {
+     "id": "W2031634382",
+     "year": 1998,
+     "title": "New product diffusion models in innovation management—a system dynamics perspective",
+     "topic": "Innovation Diffusion and Forecasting",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "diffusion of innovations",
+      "new product diffusion",
+      "system dynamics modeling",
+      "product substitution",
+      "product generations"
+     ]
+    },
+    {
+     "id": "W2103010565",
+     "year": 1997,
+     "title": "Systemic Creation of Organizational Anxiety",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "cognitive schemas",
+      "defense mechanisms",
+      "feedback loops",
+      "causal loop diagrams",
+      "product development organization"
+     ]
+    },
+    {
+     "id": "W2095339780",
+     "year": 1980,
+     "title": "Nuclear weapons in Third‐world conflict",
+     "topic": "Nuclear Issues and Defense",
+     "subfield": "Political Science and International Relations",
+     "field": "Social Sciences",
+     "keywords": [
+      "nuclear weapons",
+      "nuclear proliferation",
+      "developing countries",
+      "Third World conflicts",
+      "nuclear strategy"
+     ]
+    },
+    {
+     "id": "W181744130",
+     "year": 1989,
+     "title": "Eliciting Group Knowledge for Model-Building",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "knowledge elicitation",
+      "group knowledge",
+      "mental models",
+      "knowledge mapping"
+     ]
+    },
+    {
+     "id": "W1998803662",
+     "year": 1996,
+     "title": "Why we iterate: scientific modeling in theory and practice",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "scientific modeling",
+      "system dynamics modeling",
+      "scientific method",
+      "model evaluation",
+      "model revision"
+     ]
+    },
+    {
+     "id": "W4302421406",
+     "year": 1998,
+     "title": "Group Model Building: Facilitating Team Learning Using System Dynamics.",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "group model building",
+      "team learning",
+      "system dynamics",
+      "systems thinking",
+      "collaborative modeling"
+     ]
+    },
+    {
+     "id": "W2119394952",
+     "year": 1987,
+     "title": "CREATING NEW TECHNOLOGY‐BASED ORGANIZATIONS: A SYSTEM DYNAMICS MODEL",
+     "topic": "Entrepreneurship Studies and Influences",
+     "subfield": "Management of Technology and Innovation",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "startups",
+      "technology-based organizations",
+      "organizational ecology",
+      "organizational ecosystems",
+      "system dynamics modeling"
+     ]
+    },
+    {
+     "id": "W2054356454",
+     "year": 1999,
+     "title": "Vehicle Models for RTS Applications",
+     "topic": "Vehicle Dynamics and Control Systems",
+     "subfield": "Automotive Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "vehicle dynamics modeling",
+      "real-time simulation",
+      "hardware-in-the-loop",
+      "braking behavior",
+      "vehicle handling"
+     ]
+    },
+    {
+     "id": "W1569160281",
+     "year": 1999,
+     "title": "Ecosystems and Sustainable Development II",
+     "topic": "Land Use and Ecosystem Services",
+     "subfield": "Global and Planetary Change",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable development",
+      "ecosystem modeling",
+      "environmental management",
+      "nutrient transformation",
+      "riparian buffers"
+     ]
+    },
+    {
+     "id": "W2027054709",
+     "year": 1991,
+     "title": "Supply chain dynamics",
+     "topic": "Supply Chain and Inventory Management",
+     "subfield": "Management Information Systems",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "supply chain dynamics",
+      "demand amplification",
+      "system dynamics modeling",
+      "time delay",
+      "cycle time reduction"
+     ]
+    },
+    {
+     "id": "W2042335696",
+     "year": 1995,
+     "title": "Sensitivity analysis and optimization of system dynamics models: Regression analysis and statistical design of experiments",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "sensitivity analysis",
+      "system dynamics modeling",
+      "what-if analysis",
+      "model optimization",
+      "regression analysis"
+     ]
+    },
+    {
+     "id": "W1987571668",
+     "year": 1983,
+     "title": "The technical elements of the system dynamics approach",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics",
+      "problem solving",
+      "model formulation",
+      "model validation",
+      "solution process"
+     ]
+    },
+    {
+     "id": "W2055002958",
+     "year": 1990,
+     "title": "Kinetic and economic considerations of biogas production systems",
+     "topic": "Anaerobic Digestion and Biogas Production",
+     "subfield": "Building and Construction",
+     "field": "Engineering",
+     "keywords": [
+      "biogas production",
+      "anaerobic digestion",
+      "Contois model",
+      "volatile solids reduction",
+      "system dynamics modeling"
+     ]
+    },
+    {
+     "id": "W2031906988",
+     "year": 1996,
+     "title": "System dynamics in project management: A comparative analysis with traditional methods",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics",
+      "project management",
+      "strategic management",
+      "project failure",
+      "project management processes"
+     ]
+    },
+    {
+     "id": "W2097125067",
+     "year": 1997,
+     "title": "Structure, data, and compelling conclusions: notes from the field",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "numerical data",
+      "model calibration",
+      "model structure",
+      "marginal likelihood"
+     ]
+    }
+   ]
+  },
+  "2000-2011": {
+   "count": 650,
+   "mode": "sample",
+   "seed": 20261012,
+   "n": 25,
+   "works": [
+    {
+     "id": "W2013055403",
+     "year": 2000,
+     "title": "Modelling a software evolution process: a long-term case study",
+     "topic": "Software Engineering Research",
+     "subfield": "Information Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "software evolution",
+      "system dynamics modeling",
+      "operating system kernel",
+      "top-down modeling"
+     ]
+    },
+    {
+     "id": "W3151754757",
+     "year": 2011,
+     "title": "Impact of hybrid and electric vehicles on automobile recycling infrastructure",
+     "topic": "Recycling and Waste Management Techniques",
+     "subfield": "Waste Management and Disposal",
+     "field": "Environmental Science",
+     "keywords": [
+      "hybrid electric vehicles",
+      "electric vehicles",
+      "automobile recycling",
+      "end-of-life vehicles",
+      "recycling profitability"
+     ]
+    },
+    {
+     "id": "W2085397597",
+     "year": 2009,
+     "title": "Application and development of a decision-support system for assessing water shortage and allocation with climate change",
+     "topic": "Water resources management and optimization",
+     "subfield": "Ocean Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "decision support system",
+      "water scarcity",
+      "water allocation",
+      "climate impact assessment",
+      "water supply vulnerability"
+     ]
+    },
+    {
+     "id": "W2169920158",
+     "year": 2009,
+     "title": "A Dynamic Water Resources Management Approach in Beijing Using System Dynamics Model",
+     "topic": "Water Resources and Sustainability",
+     "subfield": "Water Science and Technology",
+     "field": "Environmental Science",
+     "keywords": [
+      "water resources management",
+      "water resources carrying capacity",
+      "urban water use",
+      "system dynamics modeling",
+      "urbanization"
+     ]
+    },
+    {
+     "id": "W2170282125",
+     "year": 2011,
+     "title": "Joint decisions for R/M integrated supply chain using system dynamics methodology",
+     "topic": "Sustainable Supply Chain Management",
+     "subfield": "Strategy and Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "remanufacturing",
+      "shared decision-making",
+      "reuse",
+      "recycling",
+      "system dynamics modeling"
+     ]
+    },
+    {
+     "id": "W2025602053",
+     "year": 2002,
+     "title": "World water dynamics: global modeling of water resources",
+     "topic": "Water resources management and optimization",
+     "subfield": "Ocean Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "global water resources",
+      "water scarcity",
+      "water availability",
+      "water balance",
+      "water pollution"
+     ]
+    },
+    {
+     "id": "W2174657152",
+     "year": 2011,
+     "title": "The Pre-Kindergarten Learning Enterprise (PKLE)",
+     "topic": "Early Childhood Education and Development",
+     "subfield": "Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "early childhood education",
+      "preschool",
+      "family environment",
+      "systems thinking",
+      "causal loop diagrams"
+     ]
+    },
+    {
+     "id": "W8890250",
+     "year": 2007,
+     "title": "Simulation of economic growth influence on the environment",
+     "topic": "Sustainable Development and Environmental Policy",
+     "subfield": "Management, Monitoring, Policy and Law",
+     "field": "Environmental Science",
+     "keywords": [
+      "economic growth",
+      "environmental impact",
+      "income",
+      "consumption",
+      "emissions"
+     ]
+    },
+    {
+     "id": "W33551249",
+     "year": 2011,
+     "title": "A System Dynamics Based Integrated Assessment Modelling of Global-Regional Climate Change: A Model for Analyzing the Behaviour of the Social-Energy-Economy-Climate System",
+     "topic": "Climate Change Policy and Economics",
+     "subfield": "Economics and Econometrics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "integrated assessment modelling",
+      "system dynamics",
+      "climate change",
+      "global change",
+      "carbon cycle"
+     ]
+    },
+    {
+     "id": "W2164514977",
+     "year": 2010,
+     "title": "Supporting long‐term workforce planning with a dynamic aging chain model: A case study from the service industry",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "workforce planning",
+      "system dynamics modeling",
+      "employee training",
+      "service sector",
+      "logistics services"
+     ]
+    },
+    {
+     "id": "W2042252186",
+     "year": 2011,
+     "title": "A dynamic model of counterinsurgency policy including the effects of intelligence, public security, popular support, and insurgent experience",
+     "topic": "Military History and Strategy",
+     "subfield": "Political Science and International Relations",
+     "field": "Social Sciences",
+     "keywords": [
+      "counterinsurgency",
+      "system dynamics modeling",
+      "FM 3-24",
+      "popular support",
+      "intelligence gathering"
+     ]
+    },
+    {
+     "id": "W1998913079",
+     "year": 2006,
+     "title": "System dynamics and organizational interventions",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "client participation",
+      "organizational interventions",
+      "consensus building",
+      "stakeholder commitment"
+     ]
+    },
+    {
+     "id": "W1994291748",
+     "year": 2009,
+     "title": "Aspects philosophiques du droit de l'arbitrage international",
+     "topic": "International Arbitration and Investment Law",
+     "subfield": "Strategy and Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "international arbitration",
+      "philosophy of law",
+      "free will",
+      "freedom",
+      "legitimacy"
+     ]
+    },
+    {
+     "id": "W2017547744",
+     "year": 2011,
+     "title": "Systems dynamic model to forecast salinity load to the Colorado River due to urbanization within the Las Vegas Valley",
+     "topic": "Water resources management and optimization",
+     "subfield": "Ocean Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "total dissolved solids",
+      "urbanization",
+      "Las Vegas Valley",
+      "Las Vegas Wash",
+      "wastewater effluent"
+     ]
+    },
+    {
+     "id": "W2429501716",
+     "year": 2009,
+     "title": "Environmental Sustainability of Urban Lake Dianchi",
+     "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+     "subfield": "Environmental Chemistry",
+     "field": "Environmental Science",
+     "keywords": [
+      "Dianchi Lake",
+      "phosphorus loading",
+      "algal blooms",
+      "urban expansion",
+      "system dynamics modeling"
+     ]
+    },
+    {
+     "id": "W2064246350",
+     "year": 2010,
+     "title": "Coordinating decisions by supply chain partners in a vendor-managed inventory relationship",
+     "topic": "Supply Chain and Inventory Management",
+     "subfield": "Management Information Systems",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "vendor managed inventory",
+      "supply chain coordination",
+      "capacity commitment",
+      "retail pricing",
+      "product life cycle"
+     ]
+    },
+    {
+     "id": "W2090441038",
+     "year": 2011,
+     "title": "Using System Dynamics modelling approach to develop management tools for animal production with emphasis on small ruminants",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "small ruminants",
+      "goat farming",
+      "system dynamics modeling",
+      "decision support system",
+      "climate change impacts on livestock"
+     ]
+    },
+    {
+     "id": "W2321353815",
+     "year": 2010,
+     "title": "Environmental Impact Analysis of Fleet and Policy Options of Aircraft Operators using System Dynamics",
+     "topic": "Advanced Aircraft Design and Technologies",
+     "subfield": "Global and Planetary Change",
+     "field": "Environmental Science",
+     "keywords": [
+      "aircraft operators",
+      "fleet planning",
+      "system dynamics modeling",
+      "feedback loops",
+      "policy trade-offs"
+     ]
+    },
+    {
+     "id": "W2285101928",
+     "year": 2011,
+     "title": "Towards a Methodical Synthesis of Innovation System Modeling",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "theory development",
+      "theory refinement",
+      "system dynamics modeling",
+      "case study research",
+      "scientific modeling"
+     ]
+    },
+    {
+     "id": "W2038218731",
+     "year": 2011,
+     "title": "A dynamic model for assessing the effects of management strategies on the reduction of construction and demolition waste",
+     "topic": "Recycled Aggregate Concrete Performance",
+     "subfield": "Building and Construction",
+     "field": "Engineering",
+     "keywords": [
+      "construction and demolition waste",
+      "waste reduction strategies",
+      "system dynamics modeling",
+      "causal loop diagrams",
+      "stock and flow diagrams"
+     ]
+    },
+    {
+     "id": "W1969425594",
+     "year": 2010,
+     "title": "Improving performance and fostering accountability in the public sector through system dynamics modelling: From an ‘external’ to an ‘internal’ perspective",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "public sector performance",
+      "accountability",
+      "decision-makers",
+      "performance drivers"
+     ]
+    },
+    {
+     "id": "W1965819138",
+     "year": 2008,
+     "title": "ROAD ACCIDENT COST PREDICTION MODEL USING SYSTEMS DYNAMICS APPROACH",
+     "topic": "Traffic and Road Safety",
+     "subfield": "Safety, Risk, Reliability and Quality",
+     "field": "Engineering",
+     "keywords": [
+      "system dynamics modeling",
+      "fatal traffic accidents",
+      "bus accidents",
+      "road safety investment",
+      "scenario analysis"
+     ]
+    },
+    {
+     "id": "W2036087620",
+     "year": 2009,
+     "title": "The dynamics of silencing conflict",
+     "topic": "Conflict Management and Negotiation",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "organizational silence",
+      "norm formation",
+      "causal loop diagrams",
+      "dot-com companies",
+      "organizational change"
+     ]
+    },
+    {
+     "id": "W2044710239",
+     "year": 2009,
+     "title": "Improving model understanding using statistical screening",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "model understanding",
+      "feedback mechanisms",
+      "model structure",
+      "model explanation"
+     ]
+    },
+    {
+     "id": "W2079330152",
+     "year": 2009,
+     "title": "Exploring the Implications of Climate Change on Water Resources through Participatory Modeling: Case Study of the Okanagan Basin, British Columbia",
+     "topic": "Water resources management and optimization",
+     "subfield": "Ocean Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "climate change impacts",
+      "water resources planning",
+      "participatory modeling",
+      "stakeholder engagement",
+      "group model building"
+     ]
+    }
+   ]
+  },
+  "2012-2024": {
+   "count": 2430,
+   "mode": "sample",
+   "seed": 20261012,
+   "n": 25,
+   "works": [
+    {
+     "id": "W3133385722",
+     "year": 2021,
+     "title": "Re-framing the threat of global warming: an empirical causal loop diagram of climate change, food insecurity and societal collapse",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "climate change",
+      "food insecurity",
+      "societal collapse",
+      "existential risk",
+      "causal loop diagrams"
+     ]
+    },
+    {
+     "id": "W2339573249",
+     "year": 2016,
+     "title": "Hospital learning from extreme weather events: using causal loop diagrams",
+     "topic": "Disaster Management and Resilience",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "extreme weather events",
+      "hospital resilience",
+      "hospital facilities management",
+      "disaster planning",
+      "lessons learned"
+     ]
+    },
+    {
+     "id": "W4247245104",
+     "year": 2012,
+     "title": "Supply chain carbon footprint tradeoffs using simulation",
+     "topic": "Sustainable Supply Chain Management",
+     "subfield": "Strategy and Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "carbon footprint calculation",
+      "hierarchical simulation",
+      "system dynamics modeling",
+      "discrete event simulation",
+      "closed-loop supply chain"
+     ]
+    },
+    {
+     "id": "W2969317403",
+     "year": 2019,
+     "title": "Systemic Approach to Quality Enhancement and Competitiveness in Higher Education",
+     "topic": "University-Industry-Government Innovation Models",
+     "subfield": "Management of Technology and Innovation",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "university-industry interaction",
+      "higher education competitiveness",
+      "quality enhancement",
+      "human capital",
+      "absorptive capacity"
+     ]
+    },
+    {
+     "id": "W2973788082",
+     "year": 2019,
+     "title": "An authoring platform for developing smart apps which elevate cultural heritage experiences: A system dynamics approach in gamification",
+     "topic": "Educational Games and Gamification",
+     "subfield": "Developmental and Educational Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "smart applications",
+      "cultural heritage",
+      "gamification",
+      "mobile augmented reality",
+      "system dynamics"
+     ]
+    },
+    {
+     "id": "W2891914507",
+     "year": 2018,
+     "title": "The governance of platform development processes: A metaphor and a simulation model",
+     "topic": "Digital Platforms and Economics",
+     "subfield": "Strategy and Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "platform development",
+      "platform governance",
+      "consensus building",
+      "standards committees",
+      "interdependent networks"
+     ]
+    },
+    {
+     "id": "W4220762614",
+     "year": 2022,
+     "title": "A System Dynamics Model for Dynamic Capability Driven Sustainability Management",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "dynamic capabilities",
+      "sustainability management",
+      "system dynamics modeling",
+      "sustainable competitive advantage",
+      "apparel industry"
+     ]
+    },
+    {
+     "id": "W4385277146",
+     "year": 2023,
+     "title": "Evaluating and mitigating locally and nationally variable food security dynamics in Guatemala through participatory causal loop diagram building",
+     "topic": "Food Security and Socioeconomic Dynamics",
+     "subfield": "General Agricultural and Biological Sciences",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "food security",
+      "malnutrition",
+      "marginalization",
+      "education and health",
+      "nonlinear feedback"
+     ]
+    },
+    {
+     "id": "W3101816635",
+     "year": 2020,
+     "title": "Dynamic modeling to reduce the cost of quality in construction projects",
+     "topic": "Construction Project Management and Performance",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "quality costs",
+      "construction projects",
+      "quality cost reduction",
+      "prevention costs",
+      "failure costs"
+     ]
+    },
+    {
+     "id": "W4309114523",
+     "year": 2022,
+     "title": "Co-Benefits Through Coordination of Climate Action and Peacebuilding: A System Dynamics Model",
+     "topic": "Peacebuilding and International Security",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "climate action",
+      "peacebuilding",
+      "co-benefits",
+      "conflict-affected contexts",
+      "fragile states"
+     ]
+    },
+    {
+     "id": "W4322755844",
+     "year": 2023,
+     "title": "Challenges faced by small, medium and micro enterprises in Gauteng: A case for entrepreneurial leadership as an essential tool for success",
+     "topic": "Entrepreneurship Studies and Influences",
+     "subfield": "Management of Technology and Innovation",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "entrepreneurial leadership",
+      "micro, small and medium enterprises",
+      "leadership challenges",
+      "financial constraints",
+      "financial education"
+     ]
+    },
+    {
+     "id": "W4285386537",
+     "year": 2022,
+     "title": "The System Dynamic of Mangrove Ecotourism of “Kampung Blekok” Situbondo East Java Indonesia: Economic and Ecological Dimension",
+     "topic": "Community-based Tourism Development and Sustainability",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "mangrove ecotourism",
+      "Situbondo",
+      "dynamic system modeling",
+      "causal loop diagrams",
+      "stock and flow diagrams"
+     ]
+    },
+    {
+     "id": "W2998879899",
+     "year": 2019,
+     "title": "Modelling environmental and economic sustainability of logistics",
+     "topic": "Sustainable Supply Chain Management",
+     "subfield": "Strategy and Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "eco-logistics",
+      "environmental sustainability",
+      "economic sustainability",
+      "triple bottom line",
+      "technology investment"
+     ]
+    },
+    {
+     "id": "W3213134297",
+     "year": 2021,
+     "title": "Community Resilience: A Dynamic Model for Public Health 3.0",
+     "topic": "Public Health Policies and Education",
+     "subfield": "General Health Professions",
+     "field": "Health Professions",
+     "keywords": [
+      "community resilience",
+      "structural racism",
+      "health equity",
+      "system dynamics modeling",
+      "housing policy"
+     ]
+    },
+    {
+     "id": "W4243747713",
+     "year": 2017,
+     "title": "Relevance Assumed: A Case Study of Balanced Scorecard Development Using System Dynamics",
+     "topic": "Accounting and Organizational Management",
+     "subfield": "Management Information Systems",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "balanced scorecard",
+      "system dynamics modeling",
+      "performance measurement",
+      "causal loop diagrams",
+      "insurance company management"
+     ]
+    },
+    {
+     "id": "W3006436566",
+     "year": 2020,
+     "title": "Exploring CO2 mitigation pathway of local industries using a regional-based system dynamics model",
+     "topic": "Climate Change Policy and Economics",
+     "subfield": "Economics and Econometrics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "CO2 emission reduction",
+      "cement industry",
+      "low-carbon development",
+      "industrial chain collaboration",
+      "energy demand"
+     ]
+    },
+    {
+     "id": "W4402218814",
+     "year": 2024,
+     "title": "Sustainable Technology Management: A Causal Loop Analysis of Circular Economy Adoption and Stakeholder Dynamics",
+     "topic": "Sustainable Supply Chain Management",
+     "subfield": "Strategy and Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "circular economy adoption",
+      "artificial intelligence integration",
+      "stakeholder dynamics",
+      "causal loop diagrams",
+      "feedback loops"
+     ]
+    },
+    {
+     "id": "W2290741890",
+     "year": 2016,
+     "title": "From nuclear phase-out to renewable energies in the Swiss electricity market",
+     "topic": "Integrated Energy Systems Optimization",
+     "subfield": "Electrical and Electronic Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "nuclear phase-out",
+      "variable renewable energy",
+      "electricity market liberalization",
+      "supply security",
+      "capacity adequacy"
+     ]
+    },
+    {
+     "id": "W3081063909",
+     "year": 2020,
+     "title": "Retaining and recycling water to address water scarcity in the City of Cape Town",
+     "topic": "Water resources management and optimization",
+     "subfield": "Ocean Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "water scarcity",
+      "water retention",
+      "water reuse",
+      "rainwater harvesting",
+      "greywater reuse"
+     ]
+    },
+    {
+     "id": "W4391217495",
+     "year": 2024,
+     "title": "Research on the motivation system and path simulation of collaborative agglomeration of Chinese culture and tourism industries based on system dynamics",
+     "topic": "Cultural Industries and Urban Development",
+     "subfield": "Urban Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural and tourism industry",
+      "industrial integration",
+      "industrial policy",
+      "industrial transformation and upgrading",
+      "system dynamics modeling"
+     ]
+    },
+    {
+     "id": "W2909234601",
+     "year": 2019,
+     "title": "Value creation dynamics in a project alliance",
+     "topic": "Construction Project Management and Performance",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "project alliances",
+      "value creation",
+      "value for money",
+      "rework",
+      "rescheduling"
+     ]
+    },
+    {
+     "id": "W2608578937",
+     "year": 2017,
+     "title": "Combining energy efficiency at source and at consumer to reach 4th generation district heating: Economic and system dynamics analysis",
+     "topic": "Integrated Energy Systems Optimization",
+     "subfield": "Electrical and Electronic Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "4th generation district heating",
+      "district heating",
+      "energy efficiency",
+      "energy saving measures",
+      "CO2 emission reduction"
+     ]
+    },
+    {
+     "id": "W4230695317",
+     "year": 2014,
+     "title": "Sensitivity analysis for a whole hospital system dynamics model",
+     "topic": "Healthcare Operations and Scheduling Optimization",
+     "subfield": "Emergency Medical Services",
+     "field": "Health Professions",
+     "keywords": [
+      "sensitivity analysis",
+      "emergency department performance",
+      "overall equipment effectiveness",
+      "patient flow",
+      "unit capacity"
+     ]
+    },
+    {
+     "id": "W2143753248",
+     "year": 2012,
+     "title": "Analysis on the feedback effect for the diffusion of innovative technologies focusing on the green car",
+     "topic": "Innovation Diffusion and Forecasting",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "green vehicles",
+      "electric vehicles",
+      "technology diffusion",
+      "feedback effects",
+      "market share"
+     ]
+    },
+    {
+     "id": "W4319978729",
+     "year": 2022,
+     "title": "Supporting circular economy in healthcare through digital reverse logistics",
+     "topic": "Sustainable Supply Chain Management",
+     "subfield": "Strategy and Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "circular economy",
+      "healthcare supply chain",
+      "reverse logistics",
+      "Industry 4.0",
+      "digital technologies"
+     ]
+    }
+   ]
+  }
+ },
+ "\"system dynamics model\" OR \"system dynamics modeling\" OR \"system dynamics modelling\" OR \"system dynamics approach\" OR \"system dynamics simulation\" OR \"system dynamics methodology\" OR \"causal loop diagram\" OR \"causal loop diagrams\" OR \"group model building\" OR (World3 AND (Meadows OR model OR \"limits to growth\")) || primary_topic.field.id:!21,primary_topic.subfield.id:!2203,primary_topic.subfield.id:!2202": {
+  "to1979": {
+   "count": 9,
+   "mode": "all",
+   "seed": null,
+   "n": 9,
+   "works": [
+    {
+     "id": "W2094886025",
+     "year": 1977,
+     "title": "A multidimensional system dynamics model of affect",
+     "topic": "Personality Traits and Psychology",
+     "subfield": "Clinical Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "affect",
+      "affective domain",
+      "extraversion-introversion",
+      "emotional stability",
+      "emotional autonomy"
+     ]
+    },
+    {
+     "id": "W1971341407",
+     "year": 1974,
+     "title": "Computational techniques for analysis of system dynamics models of social systems",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "social systems",
+      "sensitivity analysis",
+      "model validation",
+      "optimization analysis"
+     ]
+    },
+    {
+     "id": "W2058970164",
+     "year": 1976,
+     "title": "Investigations into the World3 Model: The Capital and Resource Subsystem",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "World3 model",
+      "global dynamics",
+      "system behavior analysis",
+      "world models",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W2270450464",
+     "year": 1976,
+     "title": "Simulation Models in a Social Environment: The Need for Dequantification",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "social problem solving",
+      "World3 model",
+      "system dynamics",
+      "model precision"
+     ]
+    },
+    {
+     "id": "W2038221084",
+     "year": 1973,
+     "title": "“Backcasting” with the World Dynamics Models",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "backcasting",
+      "system dynamics",
+      "policy analysis"
+     ]
+    },
+    {
+     "id": "W2602394543",
+     "year": 1974,
+     "title": "Thinking about the Future: A Critique of The Limits to Growth",
+     "topic": "Sustainable Development and Environmental Policy",
+     "subfield": "Management, Monitoring, Policy and Law",
+     "field": "Environmental Science",
+     "keywords": [
+      "The Limits to Growth",
+      "system dynamics modeling",
+      "resource depletion",
+      "population growth",
+      "environmental constraints"
+     ]
+    },
+    {
+     "id": "W2131383183",
+     "year": 1978,
+     "title": "Toward a multi-factor theory of styles and their relationships to cognition and affect1",
+     "topic": "Learning Styles and Cognitive Differences",
+     "subfield": "Developmental and Educational Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "style",
+      "cognitive ability",
+      "emotional characteristics",
+      "system dynamics modeling"
+     ]
+    },
+    {
+     "id": "W2091100204",
+     "year": 1974,
+     "title": "Optimization Techniques Applied to the Forrester Model of the World",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "social systems",
+      "parameter optimization",
+      "calculus of variations",
+      "model behavior"
+     ]
+    },
+    {
+     "id": "W2014758025",
+     "year": 1976,
+     "title": "Business structure, economic cycles, and national policy",
+     "topic": "Economic Theory and Policy",
+     "subfield": "General Economics, Econometrics and Finance",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "business cycles",
+      "Kuznets cycles",
+      "Kondratiev cycles",
+      "capital investment",
+      "inventory management"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "count": 106,
+   "mode": "sample",
+   "seed": 20261012,
+   "n": 50,
+   "works": [
+    {
+     "id": "W2096198223",
+     "year": 1996,
+     "title": "Knowledge and reality: some conceptual issues in system dynamics modeling",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "epistemology of modeling",
+      "naive realism",
+      "relativism",
+      "internal realism"
+     ]
+    },
+    {
+     "id": "W4236955959",
+     "year": 1995,
+     "title": "Knowledge-based risk assessment and cost estimation",
+     "topic": "Software Engineering Techniques and Practices",
+     "subfield": "Information Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "software project risk assessment",
+      "software cost estimation",
+      "expert systems",
+      "COCOMO",
+      "system dynamics modeling"
+     ]
+    },
+    {
+     "id": "W2129062686",
+     "year": 1997,
+     "title": "Group model building: adding more science to the craft",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "group model building",
+      "system dynamics",
+      "intervention design",
+      "theory development",
+      "research design"
+     ]
+    },
+    {
+     "id": "W2281188024",
+     "year": 1989,
+     "title": "Learning Laboratories: Designing a Reflective Learning Environment",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "learning laboratory",
+      "system dynamics",
+      "simulation games",
+      "systems thinking",
+      "double-loop learning"
+     ]
+    },
+    {
+     "id": "W2034591605",
+     "year": 1994,
+     "title": "Verifying key theoretical concepts in a dynamic model of distance education",
+     "topic": "Online and Blended Learning",
+     "subfield": "Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "distance education",
+      "transactional distance",
+      "structure",
+      "dialogue",
+      "system dynamics modeling"
+     ]
+    },
+    {
+     "id": "W2343954957",
+     "year": 1993,
+     "title": "Projecting the Impact of Law Enforcement on Cocaine Prevalence: A System Dynamics Approach",
+     "topic": "Crime, Illicit Activities, and Governance",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "law enforcement",
+      "drug decriminalization",
+      "drug legalization",
+      "arrests",
+      "drug seizures"
+     ]
+    },
+    {
+     "id": "W3010804165",
+     "year": 1993,
+     "title": "APPLICATION MODELLING IN HETEROGENEOUS ENVIRONMENTS USING AN OBJECT SPECIFICATION LANGUAGE",
+     "topic": "Model-Driven Software Engineering Techniques",
+     "subfield": "Software",
+     "field": "Computer Science",
+     "keywords": [
+      "heterogeneous databases",
+      "interoperability",
+      "logical formalism",
+      "conceptual modeling",
+      "distributed components"
+     ]
+    },
+    {
+     "id": "W2463103577",
+     "year": 1993,
+     "title": "The Changing Role of System Dynamics",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics",
+      "strategic management",
+      "knowledge acquisition",
+      "microworlds",
+      "archetypes"
+     ]
+    },
+    {
+     "id": "W2133723320",
+     "year": 1999,
+     "title": "Adaptation costs for sustainable development and ecological transitions: a presentation of the structural model M3ED with reference to French energy?economy?carbon dioxide emission prospects*",
+     "topic": "Climate Change Policy and Economics",
+     "subfield": "Economics and Econometrics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "adaptation costs",
+      "sustainable development",
+      "green transition",
+      "CO2 emissions",
+      "energy input-output analysis"
+     ]
+    },
+    {
+     "id": "W2031634382",
+     "year": 1998,
+     "title": "New product diffusion models in innovation management—a system dynamics perspective",
+     "topic": "Innovation Diffusion and Forecasting",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "diffusion of innovations",
+      "new product diffusion",
+      "system dynamics modeling",
+      "product substitution",
+      "product generations"
+     ]
+    },
+    {
+     "id": "W2103010565",
+     "year": 1997,
+     "title": "Systemic Creation of Organizational Anxiety",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "cognitive schemas",
+      "defense mechanisms",
+      "feedback loops",
+      "causal loop diagrams",
+      "product development organization"
+     ]
+    },
+    {
+     "id": "W181744130",
+     "year": 1989,
+     "title": "Eliciting Group Knowledge for Model-Building",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "knowledge elicitation",
+      "group knowledge",
+      "mental models",
+      "knowledge mapping"
+     ]
+    },
+    {
+     "id": "W1998803662",
+     "year": 1996,
+     "title": "Why we iterate: scientific modeling in theory and practice",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "scientific modeling",
+      "system dynamics modeling",
+      "scientific method",
+      "model evaluation",
+      "model revision"
+     ]
+    },
+    {
+     "id": "W4302421406",
+     "year": 1998,
+     "title": "Group Model Building: Facilitating Team Learning Using System Dynamics.",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "group model building",
+      "team learning",
+      "system dynamics",
+      "systems thinking",
+      "collaborative modeling"
+     ]
+    },
+    {
+     "id": "W2119394952",
+     "year": 1987,
+     "title": "CREATING NEW TECHNOLOGY‐BASED ORGANIZATIONS: A SYSTEM DYNAMICS MODEL",
+     "topic": "Entrepreneurship Studies and Influences",
+     "subfield": "Management of Technology and Innovation",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "startups",
+      "technology-based organizations",
+      "organizational ecology",
+      "organizational ecosystems",
+      "system dynamics modeling"
+     ]
+    },
+    {
+     "id": "W1569160281",
+     "year": 1999,
+     "title": "Ecosystems and Sustainable Development II",
+     "topic": "Land Use and Ecosystem Services",
+     "subfield": "Global and Planetary Change",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable development",
+      "ecosystem modeling",
+      "environmental management",
+      "nutrient transformation",
+      "riparian buffers"
+     ]
+    },
+    {
+     "id": "W2027054709",
+     "year": 1991,
+     "title": "Supply chain dynamics",
+     "topic": "Supply Chain and Inventory Management",
+     "subfield": "Management Information Systems",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "supply chain dynamics",
+      "demand amplification",
+      "system dynamics modeling",
+      "time delay",
+      "cycle time reduction"
+     ]
+    },
+    {
+     "id": "W2042335696",
+     "year": 1995,
+     "title": "Sensitivity analysis and optimization of system dynamics models: Regression analysis and statistical design of experiments",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "sensitivity analysis",
+      "system dynamics modeling",
+      "what-if analysis",
+      "model optimization",
+      "regression analysis"
+     ]
+    },
+    {
+     "id": "W1987571668",
+     "year": 1983,
+     "title": "The technical elements of the system dynamics approach",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics",
+      "problem solving",
+      "model formulation",
+      "model validation",
+      "solution process"
+     ]
+    },
+    {
+     "id": "W2055002958",
+     "year": 1990,
+     "title": "Kinetic and economic considerations of biogas production systems",
+     "topic": "Anaerobic Digestion and Biogas Production",
+     "subfield": "Building and Construction",
+     "field": "Engineering",
+     "keywords": [
+      "biogas production",
+      "anaerobic digestion",
+      "Contois model",
+      "volatile solids reduction",
+      "system dynamics modeling"
+     ]
+    },
+    {
+     "id": "W2031906988",
+     "year": 1996,
+     "title": "System dynamics in project management: A comparative analysis with traditional methods",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics",
+      "project management",
+      "strategic management",
+      "project failure",
+      "project management processes"
+     ]
+    },
+    {
+     "id": "W2097125067",
+     "year": 1997,
+     "title": "Structure, data, and compelling conclusions: notes from the field",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "numerical data",
+      "model calibration",
+      "model structure",
+      "marginal likelihood"
+     ]
+    },
+    {
+     "id": "W3090896880",
+     "year": 1992,
+     "title": "System dynamics simulation based on structural modification analysis using response techniques",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "structural dynamics"
+     ]
+    },
+    {
+     "id": "W2124723431",
+     "year": 1995,
+     "title": "Developing a logistics strategy through participative business modelling",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "logistics strategy",
+      "strategic decision-making",
+      "system dynamics modeling",
+      "process consultation",
+      "operations management"
+     ]
+    },
+    {
+     "id": "W1972322947",
+     "year": 1996,
+     "title": "Rise and Resurrection of the American Programmer",
+     "topic": "Software Engineering Techniques and Practices",
+     "subfield": "Information Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "software engineering",
+      "software development process",
+      "software process improvement",
+      "object-oriented technology",
+      "software reuse"
+     ]
+    },
+    {
+     "id": "W1994051740",
+     "year": 1993,
+     "title": "A system dynamics model of national cocaine prevalence",
+     "topic": "Youth, Drugs, and Violence",
+     "subfield": "Demography",
+     "field": "Social Sciences",
+     "keywords": [
+      "cocaine use",
+      "crack cocaine",
+      "compulsive drug use",
+      "drug use trends"
+     ]
+    },
+    {
+     "id": "W78949927",
+     "year": 1997,
+     "title": "Diary of an oil market model: how a system dynamics modelling process was used with managers to resolve conflict and to generate insight",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "oil market",
+      "system dynamics modeling",
+      "model-based decision support",
+      "conflict resolution",
+      "stakeholder engagement"
+     ]
+    },
+    {
+     "id": "W1842428781",
+     "year": 1996,
+     "title": "Technologies Related to Participatory Forestry in Tropical and Subtropical Countries",
+     "topic": "Forest Ecology and Conservation",
+     "subfield": "Forestry",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "participatory forest management",
+      "forestry technology",
+      "tree species selection",
+      "nursery practices",
+      "forest tree breeding"
+     ]
+    },
+    {
+     "id": "W8804716",
+     "year": 1989,
+     "title": "Computer-Based Case Studies in Management Education and Research",
+     "topic": "Management and Marketing Education",
+     "subfield": "Management of Technology and Innovation",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "system dynamics modeling",
+      "management education",
+      "strategic management",
+      "business policy",
+      "inquiry skills"
+     ]
+    },
+    {
+     "id": "W2497622547",
+     "year": 1996,
+     "title": "System Dynamics Modelling",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "stock-flow model",
+      "feedback systems",
+      "dynamic simulation"
+     ]
+    },
+    {
+     "id": "W2148014587",
+     "year": 1988,
+     "title": "The Economics of Software Quality Assurance: A Simulation-Based Case Study",
+     "topic": "Software Engineering Techniques and Practices",
+     "subfield": "Information Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "software quality assurance",
+      "software development costs",
+      "cost-effectiveness",
+      "system dynamics modeling",
+      "software project lifecycle"
+     ]
+    },
+    {
+     "id": "W2032151549",
+     "year": 1994,
+     "title": "With a little help from our friends: How system dynamics and soft OR can learn from each other",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics",
+      "soft operations research",
+      "complementarism",
+      "interdisciplinary dialogue",
+      "methodological framework"
+     ]
+    },
+    {
+     "id": "W2165825887",
+     "year": 1997,
+     "title": "Scripts for group model building",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "group model building",
+      "system dynamics modeling",
+      "group facilitation",
+      "conference organization",
+      "client groups"
+     ]
+    },
+    {
+     "id": "W2105226910",
+     "year": 1993,
+     "title": "A reaction diffusion model of C-N-S-O species in a stratified sediment",
+     "topic": "Marine and coastal ecosystems",
+     "subfield": "Oceanography",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "reaction-diffusion systems",
+      "biogeochemical processes",
+      "system dynamics",
+      "Michaelis-Menten kinetics",
+      "diffusion"
+     ]
+    },
+    {
+     "id": "W2092866198",
+     "year": 1991,
+     "title": "Decision Modeling: Tools for Strategic Thinking",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "decision models",
+      "strategic decision-making",
+      "system dynamics modeling",
+      "multi-attribute utility",
+      "health insurance policy"
+     ]
+    },
+    {
+     "id": "W2025209991",
+     "year": 1993,
+     "title": "A multiproject perspective of single-project dynamics",
+     "topic": "Software Engineering Techniques and Practices",
+     "subfield": "Information Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "software project management",
+      "multi-project management",
+      "system dynamics modeling",
+      "project scheduling",
+      "labor allocation"
+     ]
+    },
+    {
+     "id": "W1572476243",
+     "year": 1996,
+     "title": "Measuring Economic Benefits for Water Investments and Policies",
+     "topic": "Water resources management and optimization",
+     "subfield": "Ocean Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "water valuation",
+      "non-market valuation",
+      "water supply reliability",
+      "water quality",
+      "water allocation"
+     ]
+    },
+    {
+     "id": "W1703850002",
+     "year": 1989,
+     "title": "A Study of Staff Turnover, Acquisition, and Assimilation and Their Impact on Software Development Cost and Schedule",
+     "topic": "Software Engineering Techniques and Practices",
+     "subfield": "Information Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "employee turnover",
+      "software development costs",
+      "software project cost estimation",
+      "system dynamics modeling",
+      "software project management"
+     ]
+    },
+    {
+     "id": "W2045784407",
+     "year": 1992,
+     "title": "Modelling the oil producers — Capturing oil industry knowledge in a behavioural simulation model",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "oil producers",
+      "oil and gas industry",
+      "OPEC",
+      "oil prices",
+      "system dynamics modeling"
+     ]
+    },
+    {
+     "id": "W2016238495",
+     "year": 1997,
+     "title": "Introduction to Computer Simulation-A System Dynamics Modeling Approach.",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "computer simulation",
+      "system dynamics modeling"
+     ]
+    },
+    {
+     "id": "W2314333944",
+     "year": 1997,
+     "title": "A System Level Approach to the Design of an Industrial Ecosystem",
+     "topic": "Sustainable Industrial Ecology",
+     "subfield": "Industrial and Manufacturing Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "industrial ecology",
+      "industrial ecosystems",
+      "system dynamics modeling",
+      "system-level design",
+      "environmental impact reduction"
+     ]
+    },
+    {
+     "id": "W2487732163",
+     "year": 1992,
+     "title": "4. Re/constructing Socioecologies: System Dynamics Modeling of Nomadic Pastoralists in Sub-Saharan Africa",
+     "topic": "Rangeland Management and Livestock Ecology",
+     "subfield": "Management, Monitoring, Policy and Law",
+     "field": "Environmental Science",
+     "keywords": [
+      "nomadic pastoralism",
+      "socioecology",
+      "system dynamics modeling",
+      "pastoral livelihoods",
+      "sub-Saharan Africa"
+     ]
+    },
+    {
+     "id": "W2053513715",
+     "year": 1998,
+     "title": "Knowledge Can Improve Forecasts: A Review of Selected Socioeconomic Population Projection Models",
+     "topic": "Insurance, Mortality, Demography, Risk Management",
+     "subfield": "Demography",
+     "field": "Social Sciences",
+     "keywords": [
+      "population forecasting",
+      "causal models",
+      "forecast combination",
+      "forecast accuracy",
+      "forecast error correlation"
+     ]
+    },
+    {
+     "id": "W2080031489",
+     "year": 1990,
+     "title": "Investigating the cost/schedule trade-off in software development",
+     "topic": "Software Engineering Techniques and Practices",
+     "subfield": "Information Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "software project scheduling",
+      "schedule compression",
+      "software development costs",
+      "system dynamics modeling",
+      "project cost estimation"
+     ]
+    },
+    {
+     "id": "W2245173185",
+     "year": 1987,
+     "title": "C3 effectiveness studies",
+     "topic": "Military Strategy and Technology",
+     "subfield": "Control and Systems Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "command and control systems",
+      "system dynamics modeling",
+      "influence diagrams",
+      "information flow",
+      "system effectiveness"
+     ]
+    },
+    {
+     "id": "W2121443281",
+     "year": 1999,
+     "title": "Software process simulation for reliability management",
+     "topic": "Software Reliability and Analysis Research",
+     "subfield": "Software",
+     "field": "Computer Science",
+     "keywords": [
+      "software process simulation",
+      "software reliability",
+      "software project management",
+      "software project planning",
+      "decision support system"
+     ]
+    },
+    {
+     "id": "W2034231466",
+     "year": 1996,
+     "title": "An attempt to operationalize the recommendations of the ‘limits to growth’ study to sustain the future of mankind",
+     "topic": "Sustainable Development and Environmental Policy",
+     "subfield": "Management, Monitoring, Policy and Law",
+     "field": "Environmental Science",
+     "keywords": [
+      "limits to growth",
+      "World3 model",
+      "sustainability policy",
+      "policy feedback",
+      "resource policy"
+     ]
+    },
+    {
+     "id": "W2344251010",
+     "year": 1993,
+     "title": "Quantitative Methods for Estimating the Size of a Drug-Using Population",
+     "topic": "Census and Population Estimation",
+     "subfield": "Statistics and Probability",
+     "field": "Mathematics",
+     "keywords": [
+      "drug use prevalence",
+      "population size estimation",
+      "synthetic estimation",
+      "mark-recapture",
+      "Jolly-Seber model"
+     ]
+    },
+    {
+     "id": "W2088325485",
+     "year": 1999,
+     "title": "System dynamics applications to European health care issues",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "health care system",
+      "European health policy",
+      "influence diagrams",
+      "qualitative models"
+     ]
+    },
+    {
+     "id": "W2059579720",
+     "year": 1997,
+     "title": "Technological development in a dual economy: Alternative policy levers for economic development",
+     "topic": "Economic Growth and Productivity",
+     "subfield": "Economics and Econometrics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "technological progress",
+      "dual economy",
+      "economic development policy",
+      "innovation",
+      "competition policy"
+     ]
+    }
+   ],
+   "seed2": 20261013,
+   "enlarged": "2026-10-13: second seeded sample (seed 20261013) minus works already sampled, seeded shuffle, first to make 50"
+  },
+  "2000-2011": {
+   "count": 634,
+   "mode": "sample",
+   "seed": 20261012,
+   "n": 25,
+   "works": [
+    {
+     "id": "W2013055403",
+     "year": 2000,
+     "title": "Modelling a software evolution process: a long-term case study",
+     "topic": "Software Engineering Research",
+     "subfield": "Information Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "software evolution",
+      "system dynamics modeling",
+      "operating system kernel",
+      "top-down modeling"
+     ]
+    },
+    {
+     "id": "W3151754757",
+     "year": 2011,
+     "title": "Impact of hybrid and electric vehicles on automobile recycling infrastructure",
+     "topic": "Recycling and Waste Management Techniques",
+     "subfield": "Waste Management and Disposal",
+     "field": "Environmental Science",
+     "keywords": [
+      "hybrid electric vehicles",
+      "electric vehicles",
+      "automobile recycling",
+      "end-of-life vehicles",
+      "recycling profitability"
+     ]
+    },
+    {
+     "id": "W2085397597",
+     "year": 2009,
+     "title": "Application and development of a decision-support system for assessing water shortage and allocation with climate change",
+     "topic": "Water resources management and optimization",
+     "subfield": "Ocean Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "decision support system",
+      "water scarcity",
+      "water allocation",
+      "climate impact assessment",
+      "water supply vulnerability"
+     ]
+    },
+    {
+     "id": "W2169920158",
+     "year": 2009,
+     "title": "A Dynamic Water Resources Management Approach in Beijing Using System Dynamics Model",
+     "topic": "Water Resources and Sustainability",
+     "subfield": "Water Science and Technology",
+     "field": "Environmental Science",
+     "keywords": [
+      "water resources management",
+      "water resources carrying capacity",
+      "urban water use",
+      "system dynamics modeling",
+      "urbanization"
+     ]
+    },
+    {
+     "id": "W2170282125",
+     "year": 2011,
+     "title": "Joint decisions for R/M integrated supply chain using system dynamics methodology",
+     "topic": "Sustainable Supply Chain Management",
+     "subfield": "Strategy and Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "remanufacturing",
+      "shared decision-making",
+      "reuse",
+      "recycling",
+      "system dynamics modeling"
+     ]
+    },
+    {
+     "id": "W2025602053",
+     "year": 2002,
+     "title": "World water dynamics: global modeling of water resources",
+     "topic": "Water resources management and optimization",
+     "subfield": "Ocean Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "global water resources",
+      "water scarcity",
+      "water availability",
+      "water balance",
+      "water pollution"
+     ]
+    },
+    {
+     "id": "W2174657152",
+     "year": 2011,
+     "title": "The Pre-Kindergarten Learning Enterprise (PKLE)",
+     "topic": "Early Childhood Education and Development",
+     "subfield": "Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "early childhood education",
+      "preschool",
+      "family environment",
+      "systems thinking",
+      "causal loop diagrams"
+     ]
+    },
+    {
+     "id": "W8890250",
+     "year": 2007,
+     "title": "Simulation of economic growth influence on the environment",
+     "topic": "Sustainable Development and Environmental Policy",
+     "subfield": "Management, Monitoring, Policy and Law",
+     "field": "Environmental Science",
+     "keywords": [
+      "economic growth",
+      "environmental impact",
+      "income",
+      "consumption",
+      "emissions"
+     ]
+    },
+    {
+     "id": "W33551249",
+     "year": 2011,
+     "title": "A System Dynamics Based Integrated Assessment Modelling of Global-Regional Climate Change: A Model for Analyzing the Behaviour of the Social-Energy-Economy-Climate System",
+     "topic": "Climate Change Policy and Economics",
+     "subfield": "Economics and Econometrics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "integrated assessment modelling",
+      "system dynamics",
+      "climate change",
+      "global change",
+      "carbon cycle"
+     ]
+    },
+    {
+     "id": "W2164514977",
+     "year": 2010,
+     "title": "Supporting long‐term workforce planning with a dynamic aging chain model: A case study from the service industry",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "workforce planning",
+      "system dynamics modeling",
+      "employee training",
+      "service sector",
+      "logistics services"
+     ]
+    },
+    {
+     "id": "W2042252186",
+     "year": 2011,
+     "title": "A dynamic model of counterinsurgency policy including the effects of intelligence, public security, popular support, and insurgent experience",
+     "topic": "Military History and Strategy",
+     "subfield": "Political Science and International Relations",
+     "field": "Social Sciences",
+     "keywords": [
+      "counterinsurgency",
+      "system dynamics modeling",
+      "FM 3-24",
+      "popular support",
+      "intelligence gathering"
+     ]
+    },
+    {
+     "id": "W1998913079",
+     "year": 2006,
+     "title": "System dynamics and organizational interventions",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "client participation",
+      "organizational interventions",
+      "consensus building",
+      "stakeholder commitment"
+     ]
+    },
+    {
+     "id": "W1994291748",
+     "year": 2009,
+     "title": "Aspects philosophiques du droit de l'arbitrage international",
+     "topic": "International Arbitration and Investment Law",
+     "subfield": "Strategy and Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "international arbitration",
+      "philosophy of law",
+      "free will",
+      "freedom",
+      "legitimacy"
+     ]
+    },
+    {
+     "id": "W2017547744",
+     "year": 2011,
+     "title": "Systems dynamic model to forecast salinity load to the Colorado River due to urbanization within the Las Vegas Valley",
+     "topic": "Water resources management and optimization",
+     "subfield": "Ocean Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "total dissolved solids",
+      "urbanization",
+      "Las Vegas Valley",
+      "Las Vegas Wash",
+      "wastewater effluent"
+     ]
+    },
+    {
+     "id": "W2429501716",
+     "year": 2009,
+     "title": "Environmental Sustainability of Urban Lake Dianchi",
+     "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+     "subfield": "Environmental Chemistry",
+     "field": "Environmental Science",
+     "keywords": [
+      "Dianchi Lake",
+      "phosphorus loading",
+      "algal blooms",
+      "urban expansion",
+      "system dynamics modeling"
+     ]
+    },
+    {
+     "id": "W2064246350",
+     "year": 2010,
+     "title": "Coordinating decisions by supply chain partners in a vendor-managed inventory relationship",
+     "topic": "Supply Chain and Inventory Management",
+     "subfield": "Management Information Systems",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "vendor managed inventory",
+      "supply chain coordination",
+      "capacity commitment",
+      "retail pricing",
+      "product life cycle"
+     ]
+    },
+    {
+     "id": "W2090441038",
+     "year": 2011,
+     "title": "Using System Dynamics modelling approach to develop management tools for animal production with emphasis on small ruminants",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "small ruminants",
+      "goat farming",
+      "system dynamics modeling",
+      "decision support system",
+      "climate change impacts on livestock"
+     ]
+    },
+    {
+     "id": "W2321353815",
+     "year": 2010,
+     "title": "Environmental Impact Analysis of Fleet and Policy Options of Aircraft Operators using System Dynamics",
+     "topic": "Advanced Aircraft Design and Technologies",
+     "subfield": "Global and Planetary Change",
+     "field": "Environmental Science",
+     "keywords": [
+      "aircraft operators",
+      "fleet planning",
+      "system dynamics modeling",
+      "feedback loops",
+      "policy trade-offs"
+     ]
+    },
+    {
+     "id": "W2285101928",
+     "year": 2011,
+     "title": "Towards a Methodical Synthesis of Innovation System Modeling",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "theory development",
+      "theory refinement",
+      "system dynamics modeling",
+      "case study research",
+      "scientific modeling"
+     ]
+    },
+    {
+     "id": "W2038218731",
+     "year": 2011,
+     "title": "A dynamic model for assessing the effects of management strategies on the reduction of construction and demolition waste",
+     "topic": "Recycled Aggregate Concrete Performance",
+     "subfield": "Building and Construction",
+     "field": "Engineering",
+     "keywords": [
+      "construction and demolition waste",
+      "waste reduction strategies",
+      "system dynamics modeling",
+      "causal loop diagrams",
+      "stock and flow diagrams"
+     ]
+    },
+    {
+     "id": "W1969425594",
+     "year": 2010,
+     "title": "Improving performance and fostering accountability in the public sector through system dynamics modelling: From an ‘external’ to an ‘internal’ perspective",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "public sector performance",
+      "accountability",
+      "decision-makers",
+      "performance drivers"
+     ]
+    },
+    {
+     "id": "W1965819138",
+     "year": 2008,
+     "title": "ROAD ACCIDENT COST PREDICTION MODEL USING SYSTEMS DYNAMICS APPROACH",
+     "topic": "Traffic and Road Safety",
+     "subfield": "Safety, Risk, Reliability and Quality",
+     "field": "Engineering",
+     "keywords": [
+      "system dynamics modeling",
+      "fatal traffic accidents",
+      "bus accidents",
+      "road safety investment",
+      "scenario analysis"
+     ]
+    },
+    {
+     "id": "W2036087620",
+     "year": 2009,
+     "title": "The dynamics of silencing conflict",
+     "topic": "Conflict Management and Negotiation",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "organizational silence",
+      "norm formation",
+      "causal loop diagrams",
+      "dot-com companies",
+      "organizational change"
+     ]
+    },
+    {
+     "id": "W2044710239",
+     "year": 2009,
+     "title": "Improving model understanding using statistical screening",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics modeling",
+      "model understanding",
+      "feedback mechanisms",
+      "model structure",
+      "model explanation"
+     ]
+    },
+    {
+     "id": "W2079330152",
+     "year": 2009,
+     "title": "Exploring the Implications of Climate Change on Water Resources through Participatory Modeling: Case Study of the Okanagan Basin, British Columbia",
+     "topic": "Water resources management and optimization",
+     "subfield": "Ocean Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "climate change impacts",
+      "water resources planning",
+      "participatory modeling",
+      "stakeholder engagement",
+      "group model building"
+     ]
+    }
+   ]
+  },
+  "2012-2024": {
+   "count": 2389,
+   "mode": "sample",
+   "seed": 20261012,
+   "n": 25,
+   "works": [
+    {
+     "id": "W3133385722",
+     "year": 2021,
+     "title": "Re-framing the threat of global warming: an empirical causal loop diagram of climate change, food insecurity and societal collapse",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "climate change",
+      "food insecurity",
+      "societal collapse",
+      "existential risk",
+      "causal loop diagrams"
+     ]
+    },
+    {
+     "id": "W2339573249",
+     "year": 2016,
+     "title": "Hospital learning from extreme weather events: using causal loop diagrams",
+     "topic": "Disaster Management and Resilience",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "extreme weather events",
+      "hospital resilience",
+      "hospital facilities management",
+      "disaster planning",
+      "lessons learned"
+     ]
+    },
+    {
+     "id": "W4247245104",
+     "year": 2012,
+     "title": "Supply chain carbon footprint tradeoffs using simulation",
+     "topic": "Sustainable Supply Chain Management",
+     "subfield": "Strategy and Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "carbon footprint calculation",
+      "hierarchical simulation",
+      "system dynamics modeling",
+      "discrete event simulation",
+      "closed-loop supply chain"
+     ]
+    },
+    {
+     "id": "W2969317403",
+     "year": 2019,
+     "title": "Systemic Approach to Quality Enhancement and Competitiveness in Higher Education",
+     "topic": "University-Industry-Government Innovation Models",
+     "subfield": "Management of Technology and Innovation",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "university-industry interaction",
+      "higher education competitiveness",
+      "quality enhancement",
+      "human capital",
+      "absorptive capacity"
+     ]
+    },
+    {
+     "id": "W2973788082",
+     "year": 2019,
+     "title": "An authoring platform for developing smart apps which elevate cultural heritage experiences: A system dynamics approach in gamification",
+     "topic": "Educational Games and Gamification",
+     "subfield": "Developmental and Educational Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "smart applications",
+      "cultural heritage",
+      "gamification",
+      "mobile augmented reality",
+      "system dynamics"
+     ]
+    },
+    {
+     "id": "W2891914507",
+     "year": 2018,
+     "title": "The governance of platform development processes: A metaphor and a simulation model",
+     "topic": "Digital Platforms and Economics",
+     "subfield": "Strategy and Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "platform development",
+      "platform governance",
+      "consensus building",
+      "standards committees",
+      "interdependent networks"
+     ]
+    },
+    {
+     "id": "W4220762614",
+     "year": 2022,
+     "title": "A System Dynamics Model for Dynamic Capability Driven Sustainability Management",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "dynamic capabilities",
+      "sustainability management",
+      "system dynamics modeling",
+      "sustainable competitive advantage",
+      "apparel industry"
+     ]
+    },
+    {
+     "id": "W4385277146",
+     "year": 2023,
+     "title": "Evaluating and mitigating locally and nationally variable food security dynamics in Guatemala through participatory causal loop diagram building",
+     "topic": "Food Security and Socioeconomic Dynamics",
+     "subfield": "General Agricultural and Biological Sciences",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "food security",
+      "malnutrition",
+      "marginalization",
+      "education and health",
+      "nonlinear feedback"
+     ]
+    },
+    {
+     "id": "W3101816635",
+     "year": 2020,
+     "title": "Dynamic modeling to reduce the cost of quality in construction projects",
+     "topic": "Construction Project Management and Performance",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "quality costs",
+      "construction projects",
+      "quality cost reduction",
+      "prevention costs",
+      "failure costs"
+     ]
+    },
+    {
+     "id": "W4309114523",
+     "year": 2022,
+     "title": "Co-Benefits Through Coordination of Climate Action and Peacebuilding: A System Dynamics Model",
+     "topic": "Peacebuilding and International Security",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "climate action",
+      "peacebuilding",
+      "co-benefits",
+      "conflict-affected contexts",
+      "fragile states"
+     ]
+    },
+    {
+     "id": "W4322755844",
+     "year": 2023,
+     "title": "Challenges faced by small, medium and micro enterprises in Gauteng: A case for entrepreneurial leadership as an essential tool for success",
+     "topic": "Entrepreneurship Studies and Influences",
+     "subfield": "Management of Technology and Innovation",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "entrepreneurial leadership",
+      "micro, small and medium enterprises",
+      "leadership challenges",
+      "financial constraints",
+      "financial education"
+     ]
+    },
+    {
+     "id": "W4285386537",
+     "year": 2022,
+     "title": "The System Dynamic of Mangrove Ecotourism of “Kampung Blekok” Situbondo East Java Indonesia: Economic and Ecological Dimension",
+     "topic": "Community-based Tourism Development and Sustainability",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "mangrove ecotourism",
+      "Situbondo",
+      "dynamic system modeling",
+      "causal loop diagrams",
+      "stock and flow diagrams"
+     ]
+    },
+    {
+     "id": "W2998879899",
+     "year": 2019,
+     "title": "Modelling environmental and economic sustainability of logistics",
+     "topic": "Sustainable Supply Chain Management",
+     "subfield": "Strategy and Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "eco-logistics",
+      "environmental sustainability",
+      "economic sustainability",
+      "triple bottom line",
+      "technology investment"
+     ]
+    },
+    {
+     "id": "W3213134297",
+     "year": 2021,
+     "title": "Community Resilience: A Dynamic Model for Public Health 3.0",
+     "topic": "Public Health Policies and Education",
+     "subfield": "General Health Professions",
+     "field": "Health Professions",
+     "keywords": [
+      "community resilience",
+      "structural racism",
+      "health equity",
+      "system dynamics modeling",
+      "housing policy"
+     ]
+    },
+    {
+     "id": "W4243747713",
+     "year": 2017,
+     "title": "Relevance Assumed: A Case Study of Balanced Scorecard Development Using System Dynamics",
+     "topic": "Accounting and Organizational Management",
+     "subfield": "Management Information Systems",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "balanced scorecard",
+      "system dynamics modeling",
+      "performance measurement",
+      "causal loop diagrams",
+      "insurance company management"
+     ]
+    },
+    {
+     "id": "W3006436566",
+     "year": 2020,
+     "title": "Exploring CO2 mitigation pathway of local industries using a regional-based system dynamics model",
+     "topic": "Climate Change Policy and Economics",
+     "subfield": "Economics and Econometrics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "CO2 emission reduction",
+      "cement industry",
+      "low-carbon development",
+      "industrial chain collaboration",
+      "energy demand"
+     ]
+    },
+    {
+     "id": "W4402218814",
+     "year": 2024,
+     "title": "Sustainable Technology Management: A Causal Loop Analysis of Circular Economy Adoption and Stakeholder Dynamics",
+     "topic": "Sustainable Supply Chain Management",
+     "subfield": "Strategy and Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "circular economy adoption",
+      "artificial intelligence integration",
+      "stakeholder dynamics",
+      "causal loop diagrams",
+      "feedback loops"
+     ]
+    },
+    {
+     "id": "W2290741890",
+     "year": 2016,
+     "title": "From nuclear phase-out to renewable energies in the Swiss electricity market",
+     "topic": "Integrated Energy Systems Optimization",
+     "subfield": "Electrical and Electronic Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "nuclear phase-out",
+      "variable renewable energy",
+      "electricity market liberalization",
+      "supply security",
+      "capacity adequacy"
+     ]
+    },
+    {
+     "id": "W3081063909",
+     "year": 2020,
+     "title": "Retaining and recycling water to address water scarcity in the City of Cape Town",
+     "topic": "Water resources management and optimization",
+     "subfield": "Ocean Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "water scarcity",
+      "water retention",
+      "water reuse",
+      "rainwater harvesting",
+      "greywater reuse"
+     ]
+    },
+    {
+     "id": "W4391217495",
+     "year": 2024,
+     "title": "Research on the motivation system and path simulation of collaborative agglomeration of Chinese culture and tourism industries based on system dynamics",
+     "topic": "Cultural Industries and Urban Development",
+     "subfield": "Urban Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural and tourism industry",
+      "industrial integration",
+      "industrial policy",
+      "industrial transformation and upgrading",
+      "system dynamics modeling"
+     ]
+    },
+    {
+     "id": "W2909234601",
+     "year": 2019,
+     "title": "Value creation dynamics in a project alliance",
+     "topic": "Construction Project Management and Performance",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "project alliances",
+      "value creation",
+      "value for money",
+      "rework",
+      "rescheduling"
+     ]
+    },
+    {
+     "id": "W2608578937",
+     "year": 2017,
+     "title": "Combining energy efficiency at source and at consumer to reach 4th generation district heating: Economic and system dynamics analysis",
+     "topic": "Integrated Energy Systems Optimization",
+     "subfield": "Electrical and Electronic Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "4th generation district heating",
+      "district heating",
+      "energy efficiency",
+      "energy saving measures",
+      "CO2 emission reduction"
+     ]
+    },
+    {
+     "id": "W4230695317",
+     "year": 2014,
+     "title": "Sensitivity analysis for a whole hospital system dynamics model",
+     "topic": "Healthcare Operations and Scheduling Optimization",
+     "subfield": "Emergency Medical Services",
+     "field": "Health Professions",
+     "keywords": [
+      "sensitivity analysis",
+      "emergency department performance",
+      "overall equipment effectiveness",
+      "patient flow",
+      "unit capacity"
+     ]
+    },
+    {
+     "id": "W2143753248",
+     "year": 2012,
+     "title": "Analysis on the feedback effect for the diffusion of innovative technologies focusing on the green car",
+     "topic": "Innovation Diffusion and Forecasting",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "green vehicles",
+      "electric vehicles",
+      "technology diffusion",
+      "feedback effects",
+      "market share"
+     ]
+    },
+    {
+     "id": "W4319978729",
+     "year": 2022,
+     "title": "Supporting circular economy in healthcare through digital reverse logistics",
+     "topic": "Sustainable Supply Chain Management",
+     "subfield": "Strategy and Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "circular economy",
+      "healthcare supply chain",
+      "reverse logistics",
+      "Industry 4.0",
+      "digital technologies"
+     ]
+    }
+   ]
+  }
+ }
+}

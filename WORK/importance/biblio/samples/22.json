@@ -1,0 +1,3179 @@
+{
+ "\"critical phenomena\" OR \"critical exponent\" OR \"critical exponents\" OR \"renormalization group\" OR \"renormalisation group\" OR \"Ising model\" OR \"universality class\" OR \"spin glass\"": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"Ising model\" OR stemmed \"critical exponent\" OR stemmed \"critical exponents\" OR stemmed \"critical phenomena\" OR stemmed \"renormalisation group\" OR stemmed \"renormalization group\" OR stemmed \"spin glass\" OR stemmed \"universality class\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1665790339",
+     "year": 1975,
+     "title": "Percolation Conductivity in W- Al2 O3 Granular Metal Films",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "percolation",
+      "electrical conductivity",
+      "critical volume fraction",
+      "critical exponents",
+      "grain growth"
+     ]
+    },
+    {
+     "id": "W2069830588",
+     "year": 1978,
+     "title": "Molecular-dynamics study of the classical Ising model in a transverse field",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "classical Ising model",
+      "transverse field",
+      "simple cubic lattice",
+      "relaxation spectrum",
+      "spin-lattice relaxation"
+     ]
+    },
+    {
+     "id": "W1971875101",
+     "year": 1978,
+     "title": "Fluctuations in a spin glass",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spin glass",
+      "quantum fluctuations",
+      "Ginzburg criterion",
+      "spin-1/2",
+      "critical temperature"
+     ]
+    },
+    {
+     "id": "W2160510657",
+     "year": 1967,
+     "title": "Distribution of Roots of the Partition Function in the Complex Temperature Plane",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "partition function zeros",
+      "complex temperature plane",
+      "Ising antiferromagnet",
+      "phase boundaries"
+     ]
+    },
+    {
+     "id": "W2092232529",
+     "year": 1978,
+     "title": "Temperature dependence of microtubule structure",
+     "topic": "Microtubule and mitosis dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "microtubules",
+      "temperature dependence",
+      "Ising model",
+      "microtubule structure",
+      "denaturation"
+     ]
+    },
+    {
+     "id": "W2025018173",
+     "year": 1979,
+     "title": "The renormalization group and ultraviolet asymptotics",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "renormalization group",
+      "high-energy asymptotics",
+      "quantum field theory",
+      "effective charge",
+      "effective mass"
+     ]
+    },
+    {
+     "id": "W2052207834",
+     "year": 1979,
+     "title": "Universal classes of hash functions",
+     "topic": "Algorithms and Data Compression",
+     "field": "Computer Science",
+     "keywords": [
+      "universal hash functions",
+      "hash tables",
+      "average-case analysis",
+      "linear-time algorithms",
+      "storage and retrieval"
+     ]
+    },
+    {
+     "id": "W2076498179",
+     "year": 1975,
+     "title": "Confluent singularities and the correction-to-scaling exponent for the d=3 fcc Ising model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "correction-to-scaling exponent",
+      "high-temperature series",
+      "spin-1/2 Ising model",
+      "critical exponents",
+      "epsilon expansion"
+     ]
+    },
+    {
+     "id": "W2024292425",
+     "year": 1977,
+     "title": "Susceptibility crossover in dipolar ferromagnets",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "renormalization group",
+      "epsilon expansion",
+      "critical phenomena"
+     ]
+    },
+    {
+     "id": "W1996673821",
+     "year": 1974,
+     "title": "On the critical behaviour of anisotropic systems",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "critical behavior",
+      "anisotropic systems",
+      "renormalization group",
+      "epsilon expansion",
+      "universality hypothesis"
+     ]
+    },
+    {
+     "id": "W2727736172",
+     "year": 1976,
+     "title": "Classifying general Ising models",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Ising model",
+      "spin glass",
+      "disordered systems",
+      "phase transitions"
+     ]
+    },
+    {
+     "id": "W2254178031",
+     "year": 1979,
+     "title": "Fluid Phase Equilibria of Mixtures at High Pressure",
+     "topic": "Phase Equilibria and Thermodynamics",
+     "field": "Engineering",
+     "keywords": [
+      "fluid phase equilibrium",
+      "high pressure",
+      "fluid mixtures",
+      "separation processes",
+      "organic compounds"
+     ]
+    },
+    {
+     "id": "W2091579721",
+     "year": 1976,
+     "title": "Probe independence of hyperfine critical exponents",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "critical exponent beta",
+      "dilute impurities",
+      "nonmagnetic impurities",
+      "three-dimensional Ising model",
+      "mean-field theory"
+     ]
+    },
+    {
+     "id": "W1607591595",
+     "year": 1972,
+     "title": "The Thermodynamics of Critical Phenomena in Fluid Mixtures",
+     "topic": "Phase Equilibria and Thermodynamics",
+     "field": "Engineering",
+     "keywords": [
+      "critical phenomena",
+      "fluid mixtures",
+      "binary mixtures",
+      "critical exponents",
+      "critical line"
+     ]
+    },
+    {
+     "id": "W2011673755",
+     "year": 1975,
+     "title": "Self-duality in triplet Potts models (Triangular lattice Ising model)",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-duality",
+      "q-state Potts model",
+      "Ashkin-Teller model",
+      "four-state model",
+      "lattice spin models"
+     ]
+    },
+    {
+     "id": "W2083409849",
+     "year": 1979,
+     "title": "Method of two-time Green's functions in the Ising model with transverse field",
+     "topic": "Quantum many-body systems",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "two-time Green's functions",
+      "Ising model",
+      "transverse field",
+      "quantum Ising model",
+      "time-dependent Green's functions"
+     ]
+    },
+    {
+     "id": "W2083960820",
+     "year": 1973,
+     "title": "An Ising Model for a Magnetic Mixture without Critical Concentration",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Ising model",
+      "critical concentration",
+      "phase transitions"
+     ]
+    },
+    {
+     "id": "W1579643431",
+     "year": 1972,
+     "title": "Equilibrium Denaturation of Natural and of Periodic Synthetic DNA Molecules",
+     "topic": "DNA and Nucleic Acid Chemistry",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "DNA denaturation",
+      "synthetic DNA",
+      "DNA folding"
+     ]
+    },
+    {
+     "id": "W2008967522",
+     "year": 1976,
+     "title": "Renormalization group for a system of continuous spins on a lattice",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "renormalization group",
+      "lattice field theory",
+      "continuous spins",
+      "renormalization group transformation",
+      "statistical mechanics"
+     ]
+    },
+    {
+     "id": "W2006577574",
+     "year": 1979,
+     "title": "Phase equilibria and critical phenomena in fluid binary mixtures of 2,6,10,15,19,23-hexamethyltetracosane with methane and ethane up to 200 MPa",
+     "topic": "Phase Equilibria and Thermodynamics",
+     "field": "Engineering",
+     "keywords": [
+      "squalane",
+      "methane",
+      "ethane",
+      "binary mixtures",
+      "phase equilibria"
+     ]
+    },
+    {
+     "id": "W2011292088",
+     "year": 1963,
+     "title": "A note on Green functions and the Ising model",
+     "topic": "Advanced Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Ising-Heisenberg model",
+      "quantum entanglement",
+      "bipartite entanglement",
+      "concurrence",
+      "magnetization plateau"
+     ]
+    },
+    {
+     "id": "W2018872031",
+     "year": 1979,
+     "title": "Theory of magnetic resonance in the two-dimensional Ising model",
+     "topic": "Advanced Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "magnetic resonance",
+      "two-dimensional Ising model",
+      "half-integer spin",
+      "dipole-dipole interaction",
+      "resonance width"
+     ]
+    },
+    {
+     "id": "W1970555046",
+     "year": 1978,
+     "title": "n -spin correlation functions for the two-dimensional Ising model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "two-dimensional Ising model",
+      "critical temperature",
+      "continuum method",
+      "exact results",
+      "restricted geometry"
+     ]
+    },
+    {
+     "id": "W85802179",
+     "year": 1974,
+     "title": "Functional Integral Method for Superconducting Critical Phenomena",
+     "topic": "Physics of Superconductivity and Magnetism",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "functional integral method",
+      "BCS theory",
+      "Ginzburg-Landau free energy",
+      "order parameter",
+      "Matsubara frequencies"
+     ]
+    },
+    {
+     "id": "W2332514279",
+     "year": 1977,
+     "title": "Spherical model of a spin glass",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spherical model",
+      "spin glass",
+      "infinite-range interactions",
+      "normal distribution",
+      "ferromagnetic ordering"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"Ising model\" OR stemmed \"critical exponent\" OR stemmed \"critical exponents\" OR stemmed \"critical phenomena\" OR stemmed \"renormalisation group\" OR stemmed \"renormalization group\" OR stemmed \"spin glass\" OR stemmed \"universality class\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2040015179",
+     "year": 1998,
+     "title": "Disrupting the one-loop renormalization group invariant M/α in supersymmetry",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "supersymmetry",
+      "renormalization group invariance",
+      "gaugino masses",
+      "gauge coupling",
+      "two-loop corrections"
+     ]
+    },
+    {
+     "id": "W2950028717",
+     "year": 1992,
+     "title": "Once again about interchain hopping",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "interchain hopping",
+      "renormalization group equations",
+      "phase diagram"
+     ]
+    },
+    {
+     "id": "W2008759740",
+     "year": 1993,
+     "title": "Supersymmetric renormalisation group fixed points and third generation fermion mass predictions",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "renormalization group fixed points",
+      "top quark mass",
+      "bottom quark mass",
+      "tau lepton mass",
+      "two Higgs doublet model"
+     ]
+    },
+    {
+     "id": "W2057120442",
+     "year": 1981,
+     "title": "On the correlation equalities for the random-bond Ising model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "random bond Ising model",
+      "spin correlation functions",
+      "gauge transformations",
+      "internal energy",
+      "zero-field susceptibility"
+     ]
+    },
+    {
+     "id": "W1965884994",
+     "year": 1992,
+     "title": "Is the lightest supersymmetric Higgs boson distinguishable from the minimal standard model one?",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "supersymmetric Higgs bosons",
+      "Higgs production cross section",
+      "LEP",
+      "radiative corrections",
+      "two Higgs doublet model"
+     ]
+    },
+    {
+     "id": "W2000824402",
+     "year": 1986,
+     "title": "First-Order Spin Glass Transitions: an Exact Solution",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spin glass",
+      "first-order phase transition",
+      "latent heat",
+      "replica method",
+      "replica symmetry breaking"
+     ]
+    },
+    {
+     "id": "W2036167739",
+     "year": 1982,
+     "title": "Cubic N -vector model and randomly dilute Ising model in general dimensions",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "random Ising model",
+      "critical exponents",
+      "Landau Hamiltonian",
+      "quenched disorder",
+      "epsilon expansion"
+     ]
+    },
+    {
+     "id": "W2012359176",
+     "year": 1993,
+     "title": "Two Successive Spin Glass Transitions in Nondiluted Heisenberg-Like Spin Glass Ni0.42Mn0.58TiO3",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spin-glass transition",
+      "single-ion anisotropy",
+      "easy plane",
+      "magnetic freezing",
+      "diffuse scattering"
+     ]
+    },
+    {
+     "id": "W1972974007",
+     "year": 1991,
+     "title": "Phase fluctuations and critical exponent in normal to incommensurate phase transition in [Mg(H2O)6] SiF6 by EPR",
+     "topic": "Solid-state spectroscopy and crystallography",
+     "field": "Materials Science",
+     "keywords": [
+      "phase fluctuations",
+      "critical exponents",
+      "incommensurate phase",
+      "spin glass",
+      "EPR"
+     ]
+    },
+    {
+     "id": "W2095351186",
+     "year": 1992,
+     "title": "Magnetic and electrical properties of Co2ScSn",
+     "topic": "Heusler alloys: electronic and magnetic properties",
+     "field": "Materials Science",
+     "keywords": [
+      "Heusler alloys",
+      "magnetic phase transitions",
+      "spin glass",
+      "spin glass transition temperature",
+      "T2 temperature dependence"
+     ]
+    },
+    {
+     "id": "W2080808266",
+     "year": 1988,
+     "title": "ACTIVATED DYNAMIC SCALING IN Cdl-xMnxTe : IS IT A SPIN GLASS ?",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "CdMnTe",
+      "spin glass",
+      "ac susceptibility",
+      "spin-glass transition",
+      "antiferromagnetic phase"
+     ]
+    },
+    {
+     "id": "W2951714996",
+     "year": 1998,
+     "title": "Magnetic Properties of 8H-Type Hexagonal Ba(Na1/4Ru3/4)O3",
+     "topic": "Magnetic and transport properties of perovskites and related materials",
+     "field": "Materials Science",
+     "keywords": [
+      "magnetic susceptibility",
+      "antiferromagnetism",
+      "spin glass",
+      "Curie-Weiss law",
+      "magnetic moment reduction"
+     ]
+    },
+    {
+     "id": "W1993028806",
+     "year": 1996,
+     "title": "Kinetics of phase ordering in the two-dimensional coupledXY-Ising model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "phase ordering kinetics",
+      "two-dimensional square lattice",
+      "point vortices",
+      "flux pinning",
+      "topological defects"
+     ]
+    },
+    {
+     "id": "W1963668913",
+     "year": 1996,
+     "title": "Hermitian matrix model with plaquette interaction",
+     "topic": "Random Matrices and Applications",
+     "field": "Mathematics",
+     "keywords": [
+      "Hermitian matrix model",
+      "plaquette interactions",
+      "O(N) model",
+      "random lattices",
+      "conformal mapping"
+     ]
+    },
+    {
+     "id": "W2076522888",
+     "year": 1981,
+     "title": "Critical phenomena near free surfaces and defect planes",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "critical phenomena",
+      "free surface",
+      "universality class",
+      "crossover exponent",
+      "renormalization group flow"
+     ]
+    },
+    {
+     "id": "W2022216134",
+     "year": 1999,
+     "title": "Vicinal Surfaces, Fractional Statistics, and Universality",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "vicinal surfaces",
+      "fractional statistics",
+      "exclusion statistics",
+      "universality",
+      "silicon surface"
+     ]
+    },
+    {
+     "id": "W1675408924",
+     "year": 1997,
+     "title": "Nonequilibrium Statistical Mechanics in One Dimension",
+     "topic": "Stochastic processes and statistical mechanics",
+     "field": "Mathematics",
+     "keywords": [
+      "nonequilibrium statistical mechanics",
+      "one-dimensional model",
+      "chemical reactions",
+      "catalysis",
+      "kinetic Ising model"
+     ]
+    },
+    {
+     "id": "W1991482356",
+     "year": 1990,
+     "title": "A second supersymmetric S-matrix for the perturbed tricritical Ising model",
+     "topic": "Black Holes and Theoretical Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "tricritical Ising model",
+      "soliton interaction",
+      "scattering matrix",
+      "integrable deformations",
+      "Neveu-Schwarz sector"
+     ]
+    },
+    {
+     "id": "W2085327729",
+     "year": 1980,
+     "title": "Critical field and low-temperature critical indices of the ferromagnetic Ising model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "ferromagnetic Ising model",
+      "critical field",
+      "critical exponents",
+      "low-temperature series expansions",
+      "critical indices"
+     ]
+    },
+    {
+     "id": "W2069531565",
+     "year": 1992,
+     "title": "Spinodal decomposition in a polymer solution",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spinodal decomposition",
+      "polymer solutions",
+      "polydimethylsiloxane",
+      "diethyl carbonate",
+      "critical mixtures"
+     ]
+    },
+    {
+     "id": "W2003017033",
+     "year": 1998,
+     "title": "Further all-loop results in softly-broken supersymmetric gauge theories",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "soft supersymmetry breaking",
+      "N=1 supersymmetric gauge theories",
+      "soft scalar masses",
+      "NSVZ beta function",
+      "superstring models"
+     ]
+    },
+    {
+     "id": "W3013683976",
+     "year": 1990,
+     "title": "Studies of Freezing in Kinetic Ising Models",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "freezing",
+      "kinetic Ising model",
+      "spin glass",
+      "phase transitions"
+     ]
+    },
+    {
+     "id": "W2000233381",
+     "year": 1981,
+     "title": "Exact equilibrium crystal shapes at nonzero temperature in two dimensions",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "two-dimensional Ising model",
+      "crystal morphology",
+      "equilibrium shape",
+      "finite temperature",
+      "interfacial energy"
+     ]
+    },
+    {
+     "id": "W2020523913",
+     "year": 1990,
+     "title": "The one-dimensional kinetic Ising model: A series expansion study",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "one-dimensional Ising model",
+      "kinetic Ising model",
+      "relaxation dynamics",
+      "nearest-neighbor interactions",
+      "activation energy"
+     ]
+    },
+    {
+     "id": "W3150910512",
+     "year": 1980,
+     "title": "A CLOSED-FORM APPROXIMATION FOR THE 3-DIMENSIONAL ISING MODEL (II) LIMITATIONS OF THE Q-APPROXIMATION",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "closed paths",
+      "counterexample",
+      "closed-form approximation"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"Ising model\" OR stemmed \"critical exponent\" OR stemmed \"critical exponents\" OR stemmed \"critical phenomena\" OR stemmed \"renormalisation group\" OR stemmed \"renormalization group\" OR stemmed \"spin glass\" OR stemmed \"universality class\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W116091499",
+     "year": 2002,
+     "title": "Dynamic critical phenomena of the superconducting transition",
+     "topic": "Physics of Superconductivity and Magnetism",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "dynamic critical phenomena",
+      "superconducting transition",
+      "superconductivity",
+      "critical dynamics",
+      "phase transitions"
+     ]
+    },
+    {
+     "id": "W2071360373",
+     "year": 2010,
+     "title": "Enhanced Sampling in the Well-Tempered Ensemble",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "well-tempered metadynamics",
+      "enhanced sampling",
+      "parallel tempering",
+      "reweighting",
+      "phase space exploration"
+     ]
+    },
+    {
+     "id": "W2166456599",
+     "year": 2014,
+     "title": "Renormalization group approach to matrix models via noncommutative space",
+     "topic": "Random Matrices and Applications",
+     "field": "Mathematics",
+     "keywords": [
+      "matrix models",
+      "large N limit",
+      "renormalization group",
+      "noncommutative space",
+      "critical exponents"
+     ]
+    },
+    {
+     "id": "W1890870697",
+     "year": 2007,
+     "title": "The Gonihedric Ising Model and Glassiness",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "intrinsic curvature",
+      "glassy behavior",
+      "nonequilibrium dynamics",
+      "phase diagram",
+      "three-dimensional Ising model"
+     ]
+    },
+    {
+     "id": "W2425733418",
+     "year": 2015,
+     "title": "Fully Internally Contracted Multireference Configuration Interaction Theory Using Density Matrix Renormalization Group: A Reduced-Scaling Implementation Derived by Computer-Aided Tensor Factorization",
+     "topic": "Advanced Chemical Physics Studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "multireference configuration interaction",
+      "density matrix renormalization group",
+      "tensor decomposition",
+      "rank reduction",
+      "cumulant approximation"
+     ]
+    },
+    {
+     "id": "W4403128319",
+     "year": 2024,
+     "title": "Universal model of Floquet operator Krylov space",
+     "topic": "Quantum many-body systems",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Floquet operator",
+      "Krylov space",
+      "edge states",
+      "topological phases",
+      "quasienergies"
+     ]
+    },
+    {
+     "id": "W7221157274",
+     "year": 2026,
+     "title": "The flow through a plenum-runner system - a comparison of experiment and computation",
+     "topic": "Computational Fluid Dynamics and Aerodynamics",
+     "field": "Engineering",
+     "keywords": [
+      "inlet flow",
+      "mesh refinement",
+      "discretization schemes",
+      "turbulence modeling",
+      "RNG k-epsilon turbulence model"
+     ]
+    },
+    {
+     "id": "W4405656074",
+     "year": 2024,
+     "title": "Correlation between noncollinear spin orientation and lattice distortion in N i 0.4 M n 0.6 Ti O 3",
+     "topic": "Advanced Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "XY spin glass",
+      "lattice distortion",
+      "spin-spin correlation length",
+      "Ni-O bond length",
+      "spin-glass transition"
+     ]
+    },
+    {
+     "id": "W2484099839",
+     "year": 2015,
+     "title": "Investigation of possible observable e ects in a proposed theory of physics",
+     "topic": "Algebraic structures and combinatorial models",
+     "field": "Mathematics",
+     "keywords": [
+      "quantum field theory",
+      "conformal field theory",
+      "two-dimensional critical phenomena",
+      "boundary entropy",
+      "no-go theorem"
+     ]
+    },
+    {
+     "id": "W3033500058",
+     "year": 2020,
+     "title": "Frustrated Potts model: Multiplicity eliminates chaos via reentrance",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "chaos",
+      "reentrant phase transition",
+      "hierarchical lattices",
+      "spin glass",
+      "ground state entropy"
+     ]
+    },
+    {
+     "id": "W3084326821",
+     "year": 2019,
+     "title": "Gaussian Noise (GN) Model Experimental Validation on Short Span Optical Fiber Transmission",
+     "topic": "Optical Network Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "Gaussian noise model",
+      "nonlinear phase noise",
+      "coherent optical communication",
+      "stimulated Raman scattering",
+      "cross-phase modulation"
+     ]
+    },
+    {
+     "id": "W4416427878",
+     "year": 2025,
+     "title": "Experimental study of the fluid flow characteristics and heat transfer performance of liquid films falling over horizontal tubes under countercurrent airflow",
+     "topic": "Heat Transfer and Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "falling film heat transfer",
+      "horizontal tube",
+      "column flow",
+      "Nusselt number",
+      "tube spacing"
+     ]
+    },
+    {
+     "id": "W2808863900",
+     "year": 2018,
+     "title": "Explaining with Mathematics?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "scientific explanation",
+      "idealization",
+      "universality",
+      "renormalization group",
+      "mathematical explanation"
+     ]
+    },
+    {
+     "id": "W2154036089",
+     "year": 2013,
+     "title": "Exact blocking formulas for spin and gauge models",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "tensor renormalization group",
+      "coarse-graining",
+      "partition function",
+      "two-dimensional Ising model",
+      "O(3) sigma model"
+     ]
+    },
+    {
+     "id": "W2275814908",
+     "year": 2014,
+     "title": "Relaxation Phenomena of Random Spin System in Itinerant Magnetic Fe_xTiS_2",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "FeTiS2",
+      "spin glass",
+      "cluster glass",
+      "remanent magnetization",
+      "thermoremanent magnetization"
+     ]
+    },
+    {
+     "id": "W4315705204",
+     "year": 2023,
+     "title": "Renormalization group and UV completion of cosmological perturbations: Gravitational collapse as a critical phenomenon",
+     "topic": "Cosmology and Gravitation Theories",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "cosmological perturbations",
+      "renormalization group",
+      "UV completion",
+      "gravitational collapse",
+      "spherical collapse"
+     ]
+    },
+    {
+     "id": "W1831064702",
+     "year": 2015,
+     "title": "Critical scaling in quantum gravity from the renormalisation group",
+     "topic": "Noncommutative and Quantum Gravity Theories",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Euclidean quantum gravity",
+      "asymptotically safe gravity",
+      "exact renormalization group",
+      "critical scaling",
+      "ultraviolet fixed point"
+     ]
+    },
+    {
+     "id": "W2967265707",
+     "year": 2019,
+     "title": "Breakdown of intermediate one-half magnetization plateau of spin-1/2 Ising-Heisenberg and Heisenberg branched chains at triple and Kosterlitz-Thouless critical points",
+     "topic": "Advanced Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spin-1/2",
+      "magnetization plateau",
+      "triple point",
+      "Kosterlitz-Thouless transition",
+      "quantum spin liquid"
+     ]
+    },
+    {
+     "id": "W2027564767",
+     "year": 2013,
+     "title": "Quark–lepton mass relation in a realistic A4 extension of the Standard Model",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "A4 symmetry",
+      "charged lepton masses",
+      "neutrino mass matrix",
+      "reactor angle",
+      "renormalization group invariance"
+     ]
+    },
+    {
+     "id": "W4416246338",
+     "year": 2026,
+     "title": "Exponential $$\\Phi $$-Mixing Implies Exponential $$\\Psi $$-Mixing For Markov Fields On Bounded Degree Graphs",
+     "topic": "Stochastic processes and statistical mechanics",
+     "field": "Mathematics",
+     "keywords": [
+      "exponential mixing",
+      "Markov random fields",
+      "Gibbs fields",
+      "bounded degree graphs",
+      "exponential growth rate"
+     ]
+    },
+    {
+     "id": "W2060195275",
+     "year": 2003,
+     "title": "Scaling of the linear response function from zero-field-cooled and thermoremanent magnetization in phase-ordering kinetics",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "phase ordering kinetics",
+      "linear response function",
+      "zero-field-cooled magnetization",
+      "thermoremanent magnetization",
+      "scaling behavior"
+     ]
+    },
+    {
+     "id": "W4402215764",
+     "year": 2024,
+     "title": "Firefly: A Versatile Experimental Platform for Oscillator-Based Ising Machines",
+     "topic": "Low-power high-performance VLSI design",
+     "field": "Engineering",
+     "keywords": [
+      "combinatorial optimization",
+      "Ising model",
+      "frequency mismatch",
+      "coupling strength",
+      "benchmarking"
+     ]
+    },
+    {
+     "id": "W1697047873",
+     "year": 2015,
+     "title": "Non-symmetry-breaking ground state of the S=1 Heisenberg model on the kagome lattice",
+     "topic": "Advanced Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "kagome lattice",
+      "antiferromagnetism",
+      "ground state",
+      "valence bond solid",
+      "singlet-triplet energy gap"
+     ]
+    },
+    {
+     "id": "W2898102420",
+     "year": 2006,
+     "title": "Mode-Coupling Theory of the Kardar-Parisi-Zhang Equation and the Functional Renormalization Group",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Kardar-Parisi-Zhang equation",
+      "mode-coupling theory",
+      "functional renormalization group",
+      "strong coupling limit",
+      "universality class"
+     ]
+    },
+    {
+     "id": "W4224922478",
+     "year": 2022,
+     "title": "Surface criticality of the antiferromagnetic Potts model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "antiferromagnetic Potts model",
+      "three-state Potts model",
+      "surface critical exponents",
+      "XY model",
+      "logarithmic decay"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"critical phenomena\" OR \"critical exponent\" OR \"critical exponents\" OR \"renormalization group\" OR \"renormalisation group\" OR \"Ising model\" OR \"universality class\" OR \"spin glass\") NOT (\"density matrix renormalization group\" OR \"density-matrix renormalization group\" OR \"numerical renormalization group\" OR \"similarity renormalization group\" OR \"RNG k-epsilon\")": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"Ising model\" OR stemmed \"critical exponent\" OR stemmed \"critical exponents\" OR stemmed \"critical phenomena\" OR stemmed \"renormalisation group\" OR stemmed \"renormalization group\" OR stemmed \"spin glass\" OR stemmed \"universality class\") NOT (stemmed \"RNG k-epsilon\" OR stemmed \"density matrix renormalization group\" OR stemmed \"density-matrix renormalization group\" OR stemmed \"numerical renormalization group\" OR stemmed \"similarity renormalization group\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2069830588",
+     "year": 1978,
+     "title": "Molecular-dynamics study of the classical Ising model in a transverse field",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "classical Ising model",
+      "transverse field",
+      "simple cubic lattice",
+      "relaxation spectrum",
+      "spin-lattice relaxation"
+     ]
+    },
+    {
+     "id": "W1971875101",
+     "year": 1978,
+     "title": "Fluctuations in a spin glass",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spin glass",
+      "quantum fluctuations",
+      "Ginzburg criterion",
+      "spin-1/2",
+      "critical temperature"
+     ]
+    },
+    {
+     "id": "W1985243016",
+     "year": 1969,
+     "title": "Application of the Bogoliubov inequality in the Ising model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Bogoliubov inequality",
+      "Ising model",
+      "correlation functions",
+      "spectral function",
+      "exact results"
+     ]
+    },
+    {
+     "id": "W2160510657",
+     "year": 1967,
+     "title": "Distribution of Roots of the Partition Function in the Complex Temperature Plane",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "partition function zeros",
+      "complex temperature plane",
+      "Ising antiferromagnet",
+      "phase boundaries"
+     ]
+    },
+    {
+     "id": "W2092232529",
+     "year": 1978,
+     "title": "Temperature dependence of microtubule structure",
+     "topic": "Microtubule and mitosis dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "microtubules",
+      "temperature dependence",
+      "Ising model",
+      "microtubule structure",
+      "denaturation"
+     ]
+    },
+    {
+     "id": "W2025018173",
+     "year": 1979,
+     "title": "The renormalization group and ultraviolet asymptotics",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "renormalization group",
+      "high-energy asymptotics",
+      "quantum field theory",
+      "effective charge",
+      "effective mass"
+     ]
+    },
+    {
+     "id": "W2076498179",
+     "year": 1975,
+     "title": "Confluent singularities and the correction-to-scaling exponent for the d=3 fcc Ising model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "correction-to-scaling exponent",
+      "high-temperature series",
+      "spin-1/2 Ising model",
+      "critical exponents",
+      "epsilon expansion"
+     ]
+    },
+    {
+     "id": "W1996673821",
+     "year": 1974,
+     "title": "On the critical behaviour of anisotropic systems",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "critical behavior",
+      "anisotropic systems",
+      "renormalization group",
+      "epsilon expansion",
+      "universality hypothesis"
+     ]
+    },
+    {
+     "id": "W2727736172",
+     "year": 1976,
+     "title": "Classifying general Ising models",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Ising model",
+      "spin glass",
+      "disordered systems",
+      "phase transitions"
+     ]
+    },
+    {
+     "id": "W2254178031",
+     "year": 1979,
+     "title": "Fluid Phase Equilibria of Mixtures at High Pressure",
+     "topic": "Phase Equilibria and Thermodynamics",
+     "field": "Engineering",
+     "keywords": [
+      "fluid phase equilibrium",
+      "high pressure",
+      "fluid mixtures",
+      "separation processes",
+      "organic compounds"
+     ]
+    },
+    {
+     "id": "W2091579721",
+     "year": 1976,
+     "title": "Probe independence of hyperfine critical exponents",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "critical exponent beta",
+      "dilute impurities",
+      "nonmagnetic impurities",
+      "three-dimensional Ising model",
+      "mean-field theory"
+     ]
+    },
+    {
+     "id": "W1607591595",
+     "year": 1972,
+     "title": "The Thermodynamics of Critical Phenomena in Fluid Mixtures",
+     "topic": "Phase Equilibria and Thermodynamics",
+     "field": "Engineering",
+     "keywords": [
+      "critical phenomena",
+      "fluid mixtures",
+      "binary mixtures",
+      "critical exponents",
+      "critical line"
+     ]
+    },
+    {
+     "id": "W2011673755",
+     "year": 1975,
+     "title": "Self-duality in triplet Potts models (Triangular lattice Ising model)",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-duality",
+      "q-state Potts model",
+      "Ashkin-Teller model",
+      "four-state model",
+      "lattice spin models"
+     ]
+    },
+    {
+     "id": "W2083409849",
+     "year": 1979,
+     "title": "Method of two-time Green's functions in the Ising model with transverse field",
+     "topic": "Quantum many-body systems",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "two-time Green's functions",
+      "Ising model",
+      "transverse field",
+      "quantum Ising model",
+      "time-dependent Green's functions"
+     ]
+    },
+    {
+     "id": "W2083960820",
+     "year": 1973,
+     "title": "An Ising Model for a Magnetic Mixture without Critical Concentration",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Ising model",
+      "critical concentration",
+      "phase transitions"
+     ]
+    },
+    {
+     "id": "W1579643431",
+     "year": 1972,
+     "title": "Equilibrium Denaturation of Natural and of Periodic Synthetic DNA Molecules",
+     "topic": "DNA and Nucleic Acid Chemistry",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "DNA denaturation",
+      "synthetic DNA",
+      "DNA folding"
+     ]
+    },
+    {
+     "id": "W2008967522",
+     "year": 1976,
+     "title": "Renormalization group for a system of continuous spins on a lattice",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "renormalization group",
+      "lattice field theory",
+      "continuous spins",
+      "renormalization group transformation",
+      "statistical mechanics"
+     ]
+    },
+    {
+     "id": "W2006577574",
+     "year": 1979,
+     "title": "Phase equilibria and critical phenomena in fluid binary mixtures of 2,6,10,15,19,23-hexamethyltetracosane with methane and ethane up to 200 MPa",
+     "topic": "Phase Equilibria and Thermodynamics",
+     "field": "Engineering",
+     "keywords": [
+      "squalane",
+      "methane",
+      "ethane",
+      "binary mixtures",
+      "phase equilibria"
+     ]
+    },
+    {
+     "id": "W2018872031",
+     "year": 1979,
+     "title": "Theory of magnetic resonance in the two-dimensional Ising model",
+     "topic": "Advanced Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "magnetic resonance",
+      "two-dimensional Ising model",
+      "half-integer spin",
+      "dipole-dipole interaction",
+      "resonance width"
+     ]
+    },
+    {
+     "id": "W1970555046",
+     "year": 1978,
+     "title": "n -spin correlation functions for the two-dimensional Ising model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "two-dimensional Ising model",
+      "critical temperature",
+      "continuum method",
+      "exact results",
+      "restricted geometry"
+     ]
+    },
+    {
+     "id": "W85802179",
+     "year": 1974,
+     "title": "Functional Integral Method for Superconducting Critical Phenomena",
+     "topic": "Physics of Superconductivity and Magnetism",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "functional integral method",
+      "BCS theory",
+      "Ginzburg-Landau free energy",
+      "order parameter",
+      "Matsubara frequencies"
+     ]
+    },
+    {
+     "id": "W2125986857",
+     "year": 1979,
+     "title": "An introduction to lattice gauge theory and spin systems",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "lattice gauge theory",
+      "spin systems",
+      "Ising model",
+      "transfer matrix",
+      "phase transitions"
+     ]
+    },
+    {
+     "id": "W1986764934",
+     "year": 1970,
+     "title": "Statistical Thermodynamics of Finite Ising Model. II",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "partition function",
+      "periodic boundary conditions",
+      "ferromagnetic Ising model",
+      "antiferromagnetic Ising model",
+      "magnetization"
+     ]
+    },
+    {
+     "id": "W2020926844",
+     "year": 1978,
+     "title": "Note on dual transformations in φ4 field theories",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "dual transformation",
+      "phi^4 theory",
+      "four-dimensional field theory",
+      "two-dimensional field theory",
+      "three-dimensional field theory"
+     ]
+    },
+    {
+     "id": "W2097688224",
+     "year": 1976,
+     "title": "A note on the mean size of clusters in the Ising model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Ising model",
+      "cluster size",
+      "finite clusters",
+      "series expansion",
+      "critical temperature"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"Ising model\" OR stemmed \"critical exponent\" OR stemmed \"critical exponents\" OR stemmed \"critical phenomena\" OR stemmed \"renormalisation group\" OR stemmed \"renormalization group\" OR stemmed \"spin glass\" OR stemmed \"universality class\") NOT (stemmed \"RNG k-epsilon\" OR stemmed \"density matrix renormalization group\" OR stemmed \"density-matrix renormalization group\" OR stemmed \"numerical renormalization group\" OR stemmed \"similarity renormalization group\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2040015179",
+     "year": 1998,
+     "title": "Disrupting the one-loop renormalization group invariant M/α in supersymmetry",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "supersymmetry",
+      "renormalization group invariance",
+      "gaugino masses",
+      "gauge coupling",
+      "two-loop corrections"
+     ]
+    },
+    {
+     "id": "W2950028717",
+     "year": 1992,
+     "title": "Once again about interchain hopping",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "interchain hopping",
+      "renormalization group equations",
+      "phase diagram"
+     ]
+    },
+    {
+     "id": "W2008759740",
+     "year": 1993,
+     "title": "Supersymmetric renormalisation group fixed points and third generation fermion mass predictions",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "renormalization group fixed points",
+      "top quark mass",
+      "bottom quark mass",
+      "tau lepton mass",
+      "two Higgs doublet model"
+     ]
+    },
+    {
+     "id": "W2057120442",
+     "year": 1981,
+     "title": "On the correlation equalities for the random-bond Ising model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "random bond Ising model",
+      "spin correlation functions",
+      "gauge transformations",
+      "internal energy",
+      "zero-field susceptibility"
+     ]
+    },
+    {
+     "id": "W2153821459",
+     "year": 1983,
+     "title": "Computer simulation of a model for irreversible gelation",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "cluster size distribution",
+      "critical exponents",
+      "universality class",
+      "gel point",
+      "degree of polymerization"
+     ]
+    },
+    {
+     "id": "W2094963002",
+     "year": 1995,
+     "title": "Roles of Interchain Hopping in Two Coupled Chains of Tomonaga Model",
+     "topic": "Quantum many-body systems",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Luttinger liquid",
+      "interchain hopping",
+      "coupled chains",
+      "spinless fermions",
+      "phase diagram"
+     ]
+    },
+    {
+     "id": "W2034613183",
+     "year": 1982,
+     "title": "Discrete conformal groups and measurable dynamics",
+     "topic": "Mathematical Dynamics and Fractals",
+     "field": "Mathematics",
+     "keywords": [
+      "conformal mapping",
+      "hyperbolic geometry",
+      "Poincaré series",
+      "critical exponents",
+      "limit sets"
+     ]
+    },
+    {
+     "id": "W1965884994",
+     "year": 1992,
+     "title": "Is the lightest supersymmetric Higgs boson distinguishable from the minimal standard model one?",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "supersymmetric Higgs bosons",
+      "Higgs production cross section",
+      "LEP",
+      "radiative corrections",
+      "two Higgs doublet model"
+     ]
+    },
+    {
+     "id": "W2000824402",
+     "year": 1986,
+     "title": "First-Order Spin Glass Transitions: an Exact Solution",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spin glass",
+      "first-order phase transition",
+      "latent heat",
+      "replica method",
+      "replica symmetry breaking"
+     ]
+    },
+    {
+     "id": "W2036167739",
+     "year": 1982,
+     "title": "Cubic N -vector model and randomly dilute Ising model in general dimensions",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "random Ising model",
+      "critical exponents",
+      "Landau Hamiltonian",
+      "quenched disorder",
+      "epsilon expansion"
+     ]
+    },
+    {
+     "id": "W2012359176",
+     "year": 1993,
+     "title": "Two Successive Spin Glass Transitions in Nondiluted Heisenberg-Like Spin Glass Ni0.42Mn0.58TiO3",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spin-glass transition",
+      "single-ion anisotropy",
+      "easy plane",
+      "magnetic freezing",
+      "diffuse scattering"
+     ]
+    },
+    {
+     "id": "W1972974007",
+     "year": 1991,
+     "title": "Phase fluctuations and critical exponent in normal to incommensurate phase transition in [Mg(H2O)6] SiF6 by EPR",
+     "topic": "Solid-state spectroscopy and crystallography",
+     "field": "Materials Science",
+     "keywords": [
+      "phase fluctuations",
+      "critical exponents",
+      "incommensurate phase",
+      "spin glass",
+      "EPR"
+     ]
+    },
+    {
+     "id": "W2095351186",
+     "year": 1992,
+     "title": "Magnetic and electrical properties of Co2ScSn",
+     "topic": "Heusler alloys: electronic and magnetic properties",
+     "field": "Materials Science",
+     "keywords": [
+      "Heusler alloys",
+      "magnetic phase transitions",
+      "spin glass",
+      "spin glass transition temperature",
+      "T2 temperature dependence"
+     ]
+    },
+    {
+     "id": "W2951714996",
+     "year": 1998,
+     "title": "Magnetic Properties of 8H-Type Hexagonal Ba(Na1/4Ru3/4)O3",
+     "topic": "Magnetic and transport properties of perovskites and related materials",
+     "field": "Materials Science",
+     "keywords": [
+      "magnetic susceptibility",
+      "antiferromagnetism",
+      "spin glass",
+      "Curie-Weiss law",
+      "magnetic moment reduction"
+     ]
+    },
+    {
+     "id": "W1993028806",
+     "year": 1996,
+     "title": "Kinetics of phase ordering in the two-dimensional coupledXY-Ising model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "phase ordering kinetics",
+      "two-dimensional square lattice",
+      "point vortices",
+      "flux pinning",
+      "topological defects"
+     ]
+    },
+    {
+     "id": "W591472820",
+     "year": 1999,
+     "title": "Mixing : chaos and turbulence",
+     "topic": "Fluid Dynamics and Turbulent Flows",
+     "field": "Engineering",
+     "keywords": [
+      "mixing",
+      "turbulent flow",
+      "chaos",
+      "chaotic advection",
+      "turbulent combustion"
+     ]
+    },
+    {
+     "id": "W2076522888",
+     "year": 1981,
+     "title": "Critical phenomena near free surfaces and defect planes",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "critical phenomena",
+      "free surface",
+      "universality class",
+      "crossover exponent",
+      "renormalization group flow"
+     ]
+    },
+    {
+     "id": "W2022216134",
+     "year": 1999,
+     "title": "Vicinal Surfaces, Fractional Statistics, and Universality",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "vicinal surfaces",
+      "fractional statistics",
+      "exclusion statistics",
+      "universality",
+      "silicon surface"
+     ]
+    },
+    {
+     "id": "W1991482356",
+     "year": 1990,
+     "title": "A second supersymmetric S-matrix for the perturbed tricritical Ising model",
+     "topic": "Black Holes and Theoretical Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "tricritical Ising model",
+      "soliton interaction",
+      "scattering matrix",
+      "integrable deformations",
+      "Neveu-Schwarz sector"
+     ]
+    },
+    {
+     "id": "W2085327729",
+     "year": 1980,
+     "title": "Critical field and low-temperature critical indices of the ferromagnetic Ising model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "ferromagnetic Ising model",
+      "critical field",
+      "critical exponents",
+      "low-temperature series expansions",
+      "critical indices"
+     ]
+    },
+    {
+     "id": "W2069531565",
+     "year": 1992,
+     "title": "Spinodal decomposition in a polymer solution",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spinodal decomposition",
+      "polymer solutions",
+      "polydimethylsiloxane",
+      "diethyl carbonate",
+      "critical mixtures"
+     ]
+    },
+    {
+     "id": "W2003017033",
+     "year": 1998,
+     "title": "Further all-loop results in softly-broken supersymmetric gauge theories",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "soft supersymmetry breaking",
+      "N=1 supersymmetric gauge theories",
+      "soft scalar masses",
+      "NSVZ beta function",
+      "superstring models"
+     ]
+    },
+    {
+     "id": "W1995114494",
+     "year": 1985,
+     "title": "Information storage and retrieval in spin-glass like neural networks",
+     "topic": "Neural Networks and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "associative memory",
+      "attractor states",
+      "information storage",
+      "information retrieval",
+      "network structure"
+     ]
+    },
+    {
+     "id": "W3013683976",
+     "year": 1990,
+     "title": "Studies of Freezing in Kinetic Ising Models",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "freezing",
+      "kinetic Ising model",
+      "spin glass",
+      "phase transitions"
+     ]
+    },
+    {
+     "id": "W2020523913",
+     "year": 1990,
+     "title": "The one-dimensional kinetic Ising model: A series expansion study",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "one-dimensional Ising model",
+      "kinetic Ising model",
+      "relaxation dynamics",
+      "nearest-neighbor interactions",
+      "activation energy"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"Ising model\" OR stemmed \"critical exponent\" OR stemmed \"critical exponents\" OR stemmed \"critical phenomena\" OR stemmed \"renormalisation group\" OR stemmed \"renormalization group\" OR stemmed \"spin glass\" OR stemmed \"universality class\") NOT (stemmed \"RNG k-epsilon\" OR stemmed \"density matrix renormalization group\" OR stemmed \"density-matrix renormalization group\" OR stemmed \"numerical renormalization group\" OR stemmed \"similarity renormalization group\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W116091499",
+     "year": 2002,
+     "title": "Dynamic critical phenomena of the superconducting transition",
+     "topic": "Physics of Superconductivity and Magnetism",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "dynamic critical phenomena",
+      "superconducting transition",
+      "superconductivity",
+      "critical dynamics",
+      "phase transitions"
+     ]
+    },
+    {
+     "id": "W2895413583",
+     "year": 2018,
+     "title": "Nonlinear large deviation bounds with applications to traces of Wigner matrices and cycles counts in Erdös-Renyi graphs",
+     "topic": "Random Matrices and Applications",
+     "field": "Mathematics",
+     "keywords": [
+      "Wigner matrices",
+      "Erdős-Rényi random graphs",
+      "cycle counts",
+      "sparse random graphs",
+      "mean-field approximation"
+     ]
+    },
+    {
+     "id": "W2166456599",
+     "year": 2014,
+     "title": "Renormalization group approach to matrix models via noncommutative space",
+     "topic": "Random Matrices and Applications",
+     "field": "Mathematics",
+     "keywords": [
+      "matrix models",
+      "large N limit",
+      "renormalization group",
+      "noncommutative space",
+      "critical exponents"
+     ]
+    },
+    {
+     "id": "W4403128319",
+     "year": 2024,
+     "title": "Universal model of Floquet operator Krylov space",
+     "topic": "Quantum many-body systems",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Floquet operator",
+      "Krylov space",
+      "edge states",
+      "topological phases",
+      "quasienergies"
+     ]
+    },
+    {
+     "id": "W7221157274",
+     "year": 2026,
+     "title": "The flow through a plenum-runner system - a comparison of experiment and computation",
+     "topic": "Computational Fluid Dynamics and Aerodynamics",
+     "field": "Engineering",
+     "keywords": [
+      "inlet flow",
+      "mesh refinement",
+      "discretization schemes",
+      "turbulence modeling",
+      "RNG k-epsilon turbulence model"
+     ]
+    },
+    {
+     "id": "W4405656074",
+     "year": 2024,
+     "title": "Correlation between noncollinear spin orientation and lattice distortion in N i 0.4 M n 0.6 Ti O 3",
+     "topic": "Advanced Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "XY spin glass",
+      "lattice distortion",
+      "spin-spin correlation length",
+      "Ni-O bond length",
+      "spin-glass transition"
+     ]
+    },
+    {
+     "id": "W2170622703",
+     "year": 2007,
+     "title": "Non-perturbative renormalization of the static axial current in two-flavour QCD",
+     "topic": "Quantum Chromodynamics and Particle Interactions",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "non-perturbative renormalization",
+      "two-flavor QCD",
+      "Schrödinger functional scheme",
+      "scale dependence",
+      "renormalization group invariance"
+     ]
+    },
+    {
+     "id": "W2484099839",
+     "year": 2015,
+     "title": "Investigation of possible observable e ects in a proposed theory of physics",
+     "topic": "Algebraic structures and combinatorial models",
+     "field": "Mathematics",
+     "keywords": [
+      "quantum field theory",
+      "conformal field theory",
+      "two-dimensional critical phenomena",
+      "boundary entropy",
+      "no-go theorem"
+     ]
+    },
+    {
+     "id": "W3033500058",
+     "year": 2020,
+     "title": "Frustrated Potts model: Multiplicity eliminates chaos via reentrance",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "chaos",
+      "reentrant phase transition",
+      "hierarchical lattices",
+      "spin glass",
+      "ground state entropy"
+     ]
+    },
+    {
+     "id": "W2891564972",
+     "year": 2020,
+     "title": "Asymptotic Exponential Law for the Transition Time to Equilibrium of the Metastable Kinetic Ising Model with Vanishing Magnetic Field",
+     "topic": "Stochastic processes and statistical mechanics",
+     "field": "Mathematics",
+     "keywords": [
+      "metastability",
+      "Ising model",
+      "Glauber dynamics",
+      "mixing time",
+      "soft capacity"
+     ]
+    },
+    {
+     "id": "W3084326821",
+     "year": 2019,
+     "title": "Gaussian Noise (GN) Model Experimental Validation on Short Span Optical Fiber Transmission",
+     "topic": "Optical Network Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "Gaussian noise model",
+      "nonlinear phase noise",
+      "coherent optical communication",
+      "stimulated Raman scattering",
+      "cross-phase modulation"
+     ]
+    },
+    {
+     "id": "W2223887438",
+     "year": 2001,
+     "title": "Tapping Spin Glasses and Ferromagnets on Random Graphs",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spin glass",
+      "ferromagnetic materials",
+      "random graphs",
+      "single-spin-flip dynamics",
+      "metastable states"
+     ]
+    },
+    {
+     "id": "W4416427878",
+     "year": 2025,
+     "title": "Experimental study of the fluid flow characteristics and heat transfer performance of liquid films falling over horizontal tubes under countercurrent airflow",
+     "topic": "Heat Transfer and Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "falling film heat transfer",
+      "horizontal tube",
+      "column flow",
+      "Nusselt number",
+      "tube spacing"
+     ]
+    },
+    {
+     "id": "W2808863900",
+     "year": 2018,
+     "title": "Explaining with Mathematics?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "scientific explanation",
+      "idealization",
+      "universality",
+      "renormalization group",
+      "mathematical explanation"
+     ]
+    },
+    {
+     "id": "W4315705204",
+     "year": 2023,
+     "title": "Renormalization group and UV completion of cosmological perturbations: Gravitational collapse as a critical phenomenon",
+     "topic": "Cosmology and Gravitation Theories",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "cosmological perturbations",
+      "renormalization group",
+      "UV completion",
+      "gravitational collapse",
+      "spherical collapse"
+     ]
+    },
+    {
+     "id": "W1831064702",
+     "year": 2015,
+     "title": "Critical scaling in quantum gravity from the renormalisation group",
+     "topic": "Noncommutative and Quantum Gravity Theories",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Euclidean quantum gravity",
+      "asymptotically safe gravity",
+      "exact renormalization group",
+      "critical scaling",
+      "ultraviolet fixed point"
+     ]
+    },
+    {
+     "id": "W2027564767",
+     "year": 2013,
+     "title": "Quark–lepton mass relation in a realistic A4 extension of the Standard Model",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "A4 symmetry",
+      "charged lepton masses",
+      "neutrino mass matrix",
+      "reactor angle",
+      "renormalization group invariance"
+     ]
+    },
+    {
+     "id": "W3085129894",
+     "year": 2020,
+     "title": "Holographic flows with scalar self-interaction toward the Kasner universe",
+     "topic": "Black Holes and Theoretical Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "holographic renormalization group flow",
+      "scalar self-interaction",
+      "phi^4 theory",
+      "Schwarzschild singularity",
+      "anti-de Sitter space"
+     ]
+    },
+    {
+     "id": "W4416246338",
+     "year": 2026,
+     "title": "Exponential $$\\Phi $$-Mixing Implies Exponential $$\\Psi $$-Mixing For Markov Fields On Bounded Degree Graphs",
+     "topic": "Stochastic processes and statistical mechanics",
+     "field": "Mathematics",
+     "keywords": [
+      "exponential mixing",
+      "Markov random fields",
+      "Gibbs fields",
+      "bounded degree graphs",
+      "exponential growth rate"
+     ]
+    },
+    {
+     "id": "W2060195275",
+     "year": 2003,
+     "title": "Scaling of the linear response function from zero-field-cooled and thermoremanent magnetization in phase-ordering kinetics",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "phase ordering kinetics",
+      "linear response function",
+      "zero-field-cooled magnetization",
+      "thermoremanent magnetization",
+      "scaling behavior"
+     ]
+    },
+    {
+     "id": "W4402215764",
+     "year": 2024,
+     "title": "Firefly: A Versatile Experimental Platform for Oscillator-Based Ising Machines",
+     "topic": "Low-power high-performance VLSI design",
+     "field": "Engineering",
+     "keywords": [
+      "combinatorial optimization",
+      "Ising model",
+      "frequency mismatch",
+      "coupling strength",
+      "benchmarking"
+     ]
+    },
+    {
+     "id": "W2523304705",
+     "year": 2016,
+     "title": "Four loop renormalization of the Gross-Neveu model",
+     "topic": "Quantum Chromodynamics and Particle Interactions",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Gross-Neveu model",
+      "beta function",
+      "modified minimal subtraction scheme",
+      "evanescent operators",
+      "dimensional regularization"
+     ]
+    },
+    {
+     "id": "W4411687201",
+     "year": 2025,
+     "title": "Scaling regimes in slow quenches within a gapped phase",
+     "topic": "Quantum many-body systems",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "scaling regimes",
+      "gapped phases",
+      "quantum quench",
+      "nonequilibrium dynamics",
+      "critical slowing down"
+     ]
+    },
+    {
+     "id": "W2898102420",
+     "year": 2006,
+     "title": "Mode-Coupling Theory of the Kardar-Parisi-Zhang Equation and the Functional Renormalization Group",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Kardar-Parisi-Zhang equation",
+      "mode-coupling theory",
+      "functional renormalization group",
+      "strong coupling limit",
+      "universality class"
+     ]
+    },
+    {
+     "id": "W1965661232",
+     "year": 2001,
+     "title": "Critical behavior of propagation on small-world networks",
+     "topic": "Complex Network Analysis Techniques",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "small-world networks",
+      "rumor propagation",
+      "critical behavior",
+      "critical exponents",
+      "finite-size scaling"
+     ]
+    }
+   ]
+  }
+ },
+ "((\"critical phenomena\" OR \"critical exponent\" OR \"critical exponents\" OR \"renormalization group\" OR \"renormalisation group\" OR \"Ising model\" OR \"universality class\" OR \"spin glass\") NOT (\"density matrix renormalization group\" OR \"density-matrix renormalization group\" OR \"numerical renormalization group\" OR \"similarity renormalization group\" OR \"RNG k-epsilon\")) NOT (\"k-epsilon\" OR \"k-ε\" OR \"κ-ε\" OR \"turbulence model\" OR \"turbulence models\" OR \"RNG turbulence\")": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"Ising model\" OR stemmed \"critical exponent\" OR stemmed \"critical exponents\" OR stemmed \"critical phenomena\" OR stemmed \"renormalisation group\" OR stemmed \"renormalization group\" OR stemmed \"spin glass\" OR stemmed \"universality class\") NOT (stemmed \"RNG k-epsilon\" OR stemmed \"RNG turbulence\" OR stemmed \"κ-ε\" OR stemmed \"density matrix renormalization group\" OR stemmed \"density-matrix renormalization group\" OR stemmed \"k-ε\" OR stemmed \"k-epsilon\" OR stemmed \"numerical renormalization group\" OR stemmed \"similarity renormalization group\" OR stemmed \"turbulence model\" OR stemmed \"turbulence models\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2069830588",
+     "year": 1978,
+     "title": "Molecular-dynamics study of the classical Ising model in a transverse field",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "classical Ising model",
+      "transverse field",
+      "simple cubic lattice",
+      "relaxation spectrum",
+      "spin-lattice relaxation"
+     ]
+    },
+    {
+     "id": "W1971875101",
+     "year": 1978,
+     "title": "Fluctuations in a spin glass",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spin glass",
+      "quantum fluctuations",
+      "Ginzburg criterion",
+      "spin-1/2",
+      "critical temperature"
+     ]
+    },
+    {
+     "id": "W1985243016",
+     "year": 1969,
+     "title": "Application of the Bogoliubov inequality in the Ising model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Bogoliubov inequality",
+      "Ising model",
+      "correlation functions",
+      "spectral function",
+      "exact results"
+     ]
+    },
+    {
+     "id": "W2160510657",
+     "year": 1967,
+     "title": "Distribution of Roots of the Partition Function in the Complex Temperature Plane",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "partition function zeros",
+      "complex temperature plane",
+      "Ising antiferromagnet",
+      "phase boundaries"
+     ]
+    },
+    {
+     "id": "W2092232529",
+     "year": 1978,
+     "title": "Temperature dependence of microtubule structure",
+     "topic": "Microtubule and mitosis dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "microtubules",
+      "temperature dependence",
+      "Ising model",
+      "microtubule structure",
+      "denaturation"
+     ]
+    },
+    {
+     "id": "W2025018173",
+     "year": 1979,
+     "title": "The renormalization group and ultraviolet asymptotics",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "renormalization group",
+      "high-energy asymptotics",
+      "quantum field theory",
+      "effective charge",
+      "effective mass"
+     ]
+    },
+    {
+     "id": "W2076498179",
+     "year": 1975,
+     "title": "Confluent singularities and the correction-to-scaling exponent for the d=3 fcc Ising model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "correction-to-scaling exponent",
+      "high-temperature series",
+      "spin-1/2 Ising model",
+      "critical exponents",
+      "epsilon expansion"
+     ]
+    },
+    {
+     "id": "W1996673821",
+     "year": 1974,
+     "title": "On the critical behaviour of anisotropic systems",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "critical behavior",
+      "anisotropic systems",
+      "renormalization group",
+      "epsilon expansion",
+      "universality hypothesis"
+     ]
+    },
+    {
+     "id": "W2727736172",
+     "year": 1976,
+     "title": "Classifying general Ising models",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Ising model",
+      "spin glass",
+      "disordered systems",
+      "phase transitions"
+     ]
+    },
+    {
+     "id": "W2254178031",
+     "year": 1979,
+     "title": "Fluid Phase Equilibria of Mixtures at High Pressure",
+     "topic": "Phase Equilibria and Thermodynamics",
+     "field": "Engineering",
+     "keywords": [
+      "fluid phase equilibrium",
+      "high pressure",
+      "fluid mixtures",
+      "separation processes",
+      "organic compounds"
+     ]
+    },
+    {
+     "id": "W2091579721",
+     "year": 1976,
+     "title": "Probe independence of hyperfine critical exponents",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "critical exponent beta",
+      "dilute impurities",
+      "nonmagnetic impurities",
+      "three-dimensional Ising model",
+      "mean-field theory"
+     ]
+    },
+    {
+     "id": "W1607591595",
+     "year": 1972,
+     "title": "The Thermodynamics of Critical Phenomena in Fluid Mixtures",
+     "topic": "Phase Equilibria and Thermodynamics",
+     "field": "Engineering",
+     "keywords": [
+      "critical phenomena",
+      "fluid mixtures",
+      "binary mixtures",
+      "critical exponents",
+      "critical line"
+     ]
+    },
+    {
+     "id": "W2011673755",
+     "year": 1975,
+     "title": "Self-duality in triplet Potts models (Triangular lattice Ising model)",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-duality",
+      "q-state Potts model",
+      "Ashkin-Teller model",
+      "four-state model",
+      "lattice spin models"
+     ]
+    },
+    {
+     "id": "W2083409849",
+     "year": 1979,
+     "title": "Method of two-time Green's functions in the Ising model with transverse field",
+     "topic": "Quantum many-body systems",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "two-time Green's functions",
+      "Ising model",
+      "transverse field",
+      "quantum Ising model",
+      "time-dependent Green's functions"
+     ]
+    },
+    {
+     "id": "W2083960820",
+     "year": 1973,
+     "title": "An Ising Model for a Magnetic Mixture without Critical Concentration",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Ising model",
+      "critical concentration",
+      "phase transitions"
+     ]
+    },
+    {
+     "id": "W1579643431",
+     "year": 1972,
+     "title": "Equilibrium Denaturation of Natural and of Periodic Synthetic DNA Molecules",
+     "topic": "DNA and Nucleic Acid Chemistry",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "DNA denaturation",
+      "synthetic DNA",
+      "DNA folding"
+     ]
+    },
+    {
+     "id": "W2008967522",
+     "year": 1976,
+     "title": "Renormalization group for a system of continuous spins on a lattice",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "renormalization group",
+      "lattice field theory",
+      "continuous spins",
+      "renormalization group transformation",
+      "statistical mechanics"
+     ]
+    },
+    {
+     "id": "W2006577574",
+     "year": 1979,
+     "title": "Phase equilibria and critical phenomena in fluid binary mixtures of 2,6,10,15,19,23-hexamethyltetracosane with methane and ethane up to 200 MPa",
+     "topic": "Phase Equilibria and Thermodynamics",
+     "field": "Engineering",
+     "keywords": [
+      "squalane",
+      "methane",
+      "ethane",
+      "binary mixtures",
+      "phase equilibria"
+     ]
+    },
+    {
+     "id": "W2018872031",
+     "year": 1979,
+     "title": "Theory of magnetic resonance in the two-dimensional Ising model",
+     "topic": "Advanced Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "magnetic resonance",
+      "two-dimensional Ising model",
+      "half-integer spin",
+      "dipole-dipole interaction",
+      "resonance width"
+     ]
+    },
+    {
+     "id": "W1970555046",
+     "year": 1978,
+     "title": "n -spin correlation functions for the two-dimensional Ising model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "two-dimensional Ising model",
+      "critical temperature",
+      "continuum method",
+      "exact results",
+      "restricted geometry"
+     ]
+    },
+    {
+     "id": "W85802179",
+     "year": 1974,
+     "title": "Functional Integral Method for Superconducting Critical Phenomena",
+     "topic": "Physics of Superconductivity and Magnetism",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "functional integral method",
+      "BCS theory",
+      "Ginzburg-Landau free energy",
+      "order parameter",
+      "Matsubara frequencies"
+     ]
+    },
+    {
+     "id": "W2125986857",
+     "year": 1979,
+     "title": "An introduction to lattice gauge theory and spin systems",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "lattice gauge theory",
+      "spin systems",
+      "Ising model",
+      "transfer matrix",
+      "phase transitions"
+     ]
+    },
+    {
+     "id": "W1986764934",
+     "year": 1970,
+     "title": "Statistical Thermodynamics of Finite Ising Model. II",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "partition function",
+      "periodic boundary conditions",
+      "ferromagnetic Ising model",
+      "antiferromagnetic Ising model",
+      "magnetization"
+     ]
+    },
+    {
+     "id": "W2020926844",
+     "year": 1978,
+     "title": "Note on dual transformations in φ4 field theories",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "dual transformation",
+      "phi^4 theory",
+      "four-dimensional field theory",
+      "two-dimensional field theory",
+      "three-dimensional field theory"
+     ]
+    },
+    {
+     "id": "W2097688224",
+     "year": 1976,
+     "title": "A note on the mean size of clusters in the Ising model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Ising model",
+      "cluster size",
+      "finite clusters",
+      "series expansion",
+      "critical temperature"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"Ising model\" OR stemmed \"critical exponent\" OR stemmed \"critical exponents\" OR stemmed \"critical phenomena\" OR stemmed \"renormalisation group\" OR stemmed \"renormalization group\" OR stemmed \"spin glass\" OR stemmed \"universality class\") NOT (stemmed \"RNG k-epsilon\" OR stemmed \"RNG turbulence\" OR stemmed \"κ-ε\" OR stemmed \"density matrix renormalization group\" OR stemmed \"density-matrix renormalization group\" OR stemmed \"k-ε\" OR stemmed \"k-epsilon\" OR stemmed \"numerical renormalization group\" OR stemmed \"similarity renormalization group\" OR stemmed \"turbulence model\" OR stemmed \"turbulence models\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2040015179",
+     "year": 1998,
+     "title": "Disrupting the one-loop renormalization group invariant M/α in supersymmetry",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "supersymmetry",
+      "renormalization group invariance",
+      "gaugino masses",
+      "gauge coupling",
+      "two-loop corrections"
+     ]
+    },
+    {
+     "id": "W2950028717",
+     "year": 1992,
+     "title": "Once again about interchain hopping",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "interchain hopping",
+      "renormalization group equations",
+      "phase diagram"
+     ]
+    },
+    {
+     "id": "W2008759740",
+     "year": 1993,
+     "title": "Supersymmetric renormalisation group fixed points and third generation fermion mass predictions",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "renormalization group fixed points",
+      "top quark mass",
+      "bottom quark mass",
+      "tau lepton mass",
+      "two Higgs doublet model"
+     ]
+    },
+    {
+     "id": "W2057120442",
+     "year": 1981,
+     "title": "On the correlation equalities for the random-bond Ising model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "random bond Ising model",
+      "spin correlation functions",
+      "gauge transformations",
+      "internal energy",
+      "zero-field susceptibility"
+     ]
+    },
+    {
+     "id": "W2034613183",
+     "year": 1982,
+     "title": "Discrete conformal groups and measurable dynamics",
+     "topic": "Mathematical Dynamics and Fractals",
+     "field": "Mathematics",
+     "keywords": [
+      "conformal mapping",
+      "hyperbolic geometry",
+      "Poincaré series",
+      "critical exponents",
+      "limit sets"
+     ]
+    },
+    {
+     "id": "W1965884994",
+     "year": 1992,
+     "title": "Is the lightest supersymmetric Higgs boson distinguishable from the minimal standard model one?",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "supersymmetric Higgs bosons",
+      "Higgs production cross section",
+      "LEP",
+      "radiative corrections",
+      "two Higgs doublet model"
+     ]
+    },
+    {
+     "id": "W2000824402",
+     "year": 1986,
+     "title": "First-Order Spin Glass Transitions: an Exact Solution",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spin glass",
+      "first-order phase transition",
+      "latent heat",
+      "replica method",
+      "replica symmetry breaking"
+     ]
+    },
+    {
+     "id": "W2036167739",
+     "year": 1982,
+     "title": "Cubic N -vector model and randomly dilute Ising model in general dimensions",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "random Ising model",
+      "critical exponents",
+      "Landau Hamiltonian",
+      "quenched disorder",
+      "epsilon expansion"
+     ]
+    },
+    {
+     "id": "W2012359176",
+     "year": 1993,
+     "title": "Two Successive Spin Glass Transitions in Nondiluted Heisenberg-Like Spin Glass Ni0.42Mn0.58TiO3",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spin-glass transition",
+      "single-ion anisotropy",
+      "easy plane",
+      "magnetic freezing",
+      "diffuse scattering"
+     ]
+    },
+    {
+     "id": "W1972974007",
+     "year": 1991,
+     "title": "Phase fluctuations and critical exponent in normal to incommensurate phase transition in [Mg(H2O)6] SiF6 by EPR",
+     "topic": "Solid-state spectroscopy and crystallography",
+     "field": "Materials Science",
+     "keywords": [
+      "phase fluctuations",
+      "critical exponents",
+      "incommensurate phase",
+      "spin glass",
+      "EPR"
+     ]
+    },
+    {
+     "id": "W2095351186",
+     "year": 1992,
+     "title": "Magnetic and electrical properties of Co2ScSn",
+     "topic": "Heusler alloys: electronic and magnetic properties",
+     "field": "Materials Science",
+     "keywords": [
+      "Heusler alloys",
+      "magnetic phase transitions",
+      "spin glass",
+      "spin glass transition temperature",
+      "T2 temperature dependence"
+     ]
+    },
+    {
+     "id": "W2951714996",
+     "year": 1998,
+     "title": "Magnetic Properties of 8H-Type Hexagonal Ba(Na1/4Ru3/4)O3",
+     "topic": "Magnetic and transport properties of perovskites and related materials",
+     "field": "Materials Science",
+     "keywords": [
+      "magnetic susceptibility",
+      "antiferromagnetism",
+      "spin glass",
+      "Curie-Weiss law",
+      "magnetic moment reduction"
+     ]
+    },
+    {
+     "id": "W1993028806",
+     "year": 1996,
+     "title": "Kinetics of phase ordering in the two-dimensional coupledXY-Ising model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "phase ordering kinetics",
+      "two-dimensional square lattice",
+      "point vortices",
+      "flux pinning",
+      "topological defects"
+     ]
+    },
+    {
+     "id": "W591472820",
+     "year": 1999,
+     "title": "Mixing : chaos and turbulence",
+     "topic": "Fluid Dynamics and Turbulent Flows",
+     "field": "Engineering",
+     "keywords": [
+      "mixing",
+      "turbulent flow",
+      "chaos",
+      "chaotic advection",
+      "turbulent combustion"
+     ]
+    },
+    {
+     "id": "W2076522888",
+     "year": 1981,
+     "title": "Critical phenomena near free surfaces and defect planes",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "critical phenomena",
+      "free surface",
+      "universality class",
+      "crossover exponent",
+      "renormalization group flow"
+     ]
+    },
+    {
+     "id": "W2022216134",
+     "year": 1999,
+     "title": "Vicinal Surfaces, Fractional Statistics, and Universality",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "vicinal surfaces",
+      "fractional statistics",
+      "exclusion statistics",
+      "universality",
+      "silicon surface"
+     ]
+    },
+    {
+     "id": "W1991482356",
+     "year": 1990,
+     "title": "A second supersymmetric S-matrix for the perturbed tricritical Ising model",
+     "topic": "Black Holes and Theoretical Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "tricritical Ising model",
+      "soliton interaction",
+      "scattering matrix",
+      "integrable deformations",
+      "Neveu-Schwarz sector"
+     ]
+    },
+    {
+     "id": "W2069531565",
+     "year": 1992,
+     "title": "Spinodal decomposition in a polymer solution",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spinodal decomposition",
+      "polymer solutions",
+      "polydimethylsiloxane",
+      "diethyl carbonate",
+      "critical mixtures"
+     ]
+    },
+    {
+     "id": "W2003017033",
+     "year": 1998,
+     "title": "Further all-loop results in softly-broken supersymmetric gauge theories",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "soft supersymmetry breaking",
+      "N=1 supersymmetric gauge theories",
+      "soft scalar masses",
+      "NSVZ beta function",
+      "superstring models"
+     ]
+    },
+    {
+     "id": "W1995114494",
+     "year": 1985,
+     "title": "Information storage and retrieval in spin-glass like neural networks",
+     "topic": "Neural Networks and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "associative memory",
+      "attractor states",
+      "information storage",
+      "information retrieval",
+      "network structure"
+     ]
+    },
+    {
+     "id": "W3013683976",
+     "year": 1990,
+     "title": "Studies of Freezing in Kinetic Ising Models",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "freezing",
+      "kinetic Ising model",
+      "spin glass",
+      "phase transitions"
+     ]
+    },
+    {
+     "id": "W2020523913",
+     "year": 1990,
+     "title": "The one-dimensional kinetic Ising model: A series expansion study",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "one-dimensional Ising model",
+      "kinetic Ising model",
+      "relaxation dynamics",
+      "nearest-neighbor interactions",
+      "activation energy"
+     ]
+    },
+    {
+     "id": "W3150910512",
+     "year": 1980,
+     "title": "A CLOSED-FORM APPROXIMATION FOR THE 3-DIMENSIONAL ISING MODEL (II) LIMITATIONS OF THE Q-APPROXIMATION",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "closed paths",
+      "counterexample",
+      "closed-form approximation"
+     ]
+    },
+    {
+     "id": "W2008499615",
+     "year": 1999,
+     "title": "Universality for 2D Wedge Wetting",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "universality",
+      "critical exponents",
+      "interface depinning",
+      "line defects",
+      "binding potential"
+     ]
+    },
+    {
+     "id": "W2131732249",
+     "year": 1997,
+     "title": "Electrical anisotropy and conductivity distribution functions of fractal random networks and of the crust: the scale effect of connectivity",
+     "topic": "Geophysical and Geoelectrical Methods",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "electrical anisotropy",
+      "crustal electrical conductivity",
+      "high-conductivity layer",
+      "electrical connectivity",
+      "random resistor networks"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"Ising model\" OR stemmed \"critical exponent\" OR stemmed \"critical exponents\" OR stemmed \"critical phenomena\" OR stemmed \"renormalisation group\" OR stemmed \"renormalization group\" OR stemmed \"spin glass\" OR stemmed \"universality class\") NOT (stemmed \"RNG k-epsilon\" OR stemmed \"RNG turbulence\" OR stemmed \"κ-ε\" OR stemmed \"density matrix renormalization group\" OR stemmed \"density-matrix renormalization group\" OR stemmed \"k-ε\" OR stemmed \"k-epsilon\" OR stemmed \"numerical renormalization group\" OR stemmed \"similarity renormalization group\" OR stemmed \"turbulence model\" OR stemmed \"turbulence models\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W116091499",
+     "year": 2002,
+     "title": "Dynamic critical phenomena of the superconducting transition",
+     "topic": "Physics of Superconductivity and Magnetism",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "dynamic critical phenomena",
+      "superconducting transition",
+      "superconductivity",
+      "critical dynamics",
+      "phase transitions"
+     ]
+    },
+    {
+     "id": "W2895413583",
+     "year": 2018,
+     "title": "Nonlinear large deviation bounds with applications to traces of Wigner matrices and cycles counts in Erdös-Renyi graphs",
+     "topic": "Random Matrices and Applications",
+     "field": "Mathematics",
+     "keywords": [
+      "Wigner matrices",
+      "Erdős-Rényi random graphs",
+      "cycle counts",
+      "sparse random graphs",
+      "mean-field approximation"
+     ]
+    },
+    {
+     "id": "W2166456599",
+     "year": 2014,
+     "title": "Renormalization group approach to matrix models via noncommutative space",
+     "topic": "Random Matrices and Applications",
+     "field": "Mathematics",
+     "keywords": [
+      "matrix models",
+      "large N limit",
+      "renormalization group",
+      "noncommutative space",
+      "critical exponents"
+     ]
+    },
+    {
+     "id": "W4403128319",
+     "year": 2024,
+     "title": "Universal model of Floquet operator Krylov space",
+     "topic": "Quantum many-body systems",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Floquet operator",
+      "Krylov space",
+      "edge states",
+      "topological phases",
+      "quasienergies"
+     ]
+    },
+    {
+     "id": "W4405656074",
+     "year": 2024,
+     "title": "Correlation between noncollinear spin orientation and lattice distortion in N i 0.4 M n 0.6 Ti O 3",
+     "topic": "Advanced Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "XY spin glass",
+      "lattice distortion",
+      "spin-spin correlation length",
+      "Ni-O bond length",
+      "spin-glass transition"
+     ]
+    },
+    {
+     "id": "W2170622703",
+     "year": 2007,
+     "title": "Non-perturbative renormalization of the static axial current in two-flavour QCD",
+     "topic": "Quantum Chromodynamics and Particle Interactions",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "non-perturbative renormalization",
+      "two-flavor QCD",
+      "Schrödinger functional scheme",
+      "scale dependence",
+      "renormalization group invariance"
+     ]
+    },
+    {
+     "id": "W2484099839",
+     "year": 2015,
+     "title": "Investigation of possible observable e ects in a proposed theory of physics",
+     "topic": "Algebraic structures and combinatorial models",
+     "field": "Mathematics",
+     "keywords": [
+      "quantum field theory",
+      "conformal field theory",
+      "two-dimensional critical phenomena",
+      "boundary entropy",
+      "no-go theorem"
+     ]
+    },
+    {
+     "id": "W3033500058",
+     "year": 2020,
+     "title": "Frustrated Potts model: Multiplicity eliminates chaos via reentrance",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "chaos",
+      "reentrant phase transition",
+      "hierarchical lattices",
+      "spin glass",
+      "ground state entropy"
+     ]
+    },
+    {
+     "id": "W2891564972",
+     "year": 2020,
+     "title": "Asymptotic Exponential Law for the Transition Time to Equilibrium of the Metastable Kinetic Ising Model with Vanishing Magnetic Field",
+     "topic": "Stochastic processes and statistical mechanics",
+     "field": "Mathematics",
+     "keywords": [
+      "metastability",
+      "Ising model",
+      "Glauber dynamics",
+      "mixing time",
+      "soft capacity"
+     ]
+    },
+    {
+     "id": "W3084326821",
+     "year": 2019,
+     "title": "Gaussian Noise (GN) Model Experimental Validation on Short Span Optical Fiber Transmission",
+     "topic": "Optical Network Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "Gaussian noise model",
+      "nonlinear phase noise",
+      "coherent optical communication",
+      "stimulated Raman scattering",
+      "cross-phase modulation"
+     ]
+    },
+    {
+     "id": "W2223887438",
+     "year": 2001,
+     "title": "Tapping Spin Glasses and Ferromagnets on Random Graphs",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spin glass",
+      "ferromagnetic materials",
+      "random graphs",
+      "single-spin-flip dynamics",
+      "metastable states"
+     ]
+    },
+    {
+     "id": "W4416427878",
+     "year": 2025,
+     "title": "Experimental study of the fluid flow characteristics and heat transfer performance of liquid films falling over horizontal tubes under countercurrent airflow",
+     "topic": "Heat Transfer and Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "falling film heat transfer",
+      "horizontal tube",
+      "column flow",
+      "Nusselt number",
+      "tube spacing"
+     ]
+    },
+    {
+     "id": "W2808863900",
+     "year": 2018,
+     "title": "Explaining with Mathematics?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "scientific explanation",
+      "idealization",
+      "universality",
+      "renormalization group",
+      "mathematical explanation"
+     ]
+    },
+    {
+     "id": "W4315705204",
+     "year": 2023,
+     "title": "Renormalization group and UV completion of cosmological perturbations: Gravitational collapse as a critical phenomenon",
+     "topic": "Cosmology and Gravitation Theories",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "cosmological perturbations",
+      "renormalization group",
+      "UV completion",
+      "gravitational collapse",
+      "spherical collapse"
+     ]
+    },
+    {
+     "id": "W1831064702",
+     "year": 2015,
+     "title": "Critical scaling in quantum gravity from the renormalisation group",
+     "topic": "Noncommutative and Quantum Gravity Theories",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Euclidean quantum gravity",
+      "asymptotically safe gravity",
+      "exact renormalization group",
+      "critical scaling",
+      "ultraviolet fixed point"
+     ]
+    },
+    {
+     "id": "W2027564767",
+     "year": 2013,
+     "title": "Quark–lepton mass relation in a realistic A4 extension of the Standard Model",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "A4 symmetry",
+      "charged lepton masses",
+      "neutrino mass matrix",
+      "reactor angle",
+      "renormalization group invariance"
+     ]
+    },
+    {
+     "id": "W3085129894",
+     "year": 2020,
+     "title": "Holographic flows with scalar self-interaction toward the Kasner universe",
+     "topic": "Black Holes and Theoretical Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "holographic renormalization group flow",
+      "scalar self-interaction",
+      "phi^4 theory",
+      "Schwarzschild singularity",
+      "anti-de Sitter space"
+     ]
+    },
+    {
+     "id": "W4416246338",
+     "year": 2026,
+     "title": "Exponential $$\\Phi $$-Mixing Implies Exponential $$\\Psi $$-Mixing For Markov Fields On Bounded Degree Graphs",
+     "topic": "Stochastic processes and statistical mechanics",
+     "field": "Mathematics",
+     "keywords": [
+      "exponential mixing",
+      "Markov random fields",
+      "Gibbs fields",
+      "bounded degree graphs",
+      "exponential growth rate"
+     ]
+    },
+    {
+     "id": "W4402215764",
+     "year": 2024,
+     "title": "Firefly: A Versatile Experimental Platform for Oscillator-Based Ising Machines",
+     "topic": "Low-power high-performance VLSI design",
+     "field": "Engineering",
+     "keywords": [
+      "combinatorial optimization",
+      "Ising model",
+      "frequency mismatch",
+      "coupling strength",
+      "benchmarking"
+     ]
+    },
+    {
+     "id": "W2523304705",
+     "year": 2016,
+     "title": "Four loop renormalization of the Gross-Neveu model",
+     "topic": "Quantum Chromodynamics and Particle Interactions",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Gross-Neveu model",
+      "beta function",
+      "modified minimal subtraction scheme",
+      "evanescent operators",
+      "dimensional regularization"
+     ]
+    },
+    {
+     "id": "W4411687201",
+     "year": 2025,
+     "title": "Scaling regimes in slow quenches within a gapped phase",
+     "topic": "Quantum many-body systems",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "scaling regimes",
+      "gapped phases",
+      "quantum quench",
+      "nonequilibrium dynamics",
+      "critical slowing down"
+     ]
+    },
+    {
+     "id": "W2898102420",
+     "year": 2006,
+     "title": "Mode-Coupling Theory of the Kardar-Parisi-Zhang Equation and the Functional Renormalization Group",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Kardar-Parisi-Zhang equation",
+      "mode-coupling theory",
+      "functional renormalization group",
+      "strong coupling limit",
+      "universality class"
+     ]
+    },
+    {
+     "id": "W1965661232",
+     "year": 2001,
+     "title": "Critical behavior of propagation on small-world networks",
+     "topic": "Complex Network Analysis Techniques",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "small-world networks",
+      "rumor propagation",
+      "critical behavior",
+      "critical exponents",
+      "finite-size scaling"
+     ]
+    },
+    {
+     "id": "W566000129",
+     "year": 2015,
+     "title": "An Introduction to Space Plasma Complexity",
+     "topic": "Solar and Space Plasma Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "space plasma",
+      "self-organized criticality",
+      "intermittency",
+      "multifractality",
+      "dynamic renormalization group"
+     ]
+    },
+    {
+     "id": "W2029803744",
+     "year": 2010,
+     "title": "Spontaneous symmetry breaking in a generalized orbital compass model",
+     "topic": "Quantum many-body systems",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spontaneous symmetry breaking",
+      "quantum phase transitions",
+      "Ising model",
+      "multiscale entanglement renormalization ansatz",
+      "boson expansion"
+     ]
+    }
+   ]
+  }
+ }
+}

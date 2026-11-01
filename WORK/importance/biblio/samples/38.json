@@ -1,0 +1,4204 @@
+{
+ "\"systems ecology\" OR \"emergy analysis\" OR \"emergy accounting\" OR \"emergy evaluation\" OR \"emergy synthesis\" OR (emergy AND Odum) OR \"maximum power principle\" OR \"ecological network analysis\" OR \"energy systems language\" OR \"ecosystem energetics\" OR (\"energy flow\" AND (ecosystem OR trophic))": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"ecological network analysis\" OR stemmed \"ecosystem energetics\" OR stemmed \"emergy accounting\" OR stemmed \"emergy analysis\" OR stemmed \"emergy evaluation\" OR stemmed \"emergy synthesis\" OR stemmed \"energy systems language\" OR stemmed \"maximum power principle\" OR stemmed \"systems ecology\" OR (Odum AND emergy) OR (stemmed \"energy flow\" AND (ecosystem OR trophic)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2167802439",
+     "year": 1977,
+     "title": "A qualitative description of energy flow and nutrient cycling in the Marion Island terrestrial ecosystem",
+     "topic": "Polar Research and Ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "energy flow",
+      "nutrient cycling",
+      "terrestrial ecosystems",
+      "Marion Island",
+      "Prince Edward Island"
+     ]
+    },
+    {
+     "id": "W1968602223",
+     "year": 1925,
+     "title": "Thermal derivations of energy functions",
+     "topic": "Ecology and Vegetation Dynamics Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "species diversity",
+      "species richness",
+      "species evenness",
+      "Planck constant",
+      "Maxwell-Boltzmann distribution"
+     ]
+    },
+    {
+     "id": "W189826851",
+     "year": 1973,
+     "title": "Ecosystem Analysis: Combination of Qualitative and Quantitative Approaches",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecosystem analysis",
+      "energy flow",
+      "organic matter production",
+      "nutrient cycling",
+      "plant-animal interactions"
+     ]
+    },
+    {
+     "id": "W153800369",
+     "year": 1975,
+     "title": "The concept of energy flow and nutrient flow between trophic levels",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "energy flow",
+      "nutrient fluxes",
+      "trophic levels",
+      "ecological thought",
+      "scientific theories"
+     ]
+    },
+    {
+     "id": "W2325712368",
+     "year": 1977,
+     "title": "Some Ecological Characteristics of the Ants of a Desert-Shrub Community in Southeastern Arizona",
+     "topic": "Insect and Arachnid Ecology and Behavior",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "ants",
+      "ant fauna",
+      "creosote bush",
+      "species coexistence",
+      "body size"
+     ]
+    },
+    {
+     "id": "W2035697053",
+     "year": 1979,
+     "title": "Integrated Regional Energy Analysis for the Island of Gotland, Sweden",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "Gotland",
+      "energy flow",
+      "economic flows",
+      "renewable energy",
+      "natural ecosystems"
+     ]
+    },
+    {
+     "id": "W2236168206",
+     "year": 1977,
+     "title": "Das Zoologische Forschungsprogramm im Sollingprojekt",
+     "topic": "Ecology and Vegetation Dynamics Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "population dynamics",
+      "beech forest",
+      "spruce forest",
+      "arthropods",
+      "energy turnover"
+     ]
+    },
+    {
+     "id": "W2052718221",
+     "year": 1968,
+     "title": "Caloric Values of Bryophytes",
+     "topic": "Bryophyte Studies and Records",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "bryophytes",
+      "calorific value",
+      "energy flow",
+      "food web dynamics",
+      "liverworts"
+     ]
+    },
+    {
+     "id": "W4244866796",
+     "year": 1977,
+     "title": "New Titles",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "marine protected areas",
+      "coniferous forest",
+      "Hookeriaceae",
+      "molecular genetics",
+      "neural control of locomotion"
+     ]
+    },
+    {
+     "id": "W2029673539",
+     "year": 1968,
+     "title": "The Role of Soil Arthropods in Community Energetics",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "soil arthropods",
+      "energy balance",
+      "oribatid mites",
+      "eco-efficiency",
+      "trophic levels"
+     ]
+    },
+    {
+     "id": "W2316659386",
+     "year": 1965,
+     "title": "Natality in Peromyscus polionotus Populations",
+     "topic": "Animal Ecology and Behavior Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "Peromyscus polionotus",
+      "birth rate",
+      "litter size",
+      "body size",
+      "reproductive performance"
+     ]
+    },
+    {
+     "id": "W637948584",
+     "year": 1975,
+     "title": "Unifying concepts in ecology : report of the plenary sessions of the First International Congress of Ecology, the Hague, the Netherlands, September 8-14, 1974",
+     "topic": "Ecology and Vegetation Dynamics Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecosystem dynamics",
+      "energy flow",
+      "ecosystem productivity",
+      "biodiversity",
+      "ecosystem stability"
+     ]
+    },
+    {
+     "id": "W2003766024",
+     "year": 1970,
+     "title": "FRAGILE ESTUARINE SYSTEMS–ECOLOGICAL CONSIDERATIONS1",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "estuarine ecosystems",
+      "ecological fragility",
+      "ecological stress",
+      "fish populations",
+      "energy flow"
+     ]
+    },
+    {
+     "id": "W2182274402",
+     "year": 1976,
+     "title": "Mangrove Ecosystem Analysis",
+     "topic": "Coastal wetland ecosystem dynamics",
+     "field": "Environmental Science",
+     "keywords": [
+      "mangroves",
+      "South Florida",
+      "ecosystem modeling",
+      "energy flow model",
+      "research planning"
+     ]
+    },
+    {
+     "id": "W236575283",
+     "year": 1977,
+     "title": "Strip mine reclamation: an island biogeographical and ecosystem energetic approach. Progress report, June 1, 1976--May 31, 1977",
+     "topic": "Geology and Environmental Impact Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "strip mine reclamation",
+      "mine spoil",
+      "island biogeography",
+      "ecosystem energetics",
+      "revegetation"
+     ]
+    },
+    {
+     "id": "W2242192022",
+     "year": 1964,
+     "title": "Energy flow and nutrient cycling in ecosystems.",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "energy flow",
+      "nutrient cycling",
+      "ecosystems",
+      "trophic transfer",
+      "biogeochemical cycles"
+     ]
+    },
+    {
+     "id": "W2077183171",
+     "year": 1975,
+     "title": "Population Estimates for Uca Pugnax (Smith, 1870) On the Duplin Estuary Marsh, Georgia, U.S.a. (Decapoda Brachyura, Ocypodidae)",
+     "topic": "Crustacean biology and ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "Uca pugnax",
+      "fiddler crabs",
+      "population estimates",
+      "standing crop",
+      "salt marshes"
+     ]
+    },
+    {
+     "id": "W67457565",
+     "year": 1973,
+     "title": "Biological Cycling of Minerals in Temperate Deciduous Forests",
+     "topic": "Soil Carbon and Nitrogen Dynamics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "mineral cycling",
+      "nutrient cycling",
+      "temperate deciduous forest",
+      "forest productivity",
+      "nutrient availability"
+     ]
+    },
+    {
+     "id": "W1967521211",
+     "year": 1967,
+     "title": "Community metabolism in a tropical freshwater pond",
+     "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+     "field": "Environmental Science",
+     "keywords": [
+      "community metabolism",
+      "plant biomass",
+      "turbidity",
+      "summer temperature effects",
+      "trophic levels"
+     ]
+    },
+    {
+     "id": "W2328976255",
+     "year": 1972,
+     "title": "Systems Ecology Systems Analysis and Simulation in Ecology, Vol. I Bernard C. Patten",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "systems analysis",
+      "ecological simulation",
+      "ecological modeling"
+     ]
+    },
+    {
+     "id": "W1524787770",
+     "year": 1967,
+     "title": "RADIOECOLOGY OF THE COLORADO FRONT RANGE. Terminal Report.",
+     "topic": "Radioactive contamination and transfer",
+     "field": "Environmental Science",
+     "keywords": [
+      "radioecology",
+      "Colorado Front Range",
+      "cesium-137",
+      "lake ecosystems",
+      "phosphorus-32 tracer"
+     ]
+    },
+    {
+     "id": "W2321701515",
+     "year": 1960,
+     "title": "Atlas of bacterial flagellation",
+     "topic": "Anaerobic Digestion and Biogas Production",
+     "field": "Engineering",
+     "keywords": [
+      "acetogenesis",
+      "waste activated sludge",
+      "sulfate radical oxidation",
+      "potassium ferrate",
+      "sodium sulfite"
+     ]
+    },
+    {
+     "id": "W4253435477",
+     "year": 1972,
+     "title": "Systems Ecology",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecosystems",
+      "ecosystem dynamics"
+     ]
+    },
+    {
+     "id": "W2010153964",
+     "year": 1979,
+     "title": "Energy flow through a population of Richardson's ground squirrels",
+     "topic": "Animal Ecology and Behavior Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "energy flow",
+      "Richardson's ground squirrel",
+      "Spermophilus richardsonii",
+      "population dynamics",
+      "mathematical model"
+     ]
+    },
+    {
+     "id": "W2070009550",
+     "year": 1973,
+     "title": "Variation in the trophic structure and species composition of some invertebrate communities in polluted kelp forests in the North Sea",
+     "topic": "Marine Biology and Ecology Research",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "kelp forests",
+      "invertebrate communities",
+      "trophic structure",
+      "food webs",
+      "pollution"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"ecological network analysis\" OR stemmed \"ecosystem energetics\" OR stemmed \"emergy accounting\" OR stemmed \"emergy analysis\" OR stemmed \"emergy evaluation\" OR stemmed \"emergy synthesis\" OR stemmed \"energy systems language\" OR stemmed \"maximum power principle\" OR stemmed \"systems ecology\" OR (Odum AND emergy) OR (stemmed \"energy flow\" AND (ecosystem OR trophic)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1992985664",
+     "year": 1995,
+     "title": "Biomanipulation by ecotone management in a lowland reservoir",
+     "topic": "Fish Ecology and Management Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "biomanipulation",
+      "lowland reservoirs",
+      "Sulejów Reservoir",
+      "perch",
+      "roach"
+     ]
+    },
+    {
+     "id": "W2094379970",
+     "year": 1998,
+     "title": "Quantifying Mechanisms for Zebra Mussel Effects on Benthic Macroinvertebrates: Organic Matter Production and Shell-Generated Habitat",
+     "topic": "Aquatic Invertebrate Ecology and Behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Dreissena polymorpha",
+      "benthic macroinvertebrates",
+      "benthic organic matter",
+      "filter feeding",
+      "macroinvertebrate biomass"
+     ]
+    },
+    {
+     "id": "W2092345754",
+     "year": 1984,
+     "title": "MULTITROPHIC MODELS OF PREDATOR–PREY ENERGETICS: II. A REALISTIC MODEL OF PLANT–HERBIVORE–PARASITOID–PREDATOR INTERACTIONS",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "functional response",
+      "aphids",
+      "parasitoids",
+      "Coccinellidae",
+      "green lacewings"
+     ]
+    },
+    {
+     "id": "W116955568",
+     "year": 1988,
+     "title": "Nutrients and nutrient cycles",
+     "topic": "Soil Carbon and Nitrogen Dynamics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "nutrients",
+      "nutrient cycling",
+      "energy flow",
+      "biogeochemical cycles"
+     ]
+    },
+    {
+     "id": "W200087868",
+     "year": 1994,
+     "title": "Chapter 18 Money and Energy Analysis of Coastal Lagoon Resources",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "Lagoa dos Patos",
+      "renewable energy",
+      "ecological economics",
+      "resource valuation"
+     ]
+    },
+    {
+     "id": "W10546492",
+     "year": 1989,
+     "title": "Effects of eutrophication on the biogeochemical cycling of carbon, oxygen, sulfur and energy in coastal marine ecosystems",
+     "topic": "Marine and coastal ecosystems",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "eutrophication",
+      "coastal marine ecosystems",
+      "carbon cycle",
+      "oxygen cycling",
+      "sulfur cycling"
+     ]
+    },
+    {
+     "id": "W2554893878",
+     "year": 1999,
+     "title": "1990년대 초반 복식유행에 나타난 에콜로지 이미지",
+     "topic": "Cultural and Historical Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "fashion trends",
+      "1990s fashion",
+      "sustainable fashion",
+      "sustainable design",
+      "recycling"
+     ]
+    },
+    {
+     "id": "W200856188",
+     "year": 1991,
+     "title": "Interactive Modeling and Simulation of Environmental Systems on Workstations",
+     "topic": "Simulation Techniques and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "interactive modeling",
+      "environmental systems",
+      "simulation",
+      "workstations",
+      "systems ecology"
+     ]
+    },
+    {
+     "id": "W4300212961",
+     "year": 1994,
+     "title": "REVIEW AND COMPARISON OF GOAL FUNCTIONS IN SYSTEM ECOLOGY",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "goal function",
+      "systems ecology",
+      "goal modeling"
+     ]
+    },
+    {
+     "id": "W1986434899",
+     "year": 1998,
+     "title": "An experimental analysis of crayfish (Orconectes rusticus) effects on a Dreissena-dominated benthic macroinvertebrate community in western Lake Erie",
+     "topic": "Aquatic Invertebrate Ecology and Behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Orconectes rusticus",
+      "Dreissena",
+      "Dreissena polymorpha",
+      "quagga mussel",
+      "crayfish predation"
+     ]
+    },
+    {
+     "id": "W2320252946",
+     "year": 1980,
+     "title": "Ideology, science and human geography",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "Belt and Road Initiative",
+      "environmental valuation",
+      "emergy analysis",
+      "resource trade",
+      "trade sustainability"
+     ]
+    },
+    {
+     "id": "W4399452078",
+     "year": 1996,
+     "title": "THE ECOSYSTEM ECOLOGY OF RAPID-FLOWING STREAM IN NORTH TEMPERATE",
+     "topic": "Freshwater macroinvertebrate diversity and ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "energy flow",
+      "material cycling",
+      "trophic levels",
+      "oxygen dynamics",
+      "food webs"
+     ]
+    },
+    {
+     "id": "W2061058442",
+     "year": 1996,
+     "title": "Environmental cost and steady state: the problem of adiabaticity in the emergy value",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy",
+      "exergy",
+      "adiabatic corrections",
+      "environmental costs",
+      "steady state"
+     ]
+    },
+    {
+     "id": "W2134833534",
+     "year": 1985,
+     "title": "Energy cycling in the ecosystem",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "energy cycling",
+      "energy flow",
+      "energy storage",
+      "path analysis",
+      "flow analysis"
+     ]
+    },
+    {
+     "id": "W2061286347",
+     "year": 1981,
+     "title": "Energy transformation by the supralittoral isopod Ligia dilatata Brandt",
+     "topic": "Marine Biology and Ecology Research",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "energy flow",
+      "standing crop",
+      "production",
+      "consumption",
+      "egestion"
+     ]
+    },
+    {
+     "id": "W1995556309",
+     "year": 1980,
+     "title": "Prospects for Integrated Pest Management of the Sea Lamprey (Petromyzon marinus)",
+     "topic": "Fish Ecology and Management Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "sea lamprey",
+      "integrated pest management",
+      "Great Lakes",
+      "invasive species management",
+      "population dynamics"
+     ]
+    },
+    {
+     "id": "W4239266163",
+     "year": 1984,
+     "title": "Systems Ecology: An Introduction. Environmental Science and Technology.Howard T. Odum , Robert L. Metcalf , Werner Stumm",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecosystems",
+      "environmental science",
+      "environmental technology",
+      "ecological modeling"
+     ]
+    },
+    {
+     "id": "W2315645695",
+     "year": 1986,
+     "title": "The Ecological Approach in Human Geography",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecological approach",
+      "human ecology",
+      "Chicago School of sociology",
+      "cultural ecology",
+      "ecological anthropology"
+     ]
+    },
+    {
+     "id": "W2774208577",
+     "year": 1995,
+     "title": "Emergy evaluations of and limits to forest production",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "forest production"
+     ]
+    },
+    {
+     "id": "W2240331140",
+     "year": 1980,
+     "title": "The Role of Protozoa in Nutrient Cycling and Energy Flow",
+     "topic": "Protist diversity and phylogeny",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "protozoa",
+      "nutrient cycling",
+      "energy flow",
+      "carbon cycle",
+      "nitrogen cycling"
+     ]
+    },
+    {
+     "id": "W1968021725",
+     "year": 1992,
+     "title": "The role of Chironomidae in energy flow of a lotic ecosystem",
+     "topic": "Freshwater macroinvertebrate diversity and ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "Chironomidae",
+      "secondary production",
+      "energy flow",
+      "lotic ecosystems",
+      "forest streams"
+     ]
+    },
+    {
+     "id": "W2329741265",
+     "year": 1998,
+     "title": "A Cautionary Note on Measuring Protistan Bacterivory by Acid Lysozyme",
+     "topic": "Protist diversity and phylogeny",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "N-acetyl-beta-D-glucosaminidase",
+      "chitin digestion",
+      "peptidoglycan hydrolysis",
+      "dissolved organic compounds",
+      "protozoan grazing"
+     ]
+    },
+    {
+     "id": "W1987105909",
+     "year": 1995,
+     "title": "Waterbird Predation on Fish in Western Lake Erie: A Bioenergetics Model Application",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "fish predation",
+      "bioenergetics model",
+      "Lake Erie",
+      "Larus argentatus",
+      "ring-billed gull"
+     ]
+    },
+    {
+     "id": "W4249803018",
+     "year": 1980,
+     "title": "Systems Ecology. Benchmark Papers in Ecology/9.H. H. Shugart , R. V. O'Neill",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecological modeling",
+      "ecosystem dynamics",
+      "population dynamics",
+      "mathematical ecology"
+     ]
+    },
+    {
+     "id": "W2077142136",
+     "year": 1991,
+     "title": "Proceedings of the Pro Mare Symposium on Polar Marine Ecology, Trondheim, Norway, 12-16 May 1990",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "pelagic ecosystem",
+      "Arctic waters",
+      "Barents Sea",
+      "systems ecology",
+      "ecophysiology"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"ecological network analysis\" OR stemmed \"ecosystem energetics\" OR stemmed \"emergy accounting\" OR stemmed \"emergy analysis\" OR stemmed \"emergy evaluation\" OR stemmed \"emergy synthesis\" OR stemmed \"energy systems language\" OR stemmed \"maximum power principle\" OR stemmed \"systems ecology\" OR (Odum AND emergy) OR (stemmed \"energy flow\" AND (ecosystem OR trophic)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2052623756",
+     "year": 2010,
+     "title": "A stoichiometrically derived algal growth model and its global analysis",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "stoichiometry",
+      "carbon limitation",
+      "phosphorus limitation",
+      "light availability",
+      "nutrient availability"
+     ]
+    },
+    {
+     "id": "W7162301801",
+     "year": 2026,
+     "title": "Trade-offs and synergies in food and oil security with sustainable agricultural development goals: An emergy-based comparative evaluation of six rice-rape rotation systems in the middle and lower reaches of the Yangtze River",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "rice-rapeseed rotation",
+      "DSR",
+      "transplanted rice",
+      "emergy analysis",
+      "sustainable agricultural development"
+     ]
+    },
+    {
+     "id": "W2751302617",
+     "year": 2011,
+     "title": "Meiofauna and farm affected wild fish monitoring as new requirement of assessing influence of fish farm structures on the marine environment",
+     "topic": "Marine Biology and Ecology Research",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "meiofauna",
+      "biomonitoring",
+      "Boops boops",
+      "net cage aquaculture",
+      "biodeposition"
+     ]
+    },
+    {
+     "id": "W2488615497",
+     "year": 2005,
+     "title": "How to measure the sustainability of an area: the SPIn-Eco project of the province of Siena",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability indicators",
+      "emergy analysis",
+      "ecological footprint",
+      "greenhouse gas balance",
+      "CO2 emissions"
+     ]
+    },
+    {
+     "id": "W1971975651",
+     "year": 2014,
+     "title": "Impact of dispersed fuel oil on cardiac mitochondrial function in polar cod Boreogadus saida",
+     "topic": "Environmental Toxicology and Ecotoxicology",
+     "field": "Environmental Science",
+     "keywords": [
+      "dispersed oil",
+      "oil dispersants",
+      "cardiac mitochondrial function",
+      "polar cod",
+      "Boreogadus saida"
+     ]
+    },
+    {
+     "id": "W2161455824",
+     "year": 2015,
+     "title": "Emergy-based sustainability assessment of different energy options for green buildings",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "sustainable construction",
+      "HVAC systems",
+      "energy supply options",
+      "environmental impact assessment"
+     ]
+    },
+    {
+     "id": "W1560439275",
+     "year": 2012,
+     "title": "Emergy Analysis of Sustainability of Eco-economic System in Sichuan's Baisha River Valley",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "sustainable development",
+      "ecological-economic systems",
+      "environmental loading ratio",
+      "regional development potential"
+     ]
+    },
+    {
+     "id": "W2092602498",
+     "year": 2012,
+     "title": "Networking: a community approach to invaders and their parasites",
+     "topic": "Ecology and Vegetation Dynamics Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "invasive species",
+      "Harmonia axyridis",
+      "host-parasite interactions",
+      "ecological networks",
+      "enemy release hypothesis"
+     ]
+    },
+    {
+     "id": "W3141509987",
+     "year": 2014,
+     "title": "Emergy evaluation of the contribution of irrigation water, and its utilization, in three agricultural systems in China",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "irrigation water",
+      "rice production",
+      "wheat production",
+      "agricultural systems"
+     ]
+    },
+    {
+     "id": "W4404332085",
+     "year": 2024,
+     "title": "Marine microplastics enrich antibiotic resistance genes (ARGs), especially extracellular ARGs: An investigation in the East China Sea",
+     "topic": "Microplastics and Plastic Pollution",
+     "field": "Environmental Science",
+     "keywords": [
+      "marine microplastics",
+      "antibiotic resistance genes",
+      "combined pollution",
+      "opportunistic pathogens",
+      "microbial community diversity"
+     ]
+    },
+    {
+     "id": "W2363067487",
+     "year": 2012,
+     "title": "Ecoefficiency of Nanjing City Based on Emergy Analysis——A Case Study in Nanjing",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "eco-efficiency",
+      "emergy analysis",
+      "Nanjing",
+      "sustainable development",
+      "metabolic flux"
+     ]
+    },
+    {
+     "id": "W4361269325",
+     "year": 2023,
+     "title": "An ecosystem-wide approach for assessing the spatialized cumulative effects of local and global changes on coastal ecosystem functioning",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "cumulative effects",
+      "climate change",
+      "offshore wind farms",
+      "marine renewable energy",
+      "ecological network analysis"
+     ]
+    },
+    {
+     "id": "W2032333456",
+     "year": 2011,
+     "title": "Emergy-based Ecological Economic Evaluation of Beijing Urban Ecosystem",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "urban ecosystems",
+      "urban metabolism",
+      "environmental sustainability",
+      "non-renewable resource consumption"
+     ]
+    },
+    {
+     "id": "W2364628392",
+     "year": 2013,
+     "title": "Advances in Emergy Analysis for Overall Efficiency of Agro-ecosystems",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "agroecosystems",
+      "overall efficiency",
+      "energy analysis",
+      "ecological footprint"
+     ]
+    },
+    {
+     "id": "W4315650687",
+     "year": 2023,
+     "title": "C:N:P stoichiometry in plant, soil and microbe in Sophora moorcroftiana shrubs across three sandy dune types in the middle reaches of the Yarlung Zangbo River",
+     "topic": "Soil Carbon and Nitrogen Dynamics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "C:N:P stoichiometry",
+      "ecological stoichiometry",
+      "Sophora moorcroftiana",
+      "dune stabilization",
+      "soil nutrients"
+     ]
+    },
+    {
+     "id": "W2373708234",
+     "year": 2015,
+     "title": "SUSTAINABILITY OF OASIS AGRICULTURAL ECO- ECONOMIC SYSTEM IN YUTIAN COUNTY ON EMERGY ANALYSIS",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "oasis agriculture",
+      "sustainability assessment",
+      "emergy analysis",
+      "soil erosion",
+      "environmental loading ratio"
+     ]
+    },
+    {
+     "id": "W7172221076",
+     "year": 2026,
+     "title": "The Evolutionary Frameworks Project - The 15 Frameworks",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "theoretical framework",
+      "evolutionary biology",
+      "metabolism",
+      "biophysics",
+      "behavioral adaptation"
+     ]
+    },
+    {
+     "id": "W2093237881",
+     "year": 2007,
+     "title": "Community palaeoecology of the early Cambrian Maotianshan Shale biota: Ecological dominance of priapulid worms",
+     "topic": "Paleontology and Stratigraphy of Fossils",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "Lower Cambrian",
+      "priapulid worms",
+      "ecological dominance",
+      "relative abundance",
+      "taxonomic diversity"
+     ]
+    },
+    {
+     "id": "W2122903885",
+     "year": 2005,
+     "title": "All wet or dried up? Real differences between aquatic and terrestrial food webs",
+     "topic": "Isotope Analysis in Ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "food webs",
+      "energy flow",
+      "biomass allocation",
+      "trophic structure",
+      "herbivory"
+     ]
+    },
+    {
+     "id": "W2091291044",
+     "year": 2010,
+     "title": "Predatory role of the commander squid Berryteuthis magister in the eastern Bering Sea: insights from stable isotopes and food habits",
+     "topic": "Cephalopods and Marine Biology",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "Berryteuthis magister",
+      "squid predation",
+      "trophic position",
+      "stomach contents",
+      "stable isotopes"
+     ]
+    },
+    {
+     "id": "W2173346830",
+     "year": 2004,
+     "title": "Introduction to Ecosystem Modeling in Cobscook Bay, Maine: A Boreal, Macrotidal Estuary",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "Cobscook Bay",
+      "ecosystem modeling",
+      "emergy analysis",
+      "macrotidal estuary",
+      "Bay of Fundy"
+     ]
+    },
+    {
+     "id": "W7166315279",
+     "year": 2026,
+     "title": "CosmosBeating • The Noise - CBtN IV — Consciousness",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "noise",
+      "information dynamics",
+      "Landauer's principle",
+      "entropy exchange",
+      "arrow of time"
+     ]
+    },
+    {
+     "id": "W2090642740",
+     "year": 2010,
+     "title": "Ecological Economic Evaluation Based on Emergy as Embodied Cosmic Exergy: A Historical Study for the Beijing Urban Ecosystem 1978–2004",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "urban ecosystems",
+      "emergy investment ratio",
+      "resource constraints",
+      "environmental impact"
+     ]
+    },
+    {
+     "id": "W184834181",
+     "year": 2013,
+     "title": "The role of macrozoobenthos for Arctic production and energy flow - The pan-Arctic database project",
+     "topic": "Marine Biology and Ecology Research",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "benthic production",
+      "energy flow",
+      "benthic biodiversity",
+      "benthic biomass",
+      "trawl sampling"
+     ]
+    },
+    {
+     "id": "W7171080585",
+     "year": 2026,
+     "title": "Monitoring dataset of birds and mammals in Black-Necked Crane National Nature Reserve in the middle reaches of the Yarlung Zangbo River Valley (Lhasa section), Xizang, China",
+     "topic": "Wildlife Ecology and Conservation",
+     "field": "Environmental Science",
+     "keywords": [
+      "bird species richness",
+      "mammal species richness",
+      "Yarlung Zangbo River",
+      "camera trap survey",
+      "IUCN Red List"
+     ]
+    }
+   ]
+  }
+ },
+ "\"systems ecology\" OR \"emergy analysis\" OR \"emergy accounting\" OR \"emergy evaluation\" OR \"emergy synthesis\" OR (emergy AND Odum) OR \"maximum power principle\" OR \"ecological network analysis\" OR \"energy systems language\" OR \"ecosystem energetics\" OR (\"energy flow\" AND (\"energy budget\" OR \"trophic levels\" OR \"ecological efficiency\" OR \"ecosystem model\"))": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"ecological network analysis\" OR stemmed \"ecosystem energetics\" OR stemmed \"emergy accounting\" OR stemmed \"emergy analysis\" OR stemmed \"emergy evaluation\" OR stemmed \"emergy synthesis\" OR stemmed \"energy systems language\" OR stemmed \"maximum power principle\" OR stemmed \"systems ecology\" OR (Odum AND emergy) OR (stemmed \"energy flow\" AND (stemmed \"ecological efficiency\" OR stemmed \"ecosystem model\" OR stemmed \"energy budget\" OR stemmed \"trophic levels\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2162024190",
+     "year": 1967,
+     "title": "Radioisotope Turnover and Energy Flow in Terrestial Isopod Populations",
+     "topic": "Isotope Analysis in Ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "terrestrial isopods",
+      "dietary intake",
+      "metabolic rate",
+      "energy balance",
+      "biological half-life"
+     ]
+    },
+    {
+     "id": "W279944506",
+     "year": 1974,
+     "title": "The Effects of Herbicides in South Vietnam. Part B. Working Papers: Models of Herbicide, Mangroves, and War in Vietnam",
+     "topic": "Environmental and Biological Research in Conflict Zones",
+     "field": "Environmental Science",
+     "keywords": [
+      "herbicides",
+      "mangroves",
+      "Vietnam War",
+      "energy systems",
+      "energy flow"
+     ]
+    },
+    {
+     "id": "W153800369",
+     "year": 1975,
+     "title": "The concept of energy flow and nutrient flow between trophic levels",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "energy flow",
+      "nutrient fluxes",
+      "trophic levels",
+      "ecological thought",
+      "scientific theories"
+     ]
+    },
+    {
+     "id": "W2029673539",
+     "year": 1968,
+     "title": "The Role of Soil Arthropods in Community Energetics",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "soil arthropods",
+      "energy balance",
+      "oribatid mites",
+      "eco-efficiency",
+      "trophic levels"
+     ]
+    },
+    {
+     "id": "W2182274402",
+     "year": 1976,
+     "title": "Mangrove Ecosystem Analysis",
+     "topic": "Coastal wetland ecosystem dynamics",
+     "field": "Environmental Science",
+     "keywords": [
+      "mangroves",
+      "South Florida",
+      "ecosystem modeling",
+      "energy flow model",
+      "research planning"
+     ]
+    },
+    {
+     "id": "W236575283",
+     "year": 1977,
+     "title": "Strip mine reclamation: an island biogeographical and ecosystem energetic approach. Progress report, June 1, 1976--May 31, 1977",
+     "topic": "Geology and Environmental Impact Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "strip mine reclamation",
+      "mine spoil",
+      "island biogeography",
+      "ecosystem energetics",
+      "revegetation"
+     ]
+    },
+    {
+     "id": "W2145061157",
+     "year": 1973,
+     "title": "Ecology of a New England Salt Marsh",
+     "topic": "Coastal wetland ecosystem dynamics",
+     "field": "Environmental Science",
+     "keywords": [
+      "salt marsh ecology",
+      "New England salt marshes",
+      "energy flow",
+      "gross primary productivity",
+      "respiration"
+     ]
+    },
+    {
+     "id": "W647081692",
+     "year": 1968,
+     "title": "Studies into the ecological energetics of the wireworm Melanotus rufipes Hbst. (Goleoptera: Elateridae)",
+     "topic": "Physiological and biochemical adaptations",
+     "field": "Environmental Science",
+     "keywords": [
+      "wireworms",
+      "Elateridae",
+      "ecosystem energetics",
+      "bioenergetics",
+      "energy balance"
+     ]
+    },
+    {
+     "id": "W1967521211",
+     "year": 1967,
+     "title": "Community metabolism in a tropical freshwater pond",
+     "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+     "field": "Environmental Science",
+     "keywords": [
+      "community metabolism",
+      "plant biomass",
+      "turbidity",
+      "summer temperature effects",
+      "trophic levels"
+     ]
+    },
+    {
+     "id": "W2328976255",
+     "year": 1972,
+     "title": "Systems Ecology Systems Analysis and Simulation in Ecology, Vol. I Bernard C. Patten",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "systems analysis",
+      "ecological simulation",
+      "ecological modeling"
+     ]
+    },
+    {
+     "id": "W2321701515",
+     "year": 1960,
+     "title": "Atlas of bacterial flagellation",
+     "topic": "Anaerobic Digestion and Biogas Production",
+     "field": "Engineering",
+     "keywords": [
+      "acetogenesis",
+      "waste activated sludge",
+      "sulfate radical oxidation",
+      "potassium ferrate",
+      "sodium sulfite"
+     ]
+    },
+    {
+     "id": "W4253435477",
+     "year": 1972,
+     "title": "Systems Ecology",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecosystems",
+      "ecosystem dynamics"
+     ]
+    },
+    {
+     "id": "W17814252",
+     "year": 1975,
+     "title": "Mammals in the Reedswamp Ecosystem",
+     "topic": "Animal Ecology and Behavior Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "mammals",
+      "secondary production",
+      "species diversity",
+      "trophic levels",
+      "predator-prey interactions"
+     ]
+    },
+    {
+     "id": "W4229490226",
+     "year": 1974,
+     "title": "Introduction",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "seasonal variation",
+      "phenology",
+      "phenological models",
+      "trophic levels",
+      "ecosystem modeling"
+     ]
+    },
+    {
+     "id": "W1980875727",
+     "year": 1979,
+     "title": "Differential CO2 and O2 Benthic Community Metabolism in a Soft-Water Lake",
+     "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+     "field": "Environmental Science",
+     "keywords": [
+      "CO2 accumulation",
+      "hypolimnion",
+      "respiratory quotient",
+      "anaerobic photosynthesis",
+      "anaerobic respiration"
+     ]
+    },
+    {
+     "id": "W1508200544",
+     "year": 1975,
+     "title": "Informational energy flow as an aspect of the ecological efficiency of marine ciliates. [Euplotes vannus, Uronema marinum]",
+     "topic": "Protist diversity and phylogeny",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "eco-efficiency",
+      "marine ciliates",
+      "Euplotes vannus",
+      "Uronema marinum"
+     ]
+    },
+    {
+     "id": "W2081548334",
+     "year": 1978,
+     "title": "Systems ecology, people ecology, and the anthropology of fishing communities",
+     "topic": "Anthropological Studies and Insights",
+     "field": "Social Sciences",
+     "keywords": [
+      "systems ecology",
+      "fisheries management",
+      "maritime anthropology",
+      "commercial fishermen",
+      "Fogo Island"
+     ]
+    },
+    {
+     "id": "W3120455259",
+     "year": 1972,
+     "title": "Taxonomic Composition, Biomass, and Trophic Structure of Grassland Invertebrates at Cottonwood, South Dakota",
+     "topic": "Ecology and Vegetation Dynamics Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "grassland invertebrates",
+      "taxonomic composition",
+      "biomass",
+      "trophic structure",
+      "seasonal patterns"
+     ]
+    },
+    {
+     "id": "W2315151119",
+     "year": 1974,
+     "title": "A Summary of the Loch Leven IBP Results in relation to Lake Management and Future Research",
+     "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+     "field": "Environmental Science",
+     "keywords": [
+      "Loch Leven",
+      "International Biological Programme",
+      "lake management",
+      "trophic levels",
+      "energy flow"
+     ]
+    },
+    {
+     "id": "W4255131399",
+     "year": 1974,
+     "title": "Beyond systems ecology",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecosystems"
+     ]
+    },
+    {
+     "id": "W2053492384",
+     "year": 1976,
+     "title": "Informational energy flow as an aspect of the ecological efficiency of marine ciliates",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "eco-efficiency",
+      "marine ciliates",
+      "Uronema marinum",
+      "Euplotes vannus",
+      "food quality"
+     ]
+    },
+    {
+     "id": "W219892331",
+     "year": 1979,
+     "title": "Monitoring plan for long-term environmental measurements at the proposed Douglas Point Ecological Laboratory, Nanjemoy, Maryland",
+     "topic": "Environmental Monitoring and Data Management",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "power plant site",
+      "long-term environmental monitoring",
+      "terrestrial ecosystems",
+      "atmospheric chemistry",
+      "soil profile"
+     ]
+    },
+    {
+     "id": "W2952502156",
+     "year": 1976,
+     "title": "A Comparison of Two Methods of Determining the Average Daily Metabolic of the Deer Mouse, Peromyscus Maniculatus",
+     "topic": "Physiological and biochemical adaptations",
+     "field": "Environmental Science",
+     "keywords": [
+      "deer mouse",
+      "oxygen consumption",
+      "dietary intake",
+      "field metabolic rate",
+      "laboratory-to-field extrapolation"
+     ]
+    },
+    {
+     "id": "W2118815149",
+     "year": 1978,
+     "title": "THE INFLUENCE OF CONSTANT AND CYCLIC ACCLIMATION TEMPERATURES ON THE METABOLIC RATES OFPANOPEUS HERBSTIIANDUCA PUGILATOR",
+     "topic": "Physiological and biochemical adaptations",
+     "field": "Environmental Science",
+     "keywords": [
+      "thermal acclimation",
+      "cyclic temperature",
+      "constant temperature",
+      "metabolic rate",
+      "oxygen consumption"
+     ]
+    },
+    {
+     "id": "W125201360",
+     "year": 1975,
+     "title": "Energy flow through a mountainous pasture ecosystem",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "energy flow",
+      "mountain pastures",
+      "sheep grazing",
+      "trophic levels",
+      "energy transfer"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"ecological network analysis\" OR stemmed \"ecosystem energetics\" OR stemmed \"emergy accounting\" OR stemmed \"emergy analysis\" OR stemmed \"emergy evaluation\" OR stemmed \"emergy synthesis\" OR stemmed \"energy systems language\" OR stemmed \"maximum power principle\" OR stemmed \"systems ecology\" OR (Odum AND emergy) OR (stemmed \"energy flow\" AND (stemmed \"ecological efficiency\" OR stemmed \"ecosystem model\" OR stemmed \"energy budget\" OR stemmed \"trophic levels\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4237207434",
+     "year": 1998,
+     "title": "Book review",
+     "topic": "Physiological and biochemical adaptations",
+     "field": "Environmental Science",
+     "keywords": [
+      "limpets",
+      "energy balance",
+      "energy consumption",
+      "assimilation efficiency",
+      "mucus secretion"
+     ]
+    },
+    {
+     "id": "W2094379970",
+     "year": 1998,
+     "title": "Quantifying Mechanisms for Zebra Mussel Effects on Benthic Macroinvertebrates: Organic Matter Production and Shell-Generated Habitat",
+     "topic": "Aquatic Invertebrate Ecology and Behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Dreissena polymorpha",
+      "benthic macroinvertebrates",
+      "benthic organic matter",
+      "filter feeding",
+      "macroinvertebrate biomass"
+     ]
+    },
+    {
+     "id": "W2092345754",
+     "year": 1984,
+     "title": "MULTITROPHIC MODELS OF PREDATOR–PREY ENERGETICS: II. A REALISTIC MODEL OF PLANT–HERBIVORE–PARASITOID–PREDATOR INTERACTIONS",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "functional response",
+      "aphids",
+      "parasitoids",
+      "Coccinellidae",
+      "green lacewings"
+     ]
+    },
+    {
+     "id": "W200087868",
+     "year": 1994,
+     "title": "Chapter 18 Money and Energy Analysis of Coastal Lagoon Resources",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "Lagoa dos Patos",
+      "renewable energy",
+      "ecological economics",
+      "resource valuation"
+     ]
+    },
+    {
+     "id": "W2554893878",
+     "year": 1999,
+     "title": "1990년대 초반 복식유행에 나타난 에콜로지 이미지",
+     "topic": "Cultural and Historical Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "fashion trends",
+      "1990s fashion",
+      "sustainable fashion",
+      "sustainable design",
+      "recycling"
+     ]
+    },
+    {
+     "id": "W200856188",
+     "year": 1991,
+     "title": "Interactive Modeling and Simulation of Environmental Systems on Workstations",
+     "topic": "Simulation Techniques and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "interactive modeling",
+      "environmental systems",
+      "simulation",
+      "workstations",
+      "systems ecology"
+     ]
+    },
+    {
+     "id": "W4300212961",
+     "year": 1994,
+     "title": "REVIEW AND COMPARISON OF GOAL FUNCTIONS IN SYSTEM ECOLOGY",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "goal function",
+      "systems ecology",
+      "goal modeling"
+     ]
+    },
+    {
+     "id": "W1769430227",
+     "year": 1985,
+     "title": "Budgeting of the agricultural production energy flow in dryland farming - First step to optimize the energy turnover on a farm basis and to an agroenergetic regional analysis",
+     "topic": "Energy, Environment, Agriculture Analysis",
+     "field": "Energy",
+     "keywords": [
+      "energy budgeting",
+      "rainfed agriculture",
+      "energy conversion factors",
+      "energy waste reduction",
+      "land use planning"
+     ]
+    },
+    {
+     "id": "W1986434899",
+     "year": 1998,
+     "title": "An experimental analysis of crayfish (Orconectes rusticus) effects on a Dreissena-dominated benthic macroinvertebrate community in western Lake Erie",
+     "topic": "Aquatic Invertebrate Ecology and Behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Orconectes rusticus",
+      "Dreissena",
+      "Dreissena polymorpha",
+      "quagga mussel",
+      "crayfish predation"
+     ]
+    },
+    {
+     "id": "W2320252946",
+     "year": 1980,
+     "title": "Ideology, science and human geography",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "Belt and Road Initiative",
+      "environmental valuation",
+      "emergy analysis",
+      "resource trade",
+      "trade sustainability"
+     ]
+    },
+    {
+     "id": "W1986814620",
+     "year": 1984,
+     "title": "Energy and nutrient analyses of a dairy farm in Central Pennsylvania",
+     "topic": "Energy, Environment, Agriculture Analysis",
+     "field": "Energy",
+     "keywords": [
+      "energy balance",
+      "nutrient fluxes",
+      "nitrogen",
+      "phosphorus",
+      "mineral fertilizers"
+     ]
+    },
+    {
+     "id": "W4399452078",
+     "year": 1996,
+     "title": "THE ECOSYSTEM ECOLOGY OF RAPID-FLOWING STREAM IN NORTH TEMPERATE",
+     "topic": "Freshwater macroinvertebrate diversity and ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "energy flow",
+      "material cycling",
+      "trophic levels",
+      "oxygen dynamics",
+      "food webs"
+     ]
+    },
+    {
+     "id": "W2061058442",
+     "year": 1996,
+     "title": "Environmental cost and steady state: the problem of adiabaticity in the emergy value",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy",
+      "exergy",
+      "adiabatic corrections",
+      "environmental costs",
+      "steady state"
+     ]
+    },
+    {
+     "id": "W1995556309",
+     "year": 1980,
+     "title": "Prospects for Integrated Pest Management of the Sea Lamprey (Petromyzon marinus)",
+     "topic": "Fish Ecology and Management Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "sea lamprey",
+      "integrated pest management",
+      "Great Lakes",
+      "invasive species management",
+      "population dynamics"
+     ]
+    },
+    {
+     "id": "W4239266163",
+     "year": 1984,
+     "title": "Systems Ecology: An Introduction. Environmental Science and Technology.Howard T. Odum , Robert L. Metcalf , Werner Stumm",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecosystems",
+      "environmental science",
+      "environmental technology",
+      "ecological modeling"
+     ]
+    },
+    {
+     "id": "W2774208577",
+     "year": 1995,
+     "title": "Emergy evaluations of and limits to forest production",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "forest production"
+     ]
+    },
+    {
+     "id": "W2101493061",
+     "year": 1983,
+     "title": "Energetics of the chiton Sypharochiton pelliserpentis from a sheltered shore at Kaikoura",
+     "topic": "Physiological and biochemical adaptations",
+     "field": "Environmental Science",
+     "keywords": [
+      "chitons",
+      "energy balance",
+      "mucus production",
+      "assimilation efficiency",
+      "respiration"
+     ]
+    },
+    {
+     "id": "W2020592050",
+     "year": 1984,
+     "title": "The time and energy expenditure of indigenous women horticulturalists in the Northwest Amazon",
+     "topic": "Indigenous Health and Education",
+     "field": "Health Professions",
+     "keywords": [
+      "energy expenditure",
+      "time budget",
+      "indigenous women",
+      "horticulturists",
+      "swidden agriculture"
+     ]
+    },
+    {
+     "id": "W2329741265",
+     "year": 1998,
+     "title": "A Cautionary Note on Measuring Protistan Bacterivory by Acid Lysozyme",
+     "topic": "Protist diversity and phylogeny",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "N-acetyl-beta-D-glucosaminidase",
+      "chitin digestion",
+      "peptidoglycan hydrolysis",
+      "dissolved organic compounds",
+      "protozoan grazing"
+     ]
+    },
+    {
+     "id": "W4249803018",
+     "year": 1980,
+     "title": "Systems Ecology. Benchmark Papers in Ecology/9.H. H. Shugart , R. V. O'Neill",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecological modeling",
+      "ecosystem dynamics",
+      "population dynamics",
+      "mathematical ecology"
+     ]
+    },
+    {
+     "id": "W2077142136",
+     "year": 1991,
+     "title": "Proceedings of the Pro Mare Symposium on Polar Marine Ecology, Trondheim, Norway, 12-16 May 1990",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "pelagic ecosystem",
+      "Arctic waters",
+      "Barents Sea",
+      "systems ecology",
+      "ecophysiology"
+     ]
+    },
+    {
+     "id": "W2375409832",
+     "year": 1998,
+     "title": "A STUDY ON EMERGY EVALUATION AND SUSTAINABLEDEVELOPMENT OF TIBETAN ECO ECONOMIC SYSTEM",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "eco-economy",
+      "sustainable development",
+      "Tibet"
+     ]
+    },
+    {
+     "id": "W147091206",
+     "year": 1999,
+     "title": "Criteria for the a-biotic and biotic realm: environment and ecology",
+     "topic": "Sustainable Agricultural Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable landscape management",
+      "rural landscape",
+      "environmental criteria",
+      "organic farming",
+      "biodiversity"
+     ]
+    },
+    {
+     "id": "W350684666",
+     "year": 1993,
+     "title": "Biosphere 2 and the Study of Human/Ecosystem Dynamics",
+     "topic": "Earth Systems and Cosmic Evolution",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "Biosphere 2",
+      "closed ecological systems",
+      "ecological management",
+      "systems ecology",
+      "environmental education"
+     ]
+    },
+    {
+     "id": "W125637591",
+     "year": 1985,
+     "title": "Description of MSNUCY, a computer model combining interspecific interactions with nutrient cycling",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "species interactions",
+      "nutrient cycling",
+      "population dynamics",
+      "food webs",
+      "species turnover"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"ecological network analysis\" OR stemmed \"ecosystem energetics\" OR stemmed \"emergy accounting\" OR stemmed \"emergy analysis\" OR stemmed \"emergy evaluation\" OR stemmed \"emergy synthesis\" OR stemmed \"energy systems language\" OR stemmed \"maximum power principle\" OR stemmed \"systems ecology\" OR (Odum AND emergy) OR (stemmed \"energy flow\" AND (stemmed \"ecological efficiency\" OR stemmed \"ecosystem model\" OR stemmed \"energy budget\" OR stemmed \"trophic levels\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7162301801",
+     "year": 2026,
+     "title": "Trade-offs and synergies in food and oil security with sustainable agricultural development goals: An emergy-based comparative evaluation of six rice-rape rotation systems in the middle and lower reaches of the Yangtze River",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "rice-rapeseed rotation",
+      "DSR",
+      "transplanted rice",
+      "emergy analysis",
+      "sustainable agricultural development"
+     ]
+    },
+    {
+     "id": "W2488615497",
+     "year": 2005,
+     "title": "How to measure the sustainability of an area: the SPIn-Eco project of the province of Siena",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability indicators",
+      "emergy analysis",
+      "ecological footprint",
+      "greenhouse gas balance",
+      "CO2 emissions"
+     ]
+    },
+    {
+     "id": "W2161455824",
+     "year": 2015,
+     "title": "Emergy-based sustainability assessment of different energy options for green buildings",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "sustainable construction",
+      "HVAC systems",
+      "energy supply options",
+      "environmental impact assessment"
+     ]
+    },
+    {
+     "id": "W1560439275",
+     "year": 2012,
+     "title": "Emergy Analysis of Sustainability of Eco-economic System in Sichuan's Baisha River Valley",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "sustainable development",
+      "ecological-economic systems",
+      "environmental loading ratio",
+      "regional development potential"
+     ]
+    },
+    {
+     "id": "W2092602498",
+     "year": 2012,
+     "title": "Networking: a community approach to invaders and their parasites",
+     "topic": "Ecology and Vegetation Dynamics Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "invasive species",
+      "Harmonia axyridis",
+      "host-parasite interactions",
+      "ecological networks",
+      "enemy release hypothesis"
+     ]
+    },
+    {
+     "id": "W3141509987",
+     "year": 2014,
+     "title": "Emergy evaluation of the contribution of irrigation water, and its utilization, in three agricultural systems in China",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "irrigation water",
+      "rice production",
+      "wheat production",
+      "agricultural systems"
+     ]
+    },
+    {
+     "id": "W4404332085",
+     "year": 2024,
+     "title": "Marine microplastics enrich antibiotic resistance genes (ARGs), especially extracellular ARGs: An investigation in the East China Sea",
+     "topic": "Microplastics and Plastic Pollution",
+     "field": "Environmental Science",
+     "keywords": [
+      "marine microplastics",
+      "antibiotic resistance genes",
+      "combined pollution",
+      "opportunistic pathogens",
+      "microbial community diversity"
+     ]
+    },
+    {
+     "id": "W2363067487",
+     "year": 2012,
+     "title": "Ecoefficiency of Nanjing City Based on Emergy Analysis——A Case Study in Nanjing",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "eco-efficiency",
+      "emergy analysis",
+      "Nanjing",
+      "sustainable development",
+      "metabolic flux"
+     ]
+    },
+    {
+     "id": "W4361269325",
+     "year": 2023,
+     "title": "An ecosystem-wide approach for assessing the spatialized cumulative effects of local and global changes on coastal ecosystem functioning",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "cumulative effects",
+      "climate change",
+      "offshore wind farms",
+      "marine renewable energy",
+      "ecological network analysis"
+     ]
+    },
+    {
+     "id": "W2032333456",
+     "year": 2011,
+     "title": "Emergy-based Ecological Economic Evaluation of Beijing Urban Ecosystem",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "urban ecosystems",
+      "urban metabolism",
+      "environmental sustainability",
+      "non-renewable resource consumption"
+     ]
+    },
+    {
+     "id": "W2364628392",
+     "year": 2013,
+     "title": "Advances in Emergy Analysis for Overall Efficiency of Agro-ecosystems",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "agroecosystems",
+      "overall efficiency",
+      "energy analysis",
+      "ecological footprint"
+     ]
+    },
+    {
+     "id": "W2373708234",
+     "year": 2015,
+     "title": "SUSTAINABILITY OF OASIS AGRICULTURAL ECO- ECONOMIC SYSTEM IN YUTIAN COUNTY ON EMERGY ANALYSIS",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "oasis agriculture",
+      "sustainability assessment",
+      "emergy analysis",
+      "soil erosion",
+      "environmental loading ratio"
+     ]
+    },
+    {
+     "id": "W7172221076",
+     "year": 2026,
+     "title": "The Evolutionary Frameworks Project - The 15 Frameworks",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "theoretical framework",
+      "evolutionary biology",
+      "metabolism",
+      "biophysics",
+      "behavioral adaptation"
+     ]
+    },
+    {
+     "id": "W2122903885",
+     "year": 2005,
+     "title": "All wet or dried up? Real differences between aquatic and terrestrial food webs",
+     "topic": "Isotope Analysis in Ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "food webs",
+      "energy flow",
+      "biomass allocation",
+      "trophic structure",
+      "herbivory"
+     ]
+    },
+    {
+     "id": "W2091291044",
+     "year": 2010,
+     "title": "Predatory role of the commander squid Berryteuthis magister in the eastern Bering Sea: insights from stable isotopes and food habits",
+     "topic": "Cephalopods and Marine Biology",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "Berryteuthis magister",
+      "squid predation",
+      "trophic position",
+      "stomach contents",
+      "stable isotopes"
+     ]
+    },
+    {
+     "id": "W2173346830",
+     "year": 2004,
+     "title": "Introduction to Ecosystem Modeling in Cobscook Bay, Maine: A Boreal, Macrotidal Estuary",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "Cobscook Bay",
+      "ecosystem modeling",
+      "emergy analysis",
+      "macrotidal estuary",
+      "Bay of Fundy"
+     ]
+    },
+    {
+     "id": "W7166315279",
+     "year": 2026,
+     "title": "CosmosBeating • The Noise - CBtN IV — Consciousness",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "noise",
+      "information dynamics",
+      "Landauer's principle",
+      "entropy exchange",
+      "arrow of time"
+     ]
+    },
+    {
+     "id": "W2090642740",
+     "year": 2010,
+     "title": "Ecological Economic Evaluation Based on Emergy as Embodied Cosmic Exergy: A Historical Study for the Beijing Urban Ecosystem 1978–2004",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "urban ecosystems",
+      "emergy investment ratio",
+      "resource constraints",
+      "environmental impact"
+     ]
+    },
+    {
+     "id": "W2971807526",
+     "year": 2019,
+     "title": "Sustainability Analysis of Low Temperature Solar-Driven Kalina Power Plant Using Emergy Concept",
+     "topic": "Thermodynamic and Exergetic Analyses of Power and Cooling Systems",
+     "field": "Engineering",
+     "keywords": [
+      "Kalina cycle",
+      "low-temperature solar energy",
+      "emergy analysis",
+      "exergy analysis",
+      "distributed generation"
+     ]
+    },
+    {
+     "id": "W2998289385",
+     "year": 2020,
+     "title": "Molecular ecological network analysis of the response of soil microbial communities to depth gradients in farmland soils",
+     "topic": "Microbial Community Ecology and Physiology",
+     "field": "Environmental Science",
+     "keywords": [
+      "soil microbial communities",
+      "depth gradient",
+      "agricultural soils",
+      "microbial interactions",
+      "soil fertility"
+     ]
+    },
+    {
+     "id": "W7172219331",
+     "year": 2026,
+     "title": "Impacts of carbon source type on metabolic pathways and microbial synergy in the simultaneous anammox and endogenous denitrification process",
+     "topic": "Wastewater Treatment and Nitrogen Removal",
+     "field": "Environmental Science",
+     "keywords": [
+      "glucose",
+      "acetate",
+      "propionate",
+      "nitrogen removal",
+      "microbial synergy"
+     ]
+    },
+    {
+     "id": "W2381257845",
+     "year": 2011,
+     "title": "Green GDP Accounting of Tianjin based on Emergy Analysis",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "green GDP",
+      "emergy analysis",
+      "natural resource consumption",
+      "environmental pollution",
+      "economic sustainability"
+     ]
+    },
+    {
+     "id": "W4401992789",
+     "year": 2024,
+     "title": "The Distribution and Succession of Filamentous Algae in the Southern Taihang Catchment under Different Nutrient Regimes",
+     "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+     "field": "Environmental Science",
+     "keywords": [
+      "filamentous algae",
+      "Cladophora",
+      "Spirogyra",
+      "algal blooms",
+      "eutrophication"
+     ]
+    },
+    {
+     "id": "W2580129056",
+     "year": 2017,
+     "title": "ENA-based evaluation of energy supply security: Comparison between the Chinese crude oil and natural gas supply systems",
+     "topic": "Global Energy Security and Policy",
+     "field": "Energy",
+     "keywords": [
+      "energy security",
+      "ecological network analysis",
+      "oil supply",
+      "natural gas supply",
+      "energy import dependence"
+     ]
+    },
+    {
+     "id": "W4292219262",
+     "year": 2014,
+     "title": "Structural vs functional approaches: A first comparison between water framework directive indicators and ENA indices on European estuaries",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "Water Framework Directive",
+      "ecological network analysis",
+      "ecological status assessment",
+      "estuaries",
+      "ecosystem functioning"
+     ]
+    }
+   ]
+  }
+ },
+ "\"systems ecology\" OR \"emergy analysis\" OR \"emergy accounting\" OR \"emergy evaluation\" OR \"emergy synthesis\" OR (emergy AND Odum) OR \"maximum power principle\" OR (\"ecological network analysis\" NOT \"molecular ecological network\") OR \"energy systems language\" OR \"ecosystem energetics\" OR (\"energy flow\" AND (\"energy budget\" OR \"ecological efficiency\" OR \"ecosystem model\") AND (ecosystem OR community))": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"ecosystem energetics\" OR stemmed \"emergy accounting\" OR stemmed \"emergy analysis\" OR stemmed \"emergy evaluation\" OR stemmed \"emergy synthesis\" OR stemmed \"energy systems language\" OR stemmed \"maximum power principle\" OR stemmed \"systems ecology\" OR (stemmed \"ecological network analysis\" NOT stemmed \"molecular ecological network\") OR (Odum AND emergy) OR (stemmed \"energy flow\" AND (stemmed \"ecological efficiency\" OR stemmed \"ecosystem model\" OR stemmed \"energy budget\") AND (community OR ecosystem)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2029673539",
+     "year": 1968,
+     "title": "The Role of Soil Arthropods in Community Energetics",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "soil arthropods",
+      "energy balance",
+      "oribatid mites",
+      "eco-efficiency",
+      "trophic levels"
+     ]
+    },
+    {
+     "id": "W2182274402",
+     "year": 1976,
+     "title": "Mangrove Ecosystem Analysis",
+     "topic": "Coastal wetland ecosystem dynamics",
+     "field": "Environmental Science",
+     "keywords": [
+      "mangroves",
+      "South Florida",
+      "ecosystem modeling",
+      "energy flow model",
+      "research planning"
+     ]
+    },
+    {
+     "id": "W236575283",
+     "year": 1977,
+     "title": "Strip mine reclamation: an island biogeographical and ecosystem energetic approach. Progress report, June 1, 1976--May 31, 1977",
+     "topic": "Geology and Environmental Impact Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "strip mine reclamation",
+      "mine spoil",
+      "island biogeography",
+      "ecosystem energetics",
+      "revegetation"
+     ]
+    },
+    {
+     "id": "W2328976255",
+     "year": 1972,
+     "title": "Systems Ecology Systems Analysis and Simulation in Ecology, Vol. I Bernard C. Patten",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "systems analysis",
+      "ecological simulation",
+      "ecological modeling"
+     ]
+    },
+    {
+     "id": "W4253435477",
+     "year": 1972,
+     "title": "Systems Ecology",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecosystems",
+      "ecosystem dynamics"
+     ]
+    },
+    {
+     "id": "W4229490226",
+     "year": 1974,
+     "title": "Introduction",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "seasonal variation",
+      "phenology",
+      "phenological models",
+      "trophic levels",
+      "ecosystem modeling"
+     ]
+    },
+    {
+     "id": "W1980875727",
+     "year": 1979,
+     "title": "Differential CO2 and O2 Benthic Community Metabolism in a Soft-Water Lake",
+     "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+     "field": "Environmental Science",
+     "keywords": [
+      "CO2 accumulation",
+      "hypolimnion",
+      "respiratory quotient",
+      "anaerobic photosynthesis",
+      "anaerobic respiration"
+     ]
+    },
+    {
+     "id": "W2081548334",
+     "year": 1978,
+     "title": "Systems ecology, people ecology, and the anthropology of fishing communities",
+     "topic": "Anthropological Studies and Insights",
+     "field": "Social Sciences",
+     "keywords": [
+      "systems ecology",
+      "fisheries management",
+      "maritime anthropology",
+      "commercial fishermen",
+      "Fogo Island"
+     ]
+    },
+    {
+     "id": "W4255131399",
+     "year": 1974,
+     "title": "Beyond systems ecology",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecosystems"
+     ]
+    },
+    {
+     "id": "W2053492384",
+     "year": 1976,
+     "title": "Informational energy flow as an aspect of the ecological efficiency of marine ciliates",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "eco-efficiency",
+      "marine ciliates",
+      "Uronema marinum",
+      "Euplotes vannus",
+      "food quality"
+     ]
+    },
+    {
+     "id": "W2118815149",
+     "year": 1978,
+     "title": "THE INFLUENCE OF CONSTANT AND CYCLIC ACCLIMATION TEMPERATURES ON THE METABOLIC RATES OFPANOPEUS HERBSTIIANDUCA PUGILATOR",
+     "topic": "Physiological and biochemical adaptations",
+     "field": "Environmental Science",
+     "keywords": [
+      "thermal acclimation",
+      "cyclic temperature",
+      "constant temperature",
+      "metabolic rate",
+      "oxygen consumption"
+     ]
+    },
+    {
+     "id": "W2480067689",
+     "year": 1972,
+     "title": "Systems Ecology and the Future of Human Society",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "human society",
+      "future of society",
+      "ecosystems",
+      "sustainability"
+     ]
+    },
+    {
+     "id": "W2775829063",
+     "year": 1961,
+     "title": "Die Dynamik des limnischen Stoff- und Energiehaushaltes",
+     "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+     "field": "Environmental Science",
+     "keywords": [
+      "limnology",
+      "ecosystem dynamics",
+      "energy flow",
+      "material cycling",
+      "information theory"
+     ]
+    },
+    {
+     "id": "W1992600210",
+     "year": 1971,
+     "title": "Aspects of the ecological energetics of the wolf spider Pardosa (Lycosa) lugubris (Walckenaer)",
+     "topic": "Spider Taxonomy and Behavior Studies",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "Pardosa lugubris",
+      "Lycosidae",
+      "energy balance",
+      "respiration",
+      "growth efficiency"
+     ]
+    },
+    {
+     "id": "W2089962783",
+     "year": 1979,
+     "title": "Formal theory of ecosystems",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "theoretical ecology",
+      "ecosystem dynamics"
+     ]
+    },
+    {
+     "id": "W1980815276",
+     "year": 1978,
+     "title": "Human ecology and the quality of life",
+     "topic": "Place Attachment and Urban Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "human ecology",
+      "quality of life",
+      "human well-being",
+      "human ecosystems",
+      "human settlement"
+     ]
+    },
+    {
+     "id": "W1991422542",
+     "year": 1978,
+     "title": "Economic value of natural Coastal wetlands: A critique",
+     "topic": "Economic and Environmental Valuation",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "coastal wetlands",
+      "economic valuation",
+      "natural capital",
+      "systems ecology",
+      "economic theory"
+     ]
+    },
+    {
+     "id": "W4240747154",
+     "year": 1979,
+     "title": "Theoretical Systems Ecology",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "theoretical ecology",
+      "ecological modeling",
+      "population dynamics",
+      "ecosystem dynamics"
+     ]
+    },
+    {
+     "id": "W2089494670",
+     "year": 1975,
+     "title": "About “ecological modelling”",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "global ecology",
+      "logistic curve",
+      "systems ecology",
+      "mathematical model",
+      "spatially explicit model"
+     ]
+    },
+    {
+     "id": "W2517326754",
+     "year": 1973,
+     "title": "Techniques for the Study of Soil Fungi",
+     "topic": "Mycorrhizal Fungi and Plant Interactions",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "soil fungi",
+      "soil microbial ecology",
+      "fungal isolation",
+      "spores",
+      "fungal biomass"
+     ]
+    },
+    {
+     "id": "W2839063213",
+     "year": 1977,
+     "title": "Come Meet the White Wrat the Diagnostic Spelling Test: A Modification of the Wide Range Achievement Test, Spelling (Level II)",
+     "topic": "Reading and Literacy Development",
+     "field": "Psychology",
+     "keywords": [
+      "spelling assessment",
+      "Wide Range Achievement Test",
+      "test modification",
+      "spelling instruction"
+     ]
+    },
+    {
+     "id": "W139770127",
+     "year": 1966,
+     "title": "Ecosystems, systems ecology, and systems ecologists",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecosystems",
+      "systems ecology",
+      "ecosystem science"
+     ]
+    },
+    {
+     "id": "W2014276954",
+     "year": 1966,
+     "title": "306 Laryngeal Carcinomas: Staging and End Results",
+     "topic": "Head and Neck Cancer Studies",
+     "field": "Medicine",
+     "keywords": [
+      "laryngeal cancer",
+      "tumor staging",
+      "patient demographics"
+     ]
+    },
+    {
+     "id": "W109713777",
+     "year": 1977,
+     "title": "The Use and Effectiveness of Systematic Desensitization and Study Skills Methods in a Test Anxiety Reduction Program",
+     "topic": "Student Stress and Coping",
+     "field": "Psychology",
+     "keywords": [
+      "test anxiety",
+      "systematic desensitization",
+      "study skills",
+      "program effectiveness",
+      "reading instruction"
+     ]
+    },
+    {
+     "id": "W2411470061",
+     "year": 1967,
+     "title": "Theoretical and systems ecology. ORNL-4168.",
+     "topic": "Ecology and Vegetation Dynamics Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "theoretical ecology",
+      "systems ecology",
+      "ecological modeling"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"ecosystem energetics\" OR stemmed \"emergy accounting\" OR stemmed \"emergy analysis\" OR stemmed \"emergy evaluation\" OR stemmed \"emergy synthesis\" OR stemmed \"energy systems language\" OR stemmed \"maximum power principle\" OR stemmed \"systems ecology\" OR (stemmed \"ecological network analysis\" NOT stemmed \"molecular ecological network\") OR (Odum AND emergy) OR (stemmed \"energy flow\" AND (stemmed \"ecological efficiency\" OR stemmed \"ecosystem model\" OR stemmed \"energy budget\") AND (community OR ecosystem)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W200087868",
+     "year": 1994,
+     "title": "Chapter 18 Money and Energy Analysis of Coastal Lagoon Resources",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "Lagoa dos Patos",
+      "renewable energy",
+      "ecological economics",
+      "resource valuation"
+     ]
+    },
+    {
+     "id": "W2554893878",
+     "year": 1999,
+     "title": "1990년대 초반 복식유행에 나타난 에콜로지 이미지",
+     "topic": "Cultural and Historical Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "fashion trends",
+      "1990s fashion",
+      "sustainable fashion",
+      "sustainable design",
+      "recycling"
+     ]
+    },
+    {
+     "id": "W200856188",
+     "year": 1991,
+     "title": "Interactive Modeling and Simulation of Environmental Systems on Workstations",
+     "topic": "Simulation Techniques and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "interactive modeling",
+      "environmental systems",
+      "simulation",
+      "workstations",
+      "systems ecology"
+     ]
+    },
+    {
+     "id": "W4300212961",
+     "year": 1994,
+     "title": "REVIEW AND COMPARISON OF GOAL FUNCTIONS IN SYSTEM ECOLOGY",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "goal function",
+      "systems ecology",
+      "goal modeling"
+     ]
+    },
+    {
+     "id": "W2320252946",
+     "year": 1980,
+     "title": "Ideology, science and human geography",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "Belt and Road Initiative",
+      "environmental valuation",
+      "emergy analysis",
+      "resource trade",
+      "trade sustainability"
+     ]
+    },
+    {
+     "id": "W2061058442",
+     "year": 1996,
+     "title": "Environmental cost and steady state: the problem of adiabaticity in the emergy value",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy",
+      "exergy",
+      "adiabatic corrections",
+      "environmental costs",
+      "steady state"
+     ]
+    },
+    {
+     "id": "W1995556309",
+     "year": 1980,
+     "title": "Prospects for Integrated Pest Management of the Sea Lamprey (Petromyzon marinus)",
+     "topic": "Fish Ecology and Management Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "sea lamprey",
+      "integrated pest management",
+      "Great Lakes",
+      "invasive species management",
+      "population dynamics"
+     ]
+    },
+    {
+     "id": "W4239266163",
+     "year": 1984,
+     "title": "Systems Ecology: An Introduction. Environmental Science and Technology.Howard T. Odum , Robert L. Metcalf , Werner Stumm",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecosystems",
+      "environmental science",
+      "environmental technology",
+      "ecological modeling"
+     ]
+    },
+    {
+     "id": "W2774208577",
+     "year": 1995,
+     "title": "Emergy evaluations of and limits to forest production",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "forest production"
+     ]
+    },
+    {
+     "id": "W2329741265",
+     "year": 1998,
+     "title": "A Cautionary Note on Measuring Protistan Bacterivory by Acid Lysozyme",
+     "topic": "Protist diversity and phylogeny",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "N-acetyl-beta-D-glucosaminidase",
+      "chitin digestion",
+      "peptidoglycan hydrolysis",
+      "dissolved organic compounds",
+      "protozoan grazing"
+     ]
+    },
+    {
+     "id": "W4249803018",
+     "year": 1980,
+     "title": "Systems Ecology. Benchmark Papers in Ecology/9.H. H. Shugart , R. V. O'Neill",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecological modeling",
+      "ecosystem dynamics",
+      "population dynamics",
+      "mathematical ecology"
+     ]
+    },
+    {
+     "id": "W2077142136",
+     "year": 1991,
+     "title": "Proceedings of the Pro Mare Symposium on Polar Marine Ecology, Trondheim, Norway, 12-16 May 1990",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "pelagic ecosystem",
+      "Arctic waters",
+      "Barents Sea",
+      "systems ecology",
+      "ecophysiology"
+     ]
+    },
+    {
+     "id": "W2375409832",
+     "year": 1998,
+     "title": "A STUDY ON EMERGY EVALUATION AND SUSTAINABLEDEVELOPMENT OF TIBETAN ECO ECONOMIC SYSTEM",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "eco-economy",
+      "sustainable development",
+      "Tibet"
+     ]
+    },
+    {
+     "id": "W147091206",
+     "year": 1999,
+     "title": "Criteria for the a-biotic and biotic realm: environment and ecology",
+     "topic": "Sustainable Agricultural Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable landscape management",
+      "rural landscape",
+      "environmental criteria",
+      "organic farming",
+      "biodiversity"
+     ]
+    },
+    {
+     "id": "W350684666",
+     "year": 1993,
+     "title": "Biosphere 2 and the Study of Human/Ecosystem Dynamics",
+     "topic": "Earth Systems and Cosmic Evolution",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "Biosphere 2",
+      "closed ecological systems",
+      "ecological management",
+      "systems ecology",
+      "environmental education"
+     ]
+    },
+    {
+     "id": "W125637591",
+     "year": 1985,
+     "title": "Description of MSNUCY, a computer model combining interspecific interactions with nutrient cycling",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "species interactions",
+      "nutrient cycling",
+      "population dynamics",
+      "food webs",
+      "species turnover"
+     ]
+    },
+    {
+     "id": "W2189418436",
+     "year": 1997,
+     "title": "To Till the Water—A History of Ideas in Fisheries Conservation",
+     "topic": "American Environmental and Regional History",
+     "field": "Environmental Science",
+     "keywords": [
+      "fisheries conservation",
+      "history of fisheries science",
+      "fish hatchery",
+      "fish farming",
+      "ecosystem management"
+     ]
+    },
+    {
+     "id": "W2300761314",
+     "year": 1983,
+     "title": "Decade of redesign: building on what we've learned",
+     "topic": "Building Energy and Comfort Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "building energy efficiency",
+      "energy design",
+      "building energy performance standards",
+      "energy management systems",
+      "heat recovery"
+     ]
+    },
+    {
+     "id": "W2092999630",
+     "year": 1992,
+     "title": "Friedrich Recknagel: Applied Systems Ecology. Approach and Case Studies in Aquatic Ecology.‐138 S., 61 Abbildungen, 6 Tabellen, Berlin; Akademie Verlag 1989, ISBN 3‐05‐500475‐2. DM 25,—",
+     "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+     "field": "Environmental Science",
+     "keywords": [
+      "aquatic ecology",
+      "ecosystem management",
+      "case studies"
+     ]
+    },
+    {
+     "id": "W2055368915",
+     "year": 1997,
+     "title": "An informational synthesis of ecosystem structure and function",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "ascendency",
+      "ecological succession",
+      "ecosystem dynamics",
+      "conditional probability",
+      "trophic flows"
+     ]
+    },
+    {
+     "id": "W335061623",
+     "year": 1982,
+     "title": "Systems ecology",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecosystems",
+      "ecosystem modeling"
+     ]
+    },
+    {
+     "id": "W317026414",
+     "year": 1984,
+     "title": "Systems ecology, An Introduction",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecosystems",
+      "ecosystem modeling"
+     ]
+    },
+    {
+     "id": "W2047587299",
+     "year": 1992,
+     "title": "Respiration and energetics in mussels (Mytilus edulis L.) cultured in the White Sea",
+     "topic": "Marine Bivalve and Aquaculture Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "Mytilus edulis",
+      "mussel farming",
+      "respiration rate",
+      "energy balance",
+      "seasonal variation"
+     ]
+    },
+    {
+     "id": "W220602333",
+     "year": 1989,
+     "title": "Cropping Systems: Ecology and Management",
+     "topic": "Agronomic Practices and Intercropping Systems",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "cropping systems",
+      "nitrate leaching",
+      "groundwater contamination",
+      "nitrogen use efficiency",
+      "intercropping"
+     ]
+    },
+    {
+     "id": "W2279788649",
+     "year": 1993,
+     "title": "Working Group Report: Modelling",
+     "topic": "Marine Bivalve and Aquaculture Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "filter feeding",
+      "phytoplankton productivity",
+      "biodeposition",
+      "nutrient release",
+      "carrying capacity"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"ecosystem energetics\" OR stemmed \"emergy accounting\" OR stemmed \"emergy analysis\" OR stemmed \"emergy evaluation\" OR stemmed \"emergy synthesis\" OR stemmed \"energy systems language\" OR stemmed \"maximum power principle\" OR stemmed \"systems ecology\" OR (stemmed \"ecological network analysis\" NOT stemmed \"molecular ecological network\") OR (Odum AND emergy) OR (stemmed \"energy flow\" AND (stemmed \"ecological efficiency\" OR stemmed \"ecosystem model\" OR stemmed \"energy budget\") AND (community OR ecosystem)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7162301801",
+     "year": 2026,
+     "title": "Trade-offs and synergies in food and oil security with sustainable agricultural development goals: An emergy-based comparative evaluation of six rice-rape rotation systems in the middle and lower reaches of the Yangtze River",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "rice-rapeseed rotation",
+      "DSR",
+      "transplanted rice",
+      "emergy analysis",
+      "sustainable agricultural development"
+     ]
+    },
+    {
+     "id": "W2488615497",
+     "year": 2005,
+     "title": "How to measure the sustainability of an area: the SPIn-Eco project of the province of Siena",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability indicators",
+      "emergy analysis",
+      "ecological footprint",
+      "greenhouse gas balance",
+      "CO2 emissions"
+     ]
+    },
+    {
+     "id": "W2161455824",
+     "year": 2015,
+     "title": "Emergy-based sustainability assessment of different energy options for green buildings",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "sustainable construction",
+      "HVAC systems",
+      "energy supply options",
+      "environmental impact assessment"
+     ]
+    },
+    {
+     "id": "W1560439275",
+     "year": 2012,
+     "title": "Emergy Analysis of Sustainability of Eco-economic System in Sichuan's Baisha River Valley",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "sustainable development",
+      "ecological-economic systems",
+      "environmental loading ratio",
+      "regional development potential"
+     ]
+    },
+    {
+     "id": "W2092602498",
+     "year": 2012,
+     "title": "Networking: a community approach to invaders and their parasites",
+     "topic": "Ecology and Vegetation Dynamics Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "invasive species",
+      "Harmonia axyridis",
+      "host-parasite interactions",
+      "ecological networks",
+      "enemy release hypothesis"
+     ]
+    },
+    {
+     "id": "W3141509987",
+     "year": 2014,
+     "title": "Emergy evaluation of the contribution of irrigation water, and its utilization, in three agricultural systems in China",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "irrigation water",
+      "rice production",
+      "wheat production",
+      "agricultural systems"
+     ]
+    },
+    {
+     "id": "W2363067487",
+     "year": 2012,
+     "title": "Ecoefficiency of Nanjing City Based on Emergy Analysis——A Case Study in Nanjing",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "eco-efficiency",
+      "emergy analysis",
+      "Nanjing",
+      "sustainable development",
+      "metabolic flux"
+     ]
+    },
+    {
+     "id": "W4361269325",
+     "year": 2023,
+     "title": "An ecosystem-wide approach for assessing the spatialized cumulative effects of local and global changes on coastal ecosystem functioning",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "cumulative effects",
+      "climate change",
+      "offshore wind farms",
+      "marine renewable energy",
+      "ecological network analysis"
+     ]
+    },
+    {
+     "id": "W2032333456",
+     "year": 2011,
+     "title": "Emergy-based Ecological Economic Evaluation of Beijing Urban Ecosystem",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "urban ecosystems",
+      "urban metabolism",
+      "environmental sustainability",
+      "non-renewable resource consumption"
+     ]
+    },
+    {
+     "id": "W2364628392",
+     "year": 2013,
+     "title": "Advances in Emergy Analysis for Overall Efficiency of Agro-ecosystems",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "agroecosystems",
+      "overall efficiency",
+      "energy analysis",
+      "ecological footprint"
+     ]
+    },
+    {
+     "id": "W2373708234",
+     "year": 2015,
+     "title": "SUSTAINABILITY OF OASIS AGRICULTURAL ECO- ECONOMIC SYSTEM IN YUTIAN COUNTY ON EMERGY ANALYSIS",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "oasis agriculture",
+      "sustainability assessment",
+      "emergy analysis",
+      "soil erosion",
+      "environmental loading ratio"
+     ]
+    },
+    {
+     "id": "W7172221076",
+     "year": 2026,
+     "title": "The Evolutionary Frameworks Project - The 15 Frameworks",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "theoretical framework",
+      "evolutionary biology",
+      "metabolism",
+      "biophysics",
+      "behavioral adaptation"
+     ]
+    },
+    {
+     "id": "W2173346830",
+     "year": 2004,
+     "title": "Introduction to Ecosystem Modeling in Cobscook Bay, Maine: A Boreal, Macrotidal Estuary",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "Cobscook Bay",
+      "ecosystem modeling",
+      "emergy analysis",
+      "macrotidal estuary",
+      "Bay of Fundy"
+     ]
+    },
+    {
+     "id": "W7166315279",
+     "year": 2026,
+     "title": "CosmosBeating • The Noise - CBtN IV — Consciousness",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "noise",
+      "information dynamics",
+      "Landauer's principle",
+      "entropy exchange",
+      "arrow of time"
+     ]
+    },
+    {
+     "id": "W2090642740",
+     "year": 2010,
+     "title": "Ecological Economic Evaluation Based on Emergy as Embodied Cosmic Exergy: A Historical Study for the Beijing Urban Ecosystem 1978–2004",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "urban ecosystems",
+      "emergy investment ratio",
+      "resource constraints",
+      "environmental impact"
+     ]
+    },
+    {
+     "id": "W2971807526",
+     "year": 2019,
+     "title": "Sustainability Analysis of Low Temperature Solar-Driven Kalina Power Plant Using Emergy Concept",
+     "topic": "Thermodynamic and Exergetic Analyses of Power and Cooling Systems",
+     "field": "Engineering",
+     "keywords": [
+      "Kalina cycle",
+      "low-temperature solar energy",
+      "emergy analysis",
+      "exergy analysis",
+      "distributed generation"
+     ]
+    },
+    {
+     "id": "W7172219331",
+     "year": 2026,
+     "title": "Impacts of carbon source type on metabolic pathways and microbial synergy in the simultaneous anammox and endogenous denitrification process",
+     "topic": "Wastewater Treatment and Nitrogen Removal",
+     "field": "Environmental Science",
+     "keywords": [
+      "glucose",
+      "acetate",
+      "propionate",
+      "nitrogen removal",
+      "microbial synergy"
+     ]
+    },
+    {
+     "id": "W2381257845",
+     "year": 2011,
+     "title": "Green GDP Accounting of Tianjin based on Emergy Analysis",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "green GDP",
+      "emergy analysis",
+      "natural resource consumption",
+      "environmental pollution",
+      "economic sustainability"
+     ]
+    },
+    {
+     "id": "W2580129056",
+     "year": 2017,
+     "title": "ENA-based evaluation of energy supply security: Comparison between the Chinese crude oil and natural gas supply systems",
+     "topic": "Global Energy Security and Policy",
+     "field": "Energy",
+     "keywords": [
+      "energy security",
+      "ecological network analysis",
+      "oil supply",
+      "natural gas supply",
+      "energy import dependence"
+     ]
+    },
+    {
+     "id": "W4292219262",
+     "year": 2014,
+     "title": "Structural vs functional approaches: A first comparison between water framework directive indicators and ENA indices on European estuaries",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "Water Framework Directive",
+      "ecological network analysis",
+      "ecological status assessment",
+      "estuaries",
+      "ecosystem functioning"
+     ]
+    },
+    {
+     "id": "W4292537183",
+     "year": 2022,
+     "title": "The response of the industrial system to the interrelationship approaching to carbon neutrality of carbon sources and sinks from carbon metabolism: Coal chemical case study",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "carbon neutrality",
+      "coal chemical industry",
+      "carbon sinks and sources",
+      "carbon metabolism",
+      "ecological network analysis"
+     ]
+    },
+    {
+     "id": "W2014669302",
+     "year": 2013,
+     "title": "Emergy Evaluation and Economic Performance of Agriculture Circulation System in Beijing Miyun Water Protective Area",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "mushroom cultivation",
+      "emergy sustainability index",
+      "environmental loading ratio",
+      "non-renewable resources"
+     ]
+    },
+    {
+     "id": "W2757312358",
+     "year": 2017,
+     "title": "Stewardship in an urban world : Civic engagement and human–nature relations in the Anthropocene",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "stewardship",
+      "citizen participation",
+      "human-nature relationship",
+      "Anthropocene",
+      "water governance"
+     ]
+    },
+    {
+     "id": "W1491090543",
+     "year": 2012,
+     "title": "Die Zeitschrift Hercynia im digitalen Informationszeitalter",
+     "topic": "Publishing and Scholarly Communication",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "open access publishing",
+      "electronic journals",
+      "Open Journal Systems",
+      "peer review",
+      "journal transition"
+     ]
+    },
+    {
+     "id": "W1995859122",
+     "year": 2014,
+     "title": "Ecology, functioning and management of wetland systems",
+     "topic": "Peatlands and Wetlands Ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "wetland ecology",
+      "wetland management",
+      "wetland conservation",
+      "sustainable use of wetlands",
+      "global change"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"systems ecology\" OR \"emergy analysis\" OR \"emergy accounting\" OR \"emergy evaluation\" OR \"emergy synthesis\" OR (emergy AND Odum) OR \"maximum power principle\" OR (\"ecological network analysis\" NOT \"molecular ecological network\") OR \"energy systems language\" OR \"ecosystem energetics\" OR (\"energy flow\" AND (\"energy budget\" OR \"ecological efficiency\" OR \"ecosystem model\") AND (ecosystem OR community))) NOT (\"social-ecological\" OR resilience OR metabarcoding OR \"green infrastructure\" OR \"species interaction\" OR \"species interactions\")": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"ecosystem energetics\" OR stemmed \"emergy accounting\" OR stemmed \"emergy analysis\" OR stemmed \"emergy evaluation\" OR stemmed \"emergy synthesis\" OR stemmed \"energy systems language\" OR stemmed \"maximum power principle\" OR stemmed \"systems ecology\" OR (stemmed \"ecological network analysis\" NOT stemmed \"molecular ecological network\") OR (Odum AND emergy) OR (stemmed \"energy flow\" AND (stemmed \"ecological efficiency\" OR stemmed \"ecosystem model\" OR stemmed \"energy budget\") AND (community OR ecosystem))) NOT (stemmed \"green infrastructure\" OR stemmed \"social-ecological\" OR stemmed \"species interaction\" OR stemmed \"species interactions\" OR metabarcoding OR resilience));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W122471074",
+     "year": 1979,
+     "title": "Secondary production of the benthos in an estuarine environment",
+     "topic": "Marine Biology and Ecology Research",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "secondary production",
+      "benthic communities",
+      "energy flow",
+      "carbon balance",
+      "macrofauna"
+     ]
+    },
+    {
+     "id": "W236575283",
+     "year": 1977,
+     "title": "Strip mine reclamation: an island biogeographical and ecosystem energetic approach. Progress report, June 1, 1976--May 31, 1977",
+     "topic": "Geology and Environmental Impact Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "strip mine reclamation",
+      "mine spoil",
+      "island biogeography",
+      "ecosystem energetics",
+      "revegetation"
+     ]
+    },
+    {
+     "id": "W2328976255",
+     "year": 1972,
+     "title": "Systems Ecology Systems Analysis and Simulation in Ecology, Vol. I Bernard C. Patten",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "systems analysis",
+      "ecological simulation",
+      "ecological modeling"
+     ]
+    },
+    {
+     "id": "W4253435477",
+     "year": 1972,
+     "title": "Systems Ecology",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecosystems",
+      "ecosystem dynamics"
+     ]
+    },
+    {
+     "id": "W2182274402",
+     "year": 1976,
+     "title": "Mangrove Ecosystem Analysis",
+     "topic": "Coastal wetland ecosystem dynamics",
+     "field": "Environmental Science",
+     "keywords": [
+      "mangroves",
+      "South Florida",
+      "ecosystem modeling",
+      "energy flow model",
+      "research planning"
+     ]
+    },
+    {
+     "id": "W4229490226",
+     "year": 1974,
+     "title": "Introduction",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "seasonal variation",
+      "phenology",
+      "phenological models",
+      "trophic levels",
+      "ecosystem modeling"
+     ]
+    },
+    {
+     "id": "W1980875727",
+     "year": 1979,
+     "title": "Differential CO2 and O2 Benthic Community Metabolism in a Soft-Water Lake",
+     "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+     "field": "Environmental Science",
+     "keywords": [
+      "CO2 accumulation",
+      "hypolimnion",
+      "respiratory quotient",
+      "anaerobic photosynthesis",
+      "anaerobic respiration"
+     ]
+    },
+    {
+     "id": "W4240747154",
+     "year": 1979,
+     "title": "Theoretical Systems Ecology",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "theoretical ecology",
+      "ecological modeling",
+      "population dynamics",
+      "ecosystem dynamics"
+     ]
+    },
+    {
+     "id": "W2408329727",
+     "year": 1966,
+     "title": "Ecosystems, systems ecology, and systems ecologists. ORNL-3957.",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecosystems",
+      "systems ecology"
+     ]
+    },
+    {
+     "id": "W4255131399",
+     "year": 1974,
+     "title": "Beyond systems ecology",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecosystems"
+     ]
+    },
+    {
+     "id": "W2053492384",
+     "year": 1976,
+     "title": "Informational energy flow as an aspect of the ecological efficiency of marine ciliates",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "eco-efficiency",
+      "marine ciliates",
+      "Uronema marinum",
+      "Euplotes vannus",
+      "food quality"
+     ]
+    },
+    {
+     "id": "W2118815149",
+     "year": 1978,
+     "title": "THE INFLUENCE OF CONSTANT AND CYCLIC ACCLIMATION TEMPERATURES ON THE METABOLIC RATES OFPANOPEUS HERBSTIIANDUCA PUGILATOR",
+     "topic": "Physiological and biochemical adaptations",
+     "field": "Environmental Science",
+     "keywords": [
+      "thermal acclimation",
+      "cyclic temperature",
+      "constant temperature",
+      "metabolic rate",
+      "oxygen consumption"
+     ]
+    },
+    {
+     "id": "W2480067689",
+     "year": 1972,
+     "title": "Systems Ecology and the Future of Human Society",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "human society",
+      "future of society",
+      "ecosystems",
+      "sustainability"
+     ]
+    },
+    {
+     "id": "W2775829063",
+     "year": 1961,
+     "title": "Die Dynamik des limnischen Stoff- und Energiehaushaltes",
+     "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+     "field": "Environmental Science",
+     "keywords": [
+      "limnology",
+      "ecosystem dynamics",
+      "energy flow",
+      "material cycling",
+      "information theory"
+     ]
+    },
+    {
+     "id": "W139770127",
+     "year": 1966,
+     "title": "Ecosystems, systems ecology, and systems ecologists",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecosystems",
+      "systems ecology",
+      "ecosystem science"
+     ]
+    },
+    {
+     "id": "W1992600210",
+     "year": 1971,
+     "title": "Aspects of the ecological energetics of the wolf spider Pardosa (Lycosa) lugubris (Walckenaer)",
+     "topic": "Spider Taxonomy and Behavior Studies",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "Pardosa lugubris",
+      "Lycosidae",
+      "energy balance",
+      "respiration",
+      "growth efficiency"
+     ]
+    },
+    {
+     "id": "W2089962783",
+     "year": 1979,
+     "title": "Formal theory of ecosystems",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "theoretical ecology",
+      "ecosystem dynamics"
+     ]
+    },
+    {
+     "id": "W1980815276",
+     "year": 1978,
+     "title": "Human ecology and the quality of life",
+     "topic": "Place Attachment and Urban Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "human ecology",
+      "quality of life",
+      "human well-being",
+      "human ecosystems",
+      "human settlement"
+     ]
+    },
+    {
+     "id": "W4240517965",
+     "year": 1977,
+     "title": "Towards Systematization",
+     "topic": "Electronic Health Records Systems",
+     "field": "Health Professions",
+     "keywords": [
+      "medical informatics",
+      "systematization",
+      "information analysis",
+      "biomedical signal processing",
+      "information logistics"
+     ]
+    },
+    {
+     "id": "W2089494670",
+     "year": 1975,
+     "title": "About “ecological modelling”",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "global ecology",
+      "logistic curve",
+      "systems ecology",
+      "mathematical model",
+      "spatially explicit model"
+     ]
+    },
+    {
+     "id": "W2517326754",
+     "year": 1973,
+     "title": "Techniques for the Study of Soil Fungi",
+     "topic": "Mycorrhizal Fungi and Plant Interactions",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "soil fungi",
+      "soil microbial ecology",
+      "fungal isolation",
+      "spores",
+      "fungal biomass"
+     ]
+    },
+    {
+     "id": "W2839063213",
+     "year": 1977,
+     "title": "Come Meet the White Wrat the Diagnostic Spelling Test: A Modification of the Wide Range Achievement Test, Spelling (Level II)",
+     "topic": "Reading and Literacy Development",
+     "field": "Psychology",
+     "keywords": [
+      "spelling assessment",
+      "Wide Range Achievement Test",
+      "test modification",
+      "spelling instruction"
+     ]
+    },
+    {
+     "id": "W2081548334",
+     "year": 1978,
+     "title": "Systems ecology, people ecology, and the anthropology of fishing communities",
+     "topic": "Anthropological Studies and Insights",
+     "field": "Social Sciences",
+     "keywords": [
+      "systems ecology",
+      "fisheries management",
+      "maritime anthropology",
+      "commercial fishermen",
+      "Fogo Island"
+     ]
+    },
+    {
+     "id": "W2014276954",
+     "year": 1966,
+     "title": "306 Laryngeal Carcinomas: Staging and End Results",
+     "topic": "Head and Neck Cancer Studies",
+     "field": "Medicine",
+     "keywords": [
+      "laryngeal cancer",
+      "tumor staging",
+      "patient demographics"
+     ]
+    },
+    {
+     "id": "W109713777",
+     "year": 1977,
+     "title": "The Use and Effectiveness of Systematic Desensitization and Study Skills Methods in a Test Anxiety Reduction Program",
+     "topic": "Student Stress and Coping",
+     "field": "Psychology",
+     "keywords": [
+      "test anxiety",
+      "systematic desensitization",
+      "study skills",
+      "program effectiveness",
+      "reading instruction"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"ecosystem energetics\" OR stemmed \"emergy accounting\" OR stemmed \"emergy analysis\" OR stemmed \"emergy evaluation\" OR stemmed \"emergy synthesis\" OR stemmed \"energy systems language\" OR stemmed \"maximum power principle\" OR stemmed \"systems ecology\" OR (stemmed \"ecological network analysis\" NOT stemmed \"molecular ecological network\") OR (Odum AND emergy) OR (stemmed \"energy flow\" AND (stemmed \"ecological efficiency\" OR stemmed \"ecosystem model\" OR stemmed \"energy budget\") AND (community OR ecosystem))) NOT (stemmed \"green infrastructure\" OR stemmed \"social-ecological\" OR stemmed \"species interaction\" OR stemmed \"species interactions\" OR metabarcoding OR resilience));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W200087868",
+     "year": 1994,
+     "title": "Chapter 18 Money and Energy Analysis of Coastal Lagoon Resources",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "Lagoa dos Patos",
+      "renewable energy",
+      "ecological economics",
+      "resource valuation"
+     ]
+    },
+    {
+     "id": "W2554893878",
+     "year": 1999,
+     "title": "1990년대 초반 복식유행에 나타난 에콜로지 이미지",
+     "topic": "Cultural and Historical Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "fashion trends",
+      "1990s fashion",
+      "sustainable fashion",
+      "sustainable design",
+      "recycling"
+     ]
+    },
+    {
+     "id": "W200856188",
+     "year": 1991,
+     "title": "Interactive Modeling and Simulation of Environmental Systems on Workstations",
+     "topic": "Simulation Techniques and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "interactive modeling",
+      "environmental systems",
+      "simulation",
+      "workstations",
+      "systems ecology"
+     ]
+    },
+    {
+     "id": "W4300212961",
+     "year": 1994,
+     "title": "REVIEW AND COMPARISON OF GOAL FUNCTIONS IN SYSTEM ECOLOGY",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "goal function",
+      "systems ecology",
+      "goal modeling"
+     ]
+    },
+    {
+     "id": "W2028733707",
+     "year": 1984,
+     "title": "A simulation analysis of continental shelf food webs",
+     "topic": "Marine and coastal ecosystems",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "energy flow",
+      "phytoplankton grazing",
+      "zooplankton",
+      "detritus",
+      "dissolved organic matter"
+     ]
+    },
+    {
+     "id": "W2061058442",
+     "year": 1996,
+     "title": "Environmental cost and steady state: the problem of adiabaticity in the emergy value",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy",
+      "exergy",
+      "adiabatic corrections",
+      "environmental costs",
+      "steady state"
+     ]
+    },
+    {
+     "id": "W1995556309",
+     "year": 1980,
+     "title": "Prospects for Integrated Pest Management of the Sea Lamprey (Petromyzon marinus)",
+     "topic": "Fish Ecology and Management Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "sea lamprey",
+      "integrated pest management",
+      "Great Lakes",
+      "invasive species management",
+      "population dynamics"
+     ]
+    },
+    {
+     "id": "W4239266163",
+     "year": 1984,
+     "title": "Systems Ecology: An Introduction. Environmental Science and Technology.Howard T. Odum , Robert L. Metcalf , Werner Stumm",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecosystems",
+      "environmental science",
+      "environmental technology",
+      "ecological modeling"
+     ]
+    },
+    {
+     "id": "W2774208577",
+     "year": 1995,
+     "title": "Emergy evaluations of and limits to forest production",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "forest production"
+     ]
+    },
+    {
+     "id": "W2329741265",
+     "year": 1998,
+     "title": "A Cautionary Note on Measuring Protistan Bacterivory by Acid Lysozyme",
+     "topic": "Protist diversity and phylogeny",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "N-acetyl-beta-D-glucosaminidase",
+      "chitin digestion",
+      "peptidoglycan hydrolysis",
+      "dissolved organic compounds",
+      "protozoan grazing"
+     ]
+    },
+    {
+     "id": "W4249803018",
+     "year": 1980,
+     "title": "Systems Ecology. Benchmark Papers in Ecology/9.H. H. Shugart , R. V. O'Neill",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecological modeling",
+      "ecosystem dynamics",
+      "population dynamics",
+      "mathematical ecology"
+     ]
+    },
+    {
+     "id": "W791252621",
+     "year": 1996,
+     "title": "The Estimation of Carrying Capacity in Deukryang Bay by EMERGY Analysis",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "carrying capacity",
+      "mariculture",
+      "emergy analysis",
+      "emergy investment ratio",
+      "shellfish production"
+     ]
+    },
+    {
+     "id": "W2375409832",
+     "year": 1998,
+     "title": "A STUDY ON EMERGY EVALUATION AND SUSTAINABLEDEVELOPMENT OF TIBETAN ECO ECONOMIC SYSTEM",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "eco-economy",
+      "sustainable development",
+      "Tibet"
+     ]
+    },
+    {
+     "id": "W147091206",
+     "year": 1999,
+     "title": "Criteria for the a-biotic and biotic realm: environment and ecology",
+     "topic": "Sustainable Agricultural Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable landscape management",
+      "rural landscape",
+      "environmental criteria",
+      "organic farming",
+      "biodiversity"
+     ]
+    },
+    {
+     "id": "W2068785900",
+     "year": 1993,
+     "title": "Cause-Effect Relationships in Energy Flow, Trophic Structure, and Interspecific Interactions",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "trophic structure",
+      "energy transfer efficiency",
+      "species interactions",
+      "predator-prey interactions",
+      "competition (biology)"
+     ]
+    },
+    {
+     "id": "W350684666",
+     "year": 1993,
+     "title": "Biosphere 2 and the Study of Human/Ecosystem Dynamics",
+     "topic": "Earth Systems and Cosmic Evolution",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "Biosphere 2",
+      "closed ecological systems",
+      "ecological management",
+      "systems ecology",
+      "environmental education"
+     ]
+    },
+    {
+     "id": "W125637591",
+     "year": 1985,
+     "title": "Description of MSNUCY, a computer model combining interspecific interactions with nutrient cycling",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "species interactions",
+      "nutrient cycling",
+      "population dynamics",
+      "food webs",
+      "species turnover"
+     ]
+    },
+    {
+     "id": "W2300761314",
+     "year": 1983,
+     "title": "Decade of redesign: building on what we've learned",
+     "topic": "Building Energy and Comfort Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "building energy efficiency",
+      "energy design",
+      "building energy performance standards",
+      "energy management systems",
+      "heat recovery"
+     ]
+    },
+    {
+     "id": "W2071701654",
+     "year": 1999,
+     "title": "The Application of Mass and Energy Conservation Laws in Physiologically Structured Population Models of Heterotrophic Organisms",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "physiologically structured population models",
+      "heterotrophs",
+      "mass conservation",
+      "energy conservation (physics)",
+      "dynamic energy budget"
+     ]
+    },
+    {
+     "id": "W2092999630",
+     "year": 1992,
+     "title": "Friedrich Recknagel: Applied Systems Ecology. Approach and Case Studies in Aquatic Ecology.‐138 S., 61 Abbildungen, 6 Tabellen, Berlin; Akademie Verlag 1989, ISBN 3‐05‐500475‐2. DM 25,—",
+     "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+     "field": "Environmental Science",
+     "keywords": [
+      "aquatic ecology",
+      "ecosystem management",
+      "case studies"
+     ]
+    },
+    {
+     "id": "W2055368915",
+     "year": 1997,
+     "title": "An informational synthesis of ecosystem structure and function",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "ascendency",
+      "ecological succession",
+      "ecosystem dynamics",
+      "conditional probability",
+      "trophic flows"
+     ]
+    },
+    {
+     "id": "W335061623",
+     "year": 1982,
+     "title": "Systems ecology",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecosystems",
+      "ecosystem modeling"
+     ]
+    },
+    {
+     "id": "W317026414",
+     "year": 1984,
+     "title": "Systems ecology, An Introduction",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "systems ecology",
+      "ecosystems",
+      "ecosystem modeling"
+     ]
+    },
+    {
+     "id": "W2047587299",
+     "year": 1992,
+     "title": "Respiration and energetics in mussels (Mytilus edulis L.) cultured in the White Sea",
+     "topic": "Marine Bivalve and Aquaculture Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "Mytilus edulis",
+      "mussel farming",
+      "respiration rate",
+      "energy balance",
+      "seasonal variation"
+     ]
+    },
+    {
+     "id": "W220602333",
+     "year": 1989,
+     "title": "Cropping Systems: Ecology and Management",
+     "topic": "Agronomic Practices and Intercropping Systems",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "cropping systems",
+      "nitrate leaching",
+      "groundwater contamination",
+      "nitrogen use efficiency",
+      "intercropping"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"ecosystem energetics\" OR stemmed \"emergy accounting\" OR stemmed \"emergy analysis\" OR stemmed \"emergy evaluation\" OR stemmed \"emergy synthesis\" OR stemmed \"energy systems language\" OR stemmed \"maximum power principle\" OR stemmed \"systems ecology\" OR (stemmed \"ecological network analysis\" NOT stemmed \"molecular ecological network\") OR (Odum AND emergy) OR (stemmed \"energy flow\" AND (stemmed \"ecological efficiency\" OR stemmed \"ecosystem model\" OR stemmed \"energy budget\") AND (community OR ecosystem))) NOT (stemmed \"green infrastructure\" OR stemmed \"social-ecological\" OR stemmed \"species interaction\" OR stemmed \"species interactions\" OR metabarcoding OR resilience));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7162301801",
+     "year": 2026,
+     "title": "Trade-offs and synergies in food and oil security with sustainable agricultural development goals: An emergy-based comparative evaluation of six rice-rape rotation systems in the middle and lower reaches of the Yangtze River",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "rice-rapeseed rotation",
+      "DSR",
+      "transplanted rice",
+      "emergy analysis",
+      "sustainable agricultural development"
+     ]
+    },
+    {
+     "id": "W2074075696",
+     "year": 2012,
+     "title": "Effect of invasive species on the structure and function of the Sylt-Rømø Bight ecosystem, northern Wadden Sea, over three time periods",
+     "topic": "Marine Ecology and Invasive Species",
+     "field": "Environmental Science",
+     "keywords": [
+      "invasive species",
+      "Crassostrea gigas",
+      "Austrominius modestus",
+      "Semibalanus balanoides",
+      "Balanus crenatus"
+     ]
+    },
+    {
+     "id": "W2488615497",
+     "year": 2005,
+     "title": "How to measure the sustainability of an area: the SPIn-Eco project of the province of Siena",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability indicators",
+      "emergy analysis",
+      "ecological footprint",
+      "greenhouse gas balance",
+      "CO2 emissions"
+     ]
+    },
+    {
+     "id": "W2161455824",
+     "year": 2015,
+     "title": "Emergy-based sustainability assessment of different energy options for green buildings",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "sustainable construction",
+      "HVAC systems",
+      "energy supply options",
+      "environmental impact assessment"
+     ]
+    },
+    {
+     "id": "W1560439275",
+     "year": 2012,
+     "title": "Emergy Analysis of Sustainability of Eco-economic System in Sichuan's Baisha River Valley",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "sustainable development",
+      "ecological-economic systems",
+      "environmental loading ratio",
+      "regional development potential"
+     ]
+    },
+    {
+     "id": "W2092602498",
+     "year": 2012,
+     "title": "Networking: a community approach to invaders and their parasites",
+     "topic": "Ecology and Vegetation Dynamics Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "invasive species",
+      "Harmonia axyridis",
+      "host-parasite interactions",
+      "ecological networks",
+      "enemy release hypothesis"
+     ]
+    },
+    {
+     "id": "W3141509987",
+     "year": 2014,
+     "title": "Emergy evaluation of the contribution of irrigation water, and its utilization, in three agricultural systems in China",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "irrigation water",
+      "rice production",
+      "wheat production",
+      "agricultural systems"
+     ]
+    },
+    {
+     "id": "W2363067487",
+     "year": 2012,
+     "title": "Ecoefficiency of Nanjing City Based on Emergy Analysis——A Case Study in Nanjing",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "eco-efficiency",
+      "emergy analysis",
+      "Nanjing",
+      "sustainable development",
+      "metabolic flux"
+     ]
+    },
+    {
+     "id": "W2032333456",
+     "year": 2011,
+     "title": "Emergy-based Ecological Economic Evaluation of Beijing Urban Ecosystem",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "urban ecosystems",
+      "urban metabolism",
+      "environmental sustainability",
+      "non-renewable resource consumption"
+     ]
+    },
+    {
+     "id": "W2364628392",
+     "year": 2013,
+     "title": "Advances in Emergy Analysis for Overall Efficiency of Agro-ecosystems",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "agroecosystems",
+      "overall efficiency",
+      "energy analysis",
+      "ecological footprint"
+     ]
+    },
+    {
+     "id": "W2580671216",
+     "year": 2016,
+     "title": "Contingency in Postsituationist Architecture",
+     "topic": "Architecture, Modernity, and Design",
+     "field": "Engineering",
+     "keywords": [
+      "contingency",
+      "relativity",
+      "architectural practice",
+      "spacetime",
+      "non-Euclidean geometry"
+     ]
+    },
+    {
+     "id": "W2373708234",
+     "year": 2015,
+     "title": "SUSTAINABILITY OF OASIS AGRICULTURAL ECO- ECONOMIC SYSTEM IN YUTIAN COUNTY ON EMERGY ANALYSIS",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "oasis agriculture",
+      "sustainability assessment",
+      "emergy analysis",
+      "soil erosion",
+      "environmental loading ratio"
+     ]
+    },
+    {
+     "id": "W7172221076",
+     "year": 2026,
+     "title": "The Evolutionary Frameworks Project - The 15 Frameworks",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "theoretical framework",
+      "evolutionary biology",
+      "metabolism",
+      "biophysics",
+      "behavioral adaptation"
+     ]
+    },
+    {
+     "id": "W2173346830",
+     "year": 2004,
+     "title": "Introduction to Ecosystem Modeling in Cobscook Bay, Maine: A Boreal, Macrotidal Estuary",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "Cobscook Bay",
+      "ecosystem modeling",
+      "emergy analysis",
+      "macrotidal estuary",
+      "Bay of Fundy"
+     ]
+    },
+    {
+     "id": "W7166315279",
+     "year": 2026,
+     "title": "CosmosBeating • The Noise - CBtN IV — Consciousness",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "noise",
+      "information dynamics",
+      "Landauer's principle",
+      "entropy exchange",
+      "arrow of time"
+     ]
+    },
+    {
+     "id": "W7172219331",
+     "year": 2026,
+     "title": "Impacts of carbon source type on metabolic pathways and microbial synergy in the simultaneous anammox and endogenous denitrification process",
+     "topic": "Wastewater Treatment and Nitrogen Removal",
+     "field": "Environmental Science",
+     "keywords": [
+      "glucose",
+      "acetate",
+      "propionate",
+      "nitrogen removal",
+      "microbial synergy"
+     ]
+    },
+    {
+     "id": "W2381257845",
+     "year": 2011,
+     "title": "Green GDP Accounting of Tianjin based on Emergy Analysis",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "green GDP",
+      "emergy analysis",
+      "natural resource consumption",
+      "environmental pollution",
+      "economic sustainability"
+     ]
+    },
+    {
+     "id": "W2580129056",
+     "year": 2017,
+     "title": "ENA-based evaluation of energy supply security: Comparison between the Chinese crude oil and natural gas supply systems",
+     "topic": "Global Energy Security and Policy",
+     "field": "Energy",
+     "keywords": [
+      "energy security",
+      "ecological network analysis",
+      "oil supply",
+      "natural gas supply",
+      "energy import dependence"
+     ]
+    },
+    {
+     "id": "W4292537183",
+     "year": 2022,
+     "title": "The response of the industrial system to the interrelationship approaching to carbon neutrality of carbon sources and sinks from carbon metabolism: Coal chemical case study",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "carbon neutrality",
+      "coal chemical industry",
+      "carbon sinks and sources",
+      "carbon metabolism",
+      "ecological network analysis"
+     ]
+    },
+    {
+     "id": "W2014669302",
+     "year": 2013,
+     "title": "Emergy Evaluation and Economic Performance of Agriculture Circulation System in Beijing Miyun Water Protective Area",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "mushroom cultivation",
+      "emergy sustainability index",
+      "environmental loading ratio",
+      "non-renewable resources"
+     ]
+    },
+    {
+     "id": "W1491090543",
+     "year": 2012,
+     "title": "Die Zeitschrift Hercynia im digitalen Informationszeitalter",
+     "topic": "Publishing and Scholarly Communication",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "open access publishing",
+      "electronic journals",
+      "Open Journal Systems",
+      "peer review",
+      "journal transition"
+     ]
+    },
+    {
+     "id": "W1995859122",
+     "year": 2014,
+     "title": "Ecology, functioning and management of wetland systems",
+     "topic": "Peatlands and Wetlands Ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "wetland ecology",
+      "wetland management",
+      "wetland conservation",
+      "sustainable use of wetlands",
+      "global change"
+     ]
+    },
+    {
+     "id": "W4395048499",
+     "year": 2024,
+     "title": "Planetary Energy Flow and Entropy Production Rate by Earth from 2002 to 2023",
+     "topic": "Earth Systems and Cosmic Evolution",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "entropy production rate",
+      "maximum power principle",
+      "maximum entropy production",
+      "Ceres",
+      "MODIS"
+     ]
+    },
+    {
+     "id": "W3214435326",
+     "year": 2021,
+     "title": "Emergy Mapping of Renewable Energy Sources in Korea",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "emergy analysis",
+      "renewable energy",
+      "renewable energy policy",
+      "Korea"
+     ]
+    },
+    {
+     "id": "W2019669539",
+     "year": 2013,
+     "title": "Sustainability of holistic and conventional cattle ranching in the seasonally dry tropics of Chiapas, Mexico",
+     "topic": "Sustainable Agricultural Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "holistic management",
+      "cattle ranching",
+      "sustainability",
+      "emergy analysis",
+      "rotational grazing"
+     ]
+    }
+   ]
+  }
+ }
+}

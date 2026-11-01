@@ -1,0 +1,2054 @@
+{
+ "\"catastrophe theory\" OR \"cusp catastrophe\" OR \"elementary catastrophe\" OR \"elementary catastrophes\" OR \"butterfly catastrophe\" OR \"swallowtail catastrophe\"": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"butterfly catastrophe\" OR stemmed \"catastrophe theory\" OR stemmed \"cusp catastrophe\" OR stemmed \"elementary catastrophe\" OR stemmed \"elementary catastrophes\" OR stemmed \"swallowtail catastrophe\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2043875958",
+     "year": 1978,
+     "title": "A theory of the onset of solar eruptive processes",
+     "topic": "Solar and Space Plasma Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "solar flares",
+      "eruptive prominences",
+      "catastrophe theory",
+      "solar magnetic fields"
+     ]
+    },
+    {
+     "id": "W940404974",
+     "year": 1975,
+     "title": "Pictures of the seven elementary catastrophes",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe",
+      "catastrophe theory",
+      "bifurcation",
+      "dynamical systems"
+     ]
+    },
+    {
+     "id": "W2493483337",
+     "year": 1975,
+     "title": "Further reading – literature on catastrophe theory",
+     "topic": "Mathematical Dynamics and Fractals",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W2069791582",
+     "year": 1976,
+     "title": "Catastrophes and molecular collisions",
+     "topic": "Quantum chaos and dynamical systems",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "catastrophe theory",
+      "caustics",
+      "umbilics",
+      "uniform asymptotic approximation",
+      "atom-surface collisions"
+     ]
+    },
+    {
+     "id": "W2067086968",
+     "year": 1978,
+     "title": "The structure and evolution of flow fields and other vector fields",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "singularities of vector fields",
+      "catastrophe theory",
+      "fold structures",
+      "cusps",
+      "Papilionidae"
+     ]
+    },
+    {
+     "id": "W1984705937",
+     "year": 1978,
+     "title": "Reliability Analysis of the Elementary Catastrophe Theory Model of Muscle Contraction",
+     "topic": "Muscle activation and electromyography studies",
+     "field": "Engineering",
+     "keywords": [
+      "muscle contraction",
+      "reliability analysis",
+      "smooth muscle"
+     ]
+    },
+    {
+     "id": "W2038246463",
+     "year": 1978,
+     "title": "Catastrophe theory as applied to the social and biological sciences: A critique",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W2286701891",
+     "year": 1975,
+     "title": "Catastrophe Theory: A reply to thom",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory",
+      "René Thom",
+      "bifurcation theory",
+      "smooth dynamical systems",
+      "singularities"
+     ]
+    },
+    {
+     "id": "W2079361017",
+     "year": 1976,
+     "title": "Lee-Wick states as an example in Thom's catstrophe theory",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "cusp catastrophe",
+      "catastrophe theory",
+      "stability theory",
+      "renormalization theory"
+     ]
+    },
+    {
+     "id": "W2796786199",
+     "year": 1979,
+     "title": "Catastrophe Theory and Its Applications.",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W2035831251",
+     "year": 1976,
+     "title": "A variational theory for high Rydberg Stark ionization threshold scaling laws in atomic hydrogen",
+     "topic": "Atomic and Molecular Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Rydberg states",
+      "atomic hydrogen",
+      "critical field",
+      "catastrophe theory",
+      "law of corresponding states"
+     ]
+    },
+    {
+     "id": "W4237976617",
+     "year": 1975,
+     "title": "Catastrophe theory",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "nonlinear dynamics",
+      "qualitative theory of differential equations"
+     ]
+    },
+    {
+     "id": "W1987716992",
+     "year": 1977,
+     "title": "The control of ciliary movements: An application of the cusp catastrophe",
+     "topic": "Genetic and Kidney Cyst Diseases",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "ciliary beating",
+      "cusp catastrophe",
+      "axoneme",
+      "ATP dependence"
+     ]
+    },
+    {
+     "id": "W1596644596",
+     "year": 1975,
+     "title": "The revival of cities in medieval Europe",
+     "topic": "Historical Economic and Social Studies",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban expansion",
+      "medieval towns",
+      "early Middle Ages",
+      "trade",
+      "communication"
+     ]
+    },
+    {
+     "id": "W2313917078",
+     "year": 1977,
+     "title": "Catatrophe Theory: A Collective Bargaining Application.",
+     "topic": "Labor Movements and Unions",
+     "field": "Social Sciences",
+     "keywords": [
+      "catastrophe theory",
+      "collective bargaining",
+      "cusp catastrophe"
+     ]
+    },
+    {
+     "id": "W4244558301",
+     "year": 1977,
+     "title": "Catastrophe Theory",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "nonlinear dynamics",
+      "equilibrium stability"
+     ]
+    },
+    {
+     "id": "W2754105422",
+     "year": 1974,
+     "title": "Catastrophe Theory and the Problem of Stellar Collapse",
+     "topic": "Relativity and Gravitational Theory",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "catastrophe theory",
+      "stellar collapse",
+      "unstable equilibrium",
+      "Chandrasekhar limit",
+      "white dwarfs"
+     ]
+    },
+    {
+     "id": "W4246743304",
+     "year": 1978,
+     "title": "Catastrophe theory",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W622210006",
+     "year": 1975,
+     "title": "The Theory and Application of Differential Games : Proceedings of the NATO Advanced Study Institute held at the University of Warwick, Coventry, England, 27 August-6 September, 1974",
+     "topic": "Guidance and Control Systems",
+     "field": "Engineering",
+     "keywords": [
+      "differential games",
+      "zero-sum games",
+      "stochastic differential games",
+      "multiplayer games",
+      "cooperative differential games"
+     ]
+    },
+    {
+     "id": "W2063638605",
+     "year": 1974,
+     "title": "Human parotid α-amylase—A test of the error theory of aging",
+     "topic": "Genetics, Aging, and Longevity in Model Organisms",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "enzyme activity",
+      "salivary enzymes",
+      "aging",
+      "heat-labile enzyme",
+      "enzyme defects"
+     ]
+    },
+    {
+     "id": "W2145454079",
+     "year": 1977,
+     "title": "On Legendre transformations and elementary catastrophes",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "Legendre transform",
+      "nonlinear elasticity",
+      "non-convex optimization",
+      "bifurcation theory"
+     ]
+    },
+    {
+     "id": "W2085827327",
+     "year": 1978,
+     "title": "A Dialectical Approach in Geography",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "dialectical logic",
+      "dialectics",
+      "qualitative change",
+      "fuzzy set theory",
+      "catastrophe theory"
+     ]
+    },
+    {
+     "id": "W2269647555",
+     "year": 1979,
+     "title": "Some illustrations of catastrophe theory applied to urban retailing structures",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "catastrophe theory",
+      "urban retail",
+      "retail structure",
+      "store location",
+      "urban land use"
+     ]
+    },
+    {
+     "id": "W1987209996",
+     "year": 1974,
+     "title": "DISCUSSION PAPER: CELLULAR DIFFERENTIATION AND CATASTROPHE THEORY*",
+     "topic": "Developmental Biology and Gene Regulation",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "cell differentiation",
+      "catastrophe theory",
+      "cell fate determination",
+      "morphogenesis"
+     ]
+    },
+    {
+     "id": "W1979954968",
+     "year": 1979,
+     "title": "A classification of phase diagrams by means of “Elementary” Catastrophe Theory (ECT) II",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "phase diagram",
+      "Landau theory",
+      "critical end point",
+      "tricritical point",
+      "symmetry breaking"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"butterfly catastrophe\" OR stemmed \"catastrophe theory\" OR stemmed \"cusp catastrophe\" OR stemmed \"elementary catastrophe\" OR stemmed \"elementary catastrophes\" OR stemmed \"swallowtail catastrophe\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2001325314",
+     "year": 1994,
+     "title": "Bifurcations of steady states in systems with rolling under constant force perturbations",
+     "topic": "Dynamics and Control of Mechanical Systems",
+     "field": "Engineering",
+     "keywords": [
+      "symmetry defects",
+      "bifurcation set",
+      "cusp catastrophe",
+      "swallowtail catastrophe",
+      "butterfly catastrophe"
+     ]
+    },
+    {
+     "id": "W7135790535",
+     "year": 1991,
+     "title": "Discontinuous oscillations: A link between catastrophe theory and non-linear dynamics",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory",
+      "nonlinear dynamics",
+      "bifurcation theory",
+      "limit cycles"
+     ]
+    },
+    {
+     "id": "W2585498523",
+     "year": 1985,
+     "title": "Catastrophe theory",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "smooth dynamical systems",
+      "singularities",
+      "qualitative theory of differential equations"
+     ]
+    },
+    {
+     "id": "W4300616267",
+     "year": 1987,
+     "title": "Scattering from Thin Wire Structures.",
+     "topic": "Electromagnetic Scattering and Analysis",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "plane wave scattering",
+      "geometrical theory of diffraction",
+      "caustics",
+      "catastrophe theory",
+      "bistatic scattering"
+     ]
+    },
+    {
+     "id": "W4248146916",
+     "year": 1994,
+     "title": "Catastrophe theory",
+     "topic": "Mathematical Dynamics and Fractals",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "nonlinear dynamics",
+      "smooth dynamical systems"
+     ]
+    },
+    {
+     "id": "W4396512642",
+     "year": 1993,
+     "title": "CATASTROPHE THEORY AND SOCIAL SCIENCE",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "catastrophe theory",
+      "philosophy of mathematics",
+      "social science methodology",
+      "structural stability",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W2041838875",
+     "year": 1986,
+     "title": "The transient wave fields in the vicinity of the cuspoid caustics",
+     "topic": "Acoustic Wave Phenomena Research",
+     "field": "Engineering",
+     "keywords": [
+      "caustics",
+      "catastrophe theory",
+      "acoustic focusing",
+      "fold catastrophe",
+      "cusp catastrophe"
+     ]
+    },
+    {
+     "id": "W2037485371",
+     "year": 1994,
+     "title": "Reaction of the organism to stress: The survival attractor concept",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "stress response",
+      "catastrophe theory",
+      "bifurcation set",
+      "cusps",
+      "saddle-node bifurcation"
+     ]
+    },
+    {
+     "id": "W2476724733",
+     "year": 1984,
+     "title": "Describing Multijoint Coordination: Preliminary Investigation with Nonhandicapped, Cerebral Palsied, and Elderly Individuals",
+     "topic": "Motor Control and Adaptation",
+     "field": "Neuroscience",
+     "keywords": [
+      "lower limb kinematics",
+      "cerebral palsy",
+      "older adults",
+      "movement space",
+      "catastrophe theory"
+     ]
+    },
+    {
+     "id": "W1970740625",
+     "year": 1988,
+     "title": "Field Effects in Nematic Liquid Crystals in Terms of Catastrophe Theory",
+     "topic": "Liquid Crystal Research Advancements",
+     "field": "Materials Science",
+     "keywords": [
+      "nematic liquid crystals",
+      "field effect",
+      "catastrophe theory",
+      "tilted magnetic field",
+      "stable solutions"
+     ]
+    },
+    {
+     "id": "W2802426319",
+     "year": 1984,
+     "title": "A Breaking Model for Progressive Waves of Permanent Type",
+     "topic": "Nonlinear Waves and Solitons",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "wave breaking",
+      "Hamiltonian systems",
+      "variational principle",
+      "catastrophe theory",
+      "Korteweg-de Vries equation"
+     ]
+    },
+    {
+     "id": "W583588967",
+     "year": 1994,
+     "title": "English Historical Linguistics 1992",
+     "topic": "Linguistics and language evolution",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "historical linguistics of English",
+      "syntactic change",
+      "catastrophe theory",
+      "morphology and syntax",
+      "English language varieties"
+     ]
+    },
+    {
+     "id": "W1989743233",
+     "year": 1982,
+     "title": "Catastrophe Theory Models of Chip Formation",
+     "topic": "Advanced machining processes and optimization",
+     "field": "Engineering",
+     "keywords": [
+      "chip formation",
+      "catastrophe theory",
+      "cusp catastrophe",
+      "shear energy",
+      "workpiece deformation"
+     ]
+    },
+    {
+     "id": "W1497096017",
+     "year": 1980,
+     "title": "Handbook of applicable mathematics",
+     "topic": "Mathematics and Applications",
+     "field": "Mathematics",
+     "keywords": [
+      "geometry",
+      "trigonometry",
+      "solid geometry",
+      "spherical trigonometry",
+      "curve drawing"
+     ]
+    },
+    {
+     "id": "W1522284855",
+     "year": 1992,
+     "title": "Applications of Whitney’s Theory",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory"
+     ]
+    },
+    {
+     "id": "W2166581648",
+     "year": 1981,
+     "title": "Strategy for computer-generated theoretical and quantum chemical prediction of toxicity and toxicology (and pharmacology in general)",
+     "topic": "Computational Drug Discovery Methods",
+     "field": "Computer Science",
+     "keywords": [
+      "toxicity prediction",
+      "toxicology",
+      "catastrophe theory",
+      "systems analysis",
+      "control theory"
+     ]
+    },
+    {
+     "id": "W2551048565",
+     "year": 1982,
+     "title": "1. Applied catastrophe theory",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "catastrophe theory"
+     ]
+    },
+    {
+     "id": "W2007002829",
+     "year": 1999,
+     "title": "Catastrophe theory: Application of nonlinear dynamics to assault victim responses",
+     "topic": "Sexual Assault and Victimization Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "catastrophe theory",
+      "nonlinear dynamics",
+      "blame",
+      "verbal abuse",
+      "gender differences"
+     ]
+    },
+    {
+     "id": "W2085007120",
+     "year": 1985,
+     "title": "Analysis of structural stability of aquatic ecosystems as an aid for ecosystem control",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "structural stability",
+      "aquatic ecosystems",
+      "catastrophe theory",
+      "ecosystem management",
+      "water quality management"
+     ]
+    },
+    {
+     "id": "W2054088874",
+     "year": 1988,
+     "title": "Power system steady state stability assessment using catastrophe theory",
+     "topic": "Power System Optimization and Stability",
+     "field": "Engineering",
+     "keywords": [
+      "catastrophe theory",
+      "online stability assessment",
+      "bifurcation analysis",
+      "jump phenomena"
+     ]
+    },
+    {
+     "id": "W2947669249",
+     "year": 1983,
+     "title": "Materials for academic staff development : a study of an innovation",
+     "topic": "Innovation Diffusion and Forecasting",
+     "field": "Decision Sciences",
+     "keywords": [
+      "academic staff development",
+      "innovation adoption",
+      "behaviour models",
+      "macroscopic model",
+      "micromodels"
+     ]
+    },
+    {
+     "id": "W3124027906",
+     "year": 1981,
+     "title": "Book-Review - an Introduction to Catastrophe Theory",
+     "topic": "Solar and Space Plasma Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "nonlinear dynamics",
+      "dynamical systems"
+     ]
+    },
+    {
+     "id": "W4251260031",
+     "year": 1999,
+     "title": "Typical Integrals of Catastrophe Theory",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory",
+      "caustics",
+      "normal forms"
+     ]
+    },
+    {
+     "id": "W1663682993",
+     "year": 1995,
+     "title": "Shapes and stability of algebraic nuclear models",
+     "topic": "Nuclear physics research studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "interacting boson model",
+      "coherent states",
+      "energy surface",
+      "catastrophe theory",
+      "cusp catastrophe"
+     ]
+    },
+    {
+     "id": "W2058036911",
+     "year": 1982,
+     "title": "A Stability Criterion for Many Parameter Equilibrium Families",
+     "topic": "Black Holes and Theoretical Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "stability criteria",
+      "cusp catastrophe",
+      "black hole equilibrium",
+      "thermodynamic phases"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"butterfly catastrophe\" OR stemmed \"catastrophe theory\" OR stemmed \"cusp catastrophe\" OR stemmed \"elementary catastrophe\" OR stemmed \"elementary catastrophes\" OR stemmed \"swallowtail catastrophe\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3016452767",
+     "year": 2025,
+     "title": "Phonon Reflection from Crystal Interfaces and the Kapitza Problem",
+     "topic": "Thermal properties of materials",
+     "field": "Materials Science",
+     "keywords": [
+      "phonon reflection",
+      "Kapitza conductance",
+      "sapphire",
+      "liquid helium",
+      "elastic wave reflection"
+     ]
+    },
+    {
+     "id": "W1482875074",
+     "year": 2015,
+     "title": "Study on Rock Mass Stability Criterion Based on Catastrophe Theory",
+     "topic": "Rock Mechanics and Modeling",
+     "field": "Engineering",
+     "keywords": [
+      "rock mass stability",
+      "catastrophe theory",
+      "stability criteria",
+      "slope stability",
+      "nonlinear instability"
+     ]
+    },
+    {
+     "id": "W127725527",
+     "year": 2001,
+     "title": "A Cusp Catastrophe Analysis of Changes to Adolescent Smoking Behaviour in Response to Smoking Prevention Programs",
+     "topic": "Smoking Behavior and Cessation",
+     "field": "Medicine",
+     "keywords": [
+      "adolescent smoking",
+      "smoking prevention programs",
+      "cusp catastrophe model",
+      "nonlinear dynamics",
+      "intervention efficacy"
+     ]
+    },
+    {
+     "id": "W1490713447",
+     "year": 2002,
+     "title": "Understanding and Modeling the Evolution of Critical Points under Gaussian Blurring",
+     "topic": "Image and Signal Denoising Methods",
+     "field": "Computer Science",
+     "keywords": [
+      "Gaussian scale space",
+      "critical points",
+      "catastrophe theory",
+      "image segmentation",
+      "MRI images"
+     ]
+    },
+    {
+     "id": "W2036322193",
+     "year": 2014,
+     "title": "Unraveling reaction mechanisms by means of Quantum Chemical Topology Analysis",
+     "topic": "Advanced Chemical Physics Studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "electron localization function",
+      "catastrophe theory",
+      "reaction mechanism",
+      "chemical bonding",
+      "chemical reactivity"
+     ]
+    },
+    {
+     "id": "W1200394947",
+     "year": 2015,
+     "title": "A comparison between index of entropy and catastrophe theory methods for mapping groundwater potential in an arid region",
+     "topic": "Groundwater and Watershed Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "groundwater potential mapping",
+      "entropy index",
+      "catastrophe theory",
+      "weighted linear combination",
+      "slope"
+     ]
+    },
+    {
+     "id": "W2626450296",
+     "year": 2017,
+     "title": "Predicting bankruptcy and catastrophic loss: A portfolio approach",
+     "topic": "Financial Distress and Bankruptcy Prediction",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "bankruptcy prediction",
+      "catastrophic losses",
+      "cusp catastrophe model",
+      "stock returns",
+      "portfolio risk"
+     ]
+    },
+    {
+     "id": "W1585769187",
+     "year": 2020,
+     "title": "Catastrophe Theory as a Model for Change in Fluvial Systems",
+     "topic": "Hydrology and Sediment Transport Processes",
+     "field": "Environmental Science",
+     "keywords": [
+      "catastrophe theory",
+      "river systems",
+      "cusp catastrophe",
+      "singularities",
+      "abrupt change"
+     ]
+    },
+    {
+     "id": "W4366834701",
+     "year": 2021,
+     "title": "Analysis of catastrophic instability of roof-rib pillar support system under backfill mining",
+     "topic": "Geomechanics and Mining Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "backfill mining",
+      "failure mechanisms",
+      "catastrophe theory",
+      "stope stability",
+      "structural parameter optimization"
+     ]
+    },
+    {
+     "id": "W4239354168",
+     "year": 2005,
+     "title": "Catastrophe Theory",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "smooth dynamical systems",
+      "singularities",
+      "qualitative theory of differential equations"
+     ]
+    },
+    {
+     "id": "W4225105457",
+     "year": 2022,
+     "title": "Towards high photon density for Compton scattering by spectral chirp",
+     "topic": "Laser-Matter Interactions and Applications",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "nonlinear Compton scattering",
+      "catastrophe theory"
+     ]
+    },
+    {
+     "id": "W7124129320",
+     "year": 2025,
+     "title": "An electrical lifetime of polymers in terms of the catastrophe theory",
+     "topic": "High voltage insulation and dielectric phenomena",
+     "field": "Materials Science",
+     "keywords": [
+      "polymer dielectrics",
+      "catastrophe theory",
+      "paper insulation",
+      "epoxy insulation",
+      "PET film"
+     ]
+    },
+    {
+     "id": "W1765214741",
+     "year": 2003,
+     "title": "Radionic Non-uniform Black Strings --short version--",
+     "topic": "Black Holes and Theoretical Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "radion field",
+      "black hole stability",
+      "catastrophe theory",
+      "effective action"
+     ]
+    },
+    {
+     "id": "W1990767265",
+     "year": 2007,
+     "title": "Phase structure of interacting boson models in arbitrary dimension",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "interacting boson model",
+      "phase structure",
+      "pairwise interactions",
+      "first-order phase transition",
+      "second-order phase transition"
+     ]
+    },
+    {
+     "id": "W2370830036",
+     "year": 2005,
+     "title": "Prediction and Suppression of Wing-Rock",
+     "topic": "Aeroelasticity and Vibration Control",
+     "field": "Engineering",
+     "keywords": [
+      "wing rock",
+      "bifurcation analysis",
+      "catastrophe theory",
+      "fuzzy logic control",
+      "high angle of attack"
+     ]
+    },
+    {
+     "id": "W4399099122",
+     "year": 2024,
+     "title": "The structural stability of the phenomenological models with the symmetry group L=3 m and their phase diagrams",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "structural stability",
+      "catastrophe theory",
+      "Poincaré normal form",
+      "thermodynamic potential",
+      "phase diagram"
+     ]
+    },
+    {
+     "id": "W4290649655",
+     "year": 2022,
+     "title": "Catastrophe theory",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "catastrophe theory",
+      "pragmatics",
+      "language change",
+      "bifurcation"
+     ]
+    },
+    {
+     "id": "W4400573894",
+     "year": 2024,
+     "title": "Explainable Gaussian processes: a loss landscape perspective",
+     "topic": "Gaussian Processes and Bayesian Inference",
+     "field": "Computer Science",
+     "keywords": [
+      "loss landscape",
+      "Matérn kernel",
+      "continuity",
+      "catastrophe theory",
+      "critical points"
+     ]
+    },
+    {
+     "id": "W2151032934",
+     "year": 2004,
+     "title": "Effect of gradient residual stress on adhesion for a center-anchored circular plate and its underlying substrate",
+     "topic": "Advanced MEMS and NEMS Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "adhesion",
+      "capillary forces",
+      "surface micromachining",
+      "wet etching",
+      "sacrificial layer"
+     ]
+    },
+    {
+     "id": "W7136776178",
+     "year": 2026,
+     "title": "Singularization Framework: Overview of the Research Program — Structure, Core Concepts, and Publication Series",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "structural stability",
+      "collapse dynamics",
+      "complex adaptive systems",
+      "structural compression",
+      "adaptive resonance"
+     ]
+    },
+    {
+     "id": "W4401810738",
+     "year": 2024,
+     "title": "Editorial: International Journal of Emergency Services, volume 13, issue 2",
+     "topic": "Trauma and Emergency Care Studies",
+     "field": "Medicine",
+     "keywords": [
+      "emergency ambulance services",
+      "fire and rescue services",
+      "emergency medical services",
+      "lights and sirens",
+      "ambulance response time"
+     ]
+    },
+    {
+     "id": "W1554524620",
+     "year": 2008,
+     "title": "The Application of Catastrophe Progression Method on the Decision-Making of Planning Alternatives for Through Highways",
+     "topic": "Multi-Criteria Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "catastrophe progression method",
+      "catastrophe theory",
+      "decision-making",
+      "comprehensive evaluation"
+     ]
+    },
+    {
+     "id": "W3080443957",
+     "year": 2019,
+     "title": "Analysis on Stability of Karst Cave Roof under Subgrade Based on Cusp Catastrophe Theory",
+     "topic": "Karst Systems and Hydrogeology",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "subgrade",
+      "cusp catastrophe theory"
+     ]
+    },
+    {
+     "id": "W3096826355",
+     "year": 2020,
+     "title": "THE USAGE OF CUSP CATASTROPHE MODEL FOR THE ANALYSIS OF THE BANKING SYSTEM STABILITY IN UKRAINE",
+     "topic": "Banking stability, regulation, efficiency",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "cusp catastrophe model",
+      "bank stability",
+      "financial crisis",
+      "return on capital",
+      "non-performing loans"
+     ]
+    },
+    {
+     "id": "W2002770655",
+     "year": 2006,
+     "title": "Application of Catastrophe Theory to the Neck-initiation of Semicrystalline Polymers Induced by the Intercluster Links",
+     "topic": "Polymer crystallization and properties",
+     "field": "Materials Science",
+     "keywords": [
+      "semicrystalline polymers",
+      "catastrophe theory",
+      "uniaxial deformation",
+      "first-order phase transition",
+      "polyethylene"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"catastrophe theory\" OR \"cusp catastrophe\" OR \"elementary catastrophe\" OR \"elementary catastrophes\" OR \"butterfly catastrophe\" OR \"swallowtail catastrophe\") NOT (\"error catastrophe\" OR \"error catastrophes\")": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"butterfly catastrophe\" OR stemmed \"catastrophe theory\" OR stemmed \"cusp catastrophe\" OR stemmed \"elementary catastrophe\" OR stemmed \"elementary catastrophes\" OR stemmed \"swallowtail catastrophe\") NOT (stemmed \"error catastrophe\" OR stemmed \"error catastrophes\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2020220812",
+     "year": 1978,
+     "title": "A cusp catastrophe model of nuclear proliferation",
+     "topic": "Nuclear Issues and Defense",
+     "field": "Social Sciences",
+     "keywords": [
+      "nuclear proliferation",
+      "cusp catastrophe model",
+      "Nuclear Non-Proliferation Treaty",
+      "bargaining",
+      "security needs"
+     ]
+    },
+    {
+     "id": "W2043875958",
+     "year": 1978,
+     "title": "A theory of the onset of solar eruptive processes",
+     "topic": "Solar and Space Plasma Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "solar flares",
+      "eruptive prominences",
+      "catastrophe theory",
+      "solar magnetic fields"
+     ]
+    },
+    {
+     "id": "W940404974",
+     "year": 1975,
+     "title": "Pictures of the seven elementary catastrophes",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe",
+      "catastrophe theory",
+      "bifurcation",
+      "dynamical systems"
+     ]
+    },
+    {
+     "id": "W2493483337",
+     "year": 1975,
+     "title": "Further reading – literature on catastrophe theory",
+     "topic": "Mathematical Dynamics and Fractals",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W1984705937",
+     "year": 1978,
+     "title": "Reliability Analysis of the Elementary Catastrophe Theory Model of Muscle Contraction",
+     "topic": "Muscle activation and electromyography studies",
+     "field": "Engineering",
+     "keywords": [
+      "muscle contraction",
+      "reliability analysis",
+      "smooth muscle"
+     ]
+    },
+    {
+     "id": "W2286701891",
+     "year": 1975,
+     "title": "Catastrophe Theory: A reply to thom",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory",
+      "René Thom",
+      "bifurcation theory",
+      "smooth dynamical systems",
+      "singularities"
+     ]
+    },
+    {
+     "id": "W2083633830",
+     "year": 1976,
+     "title": "The bifurcations of duffing's equation: An application of catastrophe theory",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "Duffing equation",
+      "bifurcation",
+      "catastrophe theory",
+      "nonlinear vibration",
+      "stability of solutions"
+     ]
+    },
+    {
+     "id": "W2079361017",
+     "year": 1976,
+     "title": "Lee-Wick states as an example in Thom's catstrophe theory",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "cusp catastrophe",
+      "catastrophe theory",
+      "stability theory",
+      "renormalization theory"
+     ]
+    },
+    {
+     "id": "W2076050576",
+     "year": 1976,
+     "title": "Waves and Thom's theorem",
+     "topic": "Nonlinear Waves and Solitons",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "caustics",
+      "catastrophe theory",
+      "short-wave asymptotics",
+      "wave functions",
+      "diffraction"
+     ]
+    },
+    {
+     "id": "W2796786199",
+     "year": 1979,
+     "title": "Catastrophe Theory and Its Applications.",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W2035831251",
+     "year": 1976,
+     "title": "A variational theory for high Rydberg Stark ionization threshold scaling laws in atomic hydrogen",
+     "topic": "Atomic and Molecular Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Rydberg states",
+      "atomic hydrogen",
+      "critical field",
+      "catastrophe theory",
+      "law of corresponding states"
+     ]
+    },
+    {
+     "id": "W4237976617",
+     "year": 1975,
+     "title": "Catastrophe theory",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "nonlinear dynamics",
+      "qualitative theory of differential equations"
+     ]
+    },
+    {
+     "id": "W2560490047",
+     "year": 1979,
+     "title": "THE GLOBAL QUALITATIVE STUDY OF SOLUTIONS TO A CONSERVATION LAW (II)",
+     "topic": "Nonlinear Waves and Solitons",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "conservation laws",
+      "shock waves",
+      "catastrophe theory",
+      "nonlinear hyperbolic equations"
+     ]
+    },
+    {
+     "id": "W2313917078",
+     "year": 1977,
+     "title": "Catatrophe Theory: A Collective Bargaining Application.",
+     "topic": "Labor Movements and Unions",
+     "field": "Social Sciences",
+     "keywords": [
+      "catastrophe theory",
+      "collective bargaining",
+      "cusp catastrophe"
+     ]
+    },
+    {
+     "id": "W4244558301",
+     "year": 1977,
+     "title": "Catastrophe Theory",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "nonlinear dynamics",
+      "equilibrium stability"
+     ]
+    },
+    {
+     "id": "W2754105422",
+     "year": 1974,
+     "title": "Catastrophe Theory and the Problem of Stellar Collapse",
+     "topic": "Relativity and Gravitational Theory",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "catastrophe theory",
+      "stellar collapse",
+      "unstable equilibrium",
+      "Chandrasekhar limit",
+      "white dwarfs"
+     ]
+    },
+    {
+     "id": "W2314179814",
+     "year": 1977,
+     "title": "Singularity theory and an introduction to catastrophe theory",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "singularity theory",
+      "catastrophe theory",
+      "bifurcation theory",
+      "smooth maps",
+      "normal forms"
+     ]
+    },
+    {
+     "id": "W4246743304",
+     "year": 1978,
+     "title": "Catastrophe theory",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W622210006",
+     "year": 1975,
+     "title": "The Theory and Application of Differential Games : Proceedings of the NATO Advanced Study Institute held at the University of Warwick, Coventry, England, 27 August-6 September, 1974",
+     "topic": "Guidance and Control Systems",
+     "field": "Engineering",
+     "keywords": [
+      "differential games",
+      "zero-sum games",
+      "stochastic differential games",
+      "multiplayer games",
+      "cooperative differential games"
+     ]
+    },
+    {
+     "id": "W1972242109",
+     "year": 1978,
+     "title": "Catastrophe theory reply",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "catastrophe theory"
+     ]
+    },
+    {
+     "id": "W1992971322",
+     "year": 1978,
+     "title": "Qualitative methods in bifurcation theory",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "bifurcation theory",
+      "qualitative research",
+      "singularities of mappings",
+      "structural stability",
+      "bifurcation points"
+     ]
+    },
+    {
+     "id": "W2145454079",
+     "year": 1977,
+     "title": "On Legendre transformations and elementary catastrophes",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "Legendre transform",
+      "nonlinear elasticity",
+      "non-convex optimization",
+      "bifurcation theory"
+     ]
+    },
+    {
+     "id": "W2317120713",
+     "year": 1973,
+     "title": "Catastrophes and partial differential equations",
+     "topic": "Mathematical and Theoretical Analysis",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory",
+      "Hamilton-Jacobi theory",
+      "first-order partial differential equations",
+      "Lagrangian manifolds",
+      "singularities of solutions"
+     ]
+    },
+    {
+     "id": "W2085827327",
+     "year": 1978,
+     "title": "A Dialectical Approach in Geography",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "dialectical logic",
+      "dialectics",
+      "qualitative change",
+      "fuzzy set theory",
+      "catastrophe theory"
+     ]
+    },
+    {
+     "id": "W2269647555",
+     "year": 1979,
+     "title": "Some illustrations of catastrophe theory applied to urban retailing structures",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "catastrophe theory",
+      "urban retail",
+      "retail structure",
+      "store location",
+      "urban land use"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"butterfly catastrophe\" OR stemmed \"catastrophe theory\" OR stemmed \"cusp catastrophe\" OR stemmed \"elementary catastrophe\" OR stemmed \"elementary catastrophes\" OR stemmed \"swallowtail catastrophe\") NOT (stemmed \"error catastrophe\" OR stemmed \"error catastrophes\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2022550355",
+     "year": 1996,
+     "title": "Chaos and catastrophe theories",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "chaos theory",
+      "catastrophe theory",
+      "nonlinear dynamics",
+      "bifurcation",
+      "dynamical systems"
+     ]
+    },
+    {
+     "id": "W2001325314",
+     "year": 1994,
+     "title": "Bifurcations of steady states in systems with rolling under constant force perturbations",
+     "topic": "Dynamics and Control of Mechanical Systems",
+     "field": "Engineering",
+     "keywords": [
+      "symmetry defects",
+      "bifurcation set",
+      "cusp catastrophe",
+      "swallowtail catastrophe",
+      "butterfly catastrophe"
+     ]
+    },
+    {
+     "id": "W7135790535",
+     "year": 1991,
+     "title": "Discontinuous oscillations: A link between catastrophe theory and non-linear dynamics",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory",
+      "nonlinear dynamics",
+      "bifurcation theory",
+      "limit cycles"
+     ]
+    },
+    {
+     "id": "W2585498523",
+     "year": 1985,
+     "title": "Catastrophe theory",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "smooth dynamical systems",
+      "singularities",
+      "qualitative theory of differential equations"
+     ]
+    },
+    {
+     "id": "W4211171019",
+     "year": 1980,
+     "title": "Identification of nonlinear systems–a survey",
+     "topic": "Control Systems and Identification",
+     "field": "Engineering",
+     "keywords": [
+      "nonlinear system identification",
+      "Wiener kernel",
+      "Volterra series",
+      "bilinear systems",
+      "input signal selection"
+     ]
+    },
+    {
+     "id": "W4300616267",
+     "year": 1987,
+     "title": "Scattering from Thin Wire Structures.",
+     "topic": "Electromagnetic Scattering and Analysis",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "plane wave scattering",
+      "geometrical theory of diffraction",
+      "caustics",
+      "catastrophe theory",
+      "bistatic scattering"
+     ]
+    },
+    {
+     "id": "W4248146916",
+     "year": 1994,
+     "title": "Catastrophe theory",
+     "topic": "Mathematical Dynamics and Fractals",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "nonlinear dynamics",
+      "smooth dynamical systems"
+     ]
+    },
+    {
+     "id": "W4396512642",
+     "year": 1993,
+     "title": "CATASTROPHE THEORY AND SOCIAL SCIENCE",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "catastrophe theory",
+      "philosophy of mathematics",
+      "social science methodology",
+      "structural stability",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W2041838875",
+     "year": 1986,
+     "title": "The transient wave fields in the vicinity of the cuspoid caustics",
+     "topic": "Acoustic Wave Phenomena Research",
+     "field": "Engineering",
+     "keywords": [
+      "caustics",
+      "catastrophe theory",
+      "acoustic focusing",
+      "fold catastrophe",
+      "cusp catastrophe"
+     ]
+    },
+    {
+     "id": "W2037485371",
+     "year": 1994,
+     "title": "Reaction of the organism to stress: The survival attractor concept",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "stress response",
+      "catastrophe theory",
+      "bifurcation set",
+      "cusps",
+      "saddle-node bifurcation"
+     ]
+    },
+    {
+     "id": "W2476724733",
+     "year": 1984,
+     "title": "Describing Multijoint Coordination: Preliminary Investigation with Nonhandicapped, Cerebral Palsied, and Elderly Individuals",
+     "topic": "Motor Control and Adaptation",
+     "field": "Neuroscience",
+     "keywords": [
+      "lower limb kinematics",
+      "cerebral palsy",
+      "older adults",
+      "movement space",
+      "catastrophe theory"
+     ]
+    },
+    {
+     "id": "W1970740625",
+     "year": 1988,
+     "title": "Field Effects in Nematic Liquid Crystals in Terms of Catastrophe Theory",
+     "topic": "Liquid Crystal Research Advancements",
+     "field": "Materials Science",
+     "keywords": [
+      "nematic liquid crystals",
+      "field effect",
+      "catastrophe theory",
+      "tilted magnetic field",
+      "stable solutions"
+     ]
+    },
+    {
+     "id": "W2802426319",
+     "year": 1984,
+     "title": "A Breaking Model for Progressive Waves of Permanent Type",
+     "topic": "Nonlinear Waves and Solitons",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "wave breaking",
+      "Hamiltonian systems",
+      "variational principle",
+      "catastrophe theory",
+      "Korteweg-de Vries equation"
+     ]
+    },
+    {
+     "id": "W583588967",
+     "year": 1994,
+     "title": "English Historical Linguistics 1992",
+     "topic": "Linguistics and language evolution",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "historical linguistics of English",
+      "syntactic change",
+      "catastrophe theory",
+      "morphology and syntax",
+      "English language varieties"
+     ]
+    },
+    {
+     "id": "W2166581648",
+     "year": 1981,
+     "title": "Strategy for computer-generated theoretical and quantum chemical prediction of toxicity and toxicology (and pharmacology in general)",
+     "topic": "Computational Drug Discovery Methods",
+     "field": "Computer Science",
+     "keywords": [
+      "toxicity prediction",
+      "toxicology",
+      "catastrophe theory",
+      "systems analysis",
+      "control theory"
+     ]
+    },
+    {
+     "id": "W2551048565",
+     "year": 1982,
+     "title": "1. Applied catastrophe theory",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "catastrophe theory"
+     ]
+    },
+    {
+     "id": "W2085007120",
+     "year": 1985,
+     "title": "Analysis of structural stability of aquatic ecosystems as an aid for ecosystem control",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "structural stability",
+      "aquatic ecosystems",
+      "catastrophe theory",
+      "ecosystem management",
+      "water quality management"
+     ]
+    },
+    {
+     "id": "W2054088874",
+     "year": 1988,
+     "title": "Power system steady state stability assessment using catastrophe theory",
+     "topic": "Power System Optimization and Stability",
+     "field": "Engineering",
+     "keywords": [
+      "catastrophe theory",
+      "online stability assessment",
+      "bifurcation analysis",
+      "jump phenomena"
+     ]
+    },
+    {
+     "id": "W2947669249",
+     "year": 1983,
+     "title": "Materials for academic staff development : a study of an innovation",
+     "topic": "Innovation Diffusion and Forecasting",
+     "field": "Decision Sciences",
+     "keywords": [
+      "academic staff development",
+      "innovation adoption",
+      "behaviour models",
+      "macroscopic model",
+      "micromodels"
+     ]
+    },
+    {
+     "id": "W2564607699",
+     "year": 1981,
+     "title": "An introduction to Catastrophe Theory",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory",
+      "families of functions",
+      "bifurcation theory",
+      "smooth maps"
+     ]
+    },
+    {
+     "id": "W3124027906",
+     "year": 1981,
+     "title": "Book-Review - an Introduction to Catastrophe Theory",
+     "topic": "Solar and Space Plasma Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "nonlinear dynamics",
+      "dynamical systems"
+     ]
+    },
+    {
+     "id": "W4251260031",
+     "year": 1999,
+     "title": "Typical Integrals of Catastrophe Theory",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory",
+      "caustics",
+      "normal forms"
+     ]
+    },
+    {
+     "id": "W1663682993",
+     "year": 1995,
+     "title": "Shapes and stability of algebraic nuclear models",
+     "topic": "Nuclear physics research studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "interacting boson model",
+      "coherent states",
+      "energy surface",
+      "catastrophe theory",
+      "cusp catastrophe"
+     ]
+    },
+    {
+     "id": "W2159873331",
+     "year": 1993,
+     "title": "The limited partnership : building a Russian-US security community",
+     "topic": "European and Russian Geopolitical Military Strategies",
+     "field": "Social Sciences",
+     "keywords": [
+      "security community",
+      "post-Cold War security",
+      "tipping points",
+      "Russian foreign policy",
+      "national security policy"
+     ]
+    },
+    {
+     "id": "W2058036911",
+     "year": 1982,
+     "title": "A Stability Criterion for Many Parameter Equilibrium Families",
+     "topic": "Black Holes and Theoretical Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "stability criteria",
+      "cusp catastrophe",
+      "black hole equilibrium",
+      "thermodynamic phases"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"butterfly catastrophe\" OR stemmed \"catastrophe theory\" OR stemmed \"cusp catastrophe\" OR stemmed \"elementary catastrophe\" OR stemmed \"elementary catastrophes\" OR stemmed \"swallowtail catastrophe\") NOT (stemmed \"error catastrophe\" OR stemmed \"error catastrophes\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3016452767",
+     "year": 2025,
+     "title": "Phonon Reflection from Crystal Interfaces and the Kapitza Problem",
+     "topic": "Thermal properties of materials",
+     "field": "Materials Science",
+     "keywords": [
+      "phonon reflection",
+      "Kapitza conductance",
+      "sapphire",
+      "liquid helium",
+      "elastic wave reflection"
+     ]
+    },
+    {
+     "id": "W127725527",
+     "year": 2001,
+     "title": "A Cusp Catastrophe Analysis of Changes to Adolescent Smoking Behaviour in Response to Smoking Prevention Programs",
+     "topic": "Smoking Behavior and Cessation",
+     "field": "Medicine",
+     "keywords": [
+      "adolescent smoking",
+      "smoking prevention programs",
+      "cusp catastrophe model",
+      "nonlinear dynamics",
+      "intervention efficacy"
+     ]
+    },
+    {
+     "id": "W1490713447",
+     "year": 2002,
+     "title": "Understanding and Modeling the Evolution of Critical Points under Gaussian Blurring",
+     "topic": "Image and Signal Denoising Methods",
+     "field": "Computer Science",
+     "keywords": [
+      "Gaussian scale space",
+      "critical points",
+      "catastrophe theory",
+      "image segmentation",
+      "MRI images"
+     ]
+    },
+    {
+     "id": "W2036322193",
+     "year": 2014,
+     "title": "Unraveling reaction mechanisms by means of Quantum Chemical Topology Analysis",
+     "topic": "Advanced Chemical Physics Studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "electron localization function",
+      "catastrophe theory",
+      "reaction mechanism",
+      "chemical bonding",
+      "chemical reactivity"
+     ]
+    },
+    {
+     "id": "W2626450296",
+     "year": 2017,
+     "title": "Predicting bankruptcy and catastrophic loss: A portfolio approach",
+     "topic": "Financial Distress and Bankruptcy Prediction",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "bankruptcy prediction",
+      "catastrophic losses",
+      "cusp catastrophe model",
+      "stock returns",
+      "portfolio risk"
+     ]
+    },
+    {
+     "id": "W1585769187",
+     "year": 2020,
+     "title": "Catastrophe Theory as a Model for Change in Fluvial Systems",
+     "topic": "Hydrology and Sediment Transport Processes",
+     "field": "Environmental Science",
+     "keywords": [
+      "catastrophe theory",
+      "river systems",
+      "cusp catastrophe",
+      "singularities",
+      "abrupt change"
+     ]
+    },
+    {
+     "id": "W4239354168",
+     "year": 2005,
+     "title": "Catastrophe Theory",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "catastrophe theory",
+      "bifurcation theory",
+      "smooth dynamical systems",
+      "singularities",
+      "qualitative theory of differential equations"
+     ]
+    },
+    {
+     "id": "W4225105457",
+     "year": 2022,
+     "title": "Towards high photon density for Compton scattering by spectral chirp",
+     "topic": "Laser-Matter Interactions and Applications",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "nonlinear Compton scattering",
+      "catastrophe theory"
+     ]
+    },
+    {
+     "id": "W2039858925",
+     "year": 2014,
+     "title": "Study on Mechanisms of CO2 BLEVE Based on the Cusp-catastrophe Model",
+     "topic": "Phase Equilibria and Thermodynamics",
+     "field": "Engineering",
+     "keywords": [
+      "BLEVE",
+      "cusp catastrophe model",
+      "carbon capture and storage",
+      "high-pressure CO2",
+      "van der Waals equation"
+     ]
+    },
+    {
+     "id": "W1765214741",
+     "year": 2003,
+     "title": "Radionic Non-uniform Black Strings --short version--",
+     "topic": "Black Holes and Theoretical Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "radion field",
+      "black hole stability",
+      "catastrophe theory",
+      "effective action"
+     ]
+    },
+    {
+     "id": "W1990767265",
+     "year": 2007,
+     "title": "Phase structure of interacting boson models in arbitrary dimension",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "interacting boson model",
+      "phase structure",
+      "pairwise interactions",
+      "first-order phase transition",
+      "second-order phase transition"
+     ]
+    },
+    {
+     "id": "W2370830036",
+     "year": 2005,
+     "title": "Prediction and Suppression of Wing-Rock",
+     "topic": "Aeroelasticity and Vibration Control",
+     "field": "Engineering",
+     "keywords": [
+      "wing rock",
+      "bifurcation analysis",
+      "catastrophe theory",
+      "fuzzy logic control",
+      "high angle of attack"
+     ]
+    },
+    {
+     "id": "W4399099122",
+     "year": 2024,
+     "title": "The structural stability of the phenomenological models with the symmetry group L=3 m and their phase diagrams",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "structural stability",
+      "catastrophe theory",
+      "Poincaré normal form",
+      "thermodynamic potential",
+      "phase diagram"
+     ]
+    },
+    {
+     "id": "W4290649655",
+     "year": 2022,
+     "title": "Catastrophe theory",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "catastrophe theory",
+      "pragmatics",
+      "language change",
+      "bifurcation"
+     ]
+    },
+    {
+     "id": "W2151032934",
+     "year": 2004,
+     "title": "Effect of gradient residual stress on adhesion for a center-anchored circular plate and its underlying substrate",
+     "topic": "Advanced MEMS and NEMS Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "adhesion",
+      "capillary forces",
+      "surface micromachining",
+      "wet etching",
+      "sacrificial layer"
+     ]
+    },
+    {
+     "id": "W7136776178",
+     "year": 2026,
+     "title": "Singularization Framework: Overview of the Research Program — Structure, Core Concepts, and Publication Series",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "structural stability",
+      "collapse dynamics",
+      "complex adaptive systems",
+      "structural compression",
+      "adaptive resonance"
+     ]
+    },
+    {
+     "id": "W1554524620",
+     "year": 2008,
+     "title": "The Application of Catastrophe Progression Method on the Decision-Making of Planning Alternatives for Through Highways",
+     "topic": "Multi-Criteria Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "catastrophe progression method",
+      "catastrophe theory",
+      "decision-making",
+      "comprehensive evaluation"
+     ]
+    },
+    {
+     "id": "W3080443957",
+     "year": 2019,
+     "title": "Analysis on Stability of Karst Cave Roof under Subgrade Based on Cusp Catastrophe Theory",
+     "topic": "Karst Systems and Hydrogeology",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "subgrade",
+      "cusp catastrophe theory"
+     ]
+    },
+    {
+     "id": "W3096826355",
+     "year": 2020,
+     "title": "THE USAGE OF CUSP CATASTROPHE MODEL FOR THE ANALYSIS OF THE BANKING SYSTEM STABILITY IN UKRAINE",
+     "topic": "Banking stability, regulation, efficiency",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "cusp catastrophe model",
+      "bank stability",
+      "financial crisis",
+      "return on capital",
+      "non-performing loans"
+     ]
+    },
+    {
+     "id": "W2019831818",
+     "year": 2007,
+     "title": "Dynamics of political opinion formation including catastrophe theory",
+     "topic": "Opinion Dynamics and Social Influence",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "political opinion formation",
+      "totalitarianism",
+      "religious fundamentalism",
+      "social dynamics",
+      "nonlinear dynamical systems"
+     ]
+    },
+    {
+     "id": "W2904176284",
+     "year": 2026,
+     "title": "New mathematical methods for the study of stem cell differentiation",
+     "topic": "Gene Regulatory Network Analysis",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "stem cell differentiation",
+      "gene regulatory networks",
+      "catastrophe theory",
+      "vulval development",
+      "Caenorhabditis elegans"
+     ]
+    },
+    {
+     "id": "W4385210026",
+     "year": 2023,
+     "title": "Caustics in the sine-Gordon model from quenches in coupled one-dimensional Bose gases",
+     "topic": "Cold Atom Physics and Bose-Einstein Condensates",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "caustics",
+      "sine-Gordon model",
+      "quench dynamics",
+      "nonequilibrium dynamics",
+      "quasicondensate"
+     ]
+    },
+    {
+     "id": "W2472788680",
+     "year": 2009,
+     "title": "Interdisciplinary matrix in economics: two applications to the transition from socialism to capitalism.",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "scientific communities",
+      "cybernetics",
+      "catastrophe theory",
+      "fractal geometry",
+      "deterministic chaos"
+     ]
+    },
+    {
+     "id": "W7136928246",
+     "year": 2026,
+     "title": "Transformation of strain energy increment in catastrophe model and its application to stability analysis of host rock in nuclear waste disposal caverns",
+     "topic": "Rock Mechanics and Modeling",
+     "field": "Engineering",
+     "keywords": [
+      "cusp catastrophe theory",
+      "energy barrier",
+      "safety factor"
+     ]
+    },
+    {
+     "id": "W7131984659",
+     "year": 2015,
+     "title": "Bimodality testing of the stochastic cusp model",
+     "topic": "Statistical Distribution Estimation and Applications",
+     "field": "Mathematics",
+     "keywords": [
+      "multimodal distributions",
+      "exponential family",
+      "maximum likelihood estimation",
+      "stationary distribution",
+      "exchange rates"
+     ]
+    }
+   ]
+  }
+ }
+}

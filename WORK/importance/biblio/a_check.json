@@ -1,0 +1,37 @@
+{
+ "checked": "2026-10-12",
+ "bins": [
+  {
+   "programme": "4",
+   "bin": "1970-1974",
+   "works": 168,
+   "distinct_authors_listed": 152,
+   "groups_count": 152,
+   "groups_returned": 152,
+   "has_unknown_group": false,
+   "agrees": true
+  },
+  {
+   "programme": "4",
+   "bin": "2010-2014",
+   "works": 622,
+   "distinct_authors_listed": 877,
+   "groups_count": 200,
+   "groups_returned": 200,
+   "has_unknown_group": false,
+   "agrees": false
+  }
+ ],
+ "verdict": "NOT verified: do not run A",
+ "cursor_test": {
+  "programme": "4",
+  "bin": "2010-2014",
+  "group_by_with_cursor": {
+   "groups_count": 200,
+   "groups_returned": 200,
+   "next_cursor": "present"
+  },
+  "listed_distinct_authors": 877
+ },
+ "conclusion": "meta.groups_count is the number of groups on the returned page, capped at 200 (per_page maximum), not the distinct count: 152 = 152 where a bin has fewer than 200 authors, 200 against 877 where it has more. A full count needs cursor paging at 10 credits per 200 authors (thousands of credits for a large bin), so A was stopped."
+}

@@ -1,0 +1,37 @@
+/* Works and events, in the river and the Lifecycles view: hidden until the switch is on. Marks
+   are in the ink colour, ringed in the page colour so they read on a band and off it; a label
+   shows for the hovered work, and each view says when else. */
+.pwork, .pwork-spans, .pwork-links { display: none; }
+svg.works-on .pwork, svg.works-on .pwork-spans { display: inline; }
+.pbar.is-hidden .pwork, .pbar.is-hidden .pwork-spans { display: none; }
+.pwork-mark { fill: var(--fg); stroke: var(--bg); stroke-width: 1.2; }
+.pwork-event .pwork-mark { fill: var(--bg); stroke: var(--fg); stroke-width: 1.4; }
+.pwork-span { stroke: var(--fg-3); stroke-width: 1.2; stroke-linecap: round; }
+/* a hovered mark keeps its border and grows a little; an event's ring thickens */
+.pwork.is-hot .pwork-mark { transform: scale(1.3); transform-box: fill-box; transform-origin: center; }
+.pwork-event.is-hot .pwork-mark { stroke-width: 1.8; }
+.pwork-label {
+  display: none;
+  font-family: var(--sans);
+  font-size: 12px;
+  fill: var(--fg-2);
+  stroke: var(--bg);
+  stroke-width: 3px;
+  paint-order: stroke;
+  cursor: pointer;
+}
+.pwork.is-hot .pwork-label { display: inline; fill: var(--fg); font-weight: 600; }
+
+/* A work's vertical lines to the paradigms it shaped, ending in a dot on the near edge; the
+   wide transparent twin takes the pointer */
+svg.works-on .pwork-links.is-on { display: inline; }
+.pwork-links { opacity: var(--o); }
+.pwork-link { stroke: var(--fg-2); stroke-width: 1; stroke-dasharray: 3 2; vector-effect: non-scaling-stroke; pointer-events: none; }
+.pwork-links.is-hot .pwork-link { stroke: var(--fg); stroke-width: 2; stroke-dasharray: none; }
+.pwork-end { fill: var(--fg); pointer-events: none; }
+.pwork-hit { stroke: transparent; stroke-width: 8; vector-effect: non-scaling-stroke; pointer-events: stroke; cursor: pointer; }
+.pwork-link.is-hidden, .pwork-end.is-hidden, .pwork-hit.is-hidden { display: none; }
+
+/* The citation that follows the pointer over a work */
+.work-tip { position: fixed; z-index: 20; max-width: 320px; padding: 6px 9px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--bg-2); color: var(--fg); font-size: 13px; line-height: 1.35; pointer-events: none; box-shadow: 0 2px 8px rgb(0 0 0 / 0.12); }
+.work-tip[hidden] { display: none; }

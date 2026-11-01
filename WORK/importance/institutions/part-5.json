@@ -1,0 +1,59 @@
+{
+ "note": "Institutions of the three programmes added on 2026-10-21 (phase 4, WORK/landscape/phase4.md), from the sources the data review cites for them. The Network Approach to Psychopathology has none with a founding date read at a source: its Amsterdam group (Psychosystems) and its meetings are named in the literature without one.",
+ "institutions": [
+  {
+   "name": "Sustainability Transitions Research Network (STRN)",
+   "kind": "society",
+   "programmes": [{"id": 72, "share": 1.0}],
+   "founded": 2009,
+   "closed": null,
+   "country": null,
+   "issn": null,
+   "publisher": null,
+   "sources": ["https://orca.cardiff.ac.uk/id/eprint/120983/1/A%20research%20agenda%20for%20the%20STRN_2017_EIST_revised_v8_Peter%20Wells.pdf"],
+   "confidence": "high",
+   "note": "Inaugurated in 2009, first mission statement and research agenda in July 2010; about 200 members in 2010 and more than 1 700 in 2018 (Köhler et al. 2019, accepted manuscript, read 2026-10-21)."
+  },
+  {
+   "name": "Environmental Innovation and Societal Transitions",
+   "kind": "journal",
+   "programmes": [{"id": 72, "share": 1.0}],
+   "founded": 2011,
+   "closed": null,
+   "country": "NL",
+   "issn": "2210-4224",
+   "publisher": "Elsevier",
+   "sources": ["https://api.crossref.org/journals/2210-4224/works (first issue, June 2011)"],
+   "confidence": "high",
+   "note": "Vol. 1, no. 1, June 2011, opened by van den Bergh, Truffer & Kallis, doi:10.1016/j.eist.2011.04.010 (Crossref)."
+  },
+  {
+   "name": "PhysioNet, the Research Resource for Complex Physiologic Signals",
+   "kind": "programme",
+   "programmes": [{"id": 71, "share": 1.0}],
+   "founded": 2000,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC128562/", "https://doi.org/10.1161/01.CIR.101.23.e215"],
+   "confidence": "medium",
+   "note": "Goldberger et al. 2002 describe the resource they inaugurated with NIH support, citing Goldberger et al. 2000 (Circulation 101:e215); dated by that paper."
+  },
+  {
+   "name": "Frontiers in Network Physiology",
+   "kind": "journal",
+   "programmes": [{"id": 71, "share": 1.0}],
+   "founded": 2021,
+   "closed": null,
+   "country": "CH",
+   "issn": "2674-0109",
+   "publisher": "Frontiers Media",
+   "sources": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC10013018/"],
+   "confidence": "high",
+   "note": "Ivanov's editorial on the new field of network physiology opens vol. 1 (2021), doi:10.3389/fnetp.2021.711778."
+  }
+ ],
+ "events": [],
+ "discrepancies": []
+}

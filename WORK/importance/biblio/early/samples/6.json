@@ -1,0 +1,79 @@
+{
+ "\"system dynamics model\" OR \"system dynamics modeling\" OR \"system dynamics modelling\" OR \"system dynamics approach\" OR \"system dynamics simulation\" OR \"system dynamics methodology\" OR \"causal loop diagram\" OR \"causal loop diagrams\" OR \"group model building\" OR (World3 AND (Meadows OR model OR \"limits to growth\")) || primary_topic.field.id:!21,primary_topic.subfield.id:!2203,primary_topic.subfield.id:!2202": {
+  "start": 1956,
+  "window_end": 1965,
+  "matched": 3,
+  "decades": {
+   "1940": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W4232551934",
+      "year": 1945,
+      "title": "Modular planning of new building construction",
+      "topic": "Housing Market and Economics",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "affordable rental housing",
+       "housing affordability",
+       "system dynamics modeling",
+       "housing supply and demand",
+       "build-to-rent"
+      ]
+     }
+    ]
+   },
+   "1950": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W4250437758",
+      "year": 1952,
+      "title": "Gravity mining of nickel ores",
+      "topic": "Sustainable Supply Chain Management",
+      "subfield": "Strategy and Management",
+      "field": "Business, Management and Accounting",
+      "top10": false,
+      "keywords": [
+       "remanufacturing",
+       "reverse logistics",
+       "lead time",
+       "system dynamics modeling",
+       "end-of-life products"
+      ]
+     }
+    ]
+   },
+   "1960": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W2058832279",
+      "year": 1962,
+      "title": "Kinetics of catalytic oxidation of ethylene",
+      "topic": "Photovoltaic Systems and Sustainability",
+      "subfield": "Environmental Engineering",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "ethylene oxidation",
+       "catalytic oxidation kinetics",
+       "system dynamics modeling",
+       "sustainability assessment",
+       "energy planning"
+      ]
+     }
+    ]
+   }
+  },
+  "complete": true
+ }
+}

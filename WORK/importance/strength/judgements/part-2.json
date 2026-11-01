@@ -1,0 +1,463 @@
+[
+  {
+    "id": 38, "source": "Statistical Mechanics", "target": "Phase Transitions & Critical Phenomena", "type": "Evolution",
+    "current_strength": 9, "measured": null, "reverse_measured": null, "narrative": 9,
+    "decision": {"strength": 9, "direction": "keep", "type": "Evolution"},
+    "reasoning": "Phase transitions are a problem posed and solved inside statistical mechanics, from Ising’s model to Onsager’s solution and the renormalisation group; the source is a discipline, so N alone. A founding pillar still central to the target.",
+    "references": [{"cite": "Ising 1925, “Beitrag zur Theorie des Ferromagnetismus”, Z. Phys. 31:253", "doi_or_url": "10.1007/BF02980577"}],
+    "confidence": "high", "flags": []
+  },
+  {
+    "id": 36, "source": "Statistical Mechanics", "target": "Information Theory", "type": "Foundation",
+    "current_strength": 8, "measured": null, "reverse_measured": null, "narrative": 6,
+    "decision": {"strength": 6, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Shannon derives his entropy from a few requirements on a measure of choice and then remarks, with a footnote to Tolman, that it has the form of entropy in statistical mechanics; channel capacity and the coding theorems owe nothing further to it. The documented dependence is a recognised formal identity, not a derivation, and the strong traffic later runs the other way (Jaynes 1957 rebuilds statistical mechanics as inference). A real but secondary input, N alone (discipline).",
+    "references": [
+      {"cite": "Shannon 1948, “A Mathematical Theory of Communication”, Bell Syst. Tech. J. 27:379", "doi_or_url": "10.1002/j.1538-7305.1948.tb01338.x"},
+      {"cite": "Jaynes 1957, “Information Theory and Statistical Mechanics”, Phys. Rev. 106:620", "doi_or_url": "10.1103/PhysRev.106.620"}
+    ],
+    "confidence": "medium", "flags": ["the reverse (Information Theory → Statistical Mechanics via Jaynes) is the larger lasting influence; not drawable without a two-way pair"]
+  },
+  {
+    "id": 37, "source": "Statistical Mechanics", "target": "Self-Organisation Theory", "type": "Evolution",
+    "current_strength": 9, "measured": null, "reverse_measured": null, "narrative": 9,
+    "decision": {"strength": 9, "direction": "keep", "type": "Evolution"},
+    "reasoning": "Dissipative structures come out of the Brussels school of non-equilibrium thermodynamics (Prigogine’s Nobel lecture grounds them there), and synergetics frames self-organisation as non-equilibrium phase transitions. A founding pillar named by both founders; N alone (discipline).",
+    "references": [
+      {"cite": "Prigogine 1978, “Time, Structure, and Fluctuations” (Nobel lecture 1977), Science 201:777", "doi_or_url": "10.1126/science.201.4358.777"},
+      {"cite": "Haken 1977, *Synergetics: An Introduction*", "doi_or_url": "10.1007/978-3-642-96363-6"}
+    ],
+    "confidence": "high", "flags": []
+  },
+  {
+    "id": 46, "source": "Dynamical Systems", "target": "Self-Organisation Theory", "type": "Application",
+    "current_strength": 6, "measured": null, "reverse_measured": null, "narrative": 7,
+    "decision": {"strength": 7, "direction": "keep", "type": "Application"},
+    "reasoning": "Bifurcation theory carries the analysis in Nicolis & Prigogine 1977 and Haken’s slaving principle is centre-manifold reduction; stability is cast as a Lyapunov functional already in 1971. That is a major input visible in the founding works, not a secondary one. N alone (discipline).",
+    "references": [{"cite": "Haken 1977, *Synergetics: An Introduction*", "doi_or_url": "10.1007/978-3-642-96363-6"}],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 45, "source": "Dynamical Systems", "target": "Catastrophe Theory", "type": "Foundation",
+    "current_strength": 8, "measured": null, "reverse_measured": null, "narrative": 8,
+    "decision": {"strength": 8, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Thom’s structural stability comes from Andronov–Pontryagin and Smale (Aubin & Dahan Dalmedico 2002); the other half of the theory is Whitney–Mather singularity theory, which is not on the map, so 8 rather than 9. N alone (discipline).",
+    "references": [{"cite": "Aubin & Dahan Dalmedico 2002, “Writing the History of Dynamical Systems and Chaos”, Historia Math. 29:273", "doi_or_url": "10.1006/hmat.2002.2351"}],
+    "confidence": "high", "flags": []
+  },
+  {
+    "id": 29, "source": "Dynamical Systems", "target": "Chaos Theory", "type": "Foundation",
+    "current_strength": 9, "measured": null, "reverse_measured": null, "narrative": 9,
+    "decision": {"strength": 9, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Chaos theory is worked out in Poincaré’s qualitative theory (Lorenz cites Birkhoff; Smale, Ruelle and Takens are dynamicists). A founding pillar; N alone (discipline).",
+    "references": [
+      {"cite": "Lorenz 1963, “Deterministic Nonperiodic Flow”, J. Atmos. Sci. 20:130", "doi_or_url": "10.1175/1520-0469(1963)020<0130:DNF>2.0.CO;2"},
+      {"cite": "Aubin & Dahan Dalmedico 2002, Historia Math. 29:273", "doi_or_url": "10.1006/hmat.2002.2351"}
+    ],
+    "confidence": "high", "flags": []
+  },
+  {
+    "id": 94, "source": "Catastrophe Theory", "target": "Chaos Theory", "type": "Foundation",
+    "current_strength": 6, "measured": 3.5, "reverse_measured": 3.2, "narrative": 6,
+    "decision": {"strength": 5, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Ruelle & Takens thank Thom and draw on his forthcoming book, and Aubin & Dahan Dalmedico trace a modelling practice from catastrophe theory into chaos; but chaos theory’s lasting literature barely cites Thom (0.2 % in 2010–24). M partly reliable (pre-1980 window, under 5 citing works): ¾·6 + ¼·3.5 ≈ 5.4. A strong founding act that left little trace.",
+    "references": [
+      {"cite": "Ruelle & Takens 1971, “On the nature of turbulence”, Commun. Math. Phys. 20:167", "doi_or_url": "10.1007/BF01646553"},
+      {"cite": "Aubin & Dahan Dalmedico 2002, Historia Math. 29:273", "doi_or_url": "10.1006/hmat.2002.2351"}
+    ],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 42, "source": "Phase Transitions & Critical Phenomena", "target": "Self-Organised Criticality", "type": "Evolution",
+    "current_strength": 9, "measured": 6.1, "reverse_measured": 3.9, "narrative": 9,
+    "decision": {"strength": 8, "direction": "keep", "type": "Evolution"},
+    "reasoning": "SOC is criticality without tuning, named so in the founding paper by condensed-matter physicists, and its literature works in exponents, scaling and universality. M is reliable (1987 window, 721 works) and gives 4.9, so the blend is 7; I depart upward because the dependence is on textbook concepts that SOC papers use without citing the canon (vocabulary overlap 13 %, and the reach falls to 1.1 % without Hohenberg & Halperin 1977), which canon citation undercounts. Re-measured 2026-10-15: with percolation theory in the source canon, 6.2 % of the target’s founding-window works (45 of 721, 1987–96): measured 4.9 → 6.1. The blend ½ × 9 + ½ × 6.1 ≈ 7.6 now gives 8 without the upward departure; kept at 8.",
+    "references": [{"cite": "Bak, Tang & Wiesenfeld 1987, “Self-organized criticality: An explanation of the 1/f noise”, PRL 59:381", "doi_or_url": "10.1103/PhysRevLett.59.381"}],
+    "confidence": "medium", "flags": [],
+    "remeasured": {"date": "2026-10-15", "blind_spots": [2], "measured_before": 4.9, "reverse_measured_before": 3.9, "strength_before": 8}
+  },
+  {
+    "id": 90, "source": "Chaos Theory", "target": "Self-Organised Criticality", "type": "Foundation",
+    "current_strength": 5, "measured": 7.3, "reverse_measured": 2.5, "narrative": 5.5,
+    "decision": {"strength": 6, "direction": "keep", "type": "Foundation"},
+    "reasoning": "BTW 1987 offer SOC as the origin of fractal structure and 1/f noise: fractals are SOC’s explanandum. The high reach is single-work dependence (65 % of citing works cite only Mandelbrot’s *Fractal Geometry of Nature*; 1.4 % without it), so M is partly reliable: ¾·5.5 + ¼·7.3 ≈ 6.",
+    "references": [{"cite": "Bak, Tang & Wiesenfeld 1987, PRL 59:381", "doi_or_url": "10.1103/PhysRevLett.59.381"}],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 87, "source": "General Systems Theory", "target": "Systems Ecology", "type": "Foundation",
+    "current_strength": 5, "measured": 2.8, "reverse_measured": 1.8, "narrative": 4.5,
+    "decision": {"strength": 4, "direction": "keep", "type": "Foundation"},
+    "reasoning": "The record’s one act, E. P. Odum 1964 citing Bertalanffy, is still unconfirmed (an open item in the data review), and the measured reach sits inside the background with 62 % on Bertalanffy’s book. M partly reliable (pre-1980, single-work): ¾·4.5 + ¼·2.8 ≈ 4. Minor; keep drawn only if the Odum 1964 citation is confirmed, otherwise move it to the record.",
+    "references": [{"cite": "E. P. Odum 1964, “The New Ecology”, BioScience 14(7):14", "doi_or_url": "10.2307/1293228"}],
+    "confidence": "low", "flags": ["transmitting citation unconfirmed (data-review open item)", "candidate to leave off the map if unconfirmed"]
+  },
+  {
+    "id": 88, "source": "Cybernetics", "target": "Systems Ecology", "type": "Foundation",
+    "current_strength": 7, "measured": 2.4, "reverse_measured": 1.5, "narrative": 7,
+    "decision": {"strength": 6, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Hutchinson’s circular-causal ecology and the cybernetic metaphor in H. T. Odum’s energy circuits are documented by Taylor 1988, and Patten & Odum 1981 argue the cybernetic case outright; the lasting literature cites the cybernetics canon very little (0.3 % in 2010–24). M partly reliable (one citing work, pre-1980): ¾·7 + ¼·2.4 ≈ 5.9.",
+    "references": [
+      {"cite": "Hutchinson 1948, “Circular causal systems in ecology”, Ann. N. Y. Acad. Sci. 50:221", "doi_or_url": "10.1111/j.1749-6632.1948.tb39854.x"},
+      {"cite": "Taylor 1988, “Technocratic optimism, H. T. Odum, and the partial transformation of ecological metaphor after World War II”, J. Hist. Biol. 21:213", "doi_or_url": "10.1007/BF00146987"},
+      {"cite": "Patten & Odum 1981, “The Cybernetic Nature of Ecosystems”, Am. Nat. 118:886", "doi_or_url": "10.1086/283881"}
+    ],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 156, "source": "Operations Research & Systems Analysis", "target": "Systems Ecology", "type": "Application",
+    "current_strength": 7, "measured": 2.3, "reverse_measured": 1.0, "narrative": 6.5,
+    "decision": {"strength": 6, "direction": "keep", "type": "Application"},
+    "reasoning": "Watt’s 1966 volume and Patten’s 1971–76 series bring systems analysis and simulation into ecology largely as they are, and the IBP biome models ran on them; the canon (Bellman’s *Dynamic Programming* and kin) is hardly cited. M partly reliable (pre-1980, one work): ¾·6.5 + ¼·2.3 ≈ 5.5, rounded up for the methods’ visible role in the IBP period.",
+    "references": [],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 114, "source": "Systems Ecology", "target": "Ecological Anthropology", "type": "Application",
+    "current_strength": 7, "measured": 4.5, "reverse_measured": 2.4, "narrative": 7,
+    "decision": {"strength": 7, "direction": "keep", "type": "Application"},
+    "reasoning": "The ecosystem is ecological anthropology’s unit of analysis: Rappaport cites Odum, and Vayda & McCay call the whole approach systems ecology in anthropology. The blend (¾·7 + ¼·4.5 ≈ 6.4) would give 6; I keep 7 because 4.5 is a strong signal for a pre-1980 window of 111 works and the narrative makes this the programme’s defining borrowing.",
+    "references": [
+      {"cite": "Vayda & McCay 1975, “New Directions in Ecology and Ecological Anthropology”, Annu. Rev. Anthropol. 4:293", "doi_or_url": "10.1146/annurev.an.04.100175.001453"}
+    ],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 115, "source": "Cybernetics", "target": "Ecological Anthropology", "type": "Application",
+    "current_strength": 7, "measured": 2.3, "reverse_measured": 1.2, "narrative": 6.5,
+    "decision": {"strength": 6, "direction": "keep", "type": "Application"},
+    "reasoning": "Rappaport’s ritual homeostat and “Ritual, sanctity, and cybernetics” make the cybernetic reading explicit, and it is what the critics attacked; but it is Rappaport’s strand more than Geertz’s or Vayda’s. M partly reliable (pre-1980, inside the background): ¾·6.5 + ¼·1.9 ≈ 5.3, rounded up because the measure cannot see a programme that closed in 1985. Re-measured 2026-10-15: with *Steps to an Ecology of Mind* in the source canon, measured 1.9 → 2.3; ¾ × 6.5 + ¼ × 2.3 ≈ 5.5; kept at 6, for the reason given above.",
+    "references": [{"cite": "Rappaport 1971, “Ritual, Sanctity, and Cybernetics”, Am. Anthropol. 73:59", "doi_or_url": "10.1525/aa.1971.73.1.02a00050"}],
+    "confidence": "medium", "flags": [],
+    "remeasured": {"date": "2026-10-15", "blind_spots": [3], "measured_before": 1.9, "reverse_measured_before": 1.2, "strength_before": 6}
+  },
+  {
+    "id": 98, "source": "Symbiogenesis & Holobiont Biology", "target": "Gaia Theory", "type": "Foundation",
+    "current_strength": 7, "measured": 4.2, "reverse_measured": 3.9, "narrative": 7,
+    "decision": {"strength": 7, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Margulis co-founded Gaia and supplied its microbial mechanisms. The blend (¾·7 + ¼·4.2 ≈ 6.3) suggests 6; I keep 7 because the co-authored 1974 papers sit in Gaia’s canon, so the measure sees only the symbiogenesis works and misses the founding transmission itself.",
+    "references": [
+      {"cite": "Margulis & Lovelock 1974, “Biological modulation of the Earth’s atmosphere”, Icarus 21:471", "doi_or_url": "10.1016/0019-1035(74)90150-X"},
+      {"cite": "Lovelock & Margulis 1974, “Atmospheric homeostasis by and for the biosphere: the Gaia hypothesis”, Tellus 26:2", "doi_or_url": "10.3402/tellusa.v26i1-2.9731"}
+    ],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 99, "source": "Cybernetics", "target": "Gaia Theory", "type": "Foundation",
+    "current_strength": 7, "measured": 4.3, "reverse_measured": 2.0, "narrative": 7.5,
+    "decision": {"strength": 7, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Gaia is defined in 1974 as an adaptive control system keeping the atmosphere in homeostasis, and Lovelock 1979 gives cybernetics its own chapter. M partly reliable (pre-1980 window empty): ¾·7.5 + ¼·4.1 ≈ 6.7. Re-measured 2026-10-15: with *Steps to an Ecology of Mind* in the source canon, measured 4.1 → 4.3; ¾ × 7.5 + ¼ × 4.3 ≈ 6.7; kept at 7.",
+    "references": [{"cite": "Lovelock & Margulis 1974, Tellus 26:2", "doi_or_url": "10.3402/tellusa.v26i1-2.9731"}],
+    "confidence": "medium", "flags": [],
+    "remeasured": {"date": "2026-10-15", "blind_spots": [3], "measured_before": 4.1, "reverse_measured_before": 2.0, "strength_before": 7}
+  },
+  {
+    "id": 100, "source": "Statistical Mechanics", "target": "Gaia Theory", "type": "Foundation",
+    "current_strength": 5, "measured": null, "reverse_measured": null, "narrative": 5,
+    "decision": {"strength": 5, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Lovelock’s life-detection argument takes entropy reduction and atmospheric disequilibrium as the sign of life, and the 1974 paper cites Denbigh’s steady-state thermodynamics; the dependence is on non-equilibrium thermodynamics more than statistical mechanics proper. Secondary; N alone (discipline).",
+    "references": [{"cite": "Lovelock 1965, “A Physical Basis for Life Detection Experiments”, Nature 207:568", "doi_or_url": "10.1038/207568a0"}],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 101, "source": "Autopoiesis & Enactivism", "target": "Gaia Theory", "type": "Foundation",
+    "current_strength": 5, "measured": 5.0, "reverse_measured": 3.0, "narrative": 5,
+    "decision": {"strength": 5, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Margulis’s autopoietic Gaia (Sagan & Margulis 1987, Clarke 2020) is one of the node’s two Gaias but a minority strand. M reliable (2010–24, 840 works): N and M agree at 5.",
+    "references": [],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 63, "source": "Complex Adaptive Systems", "target": "Resilience Thinking", "type": "Application",
+    "current_strength": 8, "measured": 6.4, "reverse_measured": 5.8, "narrative": 7.5,
+    "decision": {"strength": 7, "direction": "keep", "type": "Application"},
+    "reasoning": "Levin 1998 recasts ecosystems as complex adaptive systems, and the social-ecological literature adopts the frame (Walker et al. 2004; Preiser et al. 2018). M reliable (1998 window, 282 works): (7.5 + 6.4)/2 ≈ 7. The reverse is close (5.8, and larger in 2010–24) because CAS writing cites Holling; resilience predates CAS, so the forward direction stands.",
+    "references": [
+      {"cite": "Levin 1998, “Ecosystems and the Biosphere as Complex Adaptive Systems”, Ecosystems 1:431", "doi_or_url": "10.1007/s100219900037"},
+      {"cite": "Preiser, Biggs, De Vos & Folke 2018, Ecol. Soc. 23(4):46", "doi_or_url": "10.5751/ES-10558-230446"}
+    ],
+    "confidence": "medium", "flags": ["reverse large (5.8; 4.8 % against 2.0 % in 2010–24); a reversal would run both ways with a cycle"]
+  },
+  {
+    "id": 65, "source": "Catastrophe Theory", "target": "Resilience Thinking", "type": "Application",
+    "current_strength": 6, "measured": 2.4, "reverse_measured": 3.4, "narrative": 5.5,
+    "decision": {"strength": 5, "direction": "keep", "type": "Application"},
+    "reasoning": "The cusp is applied to fisheries and budworm (Jones & Walters 1976; Ludwig, Jones & Holling 1978), and Scheffer et al. 2001 keep the fold language, but the lasting work routes it through bifurcation theory (id 110) rather than Thom. M partly reliable (pre-1980, inside the background): ¾·5.5 + ¼·2.4 ≈ 4.7.",
+    "references": [
+      {"cite": "Jones & Walters 1976, “Catastrophe Theory and Fisheries Regulation”, J. Fish. Res. Board Can. 33:2829", "doi_or_url": "10.1139/f76-338"},
+      {"cite": "Ludwig, Jones & Holling 1978, “Qualitative Analysis of Insect Outbreak Systems: The Spruce Budworm and Forest”, J. Anim. Ecol. 47:315", "doi_or_url": "10.2307/3939"},
+      {"cite": "Scheffer, Carpenter, Foley, Folke & Walker 2001, “Catastrophic shifts in ecosystems”, Nature 413:591", "doi_or_url": "10.1038/35098000"}
+    ],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 89, "source": "Systems Ecology", "target": "Resilience Thinking", "type": "Evolution",
+    "current_strength": 7, "measured": 3.3, "reverse_measured": 4.3, "narrative": 6.5,
+    "decision": {"strength": 6, "direction": "keep", "type": "Evolution"},
+    "reasoning": "Holling comes out of the systems-analysis-in-ecology community (Watt 1966) and builds the adaptive cycle on Odum 1969, partly against its equilibrium view of succession. M partly reliable (pre-1980, 67 % on Odum 1969): ¾·6.5 + ¼·3.3 ≈ 5.7.",
+    "references": [
+      {"cite": "Holling 1973, “Resilience and Stability of Ecological Systems”, Annu. Rev. Ecol. Syst. 4:1", "doi_or_url": "10.1146/annurev.es.04.110173.000245"},
+      {"cite": "E. P. Odum 1969, “The Strategy of Ecosystem Development”, Science 164:262", "doi_or_url": "10.1126/science.164.3877.262"}
+    ],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 110, "source": "Dynamical Systems", "target": "Resilience Thinking", "type": "Foundation",
+    "current_strength": 7, "measured": null, "reverse_measured": null, "narrative": 8,
+    "decision": {"strength": 8, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Ecological resilience is defined on domains of attraction (Holling 1973) and regime shifts and early warning are bifurcation theory (Scheffer et al. 2009); the basin picture remains the field’s definition (Walker et al. 2004). Central in founding and lasting work; N alone (discipline).",
+    "references": [
+      {"cite": "Holling 1973, Annu. Rev. Ecol. Syst. 4:1", "doi_or_url": "10.1146/annurev.es.04.110173.000245"},
+      {"cite": "Scheffer et al. 2009, “Early-warning signals for critical transitions”, Nature 461:53", "doi_or_url": "10.1038/nature08227"},
+      {"cite": "Walker, Holling, Carpenter & Kinzig 2004, “Resilience, Adaptability and Transformability in Social-ecological Systems”, Ecol. Soc. 9(2):5", "doi_or_url": "10.5751/ES-00650-090205"}
+    ],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 133, "source": "General & Critical Complexity", "target": "Resilience Thinking", "type": "Foundation",
+    "current_strength": 5, "measured": 2.3, "reverse_measured": 1.6, "narrative": 4,
+    "decision": {"strength": 4, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Cilliers’s complexity thinking enters through the Stellenbosch social-ecological group (Cilliers et al. 2013; Preiser et al. 2018), a narrow strand of a large field; reach 0.3 % of 3 959 works, inside the background. M partly reliable (canon partly French and unresolved): ¾·4 + ¼·2.2 ≈ 3.6. Minor: leave it off the map (Resilience Thinking is at six sources). Re-measured 2026-10-15: with the wider query and the canon resolved, 0.3 % of the target’s works in either window: measured 2.2 → 2.3, inside the background; M reliable now: ½ × 4 + ½ × 2.3 ≈ 3.2. Kept at 4, a point above the blend: inside the background the scale cannot tell 3 from 4, and whether the influence stays on the map is Wolfgang’s open question.",
+    "references": [{"cite": "Cilliers et al. 2013, “Complexity, Modeling, and Natural Resource Management”, Ecol. Soc. 18(3):1", "doi_or_url": "10.5751/ES-05382-180301"}, {"cite": "Preiser, Biggs, De Vos & Folke 2018, Ecol. Soc. 23(4):46", "doi_or_url": "10.5751/ES-10558-230446"}],
+    "confidence": "medium", "flags": ["recommend leaving off the map (record only)", "kept above the blend (3.2)"],
+    "remeasured": {"date": "2026-10-15", "blind_spots": [3, 5], "measured_before": 2.2, "reverse_measured_before": 1.5, "strength_before": 4}
+  },
+  {
+    "id": 151, "source": "Commons & Polycentric Governance", "target": "Resilience Thinking", "type": "Synthesis",
+    "current_strength": 6, "measured": 8.5, "reverse_measured": 5.1, "narrative": 7,
+    "decision": {"strength": 8, "direction": "keep", "type": "Synthesis"},
+    "reasoning": "The social-ecological turn comes from the Beijer property-rights programme with Ostrom and Holling (Hanna, Folke & Mäler 1996; Berkes & Folke 1998), and Ostrom’s SES framework and polycentric governance run through adaptive governance. M reliable (1996 window, 150 works, no single-work dependence, overlap 1 %): (7 + 8.5)/2 ≈ 7.8.",
+    "references": [
+      {"cite": "Folke 2006, “Resilience: The emergence of a perspective for social–ecological systems analyses”, Glob. Environ. Change 16:253", "doi_or_url": "10.1016/j.gloenvcha.2006.04.002"},
+      {"cite": "Ostrom 2009, “A General Framework for Analyzing Sustainability of Social-Ecological Systems”, Science 325:419", "doi_or_url": "10.1126/science.1172133"},
+      {"cite": "Anderies, Janssen & Ostrom 2004, Ecol. Soc. 9(1):18 (the reverse traffic)", "doi_or_url": "10.5751/ES-00610-090118"}
+    ],
+    "confidence": "medium", "flags": ["reverse documented (Resilience → Commons, Anderies, Janssen & Ostrom 2004), undrawable"]
+  },
+  {
+    "id": 102, "source": "Gaia Theory", "target": "Earth System Science", "type": "Foundation",
+    "current_strength": 6, "measured": null, "reverse_measured": null, "narrative": 6,
+    "decision": {"strength": 6, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Disputed: Steffen et al. 2020 name Gaia as one inspiration and the self-regulation framing reaches the 2001 Amsterdam Declaration via Daisyworld-style modelling, while Barton finds no trace in the NASA committee archives. A real but secondary input; target is a discipline, so N alone.",
+    "references": [
+      {"cite": "Steffen et al. 2020, “The emergence and evolution of Earth System Science”, Nat. Rev. Earth Environ. 1:54", "doi_or_url": "10.1038/s43017-019-0005-6"},
+      {"cite": "Barton 2022, “Branding the Earth: Selling Earth system science in the United States, 1983–1988”, Soc. Stud. Sci. 53:49 (issue dated 2023)", "doi_or_url": "10.1177/03063127221122436"},
+      {"cite": "von Bloh, Block & Schellnhuber 1997, Tellus B 49:249", "doi_or_url": "10.1034/j.1600-0889.49.issue3.2.x"}
+    ],
+    "confidence": "medium", "flags": ["reverse critique documented (Lenton, Dutreuil & Latour 2020), undrawable"]
+  },
+  {
+    "id": 103, "source": "Chaos Theory", "target": "Earth System Science", "type": "Foundation",
+    "current_strength": 6, "measured": null, "reverse_measured": null, "narrative": 6,
+    "decision": {"strength": 6, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Hasselmann’s stochastic climate models treat chaotic weather as noise driving slow climate, building on Lorenz, and predictability limits shape ensemble climate modelling. Secondary to the GCM core; N alone.",
+    "references": [
+      {"cite": "Hasselmann 1976, “Stochastic climate models Part I. Theory”, Tellus 28:473", "doi_or_url": "10.3402/tellusa.v28i6.11316"},
+      {"cite": "Ravishankara, Randall & Hurrell 2022, PNAS 119:e2120669119", "doi_or_url": "10.1073/pnas.2120669119"}
+    ],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 104, "source": "Statistical Mechanics", "target": "Earth System Science", "type": "Application",
+    "current_strength": 5, "measured": null, "reverse_measured": null, "narrative": 5,
+    "decision": {"strength": 5, "direction": "keep", "type": "Application"},
+    "reasoning": "Brownian-motion methods in Hasselmann 1976 and stochastic resonance for glacial cycles (Benzi et al. 1982) are applied largely as they are; a narrow strand. N alone.",
+    "references": [{"cite": "Benzi, Parisi, Sutera & Vulpiani 1982, “Stochastic resonance in climatic change”, Tellus 34:10", "doi_or_url": "10.3402/tellusa.v34i1.10782"}],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 105, "source": "Earth System Science", "target": "Planetary Boundaries & Tipping Points", "type": "Evolution",
+    "current_strength": 9, "measured": null, "reverse_measured": null, "narrative": 9,
+    "decision": {"strength": 9, "direction": "keep", "type": "Evolution"},
+    "reasoning": "The Anthropocene, the tipping elements and the boundaries come from the IGBP community (Crutzen, Steffen, Lenton, Schellnhuber), and Rockström et al. 2009 name Earth system science as a branch. N alone (discipline).",
+    "references": [
+      {"cite": "Rockström et al. 2009, “A safe operating space for humanity”, Nature 461:472", "doi_or_url": "10.1038/461472a"},
+      {"cite": "Lenton et al. 2008, “Tipping elements in the Earth’s climate system”, PNAS 105:1786", "doi_or_url": "10.1073/pnas.0705414105"}
+    ],
+    "confidence": "high", "flags": []
+  },
+  {
+    "id": 106, "source": "Resilience Thinking", "target": "Planetary Boundaries & Tipping Points", "type": "Synthesis",
+    "current_strength": 8, "measured": 6.3, "reverse_measured": 6.4, "narrative": 8,
+    "decision": {"strength": 7, "direction": "keep", "type": "Synthesis"},
+    "reasoning": "The boundaries were drawn at the Stockholm Resilience Centre with resilience as a named branch and Folke, Walker and Scheffer as co-authors; the tipping-points half (Lenton, Held) owes less to it. M reliable (2009 window, 889 works): (8 + 6.3)/2 ≈ 7. The reverse is equal (6.4), the resilience literature citing Rockström; the founding direction is clear.",
+    "references": [{"cite": "Rockström et al. 2009, Nature 461:472", "doi_or_url": "10.1038/461472a"}],
+    "confidence": "medium", "flags": ["reverse large (6.4, equal to forward); reversal would run both ways"]
+  },
+  {
+    "id": 107, "source": "Dynamical Systems", "target": "Planetary Boundaries & Tipping Points", "type": "Application",
+    "current_strength": 6, "measured": null, "reverse_measured": null, "narrative": 7,
+    "decision": {"strength": 7, "direction": "keep", "type": "Application"},
+    "reasoning": "Tipping elements are modelled as bifurcations and detected by critical slowing down (Held & Kleinen 2004; Lenton et al. 2008), half of what the node is about. A major input applied as it is; N alone.",
+    "references": [
+      {"cite": "Held & Kleinen 2004, “Detection of climate system bifurcations by degenerate fingerprinting”, GRL 31:L23207", "doi_or_url": "10.1029/2004GL020972"},
+      {"cite": "Lenton et al. 2008, PNAS 105:1786", "doi_or_url": "10.1073/pnas.0705414105"}
+    ],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 108, "source": "System Dynamics", "target": "Planetary Boundaries & Tipping Points", "type": "Foundation",
+    "current_strength": 5, "measured": 4.8, "reverse_measured": 3.3, "narrative": 5,
+    "decision": {"strength": 5, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Rockström et al. present the boundaries as building on and extending the limits to growth, but do not use system-dynamics modelling. M reliable: N and M agree.",
+    "references": [{"cite": "Rockström et al. 2009, “Planetary Boundaries: Exploring the Safe Operating Space for Humanity”, Ecol. Soc. 14(2):32", "doi_or_url": "https://www.ecologyandsociety.org/vol14/iss2/art32/"}],
+    "confidence": "high", "flags": []
+  },
+  {
+    "id": 57, "source": "Second-order Cybernetics", "target": "Autopoiesis & Enactivism", "type": "Evolution",
+    "current_strength": 8, "measured": 4.6, "reverse_measured": 7.3, "narrative": 6.5,
+    "decision": {"strength": 6, "direction": "keep", "type": "Evolution"},
+    "reasoning": "Autopoiesis was formed at von Foerster’s BCL (Maturana’s teaching there, *Biology of Cognition* as a BCL report) and Varela’s self-reference calculus extends Spencer-Brown; but enactivism, the larger lasting half, draws on phenomenology and barely cites second-order cybernetics (0.9 % in 2010–24). A strong founding act that left little trace. M partly reliable (pre-1980, under 5 works): ¾·6.5 + ¼·4.6 ≈ 6. The reverse (Maturana’s observer in second-order cybernetics) is larger but by 1 point, so the direction stays. Re-measured 2026-10-15: with *Autopoiesis and Cognition* out of the source canon, the forward reach is unchanged (4.6) and the reverse rises 5.6 → 7.2: second-order cybernetics’ literature cites the autopoiesis canon in 8.4 % of its 2010–24 works. The reverse is now larger by 2.6 points and above 5, but the record does not show the influence running from autopoiesis to second-order cybernetics at its founding: Maturana’s autopoiesis was formed at von Foerster’s BCL, and the reverse reach is second-order cybernetics’ later uptake of it. Direction and strength kept. Re-measured again 2026-10-15: with Varela, Maturana & Uribe 1974 counted for autopoiesis only, the forward reach is unchanged (4.6) and the reverse rises 7.2 → 7.3: 15 of 112 second-order-cybernetics works in 1968–94 and 86 of 926 in 2010–24 (9.3 %) cite the autopoiesis canon. Direction and strength kept, for the reason given above.",
+    "references": [{"cite": "“Heinz von Foerster’s heuristics course: a factor in the development of second-order cybernetics in the United States”, Kybernetes 40(7/8), 2011", "doi_or_url": "10.1108/k.2011.06740gaa.018"}],
+    "confidence": "medium", "flags": ["reverse larger by 2.7 points (7.3 against 4.6); kept, as the documented act runs forward; a reverse edge would close a two-cycle"],
+    "remeasured": {"date": "2026-10-15", "blind_spots": [4], "measured_before": 4.6, "reverse_measured_before": 5.6, "strength_before": 6},
+    "remeasured_again": {"date": "2026-10-15", "change": "Varela, Maturana & Uribe 1974 out of the second-order cybernetics canon", "measured_before": 4.6, "reverse_measured_before": 7.2, "strength_before": 6}
+  },
+  {
+    "id": 154, "source": "Dynamic Systems Approach to Development", "target": "Autopoiesis & Enactivism", "type": "Synthesis",
+    "current_strength": 6, "measured": 4.4, "reverse_measured": 6.3, "narrative": 6,
+    "decision": {"strength": 5, "direction": "keep", "type": "Synthesis"},
+    "reasoning": "Thompson’s *Mind in Life* builds embodied dynamicism on Thelen & Smith and van Gelder’s dynamical cognition; outside that book the enactive literature cites DSA little (1.6 % in 2010–24). M reliable (2007 window, 3 231 works): (6 + 4.4)/2 ≈ 5. The reverse is 1.9 points larger, just under the rule: DSA’s own literature cites *The Embodied Mind* and Noë often, which may be a missing influence back (not verified: OpenAlex holds no reference list for Thelen & Smith 1994).",
+    "references": [],
+    "confidence": "medium", "flags": ["reverse larger (6.3 against 4.4), 1.9 points; a reverse edge Autopoiesis → DSA would run both ways (two-cycle)"]
+  },
+  {
+    "id": 152, "source": "Self-Organisation Theory", "target": "Dynamic Systems Approach to Development", "type": "Foundation",
+    "current_strength": 7, "measured": 6.9, "reverse_measured": 1.2, "narrative": 8.5,
+    "decision": {"strength": 8, "direction": "keep", "type": "Foundation"},
+    "reasoning": "The founding paper is titled for self-organising systems and Kelso brings synergetics (HKB) into it; Schöner’s dynamic field theory, DSA’s modelling arm, comes from Haken’s school. A founding pillar named by the founders. M reliable (1987 window, 106 works, no single-work dependence): (8.5 + 6.9)/2 ≈ 7.7.",
+    "references": [
+      {"cite": "Thelen, Kelso & Fogel 1987, “Self-organizing systems and infant motor development”, Dev. Rev. 7:39", "doi_or_url": "10.1016/0273-2297(87)90004-9"},
+      {"cite": "Thelen, Schöner, Scheier & Smith 2001, “The dynamics of embodiment”, BBS 24:1", "doi_or_url": "10.1017/S0140525X01003910"}
+    ],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 153, "source": "Dynamical Systems", "target": "Dynamic Systems Approach to Development", "type": "Foundation",
+    "current_strength": 6, "measured": null, "reverse_measured": null, "narrative": 7,
+    "decision": {"strength": 7, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Attractors, stability, phase shifts and nested timescales are DSA’s working vocabulary from 1987 to Smith & Thelen 2003; a major input visible in founding and lasting works. N alone (discipline).",
+    "references": [{"cite": "Smith & Thelen 2003, “Development as a dynamic system”, Trends Cogn. Sci. 7:343", "doi_or_url": "10.1016/S1364-6613(03)00156-6"}],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 93, "source": "Connectionism & Deep Learning", "target": "Bayesian Brain", "type": "Foundation",
+    "current_strength": 5, "measured": null, "reverse_measured": null, "narrative": 5,
+    "decision": {"strength": 5, "direction": "keep", "type": "Foundation"},
+    "reasoning": "The Helmholtz machine is a Hinton-group paper and a founding text of the node, but the programme’s experimental core (cue combination, Bayesian decision theory) and Knill & Pouget’s coding hypothesis do not rest on it. Secondary; N alone.",
+    "references": [
+      {"cite": "Dayan, Hinton, Neal & Zemel 1995, “The Helmholtz Machine”, Neural Comput. 7:889", "doi_or_url": "10.1162/neco.1995.7.5.889"},
+      {"cite": "Knill & Pouget 2004, “The Bayesian brain”, Trends Neurosci. 27:712", "doi_or_url": "10.1016/j.tins.2004.10.007"}
+    ],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 25, "source": "Bayesian Brain", "target": "Predictive Processing", "type": "Foundation",
+    "current_strength": 6, "measured": 7.5, "reverse_measured": 7.8, "narrative": 7,
+    "decision": {"strength": 7, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Rao & Ballard derive predictive coding from a hierarchical generative model and cite the Helmholtz machine; Clark 2013 frames PP inside the Bayesian brain. M reliable (2010–24, 2 653 works, top work 37 %): (7 + 7.5)/2 ≈ 7. The reverse is as large (7.8) because the two literatures interleave; the founding direction is clear.",
+    "references": [
+      {"cite": "Rao & Ballard 1999, Nat. Neurosci. 2:79", "doi_or_url": "10.1038/4580"},
+      {"cite": "Clark 2013, “Whatever next?”, BBS 36:181", "doi_or_url": "10.1017/S0140525X12000477"}
+    ],
+    "confidence": "medium", "flags": ["reverse large (7.8), under the 2-point rule"]
+  },
+  {
+    "id": 80, "source": "Information Theory", "target": "Predictive Processing", "type": "Foundation",
+    "current_strength": 6, "measured": null, "reverse_measured": null, "narrative": 6,
+    "decision": {"strength": 6, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Predictive coding begins as redundancy reduction in the retina (Srinivasan, Laughlin & Dubs 1982), the efficient-coding root Rao & Ballard cite; the later philosophical programme is framed in Bayesian rather than information-theoretic terms. N alone.",
+    "references": [{"cite": "Srinivasan, Laughlin & Dubs 1982, “Predictive coding: a fresh view of inhibition in the retina”, Proc. R. Soc. B 216:427", "doi_or_url": "10.1098/rspb.1982.0085"}],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 27, "source": "Bayesian Brain", "target": "Active Inference", "type": "Synthesis",
+    "current_strength": 8, "measured": 9.3, "reverse_measured": 8.1, "narrative": 8.5,
+    "decision": {"strength": 9, "direction": "keep", "type": "Synthesis"},
+    "reasoning": "Friston 2005 rests on empirical Bayes and Friston 2010 presents the free-energy principle as a Bayesian brain theory; approximate Bayesian inference is the principle’s content. M reliable (2005 window, top work 33 %): (8.5 + 9.3)/2 ≈ 8.9. The reverse is large (8.1) because the Bayesian brain literature cites Friston.",
+    "references": [
+      {"cite": "Friston 2005, “A theory of cortical responses”, Phil. Trans. R. Soc. B 360:815", "doi_or_url": "10.1098/rstb.2005.1622"},
+      {"cite": "Friston 2010, “The free-energy principle: a unified brain theory?”, Nat. Rev. Neurosci. 11:127", "doi_or_url": "10.1038/nrn2787"}
+    ],
+    "confidence": "medium", "flags": ["reverse large (8.1); documented reverse via the Helmholtz machine recorded as undrawable"]
+  },
+  {
+    "id": 77, "source": "Cybernetics", "target": "Active Inference", "type": "Foundation",
+    "current_strength": 6, "measured": 7.5, "reverse_measured": 2.6, "narrative": 6.5,
+    "decision": {"strength": 7, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Friston cites Ashby’s self-organising system and the good-regulator theorem, and the homeostatic, regulator reading of active inference is explicit (Seth’s cybernetic Bayesian brain). M reliable (2010 window, 491 works, no single-work dependence): (6.5 + 7.5)/2 = 7.",
+    "references": [
+      {"cite": "Conant & Ashby 1970, “Every good regulator of a system must be a model of that system”, Int. J. Syst. Sci. 1:89", "doi_or_url": "10.1080/00207727008920220"},
+      {"cite": "Friston 2013, “Life as we know it”, J. R. Soc. Interface 10:20130475", "doi_or_url": "10.1098/rsif.2013.0475"},
+      {"cite": "Seth, “The Cybernetic Bayesian Brain”, in *Open MIND* (MIT Press)", "doi_or_url": "10.7551/mitpress/10603.003.0106"}
+    ],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 82, "source": "Predictive Processing", "target": "Active Inference", "type": "Synthesis",
+    "current_strength": 8, "measured": 10, "reverse_measured": 10, "narrative": 9,
+    "decision": {"strength": 9, "direction": "keep", "type": "Synthesis"},
+    "reasoning": "Friston 2005 is predictive coding under empirical Bayes, naming Rao & Ballard the seminal paper, and predictive coding remains active inference’s process theory. M reliable but inflated by shared vocabulary (15 %) and co-citation (47 %): (9 + 10)/2 = 9.5, rounded down for that overlap. The reverse is equally large; the founding direction is clear and the reverse is recorded as undrawable.",
+    "references": [{"cite": "Friston 2005, Phil. Trans. R. Soc. B 360:815", "doi_or_url": "10.1098/rstb.2005.1622"}],
+    "confidence": "medium", "flags": ["reverse as large (10); reverse edge would run both ways (documented, undrawable)"]
+  },
+  {
+    "id": 83, "source": "Autopoiesis & Enactivism", "target": "Active Inference", "type": "Foundation",
+    "current_strength": 5, "measured": 7.0, "reverse_measured": 4.6, "narrative": 6,
+    "decision": {"strength": 6, "direction": "keep", "type": "Foundation"},
+    "reasoning": "“Life as we know it” recasts autopoiesis with Markov blankets, and Kirchhoff et al. 2018 build autonomy into the free-energy account; much of the citing work is enactivist debate with the principle. M reliable (2013 window, 1 040 works): (6 + 7)/2 = 6.5, rounded down because every canon reaches this target far (the README’s caution on canon-centred targets).",
+    "references": [
+      {"cite": "Friston 2013, J. R. Soc. Interface 10:20130475", "doi_or_url": "10.1098/rsif.2013.0475"},
+      {"cite": "Kirchhoff, Parr, Palacios, Friston & Kiverstein 2018, “The Markov blankets of life”, J. R. Soc. Interface 15:20170792", "doi_or_url": "10.1098/rsif.2017.0792"}
+    ],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 91, "source": "Information Theory", "target": "Active Inference", "type": "Synthesis",
+    "current_strength": 6, "measured": null, "reverse_measured": null, "narrative": 7,
+    "decision": {"strength": 7, "direction": "keep", "type": "Synthesis"},
+    "reasoning": "Free energy is a bound on surprise (self-information), and expected free energy splits into information gain and pragmatic value: information-theoretic quantities are the principle’s definitions, not a passing borrowing. N alone.",
+    "references": [
+      {"cite": "Friston, Kilner & Harrison 2006, “A free energy principle for the brain”, J. Physiol. Paris 100:70", "doi_or_url": "10.1016/j.jphysparis.2006.10.001"},
+      {"cite": "Friston 2010, Nat. Rev. Neurosci. 11:127", "doi_or_url": "10.1038/nrn2787"}
+    ],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": 92, "source": "Connectionism & Deep Learning", "target": "Active Inference", "type": "Application",
+    "current_strength": 6, "measured": null, "reverse_measured": null, "narrative": 6,
+    "decision": {"strength": 6, "direction": "keep", "type": "Application"},
+    "reasoning": "The variational free-energy objective is taken as it stands from Hinton & van Camp, Neal & Hinton and the Helmholtz machine, as Friston’s papers cite; the connectionist architecture itself is not used. N alone.",
+    "references": [{"cite": "Dayan, Hinton, Neal & Zemel 1995, Neural Comput. 7:889", "doi_or_url": "10.1162/neco.1995.7.5.889"}],
+    "confidence": "medium", "flags": []
+  },
+  {
+    "id": null, "source": "Autopoiesis & Enactivism", "target": "Predictive Processing", "type": "Foundation",
+    "year": 2014,
+    "transmitting_work": "Seth 2014, “A predictive processing theory of sensorimotor contingencies: Explaining the puzzle of perceptual presence and its absence in synesthesia” (Cogn. Neurosci. 5(2):97–118), recasts the sensorimotor enactivism of Noë’s *Action in Perception* (2004) as counterfactually rich generative models",
+    "current_strength": null, "measured": 5.4, "reverse_measured": null, "narrative": 5,
+    "decision": {"strength": 5, "direction": "keep", "type": "Foundation"},
+    "reasoning": "Seth 2014 explicitly merges predictive processing with sensorimotor theory and cites Noë 2004 and Hutto & Myin 2013 (both in the autopoiesis-and-enactivism canon; checked in OpenAlex’s reference list); embodied PP (Clark, Seth) has engaged enactivism since. M reliable (2010–24, 2 653 works, 20 % on one work): (5 + 5.4)/2 ≈ 5. A secondary input, reworked rather than applied, hence Foundation.",
+    "references": [{"cite": "Seth 2014, Cogn. Neurosci. 5(2):97", "doi_or_url": "10.1080/17588928.2013.877880"}],
+    "confidence": "medium",
+    "flags": ["contradicts the data review, which grades Autopoiesis → Predictive Processing weak and draws it to Active Inference instead (id 83); revise that line if adopted", "no cycle; Predictive Processing would have three sources", "the enactive strand cited here is sensorimotor enactivism (Noë), at the edge of the node"]
+  },
+  {
+    "id": null, "source": "More-than-Human Anthropology", "target": "Gaia Theory", "type": null,
+    "year": null, "transmitting_work": null,
+    "current_strength": null, "measured": 4.7, "reverse_measured": null, "narrative": null,
+    "decision": {"strength": null, "direction": "keep", "type": null},
+    "reasoning": "Not added. The reach is 2010–24 only (none in Gaia’s founding window) and 60 % of it rests on one work; it reads as humanities writing on Gaia citing Haraway, which is the reception of Gaia in the humanities (Gaia → ANT, id 112), not an input to Gaia theory. No documented act in which Gaia theory builds on this programme.",
+    "references": [],
+    "confidence": "medium", "flags": ["would close a cycle: Gaia → Actor-Network Theory → More-than-Human Anthropology → Gaia", "a Gaia → More-than-Human Anthropology influence (Haraway’s use of Margulis and Gaia) may be worth checking by whoever judges that target"]
+  },
+  {
+    "id": null, "source": "Complexity Science", "target": "Dynamic Systems Approach to Development", "type": null,
+    "year": null, "transmitting_work": null,
+    "current_strength": null, "measured": 4.6, "reverse_measured": null, "narrative": null,
+    "decision": {"strength": null, "direction": "keep", "type": null},
+    "reasoning": "Not added. The founding-window reach is 4 works of 106 and no documented act was found: the founding paper’s OpenAlex reference list holds no complexity-science canon work and the 1994 book has none indexed. Kauffman’s *Origins of Order* is the likely cited work; DSA’s self-organisation comes from Haken and Kelso (id 152).",
+    "references": [],
+    "confidence": "medium", "flags": ["would close a cycle (Dynamic Systems Approach to Development → Autopoiesis & Enactivism → Artificial Life → Complexity Science)"]
+  }
+]

@@ -1,0 +1,1626 @@
+{
+ "(econophysics OR econophysical OR econophysicists OR (sociophysics AND (physics OR physicists OR \"statistical physics\" OR \"statistical mechanics\" OR opinion OR opinions OR Galam OR Ising OR voting OR \"mean-field\" OR \"phase transition\" OR agents OR econophysics)) OR \"Sznajd model\" OR \"Galam model\" OR \"kinetic exchange model\" OR \"kinetic exchange models\" OR \"kinetic wealth exchange\" OR \"minority game\" OR \"minority games\" OR ((\"voter model\" OR \"voter models\") AND (opinion OR consensus OR sociophysics OR \"statistical physics\" OR \"mean-field\" OR coarsening OR \"complex networks\")) OR ((\"opinion dynamics\" OR \"opinion formation\") AND (\"statistical physics\" OR \"statistical mechanics\" OR Ising OR \"phase transition\" OR \"mean-field\" OR \"bounded confidence\" OR Sznajd OR Deffuant OR Hegselmann)) OR ((\"statistical physics\" OR \"statistical mechanics\") AND (\"financial market\" OR \"financial markets\" OR \"stock market\" OR \"stock markets\" OR \"wealth distribution\" OR \"income distribution\" OR money OR \"social dynamics\")) OR (\"random matrix theory\" AND (stock OR stocks OR financial OR portfolio)) OR (multifractal AND (stock OR stocks OR \"stock market\" OR \"financial markets\" OR \"exchange rate\" OR \"exchange rates\" OR cryptocurrency OR Bitcoin))) NOT (\"Cross Ref\" OR \"median voter\" OR \"pivotal voter\" OR \"pivotal-voter\" OR \"probabilistic voting\")": {
+  "start": 1995,
+  "window_end": 2004,
+  "matched": 804,
+  "decades": {
+   "1950": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W2140911506",
+      "year": 1959,
+      "title": "Brownian Motion in the Stock Market",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "Brownian motion",
+       "stock prices",
+       "statistical mechanics analogy",
+       "Weber-Fechner law",
+       "price dispersion"
+      ]
+     }
+    ]
+   },
+   "1980": {
+    "count": 19,
+    "mode": "all",
+    "n": 19,
+    "works": [
+     {
+      "id": "W2003424691",
+      "year": 1984,
+      "title": "Statistical mechanics of nonlinear nonequilibrium financial markets",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "financial markets",
+       "nonlinear nonequilibrium statistical mechanics",
+       "agent-based modeling",
+       "market dynamics",
+       "continuous-time models"
+      ]
+     },
+     {
+      "id": "W2110742462",
+      "year": 1989,
+      "title": "Coalescing Random Walks and Voter Model Consensus Times on the Torus in $\\mathbb{Z}^d$",
+      "topic": "Stochastic processes and statistical mechanics",
+      "subfield": "Mathematical Physics",
+      "field": "Mathematics",
+      "top10": true,
+      "keywords": [
+       "coalescing random walks",
+       "voter model",
+       "consensus time",
+       "trapping time",
+       "torus"
+      ]
+     },
+     {
+      "id": "W150641167",
+      "year": 1980,
+      "title": "Local Interactions with a Global Signal: A Voter Model",
+      "topic": "Opinion Dynamics and Social Influence",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "voter model",
+       "lattice interactions",
+       "global signal",
+       "long-run behavior",
+       "opinion dynamics"
+      ]
+     },
+     {
+      "id": "W1973193325",
+      "year": 1988,
+      "title": "Monte Carlo Simulation in Statistical Physics: An Introduction",
+      "topic": "Theoretical and Computational Physics",
+      "subfield": "Condensed Matter Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "Monte Carlo methods",
+       "many-body systems",
+       "condensed matter physics",
+       "quantum Monte Carlo",
+       "thermodynamic properties"
+      ]
+     },
+     {
+      "id": "W2022143789",
+      "year": 1982,
+      "title": "Sociophysics: A new approach of sociological collective behaviour. I. mean‐behaviour description of a strike",
+      "topic": "Opinion Dynamics and Social Influence",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "social physics",
+       "collective behavior",
+       "strikes",
+       "critical phenomena",
+       "phase transitions"
+      ]
+     },
+     {
+      "id": "W1493349515",
+      "year": 1986,
+      "title": "Nonlinear nonequilibrium statistical mechanics approach to C3 systems",
+      "topic": "Complex Systems and Dynamics",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "C3I systems",
+       "nonlinear nonequilibrium statistical mechanics",
+       "intuition",
+       "stochastic modeling",
+       "resource allocation"
+      ]
+     },
+     {
+      "id": "W32612542",
+      "year": 1983,
+      "title": "Opinion Formation — an Elementary Example of Semi-Quantitative Sociology",
+      "topic": "Opinion Dynamics and Social Influence",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "opinion formation",
+       "master equation",
+       "Fokker-Planck equation",
+       "Langevin equation",
+       "phase transitions"
+      ]
+     },
+     {
+      "id": "W1991355857",
+      "year": 1988,
+      "title": "Phase transitions and universality in nonequilibrium steady states of stochastic Ising models",
+      "topic": "Theoretical and Computational Physics",
+      "subfield": "Condensed Matter Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "nonequilibrium steady states",
+       "stochastic Ising model",
+       "voter model",
+       "Monte Carlo renormalization group",
+       "phase transitions"
+      ]
+     },
+     {
+      "id": "W2072060617",
+      "year": 1981,
+      "title": "Additivity and the entropy concept: An axiomatic approach to inequality measurement",
+      "topic": "Statistical Mechanics and Entropy",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": true,
+      "keywords": [
+       "inequality measurement",
+       "entropy additivity",
+       "kinetic exchange models",
+       "heterogeneous agents",
+       "power-law tails"
+      ]
+     },
+     {
+      "id": "W4232377224",
+      "year": 1988,
+      "title": "Editorial Board",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "econophysics",
+       "market dynamics",
+       "financial markets",
+       "economics as a science"
+      ]
+     },
+     {
+      "id": "W4233333666",
+      "year": 1989,
+      "title": "Author index for volume 195",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "cross-correlation matrix",
+       "random matrix theory",
+       "eigenvalue distribution",
+       "eigenvector components",
+       "inverse participation ratio"
+      ]
+     },
+     {
+      "id": "W2405360566",
+      "year": 1989,
+      "title": "Continuous-time Stochastic Processes",
+      "topic": "Stochastic processes and financial applications",
+      "subfield": "Finance",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "continuous-time stochastic processes",
+       "Brownian motion",
+       "capital theory",
+       "financial markets",
+       "stock option pricing"
+      ]
+     },
+     {
+      "id": "W4243242561",
+      "year": 1987,
+      "title": "Continuous-Time Stochastic Processes",
+      "topic": "Stochastic processes and financial applications",
+      "subfield": "Finance",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "continuous-time stochastic processes",
+       "Brownian motion",
+       "capital theory",
+       "financial markets",
+       "stock option pricing"
+      ]
+     },
+     {
+      "id": "W4254767650",
+      "year": 1986,
+      "title": "Contributors",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "fractal market hypothesis",
+       "multifractality",
+       "stock market predictability",
+       "COVID-19 pandemic",
+       "green stocks"
+      ]
+     },
+     {
+      "id": "W43339017",
+      "year": 1988,
+      "title": "The Delft Ising System Processor",
+      "topic": "Theoretical and Computational Physics",
+      "subfield": "Condensed Matter Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "Ising spin systems",
+       "special-purpose computer",
+       "stochastic algorithms",
+       "phase transitions",
+       "critical phenomena"
+      ]
+     },
+     {
+      "id": "W4236774493",
+      "year": 1988,
+      "title": "Environmental impact assesment review",
+      "topic": "Experimental Behavioral Economics Studies",
+      "subfield": "Safety Research",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "minority game",
+       "evolutionary competition",
+       "symmetric Nash equilibrium",
+       "aggregate behavior"
+      ]
+     },
+     {
+      "id": "W597958201",
+      "year": 1989,
+      "title": "Maximum entropy and Bayesian methods : Cambridge, England, 1988",
+      "topic": "Statistical Mechanics and Entropy",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "maximum entropy",
+       "Bayesian inference",
+       "statistical mechanics",
+       "quantum statistical mechanics",
+       "nonequilibrium statistical mechanics"
+      ]
+     },
+     {
+      "id": "W1534550483",
+      "year": 1988,
+      "title": "Parties and Elections in America: The Electoral Process, by L. Sandy Maisel",
+      "topic": "Electoral Systems and Political Participation",
+      "subfield": "Political Science and International Relations",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "American party system",
+       "elections",
+       "electoral process",
+       "party organization",
+       "voting behavior"
+      ]
+     },
+     {
+      "id": "W4250484519",
+      "year": 1985,
+      "title": "Book Reviews",
+      "topic": "Survey Sampling and Estimation Techniques",
+      "subfield": "Statistics and Probability",
+      "field": "Mathematics",
+      "top10": false,
+      "keywords": [
+       "survey sampling",
+       "missing data",
+       "sample surveys",
+       "probability and statistics",
+       "observational study design"
+      ]
+     }
+    ]
+   },
+   "1990": {
+    "count": 95,
+    "mode": "sample",
+    "seed": 20261012,
+    "n": 40,
+    "works": [
+     {
+      "id": "W3126107648",
+      "year": 1998,
+      "title": "Data mining and knowledge discovery via statistical mechanics in nonlinear stochastic systems",
+      "topic": "Control Systems and Identification",
+      "subfield": "Control and Systems Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "nonlinear stochastic systems",
+       "statistical mechanics",
+       "data mining",
+       "knowledge discovery",
+       "adaptive simulated annealing"
+      ]
+     },
+     {
+      "id": "W4240931400",
+      "year": 1997,
+      "title": "5632254 Device for enhancement of combustion",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "combustion enhancement",
+       "combustion equipment",
+       "rare earth minerals",
+       "stock market correlation",
+       "covariance matrix analysis"
+      ]
+     },
+     {
+      "id": "W2798547979",
+      "year": 1998,
+      "title": "Manet, Monet, and the Gare Saint-Lazare",
+      "topic": "Stochastic processes and financial applications",
+      "subfield": "Finance",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "financial risk",
+       "derivative pricing",
+       "risk control",
+       "rare events",
+       "statistical physics"
+      ]
+     },
+     {
+      "id": "W3121706309",
+      "year": 1999,
+      "title": "Introduction to Econophysics",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "econophysics",
+       "financial system",
+       "scaling",
+       "critical phenomena",
+       "fully developed turbulence"
+      ]
+     },
+     {
+      "id": "W2036198854",
+      "year": 1997,
+      "title": "Econophysics: Scaling and its breakdown in finance",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "econophysics",
+       "scaling",
+       "high-frequency data",
+       "S&P 500",
+       "stock market dynamics"
+      ]
+     },
+     {
+      "id": "W2089743363",
+      "year": 1996,
+      "title": "Phase transitions and hysteresis in a cellular automata-based model of opinion formation",
+      "topic": "Opinion Dynamics and Social Influence",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "opinion formation",
+       "cellular automata",
+       "phase transitions",
+       "hysteresis",
+       "bistability"
+      ]
+     },
+     {
+      "id": "W1521633297",
+      "year": 1999,
+      "title": "Evaluating Theories of Income Dynamics: A Probabilistic Approach",
+      "topic": "Income, Poverty, and Inequality",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "income dynamics",
+       "income distribution",
+       "transition dynamics",
+       "hypothesis testing",
+       "Kullback-Leibler divergence"
+      ]
+     },
+     {
+      "id": "W2016282254",
+      "year": 1998,
+      "title": "Statistical mechanics of opinion formation and collective behavior: Micro‐sociology",
+      "topic": "Opinion Dynamics and Social Influence",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "opinion formation",
+       "collective behavior",
+       "statistical mechanics",
+       "microsociology",
+       "probabilistic decision model"
+      ]
+     },
+     {
+      "id": "W2611011638",
+      "year": 1999,
+      "title": "Introduction to Econophysics",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "econophysics",
+       "financial system",
+       "scaling",
+       "critical phenomena",
+       "fully developed turbulence"
+      ]
+     },
+     {
+      "id": "W2149233563",
+      "year": 1996,
+      "title": "Scaling and universality in animate and inanimate systems",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "scaling",
+       "universality",
+       "biophysics",
+       "econophysics",
+       "city growth"
+      ]
+     },
+     {
+      "id": "W2093566982",
+      "year": 1998,
+      "title": "A hierarchical model of financial crashes",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "financial crashes",
+       "stock market crash",
+       "critical phenomena",
+       "hierarchical models",
+       "log-periodic oscillations"
+      ]
+     },
+     {
+      "id": "W3124663657",
+      "year": 1999,
+      "title": "Volatility of volatility of financial markets",
+      "topic": "Stochastic processes and financial applications",
+      "subfield": "Finance",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "volatility of volatility",
+       "Eurodollar futures",
+       "stochastic volatility",
+       "Black-Scholes model",
+       "financial market modeling"
+      ]
+     },
+     {
+      "id": "W4232129526",
+      "year": 1998,
+      "title": null,
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "stock market fluctuations",
+       "herding behavior",
+       "percolation",
+       "power-law tails",
+       "long-range correlations"
+      ]
+     },
+     {
+      "id": "W1985143607",
+      "year": 1998,
+      "title": "Some Applications of Statistical Mechanics of Financial Markets",
+      "topic": "Stochastic processes and financial applications",
+      "subfield": "Finance",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "Black-Scholes model",
+       "option pricing",
+       "financial market modeling",
+       "numerical methods in finance"
+      ]
+     },
+     {
+      "id": "W2026145007",
+      "year": 1999,
+      "title": "Interdisciplinary applications of computational statistical physics",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "biological applications",
+       "financial applications",
+       "evolutionary models",
+       "sexual reproduction",
+       "stock market"
+      ]
+     },
+     {
+      "id": "W653630079",
+      "year": 1997,
+      "title": "Work shop on Econophysics",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "econophysics",
+       "workshops"
+      ]
+     },
+     {
+      "id": "W2043146257",
+      "year": 1996,
+      "title": "Anomalous fluctuations in the dynamics of complex systems: from DNA and physiology to econophysics",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "long-range correlations",
+       "anomalous fluctuations",
+       "complex systems",
+       "econophysics",
+       "scaling laws"
+      ]
+     },
+     {
+      "id": "W4230973204",
+      "year": 1995,
+      "title": "Index of authors and papers to volume 222",
+      "topic": "Statistical Mechanics and Entropy",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "q-Gaussian distribution",
+       "nonextensive statistical mechanics",
+       "Brazilian stock market",
+       "exponential tails",
+       "superdiffusion"
+      ]
+     },
+     {
+      "id": "W1550342675",
+      "year": 1999,
+      "title": "Theory of Financial Risk: Basic Notions in Probability",
+      "topic": "Financial Risk and Volatility Modeling",
+      "subfield": "Finance",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "financial risk",
+       "risk measurement",
+       "extreme value statistics",
+       "sums of random variables",
+       "central limit theorem"
+      ]
+     },
+     {
+      "id": "W1970692595",
+      "year": 1999,
+      "title": "Statistical Mechanics of Financial Markets: Exponential Modifications to Black-Scholes",
+      "topic": "Stochastic processes and financial applications",
+      "subfield": "Finance",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "Black-Scholes model",
+       "option pricing",
+       "stochastic volatility",
+       "multi-factor models",
+       "Eurodollar futures"
+      ]
+     },
+     {
+      "id": "W2123111519",
+      "year": 1996,
+      "title": "Coarsening and persistence in the voter model",
+      "topic": "Theoretical and Computational Physics",
+      "subfield": "Condensed Matter Physics",
+      "field": "Physics and Astronomy",
+      "top10": true,
+      "keywords": [
+       "voter model",
+       "coarsening",
+       "persistence",
+       "opinion dynamics",
+       "nonconserved order parameter"
+      ]
+     },
+     {
+      "id": "W2030529672",
+      "year": 1995,
+      "title": "Anisotropic voter model",
+      "topic": "Theoretical and Computational Physics",
+      "subfield": "Condensed Matter Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "majority-vote model",
+       "two-dimensional systems",
+       "critical behavior",
+       "Ising universality class",
+       "phase transitions"
+      ]
+     },
+     {
+      "id": "W2072060877",
+      "year": 1998,
+      "title": "Persistence in the Voter model: continuum reaction-diffusion approach",
+      "topic": "Stochastic processes and statistical mechanics",
+      "subfield": "Mathematical Physics",
+      "field": "Mathematics",
+      "top10": true,
+      "keywords": [
+       "voter model",
+       "persistence probability",
+       "path integral",
+       "opinion dynamics",
+       "spin systems"
+      ]
+     },
+     {
+      "id": "W2142546089",
+      "year": 1999,
+      "title": "Opinion formation model with strong leader and external impact: a mean field approach",
+      "topic": "Opinion Dynamics and Social Influence",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": true,
+      "keywords": [
+       "opinion formation",
+       "social impact",
+       "cellular automata",
+       "mean-field approximation",
+       "stationary states"
+      ]
+     },
+     {
+      "id": "W2493842648",
+      "year": 1998,
+      "title": "Is It SOC or Not?",
+      "topic": "Theoretical and Computational Physics",
+      "subfield": "Condensed Matter Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "self-organized criticality",
+       "Bak-Tang-Wiesenfeld model",
+       "cellular automata",
+       "nonequilibrium statistical mechanics",
+       "scale invariance"
+      ]
+     },
+     {
+      "id": "W2136077726",
+      "year": 1999,
+      "title": "The Fallacy of Micro Foundation and Micro Fluctuations",
+      "topic": "Economic theories and models",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "microfoundations",
+       "business cycles",
+       "law of large numbers",
+       "statistical mechanics",
+       "Lucas model"
+      ]
+     },
+     {
+      "id": "W2159940266",
+      "year": 1998,
+      "title": "Rational decisions, random matrices and spin glasses",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "rational decision-making",
+       "portfolio optimization",
+       "nonlinear constraints",
+       "spin glass",
+       "random matrix theory"
+      ]
+     },
+     {
+      "id": "W2345830098",
+      "year": 1999,
+      "title": "Fluctuation analysis in the dynamics of complex economic and physiological systems",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "complex systems",
+       "fluctuation analysis",
+       "stock market volatility",
+       "S&P 500",
+       "long-range correlations"
+      ]
+     },
+     {
+      "id": "W2021198656",
+      "year": 1998,
+      "title": "On the minority game: Analytical and numerical studies",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "minority game",
+       "phase transitions",
+       "Darwinian evolution",
+       "self-organization",
+       "learning in games"
+      ]
+     },
+     {
+      "id": "W2078919031",
+      "year": 1999,
+      "title": "Thermal Model for Adaptive Competition in a Market",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "minority game",
+       "market dynamics",
+       "stochastic decision making",
+       "nonlinear dynamical equations",
+       "agent-based modeling"
+      ]
+     },
+     {
+      "id": "W1993777451",
+      "year": 1998,
+      "title": "Large deviations and nontrivial exponents in coarsening systems",
+      "topic": "Stochastic processes and statistical mechanics",
+      "subfield": "Mathematical Physics",
+      "field": "Mathematics",
+      "top10": true,
+      "keywords": [
+       "large deviations",
+       "diffusion equation",
+       "voter model",
+       "persistence exponent",
+       "limit laws"
+      ]
+     },
+     {
+      "id": "W1559948620",
+      "year": 1998,
+      "title": "Statistical mechanics of financial markets (SMFM)",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "statistical mechanics",
+       "financial markets",
+       "market dynamics",
+       "econophysics"
+      ]
+     },
+     {
+      "id": "W3125644747",
+      "year": 1998,
+      "title": "Data mining and knowledge discovery via statistical mechanics in nonlinear stochastic systems",
+      "topic": "Neural Networks and Applications",
+      "subfield": "Artificial Intelligence",
+      "field": "Computer Science",
+      "top10": true,
+      "keywords": [
+       "nonlinear stochastic systems",
+       "statistical mechanics",
+       "data mining",
+       "knowledge discovery",
+       "adaptive simulated annealing"
+      ]
+     },
+     {
+      "id": "W3125957153",
+      "year": 1999,
+      "title": "Random matrix theory and financial correlations",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "random matrix theory",
+       "correlation matrix",
+       "eigenvalue statistics",
+       "market risk",
+       "portfolio diversification"
+      ]
+     },
+     {
+      "id": "W1970276185",
+      "year": 1995,
+      "title": "Indirect effect in cyclic voter models",
+      "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+      "subfield": "Public Health, Environmental and Occupational Health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "indirect effects",
+       "spatial patterning",
+       "mean-field theory",
+       "computer simulation",
+       "opinion dynamics"
+      ]
+     },
+     {
+      "id": "W174204282",
+      "year": 1991,
+      "title": "Nonlinear Voter Models",
+      "topic": "Opinion Dynamics and Social Influence",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": true,
+      "keywords": [
+       "voter model",
+       "opinion dynamics",
+       "clustering",
+       "ergodicity",
+       "asymptotic behavior"
+      ]
+     },
+     {
+      "id": "W2952570096",
+      "year": 1998,
+      "title": "The Structure of Adaptive Competition in Minority Games",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "minority game",
+       "heterogeneous agents",
+       "emergence of cooperation",
+       "phase transitions",
+       "mean-field model"
+      ]
+     },
+     {
+      "id": "W3124600867",
+      "year": 1996,
+      "title": "Statistical Mechanics of Nonlinear Nonequilibrium Financial Markets: Applications to Optimized Trading",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "adaptive simulated annealing",
+       "maximum likelihood estimation",
+       "path integral",
+       "canonical momentum",
+       "technical indicators"
+      ]
+     },
+     {
+      "id": "W3103821151",
+      "year": 1999,
+      "title": "Modelling collective opinion formation by means of active Brownian particles",
+      "topic": "Opinion Dynamics and Social Influence",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "active Brownian particles",
+       "communication field",
+       "reaction-diffusion systems",
+       "master equation",
+       "Langevin equation"
+      ]
+     },
+     {
+      "id": "W4214588925",
+      "year": 1999,
+      "title": "Preface",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "complex systems",
+       "financial markets",
+       "statistical mechanics",
+       "econophysics",
+       "risk management"
+      ]
+     }
+    ]
+   },
+   "2000": {
+    "count": 689,
+    "mode": "sample",
+    "seed": 20261012,
+    "n": 40,
+    "works": [
+     {
+      "id": "W2085603324",
+      "year": 2004,
+      "title": "Evolutionary minority game wtih multiple options",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "agent-based modeling",
+       "wealth distribution",
+       "critical values",
+       "population size effects",
+       "game theory"
+      ]
+     },
+     {
+      "id": "W2031169376",
+      "year": 2003,
+      "title": "Strategy updating rules and strategy distributions in dynamical multiagent systems",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "strategy updating rules",
+       "strategy distribution",
+       "boundary conditions",
+       "multi-agent systems",
+       "evolutionary game theory"
+      ]
+     },
+     {
+      "id": "W1562842213",
+      "year": 2000,
+      "title": "Stochastic strategies in the Minority Game",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "minority game",
+       "stochastic strategies",
+       "fluctuations",
+       "standard deviation",
+       "crowd behavior"
+      ]
+     },
+     {
+      "id": "W1544527185",
+      "year": 2002,
+      "title": "Stochastic Analysis of Cellular Automata and the Voter Model",
+      "topic": "Cellular Automata and Applications",
+      "subfield": "Computational Theory and Mathematics",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "cellular automata",
+       "voter model",
+       "Markov processes",
+       "mesoscopic analysis",
+       "mean-field approximation"
+      ]
+     },
+     {
+      "id": "W2367021390",
+      "year": 2004,
+      "title": "Statistical Mechanics Analysis of the Phase Transition for Population Distribution in Complex Adaptive Systems",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "phase transitions",
+       "population distribution",
+       "complex adaptive systems",
+       "self-segregation",
+       "clustering"
+      ]
+     },
+     {
+      "id": "W1724216359",
+      "year": 2002,
+      "title": "Econophysics: The emergence of a new field?",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "econophysics",
+       "interdisciplinary research",
+       "physics and economics",
+       "financial markets"
+      ]
+     },
+     {
+      "id": "W1729034367",
+      "year": 2004,
+      "title": "Scaling the ivory tower of finance",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "arbitrage",
+       "time value of money",
+       "Modigliani-Miller theorem",
+       "econophysics",
+       "heavy-tailed distributions"
+      ]
+     },
+     {
+      "id": "W2000171172",
+      "year": 2004,
+      "title": "Multifractality in the stock market: price increments versus waiting times",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "multifractality",
+       "stock market",
+       "waiting time",
+       "multiscaling",
+       "long-range correlations"
+      ]
+     },
+     {
+      "id": "W1979594386",
+      "year": 2002,
+      "title": "Fractional Langevin model of memory in financial markets",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "fractional Langevin equation",
+       "long-term memory",
+       "financial time series",
+       "fractional differential equations",
+       "stochastic equations of motion"
+      ]
+     },
+     {
+      "id": "W7124165677",
+      "year": 2004,
+      "title": "Analysis of Efficiency and Accuracy of Learning in Minoriy Games",
+      "topic": "Game Theory and Applications",
+      "subfield": "Management Science and Operations Research",
+      "field": "Decision Sciences",
+      "top10": false,
+      "keywords": [
+       "minority game",
+       "learning efficiency",
+       "learning accuracy",
+       "learning speed"
+      ]
+     },
+     {
+      "id": "W2064285596",
+      "year": 2003,
+      "title": "Martingale integrals over Poissonian processes and the Ito-type equations with white shot noise",
+      "topic": "Stochastic processes and financial applications",
+      "subfield": "Finance",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "compound Poisson process",
+       "stochastic differential equations",
+       "econophysics",
+       "game theory",
+       "linear programming relaxation"
+      ]
+     },
+     {
+      "id": "W2017531870",
+      "year": 2004,
+      "title": "Two-phase phenomena, minority games, and herding models",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "minority game",
+       "financial markets",
+       "DAX",
+       "volatility clustering",
+       "financial dynamics"
+      ]
+     },
+     {
+      "id": "W2040680306",
+      "year": 2003,
+      "title": "Minority game with peer pressure",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "minority game",
+       "peer pressure",
+       "econophysics",
+       "cooperation",
+       "four-point functions"
+      ]
+     },
+     {
+      "id": "W3125824834",
+      "year": 2004,
+      "title": "An analysis of Cross-correlations in South African Market data",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "random matrix theory",
+       "correlation matrix estimation",
+       "emerging stock markets",
+       "Johannesburg Stock Exchange",
+       "eigenvalue distribution"
+      ]
+     },
+     {
+      "id": "W2062868500",
+      "year": 2004,
+      "title": "SZNAJD OPINION DYNAMICS WITH GLOBAL AND LOCAL NEIGHBORHOOD",
+      "topic": "Opinion Dynamics and Social Influence",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "Sznajd model",
+       "opinion dynamics",
+       "consensus formation",
+       "local neighborhoods",
+       "square lattice"
+      ]
+     },
+     {
+      "id": "W2065155521",
+      "year": 2001,
+      "title": "Measures of Globalization Based on Cross-Correlations of World Financial Indices",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "globalization",
+       "cross-correlation matrix",
+       "stock market indices",
+       "random matrix theory",
+       "eigenvalue spectrum"
+      ]
+     },
+     {
+      "id": "W2160924463",
+      "year": 2004,
+      "title": "A trade-investment model for distribution of wealth",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "wealth distribution",
+       "econophysics",
+       "trade mechanisms",
+       "investment mechanisms",
+       "nonlinear stochastic models"
+      ]
+     },
+     {
+      "id": "W1591255213",
+      "year": 2004,
+      "title": "Econofizica - domeniu de granita în cercetarea economica",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "econophysics",
+       "stock price modeling",
+       "Brownian motion",
+       "Bachelier",
+       "Mandelbrot"
+      ]
+     },
+     {
+      "id": "W2144027254",
+      "year": 2000,
+      "title": "ECONOPHYSICS — A NEW AREA FOR COMPUTATIONAL STATISTICAL PHYSICS?",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "econophysics",
+       "stock market",
+       "financial markets"
+      ]
+     },
+     {
+      "id": "W2024448283",
+      "year": 2004,
+      "title": "Licentiate studies in econophysics at the University of Silesia",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "econophysics",
+       "higher education curriculum",
+       "graduate education"
+      ]
+     },
+     {
+      "id": "W2044007646",
+      "year": 2004,
+      "title": "Searching for good strategies in adaptive minority games",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "minority game",
+       "genetic algorithm",
+       "crossover",
+       "agent adaptation",
+       "agent competition"
+      ]
+     },
+     {
+      "id": "W147301424",
+      "year": 2000,
+      "title": "Microscopic Simulation of Financial Markets",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "microsimulation",
+       "financial markets",
+       "investor behavior",
+       "asset pricing",
+       "market dynamics"
+      ]
+     },
+     {
+      "id": "W3121560989",
+      "year": 2000,
+      "title": "From naive to sophisticated behavior in multiagents based financial market models",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "El Farol bar problem",
+       "minority game",
+       "physical complexity",
+       "heterogeneous agents",
+       "Shannon entropy"
+      ]
+     },
+     {
+      "id": "W1572955702",
+      "year": 2003,
+      "title": "Collective origin of the coexistence of apparent random matrix theory noise and of factors in large sample correlation matrices",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "random matrix theory",
+       "correlation matrix",
+       "eigenvalue spectrum",
+       "market factors",
+       "time series"
+      ]
+     },
+     {
+      "id": "W2951002651",
+      "year": 2003,
+      "title": "A general creation-annihilation model with absorbing states",
+      "topic": "Theoretical and Computational Physics",
+      "subfield": "Condensed Matter Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "absorbing states",
+       "one-dimensional lattice",
+       "phase diagram",
+       "contact process",
+       "voter model"
+      ]
+     },
+     {
+      "id": "W1836259939",
+      "year": 2004,
+      "title": "Laser Welfare: First Steps in Econodynamic Engineering",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "income distribution",
+       "wealth distribution",
+       "econophysics",
+       "energy distribution",
+       "alternative distributions"
+      ]
+     },
+     {
+      "id": "W1756885480",
+      "year": 2000,
+      "title": "Scale invariance in biophysics",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "scale invariance",
+       "non-stationary time series",
+       "DNA sequences",
+       "heartbeat intervals",
+       "price fluctuations"
+      ]
+     },
+     {
+      "id": "W2089964988",
+      "year": 2004,
+      "title": "Random matrix theory for portfolio optimization: a stability approach",
+      "topic": "Random Matrices and Applications",
+      "subfield": "Statistics and Probability",
+      "field": "Mathematics",
+      "top10": true,
+      "keywords": [
+       "random matrix theory",
+       "portfolio optimization",
+       "spectral properties",
+       "eigenvalue analysis",
+       "eigenvector method"
+      ]
+     },
+     {
+      "id": "W2095824465",
+      "year": 2000,
+      "title": "Scale invariance and universality of economic fluctuations",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "econophysics",
+       "scale invariance",
+       "universality",
+       "business cycles",
+       "stock price fluctuations"
+      ]
+     },
+     {
+      "id": "W2018725600",
+      "year": 2003,
+      "title": "Scaling characteristics in the Taiwan stock market",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "multifractal analysis",
+       "scale invariance",
+       "long-range dependence",
+       "multifractal formalism",
+       "box-counting dimension"
+      ]
+     },
+     {
+      "id": "W4214486503",
+      "year": 2002,
+      "title": "New Books",
+      "topic": "Fluid Dynamics and Turbulent Flows",
+      "subfield": "Computational Mechanics",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "turbulent flow",
+       "equation of state",
+       "fluid mixtures",
+       "fluid dynamics",
+       "interfacial phenomena"
+      ]
+     },
+     {
+      "id": "W1970830657",
+      "year": 2001,
+      "title": "Minority games and stylized facts",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "minority game",
+       "stylized facts",
+       "financial markets",
+       "adaptive agents",
+       "price impact"
+      ]
+     },
+     {
+      "id": "W2038070452",
+      "year": 2003,
+      "title": "Statistical Physics of Disordered Systems: from real materials to optimization and codes",
+      "topic": "Theoretical and Computational Physics",
+      "subfield": "Condensed Matter Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "systems",
+       "spin glass",
+       "glassy dynamics",
+       "slow dynamics",
+       "fluctuation-dissipation theorem"
+      ]
+     },
+     {
+      "id": "W163222547",
+      "year": 2002,
+      "title": "Random Matrix Theory and Cross-Correlations of Stock Prices",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "random matrix theory",
+       "cross-correlation matrix",
+       "stock price fluctuations",
+       "eigenvalue statistics",
+       "eigenvectors"
+      ]
+     },
+     {
+      "id": "W1662098038",
+      "year": 2003,
+      "title": "Statistical Physics and Economics: Concepts, Tools and Applications",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "econophysics",
+       "statistical physics",
+       "economic systems",
+       "Mandelbrot",
+       "economic dynamics"
+      ]
+     },
+     {
+      "id": "W2382348944",
+      "year": 2003,
+      "title": "Spectrums of Multifractal Dimension for Chaotic Time Series",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "multifractal dimension",
+       "multifractal spectrum",
+       "chaotic time series",
+       "fractal dimension",
+       "information spectrum"
+      ]
+     },
+     {
+      "id": "W1741006898",
+      "year": 2002,
+      "title": "Adaptive learning and emergent coordination in minority games",
+      "topic": "Game Theory and Applications",
+      "subfield": "Management Science and Operations Research",
+      "field": "Decision Sciences",
+      "top10": true,
+      "keywords": [
+       "minority game",
+       "adaptive learning",
+       "emergent coordination",
+       "behavioral heterogeneity",
+       "noise in decision making"
+      ]
+     },
+     {
+      "id": "W4250990187",
+      "year": 2004,
+      "title": "New Books",
+      "topic": null,
+      "subfield": null,
+      "field": null,
+      "top10": false,
+      "keywords": [
+       "silicon carbide",
+       "optoelectronic properties",
+       "semiconductors",
+       "superlattices",
+       "physics dictionary"
+      ]
+     },
+     {
+      "id": "W4299559575",
+      "year": 2003,
+      "title": "The Statistical Mechanics of Financial Markets",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "random walks",
+       "Black-Scholes option pricing",
+       "risk control",
+       "diversification",
+       "agent-based modeling"
+      ]
+     },
+     {
+      "id": "W1938186782",
+      "year": 2001,
+      "title": "Shift ergodicity for stationary Markov processes",
+      "topic": "Stochastic processes and statistical mechanics",
+      "subfield": "Mathematical Physics",
+      "field": "Mathematics",
+      "top10": false,
+      "keywords": [
+       "stationary Markov processes",
+       "mixing",
+       "voter model",
+       "contact modeling"
+      ]
+     }
+    ]
+   }
+  },
+  "complete": true
+ }
+}

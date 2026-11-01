@@ -1,0 +1,52 @@
+---
+// The frame every page shares: head, colour-scheme switch, masthead slot and footer.
+import "@fontsource-variable/literata/opsz.css";
+import "@fontsource-variable/literata/opsz-italic.css";
+import "@fontsource-variable/archivo/wdth.css";
+import "../styles/main.css";
+
+interface Props {
+  title: string;
+  description: string;
+}
+const { title, description } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
+    <slot name="head" />
+    <script is:inline>
+      // The theme is resolved before first paint: a stored choice, or the system's.
+      // Blocked storage counts as no choice.
+      (function () {
+        var choice = null;
+        try {
+          choice = localStorage.getItem("theme");
+        } catch (e) {}
+        var dark = choice === "dark" || (choice !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="theme-switch" role="radiogroup" aria-label="Colour scheme">
+        <button type="button" role="radio" data-theme-choice="auto" aria-checked="true">Auto</button>
+        <button type="button" role="radio" data-theme-choice="light" aria-checked="false">Light</button>
+        <button type="button" role="radio" data-theme-choice="dark" aria-checked="false">Dark</button>
+      </div>
+      <slot name="masthead" />
+    </header>
+    <slot />
+    <footer class="site-footer">
+      <p>© 2026 <a href="https://wolfgangwopperer.com/">Wolfgang Wopperer</a> · <a href={`${base}/method/`}>How the maps were made</a></p>
+    </footer>
+  </body>
+</html>

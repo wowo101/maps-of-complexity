@@ -1,0 +1,1937 @@
+{
+ "\"polycentric governance\" OR (polycentricity AND governance) OR \"common-pool resource\" OR \"common-pool resources\" OR \"common pool resources\" OR \"institutional analysis and development\" OR \"governing the commons\" OR \"commons governance\" OR \"tragedy of the commons\"": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"common pool resources\" OR stemmed \"common-pool resource\" OR stemmed \"common-pool resources\" OR stemmed \"commons governance\" OR stemmed \"governing the commons\" OR stemmed \"institutional analysis and development\" OR stemmed \"polycentric governance\" OR stemmed \"tragedy of the commons\" OR (governance AND polycentricity));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4414813619",
+     "year": 1972,
+     "title": "Letters",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "classical economics",
+      "environmental degradation",
+      "mixed economy",
+      "laissez-faire capitalism",
+      "Keynesian economics"
+     ]
+    },
+    {
+     "id": "W4256459638",
+     "year": 1971,
+     "title": "Global Ecological Problems: Tragedy of the Commons",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "tragedy of the commons",
+      "global ecological problems",
+      "environmental degradation",
+      "resource depletion"
+     ]
+    },
+    {
+     "id": "W2030260529",
+     "year": 1973,
+     "title": "Tropical Agroecosystems",
+     "topic": "Agriculture, Land Use, Rural Development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "tragedy of the commons",
+      "tropical agriculture",
+      "agricultural education",
+      "carrying capacity",
+      "agricultural policy"
+     ]
+    },
+    {
+     "id": "W2060118777",
+     "year": 1969,
+     "title": "The Tragedy of the Commons Revisited",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "tragedy of the commons",
+      "common-pool resources",
+      "environmental degradation",
+      "population growth",
+      "nuclear war"
+     ]
+    },
+    {
+     "id": "W3009593904",
+     "year": 1970,
+     "title": "Ostracism and Common Pool Resource Management in a Developing Country: Young Fishers in the Laboratory",
+     "topic": "Experimental Behavioral Economics Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "ostracism",
+      "common-pool resources",
+      "overfishing",
+      "punishment mechanism",
+      "fisheries management"
+     ]
+    },
+    {
+     "id": "W2037856926",
+     "year": 1970,
+     "title": "Addressing the Tragedy of Common's through Community Innovation in Nepal",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "tragedy of the commons",
+      "community forestry",
+      "community innovation",
+      "common property resources",
+      "community participation"
+     ]
+    },
+    {
+     "id": "W4234997977",
+     "year": 1949,
+     "title": "Cerebral tumours",
+     "topic": "Cybersecurity and Cyber Warfare Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "brain tumors",
+      "neuro-oncology"
+     ]
+    },
+    {
+     "id": "W3154014639",
+     "year": 1970,
+     "title": "Common Pool Resources: Strategic Behavior, Inefficiencies, and Incomplete Information",
+     "topic": "Experimental Behavioral Economics Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "common-pool resources",
+      "strategic behavior",
+      "inefficient equilibrium",
+      "incomplete information",
+      "resource sharing"
+     ]
+    },
+    {
+     "id": "W1973893091",
+     "year": 1977,
+     "title": "Dynamic modelling using FORTRAN IV",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics",
+      "FORTRAN IV",
+      "dynamo",
+      "model translation",
+      "delay function"
+     ]
+    },
+    {
+     "id": "W328750049",
+     "year": 1973,
+     "title": "The Return of Leviathan",
+     "topic": "Political Philosophy and Ethics",
+     "field": "Social Sciences",
+     "keywords": [
+      "tragedy of the commons",
+      "Garrett Hardin",
+      "resource constraints",
+      "resource allocation",
+      "American politics"
+     ]
+    },
+    {
+     "id": "W4399058305",
+     "year": 1970,
+     "title": "SHARING COMMON POOL RESOURCES AT THE BORDER OF PROTECTED AREAS IN THE ROMANIAN CARPATHIANS",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "common-pool resources",
+      "protected areas",
+      "buffer zones",
+      "Romanian Carpathians",
+      "vulnerable populations"
+     ]
+    },
+    {
+     "id": "W4313370727",
+     "year": 1974,
+     "title": "Commentary: Living on a Lifeboat",
+     "topic": "Environmental Philosophy and Ethics",
+     "field": "Environmental Science",
+     "keywords": [
+      "lifeboat ethics",
+      "tragedy of the commons",
+      "reproductive freedom",
+      "reproductive responsibility",
+      "immigration restrictions"
+     ]
+    },
+    {
+     "id": "W2332010813",
+     "year": 1977,
+     "title": "Uitputting van Natuurlijke Hulpbronnen en de ?Tragedy of the commons?",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "tragedy of the commons",
+      "natural resource depletion",
+      "fisheries economics",
+      "fisheries management",
+      "substitution effect"
+     ]
+    },
+    {
+     "id": "W4247870741",
+     "year": 1972,
+     "title": "Review: The Tragedy of the Commons",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "tragedy of the commons",
+      "common resources",
+      "resource depletion",
+      "environmental ethics",
+      "population growth"
+     ]
+    },
+    {
+     "id": "W2187634624",
+     "year": 1968,
+     "title": "Articles The Tragedy of the Commons",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "tragedy of the commons"
+     ]
+    },
+    {
+     "id": "W294675550",
+     "year": 1969,
+     "title": "Pollution and marine ecology",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "commons governance",
+      "compliance monitoring",
+      "local monitoring",
+      "forest user groups",
+      "forest governance"
+     ]
+    },
+    {
+     "id": "W95356292",
+     "year": 1975,
+     "title": "The Tragedy of the Commons: A Re-Analysis.",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "tragedy of the commons",
+      "commons",
+      "resource management",
+      "indigenous peoples",
+      "reanalysis"
+     ]
+    },
+    {
+     "id": "W2072494719",
+     "year": 1978,
+     "title": "Managing the Commons",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "commons",
+      "tragedy of the commons",
+      "common-pool resources",
+      "public goods",
+      "salmon management"
+     ]
+    },
+    {
+     "id": "W2061891590",
+     "year": 1974,
+     "title": "A Model for ``The Tragedy of the Commons''",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "tragedy of the commons",
+      "dynamic model",
+      "calculus",
+      "simulation",
+      "Hardin"
+     ]
+    },
+    {
+     "id": "W2021589356",
+     "year": 1973,
+     "title": "Bipolarity, Multipolarity, and the Tragedy of the Commons",
+     "topic": "International Relations and Foreign Policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "bipolarity",
+      "multipolarity",
+      "tragedy of the commons",
+      "international order",
+      "collective security"
+     ]
+    },
+    {
+     "id": "W4237163075",
+     "year": 1970,
+     "title": "Building an Alliance on the Commons",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "commons",
+      "collective action",
+      "tragedy of the commons",
+      "natural resource management",
+      "community-based natural resource management"
+     ]
+    },
+    {
+     "id": "W2008166348",
+     "year": 1971,
+     "title": "The Puget Sound sulphite pulp mills and the tragedy of the commons",
+     "topic": "Regulation and Compliance Studies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "tragedy of the commons",
+      "Garrett Hardin",
+      "pollution control",
+      "pulp mill effluent",
+      "discharge permits"
+     ]
+    },
+    {
+     "id": "W2226396244",
+     "year": 1968,
+     "title": "The Tragedy of the Commons",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "tragedy of the commons",
+      "population problems",
+      "morality",
+      "resource depletion",
+      "population ethics"
+     ]
+    },
+    {
+     "id": "W2401233826",
+     "year": 1970,
+     "title": "Science and the Predicament of Man",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "overpopulation",
+      "poverty",
+      "pollution",
+      "nuclear proliferation",
+      "arms race"
+     ]
+    },
+    {
+     "id": "W2747766897",
+     "year": 1970,
+     "title": "Governing Transnational Commons through Strategic Technology Associations: A Comparative Study of Radio Spectrum Management in Europe",
+     "topic": "ICT Impact and Policies",
+     "field": "Engineering",
+     "keywords": [
+      "spectrum management",
+      "commons governance",
+      "spectrum policy",
+      "European Union",
+      "comparative governance"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"common pool resources\" OR stemmed \"common-pool resource\" OR stemmed \"common-pool resources\" OR stemmed \"commons governance\" OR stemmed \"governing the commons\" OR stemmed \"institutional analysis and development\" OR stemmed \"polycentric governance\" OR stemmed \"tragedy of the commons\" OR (governance AND polycentricity));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2113369043",
+     "year": 1991,
+     "title": "International Politics: Enduring Concepts and Contemporary Issues",
+     "topic": "International Relations and Foreign Policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "international relations theory",
+      "anarchy",
+      "realism",
+      "balance of power",
+      "international law"
+     ]
+    },
+    {
+     "id": "W2938192921",
+     "year": 1998,
+     "title": "Social and Environmental Consequences of the Mexican Reforms: Common Pool Resources in the Ejido Sector",
+     "topic": "Land Rights and Reforms",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "ejidos",
+      "common-pool resources",
+      "social consequences",
+      "environmental consequences",
+      "communal land tenure"
+     ]
+    },
+    {
+     "id": "W3201782114",
+     "year": 1985,
+     "title": "The \"Tragedy of the Commons\" and Resource Management in Botswana",
+     "topic": "Rangeland Management and Livestock Ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "tragedy of the commons",
+      "overexploitation",
+      "collective ownership",
+      "natural resource management",
+      "rangeland management"
+     ]
+    },
+    {
+     "id": "W1989905951",
+     "year": 1996,
+     "title": "The immigration dilemma: Avoiding the tragedy of the commons",
+     "topic": "Agriculture, Land Use, Rural Development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "population pressure",
+      "soil quality",
+      "soil degradation",
+      "agricultural intensification",
+      "agricultural land use"
+     ]
+    },
+    {
+     "id": "W858150877",
+     "year": 1999,
+     "title": "Marketing and the Tragedy of the Commons: A Synthesis, Commentary, and Analysis for Action",
+     "topic": "Environmental Sustainability in Business",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "tragedy of the commons",
+      "social traps",
+      "commons dilemma",
+      "environmental problems",
+      "stakeholder collaboration"
+     ]
+    },
+    {
+     "id": "W2574840217",
+     "year": 1996,
+     "title": "Regional cooperation in the management of transport-systems",
+     "topic": "transportation and logistics systems",
+     "field": "Social Sciences",
+     "keywords": [
+      "regional cooperation",
+      "transport systems",
+      "regionalization",
+      "transport policy",
+      "public goods"
+     ]
+    },
+    {
+     "id": "W1971664625",
+     "year": 1991,
+     "title": "The tragedy of the commons that wasn't: On technical solutions to the institutions game",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "tragedy of the commons",
+      "institutional change",
+      "technical solutions",
+      "commons governance",
+      "environmental institutions"
+     ]
+    },
+    {
+     "id": "W1991035050",
+     "year": 1996,
+     "title": "Government intervention into Sámi Reindeer‐management in Norway: Has it prevented or provoked ‘tragedies of the commons'?1",
+     "topic": "Rangeland Management and Livestock Ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "reindeer management",
+      "tragedy of the commons",
+      "overgrazing",
+      "state intervention",
+      "Finnmark"
+     ]
+    },
+    {
+     "id": "W2314895427",
+     "year": 1994,
+     "title": "INTA 17: An action plan for the next decade of urban development: A threshold conference on creating confidence and prosperity, jointly with the New Town Experience Conference and the World Property Market Exhibition",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "polycentricity",
+      "built-up area expansion",
+      "urbanization",
+      "polycentric networks",
+      "landscape metrics"
+     ]
+    },
+    {
+     "id": "W2494148004",
+     "year": 1995,
+     "title": "Property rights in a social and ecological context",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "property rights",
+      "environmental sustainability",
+      "environmental governance",
+      "environmental resilience",
+      "traditional knowledge"
+     ]
+    },
+    {
+     "id": "W2133193825",
+     "year": 1995,
+     "title": "In search of common ground about the commons",
+     "topic": "Nonprofit Sector and Volunteering",
+     "field": "Social Sciences",
+     "keywords": [
+      "commons",
+      "nonprofit organizations",
+      "voluntary action",
+      "collective action",
+      "institutional change"
+     ]
+    },
+    {
+     "id": "W1939461949",
+     "year": 1999,
+     "title": "Internet Resource Management and Pricing",
+     "topic": "Network Traffic and Congestion Control",
+     "field": "Computer Science",
+     "keywords": [
+      "internet pricing",
+      "quality of service",
+      "network congestion",
+      "bandwidth allocation",
+      "tragedy of the commons"
+     ]
+    },
+    {
+     "id": "W1489980230",
+     "year": 1994,
+     "title": "Environmental cooperation among Swedish local governments",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "environmental cooperation",
+      "common-pool resources",
+      "collective action",
+      "local government",
+      "municipalities"
+     ]
+    },
+    {
+     "id": "W1793282889",
+     "year": 1998,
+     "title": "Extensions of \"The Tragedy of the Commons\"",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "tragedy of the commons",
+      "environmental ethics",
+      "interdisciplinary analysis",
+      "population growth",
+      "environmental sustainability"
+     ]
+    },
+    {
+     "id": "W2096175778",
+     "year": 1996,
+     "title": "Our Relationship with the Ecosystem and Its Impact on Sustainable Agriculture",
+     "topic": "Religion, Ecology, and Ethics",
+     "field": "Social Sciences",
+     "keywords": [
+      "sustainable agriculture",
+      "anthropocentrism",
+      "geocentrism",
+      "theocentrism",
+      "ecological worldview"
+     ]
+    },
+    {
+     "id": "W161810365",
+     "year": 1989,
+     "title": "The high cost of farm welfare",
+     "topic": "American Environmental and Regional History",
+     "field": "Environmental Science",
+     "keywords": [
+      "anti-immigration movements",
+      "immigration restrictionism",
+      "population control",
+      "neo-Malthusianism",
+      "zero population growth"
+     ]
+    },
+    {
+     "id": "W2486142602",
+     "year": 1982,
+     "title": "Constitutional Law and “The Tragedy of the Commons”",
+     "topic": "Legal and Constitutional Studies",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "tragedy of the commons",
+      "constitutional law",
+      "reproductive decision-making",
+      "family size",
+      "population policy"
+     ]
+    },
+    {
+     "id": "W4243930078",
+     "year": 1993,
+     "title": "State-sponsored violence as a tragedy of the commons: England's privateering wars with France and Spain, 1625?1630",
+     "topic": "Maritime Security and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "privateering",
+      "tragedy of the commons",
+      "state violence",
+      "merchant shipping",
+      "overexploitation"
+     ]
+    },
+    {
+     "id": "W3179431711",
+     "year": 1998,
+     "title": "An explanation of a fiscal \"tragedy of the commons\" beyond redistributive taxation",
+     "topic": "Fiscal Policies and Political Economy",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "tragedy of the commons",
+      "fiscal policy",
+      "redistributive taxation",
+      "public goods",
+      "fiscal externalities"
+     ]
+    },
+    {
+     "id": "W1963964184",
+     "year": 1993,
+     "title": "Managing Local Commons: Theoretical Issues in Incentive Design",
+     "topic": "Experimental Behavioral Economics Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "local commons",
+      "common property resources",
+      "collective management",
+      "incentive design",
+      "tragedy of the commons"
+     ]
+    },
+    {
+     "id": "W2036085248",
+     "year": 1997,
+     "title": "A general statement of the tragedy of the commons",
+     "topic": "Environmental Philosophy and Ethics",
+     "field": "Environmental Science",
+     "keywords": [
+      "tragedy of the commons",
+      "Garrett Hardin",
+      "moral theory",
+      "population growth",
+      "consumption"
+     ]
+    },
+    {
+     "id": "W2152902675",
+     "year": 1999,
+     "title": "共有資源 管理에 있어 政府介入의 影響",
+     "topic": "Water Governance and Infrastructure",
+     "field": "Social Sciences",
+     "keywords": [
+      "common-pool resources",
+      "state intervention",
+      "tragedy of the commons",
+      "prisoner's dilemma",
+      "collective action"
+     ]
+    },
+    {
+     "id": "W2069196909",
+     "year": 1991,
+     "title": "Communal Forest Management: The Honduran Resin Tappers",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "community forestry",
+      "resin tapping",
+      "common property regimes",
+      "cooperatives",
+      "natural resource tenure"
+     ]
+    },
+    {
+     "id": "W2803930552",
+     "year": 1998,
+     "title": "The tragedy of the commons in state prison use",
+     "topic": "Criminal Justice and Corrections Analysis",
+     "field": "Social Sciences",
+     "keywords": [
+      "tragedy of the commons",
+      "prison overcrowding",
+      "incarceration",
+      "prison capacity"
+     ]
+    },
+    {
+     "id": "W2084426552",
+     "year": 1998,
+     "title": "Harbour resource management in Cowes, Isle of Wight: an analytical framework for multiple-use decision-making",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "common-pool resources",
+      "decision-making",
+      "collective management",
+      "multi-level governance",
+      "oyster fisheries"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"common pool resources\" OR stemmed \"common-pool resource\" OR stemmed \"common-pool resources\" OR stemmed \"commons governance\" OR stemmed \"governing the commons\" OR stemmed \"institutional analysis and development\" OR stemmed \"polycentric governance\" OR stemmed \"tragedy of the commons\" OR (governance AND polycentricity));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4403392437",
+     "year": 2024,
+     "title": "Population Growth and the Tragedy of the Commons: Can Trade Prevent Natural Resource and Welfare Collapse?",
+     "topic": "Global trade and economics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "population growth",
+      "tragedy of the commons",
+      "international trade",
+      "returns to scale",
+      "manufacturing industry"
+     ]
+    },
+    {
+     "id": "W2044217257",
+     "year": 2014,
+     "title": "Information Infrastructure Development and Governance as Collective Action",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "information infrastructure",
+      "IT governance",
+      "collective action",
+      "bottom-up governance",
+      "polycentric governance"
+     ]
+    },
+    {
+     "id": "W164651090",
+     "year": 2013,
+     "title": "Agriculture Adaptation in Haor Basin",
+     "topic": "Climate change impacts on agriculture",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "wetland agriculture",
+      "climate change adaptation",
+      "hydrological regime",
+      "flash floods",
+      "rainfall variability"
+     ]
+    },
+    {
+     "id": "W2614167381",
+     "year": 2010,
+     "title": "Common-pool resource dilemmas in transition economies: Experimental evidence from Central Asia",
+     "topic": "Experimental Behavioral Economics Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "common-pool resources",
+      "transition economies",
+      "resource dilemmas",
+      "experimental economics",
+      "Central Asia"
+     ]
+    },
+    {
+     "id": "W2584489141",
+     "year": 2020,
+     "title": "“Life Cycle Sustainability Economics“ Module",
+     "topic": "Sustainability in Higher Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "engineering economics education",
+      "tragedy of the commons",
+      "externalities",
+      "life cycle cost analysis",
+      "undergraduate engineering curriculum"
+     ]
+    },
+    {
+     "id": "W1700621906",
+     "year": 2013,
+     "title": "Felicitations for the Aquatic Ecosystem Health and Management Society",
+     "topic": "Environmental and Sediment Control",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecosystem health",
+      "aquatic ecosystems",
+      "international cooperation",
+      "Lake Vänern",
+      "Water Framework Directive"
+     ]
+    },
+    {
+     "id": "W4231891621",
+     "year": 2016,
+     "title": "Trends, challenges and opportunities in the Metropolitan Region of Rotterdam-The Hague",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "metropolitan areas",
+      "polycentric city",
+      "metropolitan governance",
+      "regional competitiveness",
+      "quality of life"
+     ]
+    },
+    {
+     "id": "W2605394871",
+     "year": 2009,
+     "title": "Forestry Crisis in Danau Sentarum National Park, West Kalimantan, Indonesia",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "tragedy of the commons",
+      "national park management",
+      "Danau Sentarum National Park",
+      "natural resource governance",
+      "conservation versus development"
+     ]
+    },
+    {
+     "id": "W4401619093",
+     "year": 2024,
+     "title": "Characteristic Industries Promote Rural Revitalization from the Perspective of Polycentric Governance Theory—Taking the Industrial Development of Sanhua Plum in Xinyi City as an Example",
+     "topic": "Regional Development and Environment",
+     "field": "Social Sciences",
+     "keywords": [
+      "characteristic industries",
+      "rural revitalization",
+      "polycentric governance",
+      "Xinyi City",
+      "industrial development"
+     ]
+    },
+    {
+     "id": "W1496155253",
+     "year": 2015,
+     "title": "Water Institutions and Management in Cape Verde",
+     "topic": "Water Governance and Infrastructure",
+     "field": "Social Sciences",
+     "keywords": [
+      "water institutions",
+      "irrigation management",
+      "common-pool resources",
+      "user association",
+      "water user associations"
+     ]
+    },
+    {
+     "id": "W2118125990",
+     "year": 2008,
+     "title": "Commons and commoners: re‐examining community in common pool resources",
+     "topic": "Water Resource Management and Quality",
+     "field": "Environmental Science",
+     "keywords": [
+      "common-pool resources",
+      "community management",
+      "resource communities",
+      "coalition formation",
+      "stable coalitions"
+     ]
+    },
+    {
+     "id": "W2002510232",
+     "year": 2013,
+     "title": "Understanding the pre-conditions of commons governance: The role of network management",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "commons governance",
+      "network management",
+      "polycentric governance",
+      "institutional analysis and development",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W4399196760",
+     "year": 2024,
+     "title": "Action collective et politiques environnementales : apports de l’économie néo-institutionnelle",
+     "topic": "Agricultural Economics and Policy",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "collective action",
+      "non-point source pollution",
+      "agricultural water pollution",
+      "water quality governance",
+      "rural areas"
+     ]
+    },
+    {
+     "id": "W4251195062",
+     "year": 2015,
+     "title": "Policy-Analytic Concepts for the Urban Environment",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "urban environmental policy",
+      "public goods",
+      "tragedy of the commons",
+      "externalities",
+      "free-rider problem"
+     ]
+    },
+    {
+     "id": "W1888146423",
+     "year": 2012,
+     "title": "Work creates community : the role of tourism activities in sustainable management of common pool resources in a northern european periphery community in Sweden",
+     "topic": "Community-based Tourism Development and Sustainability",
+     "field": "Social Sciences",
+     "keywords": [
+      "tourism",
+      "common-pool resources",
+      "sustainable management",
+      "community-based tourism",
+      "cooperation"
+     ]
+    },
+    {
+     "id": "W2981566029",
+     "year": 2019,
+     "title": "Non-Parametric Tests of the Tragedy of the Commons",
+     "topic": "Experimental Behavioral Economics Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "tragedy of the commons",
+      "nonparametric tests",
+      "heterogeneous agents",
+      "convex cost functions",
+      "measurement error"
+     ]
+    },
+    {
+     "id": "W3118731479",
+     "year": 2020,
+     "title": "Quality of Experience in Cyber-Physical Social Systems: A Cultural Heritage Space Use Case",
+     "topic": "Museums and Cultural Heritage",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "quality of experience",
+      "cyber-physical-social systems",
+      "museum visitor experience",
+      "social recommendation",
+      "personalization"
+     ]
+    },
+    {
+     "id": "W1822777991",
+     "year": 2005,
+     "title": "遺伝子組換え作物をめぐる生命特許と農民特権 (2) : シュマイザー事件」最高裁判決を受けて",
+     "topic": "Genetically Modified Organisms Research",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "genetically modified crops",
+      "UPOV Convention",
+      "common-pool resources",
+      "tragedy of the commons",
+      "Supreme Court of Canada"
+     ]
+    },
+    {
+     "id": "W4380685768",
+     "year": 2023,
+     "title": "Commons Public Partnerships als Instrument des städtischen Klimaschutzes",
+     "topic": "Local Governance and Planning",
+     "field": "Social Sciences",
+     "keywords": [
+      "urban commons",
+      "common-pool resources",
+      "commons governance",
+      "climate change law",
+      "Naples"
+     ]
+    },
+    {
+     "id": "W2977896631",
+     "year": 2019,
+     "title": "Conflict between nature reserves and surrounding communities in China: An empirical study based on a social and ecological system framework",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "polycentric governance",
+      "community-based natural resource management",
+      "forest resource use",
+      "economic compensation",
+      "conflict resolution"
+     ]
+    },
+    {
+     "id": "W4238526754",
+     "year": 2021,
+     "title": "Digital Libraries as Heritage Commons",
+     "topic": "Digital and Traditional Archives Management",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "digital libraries",
+      "knowledge commons",
+      "digital heritage",
+      "common-pool resources",
+      "Ostrom"
+     ]
+    },
+    {
+     "id": "W4413184897",
+     "year": 2025,
+     "title": "The US’ Polycentric Innovation State",
+     "topic": "Innovation Policy and R&D",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "innovation policy",
+      "multi-level governance",
+      "mission-oriented policy",
+      "catalytic mechanism",
+      "regional economic diversification"
+     ]
+    },
+    {
+     "id": "W2166056076",
+     "year": 2009,
+     "title": "Why Easter Island collapsed: an answer for an enduring question",
+     "topic": "Pacific and Southeast Asian Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "Easter Island",
+      "environmental collapse",
+      "resource depletion",
+      "common-pool resources",
+      "institutional economics"
+     ]
+    },
+    {
+     "id": "W2766530403",
+     "year": 2017,
+     "title": "An institutional analysis framework to close the regional water cycle",
+     "topic": "Wastewater Treatment and Reuse",
+     "field": "Environmental Science",
+     "keywords": [
+      "closed water cycle",
+      "water reuse",
+      "urban water management",
+      "four-layer model",
+      "Institutional Analysis and Development framework"
+     ]
+    },
+    {
+     "id": "W2039910352",
+     "year": 2012,
+     "title": "Collective action in apartment building management in Hong Kong",
+     "topic": "Real estate and construction management",
+     "field": "Engineering",
+     "keywords": [
+      "collective action",
+      "apartment management",
+      "tragedy of the commons",
+      "common-pool resources",
+      "institutional analysis and development"
+     ]
+    }
+   ]
+  }
+ },
+ "\"polycentric governance\" OR (polycentricity AND Ostrom) OR \"common-pool resource\" OR \"common-pool resources\" OR \"common pool resources\" OR \"institutional analysis and development\" OR \"governing the commons\" OR \"commons governance\" OR (\"tragedy of the commons\" AND (Ostrom OR institution OR institutions OR institutional OR \"collective action\" OR \"common property\" OR \"community-based\" OR \"self-governance\"))": {
+  "to1979": {
+   "n": 11,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"common pool resources\" OR stemmed \"common-pool resource\" OR stemmed \"common-pool resources\" OR stemmed \"commons governance\" OR stemmed \"governing the commons\" OR stemmed \"institutional analysis and development\" OR stemmed \"polycentric governance\" OR (Ostrom AND polycentricity) OR (stemmed \"tragedy of the commons\" AND (Ostrom OR stemmed \"collective action\" OR stemmed \"common property\" OR stemmed \"community-based\" OR stemmed \"self-governance\" OR institution OR institutional OR institutions)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3009593904",
+     "year": 1970,
+     "title": "Ostracism and Common Pool Resource Management in a Developing Country: Young Fishers in the Laboratory",
+     "topic": "Experimental Behavioral Economics Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "ostracism",
+      "common-pool resources",
+      "overfishing",
+      "punishment mechanism",
+      "fisheries management"
+     ]
+    },
+    {
+     "id": "W2037856926",
+     "year": 1970,
+     "title": "Addressing the Tragedy of Common's through Community Innovation in Nepal",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "tragedy of the commons",
+      "community forestry",
+      "community innovation",
+      "common property resources",
+      "community participation"
+     ]
+    },
+    {
+     "id": "W3154014639",
+     "year": 1970,
+     "title": "Common Pool Resources: Strategic Behavior, Inefficiencies, and Incomplete Information",
+     "topic": "Experimental Behavioral Economics Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "common-pool resources",
+      "strategic behavior",
+      "inefficient equilibrium",
+      "incomplete information",
+      "resource sharing"
+     ]
+    },
+    {
+     "id": "W4399058305",
+     "year": 1970,
+     "title": "SHARING COMMON POOL RESOURCES AT THE BORDER OF PROTECTED AREAS IN THE ROMANIAN CARPATHIANS",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "common-pool resources",
+      "protected areas",
+      "buffer zones",
+      "Romanian Carpathians",
+      "vulnerable populations"
+     ]
+    },
+    {
+     "id": "W294675550",
+     "year": 1969,
+     "title": "Pollution and marine ecology",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "commons governance",
+      "compliance monitoring",
+      "local monitoring",
+      "forest user groups",
+      "forest governance"
+     ]
+    },
+    {
+     "id": "W2072494719",
+     "year": 1978,
+     "title": "Managing the Commons",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "commons",
+      "tragedy of the commons",
+      "common-pool resources",
+      "public goods",
+      "salmon management"
+     ]
+    },
+    {
+     "id": "W4237163075",
+     "year": 1970,
+     "title": "Building an Alliance on the Commons",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "commons",
+      "collective action",
+      "tragedy of the commons",
+      "natural resource management",
+      "community-based natural resource management"
+     ]
+    },
+    {
+     "id": "W2747766897",
+     "year": 1970,
+     "title": "Governing Transnational Commons through Strategic Technology Associations: A Comparative Study of Radio Spectrum Management in Europe",
+     "topic": "ICT Impact and Policies",
+     "field": "Engineering",
+     "keywords": [
+      "spectrum management",
+      "commons governance",
+      "spectrum policy",
+      "European Union",
+      "comparative governance"
+     ]
+    },
+    {
+     "id": "W2139286720",
+     "year": 1975,
+     "title": "Identifying Resource Barriers to Local Economy Growth",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "coastal zone management",
+      "local economic growth",
+      "common-pool resources",
+      "coastal communities",
+      "local government"
+     ]
+    },
+    {
+     "id": "W3031178379",
+     "year": 1969,
+     "title": "Inter-Local Collaboration",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "integrated coastal zone management",
+      "coastal governance",
+      "local government units",
+      "collaborative governance",
+      "common-pool resources"
+     ]
+    },
+    {
+     "id": "W2077536535",
+     "year": 1974,
+     "title": "Free access vs private ownership as alternative systems for managing common property",
+     "topic": "Water resources management and optimization",
+     "field": "Engineering",
+     "keywords": [
+      "common-pool resources",
+      "artesian aquifers",
+      "open access",
+      "private ownership",
+      "well yield"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"common pool resources\" OR stemmed \"common-pool resource\" OR stemmed \"common-pool resources\" OR stemmed \"commons governance\" OR stemmed \"governing the commons\" OR stemmed \"institutional analysis and development\" OR stemmed \"polycentric governance\" OR (Ostrom AND polycentricity) OR (stemmed \"tragedy of the commons\" AND (Ostrom OR stemmed \"collective action\" OR stemmed \"common property\" OR stemmed \"community-based\" OR stemmed \"self-governance\" OR institution OR institutional OR institutions)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2113369043",
+     "year": 1991,
+     "title": "International Politics: Enduring Concepts and Contemporary Issues",
+     "topic": "International Relations and Foreign Policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "international relations theory",
+      "anarchy",
+      "realism",
+      "balance of power",
+      "international law"
+     ]
+    },
+    {
+     "id": "W2938192921",
+     "year": 1998,
+     "title": "Social and Environmental Consequences of the Mexican Reforms: Common Pool Resources in the Ejido Sector",
+     "topic": "Land Rights and Reforms",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "ejidos",
+      "common-pool resources",
+      "social consequences",
+      "environmental consequences",
+      "communal land tenure"
+     ]
+    },
+    {
+     "id": "W3201782114",
+     "year": 1985,
+     "title": "The \"Tragedy of the Commons\" and Resource Management in Botswana",
+     "topic": "Rangeland Management and Livestock Ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "tragedy of the commons",
+      "overexploitation",
+      "collective ownership",
+      "natural resource management",
+      "rangeland management"
+     ]
+    },
+    {
+     "id": "W2574840217",
+     "year": 1996,
+     "title": "Regional cooperation in the management of transport-systems",
+     "topic": "transportation and logistics systems",
+     "field": "Social Sciences",
+     "keywords": [
+      "regional cooperation",
+      "transport systems",
+      "regionalization",
+      "transport policy",
+      "public goods"
+     ]
+    },
+    {
+     "id": "W1971664625",
+     "year": 1991,
+     "title": "The tragedy of the commons that wasn't: On technical solutions to the institutions game",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "tragedy of the commons",
+      "institutional change",
+      "technical solutions",
+      "commons governance",
+      "environmental institutions"
+     ]
+    },
+    {
+     "id": "W1991035050",
+     "year": 1996,
+     "title": "Government intervention into Sámi Reindeer‐management in Norway: Has it prevented or provoked ‘tragedies of the commons'?1",
+     "topic": "Rangeland Management and Livestock Ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "reindeer management",
+      "tragedy of the commons",
+      "overgrazing",
+      "state intervention",
+      "Finnmark"
+     ]
+    },
+    {
+     "id": "W2494148004",
+     "year": 1995,
+     "title": "Property rights in a social and ecological context",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "property rights",
+      "environmental sustainability",
+      "environmental governance",
+      "environmental resilience",
+      "traditional knowledge"
+     ]
+    },
+    {
+     "id": "W2133193825",
+     "year": 1995,
+     "title": "In search of common ground about the commons",
+     "topic": "Nonprofit Sector and Volunteering",
+     "field": "Social Sciences",
+     "keywords": [
+      "commons",
+      "nonprofit organizations",
+      "voluntary action",
+      "collective action",
+      "institutional change"
+     ]
+    },
+    {
+     "id": "W1489980230",
+     "year": 1994,
+     "title": "Environmental cooperation among Swedish local governments",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "environmental cooperation",
+      "common-pool resources",
+      "collective action",
+      "local government",
+      "municipalities"
+     ]
+    },
+    {
+     "id": "W4243930078",
+     "year": 1993,
+     "title": "State-sponsored violence as a tragedy of the commons: England's privateering wars with France and Spain, 1625?1630",
+     "topic": "Maritime Security and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "privateering",
+      "tragedy of the commons",
+      "state violence",
+      "merchant shipping",
+      "overexploitation"
+     ]
+    },
+    {
+     "id": "W1963964184",
+     "year": 1993,
+     "title": "Managing Local Commons: Theoretical Issues in Incentive Design",
+     "topic": "Experimental Behavioral Economics Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "local commons",
+      "common property resources",
+      "collective management",
+      "incentive design",
+      "tragedy of the commons"
+     ]
+    },
+    {
+     "id": "W2152902675",
+     "year": 1999,
+     "title": "共有資源 管理에 있어 政府介入의 影響",
+     "topic": "Water Governance and Infrastructure",
+     "field": "Social Sciences",
+     "keywords": [
+      "common-pool resources",
+      "state intervention",
+      "tragedy of the commons",
+      "prisoner's dilemma",
+      "collective action"
+     ]
+    },
+    {
+     "id": "W2069196909",
+     "year": 1991,
+     "title": "Communal Forest Management: The Honduran Resin Tappers",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "community forestry",
+      "resin tapping",
+      "common property regimes",
+      "cooperatives",
+      "natural resource tenure"
+     ]
+    },
+    {
+     "id": "W2084426552",
+     "year": 1998,
+     "title": "Harbour resource management in Cowes, Isle of Wight: an analytical framework for multiple-use decision-making",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "common-pool resources",
+      "decision-making",
+      "collective management",
+      "multi-level governance",
+      "oyster fisheries"
+     ]
+    },
+    {
+     "id": "W3032916450",
+     "year": 1992,
+     "title": "Defining wilderness quality: the role of standards in wilderness management—a workshop proceedings.",
+     "topic": "Recreation, Leisure, Wilderness Management",
+     "field": "Psychology",
+     "keywords": [
+      "wilderness management",
+      "management standards",
+      "ecological standards",
+      "social norms",
+      "common-pool resources"
+     ]
+    },
+    {
+     "id": "W1588924726",
+     "year": 1984,
+     "title": "Social capital and cooperation: Communication, bounded rationality, and behavioral heuristics",
+     "topic": "Experimental Behavioral Economics Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "common-pool resources",
+      "social capital",
+      "cooperation",
+      "face-to-face communication",
+      "bounded rationality"
+     ]
+    },
+    {
+     "id": "W4237834493",
+     "year": 1999,
+     "title": "Contextual factors in the development of state wildlife management regimes in the United States of America",
+     "topic": "Socioeconomics of Resources and Conservation",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "common-pool resources",
+      "contextual factors",
+      "institutional choice",
+      "conservation interest",
+      "institutional pressures"
+     ]
+    },
+    {
+     "id": "W1483865913",
+     "year": 1996,
+     "title": "Neither markets nor states: Linking transformation processes in collective action arenas",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "collective action",
+      "collective action problems",
+      "public goods",
+      "common-pool resources",
+      "club goods"
+     ]
+    },
+    {
+     "id": "W1911063485",
+     "year": 1999,
+     "title": "Platforms for collective action in multiple-use common-pool resources",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "collective action",
+      "common-pool resources",
+      "natural resource management",
+      "stakeholder interdependence",
+      "institutional framework"
+     ]
+    },
+    {
+     "id": "W1025408967",
+     "year": 1994,
+     "title": "Markets, Property Rights, and Biodiversity",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "tragedy of the commons",
+      "property rights",
+      "biodiversity",
+      "common property resources",
+      "privatization"
+     ]
+    },
+    {
+     "id": "W2344168564",
+     "year": 1994,
+     "title": "Oligopolistic Tragedies. National Governments and the Exploitation of International Common Property / Oligopolistische Tragödien. Nationale Regierungen und die Ausbeutung internationaler Allmendegüter",
+     "topic": "Merger and Competition Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "tragedy of the commons",
+      "oligopoly",
+      "Cournot competition",
+      "input tax",
+      "rent shifting"
+     ]
+    },
+    {
+     "id": "W2084636520",
+     "year": 1992,
+     "title": "Analyzing institutional successes and failures: A millennium of common mountain pastures in Iceland",
+     "topic": "Land Rights and Reforms",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "common property resources",
+      "tragedy of the commons",
+      "property rights",
+      "access regulation",
+      "institutional evolution"
+     ]
+    },
+    {
+     "id": "W1534690736",
+     "year": 1989,
+     "title": "Management of Common Property Natural Resources: Some Conceptual and Operational Fallacies",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "common property regimes",
+      "natural resource management",
+      "tragedy of the commons",
+      "local institutions",
+      "resource degradation"
+     ]
+    },
+    {
+     "id": "W2023958706",
+     "year": 1986,
+     "title": "Common property and collective action in economic development",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "common property",
+      "collective action",
+      "tragedy of the commons",
+      "natural resource mismanagement",
+      "forest privatization"
+     ]
+    },
+    {
+     "id": "W2088302894",
+     "year": 1999,
+     "title": "A framework for analysing contextual factors in common pool resource research",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "common-pool resources",
+      "contextual factors",
+      "natural resource management",
+      "decision rules",
+      "institutional analysis"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"common pool resources\" OR stemmed \"common-pool resource\" OR stemmed \"common-pool resources\" OR stemmed \"commons governance\" OR stemmed \"governing the commons\" OR stemmed \"institutional analysis and development\" OR stemmed \"polycentric governance\" OR (Ostrom AND polycentricity) OR (stemmed \"tragedy of the commons\" AND (Ostrom OR stemmed \"collective action\" OR stemmed \"common property\" OR stemmed \"community-based\" OR stemmed \"self-governance\" OR institution OR institutional OR institutions)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W164651090",
+     "year": 2013,
+     "title": "Agriculture Adaptation in Haor Basin",
+     "topic": "Climate change impacts on agriculture",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "wetland agriculture",
+      "climate change adaptation",
+      "hydrological regime",
+      "flash floods",
+      "rainfall variability"
+     ]
+    },
+    {
+     "id": "W2614167381",
+     "year": 2010,
+     "title": "Common-pool resource dilemmas in transition economies: Experimental evidence from Central Asia",
+     "topic": "Experimental Behavioral Economics Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "common-pool resources",
+      "transition economies",
+      "resource dilemmas",
+      "experimental economics",
+      "Central Asia"
+     ]
+    },
+    {
+     "id": "W2605394871",
+     "year": 2009,
+     "title": "Forestry Crisis in Danau Sentarum National Park, West Kalimantan, Indonesia",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "tragedy of the commons",
+      "national park management",
+      "Danau Sentarum National Park",
+      "natural resource governance",
+      "conservation versus development"
+     ]
+    },
+    {
+     "id": "W4401619093",
+     "year": 2024,
+     "title": "Characteristic Industries Promote Rural Revitalization from the Perspective of Polycentric Governance Theory—Taking the Industrial Development of Sanhua Plum in Xinyi City as an Example",
+     "topic": "Regional Development and Environment",
+     "field": "Social Sciences",
+     "keywords": [
+      "characteristic industries",
+      "rural revitalization",
+      "polycentric governance",
+      "Xinyi City",
+      "industrial development"
+     ]
+    },
+    {
+     "id": "W1496155253",
+     "year": 2015,
+     "title": "Water Institutions and Management in Cape Verde",
+     "topic": "Water Governance and Infrastructure",
+     "field": "Social Sciences",
+     "keywords": [
+      "water institutions",
+      "irrigation management",
+      "common-pool resources",
+      "user association",
+      "water user associations"
+     ]
+    },
+    {
+     "id": "W2118125990",
+     "year": 2008,
+     "title": "Commons and commoners: re‐examining community in common pool resources",
+     "topic": "Water Resource Management and Quality",
+     "field": "Environmental Science",
+     "keywords": [
+      "common-pool resources",
+      "community management",
+      "resource communities",
+      "coalition formation",
+      "stable coalitions"
+     ]
+    },
+    {
+     "id": "W2002510232",
+     "year": 2013,
+     "title": "Understanding the pre-conditions of commons governance: The role of network management",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "commons governance",
+      "network management",
+      "polycentric governance",
+      "institutional analysis and development",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W4399196760",
+     "year": 2024,
+     "title": "Action collective et politiques environnementales : apports de l’économie néo-institutionnelle",
+     "topic": "Agricultural Economics and Policy",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "collective action",
+      "non-point source pollution",
+      "agricultural water pollution",
+      "water quality governance",
+      "rural areas"
+     ]
+    },
+    {
+     "id": "W1888146423",
+     "year": 2012,
+     "title": "Work creates community : the role of tourism activities in sustainable management of common pool resources in a northern european periphery community in Sweden",
+     "topic": "Community-based Tourism Development and Sustainability",
+     "field": "Social Sciences",
+     "keywords": [
+      "tourism",
+      "common-pool resources",
+      "sustainable management",
+      "community-based tourism",
+      "cooperation"
+     ]
+    },
+    {
+     "id": "W1822777991",
+     "year": 2005,
+     "title": "遺伝子組換え作物をめぐる生命特許と農民特権 (2) : シュマイザー事件」最高裁判決を受けて",
+     "topic": "Genetically Modified Organisms Research",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "genetically modified crops",
+      "UPOV Convention",
+      "common-pool resources",
+      "tragedy of the commons",
+      "Supreme Court of Canada"
+     ]
+    },
+    {
+     "id": "W4380685768",
+     "year": 2023,
+     "title": "Commons Public Partnerships als Instrument des städtischen Klimaschutzes",
+     "topic": "Local Governance and Planning",
+     "field": "Social Sciences",
+     "keywords": [
+      "urban commons",
+      "common-pool resources",
+      "commons governance",
+      "climate change law",
+      "Naples"
+     ]
+    },
+    {
+     "id": "W2977896631",
+     "year": 2019,
+     "title": "Conflict between nature reserves and surrounding communities in China: An empirical study based on a social and ecological system framework",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "polycentric governance",
+      "community-based natural resource management",
+      "forest resource use",
+      "economic compensation",
+      "conflict resolution"
+     ]
+    },
+    {
+     "id": "W4238526754",
+     "year": 2021,
+     "title": "Digital Libraries as Heritage Commons",
+     "topic": "Digital and Traditional Archives Management",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "digital libraries",
+      "knowledge commons",
+      "digital heritage",
+      "common-pool resources",
+      "Ostrom"
+     ]
+    },
+    {
+     "id": "W2166056076",
+     "year": 2009,
+     "title": "Why Easter Island collapsed: an answer for an enduring question",
+     "topic": "Pacific and Southeast Asian Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "Easter Island",
+      "environmental collapse",
+      "resource depletion",
+      "common-pool resources",
+      "institutional economics"
+     ]
+    },
+    {
+     "id": "W2766530403",
+     "year": 2017,
+     "title": "An institutional analysis framework to close the regional water cycle",
+     "topic": "Wastewater Treatment and Reuse",
+     "field": "Environmental Science",
+     "keywords": [
+      "closed water cycle",
+      "water reuse",
+      "urban water management",
+      "four-layer model",
+      "Institutional Analysis and Development framework"
+     ]
+    },
+    {
+     "id": "W2039910352",
+     "year": 2012,
+     "title": "Collective action in apartment building management in Hong Kong",
+     "topic": "Real estate and construction management",
+     "field": "Engineering",
+     "keywords": [
+      "collective action",
+      "apartment management",
+      "tragedy of the commons",
+      "common-pool resources",
+      "institutional analysis and development"
+     ]
+    },
+    {
+     "id": "W4286910400",
+     "year": 2021,
+     "title": "Urban Corridors as Common Pool Resources: the Case of Nova Gorica and Rijeka",
+     "topic": "Urban Planning and Landscape Design",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban corridors",
+      "common-pool resources",
+      "co-creation",
+      "co-design",
+      "nature-based solutions"
+     ]
+    },
+    {
+     "id": "W4399934801",
+     "year": 2024,
+     "title": "Polycentric Climate Governance: The State, Local Action, Democratic Preferences, and Power—Emerging Insights and a Research Agenda",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "polycentric governance",
+      "climate governance",
+      "climate change mitigation",
+      "local climate action",
+      "role of the state"
+     ]
+    },
+    {
+     "id": "W2922186564",
+     "year": 2019,
+     "title": "Effective scaling of climate smart agriculture innovations in African smallholder agriculture: A review of approaches, policy and institutional strategy needs",
+     "topic": "Climate change impacts on agriculture",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "climate-smart agriculture",
+      "scale-up",
+      "smallholder farmers",
+      "technology adoption",
+      "agricultural policy"
+     ]
+    },
+    {
+     "id": "W2781999401",
+     "year": 2018,
+     "title": "Scale matters: T he scale of environmental issues in corporate collective actions",
+     "topic": "Business Strategy and Innovation",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "common-pool resources",
+      "oil sands",
+      "technology sharing",
+      "collaborative action",
+      "competitive dynamics"
+     ]
+    },
+    {
+     "id": "W7217100861",
+     "year": 2026,
+     "title": "Who Owns the Air? Governance Failures, Corruption, and the Tragedy of the Environmental Commons in Pakistan",
+     "topic": "Energy, Environment, Economic Growth",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "CO2 emissions",
+      "tragedy of the commons",
+      "environmental commons",
+      "urbanization",
+      "urban population growth"
+     ]
+    },
+    {
+     "id": "W1898822557",
+     "year": 2003,
+     "title": "Centralized Common-Pool Management and Local Community Participation",
+     "topic": "Experimental Behavioral Economics Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "common-pool resources",
+      "local community participation",
+      "majority voting",
+      "cooperation",
+      "resource exploitation"
+     ]
+    },
+    {
+     "id": "W4312306810",
+     "year": 2022,
+     "title": "Governing Cartels as Common Pool Resources",
+     "topic": "Merger and Competition Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "cartels",
+      "collusion",
+      "common-pool resources",
+      "collusive agreements",
+      "excess profits"
+     ]
+    },
+    {
+     "id": "W2765961100",
+     "year": 2017,
+     "title": "Payments for Ecosystem Services as a Policy Mix: Demonstrating the institutional analysis and development framework on conservation policy instruments",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "payments for ecosystem services",
+      "Institutional Analysis and Development framework",
+      "cross-compliance",
+      "biodiversity conservation",
+      "economic instruments"
+     ]
+    },
+    {
+     "id": "W2887177773",
+     "year": 2018,
+     "title": "Commons and Cognition",
+     "topic": "Experimental Behavioral Economics Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "tragedy of the commons",
+      "Garrett Hardin",
+      "commons theory",
+      "cognition",
+      "collective action"
+     ]
+    }
+   ]
+  }
+ }
+}

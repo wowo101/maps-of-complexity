@@ -1,0 +1,2623 @@
+{
+ "\"restricted complexity\" OR \"pensée complexe\" OR \"pensamiento complejo\" OR \"pensamento complexo\" OR \"paradigma de la complejidad\" OR \"paradigma da complexidade\" OR ((\"critical complexity\" OR \"paradigm of complexity\" OR \"general complexity\") AND (Morin OR Cilliers OR \"complex thought\" OR epistemology OR transdisciplinary OR transdisciplinarity OR postmodern)) OR (Morin AND complexity) OR (Cilliers AND complexity)": {
+  "to1979": {
+   "n": 21,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"paradigma da complexidade\" OR stemmed \"paradigma de la complejidad\" OR stemmed \"pensée complexe\" OR stemmed \"pensamento complexo\" OR stemmed \"pensamiento complejo\" OR stemmed \"restricted complexity\" OR (Cilliers AND complexity) OR (Morin AND complexity) OR ((Cilliers OR Morin OR stemmed \"complex thought\" OR epistemology OR postmodern OR transdisciplinarity OR transdisciplinary) AND (stemmed \"critical complexity\" OR stemmed \"general complexity\" OR stemmed \"paradigm of complexity\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3148095366",
+     "year": 1978,
+     "title": "Design of restricted complexity adaptive regulators",
+     "topic": "Control Systems and Identification",
+     "field": "Engineering",
+     "keywords": [
+      "adaptive regulator",
+      "adaptive control design",
+      "unknown system order",
+      "sensitivity reduction"
+     ]
+    },
+    {
+     "id": "W2521566375",
+     "year": 1976,
+     "title": "EVENT: SOME COMMENTS ON ITS POLITICAL IMPLICATION",
+     "topic": "Japanese History and Culture",
+     "field": "Social Sciences",
+     "keywords": [
+      "political events",
+      "Edgar Morin",
+      "Toynbee",
+      "creative response",
+      "Japanese culture"
+     ]
+    },
+    {
+     "id": "W2058570261",
+     "year": 1967,
+     "title": "VELOCITY ESTIMATION FOR BRIEFLY DISPLAYED TARGETS",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "velocity estimation",
+      "target velocity",
+      "time perception",
+      "visual motion perception",
+      "driver judgment"
+     ]
+    },
+    {
+     "id": "W2531148226",
+     "year": 1959,
+     "title": "Roland Poncelet, Cicéron traducteur de Platon. L'expression de la pensée complexe en latin classique, 1957",
+     "topic": "Classical Philosophy and Thought",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Cicero",
+      "Plato",
+      "translation",
+      "Latin language",
+      "classical Latin"
+     ]
+    },
+    {
+     "id": "W1980769230",
+     "year": 1970,
+     "title": "Historiando a Montessori: Desde el feminismo y socialismo utópico hacia su compromiso como pionera del holismo",
+     "topic": "Education Methods and Practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "Montessori method",
+      "Montessori philosophy",
+      "holistic education",
+      "complexity paradigm",
+      "transdisciplinarity"
+     ]
+    },
+    {
+     "id": "W2476498331",
+     "year": 1965,
+     "title": "HEMOGLOBIN-FREE PERFUSION OF RAT LIVER**Supported by grants of the Squibb Institute for Medical Research, New Brunswick, New Jersey.",
+     "topic": "Liver physiology and pathology",
+     "field": "Medicine",
+     "keywords": [
+      "rat liver",
+      "extracorporeal perfusion",
+      "lactate/pyruvate ratio",
+      "hepatic metabolism",
+      "oxygen consumption"
+     ]
+    },
+    {
+     "id": "W1969041067",
+     "year": 1974,
+     "title": "Photosensitization of the charge transfer across ZnO interfaces by binary dye mixtures",
+     "topic": "TiO2 Photocatalysis and Solar Cells",
+     "field": "Energy",
+     "keywords": [
+      "photosensitization",
+      "charge transfer",
+      "binary dye mixtures",
+      "Acid Orange 7",
+      "rhodamine B"
+     ]
+    },
+    {
+     "id": "W2302437722",
+     "year": 1960,
+     "title": "Roland Poncelet, Cicéron traducteur de Platon. de la pensée complexe en latin classique",
+     "topic": "Classical Philosophy and Thought",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Cicero",
+      "Plato",
+      "translation",
+      "Latin translation",
+      "classical Latin"
+     ]
+    },
+    {
+     "id": "W2288790621",
+     "year": 1969,
+     "title": "Competência em informação e os contextos educacional, tecnológico, político e organizacional",
+     "topic": "Library Science and Information Literacy",
+     "field": "Social Sciences",
+     "keywords": [
+      "information literacy",
+      "educational context",
+      "technological context",
+      "political context",
+      "organizational context"
+     ]
+    },
+    {
+     "id": "W2963103981",
+     "year": 1964,
+     "title": "PONCELET (Roland): Ciceron traducteur de Platon. L'expression de la pensée complexe en latín classique. E. De Boccard, París, 1957, 402 páginas.",
+     "topic": "Classical Philosophy and Thought",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Plato",
+      "Latin translation",
+      "classical Latin"
+     ]
+    },
+    {
+     "id": "W2003605003",
+     "year": 1970,
+     "title": "La agencia de la niña y el niño en la condición pre-ciudadana",
+     "topic": "Children's Rights and Participation",
+     "field": "Social Sciences",
+     "keywords": [
+      "children's agency",
+      "citizenship education",
+      "early childhood",
+      "children's rights",
+      "adult-child relationship"
+     ]
+    },
+    {
+     "id": "W4312590268",
+     "year": 1970,
+     "title": "C. Velarde. Liberalismo y liberalismos. Servicio de Publicaciones de la Universidad de Navarra, Cuadernos de Anuario Filosófico, Serie Universitaria, Pamplona, 1997, 116 pp.",
+     "topic": "Comparative constitutional jurisprudence studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "liberalism",
+      "H.L.A. Hart",
+      "legal positivism",
+      "legal interpretation",
+      "legal language analysis"
+     ]
+    },
+    {
+     "id": "W205871068",
+     "year": 1975,
+     "title": "The complexity of negation-limited networks — A brief survey",
+     "topic": "Complexity and Algorithms in Graphs",
+     "field": "Computer Science",
+     "keywords": [
+      "lower bounds",
+      "monotone circuits",
+      "Boolean function computation",
+      "circuit complexity"
+     ]
+    },
+    {
+     "id": "W2015299506",
+     "year": 1970,
+     "title": "La Universidad de Costa Rica en tránsito",
+     "topic": "Interdisciplinary Research and Collaboration",
+     "field": "Decision Sciences",
+     "keywords": [
+      "transdisciplinarity",
+      "Universidad de Costa Rica",
+      "university transformation",
+      "departmentalization",
+      "complex thinking"
+     ]
+    },
+    {
+     "id": "W1526718205",
+     "year": 1979,
+     "title": "A Fine Structure Generated by Reflection Formulas over Primitive Recursive Arithmetic",
+     "topic": "Advanced Topology and Set Theory",
+     "field": "Mathematics",
+     "keywords": [
+      "fine structure",
+      "reflection formula",
+      "primitive recursive arithmetic",
+      "transfinite induction",
+      "proof-theoretic strength"
+     ]
+    },
+    {
+     "id": "W2165334658",
+     "year": 1959,
+     "title": "Cicero's Translations from Plato - Roland Poncelet: Cicéron traducteur de Platon: l'expression de la pensée complexe en latin classique. Pp. 401. Paris: De Boccard, 1957. Paper.",
+     "topic": "Classical Philosophy and Thought",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Cicero",
+      "Plato",
+      "translation",
+      "Latin translation",
+      "classical Latin"
+     ]
+    },
+    {
+     "id": "W3119357615",
+     "year": 1963,
+     "title": "La Fenomenología de la Caricia y de la Muerte en José Gaos",
+     "topic": "Spanish Philosophy and Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "José Gaos",
+      "phenomenology",
+      "touch",
+      "death",
+      "Spanish philosophy"
+     ]
+    },
+    {
+     "id": "W1552786638",
+     "year": 1969,
+     "title": "O PARADIGMA DA COMPLEXIDADE NA MÚSICA DE VANGUARDA DO SÉCULO XX: UMA REVISÃO BIBLIOGRÁFICA",
+     "topic": "Musicology and Musical Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "musical complexity",
+      "avant-garde music",
+      "20th-century music",
+      "modernism",
+      "Thomas Kuhn"
+     ]
+    },
+    {
+     "id": "W2165346709",
+     "year": 1970,
+     "title": "Violencia-Educación: Constitución Subjetiva desde la Complejidad",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "violence in education",
+      "educational crisis",
+      "complexity paradigm",
+      "subjectivity",
+      "schools"
+     ]
+    },
+    {
+     "id": "W2059877334",
+     "year": 1970,
+     "title": "No todo lo que se dice Montessori lo es: decodificación de elementos esenciales en un mundo globalizado",
+     "topic": "Education Methods and Practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "Montessori method",
+      "complexity paradigm",
+      "complexity science",
+      "historical-cultural theory",
+      "teacher professional development"
+     ]
+    },
+    {
+     "id": "W2167364203",
+     "year": 1979,
+     "title": "Design of restricted complexity adaptive regulators",
+     "topic": "Control Systems and Identification",
+     "field": "Engineering",
+     "keywords": [
+      "adaptive regulator",
+      "adaptive control design",
+      "sensitivity reduction"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"paradigma da complexidade\" OR stemmed \"paradigma de la complejidad\" OR stemmed \"pensée complexe\" OR stemmed \"pensamento complexo\" OR stemmed \"pensamiento complejo\" OR stemmed \"restricted complexity\" OR (Cilliers AND complexity) OR (Morin AND complexity) OR ((Cilliers OR Morin OR stemmed \"complex thought\" OR epistemology OR postmodern OR transdisciplinarity OR transdisciplinary) AND (stemmed \"critical complexity\" OR stemmed \"general complexity\" OR stemmed \"paradigm of complexity\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4254443038",
+     "year": 1998,
+     "title": "",
+     "topic": "Child Development and Digital Technology",
+     "field": "Social Sciences",
+     "keywords": [
+      "media and family",
+      "parental mediation",
+      "television",
+      "social competence",
+      "social learning"
+     ]
+    },
+    {
+     "id": "W7148190307",
+     "year": 1992,
+     "title": "La pensée \"complexe\" des Romains\"",
+     "topic": "Classical Antiquity Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "Roman thought",
+      "complex thinking",
+      "Roman philosophy"
+     ]
+    },
+    {
+     "id": "W1595741973",
+     "year": 1990,
+     "title": "Noción, religación, trascendencia: o coñecemento de Deus en Amor Ruibal e Xavier Zubiri",
+     "topic": "Spanish Philosophy and Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Amor Ruibal",
+      "Xavier Zubiri",
+      "Andrés Torres Queiruga",
+      "knowledge of God",
+      "divine transcendence"
+     ]
+    },
+    {
+     "id": "W2609520624",
+     "year": 1997,
+     "title": "Morin, Edgar. Lo complejo del complejo: una propuesta antropológica. Introducción al pensamiento complejo. Barcelona: Gedisa, 1996",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex systems",
+      "complexity theory",
+      "Edgar Morin"
+     ]
+    },
+    {
+     "id": "W61638503",
+     "year": 1999,
+     "title": "Enfoque globalizador y pensamiento complejo: una respuesta para la comprensión e intervención en la realidad",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex thinking",
+      "complexity theory",
+      "understanding of reality"
+     ]
+    },
+    {
+     "id": "W2114838222",
+     "year": 1998,
+     "title": "Familia y medios de comunicación",
+     "topic": "Child Development and Digital Technology",
+     "field": "Social Sciences",
+     "keywords": [
+      "media and family",
+      "parental mediation",
+      "television",
+      "media education",
+      "social competence"
+     ]
+    },
+    {
+     "id": "W157046249",
+     "year": 1993,
+     "title": "De la pensée classique à la pensée complexe, regard sur l'évolution actuelle de la pensée scientifique occidentale",
+     "topic": "Philosophy and Historical Thought",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "classical thought",
+      "complex thinking",
+      "Hellenism",
+      "ancient Greek philosophy",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W54542430",
+     "year": 1998,
+     "title": "La disertación: un instrumento de evaluación del desarrollo del pensamiento complejo",
+     "topic": "Education and Critical Thinking Development",
+     "field": "Social Sciences",
+     "keywords": [
+      "complex thinking",
+      "assessment of thinking",
+      "philosophy education",
+      "argumentative writing",
+      "critical thinking"
+     ]
+    },
+    {
+     "id": "W2103385634",
+     "year": 1986,
+     "title": "Parameter drift in LMS adaptive filters",
+     "topic": "Advanced Adaptive Filtering Techniques",
+     "field": "Engineering",
+     "keywords": [
+      "LMS adaptive filter",
+      "parameter drift",
+      "stochastic gradient algorithm",
+      "prediction error"
+     ]
+    },
+    {
+     "id": "W3147528980",
+     "year": 1993,
+     "title": "Closed-loop system identification of restricted complexity models using iterative refinement",
+     "topic": "Control Systems and Identification",
+     "field": "Engineering",
+     "keywords": [
+      "closed-loop identification",
+      "iterative refinement",
+      "model complexity",
+      "system identification"
+     ]
+    },
+    {
+     "id": "W1532863457",
+     "year": 1999,
+     "title": "Continuous time system identification with orthonormal functions — A new approach",
+     "topic": "Control Systems and Identification",
+     "field": "Engineering",
+     "keywords": [
+      "continuous-time system identification",
+      "orthonormal basis functions",
+      "high-order models",
+      "model estimation",
+      "error quantification"
+     ]
+    },
+    {
+     "id": "W1567312752",
+     "year": 1997,
+     "title": "Edgar Morin. Introducción al pensamiento complejo",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "complex thinking",
+      "complexity",
+      "philosophy of complexity",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W2113224223",
+     "year": 1999,
+     "title": "Caminhos para a construção de um futuro com esperança",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "transdisciplinary education",
+      "creativity",
+      "complexity paradigm",
+      "quality of life",
+      "belief"
+     ]
+    },
+    {
+     "id": "W1689957956",
+     "year": 1997,
+     "title": "Pedagogía de la comunicación de desarrollo local : una propuesta metodológica cualitativa",
+     "topic": "Media, Communication, and Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "local development",
+      "communication education",
+      "participatory action research",
+      "educommunication",
+      "local culture"
+     ]
+    },
+    {
+     "id": "W2185567015",
+     "year": 1998,
+     "title": "Brain, mind, knowledge and psychism: Contributions from Edgar Morin's complex anthropology. Second part: Cogitant activities and psycho-affective anthropology",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "complexity paradigm",
+      "brain",
+      "mind",
+      "knowledge"
+     ]
+    },
+    {
+     "id": "W1881904824",
+     "year": 1999,
+     "title": "Física clássica, caos e complexidade: impactos na gestão das empresas",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "classical physics",
+      "chaos theory",
+      "complexity theory",
+      "complex thinking",
+      "organizational management"
+     ]
+    },
+    {
+     "id": "W1568110907",
+     "year": 1993,
+     "title": "A Model Variance Estimator",
+     "topic": "Control Systems and Identification",
+     "field": "Engineering",
+     "keywords": [
+      "covariance matrix estimation",
+      "finite data",
+      "parametric models",
+      "consistent estimation",
+      "output error model"
+     ]
+    },
+    {
+     "id": "W1826101728",
+     "year": 1999,
+     "title": "Review article of: Cilliers, P. (1998) Complexity and postmodernism: Understanding complex systems, London: Routledge.",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity",
+      "postmodernism",
+      "complex systems",
+      "philosophy of complexity",
+      "philosophy of science"
+     ]
+    },
+    {
+     "id": "W2407875876",
+     "year": 1999,
+     "title": "Complexity and Postmodernism by Paul Cilliers .",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity",
+      "postmodernism",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W1989670884",
+     "year": 1989,
+     "title": "A stochastic embedding approach for quantifying uncertainty in the estimation of restricted complexity models",
+     "topic": "Control Systems and Identification",
+     "field": "Engineering",
+     "keywords": [
+      "stochastic embedding",
+      "model structure uncertainty",
+      "parameter estimation",
+      "dynamical systems",
+      "robust control"
+     ]
+    },
+    {
+     "id": "W2400639318",
+     "year": 1998,
+     "title": "[Public health literature: teaching of a new look in the health-illness process].",
+     "topic": "Health and Medical Education",
+     "field": "Health Professions",
+     "keywords": [
+      "Brazilian literature",
+      "public health nursing education",
+      "health-disease process",
+      "new history",
+      "Annales school"
+     ]
+    },
+    {
+     "id": "W7219998378",
+     "year": 1997,
+     "title": "Hombre y Acción en la Ética Compleja",
+     "topic": "Philosophical Ethics and Theory",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "human action",
+      "ethics"
+     ]
+    },
+    {
+     "id": "W2426530348",
+     "year": 1999,
+     "title": "INTERDISCIPLINARY SYNTHESIS OF KNOWLEDGE",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "synergetics",
+      "self-organization",
+      "complex systems",
+      "nonlinear dynamics",
+      "order and chaos"
+     ]
+    },
+    {
+     "id": "W245521193",
+     "year": 1999,
+     "title": "La educación y la práctica farmaceútica en Brasil y España en el contexto de la globalización",
+     "topic": "Pharmacy and Medical Practices",
+     "field": "Pharmacology, Toxicology and Pharmaceutics",
+     "keywords": [
+      "pharmacy education",
+      "pharmacy practice",
+      "pharmaceutical care",
+      "community pharmacy",
+      "health care system"
+     ]
+    },
+    {
+     "id": "W2333994249",
+     "year": 1983,
+     "title": "By Way of Conclusion",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "scientific concepts",
+      "mathematical formalism",
+      "determinism",
+      "chance",
+      "randomness"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"paradigma da complexidade\" OR stemmed \"paradigma de la complejidad\" OR stemmed \"pensée complexe\" OR stemmed \"pensamento complexo\" OR stemmed \"pensamiento complejo\" OR stemmed \"restricted complexity\" OR (Cilliers AND complexity) OR (Morin AND complexity) OR ((Cilliers OR Morin OR stemmed \"complex thought\" OR epistemology OR postmodern OR transdisciplinarity OR transdisciplinary) AND (stemmed \"critical complexity\" OR stemmed \"general complexity\" OR stemmed \"paradigm of complexity\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W45383432",
+     "year": 2013,
+     "title": "UN ACERCAMIENTO AL PSICOANÁLISIS CONTEMPORÁNEO DESDE LA PERSPECTIVA DE LA PSICOPEDAGOGÍA CLÍNICA",
+     "topic": "Psychology and Mental Health",
+     "field": "Psychology",
+     "keywords": [
+      "contemporary psychoanalysis",
+      "clinical psychopedagogy",
+      "complexity paradigm",
+      "symbolic production",
+      "learning difficulties"
+     ]
+    },
+    {
+     "id": "W3015452033",
+     "year": 2020,
+     "title": "Introdução ao pensamento complexo",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex thinking",
+      "Edgar Morin",
+      "complexity",
+      "complexity theory",
+      "philosophy of mind"
+     ]
+    },
+    {
+     "id": "W2732954696",
+     "year": 2016,
+     "title": "O Uso das Tecnologias da Comunicação no Ensino da Gramática Normativa na Contemporaneidade",
+     "topic": "Linguistics and Education Research",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "normative grammar",
+      "grammar instruction",
+      "communication technology",
+      "ICT in education",
+      "Portuguese language teaching"
+     ]
+    },
+    {
+     "id": "W3135192068",
+     "year": 2020,
+     "title": "LINGUÍSTICA APLICADA E EPISTEMOLOGIA DA COMPLEXIDADE: CORRELAÇÕES POSSÍVEIS",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "applied linguistics",
+      "epistemology of complexity",
+      "complex thinking",
+      "morin",
+      "history of applied linguistics"
+     ]
+    },
+    {
+     "id": "W4386154717",
+     "year": 2023,
+     "title": "La unidad y la diversidad humana en Enfermería",
+     "topic": "Medicine, History, and Philosophy",
+     "field": "Medicine",
+     "keywords": [
+      "holism",
+      "nursing paradigms",
+      "complex thinking",
+      "human diversity"
+     ]
+    },
+    {
+     "id": "W7120277206",
+     "year": 2024,
+     "title": "Institutional adoption and implementation of the Blended Learning System in higher education: new paradigm for profesors formation",
+     "topic": "Online and Blended Learning",
+     "field": "Social Sciences",
+     "keywords": [
+      "blended learning",
+      "institutional adoption",
+      "teacher professional development",
+      "higher education",
+      "activity theory"
+     ]
+    },
+    {
+     "id": "W7117953642",
+     "year": 2020,
+     "title": "Factores de riesgo, causas de liquidación y disolución de las empresas del sector solidario en el municipio de la Dorada departamento de Caldas durante el periodo 2012-2017, para proponer un plan prospectivo de fortalecimiento desde la visión del pensamiento complejo",
+     "topic": "Social and Economic Solidarity",
+     "field": "Social Sciences",
+     "keywords": [
+      "solidarity economy",
+      "cooperative dissolution",
+      "business liquidation",
+      "risk factors",
+      "prospective planning"
+     ]
+    },
+    {
+     "id": "W4406505349",
+     "year": 2024,
+     "title": "Génesis y desarrollo histórico del Proyecto Integrador, Transversal e Interdisciplinario en Educación Superior P.I.T.I., para el fortalecimiento del Enfoque Pedagógico de la Universidad del Atlántico",
+     "topic": "Higher Education Teaching and Evaluation",
+     "field": "Social Sciences",
+     "keywords": [
+      "Universidad del Atlántico",
+      "teaching methods",
+      "higher education teaching strategies",
+      "critical thinking",
+      "formative research"
+     ]
+    },
+    {
+     "id": "W4413429313",
+     "year": 2025,
+     "title": "CYBERBULLYING E GORDOFOBIA: UMA ANÁLISE SOB A PERSPECTIVA DO PENSAMENTO COMPLEXO DE EDGAR MORIN",
+     "topic": "Bullying, Victimization, and Aggression",
+     "field": "Psychology",
+     "keywords": [
+      "cyberbullying",
+      "body image",
+      "Edgar Morin",
+      "complex thinking",
+      "philosophy of education"
+     ]
+    },
+    {
+     "id": "W1931148513",
+     "year": 2015,
+     "title": "Idea de complejidad en Edgar Morin y en Aristóteles",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity",
+      "Edgar Morin",
+      "Aristotle",
+      "complex thinking",
+      "philosophy of complexity"
+     ]
+    },
+    {
+     "id": "W4206192530",
+     "year": 2016,
+     "title": "UBIQUIDADE, MÍDIAS INTERATIVAS E ESPAÇO URBANO: COMO A UTILIZAÇÃO DE INOVAÇÕES TECNOLÓGICAS PROMOVEM UMA SMART CITY",
+     "topic": "Smart Cities and Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "smart cities",
+      "ubiquity",
+      "interactive media",
+      "urban space",
+      "urban space occupation"
+     ]
+    },
+    {
+     "id": "W7131420236",
+     "year": 2026,
+     "title": "Teoria geral da complexidade: iniciação ao pensamento de Edgar Morin",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "complex thinking",
+      "critique of modernity",
+      "order and disorder",
+      "organizations"
+     ]
+    },
+    {
+     "id": "W2775471063",
+     "year": 2009,
+     "title": "Caracterização do perfil cognitivo e avaliação da memória de trabalho na síndrome de Down",
+     "topic": "Down syndrome and intellectual disability research",
+     "field": "Medicine",
+     "keywords": [
+      "Down syndrome",
+      "working memory",
+      "cognitive profile",
+      "verbal intelligence quotient",
+      "receptive vocabulary"
+     ]
+    },
+    {
+     "id": "W7209230117",
+     "year": 2023,
+     "title": "Ciudadanías del saber constructo dinámico emergente complejo Acercamiento del concepto ciudadanía desde la antigüedad hasta nuestros diasitulo del capitulo",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "citizenship",
+      "recognition",
+      "planetary citizenship",
+      "Edgar Morin",
+      "new science"
+     ]
+    },
+    {
+     "id": "W2125447894",
+     "year": 2009,
+     "title": "Currículos disciplinares na área de saúde: ensaio sobre saber e poder",
+     "topic": "Health and Medical Education",
+     "field": "Health Professions",
+     "keywords": [
+      "disciplinary knowledge",
+      "disciplinary organization",
+      "health professions education",
+      "power and knowledge",
+      "interdisciplinarity"
+     ]
+    },
+    {
+     "id": "W2741202059",
+     "year": 2010,
+     "title": "Implicações do olhar psicopedagógico na prática pedagógica: as artes e o lúdico como caminhos para a construção do pensamento complexo Implications of the psychopedagogical eyes for teaching practice: the arts and games as recourses for the construction of the complexity of thought",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "psychopedagogy",
+      "postmodernity",
+      "art in education",
+      "game-based learning",
+      "teaching practice"
+     ]
+    },
+    {
+     "id": "W7217864279",
+     "year": 2026,
+     "title": "Preceptores em enfermagem obstétrica: práxis no processo ensino-aprendizagem à luz da complexidade de Morin",
+     "topic": "Nursing education and management",
+     "field": "Nursing",
+     "keywords": [
+      "teaching-learning process",
+      "Edgar Morin",
+      "complex thinking",
+      "praxis",
+      "nursing residency"
+     ]
+    },
+    {
+     "id": "W2966210505",
+     "year": 2015,
+     "title": "Espaço e tempo da cultura de gestão numa instituição educativa – desafios formativos na esteira da complexidade",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "management culture",
+      "school leadership",
+      "educational management",
+      "complexity thinking",
+      "human formation"
+     ]
+    },
+    {
+     "id": "W7120817644",
+     "year": 2005,
+     "title": "IEPIC, Vidanorma: a inclusão e a formação da primeira professora surda em 2004",
+     "topic": "Hearing Impairment and Communication",
+     "field": "Psychology",
+     "keywords": [
+      "inclusive education",
+      "deaf students",
+      "teacher professional development",
+      "deafness",
+      "social exclusion"
+     ]
+    },
+    {
+     "id": "W2040126794",
+     "year": 2004,
+     "title": "Restricted-Complexity Controller with Crone Control-System Design and Closed-Loop Tuning",
+     "topic": "Advanced Control Systems Design",
+     "field": "Engineering",
+     "keywords": [
+      "CRONE control",
+      "fractional-order controllers",
+      "active suspension",
+      "closed-loop tuning",
+      "controller tuning"
+     ]
+    },
+    {
+     "id": "W7202291349",
+     "year": 2026,
+     "title": "Maria Marly de Oliveira: Uma trajetória dedicada à formação, ao diálogo e à inovação na pesquisa educacional",
+     "topic": "Science Education and Pedagogy",
+     "field": "Social Sciences",
+     "keywords": [
+      "teacher professional development",
+      "educational research",
+      "qualitative research",
+      "science education",
+      "Paulo Freire"
+     ]
+    },
+    {
+     "id": "W2341125627",
+     "year": 2011,
+     "title": "Edgar Morin, o pensamento complexo e a educação",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "complex thinking",
+      "complexity",
+      "philosophy of education"
+     ]
+    },
+    {
+     "id": "W7120916225",
+     "year": 2014,
+     "title": "Paradigmas da complexidade no ensino médio profissionalizante",
+     "topic": "Science and Education Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "complexity paradigm",
+      "complexity theory",
+      "vocational high school education",
+      "professional education",
+      "teaching-learning process"
+     ]
+    },
+    {
+     "id": "W7158436440",
+     "year": 2025,
+     "title": "The teaching of the Amazigh language in Morocco : Adapting classroom projects to the principals of complex thought as developed by Edgar Morin",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex thinking",
+      "Edgar Morin",
+      "complexity paradigm",
+      "primary school pedagogy",
+      "classroom projects"
+     ]
+    },
+    {
+     "id": "W2469052968",
+     "year": 2016,
+     "title": "Vers un changement de paradigme en sciences de l’éducation: du constructivisme à la reliance",
+     "topic": "Digital Education and Society",
+     "field": "Computer Science",
+     "keywords": [
+      "constructivism",
+      "paradigm shift",
+      "MOOCs",
+      "educational technology",
+      "educational innovation"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"Edgar Morin\" AND complexity) OR (\"restricted complexity\" AND (Morin OR \"general complexity\" OR epistemology)) OR ((\"pensée complexe\" OR \"pensamiento complejo\" OR \"pensamento complexo\" OR \"paradigma de la complejidad\" OR \"paradigma da complexidade\" OR \"complex thought\") AND (Morin OR transdisciplinarity OR transdisciplinary OR paradigma OR paradigme)) OR ((\"critical complexity\" OR \"paradigm of complexity\" OR \"general complexity\") AND (Morin OR Cilliers OR epistemology OR transdisciplinary OR transdisciplinarity OR postmodern)) OR (Cilliers AND complexity)": {
+  "to1979": {
+   "n": 6,
+   "oql": "get works where published before 1980\n  and title-abstract has ((Cilliers AND complexity) OR (stemmed \"Edgar Morin\" AND complexity) OR (stemmed \"restricted complexity\" AND (Morin OR stemmed \"general complexity\" OR epistemology)) OR ((Cilliers OR Morin OR epistemology OR postmodern OR transdisciplinarity OR transdisciplinary) AND (stemmed \"critical complexity\" OR stemmed \"general complexity\" OR stemmed \"paradigm of complexity\")) OR ((Morin OR paradigma OR paradigme OR transdisciplinarity OR transdisciplinary) AND (stemmed \"complex thought\" OR stemmed \"paradigma da complexidade\" OR stemmed \"paradigma de la complejidad\" OR stemmed \"pensée complexe\" OR stemmed \"pensamento complexo\" OR stemmed \"pensamiento complejo\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2521566375",
+     "year": 1976,
+     "title": "EVENT: SOME COMMENTS ON ITS POLITICAL IMPLICATION",
+     "topic": "Japanese History and Culture",
+     "field": "Social Sciences",
+     "keywords": [
+      "political events",
+      "Edgar Morin",
+      "Toynbee",
+      "creative response",
+      "Japanese culture"
+     ]
+    },
+    {
+     "id": "W1980769230",
+     "year": 1970,
+     "title": "Historiando a Montessori: Desde el feminismo y socialismo utópico hacia su compromiso como pionera del holismo",
+     "topic": "Education Methods and Practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "Montessori method",
+      "Montessori philosophy",
+      "holistic education",
+      "complexity paradigm",
+      "transdisciplinarity"
+     ]
+    },
+    {
+     "id": "W2015299506",
+     "year": 1970,
+     "title": "La Universidad de Costa Rica en tránsito",
+     "topic": "Interdisciplinary Research and Collaboration",
+     "field": "Decision Sciences",
+     "keywords": [
+      "transdisciplinarity",
+      "Universidad de Costa Rica",
+      "university transformation",
+      "departmentalization",
+      "complex thinking"
+     ]
+    },
+    {
+     "id": "W1552786638",
+     "year": 1969,
+     "title": "O PARADIGMA DA COMPLEXIDADE NA MÚSICA DE VANGUARDA DO SÉCULO XX: UMA REVISÃO BIBLIOGRÁFICA",
+     "topic": "Musicology and Musical Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "musical complexity",
+      "avant-garde music",
+      "20th-century music",
+      "modernism",
+      "Thomas Kuhn"
+     ]
+    },
+    {
+     "id": "W2165346709",
+     "year": 1970,
+     "title": "Violencia-Educación: Constitución Subjetiva desde la Complejidad",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "violence in education",
+      "educational crisis",
+      "complexity paradigm",
+      "subjectivity",
+      "schools"
+     ]
+    },
+    {
+     "id": "W2059877334",
+     "year": 1970,
+     "title": "No todo lo que se dice Montessori lo es: decodificación de elementos esenciales en un mundo globalizado",
+     "topic": "Education Methods and Practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "Montessori method",
+      "complexity paradigm",
+      "complexity science",
+      "historical-cultural theory",
+      "teacher professional development"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((Cilliers AND complexity) OR (stemmed \"Edgar Morin\" AND complexity) OR (stemmed \"restricted complexity\" AND (Morin OR stemmed \"general complexity\" OR epistemology)) OR ((Cilliers OR Morin OR epistemology OR postmodern OR transdisciplinarity OR transdisciplinary) AND (stemmed \"critical complexity\" OR stemmed \"general complexity\" OR stemmed \"paradigm of complexity\")) OR ((Morin OR paradigma OR paradigme OR transdisciplinarity OR transdisciplinary) AND (stemmed \"complex thought\" OR stemmed \"paradigma da complexidade\" OR stemmed \"paradigma de la complejidad\" OR stemmed \"pensée complexe\" OR stemmed \"pensamento complexo\" OR stemmed \"pensamiento complejo\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4254443038",
+     "year": 1998,
+     "title": "",
+     "topic": "Child Development and Digital Technology",
+     "field": "Social Sciences",
+     "keywords": [
+      "media and family",
+      "parental mediation",
+      "television",
+      "social competence",
+      "social learning"
+     ]
+    },
+    {
+     "id": "W2609520624",
+     "year": 1997,
+     "title": "Morin, Edgar. Lo complejo del complejo: una propuesta antropológica. Introducción al pensamiento complejo. Barcelona: Gedisa, 1996",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex systems",
+      "complexity theory",
+      "Edgar Morin"
+     ]
+    },
+    {
+     "id": "W2114838222",
+     "year": 1998,
+     "title": "Familia y medios de comunicación",
+     "topic": "Child Development and Digital Technology",
+     "field": "Social Sciences",
+     "keywords": [
+      "media and family",
+      "parental mediation",
+      "television",
+      "media education",
+      "social competence"
+     ]
+    },
+    {
+     "id": "W1567312752",
+     "year": 1997,
+     "title": "Edgar Morin. Introducción al pensamiento complejo",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "complex thinking",
+      "complexity",
+      "philosophy of complexity",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W2113224223",
+     "year": 1999,
+     "title": "Caminhos para a construção de um futuro com esperança",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "transdisciplinary education",
+      "creativity",
+      "complexity paradigm",
+      "quality of life",
+      "belief"
+     ]
+    },
+    {
+     "id": "W2185567015",
+     "year": 1998,
+     "title": "Brain, mind, knowledge and psychism: Contributions from Edgar Morin's complex anthropology. Second part: Cogitant activities and psycho-affective anthropology",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "complexity paradigm",
+      "brain",
+      "mind",
+      "knowledge"
+     ]
+    },
+    {
+     "id": "W1826101728",
+     "year": 1999,
+     "title": "Review article of: Cilliers, P. (1998) Complexity and postmodernism: Understanding complex systems, London: Routledge.",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity",
+      "postmodernism",
+      "complex systems",
+      "philosophy of complexity",
+      "philosophy of science"
+     ]
+    },
+    {
+     "id": "W2407875876",
+     "year": 1999,
+     "title": "Complexity and Postmodernism by Paul Cilliers .",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity",
+      "postmodernism",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W7219998378",
+     "year": 1997,
+     "title": "Hombre y Acción en la Ética Compleja",
+     "topic": "Philosophical Ethics and Theory",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "human action",
+      "ethics"
+     ]
+    },
+    {
+     "id": "W245521193",
+     "year": 1999,
+     "title": "La educación y la práctica farmaceútica en Brasil y España en el contexto de la globalización",
+     "topic": "Pharmacy and Medical Practices",
+     "field": "Pharmacology, Toxicology and Pharmaceutics",
+     "keywords": [
+      "pharmacy education",
+      "pharmacy practice",
+      "pharmaceutical care",
+      "community pharmacy",
+      "health care system"
+     ]
+    },
+    {
+     "id": "W2333994249",
+     "year": 1983,
+     "title": "By Way of Conclusion",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "scientific concepts",
+      "mathematical formalism",
+      "determinism",
+      "chance",
+      "randomness"
+     ]
+    },
+    {
+     "id": "W30634961",
+     "year": 1999,
+     "title": "Claves para la formación total de los profesores",
+     "topic": "Teacher Education and Leadership Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "teacher professional development",
+      "complexity paradigm",
+      "totalization",
+      "teacher identity",
+      "ego-consciousness"
+     ]
+    },
+    {
+     "id": "W1888243309",
+     "year": 1990,
+     "title": "A COMPLEXIDADE DA EDUCAÇÃO E A CULTURA ESCOLAR: PERSPECTIVAS EM CONSTRUÇÃO",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity in education",
+      "school culture",
+      "complexity theory",
+      "educational paradigms",
+      "symbolic practices"
+     ]
+    },
+    {
+     "id": "W3157985222",
+     "year": 1999,
+     "title": "Novelas y No-velaciones",
+     "topic": "Latin American Literature Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Colombian short stories",
+      "novella",
+      "dialogism",
+      "narrative complexity",
+      "literary interpretation"
+     ]
+    },
+    {
+     "id": "W4392496580",
+     "year": 1991,
+     "title": "Information et Action: For a dialectical theory of information_communication_action",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "information",
+      "communication",
+      "collective action",
+      "organizational action",
+      "dialectics"
+     ]
+    },
+    {
+     "id": "W2316402855",
+     "year": 1994,
+     "title": "\"L'Entre-deux,\" A Bridging Concept for Literature, Philosophy, and Science",
+     "topic": "French Literature and Critical Theory",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Merleau-Ponty",
+      "phenomenology",
+      "betweenness centrality",
+      "third space",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W1646348525",
+     "year": 1994,
+     "title": "Introducción al pensamiento complejo",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "complex thinking",
+      "complexity",
+      "philosophy of complexity",
+      "intellectual curiosity"
+     ]
+    },
+    {
+     "id": "W1971727155",
+     "year": 1999,
+     "title": "Nicholas Georgescu-Roegen",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "Nicholas Georgescu-Roegen",
+      "history of economic thought",
+      "philosophy of economics",
+      "Aristotelian logic",
+      "dialectical concepts"
+     ]
+    },
+    {
+     "id": "W3026617636",
+     "year": 1998,
+     "title": "El paradigma de la complejidad en Edgar Morin",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "complexity paradigm",
+      "complexity theory",
+      "philosophy of complexity"
+     ]
+    },
+    {
+     "id": "W2113954104",
+     "year": 1992,
+     "title": "A ecologia do conhecimento: uma nova paradigmatologia",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "ecology of knowledges",
+      "Edgar Morin",
+      "new science",
+      "ethics of knowledge",
+      "subjectivity"
+     ]
+    },
+    {
+     "id": "W1900119357",
+     "year": 1998,
+     "title": "Las prácticas de red asistenciales, socioeducativas y terapéuticas desde el paradigma de la complejidad.",
+     "topic": "Social Sciences and Policies",
+     "field": "Social Sciences",
+     "keywords": [
+      "social networks",
+      "complexity paradigm",
+      "social work intervention",
+      "social assistance",
+      "socio-educational measures"
+     ]
+    },
+    {
+     "id": "W142361096",
+     "year": 1996,
+     "title": "La ontología de Edgar Morín",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "ontology",
+      "complexity paradigm",
+      "complexity science",
+      "contemporary society"
+     ]
+    },
+    {
+     "id": "W1989322627",
+     "year": 1998,
+     "title": "Projectique et soft systems : mobiliser l’intelligence de l’organisation",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "project management",
+      "soft systems methodology",
+      "complex thinking",
+      "organizational intelligence",
+      "learning organization"
+     ]
+    },
+    {
+     "id": "W2561165185",
+     "year": 1992,
+     "title": "Relation duale et tiers inclus. Contribution à l'approche pragmatique de l'autonomie des systèmes relationnels et perspectives éducatives..",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "dual relations",
+      "third parties",
+      "relational systems",
+      "autopoiesis",
+      "interpersonal relationships"
+     ]
+    },
+    {
+     "id": "W1505994238",
+     "year": 1995,
+     "title": "El modelo de función pública como sistema complejo y abierto",
+     "topic": "Administrative Law and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "public service model",
+      "public sector employees",
+      "open complex systems",
+      "Edgar Morin",
+      "complexity theory"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((Cilliers AND complexity) OR (stemmed \"Edgar Morin\" AND complexity) OR (stemmed \"restricted complexity\" AND (Morin OR stemmed \"general complexity\" OR epistemology)) OR ((Cilliers OR Morin OR epistemology OR postmodern OR transdisciplinarity OR transdisciplinary) AND (stemmed \"critical complexity\" OR stemmed \"general complexity\" OR stemmed \"paradigm of complexity\")) OR ((Morin OR paradigma OR paradigme OR transdisciplinarity OR transdisciplinary) AND (stemmed \"complex thought\" OR stemmed \"paradigma da complexidade\" OR stemmed \"paradigma de la complejidad\" OR stemmed \"pensée complexe\" OR stemmed \"pensamento complexo\" OR stemmed \"pensamiento complejo\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W45383432",
+     "year": 2013,
+     "title": "UN ACERCAMIENTO AL PSICOANÁLISIS CONTEMPORÁNEO DESDE LA PERSPECTIVA DE LA PSICOPEDAGOGÍA CLÍNICA",
+     "topic": "Psychology and Mental Health",
+     "field": "Psychology",
+     "keywords": [
+      "contemporary psychoanalysis",
+      "clinical psychopedagogy",
+      "complexity paradigm",
+      "symbolic production",
+      "learning difficulties"
+     ]
+    },
+    {
+     "id": "W3015452033",
+     "year": 2020,
+     "title": "Introdução ao pensamento complexo",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex thinking",
+      "Edgar Morin",
+      "complexity",
+      "complexity theory",
+      "philosophy of mind"
+     ]
+    },
+    {
+     "id": "W3135192068",
+     "year": 2020,
+     "title": "LINGUÍSTICA APLICADA E EPISTEMOLOGIA DA COMPLEXIDADE: CORRELAÇÕES POSSÍVEIS",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "applied linguistics",
+      "epistemology of complexity",
+      "complex thinking",
+      "morin",
+      "history of applied linguistics"
+     ]
+    },
+    {
+     "id": "W4386154717",
+     "year": 2023,
+     "title": "La unidad y la diversidad humana en Enfermería",
+     "topic": "Medicine, History, and Philosophy",
+     "field": "Medicine",
+     "keywords": [
+      "holism",
+      "nursing paradigms",
+      "complex thinking",
+      "human diversity"
+     ]
+    },
+    {
+     "id": "W7120277206",
+     "year": 2024,
+     "title": "Institutional adoption and implementation of the Blended Learning System in higher education: new paradigm for profesors formation",
+     "topic": "Online and Blended Learning",
+     "field": "Social Sciences",
+     "keywords": [
+      "blended learning",
+      "institutional adoption",
+      "teacher professional development",
+      "higher education",
+      "activity theory"
+     ]
+    },
+    {
+     "id": "W7117953642",
+     "year": 2020,
+     "title": "Factores de riesgo, causas de liquidación y disolución de las empresas del sector solidario en el municipio de la Dorada departamento de Caldas durante el periodo 2012-2017, para proponer un plan prospectivo de fortalecimiento desde la visión del pensamiento complejo",
+     "topic": "Social and Economic Solidarity",
+     "field": "Social Sciences",
+     "keywords": [
+      "solidarity economy",
+      "cooperative dissolution",
+      "business liquidation",
+      "risk factors",
+      "prospective planning"
+     ]
+    },
+    {
+     "id": "W4406505349",
+     "year": 2024,
+     "title": "Génesis y desarrollo histórico del Proyecto Integrador, Transversal e Interdisciplinario en Educación Superior P.I.T.I., para el fortalecimiento del Enfoque Pedagógico de la Universidad del Atlántico",
+     "topic": "Higher Education Teaching and Evaluation",
+     "field": "Social Sciences",
+     "keywords": [
+      "Universidad del Atlántico",
+      "teaching methods",
+      "higher education teaching strategies",
+      "critical thinking",
+      "formative research"
+     ]
+    },
+    {
+     "id": "W4413429313",
+     "year": 2025,
+     "title": "CYBERBULLYING E GORDOFOBIA: UMA ANÁLISE SOB A PERSPECTIVA DO PENSAMENTO COMPLEXO DE EDGAR MORIN",
+     "topic": "Bullying, Victimization, and Aggression",
+     "field": "Psychology",
+     "keywords": [
+      "cyberbullying",
+      "body image",
+      "Edgar Morin",
+      "complex thinking",
+      "philosophy of education"
+     ]
+    },
+    {
+     "id": "W1931148513",
+     "year": 2015,
+     "title": "Idea de complejidad en Edgar Morin y en Aristóteles",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity",
+      "Edgar Morin",
+      "Aristotle",
+      "complex thinking",
+      "philosophy of complexity"
+     ]
+    },
+    {
+     "id": "W4206192530",
+     "year": 2016,
+     "title": "UBIQUIDADE, MÍDIAS INTERATIVAS E ESPAÇO URBANO: COMO A UTILIZAÇÃO DE INOVAÇÕES TECNOLÓGICAS PROMOVEM UMA SMART CITY",
+     "topic": "Smart Cities and Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "smart cities",
+      "ubiquity",
+      "interactive media",
+      "urban space",
+      "urban space occupation"
+     ]
+    },
+    {
+     "id": "W7131420236",
+     "year": 2026,
+     "title": "Teoria geral da complexidade: iniciação ao pensamento de Edgar Morin",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "complex thinking",
+      "critique of modernity",
+      "order and disorder",
+      "organizations"
+     ]
+    },
+    {
+     "id": "W7209230117",
+     "year": 2023,
+     "title": "Ciudadanías del saber constructo dinámico emergente complejo Acercamiento del concepto ciudadanía desde la antigüedad hasta nuestros diasitulo del capitulo",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "citizenship",
+      "recognition",
+      "planetary citizenship",
+      "Edgar Morin",
+      "new science"
+     ]
+    },
+    {
+     "id": "W7217864279",
+     "year": 2026,
+     "title": "Preceptores em enfermagem obstétrica: práxis no processo ensino-aprendizagem à luz da complexidade de Morin",
+     "topic": "Nursing education and management",
+     "field": "Nursing",
+     "keywords": [
+      "teaching-learning process",
+      "Edgar Morin",
+      "complex thinking",
+      "praxis",
+      "nursing residency"
+     ]
+    },
+    {
+     "id": "W2966210505",
+     "year": 2015,
+     "title": "Espaço e tempo da cultura de gestão numa instituição educativa – desafios formativos na esteira da complexidade",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "management culture",
+      "school leadership",
+      "educational management",
+      "complexity thinking",
+      "human formation"
+     ]
+    },
+    {
+     "id": "W7120817644",
+     "year": 2005,
+     "title": "IEPIC, Vidanorma: a inclusão e a formação da primeira professora surda em 2004",
+     "topic": "Hearing Impairment and Communication",
+     "field": "Psychology",
+     "keywords": [
+      "inclusive education",
+      "deaf students",
+      "teacher professional development",
+      "deafness",
+      "social exclusion"
+     ]
+    },
+    {
+     "id": "W2341125627",
+     "year": 2011,
+     "title": "Edgar Morin, o pensamento complexo e a educação",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "complex thinking",
+      "complexity",
+      "philosophy of education"
+     ]
+    },
+    {
+     "id": "W7120916225",
+     "year": 2014,
+     "title": "Paradigmas da complexidade no ensino médio profissionalizante",
+     "topic": "Science and Education Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "complexity paradigm",
+      "complexity theory",
+      "vocational high school education",
+      "professional education",
+      "teaching-learning process"
+     ]
+    },
+    {
+     "id": "W7158436440",
+     "year": 2025,
+     "title": "The teaching of the Amazigh language in Morocco : Adapting classroom projects to the principals of complex thought as developed by Edgar Morin",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex thinking",
+      "Edgar Morin",
+      "complexity paradigm",
+      "primary school pedagogy",
+      "classroom projects"
+     ]
+    },
+    {
+     "id": "W2469052968",
+     "year": 2016,
+     "title": "Vers un changement de paradigme en sciences de l’éducation: du constructivisme à la reliance",
+     "topic": "Digital Education and Society",
+     "field": "Computer Science",
+     "keywords": [
+      "constructivism",
+      "paradigm shift",
+      "MOOCs",
+      "educational technology",
+      "educational innovation"
+     ]
+    },
+    {
+     "id": "W7117262512",
+     "year": 2025,
+     "title": "The principle of complexity in social philosophy of Edgar Morin",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "complexity",
+      "complex thinking",
+      "synthetic thinking",
+      "cultural subsystems"
+     ]
+    },
+    {
+     "id": "W2996444326",
+     "year": 2019,
+     "title": "Social Sciences, Complexity and Sociology of the Present in Edgar Morin",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "sociology of the present",
+      "complexity",
+      "epistemology of social science",
+      "phenomenon"
+     ]
+    },
+    {
+     "id": "W2804422602",
+     "year": 2018,
+     "title": "Análise de mapas conceituais: reflexões sobre formação docente, transdisciplinaridade e paradigma da complexidade",
+     "topic": "Education Pedagogy and Practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "concept maps",
+      "teacher professional development",
+      "transdisciplinarity",
+      "complexity paradigm",
+      "university teaching"
+     ]
+    },
+    {
+     "id": "W4403411178",
+     "year": 2024,
+     "title": "NODO II Orden y caos: Explorando la dinámica de sistemas en educación y empresa",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "order and chaos",
+      "system dynamics",
+      "complexity",
+      "chaos theory"
+     ]
+    },
+    {
+     "id": "W2069246812",
+     "year": 2007,
+     "title": "Cartografias de sujeitos que vivenciam o sofrimento psíquico numa comunidade urbana",
+     "topic": "Psychology and Mental Health",
+     "field": "Psychology",
+     "keywords": [
+      "mental illness",
+      "community mental health",
+      "deinstitutionalization",
+      "public space",
+      "psychosocial care"
+     ]
+    },
+    {
+     "id": "W4410291355",
+     "year": 2025,
+     "title": "Educação para o Trânsito no viés do Pensamento Complexo",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "road safety education",
+      "complex thinking",
+      "Edgar Morin",
+      "road safety",
+      "traffic accidents"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"Edgar Morin\" AND (complexity OR complexité OR complejidad OR complexidade)) OR (\"restricted complexity\" AND (Morin OR \"general complexity\" OR epistemology)) OR ((\"complexité restreinte\" OR \"complejidad restringida\" OR \"complexidade restrita\") AND (\"complexité générale\" OR \"complejidad general\" OR \"complexidade geral\" OR Morin)) OR ((\"pensée complexe\" OR \"pensamiento complejo\" OR \"pensamento complexo\" OR \"paradigma de la complejidad\" OR \"paradigma da complexidade\" OR \"paradigme de la complexité\" OR \"complex thought\") AND (Morin OR transdisciplinarity OR transdisciplinary OR transdisciplinarité OR transdisciplinariedad OR transdisciplinaridade OR paradigma OR paradigme)) OR ((\"critical complexity\" OR \"paradigm of complexity\" OR \"general complexity\" OR \"complexité générale\" OR \"complejidad general\" OR \"complexidade geral\") AND (Morin OR Cilliers OR epistemology OR épistémologie OR epistemología OR epistemologia OR transdisciplinary OR transdisciplinarity OR transdisciplinarité OR transdisciplinariedad OR postmodern)) OR (Cilliers AND complexity)": {
+  "to1979": {
+   "n": 9,
+   "oql": "get works where published before 1980\n  and title-abstract has ((Cilliers AND complexity) OR (stemmed \"Edgar Morin\" AND (complejidad OR complexidade OR complexité OR complexity)) OR (stemmed \"restricted complexity\" AND (Morin OR stemmed \"general complexity\" OR epistemology)) OR ((Cilliers OR Morin OR épistémologie OR epistemología OR epistemologia OR epistemology OR postmodern OR transdisciplinariedad OR transdisciplinarité OR transdisciplinarity OR transdisciplinary) AND (stemmed \"complejidad general\" OR stemmed \"complexidade geral\" OR stemmed \"complexité générale\" OR stemmed \"critical complexity\" OR stemmed \"general complexity\" OR stemmed \"paradigm of complexity\")) OR ((Morin OR stemmed \"complejidad general\" OR stemmed \"complexidade geral\" OR stemmed \"complexité générale\") AND (stemmed \"complejidad restringida\" OR stemmed \"complexidade restrita\" OR stemmed \"complexité restreinte\")) OR ((Morin OR paradigma OR paradigme OR transdisciplinaridade OR transdisciplinariedad OR transdisciplinarité OR transdisciplinarity OR transdisciplinary) AND (stemmed \"complex thought\" OR stemmed \"paradigma da complexidade\" OR stemmed \"paradigma de la complejidad\" OR stemmed \"paradigme de la complexité\" OR stemmed \"pensée complexe\" OR stemmed \"pensamento complexo\" OR stemmed \"pensamiento complejo\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2521566375",
+     "year": 1976,
+     "title": "EVENT: SOME COMMENTS ON ITS POLITICAL IMPLICATION",
+     "topic": "Japanese History and Culture",
+     "field": "Social Sciences",
+     "keywords": [
+      "political events",
+      "Edgar Morin",
+      "Toynbee",
+      "creative response",
+      "Japanese culture"
+     ]
+    },
+    {
+     "id": "W1980769230",
+     "year": 1970,
+     "title": "Historiando a Montessori: Desde el feminismo y socialismo utópico hacia su compromiso como pionera del holismo",
+     "topic": "Education Methods and Practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "Montessori method",
+      "Montessori philosophy",
+      "holistic education",
+      "complexity paradigm",
+      "transdisciplinarity"
+     ]
+    },
+    {
+     "id": "W182709596",
+     "year": 1978,
+     "title": "O sentimento da complexidade",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "complexity",
+      "epistemology",
+      "dialectics",
+      "life and death"
+     ]
+    },
+    {
+     "id": "W1895729203",
+     "year": 1969,
+     "title": "Ética em uma perspectiva sistêmica e vivencial",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "ethics",
+      "systems approach",
+      "lived experience",
+      "ethics and education",
+      "educational process"
+     ]
+    },
+    {
+     "id": "W1507775552",
+     "year": 1970,
+     "title": "HISTÓRIAS DE VIDA E FORMAÇÃO: CULTURA, IMAGENS E SIMBOLISMOS",
+     "topic": "Qualitative research in health",
+     "field": "Social Sciences",
+     "keywords": [
+      "life history (social science method)",
+      "narrative research",
+      "teacher professional development",
+      "imaginary",
+      "school culture"
+     ]
+    },
+    {
+     "id": "W2015299506",
+     "year": 1970,
+     "title": "La Universidad de Costa Rica en tránsito",
+     "topic": "Interdisciplinary Research and Collaboration",
+     "field": "Decision Sciences",
+     "keywords": [
+      "transdisciplinarity",
+      "Universidad de Costa Rica",
+      "university transformation",
+      "departmentalization",
+      "complex thinking"
+     ]
+    },
+    {
+     "id": "W1552786638",
+     "year": 1969,
+     "title": "O PARADIGMA DA COMPLEXIDADE NA MÚSICA DE VANGUARDA DO SÉCULO XX: UMA REVISÃO BIBLIOGRÁFICA",
+     "topic": "Musicology and Musical Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "musical complexity",
+      "avant-garde music",
+      "20th-century music",
+      "modernism",
+      "Thomas Kuhn"
+     ]
+    },
+    {
+     "id": "W2165346709",
+     "year": 1970,
+     "title": "Violencia-Educación: Constitución Subjetiva desde la Complejidad",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "violence in education",
+      "educational crisis",
+      "complexity paradigm",
+      "subjectivity",
+      "schools"
+     ]
+    },
+    {
+     "id": "W2059877334",
+     "year": 1970,
+     "title": "No todo lo que se dice Montessori lo es: decodificación de elementos esenciales en un mundo globalizado",
+     "topic": "Education Methods and Practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "Montessori method",
+      "complexity paradigm",
+      "complexity science",
+      "historical-cultural theory",
+      "teacher professional development"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((Cilliers AND complexity) OR (stemmed \"Edgar Morin\" AND (complejidad OR complexidade OR complexité OR complexity)) OR (stemmed \"restricted complexity\" AND (Morin OR stemmed \"general complexity\" OR epistemology)) OR ((Cilliers OR Morin OR épistémologie OR epistemología OR epistemologia OR epistemology OR postmodern OR transdisciplinariedad OR transdisciplinarité OR transdisciplinarity OR transdisciplinary) AND (stemmed \"complejidad general\" OR stemmed \"complexidade geral\" OR stemmed \"complexité générale\" OR stemmed \"critical complexity\" OR stemmed \"general complexity\" OR stemmed \"paradigm of complexity\")) OR ((Morin OR stemmed \"complejidad general\" OR stemmed \"complexidade geral\" OR stemmed \"complexité générale\") AND (stemmed \"complejidad restringida\" OR stemmed \"complexidade restrita\" OR stemmed \"complexité restreinte\")) OR ((Morin OR paradigma OR paradigme OR transdisciplinaridade OR transdisciplinariedad OR transdisciplinarité OR transdisciplinarity OR transdisciplinary) AND (stemmed \"complex thought\" OR stemmed \"paradigma da complexidade\" OR stemmed \"paradigma de la complejidad\" OR stemmed \"paradigme de la complexité\" OR stemmed \"pensée complexe\" OR stemmed \"pensamento complexo\" OR stemmed \"pensamiento complejo\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2609520624",
+     "year": 1997,
+     "title": "Morin, Edgar. Lo complejo del complejo: una propuesta antropológica. Introducción al pensamiento complejo. Barcelona: Gedisa, 1996",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex systems",
+      "complexity theory",
+      "Edgar Morin"
+     ]
+    },
+    {
+     "id": "W7207121707",
+     "year": 1999,
+     "title": "Para soñar y construir la Universidad",
+     "topic": "Higher Education in Latin America",
+     "field": "Social Sciences",
+     "keywords": [
+      "Universidad de Antioquia",
+      "academic leadership",
+      "university organization",
+      "tenure",
+      "research seedbeds"
+     ]
+    },
+    {
+     "id": "W2749944670",
+     "year": 1996,
+     "title": "Edgar Morin : le “contrebandier” d’une pensée complexe",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "interdisciplinarity",
+      "complexity",
+      "philosophy of science",
+      "dialogue between disciplines"
+     ]
+    },
+    {
+     "id": "W1568586585",
+     "year": 1999,
+     "title": "Un acercamiento al paradigma de la complejidad",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity paradigm",
+      "complexity",
+      "biological systems",
+      "knowledge construction",
+      "totalization"
+     ]
+    },
+    {
+     "id": "W7218596650",
+     "year": 1995,
+     "title": "Complexidade: o novo paradigma das Ciências Naturais e sua contribuição para os estudos sobre Desenvolvimento (Paper 041)",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity paradigm",
+      "complexity science",
+      "development studies",
+      "chaos theory",
+      "nonlinear thermodynamics"
+     ]
+    },
+    {
+     "id": "W1567312752",
+     "year": 1997,
+     "title": "Edgar Morin. Introducción al pensamiento complejo",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "complex thinking",
+      "complexity",
+      "philosophy of complexity",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W1989322627",
+     "year": 1998,
+     "title": "Projectique et soft systems : mobiliser l’intelligence de l’organisation",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "project management",
+      "soft systems methodology",
+      "complex thinking",
+      "organizational intelligence",
+      "learning organization"
+     ]
+    },
+    {
+     "id": "W2407875876",
+     "year": 1999,
+     "title": "Complexity and Postmodernism by Paul Cilliers .",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity",
+      "postmodernism",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W2185567015",
+     "year": 1998,
+     "title": "Brain, mind, knowledge and psychism: Contributions from Edgar Morin's complex anthropology. Second part: Cogitant activities and psycho-affective anthropology",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "complexity paradigm",
+      "brain",
+      "mind",
+      "knowledge"
+     ]
+    },
+    {
+     "id": "W2690421449",
+     "year": 1997,
+     "title": "A Faculdade de Teologia da Igreja Metodista na Crise Planetária de 1968: Interação entre o Micro e o Macro",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "1968 crisis",
+      "Methodist Church",
+      "Faculty of Theology",
+      "Edgar Morin",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W2059261907",
+     "year": 1999,
+     "title": "Complexity and post-modernism: understanding complex systems",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity",
+      "postmodernism",
+      "complex systems",
+      "theory of computation",
+      "connectionism"
+     ]
+    },
+    {
+     "id": "W2060328352",
+     "year": 1992,
+     "title": "O paradigma da complexidade e a analise organizacional",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity paradigm",
+      "organizational analysis",
+      "self-organization",
+      "autonomy",
+      "events"
+     ]
+    },
+    {
+     "id": "W2113224223",
+     "year": 1999,
+     "title": "Caminhos para a construção de um futuro com esperança",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "transdisciplinary education",
+      "creativity",
+      "complexity paradigm",
+      "quality of life",
+      "belief"
+     ]
+    },
+    {
+     "id": "W4300637400",
+     "year": 1994,
+     "title": "La recherche sociologique dans situation conflictuelle. La rumeur d’Orléans étudiée par Edgar Morin",
+     "topic": "Contemporary Sociological Theory and Practice",
+     "field": "Social Sciences",
+     "keywords": [
+      "Edgar Morin",
+      "rumors",
+      "complexity",
+      "moral response",
+      "social networks"
+     ]
+    },
+    {
+     "id": "W1826101728",
+     "year": 1999,
+     "title": "Review article of: Cilliers, P. (1998) Complexity and postmodernism: Understanding complex systems, London: Routledge.",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity",
+      "postmodernism",
+      "complex systems",
+      "philosophy of complexity",
+      "philosophy of science"
+     ]
+    },
+    {
+     "id": "W7219998378",
+     "year": 1997,
+     "title": "Hombre y Acción en la Ética Compleja",
+     "topic": "Philosophical Ethics and Theory",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "human action",
+      "ethics"
+     ]
+    },
+    {
+     "id": "W2908952033",
+     "year": 1994,
+     "title": "Entretiens de Bichat psychomotricité",
+     "topic": "Psychology and Mental Health",
+     "field": "Psychology",
+     "keywords": [
+      "psychomotricity",
+      "adolescents",
+      "young adults",
+      "adolescent psychopathology",
+      "representation of the body"
+     ]
+    },
+    {
+     "id": "W245521193",
+     "year": 1999,
+     "title": "La educación y la práctica farmaceútica en Brasil y España en el contexto de la globalización",
+     "topic": "Pharmacy and Medical Practices",
+     "field": "Pharmacology, Toxicology and Pharmaceutics",
+     "keywords": [
+      "pharmacy education",
+      "pharmacy practice",
+      "pharmaceutical care",
+      "community pharmacy",
+      "health care system"
+     ]
+    },
+    {
+     "id": "W2792830220",
+     "year": 1998,
+     "title": "Du livre au texte : les implications intellectuelles de l'édition électronique.",
+     "topic": "Cultural Insights and Digital Impacts",
+     "field": "Computer Science",
+     "keywords": [
+      "digital publishing",
+      "hypertext",
+      "reading practices",
+      "complexity"
+     ]
+    },
+    {
+     "id": "W2092637819",
+     "year": 1999,
+     "title": "Ciência com consciência",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "complexity",
+      "limits of science",
+      "science and ideology",
+      "noology"
+     ]
+    },
+    {
+     "id": "W30634961",
+     "year": 1999,
+     "title": "Claves para la formación total de los profesores",
+     "topic": "Teacher Education and Leadership Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "teacher professional development",
+      "complexity paradigm",
+      "totalization",
+      "teacher identity",
+      "ego-consciousness"
+     ]
+    },
+    {
+     "id": "W3157985222",
+     "year": 1999,
+     "title": "Novelas y No-velaciones",
+     "topic": "Latin American Literature Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Colombian short stories",
+      "novella",
+      "dialogism",
+      "narrative complexity",
+      "literary interpretation"
+     ]
+    },
+    {
+     "id": "W2254248894",
+     "year": 1990,
+     "title": "El concepto de \"physis\" en Edgar Morin : (esbozo de una metafísica de la complejidad) /",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "physis",
+      "concept of nature",
+      "complexity theory",
+      "natural philosophy"
+     ]
+    },
+    {
+     "id": "W4392496580",
+     "year": 1991,
+     "title": "Information et Action: For a dialectical theory of information_communication_action",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "information",
+      "communication",
+      "collective action",
+      "organizational action",
+      "dialectics"
+     ]
+    },
+    {
+     "id": "W2007163417",
+     "year": 1999,
+     "title": "A complexidade nas organizações: futuros desafios para o psicólogo frente à reestruturação competitiva",
+     "topic": "Organizational Management and Change",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "organizational complexity",
+      "psychologist role",
+      "organizational change",
+      "organizational psychology"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((Cilliers AND complexity) OR (stemmed \"Edgar Morin\" AND (complejidad OR complexidade OR complexité OR complexity)) OR (stemmed \"restricted complexity\" AND (Morin OR stemmed \"general complexity\" OR epistemology)) OR ((Cilliers OR Morin OR épistémologie OR epistemología OR epistemologia OR epistemology OR postmodern OR transdisciplinariedad OR transdisciplinarité OR transdisciplinarity OR transdisciplinary) AND (stemmed \"complejidad general\" OR stemmed \"complexidade geral\" OR stemmed \"complexité générale\" OR stemmed \"critical complexity\" OR stemmed \"general complexity\" OR stemmed \"paradigm of complexity\")) OR ((Morin OR stemmed \"complejidad general\" OR stemmed \"complexidade geral\" OR stemmed \"complexité générale\") AND (stemmed \"complejidad restringida\" OR stemmed \"complexidade restrita\" OR stemmed \"complexité restreinte\")) OR ((Morin OR paradigma OR paradigme OR transdisciplinaridade OR transdisciplinariedad OR transdisciplinarité OR transdisciplinarity OR transdisciplinary) AND (stemmed \"complex thought\" OR stemmed \"paradigma da complexidade\" OR stemmed \"paradigma de la complejidad\" OR stemmed \"paradigme de la complexité\" OR stemmed \"pensée complexe\" OR stemmed \"pensamento complexo\" OR stemmed \"pensamiento complejo\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W45383432",
+     "year": 2013,
+     "title": "UN ACERCAMIENTO AL PSICOANÁLISIS CONTEMPORÁNEO DESDE LA PERSPECTIVA DE LA PSICOPEDAGOGÍA CLÍNICA",
+     "topic": "Psychology and Mental Health",
+     "field": "Psychology",
+     "keywords": [
+      "contemporary psychoanalysis",
+      "clinical psychopedagogy",
+      "complexity paradigm",
+      "symbolic production",
+      "learning difficulties"
+     ]
+    },
+    {
+     "id": "W118431835",
+     "year": 2008,
+     "title": "Reflexiones sobre el currículo: transdisciplinariedad y diálogo bioetipolítico en el siglo XXI",
+     "topic": "Science and Education Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "course program",
+      "transdisciplinarity",
+      "bioethics",
+      "biopolitics",
+      "higher education curriculum"
+     ]
+    },
+    {
+     "id": "W3015452033",
+     "year": 2020,
+     "title": "Introdução ao pensamento complexo",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex thinking",
+      "Edgar Morin",
+      "complexity",
+      "complexity theory",
+      "philosophy of mind"
+     ]
+    },
+    {
+     "id": "W2732954696",
+     "year": 2016,
+     "title": "O Uso das Tecnologias da Comunicação no Ensino da Gramática Normativa na Contemporaneidade",
+     "topic": "Linguistics and Education Research",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "normative grammar",
+      "grammar instruction",
+      "communication technology",
+      "ICT in education",
+      "Portuguese language teaching"
+     ]
+    },
+    {
+     "id": "W3135192068",
+     "year": 2020,
+     "title": "LINGUÍSTICA APLICADA E EPISTEMOLOGIA DA COMPLEXIDADE: CORRELAÇÕES POSSÍVEIS",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "applied linguistics",
+      "epistemology of complexity",
+      "complex thinking",
+      "morin",
+      "history of applied linguistics"
+     ]
+    },
+    {
+     "id": "W7220287890",
+     "year": 2026,
+     "title": "De la prédisciplinarité à l’interdisciplinarité : genèse d’ une épistémologie de la complexité",
+     "topic": "Interdisciplinary Research and Collaboration",
+     "field": "Decision Sciences",
+     "keywords": [
+      "interdisciplinarity",
+      "epistemology of complexity",
+      "academic specialization",
+      "knowledge fragmentation",
+      "history of science"
+     ]
+    },
+    {
+     "id": "W4386154717",
+     "year": 2023,
+     "title": "La unidad y la diversidad humana en Enfermería",
+     "topic": "Medicine, History, and Philosophy",
+     "field": "Medicine",
+     "keywords": [
+      "holism",
+      "nursing paradigms",
+      "complex thinking",
+      "human diversity"
+     ]
+    },
+    {
+     "id": "W7120277206",
+     "year": 2024,
+     "title": "Institutional adoption and implementation of the Blended Learning System in higher education: new paradigm for profesors formation",
+     "topic": "Online and Blended Learning",
+     "field": "Social Sciences",
+     "keywords": [
+      "blended learning",
+      "institutional adoption",
+      "teacher professional development",
+      "higher education",
+      "activity theory"
+     ]
+    },
+    {
+     "id": "W7117953642",
+     "year": 2020,
+     "title": "Factores de riesgo, causas de liquidación y disolución de las empresas del sector solidario en el municipio de la Dorada departamento de Caldas durante el periodo 2012-2017, para proponer un plan prospectivo de fortalecimiento desde la visión del pensamiento complejo",
+     "topic": "Social and Economic Solidarity",
+     "field": "Social Sciences",
+     "keywords": [
+      "solidarity economy",
+      "cooperative dissolution",
+      "business liquidation",
+      "risk factors",
+      "prospective planning"
+     ]
+    },
+    {
+     "id": "W4413429313",
+     "year": 2025,
+     "title": "CYBERBULLYING E GORDOFOBIA: UMA ANÁLISE SOB A PERSPECTIVA DO PENSAMENTO COMPLEXO DE EDGAR MORIN",
+     "topic": "Bullying, Victimization, and Aggression",
+     "field": "Psychology",
+     "keywords": [
+      "cyberbullying",
+      "body image",
+      "Edgar Morin",
+      "complex thinking",
+      "philosophy of education"
+     ]
+    },
+    {
+     "id": "W1931148513",
+     "year": 2015,
+     "title": "Idea de complejidad en Edgar Morin y en Aristóteles",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity",
+      "Edgar Morin",
+      "Aristotle",
+      "complex thinking",
+      "philosophy of complexity"
+     ]
+    },
+    {
+     "id": "W1533235490",
+     "year": 2002,
+     "title": "TRABAJO SOCIAL COMO HABITANTE DE LA COMPLEJIDAD: UNA REFLEXIÓN EPISTEMOLÓGICA",
+     "topic": "Social Sciences and Policies",
+     "field": "Social Sciences",
+     "keywords": [
+      "social work",
+      "complexity",
+      "epistemology",
+      "emerging paradigms",
+      "complex thinking"
+     ]
+    },
+    {
+     "id": "W4206192530",
+     "year": 2016,
+     "title": "UBIQUIDADE, MÍDIAS INTERATIVAS E ESPAÇO URBANO: COMO A UTILIZAÇÃO DE INOVAÇÕES TECNOLÓGICAS PROMOVEM UMA SMART CITY",
+     "topic": "Smart Cities and Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "smart cities",
+      "ubiquity",
+      "interactive media",
+      "urban space",
+      "urban space occupation"
+     ]
+    },
+    {
+     "id": "W7131420236",
+     "year": 2026,
+     "title": "Teoria geral da complexidade: iniciação ao pensamento de Edgar Morin",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "complex thinking",
+      "critique of modernity",
+      "order and disorder",
+      "organizations"
+     ]
+    },
+    {
+     "id": "W2063305356",
+     "year": 2013,
+     "title": "O ensino de enfermagem sobre HIV/ Aids sob a ótica da cidadania",
+     "topic": "HIV/AIDS Research and Interventions",
+     "field": "Medicine",
+     "keywords": [
+      "HIV/AIDS education",
+      "nursing education",
+      "citizenship",
+      "teacher responsibility",
+      "teaching practice"
+     ]
+    },
+    {
+     "id": "W7209230117",
+     "year": 2023,
+     "title": "Ciudadanías del saber constructo dinámico emergente complejo Acercamiento del concepto ciudadanía desde la antigüedad hasta nuestros diasitulo del capitulo",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "citizenship",
+      "recognition",
+      "planetary citizenship",
+      "Edgar Morin",
+      "new science"
+     ]
+    },
+    {
+     "id": "W7216154249",
+     "year": 2018,
+     "title": "Ontoepheremic vision of university social responsibility. An experience of community integration from the Polytechnic Territorial University \"Alonso Gamero\"",
+     "topic": "Higher Education and Sustainability",
+     "field": "Social Sciences",
+     "keywords": [
+      "university social responsibility",
+      "social reintegration",
+      "complex thinking",
+      "higher education programs",
+      "theory development"
+     ]
+    },
+    {
+     "id": "W2966210505",
+     "year": 2015,
+     "title": "Espaço e tempo da cultura de gestão numa instituição educativa – desafios formativos na esteira da complexidade",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "management culture",
+      "school leadership",
+      "educational management",
+      "complexity thinking",
+      "human formation"
+     ]
+    },
+    {
+     "id": "W7120817644",
+     "year": 2005,
+     "title": "IEPIC, Vidanorma: a inclusão e a formação da primeira professora surda em 2004",
+     "topic": "Hearing Impairment and Communication",
+     "field": "Psychology",
+     "keywords": [
+      "inclusive education",
+      "deaf students",
+      "teacher professional development",
+      "deafness",
+      "social exclusion"
+     ]
+    },
+    {
+     "id": "W3163058309",
+     "year": 2019,
+     "title": "PARADIGMA DE LA COMPLEJIDAD, COMPORTAMIENTO HUMANO Y ORGANIZACIÓN",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity paradigm",
+      "human behavior",
+      "organizations",
+      "dynamical systems",
+      "entropy"
+     ]
+    },
+    {
+     "id": "W2341125627",
+     "year": 2011,
+     "title": "Edgar Morin, o pensamento complexo e a educação",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Edgar Morin",
+      "complex thinking",
+      "complexity",
+      "philosophy of education"
+     ]
+    },
+    {
+     "id": "W7120916225",
+     "year": 2014,
+     "title": "Paradigmas da complexidade no ensino médio profissionalizante",
+     "topic": "Science and Education Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "complexity paradigm",
+      "complexity theory",
+      "vocational high school education",
+      "professional education",
+      "teaching-learning process"
+     ]
+    },
+    {
+     "id": "W7158436440",
+     "year": 2025,
+     "title": "The teaching of the Amazigh language in Morocco : Adapting classroom projects to the principals of complex thought as developed by Edgar Morin",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex thinking",
+      "Edgar Morin",
+      "complexity paradigm",
+      "primary school pedagogy",
+      "classroom projects"
+     ]
+    },
+    {
+     "id": "W4312096865",
+     "year": 2022,
+     "title": "Epistemologías posmodernas: implicaciones educacionales",
+     "topic": "Postmodernism in Literature and Education",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "postmodernism",
+      "epistemology",
+      "educational research",
+      "epistemological pluralism",
+      "Umberto Eco"
+     ]
+    },
+    {
+     "id": "W2804422602",
+     "year": 2018,
+     "title": "Análise de mapas conceituais: reflexões sobre formação docente, transdisciplinaridade e paradigma da complexidade",
+     "topic": "Education Pedagogy and Practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "concept maps",
+      "teacher professional development",
+      "transdisciplinarity",
+      "complexity paradigm",
+      "university teaching"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1192 @@
+{
+ "((\"symptom network\" OR \"symptom networks\" OR \"network psychometrics\" OR \"psychological network\" OR \"psychological networks\" OR \"network approach to psychopathology\" OR \"network theory of mental disorders\" OR \"network perspective on psychopathology\" OR \"bridge symptom\" OR \"bridge symptoms\" OR (\"network analysis\" AND (symptom OR symptoms) AND (psychopathology OR depression OR depressive OR anxiety OR PTSD OR posttraumatic OR \"post-traumatic\" OR psychosis OR psychotic OR schizophrenia OR \"mental disorder\" OR \"mental disorders\" OR \"mental health\")) OR (\"critical slowing down\" AND (depression OR depressive OR mood OR psychopathology OR \"mental disorder\" OR \"mental disorders\")) OR (\"Ising model\" AND (symptoms OR psychopathology OR psychological))) NOT (\"functional connectivity\" OR fMRI OR \"resting-state\" OR \"resting state\" OR connectome OR EEG OR \"brain network\" OR \"brain networks\" OR \"default mode\" OR \"co-expression\" OR coexpression OR WGCNA OR \"network pharmacology\" OR \"protein-protein\"))": {
+  "to1979": {
+   "n": 5,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"bridge symptom\" OR stemmed \"bridge symptoms\" OR stemmed \"network approach to psychopathology\" OR stemmed \"network perspective on psychopathology\" OR stemmed \"network psychometrics\" OR stemmed \"network theory of mental disorders\" OR stemmed \"psychological network\" OR stemmed \"psychological networks\" OR stemmed \"symptom network\" OR stemmed \"symptom networks\" OR (stemmed \"Ising model\" AND (psychological OR psychopathology OR symptoms)) OR (stemmed \"critical slowing down\" AND (stemmed \"mental disorder\" OR stemmed \"mental disorders\" OR depression OR depressive OR mood OR psychopathology)) OR (stemmed \"network analysis\" AND (PTSD OR stemmed \"mental disorder\" OR stemmed \"mental disorders\" OR stemmed \"mental health\" OR stemmed \"post-traumatic\" OR anxiety OR depression OR depressive OR posttraumatic OR psychopathology OR psychosis OR psychotic OR schizophrenia) AND (symptom OR symptoms))) NOT (EEG OR WGCNA OR stemmed \"brain network\" OR stemmed \"brain networks\" OR stemmed \"co-expression\" OR stemmed \"default mode\" OR stemmed \"functional connectivity\" OR stemmed \"network pharmacology\" OR stemmed \"protein-protein\" OR stemmed \"resting state\" OR stemmed \"resting-state\" OR coexpression OR connectome OR fMRI));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1488048127",
+     "year": 1943,
+     "title": "RELATION OF EMOTIONS TO INJURY AND DISEASE: A CALL FOR FORENSIC PSYCHOSOMATIC MEDICINE",
+     "topic": "Psychosomatic Disorders and Their Treatments",
+     "field": "Medicine",
+     "keywords": [
+      "nervous shock",
+      "psychosomatic medicine",
+      "psychological trauma",
+      "tort law",
+      "expert testimony"
+     ]
+    },
+    {
+     "id": "W2416474638",
+     "year": 1970,
+     "title": "[Abortion with cerebral air embolism after 4 years].",
+     "topic": "Cardiovascular and Diving-Related Complications",
+     "field": "Medicine",
+     "keywords": [
+      "cerebral air embolism",
+      "abortion complications",
+      "delayed mortality",
+      "renal sclerosis",
+      "kidney stones"
+     ]
+    },
+    {
+     "id": "W2414464156",
+     "year": 1954,
+     "title": "[The bridge symptom; critical observations on the conditions for recognition of neoplasia as the result of trauma].",
+     "topic": "Trauma Management and Diagnosis",
+     "field": "Medicine",
+     "keywords": [
+      "cancer",
+      "trauma (physical injury)",
+      "tumor recognition",
+      "differential diagnosis"
+     ]
+    },
+    {
+     "id": "W2308215143",
+     "year": 1975,
+     "title": "Sexualization and Premarital Sexual Behavior",
+     "topic": "Adolescent Sexual and Reproductive Health",
+     "field": "Health Professions",
+     "keywords": [
+      "sexual socialization",
+      "sexualization",
+      "premarital sex",
+      "sex education",
+      "erotic material"
+     ]
+    },
+    {
+     "id": "W2026029143",
+     "year": 1976,
+     "title": "Perceived Sex Knowledge, Exposure to Eroticism, and Premarital Sexual Behavior: the Impact of Dating",
+     "topic": "Adolescent Sexual and Reproductive Health",
+     "field": "Health Professions",
+     "keywords": [
+      "premarital sex",
+      "dating",
+      "university students",
+      "sexual development",
+      "intimacy"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 10,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"bridge symptom\" OR stemmed \"bridge symptoms\" OR stemmed \"network approach to psychopathology\" OR stemmed \"network perspective on psychopathology\" OR stemmed \"network psychometrics\" OR stemmed \"network theory of mental disorders\" OR stemmed \"psychological network\" OR stemmed \"psychological networks\" OR stemmed \"symptom network\" OR stemmed \"symptom networks\" OR (stemmed \"Ising model\" AND (psychological OR psychopathology OR symptoms)) OR (stemmed \"critical slowing down\" AND (stemmed \"mental disorder\" OR stemmed \"mental disorders\" OR depression OR depressive OR mood OR psychopathology)) OR (stemmed \"network analysis\" AND (PTSD OR stemmed \"mental disorder\" OR stemmed \"mental disorders\" OR stemmed \"mental health\" OR stemmed \"post-traumatic\" OR anxiety OR depression OR depressive OR posttraumatic OR psychopathology OR psychosis OR psychotic OR schizophrenia) AND (symptom OR symptoms))) NOT (EEG OR WGCNA OR stemmed \"brain network\" OR stemmed \"brain networks\" OR stemmed \"co-expression\" OR stemmed \"default mode\" OR stemmed \"functional connectivity\" OR stemmed \"network pharmacology\" OR stemmed \"protein-protein\" OR stemmed \"resting state\" OR stemmed \"resting-state\" OR coexpression OR connectome OR fMRI));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W243242462",
+     "year": 1986,
+     "title": "Mental health and the environment",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "network analysis",
+      "psychopathology",
+      "mental illness",
+      "symptom structure",
+      "Bayesian networks"
+     ]
+    },
+    {
+     "id": "W1964046250",
+     "year": 1996,
+     "title": "Comme il Faut",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "lurasidone",
+      "symptom network structure",
+      "manic symptoms",
+      "sleep disorders",
+      "antidepressant effects"
+     ]
+    },
+    {
+     "id": "W2419281945",
+     "year": 1996,
+     "title": "Depression among aging persons with schizophrenia who live in the community",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "depression",
+      "schizophrenia",
+      "older adults",
+      "social networks",
+      "social support"
+     ]
+    },
+    {
+     "id": "W2015028386",
+     "year": 1993,
+     "title": "Neural networks in pharmacology: Models of mental disorders and the effects of drug treatments",
+     "topic": "Neuroscience and Neuropharmacology Research",
+     "field": "Neuroscience",
+     "keywords": [
+      "neural network model",
+      "mental illness",
+      "psychopharmacology",
+      "drug treatment effects",
+      "neurotransmitter systems"
+     ]
+    },
+    {
+     "id": "W2061023249",
+     "year": 1989,
+     "title": "Theoretical and Methodological Issues in the Identification of the Social Networks of Spouses",
+     "topic": "Attachment and Relationship Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "social networks",
+      "spouses",
+      "psychological networks",
+      "interactive networks",
+      "network identification"
+     ]
+    },
+    {
+     "id": "W2076819411",
+     "year": 1996,
+     "title": "Social Support and Depression among Elderly Korean Immigrants in the United States",
+     "topic": "Migration, Health and Trauma",
+     "field": "Psychology",
+     "keywords": [
+      "social support",
+      "depression",
+      "depressive symptoms",
+      "acculturation",
+      "life events"
+     ]
+    },
+    {
+     "id": "W3023351656",
+     "year": 1986,
+     "title": "Psychology survey",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "network analysis",
+      "psychopathology",
+      "symptom structure",
+      "Bayesian networks",
+      "computational psychiatry"
+     ]
+    },
+    {
+     "id": "W1976465566",
+     "year": 1990,
+     "title": "Behavior therapy with chronic schizophrenic patients: Special effects of a ‘cognitive’ and ‘social skills’ training program",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "paranoia"
+     ]
+    },
+    {
+     "id": "W2039741389",
+     "year": 1995,
+     "title": "66A Randomized and non-randomized patients in clinical trials: Experiences with comprehensive cohort studies",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "depression",
+      "anxiety",
+      "comorbidities",
+      "bridge symptoms",
+      "fatigue"
+     ]
+    },
+    {
+     "id": "W342799432",
+     "year": 1986,
+     "title": "Alcohol policies",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "network analysis",
+      "psychopathology",
+      "symptom structure",
+      "Bayesian networks",
+      "computational psychiatry"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"bridge symptom\" OR stemmed \"bridge symptoms\" OR stemmed \"network approach to psychopathology\" OR stemmed \"network perspective on psychopathology\" OR stemmed \"network psychometrics\" OR stemmed \"network theory of mental disorders\" OR stemmed \"psychological network\" OR stemmed \"psychological networks\" OR stemmed \"symptom network\" OR stemmed \"symptom networks\" OR (stemmed \"Ising model\" AND (psychological OR psychopathology OR symptoms)) OR (stemmed \"critical slowing down\" AND (stemmed \"mental disorder\" OR stemmed \"mental disorders\" OR depression OR depressive OR mood OR psychopathology)) OR (stemmed \"network analysis\" AND (PTSD OR stemmed \"mental disorder\" OR stemmed \"mental disorders\" OR stemmed \"mental health\" OR stemmed \"post-traumatic\" OR anxiety OR depression OR depressive OR posttraumatic OR psychopathology OR psychosis OR psychotic OR schizophrenia) AND (symptom OR symptoms))) NOT (EEG OR WGCNA OR stemmed \"brain network\" OR stemmed \"brain networks\" OR stemmed \"co-expression\" OR stemmed \"default mode\" OR stemmed \"functional connectivity\" OR stemmed \"network pharmacology\" OR stemmed \"protein-protein\" OR stemmed \"resting state\" OR stemmed \"resting-state\" OR coexpression OR connectome OR fMRI));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7119539634",
+     "year": 2026,
+     "title": "Network Analysis of Comorbidity Symptoms of Anxiety and Depression and Psychological Harmony among College Students—A Case Study of an Independent College in Hebei Province",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "anxiety",
+      "depression",
+      "comorbidities",
+      "psychological harmony",
+      "university students"
+     ]
+    },
+    {
+     "id": "W4399799519",
+     "year": 2024,
+     "title": "Clinical utility of the at-risk for psychosis state beyond transition: A multidimensional network analysis",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "clinical high risk for psychosis",
+      "psychosis risk syndromes",
+      "adolescents",
+      "symptom networks",
+      "positive symptoms"
+     ]
+    },
+    {
+     "id": "W7214433066",
+     "year": 2026,
+     "title": "Assessing Person-Specific Symptom Networks From Brief Narratives: Development and Initial Evaluation of the Narrative-to-Network (N2N) Approach",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "oral narrative",
+      "directed graphs",
+      "psychological distress",
+      "personalized psychotherapy"
+     ]
+    },
+    {
+     "id": "W4402512299",
+     "year": 2024,
+     "title": "Connecting the dots: Network structures of internalizing and functional symptoms in a population-based cohort",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "internalizing disorders",
+      "functional disorders",
+      "symptom networks",
+      "bridge symptoms",
+      "major depressive disorder"
+     ]
+    },
+    {
+     "id": "W4391963463",
+     "year": 2024,
+     "title": "Zooming in on the development of psychotic experiences",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "psychotic experiences",
+      "subclinical psychotic symptoms",
+      "symptom networks",
+      "network theory",
+      "sleep disorders"
+     ]
+    },
+    {
+     "id": "W3081653418",
+     "year": 2020,
+     "title": "Anhedonia is central for the association between quality of life, metacognition, sleep, and affective symptoms in generalized anxiety disorder: A complex network analysis",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "anhedonia",
+      "generalized anxiety disorder",
+      "quality of life",
+      "sleep disorders",
+      "metacognition"
+     ]
+    },
+    {
+     "id": "W4296698249",
+     "year": 2022,
+     "title": "Co-morbidity patterns of posttraumatic stress disorder and depressive symptoms: A network analysis of post-earthquake primary and secondary school students",
+     "topic": "Posttraumatic Stress Disorder Research",
+     "field": "Psychology",
+     "keywords": [
+      "post-traumatic stress disorder",
+      "depressive symptoms",
+      "comorbidities",
+      "symptom networks",
+      "earthquake survivors"
+     ]
+    },
+    {
+     "id": "W4399464249",
+     "year": 2024,
+     "title": "Similarities and Differences in the Architecture of Cognitive Vulnerability to Depressive Symptoms in Black and White American Adolescents: A Network Analysis Study",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "cognitive vulnerability",
+      "depressive symptoms",
+      "Black adolescents",
+      "White adolescents",
+      "racial differences"
+     ]
+    },
+    {
+     "id": "W4312161058",
+     "year": 2022,
+     "title": "Understanding comorbidity between eating disorder and premenstrual symptoms using a network analysis approach",
+     "topic": "Eating Disorders and Behaviors",
+     "field": "Psychology",
+     "keywords": [
+      "eating disorders",
+      "premenstrual symptoms",
+      "comorbidities",
+      "menstrual cycle",
+      "ovarian hormones"
+     ]
+    },
+    {
+     "id": "W4413361447",
+     "year": 2025,
+     "title": "Entropy-based risk network identification in adolescent self-injurious behavior using machine learning and network analysis",
+     "topic": "Suicide and Self-Harm Studies",
+     "field": "Psychology",
+     "keywords": [
+      "entropy weight method",
+      "loneliness",
+      "ADHD symptoms",
+      "internet addiction",
+      "anxiety"
+     ]
+    },
+    {
+     "id": "W2522281285",
+     "year": 2004,
+     "title": "A temporal investigation into the dimensions of competitive anxiety : Theory into practice.",
+     "topic": "Sport Psychology and Performance",
+     "field": "Psychology",
+     "keywords": [
+      "competitive anxiety",
+      "pre-competition anxiety",
+      "psychological preparation",
+      "facilitative anxiety",
+      "anxiety levels"
+     ]
+    },
+    {
+     "id": "W4415734821",
+     "year": 2025,
+     "title": "The Prevalence of and Inter-Relationship Between Subclinical Hikikomori and Internet Addiction in Health-Related University Students: A Network Analysis Perspective",
+     "topic": "Youth Substance Use and School Attendance",
+     "field": "Social Sciences",
+     "keywords": [
+      "internet addiction",
+      "social withdrawal",
+      "university students",
+      "health-related students",
+      "symptom networks"
+     ]
+    },
+    {
+     "id": "W7133505224",
+     "year": 2025,
+     "title": "Benefits of animal-assisted services on the quality of life of children diagnosed with cancer: A bibliometric and citation network analysis",
+     "topic": "Human-Animal Interaction Studies",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "animal-assisted services",
+      "human-animal bond",
+      "childhood cancer",
+      "quality of life",
+      "psychosocial well-being"
+     ]
+    },
+    {
+     "id": "W4408866538",
+     "year": 2026,
+     "title": "Investigating differences in common mental health symptom expression and co-occurrence across ethnicities",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "ethnic differences",
+      "depression",
+      "anxiety",
+      "social functioning",
+      "symptom co-occurrence"
+     ]
+    },
+    {
+     "id": "W4413213906",
+     "year": 2025,
+     "title": "Architecture of Conditional Empathic Coupling: the DEIC measurement framework and a six-factor model of empathy, psychopathy, and attention",
+     "topic": "Personality Traits and Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "empathy",
+      "psychopathy",
+      "attention",
+      "inner conflict",
+      "psychometric assessment"
+     ]
+    },
+    {
+     "id": "W7160374412",
+     "year": 2026,
+     "title": "Network-level structural alterations distinguish persistent from remitted post-traumatic stress disorder: a morphometric covariance approach",
+     "topic": "Posttraumatic Stress Disorder Research",
+     "field": "Psychology",
+     "keywords": [
+      "post-traumatic stress disorder",
+      "structural covariance networks",
+      "gray matter volume",
+      "network interconnectivity",
+      "chronicity"
+     ]
+    },
+    {
+     "id": "W7203924398",
+     "year": 2026,
+     "title": "Exploring core symptoms and bridge symptoms of the symptom clusters among patients with acute exacerbation of chronic heart failure: A network analysis",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "chronic heart failure",
+      "acute exacerbation",
+      "symptom clusters",
+      "core symptoms",
+      "bridge symptoms"
+     ]
+    },
+    {
+     "id": "W4412805902",
+     "year": 2025,
+     "title": "Tracking symptom dynamics in people living with HIV on different treatment: a longitudinal cross-lagged panel network analysis",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "HIV",
+      "antiretroviral therapy",
+      "symptom dynamics",
+      "bridge symptoms",
+      "cognitive symptoms"
+     ]
+    },
+    {
+     "id": "W7134969249",
+     "year": 2026,
+     "title": "Attitudes Toward Death and Medical Empathy in Nursing Students Caring for Palliative Care Patients",
+     "topic": "Palliative and Oncologic Care",
+     "field": "Medicine",
+     "keywords": [
+      "attitudes toward death",
+      "medical empathy",
+      "nursing students",
+      "palliative care",
+      "compassionate care"
+     ]
+    },
+    {
+     "id": "W2788513991",
+     "year": 2018,
+     "title": "Interplay Among Psychopathologic Variables, Personal Resources, Context-Related Factors, and Real-life Functioning in Individuals With Schizophrenia",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "schizophrenia",
+      "functional capacity",
+      "daily living skills",
+      "social cognition",
+      "neurocognitive function"
+     ]
+    },
+    {
+     "id": "W7213135917",
+     "year": 2026,
+     "title": "Not Only More Severe, but More Complex: A Comparative Network Analysis of Depression, Anxiety, and Suicidal Ideation in Childhood Sexual Abuse",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "child sexual abuse",
+      "depression",
+      "anxiety",
+      "suicidal ideation",
+      "adverse childhood experiences"
+     ]
+    },
+    {
+     "id": "W4366217346",
+     "year": 2023,
+     "title": "Network analysis of the relationships between problematic smartphone use and anxiety, and depression in a sample of Chinese college students",
+     "topic": "Impact of Technology on Adolescents",
+     "field": "Social Sciences",
+     "keywords": [
+      "smartphone addiction",
+      "anxiety",
+      "depression",
+      "university students",
+      "withdrawal"
+     ]
+    },
+    {
+     "id": "W4404741518",
+     "year": 2024,
+     "title": "Network analysis of stress and stigma symptoms and their associations with quality of life among Chinese female infertility patients",
+     "topic": "Reproductive Health and Technologies",
+     "field": "Medicine",
+     "keywords": [
+      "female infertility",
+      "infertility-related stress",
+      "infertility stigma",
+      "quality of life",
+      "relationship problems"
+     ]
+    },
+    {
+     "id": "W4234823423",
+     "year": 2020,
+     "title": "Mood Symptoms and Impairment Due to Substance Use: A Network Perspective on Comorbidity",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "mood disorders",
+      "substance use",
+      "comorbidities",
+      "depression",
+      "hypomania"
+     ]
+    },
+    {
+     "id": "W4417417785",
+     "year": 2025,
+     "title": "Explore key Forms of Depressive Symptoms in Middle-Aged Patients with Chronic Diseases: Insight from Gaussian Graphical Model, Directed acyclic graph, and NodeIdentifyR Algorithm",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "depressive symptoms",
+      "middle-aged adults",
+      "chronic disease",
+      "symptom networks",
+      "somatic symptoms"
+     ]
+    }
+   ]
+  }
+ },
+ "((\"symptom network\" OR \"symptom networks\" OR \"network psychometrics\" OR \"psychological network\" OR \"psychological networks\" OR \"network approach to psychopathology\" OR \"network theory of mental disorders\" OR \"network perspective on psychopathology\" OR \"bridge symptom\" OR \"bridge symptoms\" OR ((\"network approach\" OR \"network perspective\" OR \"network model\" OR \"network models\" OR \"network theory\" OR \"causal network\" OR \"causal networks\" OR \"causal system\" OR \"causal systems\") AND (psychopathology OR comorbidity OR \"mental disorder\" OR \"mental disorders\" OR \"psychiatric disorder\" OR \"psychiatric disorders\") AND (symptom OR symptoms)) OR (\"network analysis\" AND (symptom OR symptoms) AND (psychopathology OR depression OR depressive OR anxiety OR PTSD OR posttraumatic OR \"post-traumatic\" OR psychosis OR psychotic OR schizophrenia OR \"mental disorder\" OR \"mental disorders\" OR \"mental health\")) OR (\"critical slowing down\" AND (depression OR depressive OR mood OR psychopathology OR \"mental disorder\" OR \"mental disorders\")) OR (\"Ising model\" AND (symptoms OR psychopathology OR psychological))) NOT (\"functional connectivity\" OR fMRI OR \"resting-state\" OR \"resting state\" OR connectome OR EEG OR \"brain network\" OR \"brain networks\" OR \"default mode\" OR \"co-expression\" OR coexpression OR WGCNA OR \"network pharmacology\" OR \"protein-protein\"))": {
+  "to1979": {
+   "n": 5,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"bridge symptom\" OR stemmed \"bridge symptoms\" OR stemmed \"network approach to psychopathology\" OR stemmed \"network perspective on psychopathology\" OR stemmed \"network psychometrics\" OR stemmed \"network theory of mental disorders\" OR stemmed \"psychological network\" OR stemmed \"psychological networks\" OR stemmed \"symptom network\" OR stemmed \"symptom networks\" OR (stemmed \"Ising model\" AND (psychological OR psychopathology OR symptoms)) OR (stemmed \"critical slowing down\" AND (stemmed \"mental disorder\" OR stemmed \"mental disorders\" OR depression OR depressive OR mood OR psychopathology)) OR (stemmed \"network analysis\" AND (PTSD OR stemmed \"mental disorder\" OR stemmed \"mental disorders\" OR stemmed \"mental health\" OR stemmed \"post-traumatic\" OR anxiety OR depression OR depressive OR posttraumatic OR psychopathology OR psychosis OR psychotic OR schizophrenia) AND (symptom OR symptoms)) OR ((stemmed \"causal network\" OR stemmed \"causal networks\" OR stemmed \"causal system\" OR stemmed \"causal systems\" OR stemmed \"network approach\" OR stemmed \"network model\" OR stemmed \"network models\" OR stemmed \"network perspective\" OR stemmed \"network theory\") AND (stemmed \"mental disorder\" OR stemmed \"mental disorders\" OR stemmed \"psychiatric disorder\" OR stemmed \"psychiatric disorders\" OR comorbidity OR psychopathology) AND (symptom OR symptoms))) NOT (EEG OR WGCNA OR stemmed \"brain network\" OR stemmed \"brain networks\" OR stemmed \"co-expression\" OR stemmed \"default mode\" OR stemmed \"functional connectivity\" OR stemmed \"network pharmacology\" OR stemmed \"protein-protein\" OR stemmed \"resting state\" OR stemmed \"resting-state\" OR coexpression OR connectome OR fMRI));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1488048127",
+     "year": 1943,
+     "title": "RELATION OF EMOTIONS TO INJURY AND DISEASE: A CALL FOR FORENSIC PSYCHOSOMATIC MEDICINE",
+     "topic": "Psychosomatic Disorders and Their Treatments",
+     "field": "Medicine",
+     "keywords": [
+      "nervous shock",
+      "psychosomatic medicine",
+      "psychological trauma",
+      "tort law",
+      "expert testimony"
+     ]
+    },
+    {
+     "id": "W2416474638",
+     "year": 1970,
+     "title": "[Abortion with cerebral air embolism after 4 years].",
+     "topic": "Cardiovascular and Diving-Related Complications",
+     "field": "Medicine",
+     "keywords": [
+      "cerebral air embolism",
+      "abortion complications",
+      "delayed mortality",
+      "renal sclerosis",
+      "kidney stones"
+     ]
+    },
+    {
+     "id": "W2414464156",
+     "year": 1954,
+     "title": "[The bridge symptom; critical observations on the conditions for recognition of neoplasia as the result of trauma].",
+     "topic": "Trauma Management and Diagnosis",
+     "field": "Medicine",
+     "keywords": [
+      "cancer",
+      "trauma (physical injury)",
+      "tumor recognition",
+      "differential diagnosis"
+     ]
+    },
+    {
+     "id": "W2308215143",
+     "year": 1975,
+     "title": "Sexualization and Premarital Sexual Behavior",
+     "topic": "Adolescent Sexual and Reproductive Health",
+     "field": "Health Professions",
+     "keywords": [
+      "sexual socialization",
+      "sexualization",
+      "premarital sex",
+      "sex education",
+      "erotic material"
+     ]
+    },
+    {
+     "id": "W2026029143",
+     "year": 1976,
+     "title": "Perceived Sex Knowledge, Exposure to Eroticism, and Premarital Sexual Behavior: the Impact of Dating",
+     "topic": "Adolescent Sexual and Reproductive Health",
+     "field": "Health Professions",
+     "keywords": [
+      "premarital sex",
+      "dating",
+      "university students",
+      "sexual development",
+      "intimacy"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 13,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"bridge symptom\" OR stemmed \"bridge symptoms\" OR stemmed \"network approach to psychopathology\" OR stemmed \"network perspective on psychopathology\" OR stemmed \"network psychometrics\" OR stemmed \"network theory of mental disorders\" OR stemmed \"psychological network\" OR stemmed \"psychological networks\" OR stemmed \"symptom network\" OR stemmed \"symptom networks\" OR (stemmed \"Ising model\" AND (psychological OR psychopathology OR symptoms)) OR (stemmed \"critical slowing down\" AND (stemmed \"mental disorder\" OR stemmed \"mental disorders\" OR depression OR depressive OR mood OR psychopathology)) OR (stemmed \"network analysis\" AND (PTSD OR stemmed \"mental disorder\" OR stemmed \"mental disorders\" OR stemmed \"mental health\" OR stemmed \"post-traumatic\" OR anxiety OR depression OR depressive OR posttraumatic OR psychopathology OR psychosis OR psychotic OR schizophrenia) AND (symptom OR symptoms)) OR ((stemmed \"causal network\" OR stemmed \"causal networks\" OR stemmed \"causal system\" OR stemmed \"causal systems\" OR stemmed \"network approach\" OR stemmed \"network model\" OR stemmed \"network models\" OR stemmed \"network perspective\" OR stemmed \"network theory\") AND (stemmed \"mental disorder\" OR stemmed \"mental disorders\" OR stemmed \"psychiatric disorder\" OR stemmed \"psychiatric disorders\" OR comorbidity OR psychopathology) AND (symptom OR symptoms))) NOT (EEG OR WGCNA OR stemmed \"brain network\" OR stemmed \"brain networks\" OR stemmed \"co-expression\" OR stemmed \"default mode\" OR stemmed \"functional connectivity\" OR stemmed \"network pharmacology\" OR stemmed \"protein-protein\" OR stemmed \"resting state\" OR stemmed \"resting-state\" OR coexpression OR connectome OR fMRI));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1531982539",
+     "year": 1998,
+     "title": "Neural network modelling of cognitive disinhibition and neurotransmitter dysfunction in obsessive–compulsive disorder",
+     "topic": "Obsessive-Compulsive Spectrum Disorders",
+     "field": "Psychology",
+     "keywords": [
+      "obsessive-compulsive disorder",
+      "neurotransmitter dysfunction",
+      "neural network modeling",
+      "obsession",
+      "compulsive behavior"
+     ]
+    },
+    {
+     "id": "W243242462",
+     "year": 1986,
+     "title": "Mental health and the environment",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "network analysis",
+      "psychopathology",
+      "mental illness",
+      "symptom structure",
+      "Bayesian networks"
+     ]
+    },
+    {
+     "id": "W1964046250",
+     "year": 1996,
+     "title": "Comme il Faut",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "lurasidone",
+      "symptom network structure",
+      "manic symptoms",
+      "sleep disorders",
+      "antidepressant effects"
+     ]
+    },
+    {
+     "id": "W1977009706",
+     "year": 1999,
+     "title": "Timeliness and Quality of Care for Elderly Patients With Acute Myocardial Infarction Under Health Maintenance Organization vs Fee-for-Service Insurance",
+     "topic": "Acute Myocardial Infarction Research",
+     "field": "Medicine",
+     "keywords": [
+      "acute myocardial infarction",
+      "health maintenance organizations",
+      "fee-for-service insurance",
+      "Medicare",
+      "elderly patients"
+     ]
+    },
+    {
+     "id": "W2048323988",
+     "year": 1998,
+     "title": "A Neural Network Explanation of Posttraumatic Stress Disorder",
+     "topic": "Posttraumatic Stress Disorder Research",
+     "field": "Psychology",
+     "keywords": [
+      "post-traumatic stress disorder",
+      "bidirectional associative memory neural networks",
+      "re-experiencing",
+      "memory formation",
+      "comorbid depression"
+     ]
+    },
+    {
+     "id": "W2419281945",
+     "year": 1996,
+     "title": "Depression among aging persons with schizophrenia who live in the community",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "depression",
+      "schizophrenia",
+      "older adults",
+      "social networks",
+      "social support"
+     ]
+    },
+    {
+     "id": "W2015028386",
+     "year": 1993,
+     "title": "Neural networks in pharmacology: Models of mental disorders and the effects of drug treatments",
+     "topic": "Neuroscience and Neuropharmacology Research",
+     "field": "Neuroscience",
+     "keywords": [
+      "neural network model",
+      "mental illness",
+      "psychopharmacology",
+      "drug treatment effects",
+      "neurotransmitter systems"
+     ]
+    },
+    {
+     "id": "W2061023249",
+     "year": 1989,
+     "title": "Theoretical and Methodological Issues in the Identification of the Social Networks of Spouses",
+     "topic": "Attachment and Relationship Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "social networks",
+      "spouses",
+      "psychological networks",
+      "interactive networks",
+      "network identification"
+     ]
+    },
+    {
+     "id": "W2076819411",
+     "year": 1996,
+     "title": "Social Support and Depression among Elderly Korean Immigrants in the United States",
+     "topic": "Migration, Health and Trauma",
+     "field": "Psychology",
+     "keywords": [
+      "social support",
+      "depression",
+      "depressive symptoms",
+      "acculturation",
+      "life events"
+     ]
+    },
+    {
+     "id": "W3023351656",
+     "year": 1986,
+     "title": "Psychology survey",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "network analysis",
+      "psychopathology",
+      "symptom structure",
+      "Bayesian networks",
+      "computational psychiatry"
+     ]
+    },
+    {
+     "id": "W1976465566",
+     "year": 1990,
+     "title": "Behavior therapy with chronic schizophrenic patients: Special effects of a ‘cognitive’ and ‘social skills’ training program",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "paranoia"
+     ]
+    },
+    {
+     "id": "W2039741389",
+     "year": 1995,
+     "title": "66A Randomized and non-randomized patients in clinical trials: Experiences with comprehensive cohort studies",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "depression",
+      "anxiety",
+      "comorbidities",
+      "bridge symptoms",
+      "fatigue"
+     ]
+    },
+    {
+     "id": "W342799432",
+     "year": 1986,
+     "title": "Alcohol policies",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "network analysis",
+      "psychopathology",
+      "symptom structure",
+      "Bayesian networks",
+      "computational psychiatry"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"bridge symptom\" OR stemmed \"bridge symptoms\" OR stemmed \"network approach to psychopathology\" OR stemmed \"network perspective on psychopathology\" OR stemmed \"network psychometrics\" OR stemmed \"network theory of mental disorders\" OR stemmed \"psychological network\" OR stemmed \"psychological networks\" OR stemmed \"symptom network\" OR stemmed \"symptom networks\" OR (stemmed \"Ising model\" AND (psychological OR psychopathology OR symptoms)) OR (stemmed \"critical slowing down\" AND (stemmed \"mental disorder\" OR stemmed \"mental disorders\" OR depression OR depressive OR mood OR psychopathology)) OR (stemmed \"network analysis\" AND (PTSD OR stemmed \"mental disorder\" OR stemmed \"mental disorders\" OR stemmed \"mental health\" OR stemmed \"post-traumatic\" OR anxiety OR depression OR depressive OR posttraumatic OR psychopathology OR psychosis OR psychotic OR schizophrenia) AND (symptom OR symptoms)) OR ((stemmed \"causal network\" OR stemmed \"causal networks\" OR stemmed \"causal system\" OR stemmed \"causal systems\" OR stemmed \"network approach\" OR stemmed \"network model\" OR stemmed \"network models\" OR stemmed \"network perspective\" OR stemmed \"network theory\") AND (stemmed \"mental disorder\" OR stemmed \"mental disorders\" OR stemmed \"psychiatric disorder\" OR stemmed \"psychiatric disorders\" OR comorbidity OR psychopathology) AND (symptom OR symptoms))) NOT (EEG OR WGCNA OR stemmed \"brain network\" OR stemmed \"brain networks\" OR stemmed \"co-expression\" OR stemmed \"default mode\" OR stemmed \"functional connectivity\" OR stemmed \"network pharmacology\" OR stemmed \"protein-protein\" OR stemmed \"resting state\" OR stemmed \"resting-state\" OR coexpression OR connectome OR fMRI));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7119539634",
+     "year": 2026,
+     "title": "Network Analysis of Comorbidity Symptoms of Anxiety and Depression and Psychological Harmony among College Students—A Case Study of an Independent College in Hebei Province",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "anxiety",
+      "depression",
+      "comorbidities",
+      "psychological harmony",
+      "university students"
+     ]
+    },
+    {
+     "id": "W4399799519",
+     "year": 2024,
+     "title": "Clinical utility of the at-risk for psychosis state beyond transition: A multidimensional network analysis",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "clinical high risk for psychosis",
+      "psychosis risk syndromes",
+      "adolescents",
+      "symptom networks",
+      "positive symptoms"
+     ]
+    },
+    {
+     "id": "W7214433066",
+     "year": 2026,
+     "title": "Assessing Person-Specific Symptom Networks From Brief Narratives: Development and Initial Evaluation of the Narrative-to-Network (N2N) Approach",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "oral narrative",
+      "directed graphs",
+      "psychological distress",
+      "personalized psychotherapy"
+     ]
+    },
+    {
+     "id": "W4402512299",
+     "year": 2024,
+     "title": "Connecting the dots: Network structures of internalizing and functional symptoms in a population-based cohort",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "internalizing disorders",
+      "functional disorders",
+      "symptom networks",
+      "bridge symptoms",
+      "major depressive disorder"
+     ]
+    },
+    {
+     "id": "W4391963463",
+     "year": 2024,
+     "title": "Zooming in on the development of psychotic experiences",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "psychotic experiences",
+      "subclinical psychotic symptoms",
+      "symptom networks",
+      "network theory",
+      "sleep disorders"
+     ]
+    },
+    {
+     "id": "W3081653418",
+     "year": 2020,
+     "title": "Anhedonia is central for the association between quality of life, metacognition, sleep, and affective symptoms in generalized anxiety disorder: A complex network analysis",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "anhedonia",
+      "generalized anxiety disorder",
+      "quality of life",
+      "sleep disorders",
+      "metacognition"
+     ]
+    },
+    {
+     "id": "W4296698249",
+     "year": 2022,
+     "title": "Co-morbidity patterns of posttraumatic stress disorder and depressive symptoms: A network analysis of post-earthquake primary and secondary school students",
+     "topic": "Posttraumatic Stress Disorder Research",
+     "field": "Psychology",
+     "keywords": [
+      "post-traumatic stress disorder",
+      "depressive symptoms",
+      "comorbidities",
+      "symptom networks",
+      "earthquake survivors"
+     ]
+    },
+    {
+     "id": "W4399464249",
+     "year": 2024,
+     "title": "Similarities and Differences in the Architecture of Cognitive Vulnerability to Depressive Symptoms in Black and White American Adolescents: A Network Analysis Study",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "cognitive vulnerability",
+      "depressive symptoms",
+      "Black adolescents",
+      "White adolescents",
+      "racial differences"
+     ]
+    },
+    {
+     "id": "W4312161058",
+     "year": 2022,
+     "title": "Understanding comorbidity between eating disorder and premenstrual symptoms using a network analysis approach",
+     "topic": "Eating Disorders and Behaviors",
+     "field": "Psychology",
+     "keywords": [
+      "eating disorders",
+      "premenstrual symptoms",
+      "comorbidities",
+      "menstrual cycle",
+      "ovarian hormones"
+     ]
+    },
+    {
+     "id": "W4413361447",
+     "year": 2025,
+     "title": "Entropy-based risk network identification in adolescent self-injurious behavior using machine learning and network analysis",
+     "topic": "Suicide and Self-Harm Studies",
+     "field": "Psychology",
+     "keywords": [
+      "entropy weight method",
+      "loneliness",
+      "ADHD symptoms",
+      "internet addiction",
+      "anxiety"
+     ]
+    },
+    {
+     "id": "W2522281285",
+     "year": 2004,
+     "title": "A temporal investigation into the dimensions of competitive anxiety : Theory into practice.",
+     "topic": "Sport Psychology and Performance",
+     "field": "Psychology",
+     "keywords": [
+      "competitive anxiety",
+      "pre-competition anxiety",
+      "psychological preparation",
+      "facilitative anxiety",
+      "anxiety levels"
+     ]
+    },
+    {
+     "id": "W4415734821",
+     "year": 2025,
+     "title": "The Prevalence of and Inter-Relationship Between Subclinical Hikikomori and Internet Addiction in Health-Related University Students: A Network Analysis Perspective",
+     "topic": "Youth Substance Use and School Attendance",
+     "field": "Social Sciences",
+     "keywords": [
+      "internet addiction",
+      "social withdrawal",
+      "university students",
+      "health-related students",
+      "symptom networks"
+     ]
+    },
+    {
+     "id": "W7133505224",
+     "year": 2025,
+     "title": "Benefits of animal-assisted services on the quality of life of children diagnosed with cancer: A bibliometric and citation network analysis",
+     "topic": "Human-Animal Interaction Studies",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "animal-assisted services",
+      "human-animal bond",
+      "childhood cancer",
+      "quality of life",
+      "psychosocial well-being"
+     ]
+    },
+    {
+     "id": "W4408866538",
+     "year": 2026,
+     "title": "Investigating differences in common mental health symptom expression and co-occurrence across ethnicities",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "ethnic differences",
+      "depression",
+      "anxiety",
+      "social functioning",
+      "symptom co-occurrence"
+     ]
+    },
+    {
+     "id": "W4413213906",
+     "year": 2025,
+     "title": "Architecture of Conditional Empathic Coupling: the DEIC measurement framework and a six-factor model of empathy, psychopathy, and attention",
+     "topic": "Personality Traits and Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "empathy",
+      "psychopathy",
+      "attention",
+      "inner conflict",
+      "psychometric assessment"
+     ]
+    },
+    {
+     "id": "W7160374412",
+     "year": 2026,
+     "title": "Network-level structural alterations distinguish persistent from remitted post-traumatic stress disorder: a morphometric covariance approach",
+     "topic": "Posttraumatic Stress Disorder Research",
+     "field": "Psychology",
+     "keywords": [
+      "post-traumatic stress disorder",
+      "structural covariance networks",
+      "gray matter volume",
+      "network interconnectivity",
+      "chronicity"
+     ]
+    },
+    {
+     "id": "W7203924398",
+     "year": 2026,
+     "title": "Exploring core symptoms and bridge symptoms of the symptom clusters among patients with acute exacerbation of chronic heart failure: A network analysis",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "chronic heart failure",
+      "acute exacerbation",
+      "symptom clusters",
+      "core symptoms",
+      "bridge symptoms"
+     ]
+    },
+    {
+     "id": "W4412805902",
+     "year": 2025,
+     "title": "Tracking symptom dynamics in people living with HIV on different treatment: a longitudinal cross-lagged panel network analysis",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "HIV",
+      "antiretroviral therapy",
+      "symptom dynamics",
+      "bridge symptoms",
+      "cognitive symptoms"
+     ]
+    },
+    {
+     "id": "W7134969249",
+     "year": 2026,
+     "title": "Attitudes Toward Death and Medical Empathy in Nursing Students Caring for Palliative Care Patients",
+     "topic": "Palliative and Oncologic Care",
+     "field": "Medicine",
+     "keywords": [
+      "attitudes toward death",
+      "medical empathy",
+      "nursing students",
+      "palliative care",
+      "compassionate care"
+     ]
+    },
+    {
+     "id": "W2788513991",
+     "year": 2018,
+     "title": "Interplay Among Psychopathologic Variables, Personal Resources, Context-Related Factors, and Real-life Functioning in Individuals With Schizophrenia",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "schizophrenia",
+      "functional capacity",
+      "daily living skills",
+      "social cognition",
+      "neurocognitive function"
+     ]
+    },
+    {
+     "id": "W7213135917",
+     "year": 2026,
+     "title": "Not Only More Severe, but More Complex: A Comparative Network Analysis of Depression, Anxiety, and Suicidal Ideation in Childhood Sexual Abuse",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "child sexual abuse",
+      "depression",
+      "anxiety",
+      "suicidal ideation",
+      "adverse childhood experiences"
+     ]
+    },
+    {
+     "id": "W4366217346",
+     "year": 2023,
+     "title": "Network analysis of the relationships between problematic smartphone use and anxiety, and depression in a sample of Chinese college students",
+     "topic": "Impact of Technology on Adolescents",
+     "field": "Social Sciences",
+     "keywords": [
+      "smartphone addiction",
+      "anxiety",
+      "depression",
+      "university students",
+      "withdrawal"
+     ]
+    },
+    {
+     "id": "W4404741518",
+     "year": 2024,
+     "title": "Network analysis of stress and stigma symptoms and their associations with quality of life among Chinese female infertility patients",
+     "topic": "Reproductive Health and Technologies",
+     "field": "Medicine",
+     "keywords": [
+      "female infertility",
+      "infertility-related stress",
+      "infertility stigma",
+      "quality of life",
+      "relationship problems"
+     ]
+    },
+    {
+     "id": "W4234823423",
+     "year": 2020,
+     "title": "Mood Symptoms and Impairment Due to Substance Use: A Network Perspective on Comorbidity",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "mood disorders",
+      "substance use",
+      "comorbidities",
+      "depression",
+      "hypomania"
+     ]
+    },
+    {
+     "id": "W3168000265",
+     "year": 2021,
+     "title": "An Answer to “So What?” Implications of Network Theory for Research and Practice",
+     "topic": "Mental Health Research Topics",
+     "field": "Psychology",
+     "keywords": [
+      "anxiety disorders",
+      "medical model of mental illness",
+      "cognitive behavioral therapy",
+      "mental health research",
+      "clinical practice implications"
+     ]
+    }
+   ]
+  }
+ }
+}

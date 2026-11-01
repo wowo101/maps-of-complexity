@@ -1,0 +1,332 @@
+// The page: select a paradigm to light its lineage and read about it in the panel; select an
+// influence to read about it. Hover previews when nothing is selected. The views in
+// the registry share the state; each is made the first time it is shown, by the URL or its tab.
+// Categories hide, search fades non-matches, each view zooms, and the hash deep-links the view
+// and the selection.
+
+import { el, emptyPanel, paradigmDetails, personDetails, relationshipDetails, selectButton } from "./details";
+import { NARROW, wireFlyout, wireInfluenceSwitches, wireStoredRadios, wireToggle } from "./display";
+import { Filters, wireCategoryButtons, wireSearch } from "./filters";
+import { Graph } from "./graph";
+import { readHash, writeHash } from "./hash";
+import { laterDetails } from "./later";
+import { lifecyclesData } from "./prefetch";
+import { computeHighlight } from "./highlight";
+import { parseSelection, sameSelection, type Selected } from "./selection";
+import type { DisplayState, Drawing, ViewContext, ViewData, ZoomControl } from "./types";
+import { announcer, wireDetailButtons, type MapHandlers } from "./interact";
+import { openView } from "./lazy";
+import { wireTheme } from "./theme";
+import { VIEWS, viewSpec, type ViewKind } from "./registry";
+import { SCALES } from "../lifecycles";
+import { wireViewSwitch } from "./views";
+
+const data = JSON.parse(document.getElementById("viz-data")!.textContent!) as ViewData;
+const panel = document.getElementById("panel")!;
+const search = document.getElementById("search") as HTMLInputElement;
+// on a phone the field is narrow, and its placeholder the short one the markup carries
+const placeholders = { wide: search.placeholder, narrow: search.dataset.short ?? search.placeholder };
+const narrow = matchMedia(NARROW);
+const fitPlaceholder = () => { search.placeholder = narrow.matches ? placeholders.narrow : placeholders.wide; };
+fitPlaceholder();
+narrow.addEventListener("change", fitPlaceholder);
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+// the people, works and Wikipedia titles, fetched once the first view is drawn (`later.ts`)
+const details = laterDetails(data, base);
+
+const paradigms = new Map(data.paradigms.map((p) => [p.id, p]));
+const relationships = new Map(data.relationships.map((r) => [r.id, r]));
+const people = new Map(data.people.map((p) => [p.id, p]));
+const graph = new Graph(data.relationships);
+const ctx: ViewContext = { data, graph, paradigms, relationships, people };
+const drawings: Partial<Record<ViewKind, Drawing>> = {};
+const present = (): Drawing[] => VIEWS.flatMap((v) => drawings[v] ?? []);
+// What the Show switches set, pushed to every present drawing on each change and to a view on
+// arrival; wireToggle and wireStoredRadios (below) set it from the switches at once, so these
+// starting values only stand until then
+const display: DisplayState = { types: new Set(data.relationships.map((r) => r.type)), works: true, people: false, disciplines: false, scale: SCALES[0]! };
+const filters = new Filters(data.categories);
+const announce = announcer();
+
+let selected: Selected = null;
+let hovered: number | null = null;
+let hoveredInfluence: number | null = null;
+let hoveredPerson: number | null = null;
+let hoveredWork: number | null = null;
+
+// Every drawing is kept current, so a hidden view is right when it appears
+function apply(): void {
+  const h = computeHighlight(ctx, { selected, hovered, hoveredInfluence, hoveredPerson, hoveredWork, matches: filters.matches, shown: filters.shown });
+  for (const d of present()) d.apply(h);
+}
+
+// -- views ------------------------------------------------------------------------
+
+const fit = document.getElementById("zoomReset")!;
+const views = wireViewSwitch(
+  document.querySelector<HTMLElement>(".view-switch")!,
+  (view) => {
+    hovered = null;
+    hoveredInfluence = null;
+    hoveredPerson = null;
+    hoveredWork = null;
+    writeHash(ctx, view, selected);
+    open(view);
+    fit.setAttribute("aria-label", viewSpec(view).fitLabel);
+    showZoom();
+    if (!selected) renderPanel("select");
+    showHiddenCount();
+    apply();
+    // a view already made brings the selection into sight; one made now does on arrival
+    drawings[view]?.reveal?.(selected);
+    announce(viewSpec(view).announce);
+  },
+);
+
+const zoomOf = (): ZoomControl | undefined => drawings[views.current]?.zoom;
+document.getElementById("zoomIn")!.addEventListener("click", () => zoomOf()?.zoomBy(1.4));
+document.getElementById("zoomOut")!.addEventListener("click", () => zoomOf()?.zoomBy(1 / 1.4));
+fit.addEventListener("click", () => zoomOf()?.reset());
+// The zoom buttons hide in a view drawn without a zoom; a view still loading keeps them
+const zoomGroup = document.querySelector<HTMLElement>(".zoom")!;
+function showZoom(): void {
+  const d = drawings[views.current];
+  zoomGroup.hidden = d !== undefined && !d.zoom;
+}
+
+// A view is made the first time it is shown, by the URL or its tab; on arrival it takes the
+// display state and the highlight, and a current view brings the selection into sight. The first
+// view drawn asks for the page's details
+function open(kind: ViewKind): void {
+  const spec = viewSpec(kind);
+  const surface = document.getElementById(spec.surface.id)!;
+  const note = { el: document.querySelector<HTMLElement>(`#view-${kind} .view-note`)!, ...spec.note };
+  const strip = document.querySelector<HTMLElement>(`.map-head [data-strip="${kind}"]`) ?? undefined;
+  openView(
+    { kind, surface, note, mount: () => spec.mount({ data, details, handlers, base, surface, strip }) },
+    (d) => {
+      drawings[kind] = d;
+      loadDetails();
+      warmLifecycles();
+      d.setDisplay?.(display);
+      showZoom();
+      apply();
+      if (views.current === kind) d.reveal?.(selected);
+    },
+  );
+}
+
+// -- panel ------------------------------------------------------------------------
+
+function clearAction(): HTMLElement {
+  const actions = el("div", "panel-actions");
+  actions.append(selectButton("Clear selection", "none"));
+  return actions;
+}
+
+// Rebuilds the panel. A hover preview leaves the panel alone while the keyboard is in
+// it; a selection made from inside the panel moves focus to the new heading.
+function renderPanel(reason: "hover" | "select"): void {
+  const focusInside = panel.contains(document.activeElement);
+  // (only a keyboard's focus holds the panel: a press on its buttons leaves a focus too)
+  if (reason === "hover" && focusInside && document.activeElement?.matches(":focus-visible")) return;
+  panel.replaceChildren();
+  if (selected?.kind === "paradigm") panel.append(paradigmDetails(ctx, paradigms.get(selected.id)!), clearAction());
+  else if (selected?.kind === "relationship") panel.append(relationshipDetails(ctx, relationships.get(selected.id)!), clearAction());
+  else if (selected?.kind === "person") panel.append(personDetails(ctx, people.get(selected.id)!), clearAction());
+  else if (hovered !== null) panel.append(paradigmDetails(ctx, paradigms.get(hovered)!));
+  else if (hoveredPerson !== null) panel.append(personDetails(ctx, people.get(hoveredPerson)!));
+  else if (hoveredWork !== null) panel.append(paradigmDetails(ctx, paradigms.get(data.works.find((w) => w.id === hoveredWork)!.anchorId)!));
+  else panel.append(emptyPanel(ctx, views.current, [1, 7, 18]));
+  if (reason === "select" && focusInside) {
+    const heading = panel.querySelector<HTMLElement>("h2");
+    if (heading) {
+      heading.tabIndex = -1;
+      heading.focus();
+    }
+  }
+}
+
+// -- state ------------------------------------------------------------------------
+
+// `write: false` leaves the hash to the caller, which writes it once the view is set too;
+// `reveal: false` leaves the river where it is (a press on the map is already in view)
+function select(next: Selected, opts: { announce?: boolean; write?: boolean; reveal?: boolean } = {}): void {
+  if (sameSelection(next, selected)) return;
+  selected = next;
+  if (opts.write !== false) writeHash(ctx, views.current, next);
+  renderPanel("select");
+  apply();
+  if (opts.reveal !== false) drawings[views.current]?.reveal?.(next);
+  if (opts.announce === false) return;
+  if (next?.kind === "paradigm") announce(`${paradigms.get(next.id)!.name} selected`);
+  else if (next?.kind === "relationship") {
+    const r = relationships.get(next.id)!;
+    announce(`Influence of ${paradigms.get(r.sourceId)!.name} on ${paradigms.get(r.targetId)!.name} selected`);
+  } else if (next?.kind === "person") announce(`${people.get(next.id)!.name} selected`);
+  else announce("Selection cleared");
+}
+
+function toggle(t: Selected, keep = false): void {
+  if (keep && sameSelection(t, selected)) return;
+  select(sameSelection(t, selected) ? null : t, { reveal: false });
+}
+
+function onFilter(): void {
+  if (hovered !== null && !filters.matches(paradigms.get(hovered)!)) hovered = null;
+  if (hoveredInfluence !== null) {
+    const r = relationships.get(hoveredInfluence)!;
+    if (!filters.matches(paradigms.get(r.sourceId)!) || !filters.matches(paradigms.get(r.targetId)!)) hoveredInfluence = null;
+  }
+  if (!selected) renderPanel("hover");
+  apply();
+}
+
+const handlers: MapHandlers = {
+  onHover: (t) => {
+    hovered = t?.kind === "paradigm" ? t.id : null;
+    hoveredInfluence = t?.kind === "relationship" ? t.id : null;
+    hoveredPerson = t?.kind === "person" ? t.id : null;
+    hoveredWork = t?.kind === "work" ? t.id : null;
+    if (!selected) renderPanel("hover");
+    apply();
+  },
+  onActivate: toggle,
+};
+wireDetailButtons(
+  panel,
+  (token) => select(token === "none" ? null : parseSelection(ctx, token)),
+  (id) => {
+    hoveredInfluence = id;
+    apply();
+  },
+);
+wireCategoryButtons(document.querySelectorAll<HTMLButtonElement>(".categories button"), filters, onFilter);
+wireSearch(search, document.getElementById("searchClear") as HTMLButtonElement, filters, onFilter, () => {
+  if (!filters.query) return;
+  const first = data.paradigms.find(filters.matches);
+  if (first) select({ kind: "paradigm", id: first.id });
+});
+// The Show button counts the switches that are off among those the current view shows, as each
+// declares in `data-views` (one declaring none shows, and counts, in every view); a group's own
+// switch (Influences) counts through its members
+const typeBoxes = [...document.querySelectorAll<HTMLInputElement>("#displayPanel input[data-type]")];
+const counted = [...document.querySelectorAll<HTMLInputElement>('#displayPanel input[type="checkbox"]:not([data-group])')].map((box) => ({
+  box,
+  views: box.closest<HTMLElement>("[data-views]")?.dataset.views?.split(" ") ?? VIEWS,
+}));
+// a view named in the markup that the registry lacks would hide its control everywhere; say so
+for (const el of document.querySelectorAll<HTMLElement>("[data-views]"))
+  for (const v of el.dataset.views!.split(" ")) if (!(VIEWS as readonly string[]).includes(v)) console.error(`data-views names no view: ${v}`);
+const hiddenCount = document.getElementById("displayHidden")!;
+function showHiddenCount(): void {
+  const n = counted.filter(({ box, views: shownIn }) => !box.checked && shownIn.includes(views.current)).length;
+  hiddenCount.textContent = n ? ` · ${n} hidden` : "";
+}
+wireFlyout(document.querySelector<HTMLElement>(".display")!);
+// A switch changes the display state, which goes to every present drawing
+function setDisplay(change: Partial<DisplayState>): void {
+  Object.assign(display, change);
+  for (const d of present()) d.setDisplay?.(display);
+  showHiddenCount();
+}
+wireInfluenceSwitches(document.getElementById("optConnections") as HTMLInputElement, typeBoxes, (types) => setDisplay({ types }));
+wireToggle("optWorks", (works) => setDisplay({ works }));
+wireToggle("optPeople", (on) => {
+  setDisplay({ people: on });
+  if (!on) hoveredPerson = null;
+  if (!on && selected?.kind === "person") select(null);
+  else apply();
+});
+wireToggle("optDisciplines", (disciplines) => setDisplay({ disciplines }));
+wireStoredRadios("lifecyclesScale", "lifecycles-scale", SCALES, (scale) => setDisplay({ scale }));
+// The category bar and the map tools stick to the top; the tools and the panel sit below
+// the bar at its current height, which changes as the chips wrap
+const categoryBar = document.querySelector<HTMLElement>(".categories")!;
+new ResizeObserver(() => document.documentElement.style.setProperty("--sticky-top", `${categoryBar.offsetHeight}px`)).observe(categoryBar);
+// The SVG views and the panel follow the theme's custom properties; the network recolours
+wireTheme(document.querySelector<HTMLElement>(".theme-switch")!, () => {
+  for (const d of present()) d.setTheme?.();
+});
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") select(null);
+});
+// A link to a person turns People on, and one to a discipline Disciplines, since each is drawn only
+// with its switch on
+function turnOn(id: string): void {
+  const box = document.getElementById(id) as HTMLInputElement;
+  if (box.checked) return;
+  box.checked = true;
+  box.dispatchEvent(new Event("change"));
+}
+function showLayerFor(s: Selected): void {
+  if (s?.kind === "person") turnOn("optPeople");
+  if (s?.kind === "paradigm" && paradigms.get(s.id)?.kind === "discipline") turnOn("optDisciplines");
+}
+// The page's details asked for (once; a failure is logged and tried again on the next request).
+// When they arrive the people are known, and the panel and the highlight take them in (the
+// panel left alone while the keyboard is in it)
+function loadDetails(): Promise<void> {
+  return details.load().catch((e: unknown) => console.error(e));
+}
+void details.ready.then(() => {
+  for (const p of data.people) people.set(p.id, p);
+  if (!panel.contains(document.activeElement)) renderPanel("select");
+  apply();
+});
+setTimeout(loadDetails, 3000);
+// A pinch over the map never zooms the page: a trackpad pinch arrives as ctrl+wheel (Chromium,
+// Firefox) or as Safari's gesture events, which the river and the network turn into their own zoom
+// and which the map head and the Lifecycles view, having none, cancel. Elsewhere the browser keeps
+// its zoom, which a reader uses to enlarge the text
+const mapColumn = document.querySelector<HTMLElement>(".map-column");
+mapColumn?.addEventListener("wheel", (e) => { if (e.ctrlKey) e.preventDefault(); }, { passive: false });
+for (const type of ["gesturestart", "gesturechange", "gestureend"]) mapColumn?.addEventListener(type, (e) => e.preventDefault());
+// Once the first view is drawn and the details are in, the Lifecycles view's chunk and indices are
+// fetched in an idle moment (72 KB gzipped), so its tab opens without waiting on the network; a reader
+// asking to save data is spared it. A failure here is silent: the tab fetches again when opened
+let warmed = false;
+function warmLifecycles(): void {
+  if (warmed || (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData) return;
+  warmed = true;
+  const idle = (f: () => void) => ("requestIdleCallback" in window ? requestIdleCallback(f, { timeout: 4000 }) : setTimeout(f, 1000));
+  void details.ready.then(() =>
+    idle(() => {
+      void import("./lifecycles").catch(() => {});
+      void lifecyclesData(base).catch(() => {});
+    }),
+  );
+}
+// a link naming a person is read once the people are known
+const namesPerson = (hash: string) => /(^#|\/)q-/.test(hash);
+
+// The selection is set before the view, as on first paint, so every hash written on the way
+// carries it and a reload at any moment keeps it
+window.addEventListener("hashchange", async () => {
+  if (namesPerson(location.hash)) await loadDetails();
+  const h = readHash(ctx);
+  showLayerFor(h.selected);
+  select(h.selected, { write: false });
+  views.set(h.view);
+  writeHash(ctx, views.current, selected);
+  drawings[views.current]?.reveal?.(selected);
+});
+
+// First paint, once the people are known if the link names a person. The state is set directly,
+// since `select` ignores a no-op and the hash names no selection on a bare URL; an unusable hash is
+// dropped. The selection is set before the view so the view switch never writes a hash without it.
+// Only the view the URL opens is made now (the switch makes any other one), so a link to another
+// view never fetches the river.
+async function firstPaint(): Promise<void> {
+  if (namesPerson(location.hash)) await loadDetails();
+  const initial = readHash(ctx);
+  showLayerFor(initial.selected);
+  selected = initial.selected;
+  views.set(initial.view);
+  open(views.current);
+  writeHash(ctx, views.current, selected);
+  renderPanel("select");
+  apply();
+}
+void firstPaint();

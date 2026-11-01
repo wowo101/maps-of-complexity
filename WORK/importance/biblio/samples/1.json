@@ -1,0 +1,4037 @@
+{
+ "cybernetics OR cybernetic OR \"requisite variety\" OR homeostat OR \"circular causality\" OR \"viable system model\"": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"circular causality\" OR stemmed \"requisite variety\" OR stemmed \"viable system model\" OR cybernetic OR cybernetics OR homeostat);\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2033732092",
+     "year": 1952,
+     "title": "Cybernetics: Circular causal and feedback mechanisms in biological and social systems.",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "circular causality",
+      "feedback mechanisms",
+      "biological systems",
+      "social systems"
+     ]
+    },
+    {
+     "id": "W599317464",
+     "year": 1966,
+     "title": "AUTOMATIC COMPUTATION OF THE INERTIAL FORCE OF A SHIP WITH OPTIMUM MOTION ON A LIMITED DEPTH",
+     "topic": "Ship Hydrodynamics and Maneuverability",
+     "field": "Engineering",
+     "keywords": [
+      "variable depth"
+     ]
+    },
+    {
+     "id": "W2796896786",
+     "year": 1970,
+     "title": "Progress in Mathematics volume 3: Probability Theory, Mathematical Statistics, and Theoretical Cybernetics. Ed. R. V. Gamkrelidze; transi, anon. Pp.112. $15.00. 1969. (Plenum Press, New York.)",
+     "topic": "Probability and Statistical Research",
+     "field": "Mathematics",
+     "keywords": [
+      "probability theory",
+      "mathematical statistics"
+     ]
+    },
+    {
+     "id": "W4250468455",
+     "year": 1976,
+     "title": "IEEE Systems, Man, and Cybernetics Society",
+     "topic": null,
+     "field": null,
+     "keywords": []
+    },
+    {
+     "id": "W592104474",
+     "year": 1963,
+     "title": "A structured approach to top management planning and control",
+     "topic": "Management Theory and Practice",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "top management",
+      "management planning",
+      "management control",
+      "structured approach",
+      "management systems"
+     ]
+    },
+    {
+     "id": "W2017212899",
+     "year": 1979,
+     "title": "On the User-Requisite Variety of Computer Application Software",
+     "topic": "Software Engineering Research",
+     "field": "Computer Science",
+     "keywords": [
+      "software maintenance",
+      "user requirements",
+      "data processing errors",
+      "omission errors",
+      "software metrics"
+     ]
+    },
+    {
+     "id": "W2031503326",
+     "year": 1977,
+     "title": "Comments on comments by Lee—Author's reply",
+     "topic": "Advanced Algebra and Logic",
+     "field": "Computer Science",
+     "keywords": [
+      "fuzzy logic",
+      "fuzzy sets",
+      "Boolean algebra",
+      "Kandel"
+     ]
+    },
+    {
+     "id": "W2434908194",
+     "year": 1965,
+     "title": "CYBERNETIC APPLICATIONS IN MEDICINE, I. MEDICAL MODEL-MAKING.",
+     "topic": "Technology and Human Factors in Education and Health",
+     "field": "Medicine",
+     "keywords": [
+      "cybernetics",
+      "medical modeling"
+     ]
+    },
+    {
+     "id": "W619763112",
+     "year": 1971,
+     "title": "\"CYBERNETIC ISLAND HANOVER\": A LARGE-SCALE TEST FOR THE RAILROAD TRANSPORT CONTROL",
+     "topic": "Railway Systems and Energy Efficiency",
+     "field": "Engineering",
+     "keywords": [
+      "train dispatching",
+      "marshalling yards",
+      "German Federal Railway",
+      "railway automation"
+     ]
+    },
+    {
+     "id": "W2119130593",
+     "year": 1964,
+     "title": "TEACHING AS A CONTROL-ENGINEERING PROCESS,",
+     "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+     "field": "Computer Science",
+     "keywords": [
+      "teaching machines",
+      "adaptive control",
+      "human learning process",
+      "cybernetics",
+      "dynamic stability"
+     ]
+    },
+    {
+     "id": "W654633701",
+     "year": 1961,
+     "title": "Problems in Cybernetics",
+     "topic": "Research, Science, and Academia",
+     "field": "Decision Sciences",
+     "keywords": [
+      "cybernetics",
+      "biochemistry research",
+      "research organization",
+      "research funding",
+      "Biochemical Society"
+     ]
+    },
+    {
+     "id": "W2412048777",
+     "year": 1969,
+     "title": "[On the use of cybernetics in the diagnosis of diseases of the oculomotor apparatus].",
+     "topic": "Vestibular and auditory disorders",
+     "field": "Neuroscience",
+     "keywords": [
+      "cybernetics",
+      "ophthalmic diagnosis",
+      "eye movement disorders"
+     ]
+    },
+    {
+     "id": "W2020198275",
+     "year": 1972,
+     "title": "INFORMATION PROCESSING AND MIND—BRAIN IDENTITY",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "mind-brain identity",
+      "consciousness",
+      "information processing",
+      "cybernetics",
+      "negative feedback"
+     ]
+    },
+    {
+     "id": "W2463075870",
+     "year": 1978,
+     "title": "Simulation of Free Will",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "machine autonomy",
+      "Darwinian evolution"
+     ]
+    },
+    {
+     "id": "W89280711",
+     "year": 1967,
+     "title": "Cybernetic problems of learning",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "learning",
+      "learning theory"
+     ]
+    },
+    {
+     "id": "W2246115807",
+     "year": 1961,
+     "title": "[Moral reverberations of cybernetic medicine].",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "bioethics",
+      "medical ethics",
+      "artificial intelligence in healthcare",
+      "ethical implications"
+     ]
+    },
+    {
+     "id": "W4234473509",
+     "year": 1952,
+     "title": "Book received at the editorial office",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "parenting",
+      "child development",
+      "Margaret Mead",
+      "comparative neuroanatomy"
+     ]
+    },
+    {
+     "id": "W4239602991",
+     "year": 1978,
+     "title": "Introduction",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "trees",
+      "graph theory",
+      "dichotomous key",
+      "genealogical charts",
+      "decision-making"
+     ]
+    },
+    {
+     "id": "W4245564693",
+     "year": 1955,
+     "title": "Cybernetics",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics"
+     ]
+    },
+    {
+     "id": "W789679354",
+     "year": 1972,
+     "title": "Outline of Future Prospects",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "future prospects"
+     ]
+    },
+    {
+     "id": "W2413589222",
+     "year": 1978,
+     "title": "[Fundamental problems of ageing (author's transl)].",
+     "topic": "Genetics, Aging, and Longevity in Model Organisms",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "aging",
+      "cell dehydration",
+      "second law of thermodynamics",
+      "cybernetic model",
+      "differential equations"
+     ]
+    },
+    {
+     "id": "W2398129337",
+     "year": 1954,
+     "title": "Cybernetics and the psyche.",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "psyche",
+      "mind"
+     ]
+    },
+    {
+     "id": "W2992477813",
+     "year": 1979,
+     "title": "The search for extraterrestrial intelligence - A cybernetics viewpoint",
+     "topic": "Space Science and Extraterrestrial Life",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "SETI",
+      "cybernetics",
+      "artificial intelligence",
+      "extraterrestrial intelligence"
+     ]
+    },
+    {
+     "id": "W4236283238",
+     "year": 1973,
+     "title": "Conference news: International Congress of Cybernetics and Systems",
+     "topic": "Industrial Automation and Control Systems",
+     "field": "Engineering",
+     "keywords": [
+      "real-time programming",
+      "problem-oriented languages",
+      "distributed control systems",
+      "chemical process control",
+      "software maintainability"
+     ]
+    },
+    {
+     "id": "W2577937628",
+     "year": 1971,
+     "title": "I. THE FAILURE OF FRUITFUL BEGINNINGS Norbert Wiener never left any doubt that before him other scientists and among them Russian researchers had accomplished pioneering work in many questions of the new science.",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Norbert Wiener",
+      "Soviet cybernetics",
+      "history of cybernetics",
+      "praxeology",
+      "Ivan Pavlov"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"circular causality\" OR stemmed \"requisite variety\" OR stemmed \"viable system model\" OR cybernetic OR cybernetics OR homeostat);\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2225719295",
+     "year": 1996,
+     "title": "[A CYBERNETIC METHOD OF DETERMINATION OF THE SEVERITY OF THE CONDITION AND PROGNOSIS IN BURNS].",
+     "topic": "Burn Injury Management and Outcomes",
+     "field": "Medicine",
+     "keywords": [
+      "burns",
+      "burn severity assessment",
+      "prognosis"
+     ]
+    },
+    {
+     "id": "W7131971370",
+     "year": 1981,
+     "title": "Proc. Of international congress on cybernetics. Mexico",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics"
+     ]
+    },
+    {
+     "id": "W567580232",
+     "year": 1998,
+     "title": "1998 IEEE International Conference on Systems, Man, and Cybernetics : intelligent systems for humans in a cyberworld, Hyatt Regency La Jolla, San Diego, California, USA, October 11-14, 1998",
+     "topic": "Mathematical Control Systems and Analysis",
+     "field": "Computer Science",
+     "keywords": [
+      "intelligent systems",
+      "human-computer interaction",
+      "cyberspace",
+      "information systems",
+      "intelligent system design"
+     ]
+    },
+    {
+     "id": "W4254285570",
+     "year": 1993,
+     "title": "A Tribute to Stafford Beer: Reflections and Reminiscences",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "Stafford Beer",
+      "cybernetics",
+      "systems thinking",
+      "systems theory",
+      "personal reminiscence"
+     ]
+    },
+    {
+     "id": "W642599771",
+     "year": 1990,
+     "title": "Organizational Cybernetics and Business Policy: System Design for Performance Control",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "organizational cybernetics",
+      "business policy",
+      "system design",
+      "performance control",
+      "organizational control"
+     ]
+    },
+    {
+     "id": "W2008900150",
+     "year": 1988,
+     "title": "Kants Problem der Realisierungsbedingungen organischer Zweckmäßigkeit und seine systemtheoretische Auflösung",
+     "topic": "Kantian Philosophy and Modern Interpretations",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Immanuel Kant",
+      "self-regulating systems",
+      "self-reference",
+      "cybernetics",
+      "systems theory"
+     ]
+    },
+    {
+     "id": "W97521414",
+     "year": 1996,
+     "title": "The Planning and Scheduling of Production Systems",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "production planning",
+      "production scheduling",
+      "production systems",
+      "sustainable growth",
+      "quality of life"
+     ]
+    },
+    {
+     "id": "W7164091207",
+     "year": 1992,
+     "title": "Autonomy",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "autonomy",
+      "myth",
+      "creation of man",
+      "human knowledge",
+      "systems theory"
+     ]
+    },
+    {
+     "id": "W1508615050",
+     "year": 1997,
+     "title": "The implementation of technologies in intensive care units : ambiguity, uncertainty and organizational reactions",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "technology implementation",
+      "intensive care unit",
+      "organizational equilibrium",
+      "requisite variety",
+      "state-space model"
+     ]
+    },
+    {
+     "id": "W129829236",
+     "year": 1986,
+     "title": "高齢者の行動特性値(Cybernetic Control Number)の基礎的検討",
+     "topic": "Balance, Gait, and Falls Prevention",
+     "field": "Health Professions",
+     "keywords": [
+      "older adults",
+      "behavioral characteristics",
+      "aging"
+     ]
+    },
+    {
+     "id": "W4251196051",
+     "year": 1989,
+     "title": "Cybernetic modeling of bacteriol cultures at low growth rates: Single‐substrate systems",
+     "topic": "Microbial Metabolic Engineering and Bioproduction",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "cybernetic modeling",
+      "biomass growth kinetics",
+      "Klebsiella oxytoca",
+      "fed-batch fermentation",
+      "glucose"
+     ]
+    },
+    {
+     "id": "W2063128952",
+     "year": 1996,
+     "title": "Robot assistants: Applications and evolution",
+     "topic": "Robotics and Automated Systems",
+     "field": "Engineering",
+     "keywords": [
+      "service robots",
+      "human-robot interaction",
+      "human-robot symbiosis",
+      "mobile robots"
+     ]
+    },
+    {
+     "id": "W2403013349",
+     "year": 1982,
+     "title": "[The modelling of growth processes].",
+     "topic": "Agriculture, Soil, Plant Science",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "growth models",
+      "growth curves",
+      "analog computer simulation",
+      "cybernetic model",
+      "human growth"
+     ]
+    },
+    {
+     "id": "W2178952880",
+     "year": 1998,
+     "title": "In the Garden of Forking Paths",
+     "topic": "Cultural Insights and Digital Impacts",
+     "field": "Computer Science",
+     "keywords": [
+      "hypertext",
+      "interactivity",
+      "online communities",
+      "hypertext reading",
+      "non-linear reading"
+     ]
+    },
+    {
+     "id": "W2491344717",
+     "year": 1982,
+     "title": "Toward a new ministerial structure",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "industrial management",
+      "rationalization",
+      "centralization",
+      "bureaucratic model",
+      "management cybernetics"
+     ]
+    },
+    {
+     "id": "W2099006821",
+     "year": 1994,
+     "title": "Cybernetic Modeling and Regulation of Metabolic Pathways. Growth on Complementary Nutrients",
+     "topic": "Microbial Metabolic Engineering and Bioproduction",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "cybernetic modeling",
+      "metabolic regulation",
+      "branch points",
+      "microbial growth",
+      "polymer synthesis"
+     ]
+    },
+    {
+     "id": "W4237434953",
+     "year": 1998,
+     "title": "Book Review",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "trauma",
+      "posttraumatic growth",
+      "psychological change",
+      "suffering",
+      "therapeutic narrative"
+     ]
+    },
+    {
+     "id": "W283484750",
+     "year": 1995,
+     "title": "Democratization and the Information Revolution: A Global Analysis for the 1980s",
+     "topic": "Political Conflict and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "democratization",
+      "information technology",
+      "information revolution",
+      "cross-national comparison",
+      "1980s"
+     ]
+    },
+    {
+     "id": "W2317716628",
+     "year": 1985,
+     "title": "Public Sector Management, Systems, and Ethics.",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "public administration",
+      "organizational redesign",
+      "general systems theory",
+      "requisite variety",
+      "organizational crisis"
+     ]
+    },
+    {
+     "id": "W2989675572",
+     "year": 1987,
+     "title": "Teleology and necessity",
+     "topic": "Classical Philosophy and Thought",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "telos",
+      "teleology",
+      "necessity",
+      "Aristotle",
+      "Posterior Analytics"
+     ]
+    },
+    {
+     "id": "W4234411223",
+     "year": 1996,
+     "title": "Diary of events",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "scientific conferences",
+      "conferences",
+      "image processing",
+      "smart structures",
+      "electron microscopy"
+     ]
+    },
+    {
+     "id": "W92660965",
+     "year": 1986,
+     "title": "Second Order Cybernetics in the Soviet Union and the West",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "second-order cybernetics",
+      "self-objectification",
+      "Soviet cybernetics",
+      "cognitive research"
+     ]
+    },
+    {
+     "id": "W2411287809",
+     "year": 1989,
+     "title": "Stochastic Nonlinear Programming System",
+     "topic": "Advanced Optimization Algorithms Research",
+     "field": "Mathematics",
+     "keywords": [
+      "stochastic nonlinear programming",
+      "simple recourse",
+      "stochastic optimization",
+      "optimization software",
+      "decision support system"
+     ]
+    },
+    {
+     "id": "W2287421790",
+     "year": 1986,
+     "title": "The Cell-to-Cell Membrane Channel",
+     "topic": "Ion channel regulation and function",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "membrane fusion",
+      "intercellular communication",
+      "multicellular organization"
+     ]
+    },
+    {
+     "id": "W2592196285",
+     "year": 1999,
+     "title": "Proceedings of the World Multiconference on Systemics, Cybernetics and Informatics (SCI) and the International Conference on Information Systems Analysis and Synthesis (ISAS)",
+     "topic": "Diverse Interdisciplinary Research Studies",
+     "field": "Computer Science",
+     "keywords": [
+      "systemics",
+      "cybernetics",
+      "informatics",
+      "information system analysis"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"circular causality\" OR stemmed \"requisite variety\" OR stemmed \"viable system model\" OR cybernetic OR cybernetics OR homeostat);\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4304814770",
+     "year": 2022,
+     "title": "Information System for the Work of Scientific Councils with the Possibility of Voting",
+     "topic": "Engineering and Information Technology",
+     "field": "Computer Science",
+     "keywords": [
+      "online voting",
+      "role-based access control",
+      "real-time collaborative editing",
+      "university governance"
+     ]
+    },
+    {
+     "id": "W7155354735",
+     "year": 2026,
+     "title": "THE FRACTAL CYBERNETIC ARCHITECTURE OF THE REGIONAL ANTI-NARCOTIC STRATEGY BASED ON MODEL ORIENTED SYSTEMIC ENGINEERING AS A TOOL OF INTERSECTORAL ADAPTIVE MANAGEMENT",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "Ashby's law of requisite variety",
+      "adaptive management",
+      "interdepartmental coordination",
+      "management by objectives",
+      "feedback loops"
+     ]
+    },
+    {
+     "id": "W2782094748",
+     "year": 2017,
+     "title": "Indicators of Success: Using Information and Learning to Support an Effective Performance Audit Function",
+     "topic": "Evaluation and Performance Assessment",
+     "field": "Decision Sciences",
+     "keywords": [
+      "performance audit",
+      "National Audit Office",
+      "audit effectiveness",
+      "evaluative information",
+      "cognitive learning"
+     ]
+    },
+    {
+     "id": "W2396998916",
+     "year": 2008,
+     "title": "Emergence and Downward Causation in Contemporary Artificial Agents: Implications for their Autonomy and Some Design Guidelines.",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "artificial agents",
+      "emergence",
+      "downward causation",
+      "autonomy",
+      "second-order cybernetics"
+     ]
+    },
+    {
+     "id": "W7217717685",
+     "year": 2013,
+     "title": "Nachhaltige Transformationen von Wasserversorgungs-Regimen. Das Cuvelai-Etosha-Becken im zentralen Norden Namibias.",
+     "topic": "Water resources management and optimization",
+     "field": "Engineering",
+     "keywords": [
+      "socio-technical systems",
+      "systemic change",
+      "sustainability transformation",
+      "water resources management",
+      "Kunene River"
+     ]
+    },
+    {
+     "id": "W4376561514",
+     "year": 2006,
+     "title": "2006 IEEE International Conference on Systems, Man, and Cybernetics",
+     "topic": null,
+     "field": null,
+     "keywords": []
+    },
+    {
+     "id": "W2107085004",
+     "year": 2013,
+     "title": "Introduction to Recent Developments in Living Technology",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "living technology",
+      "autonomy",
+      "homeostasis",
+      "robustness",
+      "adaptability"
+     ]
+    },
+    {
+     "id": "W2096798307",
+     "year": 2012,
+     "title": "Associative learning and animal cognition",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "associative learning",
+      "animal cognition",
+      "associative representations",
+      "prediction error",
+      "embodiment"
+     ]
+    },
+    {
+     "id": "W2301190994",
+     "year": 2016,
+     "title": "The MCS package in a non-budgeting organisation: a case study of Mainfreight",
+     "topic": "Accounting and Organizational Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "management control systems",
+      "beyond budgeting",
+      "logistics companies",
+      "organizational culture",
+      "administrative control system"
+     ]
+    },
+    {
+     "id": "W3113217191",
+     "year": 2019,
+     "title": "Challenges of central banks as regulators to the development of the FinTech sector",
+     "topic": "FinTech, Crowdfunding, Digital Finance",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "central bank",
+      "fintech",
+      "fintech regulation",
+      "financial innovation"
+     ]
+    },
+    {
+     "id": "W7166684452",
+     "year": 2026,
+     "title": "Innovations in intellectual and human capital management: aspects of sustainable enterprise development and marketing strategies’ effectiveness",
+     "topic": "Intellectual Capital and Performance Analysis",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "intellectual capital management",
+      "human capital management",
+      "sustainable enterprise development",
+      "sustainable marketing",
+      "ESG"
+     ]
+    },
+    {
+     "id": "W4393241411",
+     "year": 2024,
+     "title": "What Is Artificial Life Today, and Where Should It Go?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "concept of life",
+      "digital evolution",
+      "philosophy of biology"
+     ]
+    },
+    {
+     "id": "W2141341563",
+     "year": 2008,
+     "title": "Application of Law of Requisite Variety in Inter-Organizational Information Processing Management",
+     "topic": "Management Theory and Practice",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "law of requisite variety",
+      "environmental uncertainty",
+      "manufacturing companies"
+     ]
+    },
+    {
+     "id": "W4247653796",
+     "year": 2013,
+     "title": "The Structure as Law and Order",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Piaget",
+      "cybernetics",
+      "self-regulation",
+      "feedback systems",
+      "positive feedback"
+     ]
+    },
+    {
+     "id": "W2606455460",
+     "year": 2015,
+     "title": "Going away from the “protocol culture”: Innovation, complexity and the need for a culture of variety",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "organizational culture",
+      "innovation",
+      "complexity",
+      "requisite variety",
+      "values"
+     ]
+    },
+    {
+     "id": "W2943190387",
+     "year": 2008,
+     "title": "복잡계로서의 조직에 대한 연구 :K기업의 사례를 중심으로",
+     "topic": "Organizational Learning and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "Viable System Model",
+      "law of requisite variety",
+      "knowledge management",
+      "organizational complexity",
+      "organizational cybernetics"
+     ]
+    },
+    {
+     "id": "W4210635973",
+     "year": 2026,
+     "title": "International Journal on Cybernetics & Informatics",
+     "topic": "Network Security and Intrusion Detection",
+     "field": "Computer Science",
+     "keywords": [
+      "Internet of Things security",
+      "intrusion detection systems",
+      "machine learning for intrusion detection",
+      "resource-constrained devices",
+      "data privacy"
+     ]
+    },
+    {
+     "id": "W2513952636",
+     "year": 2015,
+     "title": "Teaching big data analysis at Technical University in Kosice in business information systems study program",
+     "topic": "Information Systems Education and Curriculum Development",
+     "field": "Computer Science",
+     "keywords": [
+      "big data analytics",
+      "business information systems education",
+      "curriculum development",
+      "course development",
+      "knowledge discovery"
+     ]
+    },
+    {
+     "id": "W2607196762",
+     "year": 2017,
+     "title": "Alveolar Bone Grafting and Cleft Lip and Palate: A Review",
+     "topic": "Cleft Lip and Palate Research",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "secondary alveolar bone grafting",
+      "cleft lip and palate",
+      "palatal flap",
+      "oronasal fistula",
+      "piriform aperture"
+     ]
+    },
+    {
+     "id": "W2724260365",
+     "year": 2017,
+     "title": "REGULATIONS ON ROAD VEHICLE NOISE – TRENDS AND FUTURE ACTIVITIES",
+     "topic": "Vehicle Noise and Vibration Control",
+     "field": "Engineering",
+     "keywords": [
+      "road vehicle noise",
+      "noise regulation",
+      "noise emission standards",
+      "traffic noise",
+      "driver-vehicle interaction"
+     ]
+    },
+    {
+     "id": "W1018248789",
+     "year": 2014,
+     "title": "Digital Nuclear Shell Model",
+     "topic": "Nuclear physics research studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "shell model",
+      "magic numbers",
+      "three-dimensional harmonic oscillator",
+      "degeneracy",
+      "tetrahedral numbers"
+     ]
+    },
+    {
+     "id": "W419559856",
+     "year": 2008,
+     "title": "Paper empire: William Gaddis and the world system",
+     "topic": "Contemporary Literature and Criticism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "William Gaddis",
+      "world-system",
+      "modernist literature",
+      "postmodernism",
+      "science and literature"
+     ]
+    },
+    {
+     "id": "W1978860561",
+     "year": 2012,
+     "title": "Leonid Pavlovich Shil'nikov (obituary)",
+     "topic": "Biographical and Historical Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "dynamical systems theory",
+      "bifurcation theory"
+     ]
+    },
+    {
+     "id": "W4323268411",
+     "year": 2023,
+     "title": "Efficiency of technology for early identification of giftedness in children aged 6-7 through contemporary art",
+     "topic": "Education, Achievement, and Giftedness",
+     "field": "Psychology",
+     "keywords": [
+      "early identification of giftedness",
+      "contemporary art",
+      "art workshops",
+      "preschool children",
+      "music and mathematics"
+     ]
+    },
+    {
+     "id": "W7214648212",
+     "year": 2026,
+     "title": "Summary Of: Modelling Cyber-Physical Systems for Fault Diagnosis (Extended Abstract)",
+     "topic": "Fault Detection and Control Systems",
+     "field": "Engineering",
+     "keywords": [
+      "cyber-physical systems",
+      "fault diagnosis",
+      "system modeling"
+     ]
+    }
+   ]
+  }
+ },
+ "(cybernetics OR cybernetic OR \"requisite variety\" OR \"circular causality\" OR \"viable system model\") NOT (\"Institute of Cybernetics\" OR \"Media Cybernetics\" OR \"Man and Cybernetics\" OR \"Department of Cybernetics\" OR \"Faculty of Cybernetics\" OR \"Cybernetics and Informatics\" OR \"cybernetic risk\" OR \"cybernetic modeling\" OR \"cybernetic model\")": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"circular causality\" OR stemmed \"requisite variety\" OR stemmed \"viable system model\" OR cybernetic OR cybernetics) NOT (stemmed \"Cybernetics and Informatics\" OR stemmed \"Department of Cybernetics\" OR stemmed \"Faculty of Cybernetics\" OR stemmed \"Institute of Cybernetics\" OR stemmed \"Man and Cybernetics\" OR stemmed \"Media Cybernetics\" OR stemmed \"cybernetic model\" OR stemmed \"cybernetic modeling\" OR stemmed \"cybernetic risk\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2033732092",
+     "year": 1952,
+     "title": "Cybernetics: Circular causal and feedback mechanisms in biological and social systems.",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "circular causality",
+      "feedback mechanisms",
+      "biological systems",
+      "social systems"
+     ]
+    },
+    {
+     "id": "W599317464",
+     "year": 1966,
+     "title": "AUTOMATIC COMPUTATION OF THE INERTIAL FORCE OF A SHIP WITH OPTIMUM MOTION ON A LIMITED DEPTH",
+     "topic": "Ship Hydrodynamics and Maneuverability",
+     "field": "Engineering",
+     "keywords": [
+      "variable depth"
+     ]
+    },
+    {
+     "id": "W2796896786",
+     "year": 1970,
+     "title": "Progress in Mathematics volume 3: Probability Theory, Mathematical Statistics, and Theoretical Cybernetics. Ed. R. V. Gamkrelidze; transi, anon. Pp.112. $15.00. 1969. (Plenum Press, New York.)",
+     "topic": "Probability and Statistical Research",
+     "field": "Mathematics",
+     "keywords": [
+      "probability theory",
+      "mathematical statistics"
+     ]
+    },
+    {
+     "id": "W592104474",
+     "year": 1963,
+     "title": "A structured approach to top management planning and control",
+     "topic": "Management Theory and Practice",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "top management",
+      "management planning",
+      "management control",
+      "structured approach",
+      "management systems"
+     ]
+    },
+    {
+     "id": "W2017212899",
+     "year": 1979,
+     "title": "On the User-Requisite Variety of Computer Application Software",
+     "topic": "Software Engineering Research",
+     "field": "Computer Science",
+     "keywords": [
+      "software maintenance",
+      "user requirements",
+      "data processing errors",
+      "omission errors",
+      "software metrics"
+     ]
+    },
+    {
+     "id": "W2031503326",
+     "year": 1977,
+     "title": "Comments on comments by Lee—Author's reply",
+     "topic": "Advanced Algebra and Logic",
+     "field": "Computer Science",
+     "keywords": [
+      "fuzzy logic",
+      "fuzzy sets",
+      "Boolean algebra",
+      "Kandel"
+     ]
+    },
+    {
+     "id": "W2434908194",
+     "year": 1965,
+     "title": "CYBERNETIC APPLICATIONS IN MEDICINE, I. MEDICAL MODEL-MAKING.",
+     "topic": "Technology and Human Factors in Education and Health",
+     "field": "Medicine",
+     "keywords": [
+      "cybernetics",
+      "medical modeling"
+     ]
+    },
+    {
+     "id": "W619763112",
+     "year": 1971,
+     "title": "\"CYBERNETIC ISLAND HANOVER\": A LARGE-SCALE TEST FOR THE RAILROAD TRANSPORT CONTROL",
+     "topic": "Railway Systems and Energy Efficiency",
+     "field": "Engineering",
+     "keywords": [
+      "train dispatching",
+      "marshalling yards",
+      "German Federal Railway",
+      "railway automation"
+     ]
+    },
+    {
+     "id": "W2119130593",
+     "year": 1964,
+     "title": "TEACHING AS A CONTROL-ENGINEERING PROCESS,",
+     "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+     "field": "Computer Science",
+     "keywords": [
+      "teaching machines",
+      "adaptive control",
+      "human learning process",
+      "cybernetics",
+      "dynamic stability"
+     ]
+    },
+    {
+     "id": "W654633701",
+     "year": 1961,
+     "title": "Problems in Cybernetics",
+     "topic": "Research, Science, and Academia",
+     "field": "Decision Sciences",
+     "keywords": [
+      "cybernetics",
+      "biochemistry research",
+      "research organization",
+      "research funding",
+      "Biochemical Society"
+     ]
+    },
+    {
+     "id": "W2412048777",
+     "year": 1969,
+     "title": "[On the use of cybernetics in the diagnosis of diseases of the oculomotor apparatus].",
+     "topic": "Vestibular and auditory disorders",
+     "field": "Neuroscience",
+     "keywords": [
+      "cybernetics",
+      "ophthalmic diagnosis",
+      "eye movement disorders"
+     ]
+    },
+    {
+     "id": "W2020198275",
+     "year": 1972,
+     "title": "INFORMATION PROCESSING AND MIND—BRAIN IDENTITY",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "mind-brain identity",
+      "consciousness",
+      "information processing",
+      "cybernetics",
+      "negative feedback"
+     ]
+    },
+    {
+     "id": "W2463075870",
+     "year": 1978,
+     "title": "Simulation of Free Will",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "machine autonomy",
+      "Darwinian evolution"
+     ]
+    },
+    {
+     "id": "W89280711",
+     "year": 1967,
+     "title": "Cybernetic problems of learning",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "learning",
+      "learning theory"
+     ]
+    },
+    {
+     "id": "W2246115807",
+     "year": 1961,
+     "title": "[Moral reverberations of cybernetic medicine].",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "bioethics",
+      "medical ethics",
+      "artificial intelligence in healthcare",
+      "ethical implications"
+     ]
+    },
+    {
+     "id": "W4234473509",
+     "year": 1952,
+     "title": "Book received at the editorial office",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "parenting",
+      "child development",
+      "Margaret Mead",
+      "comparative neuroanatomy"
+     ]
+    },
+    {
+     "id": "W4239602991",
+     "year": 1978,
+     "title": "Introduction",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "trees",
+      "graph theory",
+      "dichotomous key",
+      "genealogical charts",
+      "decision-making"
+     ]
+    },
+    {
+     "id": "W4245564693",
+     "year": 1955,
+     "title": "Cybernetics",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics"
+     ]
+    },
+    {
+     "id": "W789679354",
+     "year": 1972,
+     "title": "Outline of Future Prospects",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "future prospects"
+     ]
+    },
+    {
+     "id": "W2413589222",
+     "year": 1978,
+     "title": "[Fundamental problems of ageing (author's transl)].",
+     "topic": "Genetics, Aging, and Longevity in Model Organisms",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "aging",
+      "cell dehydration",
+      "second law of thermodynamics",
+      "cybernetic model",
+      "differential equations"
+     ]
+    },
+    {
+     "id": "W2398129337",
+     "year": 1954,
+     "title": "Cybernetics and the psyche.",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "psyche",
+      "mind"
+     ]
+    },
+    {
+     "id": "W2992477813",
+     "year": 1979,
+     "title": "The search for extraterrestrial intelligence - A cybernetics viewpoint",
+     "topic": "Space Science and Extraterrestrial Life",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "SETI",
+      "cybernetics",
+      "artificial intelligence",
+      "extraterrestrial intelligence"
+     ]
+    },
+    {
+     "id": "W4236283238",
+     "year": 1973,
+     "title": "Conference news: International Congress of Cybernetics and Systems",
+     "topic": "Industrial Automation and Control Systems",
+     "field": "Engineering",
+     "keywords": [
+      "real-time programming",
+      "problem-oriented languages",
+      "distributed control systems",
+      "chemical process control",
+      "software maintainability"
+     ]
+    },
+    {
+     "id": "W2577937628",
+     "year": 1971,
+     "title": "I. THE FAILURE OF FRUITFUL BEGINNINGS Norbert Wiener never left any doubt that before him other scientists and among them Russian researchers had accomplished pioneering work in many questions of the new science.",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Norbert Wiener",
+      "Soviet cybernetics",
+      "history of cybernetics",
+      "praxeology",
+      "Ivan Pavlov"
+     ]
+    },
+    {
+     "id": "W1992969858",
+     "year": 1973,
+     "title": "Dynamic analyses of hybrid bio/mechanical networks with feedback characterization",
+     "topic": "Mechanics and Biomechanics Studies",
+     "field": "Engineering",
+     "keywords": [
+      "dynamic analysis",
+      "diakoptics",
+      "human leg",
+      "dynamic feedback",
+      "initial conditions"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"circular causality\" OR stemmed \"requisite variety\" OR stemmed \"viable system model\" OR cybernetic OR cybernetics) NOT (stemmed \"Cybernetics and Informatics\" OR stemmed \"Department of Cybernetics\" OR stemmed \"Faculty of Cybernetics\" OR stemmed \"Institute of Cybernetics\" OR stemmed \"Man and Cybernetics\" OR stemmed \"Media Cybernetics\" OR stemmed \"cybernetic model\" OR stemmed \"cybernetic modeling\" OR stemmed \"cybernetic risk\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2225719295",
+     "year": 1996,
+     "title": "[A CYBERNETIC METHOD OF DETERMINATION OF THE SEVERITY OF THE CONDITION AND PROGNOSIS IN BURNS].",
+     "topic": "Burn Injury Management and Outcomes",
+     "field": "Medicine",
+     "keywords": [
+      "burns",
+      "burn severity assessment",
+      "prognosis"
+     ]
+    },
+    {
+     "id": "W7131971370",
+     "year": 1981,
+     "title": "Proc. Of international congress on cybernetics. Mexico",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics"
+     ]
+    },
+    {
+     "id": "W4254285570",
+     "year": 1993,
+     "title": "A Tribute to Stafford Beer: Reflections and Reminiscences",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "Stafford Beer",
+      "cybernetics",
+      "systems thinking",
+      "systems theory",
+      "personal reminiscence"
+     ]
+    },
+    {
+     "id": "W642599771",
+     "year": 1990,
+     "title": "Organizational Cybernetics and Business Policy: System Design for Performance Control",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "organizational cybernetics",
+      "business policy",
+      "system design",
+      "performance control",
+      "organizational control"
+     ]
+    },
+    {
+     "id": "W2008900150",
+     "year": 1988,
+     "title": "Kants Problem der Realisierungsbedingungen organischer Zweckmäßigkeit und seine systemtheoretische Auflösung",
+     "topic": "Kantian Philosophy and Modern Interpretations",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Immanuel Kant",
+      "self-regulating systems",
+      "self-reference",
+      "cybernetics",
+      "systems theory"
+     ]
+    },
+    {
+     "id": "W97521414",
+     "year": 1996,
+     "title": "The Planning and Scheduling of Production Systems",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "production planning",
+      "production scheduling",
+      "production systems",
+      "sustainable growth",
+      "quality of life"
+     ]
+    },
+    {
+     "id": "W7164091207",
+     "year": 1992,
+     "title": "Autonomy",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "autonomy",
+      "myth",
+      "creation of man",
+      "human knowledge",
+      "systems theory"
+     ]
+    },
+    {
+     "id": "W1508615050",
+     "year": 1997,
+     "title": "The implementation of technologies in intensive care units : ambiguity, uncertainty and organizational reactions",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "technology implementation",
+      "intensive care unit",
+      "organizational equilibrium",
+      "requisite variety",
+      "state-space model"
+     ]
+    },
+    {
+     "id": "W129829236",
+     "year": 1986,
+     "title": "高齢者の行動特性値(Cybernetic Control Number)の基礎的検討",
+     "topic": "Balance, Gait, and Falls Prevention",
+     "field": "Health Professions",
+     "keywords": [
+      "older adults",
+      "behavioral characteristics",
+      "aging"
+     ]
+    },
+    {
+     "id": "W2063128952",
+     "year": 1996,
+     "title": "Robot assistants: Applications and evolution",
+     "topic": "Robotics and Automated Systems",
+     "field": "Engineering",
+     "keywords": [
+      "service robots",
+      "human-robot interaction",
+      "human-robot symbiosis",
+      "mobile robots"
+     ]
+    },
+    {
+     "id": "W2403013349",
+     "year": 1982,
+     "title": "[The modelling of growth processes].",
+     "topic": "Agriculture, Soil, Plant Science",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "growth models",
+      "growth curves",
+      "analog computer simulation",
+      "cybernetic model",
+      "human growth"
+     ]
+    },
+    {
+     "id": "W2178952880",
+     "year": 1998,
+     "title": "In the Garden of Forking Paths",
+     "topic": "Cultural Insights and Digital Impacts",
+     "field": "Computer Science",
+     "keywords": [
+      "hypertext",
+      "interactivity",
+      "online communities",
+      "hypertext reading",
+      "non-linear reading"
+     ]
+    },
+    {
+     "id": "W2491344717",
+     "year": 1982,
+     "title": "Toward a new ministerial structure",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "industrial management",
+      "rationalization",
+      "centralization",
+      "bureaucratic model",
+      "management cybernetics"
+     ]
+    },
+    {
+     "id": "W4237434953",
+     "year": 1998,
+     "title": "Book Review",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "trauma",
+      "posttraumatic growth",
+      "psychological change",
+      "suffering",
+      "therapeutic narrative"
+     ]
+    },
+    {
+     "id": "W283484750",
+     "year": 1995,
+     "title": "Democratization and the Information Revolution: A Global Analysis for the 1980s",
+     "topic": "Political Conflict and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "democratization",
+      "information technology",
+      "information revolution",
+      "cross-national comparison",
+      "1980s"
+     ]
+    },
+    {
+     "id": "W2317716628",
+     "year": 1985,
+     "title": "Public Sector Management, Systems, and Ethics.",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "public administration",
+      "organizational redesign",
+      "general systems theory",
+      "requisite variety",
+      "organizational crisis"
+     ]
+    },
+    {
+     "id": "W4234411223",
+     "year": 1996,
+     "title": "Diary of events",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "scientific conferences",
+      "conferences",
+      "image processing",
+      "smart structures",
+      "electron microscopy"
+     ]
+    },
+    {
+     "id": "W92660965",
+     "year": 1986,
+     "title": "Second Order Cybernetics in the Soviet Union and the West",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "second-order cybernetics",
+      "self-objectification",
+      "Soviet cybernetics",
+      "cognitive research"
+     ]
+    },
+    {
+     "id": "W2287421790",
+     "year": 1986,
+     "title": "The Cell-to-Cell Membrane Channel",
+     "topic": "Ion channel regulation and function",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "membrane fusion",
+      "intercellular communication",
+      "multicellular organization"
+     ]
+    },
+    {
+     "id": "W1981251982",
+     "year": 1990,
+     "title": "Cybernetic Issues in Interactive Performance Systems",
+     "topic": "Music Technology and Sound Studies",
+     "field": "Computer Science",
+     "keywords": [
+      "cybernetics",
+      "computer music",
+      "human-computer interaction"
+     ]
+    },
+    {
+     "id": "W4240473781",
+     "year": 1991,
+     "title": "BOOK REVIEWS",
+     "topic": "Management Theory and Practice",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "human resource management",
+      "operations management",
+      "problem management",
+      "systems theory",
+      "Viable System Model"
+     ]
+    },
+    {
+     "id": "W2034084678",
+     "year": 1990,
+     "title": "Cybernetics: a New Liberal Arts Course",
+     "topic": "Interdisciplinary Studies: Technology, Society, and Humanities",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "liberal arts curriculum",
+      "interdisciplinary teaching",
+      "course design"
+     ]
+    },
+    {
+     "id": "W1975870524",
+     "year": 1990,
+     "title": "How Colleges Work: The Cybernetics of Academic Organization and Leadership.",
+     "topic": "Higher Education Governance and Development",
+     "field": "Social Sciences",
+     "keywords": [
+      "university governance",
+      "academic leadership",
+      "academic organization",
+      "cybernetics",
+      "university administration"
+     ]
+    },
+    {
+     "id": "W2167266355",
+     "year": 1991,
+     "title": "Requisite Variety and Its Implications for the Control of Complex Systems",
+     "topic": "Diverse Interdisciplinary Research Studies",
+     "field": "Computer Science",
+     "keywords": [
+      "requisite variety",
+      "law of requisite variety",
+      "complex systems control",
+      "biological regulation",
+      "error correction"
+     ]
+    },
+    {
+     "id": "W2019658020",
+     "year": 1996,
+     "title": "Computation of inverse dynamics for the control of movements",
+     "topic": "Motor Control and Adaptation",
+     "field": "Neuroscience",
+     "keywords": [
+      "inverse dynamics",
+      "motor control",
+      "cerebellum",
+      "inferior olive",
+      "climbing fibers"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"circular causality\" OR stemmed \"requisite variety\" OR stemmed \"viable system model\" OR cybernetic OR cybernetics) NOT (stemmed \"Cybernetics and Informatics\" OR stemmed \"Department of Cybernetics\" OR stemmed \"Faculty of Cybernetics\" OR stemmed \"Institute of Cybernetics\" OR stemmed \"Man and Cybernetics\" OR stemmed \"Media Cybernetics\" OR stemmed \"cybernetic model\" OR stemmed \"cybernetic modeling\" OR stemmed \"cybernetic risk\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4304814770",
+     "year": 2022,
+     "title": "Information System for the Work of Scientific Councils with the Possibility of Voting",
+     "topic": "Engineering and Information Technology",
+     "field": "Computer Science",
+     "keywords": [
+      "online voting",
+      "role-based access control",
+      "real-time collaborative editing",
+      "university governance"
+     ]
+    },
+    {
+     "id": "W2782094748",
+     "year": 2017,
+     "title": "Indicators of Success: Using Information and Learning to Support an Effective Performance Audit Function",
+     "topic": "Evaluation and Performance Assessment",
+     "field": "Decision Sciences",
+     "keywords": [
+      "performance audit",
+      "National Audit Office",
+      "audit effectiveness",
+      "evaluative information",
+      "cognitive learning"
+     ]
+    },
+    {
+     "id": "W2396998916",
+     "year": 2008,
+     "title": "Emergence and Downward Causation in Contemporary Artificial Agents: Implications for their Autonomy and Some Design Guidelines.",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "artificial agents",
+      "emergence",
+      "downward causation",
+      "autonomy",
+      "second-order cybernetics"
+     ]
+    },
+    {
+     "id": "W7217717685",
+     "year": 2013,
+     "title": "Nachhaltige Transformationen von Wasserversorgungs-Regimen. Das Cuvelai-Etosha-Becken im zentralen Norden Namibias.",
+     "topic": "Water resources management and optimization",
+     "field": "Engineering",
+     "keywords": [
+      "socio-technical systems",
+      "systemic change",
+      "sustainability transformation",
+      "water resources management",
+      "Kunene River"
+     ]
+    },
+    {
+     "id": "W2107085004",
+     "year": 2013,
+     "title": "Introduction to Recent Developments in Living Technology",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "living technology",
+      "autonomy",
+      "homeostasis",
+      "robustness",
+      "adaptability"
+     ]
+    },
+    {
+     "id": "W2301190994",
+     "year": 2016,
+     "title": "The MCS package in a non-budgeting organisation: a case study of Mainfreight",
+     "topic": "Accounting and Organizational Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "management control systems",
+      "beyond budgeting",
+      "logistics companies",
+      "organizational culture",
+      "administrative control system"
+     ]
+    },
+    {
+     "id": "W7166684452",
+     "year": 2026,
+     "title": "Innovations in intellectual and human capital management: aspects of sustainable enterprise development and marketing strategies’ effectiveness",
+     "topic": "Intellectual Capital and Performance Analysis",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "intellectual capital management",
+      "human capital management",
+      "sustainable enterprise development",
+      "sustainable marketing",
+      "ESG"
+     ]
+    },
+    {
+     "id": "W4393241411",
+     "year": 2024,
+     "title": "What Is Artificial Life Today, and Where Should It Go?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "concept of life",
+      "digital evolution",
+      "philosophy of biology"
+     ]
+    },
+    {
+     "id": "W2141341563",
+     "year": 2008,
+     "title": "Application of Law of Requisite Variety in Inter-Organizational Information Processing Management",
+     "topic": "Management Theory and Practice",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "law of requisite variety",
+      "environmental uncertainty",
+      "manufacturing companies"
+     ]
+    },
+    {
+     "id": "W4247653796",
+     "year": 2013,
+     "title": "The Structure as Law and Order",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Piaget",
+      "cybernetics",
+      "self-regulation",
+      "feedback systems",
+      "positive feedback"
+     ]
+    },
+    {
+     "id": "W2606455460",
+     "year": 2015,
+     "title": "Going away from the “protocol culture”: Innovation, complexity and the need for a culture of variety",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "organizational culture",
+      "innovation",
+      "complexity",
+      "requisite variety",
+      "values"
+     ]
+    },
+    {
+     "id": "W2943190387",
+     "year": 2008,
+     "title": "복잡계로서의 조직에 대한 연구 :K기업의 사례를 중심으로",
+     "topic": "Organizational Learning and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "Viable System Model",
+      "law of requisite variety",
+      "knowledge management",
+      "organizational complexity",
+      "organizational cybernetics"
+     ]
+    },
+    {
+     "id": "W4210635973",
+     "year": 2026,
+     "title": "International Journal on Cybernetics & Informatics",
+     "topic": "Network Security and Intrusion Detection",
+     "field": "Computer Science",
+     "keywords": [
+      "Internet of Things security",
+      "intrusion detection systems",
+      "machine learning for intrusion detection",
+      "resource-constrained devices",
+      "data privacy"
+     ]
+    },
+    {
+     "id": "W2724260365",
+     "year": 2017,
+     "title": "REGULATIONS ON ROAD VEHICLE NOISE – TRENDS AND FUTURE ACTIVITIES",
+     "topic": "Vehicle Noise and Vibration Control",
+     "field": "Engineering",
+     "keywords": [
+      "road vehicle noise",
+      "noise regulation",
+      "noise emission standards",
+      "traffic noise",
+      "driver-vehicle interaction"
+     ]
+    },
+    {
+     "id": "W1018248789",
+     "year": 2014,
+     "title": "Digital Nuclear Shell Model",
+     "topic": "Nuclear physics research studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "shell model",
+      "magic numbers",
+      "three-dimensional harmonic oscillator",
+      "degeneracy",
+      "tetrahedral numbers"
+     ]
+    },
+    {
+     "id": "W419559856",
+     "year": 2008,
+     "title": "Paper empire: William Gaddis and the world system",
+     "topic": "Contemporary Literature and Criticism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "William Gaddis",
+      "world-system",
+      "modernist literature",
+      "postmodernism",
+      "science and literature"
+     ]
+    },
+    {
+     "id": "W1978860561",
+     "year": 2012,
+     "title": "Leonid Pavlovich Shil'nikov (obituary)",
+     "topic": "Biographical and Historical Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "dynamical systems theory",
+      "bifurcation theory"
+     ]
+    },
+    {
+     "id": "W4323268411",
+     "year": 2023,
+     "title": "Efficiency of technology for early identification of giftedness in children aged 6-7 through contemporary art",
+     "topic": "Education, Achievement, and Giftedness",
+     "field": "Psychology",
+     "keywords": [
+      "early identification of giftedness",
+      "contemporary art",
+      "art workshops",
+      "preschool children",
+      "music and mathematics"
+     ]
+    },
+    {
+     "id": "W7127615221",
+     "year": 2026,
+     "title": "Personal archive of the corresponding member Gheorghe Cealîi (1916-1996)",
+     "topic": "Digital and Traditional Archives Management",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "personal papers",
+      "archival inventory",
+      "static converters",
+      "hydrogenerators",
+      "synchronous compensators"
+     ]
+    },
+    {
+     "id": "W4412185116",
+     "year": 2025,
+     "title": "Editorial: Can technology save biodiversity?",
+     "topic": "Wildlife Ecology and Conservation",
+     "field": "Environmental Science",
+     "keywords": [
+      "biodiversity conservation",
+      "biodiversity monitoring",
+      "passive acoustic monitoring",
+      "remote sensing",
+      "biologgers"
+     ]
+    },
+    {
+     "id": "W3083207243",
+     "year": 2013,
+     "title": "Cybernetic Interaction, 'Genetic Assimilation', and Behaviour",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "genetic assimilation",
+      "behavior",
+      "evolution of behavior",
+      "organism-environment interaction"
+     ]
+    },
+    {
+     "id": "W114771357",
+     "year": 2010,
+     "title": "Совершенствование общей теории промышленного рыболовства",
+     "topic": "Fisheries and Aquaculture Studies",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "fisheries management",
+      "cybernetic approach"
+     ]
+    },
+    {
+     "id": "W2594119642",
+     "year": 2016,
+     "title": "Performing Environmental Textures – Intersected Bodies of Gutai and Metabolism (Japan, 1955–1972)",
+     "topic": "Architecture, Modernity, and Design",
+     "field": "Engineering",
+     "keywords": [
+      "metabolism",
+      "embodiment",
+      "Kenzo Tange",
+      "art and architecture",
+      "art and science"
+     ]
+    },
+    {
+     "id": "W2561648795",
+     "year": 2015,
+     "title": "Existence of arbitrarily long square-free words with one possible mismatch",
+     "topic": "semigroups and automata theory",
+     "field": "Computer Science",
+     "keywords": [
+      "square-free words",
+      "formal languages",
+      "combinatorics on words"
+     ]
+    },
+    {
+     "id": "W2351162751",
+     "year": 2004,
+     "title": "Modeling Methodology for the Ground-Based Flight Simulator",
+     "topic": "Simulation and Modeling Applications",
+     "field": "Engineering",
+     "keywords": [
+      "simulation modeling methodology",
+      "simulation validation",
+      "simulation credibility"
+     ]
+    }
+   ]
+  }
+ },
+ "(cybernetics OR cybernetic OR \"requisite variety\" OR \"circular causality\" OR \"viable system model\") NOT (\"Institute of Cybernetics\" OR \"Media Cybernetics\" OR \"Man and Cybernetics\" OR \"Department of Cybernetics\" OR \"Faculty of Cybernetics\" OR \"Cybernetics and Informatics\" OR \"Journal on Cybernetics\" OR \"Computer Science and Cybernetics\" OR \"Applied Mathematics and Cybernetics\" OR \"mathematical cybernetics\" OR \"cybernetic risk\" OR \"cybernetic modeling\" OR \"cybernetic model\")": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"circular causality\" OR stemmed \"requisite variety\" OR stemmed \"viable system model\" OR cybernetic OR cybernetics) NOT (stemmed \"Applied Mathematics and Cybernetics\" OR stemmed \"Computer Science and Cybernetics\" OR stemmed \"Cybernetics and Informatics\" OR stemmed \"Department of Cybernetics\" OR stemmed \"Faculty of Cybernetics\" OR stemmed \"Institute of Cybernetics\" OR stemmed \"Journal on Cybernetics\" OR stemmed \"Man and Cybernetics\" OR stemmed \"Media Cybernetics\" OR stemmed \"cybernetic model\" OR stemmed \"cybernetic modeling\" OR stemmed \"cybernetic risk\" OR stemmed \"mathematical cybernetics\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2033732092",
+     "year": 1952,
+     "title": "Cybernetics: Circular causal and feedback mechanisms in biological and social systems.",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "circular causality",
+      "feedback mechanisms",
+      "biological systems",
+      "social systems"
+     ]
+    },
+    {
+     "id": "W599317464",
+     "year": 1966,
+     "title": "AUTOMATIC COMPUTATION OF THE INERTIAL FORCE OF A SHIP WITH OPTIMUM MOTION ON A LIMITED DEPTH",
+     "topic": "Ship Hydrodynamics and Maneuverability",
+     "field": "Engineering",
+     "keywords": [
+      "variable depth"
+     ]
+    },
+    {
+     "id": "W2796896786",
+     "year": 1970,
+     "title": "Progress in Mathematics volume 3: Probability Theory, Mathematical Statistics, and Theoretical Cybernetics. Ed. R. V. Gamkrelidze; transi, anon. Pp.112. $15.00. 1969. (Plenum Press, New York.)",
+     "topic": "Probability and Statistical Research",
+     "field": "Mathematics",
+     "keywords": [
+      "probability theory",
+      "mathematical statistics"
+     ]
+    },
+    {
+     "id": "W592104474",
+     "year": 1963,
+     "title": "A structured approach to top management planning and control",
+     "topic": "Management Theory and Practice",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "top management",
+      "management planning",
+      "management control",
+      "structured approach",
+      "management systems"
+     ]
+    },
+    {
+     "id": "W2017212899",
+     "year": 1979,
+     "title": "On the User-Requisite Variety of Computer Application Software",
+     "topic": "Software Engineering Research",
+     "field": "Computer Science",
+     "keywords": [
+      "software maintenance",
+      "user requirements",
+      "data processing errors",
+      "omission errors",
+      "software metrics"
+     ]
+    },
+    {
+     "id": "W2031503326",
+     "year": 1977,
+     "title": "Comments on comments by Lee—Author's reply",
+     "topic": "Advanced Algebra and Logic",
+     "field": "Computer Science",
+     "keywords": [
+      "fuzzy logic",
+      "fuzzy sets",
+      "Boolean algebra",
+      "Kandel"
+     ]
+    },
+    {
+     "id": "W2434908194",
+     "year": 1965,
+     "title": "CYBERNETIC APPLICATIONS IN MEDICINE, I. MEDICAL MODEL-MAKING.",
+     "topic": "Technology and Human Factors in Education and Health",
+     "field": "Medicine",
+     "keywords": [
+      "cybernetics",
+      "medical modeling"
+     ]
+    },
+    {
+     "id": "W619763112",
+     "year": 1971,
+     "title": "\"CYBERNETIC ISLAND HANOVER\": A LARGE-SCALE TEST FOR THE RAILROAD TRANSPORT CONTROL",
+     "topic": "Railway Systems and Energy Efficiency",
+     "field": "Engineering",
+     "keywords": [
+      "train dispatching",
+      "marshalling yards",
+      "German Federal Railway",
+      "railway automation"
+     ]
+    },
+    {
+     "id": "W2119130593",
+     "year": 1964,
+     "title": "TEACHING AS A CONTROL-ENGINEERING PROCESS,",
+     "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+     "field": "Computer Science",
+     "keywords": [
+      "teaching machines",
+      "adaptive control",
+      "human learning process",
+      "cybernetics",
+      "dynamic stability"
+     ]
+    },
+    {
+     "id": "W654633701",
+     "year": 1961,
+     "title": "Problems in Cybernetics",
+     "topic": "Research, Science, and Academia",
+     "field": "Decision Sciences",
+     "keywords": [
+      "cybernetics",
+      "biochemistry research",
+      "research organization",
+      "research funding",
+      "Biochemical Society"
+     ]
+    },
+    {
+     "id": "W2412048777",
+     "year": 1969,
+     "title": "[On the use of cybernetics in the diagnosis of diseases of the oculomotor apparatus].",
+     "topic": "Vestibular and auditory disorders",
+     "field": "Neuroscience",
+     "keywords": [
+      "cybernetics",
+      "ophthalmic diagnosis",
+      "eye movement disorders"
+     ]
+    },
+    {
+     "id": "W2020198275",
+     "year": 1972,
+     "title": "INFORMATION PROCESSING AND MIND—BRAIN IDENTITY",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "mind-brain identity",
+      "consciousness",
+      "information processing",
+      "cybernetics",
+      "negative feedback"
+     ]
+    },
+    {
+     "id": "W2463075870",
+     "year": 1978,
+     "title": "Simulation of Free Will",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "machine autonomy",
+      "Darwinian evolution"
+     ]
+    },
+    {
+     "id": "W89280711",
+     "year": 1967,
+     "title": "Cybernetic problems of learning",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "learning",
+      "learning theory"
+     ]
+    },
+    {
+     "id": "W2246115807",
+     "year": 1961,
+     "title": "[Moral reverberations of cybernetic medicine].",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "bioethics",
+      "medical ethics",
+      "artificial intelligence in healthcare",
+      "ethical implications"
+     ]
+    },
+    {
+     "id": "W4234473509",
+     "year": 1952,
+     "title": "Book received at the editorial office",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "parenting",
+      "child development",
+      "Margaret Mead",
+      "comparative neuroanatomy"
+     ]
+    },
+    {
+     "id": "W4239602991",
+     "year": 1978,
+     "title": "Introduction",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "trees",
+      "graph theory",
+      "dichotomous key",
+      "genealogical charts",
+      "decision-making"
+     ]
+    },
+    {
+     "id": "W4245564693",
+     "year": 1955,
+     "title": "Cybernetics",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics"
+     ]
+    },
+    {
+     "id": "W789679354",
+     "year": 1972,
+     "title": "Outline of Future Prospects",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "future prospects"
+     ]
+    },
+    {
+     "id": "W2413589222",
+     "year": 1978,
+     "title": "[Fundamental problems of ageing (author's transl)].",
+     "topic": "Genetics, Aging, and Longevity in Model Organisms",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "aging",
+      "cell dehydration",
+      "second law of thermodynamics",
+      "cybernetic model",
+      "differential equations"
+     ]
+    },
+    {
+     "id": "W2398129337",
+     "year": 1954,
+     "title": "Cybernetics and the psyche.",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "psyche",
+      "mind"
+     ]
+    },
+    {
+     "id": "W2992477813",
+     "year": 1979,
+     "title": "The search for extraterrestrial intelligence - A cybernetics viewpoint",
+     "topic": "Space Science and Extraterrestrial Life",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "SETI",
+      "cybernetics",
+      "artificial intelligence",
+      "extraterrestrial intelligence"
+     ]
+    },
+    {
+     "id": "W4236283238",
+     "year": 1973,
+     "title": "Conference news: International Congress of Cybernetics and Systems",
+     "topic": "Industrial Automation and Control Systems",
+     "field": "Engineering",
+     "keywords": [
+      "real-time programming",
+      "problem-oriented languages",
+      "distributed control systems",
+      "chemical process control",
+      "software maintainability"
+     ]
+    },
+    {
+     "id": "W2577937628",
+     "year": 1971,
+     "title": "I. THE FAILURE OF FRUITFUL BEGINNINGS Norbert Wiener never left any doubt that before him other scientists and among them Russian researchers had accomplished pioneering work in many questions of the new science.",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Norbert Wiener",
+      "Soviet cybernetics",
+      "history of cybernetics",
+      "praxeology",
+      "Ivan Pavlov"
+     ]
+    },
+    {
+     "id": "W1992969858",
+     "year": 1973,
+     "title": "Dynamic analyses of hybrid bio/mechanical networks with feedback characterization",
+     "topic": "Mechanics and Biomechanics Studies",
+     "field": "Engineering",
+     "keywords": [
+      "dynamic analysis",
+      "diakoptics",
+      "human leg",
+      "dynamic feedback",
+      "initial conditions"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"circular causality\" OR stemmed \"requisite variety\" OR stemmed \"viable system model\" OR cybernetic OR cybernetics) NOT (stemmed \"Applied Mathematics and Cybernetics\" OR stemmed \"Computer Science and Cybernetics\" OR stemmed \"Cybernetics and Informatics\" OR stemmed \"Department of Cybernetics\" OR stemmed \"Faculty of Cybernetics\" OR stemmed \"Institute of Cybernetics\" OR stemmed \"Journal on Cybernetics\" OR stemmed \"Man and Cybernetics\" OR stemmed \"Media Cybernetics\" OR stemmed \"cybernetic model\" OR stemmed \"cybernetic modeling\" OR stemmed \"cybernetic risk\" OR stemmed \"mathematical cybernetics\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2225719295",
+     "year": 1996,
+     "title": "[A CYBERNETIC METHOD OF DETERMINATION OF THE SEVERITY OF THE CONDITION AND PROGNOSIS IN BURNS].",
+     "topic": "Burn Injury Management and Outcomes",
+     "field": "Medicine",
+     "keywords": [
+      "burns",
+      "burn severity assessment",
+      "prognosis"
+     ]
+    },
+    {
+     "id": "W7131971370",
+     "year": 1981,
+     "title": "Proc. Of international congress on cybernetics. Mexico",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics"
+     ]
+    },
+    {
+     "id": "W4254285570",
+     "year": 1993,
+     "title": "A Tribute to Stafford Beer: Reflections and Reminiscences",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "Stafford Beer",
+      "cybernetics",
+      "systems thinking",
+      "systems theory",
+      "personal reminiscence"
+     ]
+    },
+    {
+     "id": "W642599771",
+     "year": 1990,
+     "title": "Organizational Cybernetics and Business Policy: System Design for Performance Control",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "organizational cybernetics",
+      "business policy",
+      "system design",
+      "performance control",
+      "organizational control"
+     ]
+    },
+    {
+     "id": "W2008900150",
+     "year": 1988,
+     "title": "Kants Problem der Realisierungsbedingungen organischer Zweckmäßigkeit und seine systemtheoretische Auflösung",
+     "topic": "Kantian Philosophy and Modern Interpretations",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Immanuel Kant",
+      "self-regulating systems",
+      "self-reference",
+      "cybernetics",
+      "systems theory"
+     ]
+    },
+    {
+     "id": "W97521414",
+     "year": 1996,
+     "title": "The Planning and Scheduling of Production Systems",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "production planning",
+      "production scheduling",
+      "production systems",
+      "sustainable growth",
+      "quality of life"
+     ]
+    },
+    {
+     "id": "W7164091207",
+     "year": 1992,
+     "title": "Autonomy",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "autonomy",
+      "myth",
+      "creation of man",
+      "human knowledge",
+      "systems theory"
+     ]
+    },
+    {
+     "id": "W1508615050",
+     "year": 1997,
+     "title": "The implementation of technologies in intensive care units : ambiguity, uncertainty and organizational reactions",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "technology implementation",
+      "intensive care unit",
+      "organizational equilibrium",
+      "requisite variety",
+      "state-space model"
+     ]
+    },
+    {
+     "id": "W129829236",
+     "year": 1986,
+     "title": "高齢者の行動特性値(Cybernetic Control Number)の基礎的検討",
+     "topic": "Balance, Gait, and Falls Prevention",
+     "field": "Health Professions",
+     "keywords": [
+      "older adults",
+      "behavioral characteristics",
+      "aging"
+     ]
+    },
+    {
+     "id": "W2063128952",
+     "year": 1996,
+     "title": "Robot assistants: Applications and evolution",
+     "topic": "Robotics and Automated Systems",
+     "field": "Engineering",
+     "keywords": [
+      "service robots",
+      "human-robot interaction",
+      "human-robot symbiosis",
+      "mobile robots"
+     ]
+    },
+    {
+     "id": "W2403013349",
+     "year": 1982,
+     "title": "[The modelling of growth processes].",
+     "topic": "Agriculture, Soil, Plant Science",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "growth models",
+      "growth curves",
+      "analog computer simulation",
+      "cybernetic model",
+      "human growth"
+     ]
+    },
+    {
+     "id": "W2178952880",
+     "year": 1998,
+     "title": "In the Garden of Forking Paths",
+     "topic": "Cultural Insights and Digital Impacts",
+     "field": "Computer Science",
+     "keywords": [
+      "hypertext",
+      "interactivity",
+      "online communities",
+      "hypertext reading",
+      "non-linear reading"
+     ]
+    },
+    {
+     "id": "W2491344717",
+     "year": 1982,
+     "title": "Toward a new ministerial structure",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "industrial management",
+      "rationalization",
+      "centralization",
+      "bureaucratic model",
+      "management cybernetics"
+     ]
+    },
+    {
+     "id": "W4237434953",
+     "year": 1998,
+     "title": "Book Review",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "trauma",
+      "posttraumatic growth",
+      "psychological change",
+      "suffering",
+      "therapeutic narrative"
+     ]
+    },
+    {
+     "id": "W283484750",
+     "year": 1995,
+     "title": "Democratization and the Information Revolution: A Global Analysis for the 1980s",
+     "topic": "Political Conflict and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "democratization",
+      "information technology",
+      "information revolution",
+      "cross-national comparison",
+      "1980s"
+     ]
+    },
+    {
+     "id": "W2317716628",
+     "year": 1985,
+     "title": "Public Sector Management, Systems, and Ethics.",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "public administration",
+      "organizational redesign",
+      "general systems theory",
+      "requisite variety",
+      "organizational crisis"
+     ]
+    },
+    {
+     "id": "W4234411223",
+     "year": 1996,
+     "title": "Diary of events",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "scientific conferences",
+      "conferences",
+      "image processing",
+      "smart structures",
+      "electron microscopy"
+     ]
+    },
+    {
+     "id": "W92660965",
+     "year": 1986,
+     "title": "Second Order Cybernetics in the Soviet Union and the West",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "second-order cybernetics",
+      "self-objectification",
+      "Soviet cybernetics",
+      "cognitive research"
+     ]
+    },
+    {
+     "id": "W2287421790",
+     "year": 1986,
+     "title": "The Cell-to-Cell Membrane Channel",
+     "topic": "Ion channel regulation and function",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "membrane fusion",
+      "intercellular communication",
+      "multicellular organization"
+     ]
+    },
+    {
+     "id": "W1981251982",
+     "year": 1990,
+     "title": "Cybernetic Issues in Interactive Performance Systems",
+     "topic": "Music Technology and Sound Studies",
+     "field": "Computer Science",
+     "keywords": [
+      "cybernetics",
+      "computer music",
+      "human-computer interaction"
+     ]
+    },
+    {
+     "id": "W4240473781",
+     "year": 1991,
+     "title": "BOOK REVIEWS",
+     "topic": "Management Theory and Practice",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "human resource management",
+      "operations management",
+      "problem management",
+      "systems theory",
+      "Viable System Model"
+     ]
+    },
+    {
+     "id": "W2034084678",
+     "year": 1990,
+     "title": "Cybernetics: a New Liberal Arts Course",
+     "topic": "Interdisciplinary Studies: Technology, Society, and Humanities",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "liberal arts curriculum",
+      "interdisciplinary teaching",
+      "course design"
+     ]
+    },
+    {
+     "id": "W1975870524",
+     "year": 1990,
+     "title": "How Colleges Work: The Cybernetics of Academic Organization and Leadership.",
+     "topic": "Higher Education Governance and Development",
+     "field": "Social Sciences",
+     "keywords": [
+      "university governance",
+      "academic leadership",
+      "academic organization",
+      "cybernetics",
+      "university administration"
+     ]
+    },
+    {
+     "id": "W2167266355",
+     "year": 1991,
+     "title": "Requisite Variety and Its Implications for the Control of Complex Systems",
+     "topic": "Diverse Interdisciplinary Research Studies",
+     "field": "Computer Science",
+     "keywords": [
+      "requisite variety",
+      "law of requisite variety",
+      "complex systems control",
+      "biological regulation",
+      "error correction"
+     ]
+    },
+    {
+     "id": "W2019658020",
+     "year": 1996,
+     "title": "Computation of inverse dynamics for the control of movements",
+     "topic": "Motor Control and Adaptation",
+     "field": "Neuroscience",
+     "keywords": [
+      "inverse dynamics",
+      "motor control",
+      "cerebellum",
+      "inferior olive",
+      "climbing fibers"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"circular causality\" OR stemmed \"requisite variety\" OR stemmed \"viable system model\" OR cybernetic OR cybernetics) NOT (stemmed \"Applied Mathematics and Cybernetics\" OR stemmed \"Computer Science and Cybernetics\" OR stemmed \"Cybernetics and Informatics\" OR stemmed \"Department of Cybernetics\" OR stemmed \"Faculty of Cybernetics\" OR stemmed \"Institute of Cybernetics\" OR stemmed \"Journal on Cybernetics\" OR stemmed \"Man and Cybernetics\" OR stemmed \"Media Cybernetics\" OR stemmed \"cybernetic model\" OR stemmed \"cybernetic modeling\" OR stemmed \"cybernetic risk\" OR stemmed \"mathematical cybernetics\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2782094748",
+     "year": 2017,
+     "title": "Indicators of Success: Using Information and Learning to Support an Effective Performance Audit Function",
+     "topic": "Evaluation and Performance Assessment",
+     "field": "Decision Sciences",
+     "keywords": [
+      "performance audit",
+      "National Audit Office",
+      "audit effectiveness",
+      "evaluative information",
+      "cognitive learning"
+     ]
+    },
+    {
+     "id": "W2396998916",
+     "year": 2008,
+     "title": "Emergence and Downward Causation in Contemporary Artificial Agents: Implications for their Autonomy and Some Design Guidelines.",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "artificial agents",
+      "emergence",
+      "downward causation",
+      "autonomy",
+      "second-order cybernetics"
+     ]
+    },
+    {
+     "id": "W7217717685",
+     "year": 2013,
+     "title": "Nachhaltige Transformationen von Wasserversorgungs-Regimen. Das Cuvelai-Etosha-Becken im zentralen Norden Namibias.",
+     "topic": "Water resources management and optimization",
+     "field": "Engineering",
+     "keywords": [
+      "socio-technical systems",
+      "systemic change",
+      "sustainability transformation",
+      "water resources management",
+      "Kunene River"
+     ]
+    },
+    {
+     "id": "W2107085004",
+     "year": 2013,
+     "title": "Introduction to Recent Developments in Living Technology",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "living technology",
+      "autonomy",
+      "homeostasis",
+      "robustness",
+      "adaptability"
+     ]
+    },
+    {
+     "id": "W2301190994",
+     "year": 2016,
+     "title": "The MCS package in a non-budgeting organisation: a case study of Mainfreight",
+     "topic": "Accounting and Organizational Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "management control systems",
+      "beyond budgeting",
+      "logistics companies",
+      "organizational culture",
+      "administrative control system"
+     ]
+    },
+    {
+     "id": "W7166684452",
+     "year": 2026,
+     "title": "Innovations in intellectual and human capital management: aspects of sustainable enterprise development and marketing strategies’ effectiveness",
+     "topic": "Intellectual Capital and Performance Analysis",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "intellectual capital management",
+      "human capital management",
+      "sustainable enterprise development",
+      "sustainable marketing",
+      "ESG"
+     ]
+    },
+    {
+     "id": "W4393241411",
+     "year": 2024,
+     "title": "What Is Artificial Life Today, and Where Should It Go?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "concept of life",
+      "digital evolution",
+      "philosophy of biology"
+     ]
+    },
+    {
+     "id": "W2141341563",
+     "year": 2008,
+     "title": "Application of Law of Requisite Variety in Inter-Organizational Information Processing Management",
+     "topic": "Management Theory and Practice",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "law of requisite variety",
+      "environmental uncertainty",
+      "manufacturing companies"
+     ]
+    },
+    {
+     "id": "W4247653796",
+     "year": 2013,
+     "title": "The Structure as Law and Order",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Piaget",
+      "cybernetics",
+      "self-regulation",
+      "feedback systems",
+      "positive feedback"
+     ]
+    },
+    {
+     "id": "W2606455460",
+     "year": 2015,
+     "title": "Going away from the “protocol culture”: Innovation, complexity and the need for a culture of variety",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "organizational culture",
+      "innovation",
+      "complexity",
+      "requisite variety",
+      "values"
+     ]
+    },
+    {
+     "id": "W2943190387",
+     "year": 2008,
+     "title": "복잡계로서의 조직에 대한 연구 :K기업의 사례를 중심으로",
+     "topic": "Organizational Learning and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "Viable System Model",
+      "law of requisite variety",
+      "knowledge management",
+      "organizational complexity",
+      "organizational cybernetics"
+     ]
+    },
+    {
+     "id": "W2724260365",
+     "year": 2017,
+     "title": "REGULATIONS ON ROAD VEHICLE NOISE – TRENDS AND FUTURE ACTIVITIES",
+     "topic": "Vehicle Noise and Vibration Control",
+     "field": "Engineering",
+     "keywords": [
+      "road vehicle noise",
+      "noise regulation",
+      "noise emission standards",
+      "traffic noise",
+      "driver-vehicle interaction"
+     ]
+    },
+    {
+     "id": "W1018248789",
+     "year": 2014,
+     "title": "Digital Nuclear Shell Model",
+     "topic": "Nuclear physics research studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "shell model",
+      "magic numbers",
+      "three-dimensional harmonic oscillator",
+      "degeneracy",
+      "tetrahedral numbers"
+     ]
+    },
+    {
+     "id": "W419559856",
+     "year": 2008,
+     "title": "Paper empire: William Gaddis and the world system",
+     "topic": "Contemporary Literature and Criticism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "William Gaddis",
+      "world-system",
+      "modernist literature",
+      "postmodernism",
+      "science and literature"
+     ]
+    },
+    {
+     "id": "W4323268411",
+     "year": 2023,
+     "title": "Efficiency of technology for early identification of giftedness in children aged 6-7 through contemporary art",
+     "topic": "Education, Achievement, and Giftedness",
+     "field": "Psychology",
+     "keywords": [
+      "early identification of giftedness",
+      "contemporary art",
+      "art workshops",
+      "preschool children",
+      "music and mathematics"
+     ]
+    },
+    {
+     "id": "W7127615221",
+     "year": 2026,
+     "title": "Personal archive of the corresponding member Gheorghe Cealîi (1916-1996)",
+     "topic": "Digital and Traditional Archives Management",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "personal papers",
+      "archival inventory",
+      "static converters",
+      "hydrogenerators",
+      "synchronous compensators"
+     ]
+    },
+    {
+     "id": "W4412185116",
+     "year": 2025,
+     "title": "Editorial: Can technology save biodiversity?",
+     "topic": "Wildlife Ecology and Conservation",
+     "field": "Environmental Science",
+     "keywords": [
+      "biodiversity conservation",
+      "biodiversity monitoring",
+      "passive acoustic monitoring",
+      "remote sensing",
+      "biologgers"
+     ]
+    },
+    {
+     "id": "W3083207243",
+     "year": 2013,
+     "title": "Cybernetic Interaction, 'Genetic Assimilation', and Behaviour",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "genetic assimilation",
+      "behavior",
+      "evolution of behavior",
+      "organism-environment interaction"
+     ]
+    },
+    {
+     "id": "W114771357",
+     "year": 2010,
+     "title": "Совершенствование общей теории промышленного рыболовства",
+     "topic": "Fisheries and Aquaculture Studies",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "fisheries management",
+      "cybernetic approach"
+     ]
+    },
+    {
+     "id": "W2594119642",
+     "year": 2016,
+     "title": "Performing Environmental Textures – Intersected Bodies of Gutai and Metabolism (Japan, 1955–1972)",
+     "topic": "Architecture, Modernity, and Design",
+     "field": "Engineering",
+     "keywords": [
+      "metabolism",
+      "embodiment",
+      "Kenzo Tange",
+      "art and architecture",
+      "art and science"
+     ]
+    },
+    {
+     "id": "W2351162751",
+     "year": 2004,
+     "title": "Modeling Methodology for the Ground-Based Flight Simulator",
+     "topic": "Simulation and Modeling Applications",
+     "field": "Engineering",
+     "keywords": [
+      "simulation modeling methodology",
+      "simulation validation",
+      "simulation credibility"
+     ]
+    },
+    {
+     "id": "W7169834224",
+     "year": 2026,
+     "title": "IEEE Vancouver Joint Control, Robotics and Cybernetics Chapter [Member Activities]",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "control systems",
+      "robotics",
+      "cybernetics"
+     ]
+    },
+    {
+     "id": "W7220174129",
+     "year": 2025,
+     "title": "APPLYING CYBERNETIC PRINCIPLES TO ENHANCE PRODUCTIVITY EFFICIENCY IN NIGERIAN DOMESTIC AIRLINES: A SYSTEMS APPROACH",
+     "topic": "Aviation Industry Analysis and Trends",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "cybernetics",
+      "complex adaptive systems",
+      "feedback loops",
+      "homeostasis",
+      "adaptive control"
+     ]
+    },
+    {
+     "id": "W2401102516",
+     "year": 2006,
+     "title": "Dark Hero of the Information Age: In Search of Norbert Wiener, Father of Cybernetics.",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Norbert Wiener",
+      "cybernetics",
+      "history of cybernetics",
+      "information age"
+     ]
+    },
+    {
+     "id": "W2972970200",
+     "year": 2012,
+     "title": "Towards the Cybernetic Mind",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "human-technology interface",
+      "neuroplasticity",
+      "human enhancement",
+      "tool use",
+      "human capacity"
+     ]
+    }
+   ]
+  }
+ },
+ "(cybernetics OR cybernetic OR \"requisite variety\" OR \"circular causality\" OR \"viable system model\") NOT (\"Institute of Cybernetics\" OR \"Media Cybernetics\" OR \"Man and Cybernetics\" OR \"Department of Cybernetics\" OR \"Faculty of Cybernetics\" OR \"Cybernetics and Informatics\" OR \"Journal on Cybernetics\" OR \"Computer Science and Cybernetics\" OR \"Applied Mathematics and Cybernetics\" OR \"Robotics and Cybernetics\" OR \"mathematical cybernetics\" OR \"cybernetic risk\" OR \"cybernetic modeling\" OR \"cybernetic model\" OR \"cybernetic controls\" OR \"Cross Ref\")": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"circular causality\" OR stemmed \"requisite variety\" OR stemmed \"viable system model\" OR cybernetic OR cybernetics) NOT (stemmed \"Applied Mathematics and Cybernetics\" OR stemmed \"Computer Science and Cybernetics\" OR stemmed \"Cross Ref\" OR stemmed \"Cybernetics and Informatics\" OR stemmed \"Department of Cybernetics\" OR stemmed \"Faculty of Cybernetics\" OR stemmed \"Institute of Cybernetics\" OR stemmed \"Journal on Cybernetics\" OR stemmed \"Man and Cybernetics\" OR stemmed \"Media Cybernetics\" OR stemmed \"Robotics and Cybernetics\" OR stemmed \"cybernetic controls\" OR stemmed \"cybernetic model\" OR stemmed \"cybernetic modeling\" OR stemmed \"cybernetic risk\" OR stemmed \"mathematical cybernetics\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2033732092",
+     "year": 1952,
+     "title": "Cybernetics: Circular causal and feedback mechanisms in biological and social systems.",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "circular causality",
+      "feedback mechanisms",
+      "biological systems",
+      "social systems"
+     ]
+    },
+    {
+     "id": "W599317464",
+     "year": 1966,
+     "title": "AUTOMATIC COMPUTATION OF THE INERTIAL FORCE OF A SHIP WITH OPTIMUM MOTION ON A LIMITED DEPTH",
+     "topic": "Ship Hydrodynamics and Maneuverability",
+     "field": "Engineering",
+     "keywords": [
+      "variable depth"
+     ]
+    },
+    {
+     "id": "W2796896786",
+     "year": 1970,
+     "title": "Progress in Mathematics volume 3: Probability Theory, Mathematical Statistics, and Theoretical Cybernetics. Ed. R. V. Gamkrelidze; transi, anon. Pp.112. $15.00. 1969. (Plenum Press, New York.)",
+     "topic": "Probability and Statistical Research",
+     "field": "Mathematics",
+     "keywords": [
+      "probability theory",
+      "mathematical statistics"
+     ]
+    },
+    {
+     "id": "W592104474",
+     "year": 1963,
+     "title": "A structured approach to top management planning and control",
+     "topic": "Management Theory and Practice",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "top management",
+      "management planning",
+      "management control",
+      "structured approach",
+      "management systems"
+     ]
+    },
+    {
+     "id": "W2017212899",
+     "year": 1979,
+     "title": "On the User-Requisite Variety of Computer Application Software",
+     "topic": "Software Engineering Research",
+     "field": "Computer Science",
+     "keywords": [
+      "software maintenance",
+      "user requirements",
+      "data processing errors",
+      "omission errors",
+      "software metrics"
+     ]
+    },
+    {
+     "id": "W2031503326",
+     "year": 1977,
+     "title": "Comments on comments by Lee—Author's reply",
+     "topic": "Advanced Algebra and Logic",
+     "field": "Computer Science",
+     "keywords": [
+      "fuzzy logic",
+      "fuzzy sets",
+      "Boolean algebra",
+      "Kandel"
+     ]
+    },
+    {
+     "id": "W2434908194",
+     "year": 1965,
+     "title": "CYBERNETIC APPLICATIONS IN MEDICINE, I. MEDICAL MODEL-MAKING.",
+     "topic": "Technology and Human Factors in Education and Health",
+     "field": "Medicine",
+     "keywords": [
+      "cybernetics",
+      "medical modeling"
+     ]
+    },
+    {
+     "id": "W619763112",
+     "year": 1971,
+     "title": "\"CYBERNETIC ISLAND HANOVER\": A LARGE-SCALE TEST FOR THE RAILROAD TRANSPORT CONTROL",
+     "topic": "Railway Systems and Energy Efficiency",
+     "field": "Engineering",
+     "keywords": [
+      "train dispatching",
+      "marshalling yards",
+      "German Federal Railway",
+      "railway automation"
+     ]
+    },
+    {
+     "id": "W2119130593",
+     "year": 1964,
+     "title": "TEACHING AS A CONTROL-ENGINEERING PROCESS,",
+     "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+     "field": "Computer Science",
+     "keywords": [
+      "teaching machines",
+      "adaptive control",
+      "human learning process",
+      "cybernetics",
+      "dynamic stability"
+     ]
+    },
+    {
+     "id": "W654633701",
+     "year": 1961,
+     "title": "Problems in Cybernetics",
+     "topic": "Research, Science, and Academia",
+     "field": "Decision Sciences",
+     "keywords": [
+      "cybernetics",
+      "biochemistry research",
+      "research organization",
+      "research funding",
+      "Biochemical Society"
+     ]
+    },
+    {
+     "id": "W2412048777",
+     "year": 1969,
+     "title": "[On the use of cybernetics in the diagnosis of diseases of the oculomotor apparatus].",
+     "topic": "Vestibular and auditory disorders",
+     "field": "Neuroscience",
+     "keywords": [
+      "cybernetics",
+      "ophthalmic diagnosis",
+      "eye movement disorders"
+     ]
+    },
+    {
+     "id": "W2020198275",
+     "year": 1972,
+     "title": "INFORMATION PROCESSING AND MIND—BRAIN IDENTITY",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "mind-brain identity",
+      "consciousness",
+      "information processing",
+      "cybernetics",
+      "negative feedback"
+     ]
+    },
+    {
+     "id": "W2463075870",
+     "year": 1978,
+     "title": "Simulation of Free Will",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "machine autonomy",
+      "Darwinian evolution"
+     ]
+    },
+    {
+     "id": "W89280711",
+     "year": 1967,
+     "title": "Cybernetic problems of learning",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "learning",
+      "learning theory"
+     ]
+    },
+    {
+     "id": "W2246115807",
+     "year": 1961,
+     "title": "[Moral reverberations of cybernetic medicine].",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "bioethics",
+      "medical ethics",
+      "artificial intelligence in healthcare",
+      "ethical implications"
+     ]
+    },
+    {
+     "id": "W4234473509",
+     "year": 1952,
+     "title": "Book received at the editorial office",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "parenting",
+      "child development",
+      "Margaret Mead",
+      "comparative neuroanatomy"
+     ]
+    },
+    {
+     "id": "W4239602991",
+     "year": 1978,
+     "title": "Introduction",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "trees",
+      "graph theory",
+      "dichotomous key",
+      "genealogical charts",
+      "decision-making"
+     ]
+    },
+    {
+     "id": "W4245564693",
+     "year": 1955,
+     "title": "Cybernetics",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics"
+     ]
+    },
+    {
+     "id": "W789679354",
+     "year": 1972,
+     "title": "Outline of Future Prospects",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "future prospects"
+     ]
+    },
+    {
+     "id": "W2413589222",
+     "year": 1978,
+     "title": "[Fundamental problems of ageing (author's transl)].",
+     "topic": "Genetics, Aging, and Longevity in Model Organisms",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "aging",
+      "cell dehydration",
+      "second law of thermodynamics",
+      "cybernetic model",
+      "differential equations"
+     ]
+    },
+    {
+     "id": "W2398129337",
+     "year": 1954,
+     "title": "Cybernetics and the psyche.",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "psyche",
+      "mind"
+     ]
+    },
+    {
+     "id": "W2992477813",
+     "year": 1979,
+     "title": "The search for extraterrestrial intelligence - A cybernetics viewpoint",
+     "topic": "Space Science and Extraterrestrial Life",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "SETI",
+      "cybernetics",
+      "artificial intelligence",
+      "extraterrestrial intelligence"
+     ]
+    },
+    {
+     "id": "W4236283238",
+     "year": 1973,
+     "title": "Conference news: International Congress of Cybernetics and Systems",
+     "topic": "Industrial Automation and Control Systems",
+     "field": "Engineering",
+     "keywords": [
+      "real-time programming",
+      "problem-oriented languages",
+      "distributed control systems",
+      "chemical process control",
+      "software maintainability"
+     ]
+    },
+    {
+     "id": "W2577937628",
+     "year": 1971,
+     "title": "I. THE FAILURE OF FRUITFUL BEGINNINGS Norbert Wiener never left any doubt that before him other scientists and among them Russian researchers had accomplished pioneering work in many questions of the new science.",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Norbert Wiener",
+      "Soviet cybernetics",
+      "history of cybernetics",
+      "praxeology",
+      "Ivan Pavlov"
+     ]
+    },
+    {
+     "id": "W1992969858",
+     "year": 1973,
+     "title": "Dynamic analyses of hybrid bio/mechanical networks with feedback characterization",
+     "topic": "Mechanics and Biomechanics Studies",
+     "field": "Engineering",
+     "keywords": [
+      "dynamic analysis",
+      "diakoptics",
+      "human leg",
+      "dynamic feedback",
+      "initial conditions"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"circular causality\" OR stemmed \"requisite variety\" OR stemmed \"viable system model\" OR cybernetic OR cybernetics) NOT (stemmed \"Applied Mathematics and Cybernetics\" OR stemmed \"Computer Science and Cybernetics\" OR stemmed \"Cross Ref\" OR stemmed \"Cybernetics and Informatics\" OR stemmed \"Department of Cybernetics\" OR stemmed \"Faculty of Cybernetics\" OR stemmed \"Institute of Cybernetics\" OR stemmed \"Journal on Cybernetics\" OR stemmed \"Man and Cybernetics\" OR stemmed \"Media Cybernetics\" OR stemmed \"Robotics and Cybernetics\" OR stemmed \"cybernetic controls\" OR stemmed \"cybernetic model\" OR stemmed \"cybernetic modeling\" OR stemmed \"cybernetic risk\" OR stemmed \"mathematical cybernetics\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2225719295",
+     "year": 1996,
+     "title": "[A CYBERNETIC METHOD OF DETERMINATION OF THE SEVERITY OF THE CONDITION AND PROGNOSIS IN BURNS].",
+     "topic": "Burn Injury Management and Outcomes",
+     "field": "Medicine",
+     "keywords": [
+      "burns",
+      "burn severity assessment",
+      "prognosis"
+     ]
+    },
+    {
+     "id": "W7131971370",
+     "year": 1981,
+     "title": "Proc. Of international congress on cybernetics. Mexico",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics"
+     ]
+    },
+    {
+     "id": "W4254285570",
+     "year": 1993,
+     "title": "A Tribute to Stafford Beer: Reflections and Reminiscences",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "Stafford Beer",
+      "cybernetics",
+      "systems thinking",
+      "systems theory",
+      "personal reminiscence"
+     ]
+    },
+    {
+     "id": "W642599771",
+     "year": 1990,
+     "title": "Organizational Cybernetics and Business Policy: System Design for Performance Control",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "organizational cybernetics",
+      "business policy",
+      "system design",
+      "performance control",
+      "organizational control"
+     ]
+    },
+    {
+     "id": "W2008900150",
+     "year": 1988,
+     "title": "Kants Problem der Realisierungsbedingungen organischer Zweckmäßigkeit und seine systemtheoretische Auflösung",
+     "topic": "Kantian Philosophy and Modern Interpretations",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Immanuel Kant",
+      "self-regulating systems",
+      "self-reference",
+      "cybernetics",
+      "systems theory"
+     ]
+    },
+    {
+     "id": "W97521414",
+     "year": 1996,
+     "title": "The Planning and Scheduling of Production Systems",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "production planning",
+      "production scheduling",
+      "production systems",
+      "sustainable growth",
+      "quality of life"
+     ]
+    },
+    {
+     "id": "W7164091207",
+     "year": 1992,
+     "title": "Autonomy",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "autonomy",
+      "myth",
+      "creation of man",
+      "human knowledge",
+      "systems theory"
+     ]
+    },
+    {
+     "id": "W1508615050",
+     "year": 1997,
+     "title": "The implementation of technologies in intensive care units : ambiguity, uncertainty and organizational reactions",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "technology implementation",
+      "intensive care unit",
+      "organizational equilibrium",
+      "requisite variety",
+      "state-space model"
+     ]
+    },
+    {
+     "id": "W2063128952",
+     "year": 1996,
+     "title": "Robot assistants: Applications and evolution",
+     "topic": "Robotics and Automated Systems",
+     "field": "Engineering",
+     "keywords": [
+      "service robots",
+      "human-robot interaction",
+      "human-robot symbiosis",
+      "mobile robots"
+     ]
+    },
+    {
+     "id": "W2403013349",
+     "year": 1982,
+     "title": "[The modelling of growth processes].",
+     "topic": "Agriculture, Soil, Plant Science",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "growth models",
+      "growth curves",
+      "analog computer simulation",
+      "cybernetic model",
+      "human growth"
+     ]
+    },
+    {
+     "id": "W2178952880",
+     "year": 1998,
+     "title": "In the Garden of Forking Paths",
+     "topic": "Cultural Insights and Digital Impacts",
+     "field": "Computer Science",
+     "keywords": [
+      "hypertext",
+      "interactivity",
+      "online communities",
+      "hypertext reading",
+      "non-linear reading"
+     ]
+    },
+    {
+     "id": "W2491344717",
+     "year": 1982,
+     "title": "Toward a new ministerial structure",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "industrial management",
+      "rationalization",
+      "centralization",
+      "bureaucratic model",
+      "management cybernetics"
+     ]
+    },
+    {
+     "id": "W4237434953",
+     "year": 1998,
+     "title": "Book Review",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "trauma",
+      "posttraumatic growth",
+      "psychological change",
+      "suffering",
+      "therapeutic narrative"
+     ]
+    },
+    {
+     "id": "W283484750",
+     "year": 1995,
+     "title": "Democratization and the Information Revolution: A Global Analysis for the 1980s",
+     "topic": "Political Conflict and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "democratization",
+      "information technology",
+      "information revolution",
+      "cross-national comparison",
+      "1980s"
+     ]
+    },
+    {
+     "id": "W2317716628",
+     "year": 1985,
+     "title": "Public Sector Management, Systems, and Ethics.",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "public administration",
+      "organizational redesign",
+      "general systems theory",
+      "requisite variety",
+      "organizational crisis"
+     ]
+    },
+    {
+     "id": "W4234411223",
+     "year": 1996,
+     "title": "Diary of events",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "scientific conferences",
+      "conferences",
+      "image processing",
+      "smart structures",
+      "electron microscopy"
+     ]
+    },
+    {
+     "id": "W92660965",
+     "year": 1986,
+     "title": "Second Order Cybernetics in the Soviet Union and the West",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "second-order cybernetics",
+      "self-objectification",
+      "Soviet cybernetics",
+      "cognitive research"
+     ]
+    },
+    {
+     "id": "W2287421790",
+     "year": 1986,
+     "title": "The Cell-to-Cell Membrane Channel",
+     "topic": "Ion channel regulation and function",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "membrane fusion",
+      "intercellular communication",
+      "multicellular organization"
+     ]
+    },
+    {
+     "id": "W1981251982",
+     "year": 1990,
+     "title": "Cybernetic Issues in Interactive Performance Systems",
+     "topic": "Music Technology and Sound Studies",
+     "field": "Computer Science",
+     "keywords": [
+      "cybernetics",
+      "computer music",
+      "human-computer interaction"
+     ]
+    },
+    {
+     "id": "W4240473781",
+     "year": 1991,
+     "title": "BOOK REVIEWS",
+     "topic": "Management Theory and Practice",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "human resource management",
+      "operations management",
+      "problem management",
+      "systems theory",
+      "Viable System Model"
+     ]
+    },
+    {
+     "id": "W2034084678",
+     "year": 1990,
+     "title": "Cybernetics: a New Liberal Arts Course",
+     "topic": "Interdisciplinary Studies: Technology, Society, and Humanities",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "liberal arts curriculum",
+      "interdisciplinary teaching",
+      "course design"
+     ]
+    },
+    {
+     "id": "W1975870524",
+     "year": 1990,
+     "title": "How Colleges Work: The Cybernetics of Academic Organization and Leadership.",
+     "topic": "Higher Education Governance and Development",
+     "field": "Social Sciences",
+     "keywords": [
+      "university governance",
+      "academic leadership",
+      "academic organization",
+      "cybernetics",
+      "university administration"
+     ]
+    },
+    {
+     "id": "W2167266355",
+     "year": 1991,
+     "title": "Requisite Variety and Its Implications for the Control of Complex Systems",
+     "topic": "Diverse Interdisciplinary Research Studies",
+     "field": "Computer Science",
+     "keywords": [
+      "requisite variety",
+      "law of requisite variety",
+      "complex systems control",
+      "biological regulation",
+      "error correction"
+     ]
+    },
+    {
+     "id": "W2019658020",
+     "year": 1996,
+     "title": "Computation of inverse dynamics for the control of movements",
+     "topic": "Motor Control and Adaptation",
+     "field": "Neuroscience",
+     "keywords": [
+      "inverse dynamics",
+      "motor control",
+      "cerebellum",
+      "inferior olive",
+      "climbing fibers"
+     ]
+    },
+    {
+     "id": "W2431006783",
+     "year": 1981,
+     "title": "Ergonomics as a cybernetics system of the \"man - production\" relationships.",
+     "topic": "Ergonomics and Human Factors",
+     "field": "Engineering",
+     "keywords": [
+      "human factors",
+      "cybernetics",
+      "human-technology interaction"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"circular causality\" OR stemmed \"requisite variety\" OR stemmed \"viable system model\" OR cybernetic OR cybernetics) NOT (stemmed \"Applied Mathematics and Cybernetics\" OR stemmed \"Computer Science and Cybernetics\" OR stemmed \"Cross Ref\" OR stemmed \"Cybernetics and Informatics\" OR stemmed \"Department of Cybernetics\" OR stemmed \"Faculty of Cybernetics\" OR stemmed \"Institute of Cybernetics\" OR stemmed \"Journal on Cybernetics\" OR stemmed \"Man and Cybernetics\" OR stemmed \"Media Cybernetics\" OR stemmed \"Robotics and Cybernetics\" OR stemmed \"cybernetic controls\" OR stemmed \"cybernetic model\" OR stemmed \"cybernetic modeling\" OR stemmed \"cybernetic risk\" OR stemmed \"mathematical cybernetics\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2782094748",
+     "year": 2017,
+     "title": "Indicators of Success: Using Information and Learning to Support an Effective Performance Audit Function",
+     "topic": "Evaluation and Performance Assessment",
+     "field": "Decision Sciences",
+     "keywords": [
+      "performance audit",
+      "National Audit Office",
+      "audit effectiveness",
+      "evaluative information",
+      "cognitive learning"
+     ]
+    },
+    {
+     "id": "W2396998916",
+     "year": 2008,
+     "title": "Emergence and Downward Causation in Contemporary Artificial Agents: Implications for their Autonomy and Some Design Guidelines.",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "artificial agents",
+      "emergence",
+      "downward causation",
+      "autonomy",
+      "second-order cybernetics"
+     ]
+    },
+    {
+     "id": "W7217717685",
+     "year": 2013,
+     "title": "Nachhaltige Transformationen von Wasserversorgungs-Regimen. Das Cuvelai-Etosha-Becken im zentralen Norden Namibias.",
+     "topic": "Water resources management and optimization",
+     "field": "Engineering",
+     "keywords": [
+      "socio-technical systems",
+      "systemic change",
+      "sustainability transformation",
+      "water resources management",
+      "Kunene River"
+     ]
+    },
+    {
+     "id": "W2107085004",
+     "year": 2013,
+     "title": "Introduction to Recent Developments in Living Technology",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "living technology",
+      "autonomy",
+      "homeostasis",
+      "robustness",
+      "adaptability"
+     ]
+    },
+    {
+     "id": "W2301190994",
+     "year": 2016,
+     "title": "The MCS package in a non-budgeting organisation: a case study of Mainfreight",
+     "topic": "Accounting and Organizational Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "management control systems",
+      "beyond budgeting",
+      "logistics companies",
+      "organizational culture",
+      "administrative control system"
+     ]
+    },
+    {
+     "id": "W7166684452",
+     "year": 2026,
+     "title": "Innovations in intellectual and human capital management: aspects of sustainable enterprise development and marketing strategies’ effectiveness",
+     "topic": "Intellectual Capital and Performance Analysis",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "intellectual capital management",
+      "human capital management",
+      "sustainable enterprise development",
+      "sustainable marketing",
+      "ESG"
+     ]
+    },
+    {
+     "id": "W4393241411",
+     "year": 2024,
+     "title": "What Is Artificial Life Today, and Where Should It Go?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "concept of life",
+      "digital evolution",
+      "philosophy of biology"
+     ]
+    },
+    {
+     "id": "W2141341563",
+     "year": 2008,
+     "title": "Application of Law of Requisite Variety in Inter-Organizational Information Processing Management",
+     "topic": "Management Theory and Practice",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "law of requisite variety",
+      "environmental uncertainty",
+      "manufacturing companies"
+     ]
+    },
+    {
+     "id": "W4247653796",
+     "year": 2013,
+     "title": "The Structure as Law and Order",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Piaget",
+      "cybernetics",
+      "self-regulation",
+      "feedback systems",
+      "positive feedback"
+     ]
+    },
+    {
+     "id": "W2606455460",
+     "year": 2015,
+     "title": "Going away from the “protocol culture”: Innovation, complexity and the need for a culture of variety",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "organizational culture",
+      "innovation",
+      "complexity",
+      "requisite variety",
+      "values"
+     ]
+    },
+    {
+     "id": "W2943190387",
+     "year": 2008,
+     "title": "복잡계로서의 조직에 대한 연구 :K기업의 사례를 중심으로",
+     "topic": "Organizational Learning and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "Viable System Model",
+      "law of requisite variety",
+      "knowledge management",
+      "organizational complexity",
+      "organizational cybernetics"
+     ]
+    },
+    {
+     "id": "W2724260365",
+     "year": 2017,
+     "title": "REGULATIONS ON ROAD VEHICLE NOISE – TRENDS AND FUTURE ACTIVITIES",
+     "topic": "Vehicle Noise and Vibration Control",
+     "field": "Engineering",
+     "keywords": [
+      "road vehicle noise",
+      "noise regulation",
+      "noise emission standards",
+      "traffic noise",
+      "driver-vehicle interaction"
+     ]
+    },
+    {
+     "id": "W1018248789",
+     "year": 2014,
+     "title": "Digital Nuclear Shell Model",
+     "topic": "Nuclear physics research studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "shell model",
+      "magic numbers",
+      "three-dimensional harmonic oscillator",
+      "degeneracy",
+      "tetrahedral numbers"
+     ]
+    },
+    {
+     "id": "W419559856",
+     "year": 2008,
+     "title": "Paper empire: William Gaddis and the world system",
+     "topic": "Contemporary Literature and Criticism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "William Gaddis",
+      "world-system",
+      "modernist literature",
+      "postmodernism",
+      "science and literature"
+     ]
+    },
+    {
+     "id": "W4323268411",
+     "year": 2023,
+     "title": "Efficiency of technology for early identification of giftedness in children aged 6-7 through contemporary art",
+     "topic": "Education, Achievement, and Giftedness",
+     "field": "Psychology",
+     "keywords": [
+      "early identification of giftedness",
+      "contemporary art",
+      "art workshops",
+      "preschool children",
+      "music and mathematics"
+     ]
+    },
+    {
+     "id": "W7127615221",
+     "year": 2026,
+     "title": "Personal archive of the corresponding member Gheorghe Cealîi (1916-1996)",
+     "topic": "Digital and Traditional Archives Management",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "personal papers",
+      "archival inventory",
+      "static converters",
+      "hydrogenerators",
+      "synchronous compensators"
+     ]
+    },
+    {
+     "id": "W4412185116",
+     "year": 2025,
+     "title": "Editorial: Can technology save biodiversity?",
+     "topic": "Wildlife Ecology and Conservation",
+     "field": "Environmental Science",
+     "keywords": [
+      "biodiversity conservation",
+      "biodiversity monitoring",
+      "passive acoustic monitoring",
+      "remote sensing",
+      "biologgers"
+     ]
+    },
+    {
+     "id": "W3083207243",
+     "year": 2013,
+     "title": "Cybernetic Interaction, 'Genetic Assimilation', and Behaviour",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "genetic assimilation",
+      "behavior",
+      "evolution of behavior",
+      "organism-environment interaction"
+     ]
+    },
+    {
+     "id": "W114771357",
+     "year": 2010,
+     "title": "Совершенствование общей теории промышленного рыболовства",
+     "topic": "Fisheries and Aquaculture Studies",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "fisheries management",
+      "cybernetic approach"
+     ]
+    },
+    {
+     "id": "W2594119642",
+     "year": 2016,
+     "title": "Performing Environmental Textures – Intersected Bodies of Gutai and Metabolism (Japan, 1955–1972)",
+     "topic": "Architecture, Modernity, and Design",
+     "field": "Engineering",
+     "keywords": [
+      "metabolism",
+      "embodiment",
+      "Kenzo Tange",
+      "art and architecture",
+      "art and science"
+     ]
+    },
+    {
+     "id": "W2351162751",
+     "year": 2004,
+     "title": "Modeling Methodology for the Ground-Based Flight Simulator",
+     "topic": "Simulation and Modeling Applications",
+     "field": "Engineering",
+     "keywords": [
+      "simulation modeling methodology",
+      "simulation validation",
+      "simulation credibility"
+     ]
+    },
+    {
+     "id": "W7220174129",
+     "year": 2025,
+     "title": "APPLYING CYBERNETIC PRINCIPLES TO ENHANCE PRODUCTIVITY EFFICIENCY IN NIGERIAN DOMESTIC AIRLINES: A SYSTEMS APPROACH",
+     "topic": "Aviation Industry Analysis and Trends",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "cybernetics",
+      "complex adaptive systems",
+      "feedback loops",
+      "homeostasis",
+      "adaptive control"
+     ]
+    },
+    {
+     "id": "W2401102516",
+     "year": 2006,
+     "title": "Dark Hero of the Information Age: In Search of Norbert Wiener, Father of Cybernetics.",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Norbert Wiener",
+      "cybernetics",
+      "history of cybernetics",
+      "information age"
+     ]
+    },
+    {
+     "id": "W2972970200",
+     "year": 2012,
+     "title": "Towards the Cybernetic Mind",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "human-technology interface",
+      "neuroplasticity",
+      "human enhancement",
+      "tool use",
+      "human capacity"
+     ]
+    },
+    {
+     "id": "W4392571853",
+     "year": 2020,
+     "title": "Cybernetic Society and the Crisis of Modernity",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetic society",
+      "crisis of modernity",
+      "cybernetics",
+      "modernity",
+      "social theory"
+     ]
+    }
+   ]
+  }
+ }
+}

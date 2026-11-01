@@ -1,0 +1,4040 @@
+{
+ "\"predictive processing\" OR \"predictive brain\" OR \"predictive mind\" OR \"prediction error minimization\" OR \"prediction error minimisation\" OR \"interoceptive inference\" OR (\"predictive coding\" AND (brain OR cortex OR cortical OR perception OR cognition OR neurons))": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"interoceptive inference\" OR stemmed \"prediction error minimisation\" OR stemmed \"prediction error minimization\" OR stemmed \"predictive brain\" OR stemmed \"predictive mind\" OR stemmed \"predictive processing\" OR (stemmed \"predictive coding\" AND (brain OR cognition OR cortex OR cortical OR neurons OR perception)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2093988896",
+     "year": 1974,
+     "title": "Interdependent processes in high temperature deformation",
+     "topic": "Metallurgy and Material Forming",
+     "field": "Engineering",
+     "keywords": [
+      "high-temperature deformation",
+      "stress-strain rate relationship",
+      "creep",
+      "superplasticity",
+      "process transitions"
+     ]
+    },
+    {
+     "id": "W2080267686",
+     "year": 1977,
+     "title": "SIGNIFICANCE OF CROSSED EYE-HAND DOMINANCE FOR THE ADU NEUROPSYCHOLOGICAL EVALUATION",
+     "topic": "Hemispheric Asymmetry in Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "ocular dominance",
+      "handedness",
+      "neuropsychological assessment",
+      "learning disabilities",
+      "brain impairment"
+     ]
+    },
+    {
+     "id": "W4254286855",
+     "year": 1885,
+     "title": "Flashing tests for gunpowder",
+     "topic": "Free Will and Agency",
+     "field": "Neuroscience",
+     "keywords": [
+      "attention",
+      "motor prediction",
+      "action-effect learning",
+      "P3a",
+      "event-related potentials"
+     ]
+    },
+    {
+     "id": "W1767434566",
+     "year": 1952,
+     "title": "Latin America's balance of payments with the rest of the Western Hemisphere and with the Western Europe : a study of recent changes and prospects",
+     "topic": "Economic Theory and Policy",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "balance of payments",
+      "Latin America",
+      "Western Hemisphere",
+      "Western Europe",
+      "bilateral trade balance"
+     ]
+    },
+    {
+     "id": "W2024648843",
+     "year": 1970,
+     "title": "Developmental study of photic evoked responses in premature infants",
+     "topic": "Neonatal and fetal brain pathology",
+     "field": "Medicine",
+     "keywords": [
+      "visual evoked potentials",
+      "preterm infants",
+      "VEP latency",
+      "postconceptional age",
+      "developmental maturation"
+     ]
+    },
+    {
+     "id": "W2332013376",
+     "year": 1962,
+     "title": "Application of Two Analytical Test Methods to Predict Processed Image Stability",
+     "topic": "Photography and Visual Culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "titration",
+      "densitometry",
+      "cd-index",
+      "storage stability"
+     ]
+    },
+    {
+     "id": "W2170413568",
+     "year": 1975,
+     "title": "Effects of Skim Milk, Whole Milk and Light Cream on Serum Tryptophan Binding and Brain Tryptophan Concentrations in Rats",
+     "topic": "Tryptophan and brain disorders",
+     "field": "Neuroscience",
+     "keywords": [
+      "tryptophan binding",
+      "brain tryptophan",
+      "free fatty acids",
+      "skim milk",
+      "whole milk"
+     ]
+    },
+    {
+     "id": "W2052730427",
+     "year": 1975,
+     "title": "Processing properties of thermoplastic compounds. A review",
+     "topic": "Injection Molding Process and Properties",
+     "field": "Engineering",
+     "keywords": [
+      "thermoplastic compounds",
+      "processing properties",
+      "viscosity",
+      "thermal conductivity",
+      "specific heat"
+     ]
+    },
+    {
+     "id": "W4242329443",
+     "year": 1979,
+     "title": "Prediction of level crossings for normal processes containing deterministic components",
+     "topic": "Probability and Statistical Research",
+     "field": "Mathematics",
+     "keywords": [
+      "deterministic components",
+      "normal processes",
+      "false alarms",
+      "water level prediction",
+      "tides"
+     ]
+    },
+    {
+     "id": "W2041909962",
+     "year": 1961,
+     "title": "Capillary Rheometry as a Technique for Predicting Processing of Elastomers",
+     "topic": "Rheology and Fluid Dynamics Studies",
+     "field": "Chemical Engineering",
+     "keywords": [
+      "capillary rheometry",
+      "elastomers",
+      "polymer processing",
+      "melt rheology"
+     ]
+    },
+    {
+     "id": "W1529706448",
+     "year": 1976,
+     "title": "Data base system evaluation",
+     "topic": "Advanced Database Systems and Queries",
+     "field": "Computer Science",
+     "keywords": [
+      "database management systems",
+      "database evaluation",
+      "resource management",
+      "performance prediction",
+      "performance measurement"
+     ]
+    },
+    {
+     "id": "W124648122",
+     "year": 1979,
+     "title": "BOD5: are there alternatives available",
+     "topic": "Water Quality Monitoring and Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "wastewater treatment",
+      "chemical oxygen demand",
+      "total organic carbon",
+      "total carbon",
+      "process performance prediction"
+     ]
+    },
+    {
+     "id": "W2023115694",
+     "year": 1973,
+     "title": "Stages and Methods of Economic-Geographic Prediction",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "productive forces",
+      "economic regions",
+      "industrial location",
+      "territorial development",
+      "developed regions"
+     ]
+    },
+    {
+     "id": "W4390598103",
+     "year": 1970,
+     "title": "THE HÂRTIBACIU TABLELAND. GEOMORPHOLOGICAL RISKS",
+     "topic": "Landslides and related hazards",
+     "field": "Environmental Science",
+     "keywords": [
+      "geomorphological hazards",
+      "slope dynamics",
+      "landslide risk",
+      "slope stability",
+      "erosion"
+     ]
+    },
+    {
+     "id": "W2100482651",
+     "year": 1976,
+     "title": "On the Construction of a Time-Reversed Markoff Process",
+     "topic": "Advanced Thermodynamics and Statistical Mechanics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "microscopic reversibility",
+      "Onsager reciprocal relations",
+      "detailed balance",
+      "master equation",
+      "Fokker-Planck equation"
+     ]
+    },
+    {
+     "id": "W1998981462",
+     "year": 1979,
+     "title": "The perception of fundamental frequency declination",
+     "topic": "Phonetics and Phonology Research",
+     "field": "Psychology",
+     "keywords": [
+      "pitch perception",
+      "pitch range",
+      "linear predictive coding",
+      "English speakers",
+      "speech perception"
+     ]
+    },
+    {
+     "id": "W1971959091",
+     "year": 1978,
+     "title": "Environmental Considerations for Siting an Ocean Thermal Energy Conversion Early Ocean Testing Platform at Four Proposed Areas",
+     "topic": "Environmental and Social Impact Assessments",
+     "field": "Environmental Science",
+     "keywords": [
+      "ocean thermal energy conversion",
+      "site selection",
+      "environmental impact assessment",
+      "environmental impact statement",
+      "National Environmental Policy Act"
+     ]
+    },
+    {
+     "id": "W1971778372",
+     "year": 1972,
+     "title": "Unified Weak and Electromagnetic Interactions without Neutral Currents",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "unification of fundamental forces",
+      "intermediate vector bosons",
+      "photons",
+      "renormalizability",
+      "gauge invariance"
+     ]
+    },
+    {
+     "id": "W2520300833",
+     "year": 1973,
+     "title": "OF FLUIDIZED CATALYST BED IN CRACKING UNIT",
+     "topic": "Granular flow and fluidized beds",
+     "field": "Engineering",
+     "keywords": [
+      "fluid catalytic cracking",
+      "fluidization hydrodynamics",
+      "sodium-24",
+      "neutron activation",
+      "dispersion coefficient"
+     ]
+    },
+    {
+     "id": "W2024961109",
+     "year": 1978,
+     "title": "Infant contrast sensitivity evaluated by evoked potentials",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "visual evoked potentials",
+      "attention development",
+      "face perception",
+      "object perception",
+      "predictive processing"
+     ]
+    },
+    {
+     "id": "W2410604860",
+     "year": 1975,
+     "title": "Median facial malformations and their implications for brain malformations.",
+     "topic": "Craniofacial Disorders and Treatments",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "brain malformations",
+      "holoprosencephaly",
+      "hypertelorism",
+      "branchial arches",
+      "craniofacial syndromes"
+     ]
+    },
+    {
+     "id": "W2093276034",
+     "year": 1970,
+     "title": "Doubt About Prediction Role of S100B Protein in Brain Death",
+     "topic": "S100 Proteins and Annexins",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "S100B protein",
+      "brain death prediction",
+      "prognostic factors",
+      "Glasgow Coma Scale",
+      "pupillary response"
+     ]
+    },
+    {
+     "id": "W2221861349",
+     "year": 1970,
+     "title": "Using Multiple Expert Systems With Distinct Roles In A Concurrent Engineering System For Powder Ceramic Components",
+     "topic": "Manufacturing Process and Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "expert systems",
+      "concurrent engineering",
+      "design-manufacturing integration",
+      "intelligent agents",
+      "manufacturing simulation"
+     ]
+    },
+    {
+     "id": "W2058159817",
+     "year": 1978,
+     "title": "Stress perception in words varied in fundamental frequency",
+     "topic": "Phonetics and Phonology Research",
+     "field": "Psychology",
+     "keywords": [
+      "perceived stress",
+      "fundamental frequency",
+      "pitch contour",
+      "English word",
+      "linear predictive coding"
+     ]
+    },
+    {
+     "id": "W2100548451",
+     "year": 1960,
+     "title": "History of the British Society of Gastroenterology",
+     "topic": "History of Science and Medicine",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "British Society of Gastroenterology",
+      "history of gastroenterology",
+      "professional society history"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"interoceptive inference\" OR stemmed \"prediction error minimisation\" OR stemmed \"prediction error minimization\" OR stemmed \"predictive brain\" OR stemmed \"predictive mind\" OR stemmed \"predictive processing\" OR (stemmed \"predictive coding\" AND (brain OR cognition OR cortex OR cortical OR neurons OR perception)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2086017271",
+     "year": 1987,
+     "title": "Slightly slanting impact on an elastic cantilever column—an experimental study",
+     "topic": "Vibration and Dynamic Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "rigid body impact",
+      "impact duration",
+      "contact separation",
+      "axial strain",
+      "rectangular cross-section columns"
+     ]
+    },
+    {
+     "id": "W2707438948",
+     "year": 1993,
+     "title": "Bias Distribution in Continuous-Time Transfer Function Estimates by Prediction Error Method",
+     "topic": "Control Systems and Identification",
+     "field": "Engineering",
+     "keywords": [
+      "transfer function identification",
+      "prediction error method",
+      "recursive least squares",
+      "model bias"
+     ]
+    },
+    {
+     "id": "W1973787603",
+     "year": 1982,
+     "title": "The Effect of Interfacial Tensions on Relative Oil/Water Permeabilities of Consolidated Porous Media",
+     "topic": "Enhanced Oil Recovery Techniques",
+     "field": "Engineering",
+     "keywords": [
+      "interfacial tension",
+      "relative permeability",
+      "water-oil displacement",
+      "consolidated porous media",
+      "surfactant flooding"
+     ]
+    },
+    {
+     "id": "W2128567848",
+     "year": 1999,
+     "title": "Specificity Determinants of Proteolytic Processing of Aspergillus PacC Transcription Factor Are Remote from the Processing Site, and Processing Occurs in Yeast If pH Signalling Is Bypassed",
+     "topic": "Fungal and yeast genetics research",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "PacC transcription factor",
+      "Aspergillus nidulans",
+      "proteolytic processing",
+      "cleavage specificity",
+      "protein stability"
+     ]
+    },
+    {
+     "id": "W2119885245",
+     "year": 1999,
+     "title": "Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "visual cortex",
+      "hierarchical neural model",
+      "simple cell receptive fields"
+     ]
+    },
+    {
+     "id": "W4231837870",
+     "year": 1995,
+     "title": "Challenges for predictive process simulation in sub 0.1 μm silicon devices",
+     "topic": "Advancements in Semiconductor Devices and Circuit Design",
+     "field": "Engineering",
+     "keywords": [
+      "TCAD",
+      "semiconductor device simulation",
+      "silicon structures"
+     ]
+    },
+    {
+     "id": "W1601361876",
+     "year": 1993,
+     "title": "Information Theory and Neural Networks",
+     "topic": "Neural Networks and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "information theory",
+      "artificial neural networks",
+      "entropy (information theory)",
+      "mutual information",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W2321678925",
+     "year": 1995,
+     "title": "Predictive processing of array acoustic waveform data",
+     "topic": "Seismic Imaging and Inversion Techniques",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "predictive processing",
+      "flexural waves",
+      "velocity analysis",
+      "seismic array processing"
+     ]
+    },
+    {
+     "id": "W1547723010",
+     "year": 1998,
+     "title": "Product and Process Improvement Using Latent Variable Methods",
+     "topic": "Fault Detection and Control Systems",
+     "field": "Engineering",
+     "keywords": [
+      "latent variable methods",
+      "principal component analysis",
+      "partial least squares",
+      "feasibility study",
+      "process performance improvement"
+     ]
+    },
+    {
+     "id": "W2131451310",
+     "year": 1998,
+     "title": "Prediction of the Coding Sequences of Unidentified Human Genes. XII. The Complete Sequences of 100 New cDNA Clones from Brain Which Code for Large Proteins in vitro",
+     "topic": "Genomics and Phylogenetic Studies",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "gene prediction",
+      "large proteins",
+      "in vitro transcription and translation",
+      "open reading frames",
+      "gene function annotation"
+     ]
+    },
+    {
+     "id": "W2267436209",
+     "year": 1997,
+     "title": "전기 아아크용접에서 비드형상에 용접공정변수들을 예측하기 위한 새로운 알고리듬 개발 ( Development of a New Algorithm for Predicting Process Parameters on Welding Bead Geometry for GMA Welding )",
+     "topic": "Welding Techniques and Residual Stresses",
+     "field": "Engineering",
+     "keywords": [
+      "gas metal arc welding",
+      "process parameter prediction",
+      "algorithm development",
+      "weld bead shape"
+     ]
+    },
+    {
+     "id": "W1974099292",
+     "year": 1980,
+     "title": "Acute Changes in Brain Tryptophan and Serotonin After Carbohydrate or Protein Ingestion by Diabetic Rats",
+     "topic": "Tryptophan and brain disorders",
+     "field": "Neuroscience",
+     "keywords": [
+      "brain tryptophan",
+      "serotonin",
+      "5-hydroxyindoleacetic acid",
+      "diabetes mellitus",
+      "carbohydrate intake"
+     ]
+    },
+    {
+     "id": "W2081395479",
+     "year": 1987,
+     "title": "Correlation of behavior with brain damage after in utero exposure to toxic agents",
+     "topic": "Effects of Radiation Exposure",
+     "field": "Medicine",
+     "keywords": [
+      "fetal radiation exposure",
+      "sensorimotor cortex",
+      "cortical thickness",
+      "cortical layers",
+      "behavior prediction"
+     ]
+    },
+    {
+     "id": "W2652294454",
+     "year": 1992,
+     "title": "Integrating Neural Networks with First Principles Models for Dynamic Modeling",
+     "topic": "Control Systems and Identification",
+     "field": "Engineering",
+     "keywords": [
+      "first-principles modeling",
+      "model mismatch",
+      "polymerization reactors",
+      "dynamic modeling",
+      "black-box models"
+     ]
+    },
+    {
+     "id": "W70633092",
+     "year": 1990,
+     "title": "Contribution à l'étude de codeurs prédictifs adaptatifs avec quantificateur vectoriel : codeur pleine bande et codeur en bande de base",
+     "topic": "Speech and Audio Processing",
+     "field": "Computer Science",
+     "keywords": [
+      "ACELP",
+      "CELP",
+      "vector quantization",
+      "linear prediction",
+      "adaptive linear prediction"
+     ]
+    },
+    {
+     "id": "W2075516988",
+     "year": 1998,
+     "title": "CHOLINESTERASE ACTIVITY IN WHITE-WINGED DOVES EXPOSED TO METHYL PARATHION",
+     "topic": "Pesticide Exposure and Toxicity",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "methyl parathion",
+      "cholinesterase activity",
+      "white-winged dove",
+      "Zenaida asiatica",
+      "pesticide exposure"
+     ]
+    },
+    {
+     "id": "W2507014290",
+     "year": 1994,
+     "title": "A Model of Predictive Processes in Oculomotor Control Based on Experimental Results in Humans",
+     "topic": "Motor Control and Adaptation",
+     "field": "Neuroscience",
+     "keywords": [
+      "oculomotor control",
+      "eye movements",
+      "computational model",
+      "saccades",
+      "smooth pursuit eye movements"
+     ]
+    },
+    {
+     "id": "W2037926066",
+     "year": 1996,
+     "title": "Building lexical neighborhoods.",
+     "topic": "Reading and Literacy Development",
+     "field": "Psychology",
+     "keywords": [
+      "spoken word recognition",
+      "word frequency",
+      "phonological similarity"
+     ]
+    },
+    {
+     "id": "W2068535451",
+     "year": 1993,
+     "title": "PREDICT 1.6: Modeling of Metal Silicide Processes",
+     "topic": "Semiconductor materials and interfaces",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "silicide formation",
+      "dopant redistribution",
+      "ion implantation",
+      "silicide agglomeration",
+      "secondary ion mass spectrometry"
+     ]
+    },
+    {
+     "id": "W2349080994",
+     "year": 1985,
+     "title": "ELECTRO-WEAK UNIFIED THEORY——A MODEL IN SU(3)×U(1)",
+     "topic": "Particle physics theoretical and experimental studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "electroweak unification",
+      "left-right symmetry",
+      "Weinberg-Salam model",
+      "spontaneous symmetry breaking",
+      "anomaly cancellation"
+     ]
+    },
+    {
+     "id": "W2289282047",
+     "year": 1992,
+     "title": "Two types of murine CD34 mRNA generated by alternative splicing",
+     "topic": "RNA Research and Splicing",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "CD34",
+      "alternative splicing",
+      "exon-intron junctions",
+      "tissue-specific gene expression",
+      "fetal liver cells"
+     ]
+    },
+    {
+     "id": "W586034877",
+     "year": 1988,
+     "title": "Biological determinants of reinforcement",
+     "topic": "Neurotransmitter Receptor Influence on Behavior",
+     "field": "Neuroscience",
+     "keywords": [
+      "reinforcement",
+      "reward pathways",
+      "electrical brain stimulation",
+      "self-stimulation",
+      "hypothalamus"
+     ]
+    },
+    {
+     "id": "W1974533945",
+     "year": 1999,
+     "title": "Dynamic modelling and simulation of reactive batch distillation",
+     "topic": "Process Optimization and Integration",
+     "field": "Engineering",
+     "keywords": [
+      "dynamic modeling",
+      "rate-based model",
+      "Maxwell-Stefan equations",
+      "multicomponent diffusion",
+      "reaction kinetics"
+     ]
+    },
+    {
+     "id": "W2114656789",
+     "year": 1997,
+     "title": "The move to Ex-Ante",
+     "topic": "Digital Platforms and Economics",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "electronic markets",
+      "information and communication technologies",
+      "online communities",
+      "e-commerce"
+     ]
+    },
+    {
+     "id": "W3022236468",
+     "year": 1993,
+     "title": "PREDICTIVE CONTROL OF DISTILLATION COLUMNS USING DYNAMIC NEURAL NETWORKS",
+     "topic": "Advanced Control Systems Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "predictive control",
+      "distillation column",
+      "dynamic neural networks",
+      "nonlinear multivariable control",
+      "model predictive control"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"interoceptive inference\" OR stemmed \"prediction error minimisation\" OR stemmed \"prediction error minimization\" OR stemmed \"predictive brain\" OR stemmed \"predictive mind\" OR stemmed \"predictive processing\" OR (stemmed \"predictive coding\" AND (brain OR cognition OR cortex OR cortical OR neurons OR perception)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3013280273",
+     "year": 2020,
+     "title": "Diagnostic and predictive value of Doppler ultrasound for evaluation of the brain circulation in preterm infants: a systematic review",
+     "topic": "Cardiovascular Conditions and Treatments",
+     "field": "Medicine",
+     "keywords": [
+      "Doppler ultrasound",
+      "cerebral blood flow",
+      "preterm infants",
+      "brain injury",
+      "neurodevelopmental outcomes"
+     ]
+    },
+    {
+     "id": "W3133010221",
+     "year": 2021,
+     "title": "Paradoxical sensory reactivity induced by functional disconnection in a robot model of neurodevelopmental disorder",
+     "topic": "Autism Spectrum Disorder Research",
+     "field": "Neuroscience",
+     "keywords": [
+      "neurodevelopmental disorders",
+      "autism spectrum disorder",
+      "sensory hyperreactivity",
+      "functional disconnection",
+      "hierarchical recurrent neural network"
+     ]
+    },
+    {
+     "id": "W7207659575",
+     "year": 2026,
+     "title": "A Review of Meltpool Dynamics and Grain Evolution in Inconel Alloys Produced by Laser Powder Bed Fusion",
+     "topic": "Additive Manufacturing Materials and Processes",
+     "field": "Engineering",
+     "keywords": [
+      "laser powder bed fusion",
+      "Inconel 625",
+      "Inconel 718",
+      "Inconel 738",
+      "melt pool dynamics"
+     ]
+    },
+    {
+     "id": "W2757586910",
+     "year": 2017,
+     "title": "Got Rhythm? Better Inhibitory Control Is Linked with More Consistent Drumming and Enhanced Neural Tracking of the Musical Beat in Adult Percussionists and Nonpercussionists",
+     "topic": "Neuroscience and Music Perception",
+     "field": "Neuroscience",
+     "keywords": [
+      "inhibitory control",
+      "musical rhythm",
+      "percussionists",
+      "beat tracking",
+      "sensorimotor synchronization"
+     ]
+    },
+    {
+     "id": "W2886805397",
+     "year": 2017,
+     "title": "ASAP7 predictive design kit development and cell design technology co-optimization",
+     "topic": "VLSI and FPGA Design Techniques",
+     "field": "Engineering",
+     "keywords": [
+      "standard cell library",
+      "design-technology co-optimization",
+      "multi-patterning",
+      "self-aligned quadruple patterning",
+      "EUV lithography"
+     ]
+    },
+    {
+     "id": "W2186561582",
+     "year": 2015,
+     "title": "Active search for antecedents in cataphoric pronoun resolution",
+     "topic": "Neurobiology of Language and Bilingualism",
+     "field": "Neuroscience",
+     "keywords": [
+      "antecedent resolution",
+      "active search",
+      "gender mismatch",
+      "prediction failure",
+      "anterior negativity"
+     ]
+    },
+    {
+     "id": "W2990517718",
+     "year": 2019,
+     "title": "Shared neural resources of rhythm and syntax: An ALE meta-analysis",
+     "topic": "Neuroscience and Music Perception",
+     "field": "Neuroscience",
+     "keywords": [
+      "musical rhythm",
+      "syntax",
+      "sensorimotor network",
+      "reanalysis",
+      "inferior frontal gyrus"
+     ]
+    },
+    {
+     "id": "W2067036300",
+     "year": 2014,
+     "title": "Advanced planning and control of manufacturing processes in steel industry through big data analytics: Case study and architecture proposal",
+     "topic": "Digital Transformation in Industry",
+     "field": "Engineering",
+     "keywords": [
+      "big data analytics",
+      "steel industry",
+      "process planning",
+      "predictive process control",
+      "situational awareness"
+     ]
+    },
+    {
+     "id": "W4412571800",
+     "year": 2025,
+     "title": "Emergent Cognitive Convergence via Implementation: A Structured Loop Reflecting Four Theories of Mind – A Position Paper",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "theory of mind",
+      "dual-system theory",
+      "predictive processing",
+      "Society of Mind",
+      "extended mind"
+     ]
+    },
+    {
+     "id": "W7148375573",
+     "year": 2026,
+     "title": "The Self Machine",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "psychological suffering",
+      "self-referential processing",
+      "default mode network",
+      "predictive processing",
+      "self-narrative"
+     ]
+    },
+    {
+     "id": "W7104250280",
+     "year": 2026,
+     "title": "The Metacognitive-Cognitive Complementarity (MCC) Model: How Strategic Automation Enables Higher-order Thought",
+     "topic": "Cognitive Science and Education Research",
+     "field": "Neuroscience",
+     "keywords": [
+      "metacognition",
+      "cognitive automation",
+      "higher-order thought",
+      "predictive processing",
+      "cognitive load theory"
+     ]
+    },
+    {
+     "id": "W4296353126",
+     "year": 2022,
+     "title": "Social Media Platforms: Trading with Prediction Error Minimization for Your Attention",
+     "topic": "Digital Media and Philosophy",
+     "field": "Computer Science",
+     "keywords": [
+      "social networking sites",
+      "digital affordances",
+      "active inference",
+      "prediction error minimization",
+      "attention"
+     ]
+    },
+    {
+     "id": "W7111459115",
+     "year": 2022,
+     "title": "Neuroscience of Religion",
+     "topic": "Religion, Spirituality, and Psychology",
+     "field": "Social Sciences",
+     "keywords": [
+      "neuroscience of religion",
+      "reverse inference",
+      "experimental control",
+      "hypnosis",
+      "religious practice"
+     ]
+    },
+    {
+     "id": "W7128940510",
+     "year": 2026,
+     "title": "Loop-Based Learning: Why Education Is Built on a Theory Neuroscience Abandoned, and a Design Framework Derived from Predictive Processing",
+     "topic": "Neuroscience, Education and Cognitive Function",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive processing",
+      "constructivist teaching",
+      "prediction error",
+      "learning design framework",
+      "spacing effect"
+     ]
+    },
+    {
+     "id": "W7163806629",
+     "year": 2026,
+     "title": "Predicting brain age using machine learning classifiers in the annual fish of Nothobranchius",
+     "topic": "Genetics, Aging, and Longevity in Model Organisms",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "brain age prediction",
+      "Nothobranchius",
+      "annual killifish",
+      "aging",
+      "gene expression"
+     ]
+    },
+    {
+     "id": "W7128728514",
+     "year": 2026,
+     "title": "Temperature Prediction in Permanent Magnet Electric Motors Using Parameter-Scaled Machine Learning Models and a Stacking Ensemble Approach",
+     "topic": "Electric Motor Design and Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "permanent magnet motor",
+      "motor temperature prediction",
+      "stacking ensemble",
+      "parameter scaling",
+      "motor overheating"
+     ]
+    },
+    {
+     "id": "W7161029705",
+     "year": 2026,
+     "title": "Experience as Reciprocal Construction: Sensation, Interpretation, and the Making of Reality",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "perception",
+      "sensory experience",
+      "interpretation",
+      "predictive processing",
+      "embodied cognition"
+     ]
+    },
+    {
+     "id": "W2751459088",
+     "year": 2018,
+     "title": "Drawing on a Sculpted Space of Actions: Educating for Expertise while Avoiding a Cognitive Monster",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "expertise",
+      "knowledge structure",
+      "perception-action cycle",
+      "predictive processing",
+      "generative models"
+     ]
+    },
+    {
+     "id": "W7164620108",
+     "year": 2026,
+     "title": "Modernizing Plastics and Composites Manufacturing using Hybrid Modeling Techniques",
+     "topic": "Injection Molding Process and Properties",
+     "field": "Engineering",
+     "keywords": [
+      "injection molding",
+      "hybrid physics-data models",
+      "soft sensors",
+      "long short-term memory",
+      "physics-constrained machine learning"
+     ]
+    },
+    {
+     "id": "W4321174263",
+     "year": 2023,
+     "title": "Word class representations spontaneously emerge in a deep neural network trained on next word prediction",
+     "topic": "Language Development and Disorders",
+     "field": "Psychology",
+     "keywords": [
+      "parts of speech",
+      "emergent representations",
+      "next-word prediction",
+      "language acquisition",
+      "universal grammar"
+     ]
+    },
+    {
+     "id": "W7130401430",
+     "year": 2026,
+     "title": "Brain age prediction from MRI scans using deep learning: A robust multi-site framework for neurodegenerative disease biomarker development",
+     "topic": "Dementia and Cognitive Impairment Research",
+     "field": "Medicine",
+     "keywords": [
+      "brain age prediction",
+      "neuroimaging biomarkers",
+      "Alzheimer's disease",
+      "Parkinson's disease",
+      "neurodegenerative diseases"
+     ]
+    },
+    {
+     "id": "W4312362556",
+     "year": 2022,
+     "title": "Next-Activity Prediction for Non-stationary Processes with Unseen Data Variability",
+     "topic": "Business Process Modeling and Analysis",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "predictive process monitoring",
+      "next activity prediction",
+      "non-stationary processes",
+      "event streams",
+      "recurrent neural networks"
+     ]
+    },
+    {
+     "id": "W3191265387",
+     "year": 2021,
+     "title": "MapToCleave: high-throughput profiling of microRNA biogenesis in living cells",
+     "topic": "MicroRNA in disease regulation",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "microRNA biogenesis",
+      "RNA secondary structure",
+      "cross-species comparison",
+      "plant miRNAs",
+      "high-throughput profiling"
+     ]
+    },
+    {
+     "id": "W7207576000",
+     "year": 2026,
+     "title": "Multi-Task learning for predictive process monitoring with temporal graph neural networks on Object-Centric event logs",
+     "topic": "Business Process Modeling and Analysis",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "predictive process monitoring",
+      "temporal graph neural networks",
+      "temporal graph attention network",
+      "multi-task learning",
+      "object-centric event logs"
+     ]
+    },
+    {
+     "id": "W1992987050",
+     "year": 2014,
+     "title": "The functional anatomy of schizophrenia: A dynamic causal modeling study of predictive coding",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "schizophrenia",
+      "predictive coding"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"predictive processing\" AND (brain OR mind OR cognition OR cognitive OR perception OR \"prediction error\" OR Clark OR Friston)) OR \"prediction error minimization\" OR \"prediction error minimisation\" OR \"interoceptive inference\" OR ((\"predictive coding\" AND (cortex OR cortical OR \"prediction error\" OR hierarchical OR perception)) NOT (cDNA OR \"coding sequence\" OR speech OR codec))": {
+  "to1979": {
+   "n": 12,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"interoceptive inference\" OR stemmed \"prediction error minimisation\" OR stemmed \"prediction error minimization\" OR (stemmed \"predictive coding\" AND (stemmed \"prediction error\" OR cortex OR cortical OR hierarchical OR perception) NOT (stemmed \"coding sequence\" OR cDNA OR codec OR speech)) OR (stemmed \"predictive processing\" AND (Clark OR Friston OR stemmed \"prediction error\" OR brain OR cognition OR cognitive OR mind OR perception)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2062873527",
+     "year": 1974,
+     "title": "Image Data Compression by Predictive Coding I: Prediction Algorithms",
+     "topic": "Advanced Data Compression Techniques",
+     "field": "Computer Science",
+     "keywords": [
+      "image compression",
+      "predictive coding",
+      "binary images",
+      "adaptive prediction",
+      "linear predictor"
+     ]
+    },
+    {
+     "id": "W2024961109",
+     "year": 1978,
+     "title": "Infant contrast sensitivity evaluated by evoked potentials",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "visual evoked potentials",
+      "attention development",
+      "face perception",
+      "object perception",
+      "predictive processing"
+     ]
+    },
+    {
+     "id": "W2123823668",
+     "year": 1978,
+     "title": "Adaptive Companding of Picture Signals in a Predictive Coder",
+     "topic": "Advanced Data Compression Techniques",
+     "field": "Computer Science",
+     "keywords": [
+      "differential pulse code modulation",
+      "predictive coding",
+      "human visual sensitivity"
+     ]
+    },
+    {
+     "id": "W2008686828",
+     "year": 1902,
+     "title": "The analytical methods for carbohydrates as applied to foods and feeding stuffs",
+     "topic": "Food composition and properties",
+     "field": "Nursing",
+     "keywords": [
+      "carbohydrates",
+      "food analysis",
+      "feed analysis",
+      "food composition"
+     ]
+    },
+    {
+     "id": "W1964243944",
+     "year": 1979,
+     "title": "A multivariate approach to the relationship between alpha waves and experience during feedback",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "alpha oscillations",
+      "alpha-element enhancement",
+      "semantic differential",
+      "subjective experience",
+      "relaxation"
+     ]
+    },
+    {
+     "id": "W3146458159",
+     "year": 1978,
+     "title": "Recursive prediction error methods for adaptive estimation",
+     "topic": "Control Systems and Identification",
+     "field": "Engineering",
+     "keywords": [
+      "recursive prediction error method",
+      "adaptive state estimation",
+      "system identification",
+      "extended Kalman filter",
+      "linear state-space models"
+     ]
+    },
+    {
+     "id": "W2070664318",
+     "year": 1975,
+     "title": "Quantization Error in Predictive Coders",
+     "topic": "Advanced Data Compression Techniques",
+     "field": "Computer Science",
+     "keywords": [
+      "predictive coding",
+      "quantization error",
+      "first-order Markov process",
+      "Hermite polynomials",
+      "rate-distortion function"
+     ]
+    },
+    {
+     "id": "W2074035038",
+     "year": 1979,
+     "title": "Recursive Prediction Error Methods for Adaptive Estimation",
+     "topic": "Control Systems and Identification",
+     "field": "Engineering",
+     "keywords": [
+      "recursive prediction error method",
+      "adaptive estimation",
+      "system identification",
+      "adaptive state estimation",
+      "extended Kalman filter"
+     ]
+    },
+    {
+     "id": "W2159700300",
+     "year": 1974,
+     "title": "Image Data Compression by Predictive Coding II: Encoding Algorithms",
+     "topic": "Advanced Data Compression Techniques",
+     "field": "Computer Science",
+     "keywords": [
+      "image compression",
+      "predictive coding",
+      "run-length encoding",
+      "run length distribution",
+      "image transmission"
+     ]
+    },
+    {
+     "id": "W347901969",
+     "year": 1976,
+     "title": "Children's Perceptions of Reading.",
+     "topic": "Reading and Literacy Development",
+     "field": "Psychology",
+     "keywords": [
+      "reading process",
+      "psycholinguistics",
+      "silent reading",
+      "syntactic cues",
+      "semantic cues"
+     ]
+    },
+    {
+     "id": "W1976204462",
+     "year": 1975,
+     "title": "Projections of thalamic gustatory and lingual areas in the rat",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "insula",
+      "predictive processing",
+      "thalamus",
+      "rodent brain",
+      "thermotaxis"
+     ]
+    },
+    {
+     "id": "W1975552354",
+     "year": 1978,
+     "title": "Acoustic determinants of phrase boundary perception",
+     "topic": "Phonetics and Phonology Research",
+     "field": "Psychology",
+     "keywords": [
+      "amplitude",
+      "pitch contour",
+      "syntactic analysis",
+      "algebraic expressions",
+      "linear predictive coding"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"interoceptive inference\" OR stemmed \"prediction error minimisation\" OR stemmed \"prediction error minimization\" OR (stemmed \"predictive coding\" AND (stemmed \"prediction error\" OR cortex OR cortical OR hierarchical OR perception) NOT (stemmed \"coding sequence\" OR cDNA OR codec OR speech)) OR (stemmed \"predictive processing\" AND (Clark OR Friston OR stemmed \"prediction error\" OR brain OR cognition OR cognitive OR mind OR perception)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2707438948",
+     "year": 1993,
+     "title": "Bias Distribution in Continuous-Time Transfer Function Estimates by Prediction Error Method",
+     "topic": "Control Systems and Identification",
+     "field": "Engineering",
+     "keywords": [
+      "transfer function identification",
+      "prediction error method",
+      "recursive least squares",
+      "model bias"
+     ]
+    },
+    {
+     "id": "W2112292863",
+     "year": 1987,
+     "title": "Adaptive Linear Predictive Coding of Time-Varying Images Using Multidimensional Recursive Least Squares Ladder Filters",
+     "topic": "Video Coding and Compression Technologies",
+     "field": "Computer Science",
+     "keywords": [
+      "recursive least squares",
+      "time-varying images",
+      "prediction error minimization",
+      "motion compensation"
+     ]
+    },
+    {
+     "id": "W2119885245",
+     "year": 1999,
+     "title": "Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "visual cortex",
+      "hierarchical neural model",
+      "simple cell receptive fields"
+     ]
+    },
+    {
+     "id": "W1601361876",
+     "year": 1993,
+     "title": "Information Theory and Neural Networks",
+     "topic": "Neural Networks and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "information theory",
+      "artificial neural networks",
+      "entropy (information theory)",
+      "mutual information",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W2092952724",
+     "year": 1991,
+     "title": "Information preserving image compression for archiving NMR images",
+     "topic": "Advanced Data Compression Techniques",
+     "field": "Computer Science",
+     "keywords": [
+      "linear predictive coding",
+      "image archiving",
+      "Huffman coding",
+      "medical image compression"
+     ]
+    },
+    {
+     "id": "W70633092",
+     "year": 1990,
+     "title": "Contribution à l'étude de codeurs prédictifs adaptatifs avec quantificateur vectoriel : codeur pleine bande et codeur en bande de base",
+     "topic": "Speech and Audio Processing",
+     "field": "Computer Science",
+     "keywords": [
+      "ACELP",
+      "CELP",
+      "vector quantization",
+      "linear prediction",
+      "adaptive linear prediction"
+     ]
+    },
+    {
+     "id": "W2312764750",
+     "year": 1993,
+     "title": "Evaluation of Hoarseness by Prediction Error of LPC Method.",
+     "topic": "Voice and Speech Disorders",
+     "field": "Medicine",
+     "keywords": [
+      "hoarseness",
+      "linear predictive coding",
+      "prediction error",
+      "residual signal",
+      "Rayleigh distribution"
+     ]
+    },
+    {
+     "id": "W1997323642",
+     "year": 1997,
+     "title": "Binary-tree recursive motion estimation for video coding",
+     "topic": "Video Coding and Compression Technologies",
+     "field": "Computer Science",
+     "keywords": [
+      "motion estimation",
+      "motion compensation",
+      "video compression",
+      "hierarchical coding",
+      "progressive refinement"
+     ]
+    },
+    {
+     "id": "W1993579816",
+     "year": 1984,
+     "title": "Composite-Component Transformation and Predictive Coding of the Component Color TV Signal",
+     "topic": "Video Coding and Compression Technologies",
+     "field": "Computer Science",
+     "keywords": [
+      "NTSC",
+      "subsampling",
+      "comb filter",
+      "Hilbert transformer",
+      "bandpass filter"
+     ]
+    },
+    {
+     "id": "W2034184600",
+     "year": 1994,
+     "title": "Multigrid block matching motion estimation for generic video coding",
+     "topic": "Video Coding and Compression Technologies",
+     "field": "Computer Science",
+     "keywords": [
+      "motion estimation",
+      "motion compensation",
+      "video compression",
+      "full search",
+      "blocking artifacts"
+     ]
+    },
+    {
+     "id": "W6908741799",
+     "year": 1984,
+     "title": "A New Concept for Learning Control Inspired by Brain Theory",
+     "topic": "Neural Networks and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "learning control",
+      "associative memory",
+      "artificial neural networks",
+      "process modeling",
+      "online learning"
+     ]
+    },
+    {
+     "id": "W1997234746",
+     "year": 1999,
+     "title": "Is Panic Disorder Linked to Cognitive Avoidance of Threatening Information?",
+     "topic": "Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes",
+     "field": "Psychology",
+     "keywords": [
+      "panic disorder",
+      "cognitive avoidance",
+      "threat processing",
+      "directed forgetting",
+      "hemispheric lateralization"
+     ]
+    },
+    {
+     "id": "W2107931005",
+     "year": 1983,
+     "title": "Anisotropic Nonstationary Image Estimation and Its Applications: Part II--Predictive Image Coding",
+     "topic": "Advanced Data Compression Techniques",
+     "field": "Computer Science",
+     "keywords": [
+      "adaptive transform coding",
+      "variable-rate coding",
+      "low bit rate image compression"
+     ]
+    },
+    {
+     "id": "W1987904497",
+     "year": 1995,
+     "title": "Daily rhythmicity of temperature, pulse and blood pressure in schizophrenic patients",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "schizophrenia",
+      "interoception"
+     ]
+    },
+    {
+     "id": "W2039711511",
+     "year": 1983,
+     "title": "Composite Predictive Coding Of The NTSC Color TV Signal",
+     "topic": "Video Coding and Compression Technologies",
+     "field": "Computer Science",
+     "keywords": [
+      "linear prediction",
+      "prediction error variance"
+     ]
+    },
+    {
+     "id": "W2036056816",
+     "year": 1992,
+     "title": "Prediction of gene structure",
+     "topic": "Genomics and Phylogenetic Studies",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "gene structure prediction",
+      "gene identification",
+      "initiation codon",
+      "stop codon",
+      "splice sites"
+     ]
+    },
+    {
+     "id": "W2008299731",
+     "year": 1997,
+     "title": "Application of leaky prediction to an interframe coding scheme",
+     "topic": "Video Coding and Compression Technologies",
+     "field": "Computer Science",
+     "keywords": [
+      "inter-frame prediction",
+      "inter-frame correlation",
+      "prediction error",
+      "ATM networks",
+      "video compression"
+     ]
+    },
+    {
+     "id": "W642551822",
+     "year": 1997,
+     "title": "Nonlinearities and regime shifts in financial time series",
+     "topic": "Financial Risk and Volatility Modeling",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "high-frequency financial data",
+      "volatility modeling",
+      "volatility forecasting",
+      "hidden Markov models",
+      "smooth transition models"
+     ]
+    },
+    {
+     "id": "W2016759730",
+     "year": 1993,
+     "title": "Robust motion vector prediction algorithms with application to very low bit rate image sequence coding",
+     "topic": "Video Coding and Compression Technologies",
+     "field": "Computer Science",
+     "keywords": [
+      "motion vector prediction",
+      "displacement field",
+      "motion compensation",
+      "video compression",
+      "autoregressive models"
+     ]
+    },
+    {
+     "id": "W3018525535",
+     "year": 1986,
+     "title": "Multipixel, multidimensional laser radar system performance",
+     "topic": "Advanced Optical Sensing Technologies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "laser radar",
+      "multidimensional signal processing",
+      "detection probability",
+      "false alarm probability",
+      "generalized likelihood ratio test"
+     ]
+    },
+    {
+     "id": "W2154916076",
+     "year": 1992,
+     "title": "Active Vision Through Prediction-Error Minimization",
+     "topic": "Advanced Vision and Imaging",
+     "field": "Computer Science",
+     "keywords": [
+      "active vision",
+      "prediction error minimization",
+      "visual motion",
+      "motion understanding",
+      "infant development"
+     ]
+    },
+    {
+     "id": "W1523847211",
+     "year": 1994,
+     "title": "Some Aspects of Iterative Identification and Control Design Schemes",
+     "topic": "Control Systems and Identification",
+     "field": "Engineering",
+     "keywords": [
+      "iterative identification",
+      "control system design",
+      "prediction error minimization",
+      "system identification"
+     ]
+    },
+    {
+     "id": "W2017740869",
+     "year": 1993,
+     "title": "Sidestepping the positive real condition in RELS via multiple RLS identifiers",
+     "topic": "Control Systems and Identification",
+     "field": "Engineering",
+     "keywords": [
+      "recursive extended least squares",
+      "recursive maximum likelihood",
+      "local convergence analysis",
+      "prediction horizon"
+     ]
+    },
+    {
+     "id": "W2172129669",
+     "year": 1992,
+     "title": "Interframe predictive coding of images using motion estimation and vector optimization",
+     "topic": "Advanced Data Compression Techniques",
+     "field": "Computer Science",
+     "keywords": [
+      "vector quantization",
+      "motion estimation",
+      "motion compensation",
+      "image compression",
+      "bit rate reduction"
+     ]
+    },
+    {
+     "id": "W1964566904",
+     "year": 1997,
+     "title": "Recent Developments in Context-Based Predictive Techniques for Lossless Image Compression",
+     "topic": "Advanced Data Compression Techniques",
+     "field": "Computer Science",
+     "keywords": [
+      "lossless image compression",
+      "continuous-tone images",
+      "error modeling",
+      "entropy coding"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"interoceptive inference\" OR stemmed \"prediction error minimisation\" OR stemmed \"prediction error minimization\" OR (stemmed \"predictive coding\" AND (stemmed \"prediction error\" OR cortex OR cortical OR hierarchical OR perception) NOT (stemmed \"coding sequence\" OR cDNA OR codec OR speech)) OR (stemmed \"predictive processing\" AND (Clark OR Friston OR stemmed \"prediction error\" OR brain OR cognition OR cognitive OR mind OR perception)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7134243450",
+     "year": 2026,
+     "title": "Energetic and Regulatory Constraints on Predictive Inference: A Thermodynamic Extension of Computational Psychiatry",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "computational psychiatry",
+      "neural stability",
+      "uncertainty reduction",
+      "neuromodulation"
+     ]
+    },
+    {
+     "id": "W2757586910",
+     "year": 2017,
+     "title": "Got Rhythm? Better Inhibitory Control Is Linked with More Consistent Drumming and Enhanced Neural Tracking of the Musical Beat in Adult Percussionists and Nonpercussionists",
+     "topic": "Neuroscience and Music Perception",
+     "field": "Neuroscience",
+     "keywords": [
+      "inhibitory control",
+      "musical rhythm",
+      "percussionists",
+      "beat tracking",
+      "sensorimotor synchronization"
+     ]
+    },
+    {
+     "id": "W2990517718",
+     "year": 2019,
+     "title": "Shared neural resources of rhythm and syntax: An ALE meta-analysis",
+     "topic": "Neuroscience and Music Perception",
+     "field": "Neuroscience",
+     "keywords": [
+      "musical rhythm",
+      "syntax",
+      "sensorimotor network",
+      "reanalysis",
+      "inferior frontal gyrus"
+     ]
+    },
+    {
+     "id": "W4412571800",
+     "year": 2025,
+     "title": "Emergent Cognitive Convergence via Implementation: A Structured Loop Reflecting Four Theories of Mind – A Position Paper",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "theory of mind",
+      "dual-system theory",
+      "predictive processing",
+      "Society of Mind",
+      "extended mind"
+     ]
+    },
+    {
+     "id": "W7148375573",
+     "year": 2026,
+     "title": "The Self Machine",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "psychological suffering",
+      "self-referential processing",
+      "default mode network",
+      "predictive processing",
+      "self-narrative"
+     ]
+    },
+    {
+     "id": "W7104250280",
+     "year": 2026,
+     "title": "The Metacognitive-Cognitive Complementarity (MCC) Model: How Strategic Automation Enables Higher-order Thought",
+     "topic": "Cognitive Science and Education Research",
+     "field": "Neuroscience",
+     "keywords": [
+      "metacognition",
+      "cognitive automation",
+      "higher-order thought",
+      "predictive processing",
+      "cognitive load theory"
+     ]
+    },
+    {
+     "id": "W4296353126",
+     "year": 2022,
+     "title": "Social Media Platforms: Trading with Prediction Error Minimization for Your Attention",
+     "topic": "Digital Media and Philosophy",
+     "field": "Computer Science",
+     "keywords": [
+      "social networking sites",
+      "digital affordances",
+      "active inference",
+      "prediction error minimization",
+      "attention"
+     ]
+    },
+    {
+     "id": "W7111459115",
+     "year": 2022,
+     "title": "Neuroscience of Religion",
+     "topic": "Religion, Spirituality, and Psychology",
+     "field": "Social Sciences",
+     "keywords": [
+      "neuroscience of religion",
+      "reverse inference",
+      "experimental control",
+      "hypnosis",
+      "religious practice"
+     ]
+    },
+    {
+     "id": "W7128940510",
+     "year": 2026,
+     "title": "Loop-Based Learning: Why Education Is Built on a Theory Neuroscience Abandoned, and a Design Framework Derived from Predictive Processing",
+     "topic": "Neuroscience, Education and Cognitive Function",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive processing",
+      "constructivist teaching",
+      "prediction error",
+      "learning design framework",
+      "spacing effect"
+     ]
+    },
+    {
+     "id": "W7128728514",
+     "year": 2026,
+     "title": "Temperature Prediction in Permanent Magnet Electric Motors Using Parameter-Scaled Machine Learning Models and a Stacking Ensemble Approach",
+     "topic": "Electric Motor Design and Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "permanent magnet motor",
+      "motor temperature prediction",
+      "stacking ensemble",
+      "parameter scaling",
+      "motor overheating"
+     ]
+    },
+    {
+     "id": "W7161029705",
+     "year": 2026,
+     "title": "Experience as Reciprocal Construction: Sensation, Interpretation, and the Making of Reality",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "perception",
+      "sensory experience",
+      "interpretation",
+      "predictive processing",
+      "embodied cognition"
+     ]
+    },
+    {
+     "id": "W2751459088",
+     "year": 2018,
+     "title": "Drawing on a Sculpted Space of Actions: Educating for Expertise while Avoiding a Cognitive Monster",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "expertise",
+      "knowledge structure",
+      "perception-action cycle",
+      "predictive processing",
+      "generative models"
+     ]
+    },
+    {
+     "id": "W1992987050",
+     "year": 2014,
+     "title": "The functional anatomy of schizophrenia: A dynamic causal modeling study of predictive coding",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "schizophrenia",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W7119481650",
+     "year": 2026,
+     "title": "Exposure to false cardiac feedback alters pain perception and anticipatory cardiac frequency",
+     "topic": "Psychosomatic Disorders and Their Treatments",
+     "field": "Medicine",
+     "keywords": [
+      "pain perception",
+      "pain anticipation",
+      "interoception",
+      "predictive coding",
+      "free energy principle"
+     ]
+    },
+    {
+     "id": "W7163009536",
+     "year": 2024,
+     "title": "Differing Pattern of Mismatch Negativity Responses in Clinical and Nonclinical Voice Hearers Challenge Predictive Coding Accounts of Psychosis",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "mismatch negativity",
+      "schizophrenia",
+      "voice hearing",
+      "prediction error",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W2888376817",
+     "year": 2018,
+     "title": "Scruff: A Deep Probabilistic Cognitive Architecture for Predictive Processing",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "cognitive architecture",
+      "predictive processing",
+      "noisy-OR model",
+      "artificial neural networks"
+     ]
+    },
+    {
+     "id": "W3082500149",
+     "year": 2020,
+     "title": "The Predictive Brain and Psychopathology: Searching for the hidden links across anxiety, hallucination and apathy",
+     "topic": "Functional Brain Connectivity Studies",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive processing",
+      "anxiety",
+      "hallucinations",
+      "apathy",
+      "transdiagnostic mechanisms"
+     ]
+    },
+    {
+     "id": "W4409569124",
+     "year": 2025,
+     "title": "Role and limits of socio-normative influences in delusions of control",
+     "topic": "Mental Health and Psychiatry",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "delusions of control",
+      "sense of agency",
+      "predictive processing",
+      "sociocultural norms",
+      "metacognition"
+     ]
+    },
+    {
+     "id": "W4401551318",
+     "year": 2024,
+     "title": "Effective Connectivity Network of Aberrant Prediction Error Processing in Auditory Phantom Perception",
+     "topic": "Hearing, Cochlea, Tinnitus, Genetics",
+     "field": "Neuroscience",
+     "keywords": [
+      "tinnitus",
+      "prediction error",
+      "predictive coding",
+      "effective connectivity",
+      "posterior cingulate cortex"
+     ]
+    },
+    {
+     "id": "W3138326274",
+     "year": 2021,
+     "title": "Adjudicating Between Local and Global Architectures of Predictive Processing in the Subcortical Auditory Pathway",
+     "topic": "Neuroscience and Music Perception",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive processing",
+      "prediction error",
+      "generative models",
+      "oddball paradigm",
+      "auditory cortex"
+     ]
+    },
+    {
+     "id": "W7154649997",
+     "year": 2025,
+     "title": "Digital circularity in interior design, emerging paradigms and European practices",
+     "topic": "Sustainable Design and Development",
+     "field": "Engineering",
+     "keywords": [
+      "circular economy",
+      "interior design",
+      "sustainable design",
+      "building information modeling",
+      "digital twin"
+     ]
+    },
+    {
+     "id": "W7162076304",
+     "year": 2026,
+     "title": "The Architecture of Intelligence: Definition, Spectrum, and Ceiling",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "intelligence",
+      "system development",
+      "intelligence profiles",
+      "limits of intelligence"
+     ]
+    },
+    {
+     "id": "W2902105142",
+     "year": 2017,
+     "title": "Domain-general perspectives on the neurocognitive specialization of language",
+     "topic": "Neurobiology of Language and Bilingualism",
+     "field": "Neuroscience",
+     "keywords": [
+      "language processing",
+      "domain-general cognition",
+      "predictive processing",
+      "fronto-temporal network",
+      "prediction error"
+     ]
+    },
+    {
+     "id": "W2183549589",
+     "year": 2015,
+     "title": "Cortical Learning Algorithms with Predictive Coding for a Systems-Level Cognitive Architecture",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "predictive coding",
+      "approximate Bayesian inference",
+      "perceptual representation",
+      "perceptual inference",
+      "memory"
+     ]
+    },
+    {
+     "id": "W7125637424",
+     "year": 2026,
+     "title": "Predictive Formats and Informational Attenuation: A Unified Account of Autism Across Cognition, Phenomenology, and Social Interaction",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "autism spectrum disorder",
+      "predictive processing",
+      "representational format",
+      "information theory",
+      "information content"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"predictive processing\" AND (brain OR mind OR cognition OR cognitive OR perception OR \"prediction error\" OR Clark OR Friston)) OR (\"prediction error minimization\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR (\"prediction error minimisation\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR \"interoceptive inference\" OR ((\"predictive coding\" AND (cortex OR cortical OR perception OR brain)) NOT (cDNA OR \"coding sequence\" OR speech OR codec OR image OR video OR compression OR coder OR \"linear predictive\"))": {
+  "to1979": {
+   "n": 5,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"interoceptive inference\" OR (stemmed \"predictive coding\" AND (brain OR cortex OR cortical OR perception) NOT (stemmed \"coding sequence\" OR stemmed \"linear predictive\" OR cDNA OR codec OR coder OR compression OR image OR speech OR video)) OR (stemmed \"prediction error minimisation\" AND (Friston OR Hohwy OR brain OR cognition OR perception)) OR (stemmed \"prediction error minimization\" AND (Friston OR Hohwy OR brain OR cognition OR perception)) OR (stemmed \"predictive processing\" AND (Clark OR Friston OR stemmed \"prediction error\" OR brain OR cognition OR cognitive OR mind OR perception)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2024961109",
+     "year": 1978,
+     "title": "Infant contrast sensitivity evaluated by evoked potentials",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "visual evoked potentials",
+      "attention development",
+      "face perception",
+      "object perception",
+      "predictive processing"
+     ]
+    },
+    {
+     "id": "W2008686828",
+     "year": 1902,
+     "title": "The analytical methods for carbohydrates as applied to foods and feeding stuffs",
+     "topic": "Food composition and properties",
+     "field": "Nursing",
+     "keywords": [
+      "carbohydrates",
+      "food analysis",
+      "feed analysis",
+      "food composition"
+     ]
+    },
+    {
+     "id": "W1964243944",
+     "year": 1979,
+     "title": "A multivariate approach to the relationship between alpha waves and experience during feedback",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "alpha oscillations",
+      "alpha-element enhancement",
+      "semantic differential",
+      "subjective experience",
+      "relaxation"
+     ]
+    },
+    {
+     "id": "W347901969",
+     "year": 1976,
+     "title": "Children's Perceptions of Reading.",
+     "topic": "Reading and Literacy Development",
+     "field": "Psychology",
+     "keywords": [
+      "reading process",
+      "psycholinguistics",
+      "silent reading",
+      "syntactic cues",
+      "semantic cues"
+     ]
+    },
+    {
+     "id": "W1976204462",
+     "year": 1975,
+     "title": "Projections of thalamic gustatory and lingual areas in the rat",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "insula",
+      "predictive processing",
+      "thalamus",
+      "rodent brain",
+      "thermotaxis"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 16,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"interoceptive inference\" OR (stemmed \"predictive coding\" AND (brain OR cortex OR cortical OR perception) NOT (stemmed \"coding sequence\" OR stemmed \"linear predictive\" OR cDNA OR codec OR coder OR compression OR image OR speech OR video)) OR (stemmed \"prediction error minimisation\" AND (Friston OR Hohwy OR brain OR cognition OR perception)) OR (stemmed \"prediction error minimization\" AND (Friston OR Hohwy OR brain OR cognition OR perception)) OR (stemmed \"predictive processing\" AND (Clark OR Friston OR stemmed \"prediction error\" OR brain OR cognition OR cognitive OR mind OR perception)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W6908741799",
+     "year": 1984,
+     "title": "A New Concept for Learning Control Inspired by Brain Theory",
+     "topic": "Neural Networks and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "learning control",
+      "associative memory",
+      "artificial neural networks",
+      "process modeling",
+      "online learning"
+     ]
+    },
+    {
+     "id": "W1997234746",
+     "year": 1999,
+     "title": "Is Panic Disorder Linked to Cognitive Avoidance of Threatening Information?",
+     "topic": "Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes",
+     "field": "Psychology",
+     "keywords": [
+      "panic disorder",
+      "cognitive avoidance",
+      "threat processing",
+      "directed forgetting",
+      "hemispheric lateralization"
+     ]
+    },
+    {
+     "id": "W1987904497",
+     "year": 1995,
+     "title": "Daily rhythmicity of temperature, pulse and blood pressure in schizophrenic patients",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "schizophrenia",
+      "interoception"
+     ]
+    },
+    {
+     "id": "W3018525535",
+     "year": 1986,
+     "title": "Multipixel, multidimensional laser radar system performance",
+     "topic": "Advanced Optical Sensing Technologies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "laser radar",
+      "multidimensional signal processing",
+      "detection probability",
+      "false alarm probability",
+      "generalized likelihood ratio test"
+     ]
+    },
+    {
+     "id": "W1812809947",
+     "year": 1990,
+     "title": "Reading People's Minds: A Transformation Rule Model for Predicting Other's Thoughts and Feelings",
+     "topic": "Child and Animal Learning Development",
+     "field": "Psychology",
+     "keywords": [
+      "perspective taking",
+      "individual differences",
+      "declarative knowledge",
+      "information integration",
+      "self-centeredness"
+     ]
+    },
+    {
+     "id": "W1842494171",
+     "year": 1984,
+     "title": "Control of complex motor gestures: orofacial muscle responses to load perturbations of lip during speech",
+     "topic": "Motor Control and Adaptation",
+     "field": "Neuroscience",
+     "keywords": [
+      "speech motor control",
+      "lip movement",
+      "load disturbance",
+      "orofacial muscles",
+      "corrective feedback"
+     ]
+    },
+    {
+     "id": "W154229329",
+     "year": 1984,
+     "title": "A New Concept for Learning Control Inspired by Brain Theory",
+     "topic": "Neural Networks and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "learning control",
+      "artificial neural networks",
+      "associative memory",
+      "process modeling",
+      "online learning"
+     ]
+    },
+    {
+     "id": "W1568569936",
+     "year": 1986,
+     "title": "New molecular forms of cholecystokinin. Microsequence analysis of forms previously characterized by chromatographic methods.",
+     "topic": "Neuropeptides and Animal Physiology",
+     "field": "Neuroscience",
+     "keywords": [
+      "cholecystokinin",
+      "prohormone processing",
+      "cleavage site",
+      "basic residues",
+      "endopeptidase"
+     ]
+    },
+    {
+     "id": "W2038754933",
+     "year": 1991,
+     "title": "Atemporal zones in brain physiology and quantum physics",
+     "topic": "Neurobiology of Language and Bilingualism",
+     "field": "Neuroscience",
+     "keywords": [
+      "event-related potentials",
+      "German word order",
+      "N400",
+      "P600",
+      "P300"
+     ]
+    },
+    {
+     "id": "W600142324",
+     "year": 1999,
+     "title": "Groups in context",
+     "topic": "Team Dynamics and Performance",
+     "field": "Psychology",
+     "keywords": [
+      "work teams",
+      "organizational context",
+      "team behavior",
+      "top management teams",
+      "group dynamics"
+     ]
+    },
+    {
+     "id": "W2017002209",
+     "year": 1980,
+     "title": "Intelligence for the year 2001",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "dual-system theory",
+      "predictive processing",
+      "motivation",
+      "sensorimotor integration",
+      "neuropathology"
+     ]
+    },
+    {
+     "id": "W4237356685",
+     "year": 1988,
+     "title": "Anna: An adaptive neural network associator for human/computer interfacing",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "adaptive neural networks",
+      "hierarchical neural architecture",
+      "parallel computing",
+      "predictive processing",
+      "humanoid robots"
+     ]
+    },
+    {
+     "id": "W2088483772",
+     "year": 1987,
+     "title": "Implications of multi-unit recordings in the visual cortex for models of visual processing",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "top-down modulation",
+      "prediction error minimization",
+      "cognitive penetration",
+      "visual cortex",
+      "perceptual priors"
+     ]
+    },
+    {
+     "id": "W82848192",
+     "year": 1982,
+     "title": "Communication behavior of professional disseminators of scientific agricultural knowlege: a study of the Iowa Cooperative Extension Service",
+     "topic": "Agricultural Development and Management",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "agricultural extension",
+      "Extension professionals",
+      "communication behavior",
+      "information dissemination",
+      "information processing"
+     ]
+    },
+    {
+     "id": "W2153620882",
+     "year": 1994,
+     "title": "Optimal adaptive predictive control and fault detection of residential building heating systems",
+     "topic": "Fault Detection and Control Systems",
+     "field": "Engineering",
+     "keywords": [
+      "optimal predictive control",
+      "fault detection",
+      "residential space heating",
+      "HVAC systems",
+      "adaptive predictor"
+     ]
+    },
+    {
+     "id": "W2021120537",
+     "year": 1996,
+     "title": "CD8+ T lymphocytes in cytomegalovirus retinitis in a patient with AIDS.",
+     "topic": "Cytomegalovirus and herpesvirus research",
+     "field": "Medicine",
+     "keywords": [
+      "cytomegalovirus retinitis",
+      "CD8+ T cells",
+      "AIDS",
+      "cytomegalovirus infection"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"interoceptive inference\" OR (stemmed \"predictive coding\" AND (brain OR cortex OR cortical OR perception) NOT (stemmed \"coding sequence\" OR stemmed \"linear predictive\" OR cDNA OR codec OR coder OR compression OR image OR speech OR video)) OR (stemmed \"prediction error minimisation\" AND (Friston OR Hohwy OR brain OR cognition OR perception)) OR (stemmed \"prediction error minimization\" AND (Friston OR Hohwy OR brain OR cognition OR perception)) OR (stemmed \"predictive processing\" AND (Clark OR Friston OR stemmed \"prediction error\" OR brain OR cognition OR cognitive OR mind OR perception)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2757586910",
+     "year": 2017,
+     "title": "Got Rhythm? Better Inhibitory Control Is Linked with More Consistent Drumming and Enhanced Neural Tracking of the Musical Beat in Adult Percussionists and Nonpercussionists",
+     "topic": "Neuroscience and Music Perception",
+     "field": "Neuroscience",
+     "keywords": [
+      "inhibitory control",
+      "musical rhythm",
+      "percussionists",
+      "beat tracking",
+      "sensorimotor synchronization"
+     ]
+    },
+    {
+     "id": "W4412571800",
+     "year": 2025,
+     "title": "Emergent Cognitive Convergence via Implementation: A Structured Loop Reflecting Four Theories of Mind – A Position Paper",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "theory of mind",
+      "dual-system theory",
+      "predictive processing",
+      "Society of Mind",
+      "extended mind"
+     ]
+    },
+    {
+     "id": "W7148375573",
+     "year": 2026,
+     "title": "The Self Machine",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "psychological suffering",
+      "self-referential processing",
+      "default mode network",
+      "predictive processing",
+      "self-narrative"
+     ]
+    },
+    {
+     "id": "W7104250280",
+     "year": 2026,
+     "title": "The Metacognitive-Cognitive Complementarity (MCC) Model: How Strategic Automation Enables Higher-order Thought",
+     "topic": "Cognitive Science and Education Research",
+     "field": "Neuroscience",
+     "keywords": [
+      "metacognition",
+      "cognitive automation",
+      "higher-order thought",
+      "predictive processing",
+      "cognitive load theory"
+     ]
+    },
+    {
+     "id": "W7111459115",
+     "year": 2022,
+     "title": "Neuroscience of Religion",
+     "topic": "Religion, Spirituality, and Psychology",
+     "field": "Social Sciences",
+     "keywords": [
+      "neuroscience of religion",
+      "reverse inference",
+      "experimental control",
+      "hypnosis",
+      "religious practice"
+     ]
+    },
+    {
+     "id": "W7128940510",
+     "year": 2026,
+     "title": "Loop-Based Learning: Why Education Is Built on a Theory Neuroscience Abandoned, and a Design Framework Derived from Predictive Processing",
+     "topic": "Neuroscience, Education and Cognitive Function",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive processing",
+      "constructivist teaching",
+      "prediction error",
+      "learning design framework",
+      "spacing effect"
+     ]
+    },
+    {
+     "id": "W7161029705",
+     "year": 2026,
+     "title": "Experience as Reciprocal Construction: Sensation, Interpretation, and the Making of Reality",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "perception",
+      "sensory experience",
+      "interpretation",
+      "predictive processing",
+      "embodied cognition"
+     ]
+    },
+    {
+     "id": "W2751459088",
+     "year": 2018,
+     "title": "Drawing on a Sculpted Space of Actions: Educating for Expertise while Avoiding a Cognitive Monster",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "expertise",
+      "knowledge structure",
+      "perception-action cycle",
+      "predictive processing",
+      "generative models"
+     ]
+    },
+    {
+     "id": "W7119481650",
+     "year": 2026,
+     "title": "Exposure to false cardiac feedback alters pain perception and anticipatory cardiac frequency",
+     "topic": "Psychosomatic Disorders and Their Treatments",
+     "field": "Medicine",
+     "keywords": [
+      "pain perception",
+      "pain anticipation",
+      "interoception",
+      "predictive coding",
+      "free energy principle"
+     ]
+    },
+    {
+     "id": "W2888376817",
+     "year": 2018,
+     "title": "Scruff: A Deep Probabilistic Cognitive Architecture for Predictive Processing",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "cognitive architecture",
+      "predictive processing",
+      "noisy-OR model",
+      "artificial neural networks"
+     ]
+    },
+    {
+     "id": "W3082500149",
+     "year": 2020,
+     "title": "The Predictive Brain and Psychopathology: Searching for the hidden links across anxiety, hallucination and apathy",
+     "topic": "Functional Brain Connectivity Studies",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive processing",
+      "anxiety",
+      "hallucinations",
+      "apathy",
+      "transdiagnostic mechanisms"
+     ]
+    },
+    {
+     "id": "W4409569124",
+     "year": 2025,
+     "title": "Role and limits of socio-normative influences in delusions of control",
+     "topic": "Mental Health and Psychiatry",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "delusions of control",
+      "sense of agency",
+      "predictive processing",
+      "sociocultural norms",
+      "metacognition"
+     ]
+    },
+    {
+     "id": "W3138326274",
+     "year": 2021,
+     "title": "Adjudicating Between Local and Global Architectures of Predictive Processing in the Subcortical Auditory Pathway",
+     "topic": "Neuroscience and Music Perception",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive processing",
+      "prediction error",
+      "generative models",
+      "oddball paradigm",
+      "auditory cortex"
+     ]
+    },
+    {
+     "id": "W7154649997",
+     "year": 2025,
+     "title": "Digital circularity in interior design, emerging paradigms and European practices",
+     "topic": "Sustainable Design and Development",
+     "field": "Engineering",
+     "keywords": [
+      "circular economy",
+      "interior design",
+      "sustainable design",
+      "building information modeling",
+      "digital twin"
+     ]
+    },
+    {
+     "id": "W7162076304",
+     "year": 2026,
+     "title": "The Architecture of Intelligence: Definition, Spectrum, and Ceiling",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "intelligence",
+      "system development",
+      "intelligence profiles",
+      "limits of intelligence"
+     ]
+    },
+    {
+     "id": "W2902105142",
+     "year": 2017,
+     "title": "Domain-general perspectives on the neurocognitive specialization of language",
+     "topic": "Neurobiology of Language and Bilingualism",
+     "field": "Neuroscience",
+     "keywords": [
+      "language processing",
+      "domain-general cognition",
+      "predictive processing",
+      "fronto-temporal network",
+      "prediction error"
+     ]
+    },
+    {
+     "id": "W7125637424",
+     "year": 2026,
+     "title": "Predictive Formats and Informational Attenuation: A Unified Account of Autism Across Cognition, Phenomenology, and Social Interaction",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "autism spectrum disorder",
+      "predictive processing",
+      "representational format",
+      "information theory",
+      "information content"
+     ]
+    },
+    {
+     "id": "W4221052139",
+     "year": 2022,
+     "title": "Worlds apart? Testing the cultural distance hypothesis in music perception - Running head: Perceived cultural distance in music",
+     "topic": "Neuroscience and Music Perception",
+     "field": "Neuroscience",
+     "keywords": [
+      "music perception",
+      "musical ability",
+      "musical enculturation",
+      "cultural bias",
+      "individual differences"
+     ]
+    },
+    {
+     "id": "W7202255093",
+     "year": 2026,
+     "title": "Psychedelic integration beyond the verbal: participatory-imaginal processing as a hypothesis-generating therapeutic framework",
+     "topic": "Psychedelics and Drug Studies",
+     "field": "Psychology",
+     "keywords": [
+      "psychedelic integration",
+      "embodied imagination",
+      "predictive processing",
+      "cancer patients",
+      "therapeutic framework"
+     ]
+    },
+    {
+     "id": "W2885863838",
+     "year": 2017,
+     "title": "Predictive processing and the phenomenology of time consciousness : a hierarchical extension of Rick Grush's trajectory estimation model",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive processing",
+      "time consciousness",
+      "phenomenology of time",
+      "continuity of consciousness",
+      "specious present"
+     ]
+    },
+    {
+     "id": "W4416229569",
+     "year": 2025,
+     "title": "A Comparative Neurophenomenology of the Psychedelic State and Autism: Predictive Processing as a Unifying Lens",
+     "topic": "Psychedelics and Drug Studies",
+     "field": "Psychology",
+     "keywords": [
+      "psychedelic states",
+      "autism spectrum disorder",
+      "neurophenomenology",
+      "predictive processing",
+      "psilocybin"
+     ]
+    },
+    {
+     "id": "W4411541227",
+     "year": 2025,
+     "title": "Enhanced Axion: A Multi-Scale Bioelectric Intelligence Platform for Embodied Synthetic Cognition",
+     "topic": "Advanced Memory and Neural Computing",
+     "field": "Engineering",
+     "keywords": [
+      "synthetic cognition",
+      "embodied AI",
+      "neuromorphic hardware",
+      "predictive processing",
+      "soft robotics"
+     ]
+    },
+    {
+     "id": "W7125788733",
+     "year": 2026,
+     "title": "RECENTS ADVANCES IN NEUROBIOLOGICAL DOMAINS: STATISTICAL LEARNING AND PREDICTIVE PROCESSING FOR LANGUAGE",
+     "topic": "Language Development and Disorders",
+     "field": "Psychology",
+     "keywords": [
+      "statistical learning",
+      "predictive processing",
+      "language development",
+      "early childhood language",
+      "functional near-infrared spectroscopy"
+     ]
+    },
+    {
+     "id": "W4407301795",
+     "year": 2025,
+     "title": "Author response: Multimodal mismatch responses in mouse auditory cortex",
+     "topic": "Multisensory perception and integration",
+     "field": "Psychology",
+     "keywords": [
+      "auditory cortex",
+      "predictive processing",
+      "auditory feedback",
+      "locomotion",
+      "visual-motor integration"
+     ]
+    },
+    {
+     "id": "W7138888117",
+     "year": 2026,
+     "title": "Shifting expectations: when knowledge-based predictions and linguistic context collide",
+     "topic": "Neurobiology of Language and Bilingualism",
+     "field": "Neuroscience",
+     "keywords": [
+      "language prediction",
+      "domain knowledge",
+      "Harry Potter",
+      "N400",
+      "event-related potentials"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"predictive processing\" AND (\"prediction error\" OR Friston OR Clark OR Hohwy OR \"generative model\" OR \"free energy\" OR \"active inference\" OR hierarchical OR \"Bayesian brain\")) OR (\"prediction error minimization\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR (\"prediction error minimisation\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR \"interoceptive inference\" OR ((\"predictive coding\" AND (cortex OR cortical OR perception OR brain)) NOT (\"image compression\" OR \"image coding\" OR \"video coding\" OR codec OR \"speech coding\" OR cDNA OR \"coding sequence\" OR \"linear predictive\"))": {
+  "to1979": {
+   "n": 3,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"interoceptive inference\" OR (stemmed \"predictive coding\" AND (brain OR cortex OR cortical OR perception) NOT (stemmed \"coding sequence\" OR stemmed \"image coding\" OR stemmed \"image compression\" OR stemmed \"linear predictive\" OR stemmed \"speech coding\" OR stemmed \"video coding\" OR cDNA OR codec)) OR (stemmed \"prediction error minimisation\" AND (Friston OR Hohwy OR brain OR cognition OR perception)) OR (stemmed \"prediction error minimization\" AND (Friston OR Hohwy OR brain OR cognition OR perception)) OR (stemmed \"predictive processing\" AND (Clark OR Friston OR Hohwy OR stemmed \"Bayesian brain\" OR stemmed \"active inference\" OR stemmed \"free energy\" OR stemmed \"generative model\" OR stemmed \"prediction error\" OR hierarchical)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4390598103",
+     "year": 1970,
+     "title": "THE HÂRTIBACIU TABLELAND. GEOMORPHOLOGICAL RISKS",
+     "topic": "Landslides and related hazards",
+     "field": "Environmental Science",
+     "keywords": [
+      "geomorphological hazards",
+      "slope dynamics",
+      "landslide risk",
+      "slope stability",
+      "erosion"
+     ]
+    },
+    {
+     "id": "W2008686828",
+     "year": 1902,
+     "title": "The analytical methods for carbohydrates as applied to foods and feeding stuffs",
+     "topic": "Food composition and properties",
+     "field": "Nursing",
+     "keywords": [
+      "carbohydrates",
+      "food analysis",
+      "feed analysis",
+      "food composition"
+     ]
+    },
+    {
+     "id": "W2093228350",
+     "year": 1979,
+     "title": "Adaptive noise spectral shaping and entropy coding in predictive coding of speech",
+     "topic": "Speech and Audio Processing",
+     "field": "Computer Science",
+     "keywords": [
+      "adaptive predictive coding",
+      "speech coding",
+      "entropy coding",
+      "variable-length codes",
+      "granular noise"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 24,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"interoceptive inference\" OR (stemmed \"predictive coding\" AND (brain OR cortex OR cortical OR perception) NOT (stemmed \"coding sequence\" OR stemmed \"image coding\" OR stemmed \"image compression\" OR stemmed \"linear predictive\" OR stemmed \"speech coding\" OR stemmed \"video coding\" OR cDNA OR codec)) OR (stemmed \"prediction error minimisation\" AND (Friston OR Hohwy OR brain OR cognition OR perception)) OR (stemmed \"prediction error minimization\" AND (Friston OR Hohwy OR brain OR cognition OR perception)) OR (stemmed \"predictive processing\" AND (Clark OR Friston OR Hohwy OR stemmed \"Bayesian brain\" OR stemmed \"active inference\" OR stemmed \"free energy\" OR stemmed \"generative model\" OR stemmed \"prediction error\" OR hierarchical)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2119885245",
+     "year": 1999,
+     "title": "Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "visual cortex",
+      "hierarchical neural model",
+      "simple cell receptive fields"
+     ]
+    },
+    {
+     "id": "W1601361876",
+     "year": 1993,
+     "title": "Information Theory and Neural Networks",
+     "topic": "Neural Networks and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "information theory",
+      "artificial neural networks",
+      "entropy (information theory)",
+      "mutual information",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W586034877",
+     "year": 1988,
+     "title": "Biological determinants of reinforcement",
+     "topic": "Neurotransmitter Receptor Influence on Behavior",
+     "field": "Neuroscience",
+     "keywords": [
+      "reinforcement",
+      "reward pathways",
+      "electrical brain stimulation",
+      "self-stimulation",
+      "hypothalamus"
+     ]
+    },
+    {
+     "id": "W2114656789",
+     "year": 1997,
+     "title": "The move to Ex-Ante",
+     "topic": "Digital Platforms and Economics",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "electronic markets",
+      "information and communication technologies",
+      "online communities",
+      "e-commerce"
+     ]
+    },
+    {
+     "id": "W4242508762",
+     "year": 1988,
+     "title": "Fatigue crack propagation in fibre reinforced nylon 66",
+     "topic": "Mechanical Behavior of Composites",
+     "field": "Engineering",
+     "keywords": [
+      "fatigue crack growth",
+      "polymer composites",
+      "fiber-reinforced polymer",
+      "fracture mechanics"
+     ]
+    },
+    {
+     "id": "W1987904497",
+     "year": 1995,
+     "title": "Daily rhythmicity of temperature, pulse and blood pressure in schizophrenic patients",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "schizophrenia",
+      "interoception"
+     ]
+    },
+    {
+     "id": "W1812809947",
+     "year": 1990,
+     "title": "Reading People's Minds: A Transformation Rule Model for Predicting Other's Thoughts and Feelings",
+     "topic": "Child and Animal Learning Development",
+     "field": "Psychology",
+     "keywords": [
+      "perspective taking",
+      "individual differences",
+      "declarative knowledge",
+      "information integration",
+      "self-centeredness"
+     ]
+    },
+    {
+     "id": "W42786895",
+     "year": 1999,
+     "title": "Hierarchial relations of ecological classification mapping systems within a mixed grass prairie ecosystem",
+     "topic": "Plant Ecology and Soil Science",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological classification",
+      "mixed-grass prairie",
+      "multi-scale mapping",
+      "terrain indices",
+      "Landsat imagery"
+     ]
+    },
+    {
+     "id": "W2411801462",
+     "year": 1993,
+     "title": "Letter to the editor",
+     "topic": "Multisensory perception and integration",
+     "field": "Psychology",
+     "keywords": [
+      "interoception",
+      "heartbeat perception",
+      "multisensory integration",
+      "predictive coding",
+      "multisensory perception"
+     ]
+    },
+    {
+     "id": "W2060136339",
+     "year": 1994,
+     "title": "Validation of a correction procedure for the removal of respiratory sinus arrhythmia from single trial cardiac activity",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "respiratory sinus arrhythmia",
+      "ECG artifact removal",
+      "cardiac activity",
+      "predictive coding",
+      "olfactory perception"
+     ]
+    },
+    {
+     "id": "W1966580327",
+     "year": 1999,
+     "title": "Predicting process quality from structural quality in preschool programs: a cross-country comparison",
+     "topic": "Early Childhood Education and Development",
+     "field": "Social Sciences",
+     "keywords": [
+      "preschool programs",
+      "structural quality",
+      "process quality",
+      "classroom quality",
+      "caregiver interaction"
+     ]
+    },
+    {
+     "id": "W4237356685",
+     "year": 1988,
+     "title": "Anna: An adaptive neural network associator for human/computer interfacing",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "adaptive neural networks",
+      "hierarchical neural architecture",
+      "parallel computing",
+      "predictive processing",
+      "humanoid robots"
+     ]
+    },
+    {
+     "id": "W2088483772",
+     "year": 1987,
+     "title": "Implications of multi-unit recordings in the visual cortex for models of visual processing",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "top-down modulation",
+      "prediction error minimization",
+      "cognitive penetration",
+      "visual cortex",
+      "perceptual priors"
+     ]
+    },
+    {
+     "id": "W4254396183",
+     "year": 1990,
+     "title": "Key word index (vol. 8)",
+     "topic": "Hearing, Cochlea, Tinnitus, Genetics",
+     "field": "Neuroscience",
+     "keywords": [
+      "tinnitus",
+      "predictive coding",
+      "focused attention",
+      "tinnitus pathophysiology",
+      "auditory cortex"
+     ]
+    },
+    {
+     "id": "W2153620882",
+     "year": 1994,
+     "title": "Optimal adaptive predictive control and fault detection of residential building heating systems",
+     "topic": "Fault Detection and Control Systems",
+     "field": "Engineering",
+     "keywords": [
+      "optimal predictive control",
+      "fault detection",
+      "residential space heating",
+      "HVAC systems",
+      "adaptive predictor"
+     ]
+    },
+    {
+     "id": "W338876771",
+     "year": 1999,
+     "title": "Predicting Process Difficulties in Multicultural Teams",
+     "topic": "Global and Cross-Cultural Management",
+     "field": "Social Sciences",
+     "keywords": [
+      "multicultural teams",
+      "leadership",
+      "cultural values",
+      "joint ventures",
+      "foreign direct investment"
+     ]
+    },
+    {
+     "id": "W2021120537",
+     "year": 1996,
+     "title": "CD8+ T lymphocytes in cytomegalovirus retinitis in a patient with AIDS.",
+     "topic": "Cytomegalovirus and herpesvirus research",
+     "field": "Medicine",
+     "keywords": [
+      "cytomegalovirus retinitis",
+      "CD8+ T cells",
+      "AIDS",
+      "cytomegalovirus infection"
+     ]
+    },
+    {
+     "id": "W2322126942",
+     "year": 1992,
+     "title": "Hemispheric specialization and psychological function",
+     "topic": "Hemispheric Asymmetry in Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "hemispheric lateralization",
+      "top-down attention",
+      "bottom-up attention",
+      "left parietal cortex",
+      "spatial attention"
+     ]
+    },
+    {
+     "id": "W2104792070",
+     "year": 1993,
+     "title": "The Optimal Currency Hedging Policy with Biased Forward Rates",
+     "topic": "Risk Management in Financial Firms",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "currency hedging",
+      "hedging policy",
+      "exchange rate risk",
+      "optimal hedging"
+     ]
+    },
+    {
+     "id": "W2090002935",
+     "year": 1997,
+     "title": "Understanding borderline personality disorder",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "neurovisceral integration model",
+      "cardiac vagal control",
+      "cognitive performance",
+      "emotional well-being",
+      "physical health"
+     ]
+    },
+    {
+     "id": "W1464426671",
+     "year": 1999,
+     "title": "A Model of Predictive Coding based on Spike Timing",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "spike timing",
+      "spike trains",
+      "neural coding",
+      "coincidence detection"
+     ]
+    },
+    {
+     "id": "W2921739217",
+     "year": 1990,
+     "title": "Geology and economics of platinum-group metals in Australia",
+     "topic": "Mining Techniques and Economics",
+     "field": "Engineering",
+     "keywords": [
+      "platinum group metals",
+      "mineral deposits",
+      "economic geology",
+      "Australia"
+     ]
+    },
+    {
+     "id": "W146436095",
+     "year": 1993,
+     "title": "A New Model for Spatial Frequency and Orientation Tuning in the Visual Cortex based on Delayed Inputs from the Retina",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "spatial frequency tuning",
+      "orientation selectivity",
+      "visual cortex",
+      "predictive coding",
+      "lateral inhibition"
+     ]
+    },
+    {
+     "id": "W1556342938",
+     "year": 1994,
+     "title": "Motion Analysis for Image Sequence Coding",
+     "topic": "Video Coding and Compression Technologies",
+     "field": "Computer Science",
+     "keywords": [
+      "image sequence coding",
+      "motion analysis",
+      "optical flow",
+      "motion compensation",
+      "predictive coding"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"interoceptive inference\" OR (stemmed \"predictive coding\" AND (brain OR cortex OR cortical OR perception) NOT (stemmed \"coding sequence\" OR stemmed \"image coding\" OR stemmed \"image compression\" OR stemmed \"linear predictive\" OR stemmed \"speech coding\" OR stemmed \"video coding\" OR cDNA OR codec)) OR (stemmed \"prediction error minimisation\" AND (Friston OR Hohwy OR brain OR cognition OR perception)) OR (stemmed \"prediction error minimization\" AND (Friston OR Hohwy OR brain OR cognition OR perception)) OR (stemmed \"predictive processing\" AND (Clark OR Friston OR Hohwy OR stemmed \"Bayesian brain\" OR stemmed \"active inference\" OR stemmed \"free energy\" OR stemmed \"generative model\" OR stemmed \"prediction error\" OR hierarchical)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3133010221",
+     "year": 2021,
+     "title": "Paradoxical sensory reactivity induced by functional disconnection in a robot model of neurodevelopmental disorder",
+     "topic": "Autism Spectrum Disorder Research",
+     "field": "Neuroscience",
+     "keywords": [
+      "neurodevelopmental disorders",
+      "autism spectrum disorder",
+      "sensory hyperreactivity",
+      "functional disconnection",
+      "hierarchical recurrent neural network"
+     ]
+    },
+    {
+     "id": "W2990517718",
+     "year": 2019,
+     "title": "Shared neural resources of rhythm and syntax: An ALE meta-analysis",
+     "topic": "Neuroscience and Music Perception",
+     "field": "Neuroscience",
+     "keywords": [
+      "musical rhythm",
+      "syntax",
+      "sensorimotor network",
+      "reanalysis",
+      "inferior frontal gyrus"
+     ]
+    },
+    {
+     "id": "W7148375573",
+     "year": 2026,
+     "title": "The Self Machine",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "psychological suffering",
+      "self-referential processing",
+      "default mode network",
+      "predictive processing",
+      "self-narrative"
+     ]
+    },
+    {
+     "id": "W7128940510",
+     "year": 2026,
+     "title": "Loop-Based Learning: Why Education Is Built on a Theory Neuroscience Abandoned, and a Design Framework Derived from Predictive Processing",
+     "topic": "Neuroscience, Education and Cognitive Function",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive processing",
+      "constructivist teaching",
+      "prediction error",
+      "learning design framework",
+      "spacing effect"
+     ]
+    },
+    {
+     "id": "W2751459088",
+     "year": 2018,
+     "title": "Drawing on a Sculpted Space of Actions: Educating for Expertise while Avoiding a Cognitive Monster",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "expertise",
+      "knowledge structure",
+      "perception-action cycle",
+      "predictive processing",
+      "generative models"
+     ]
+    },
+    {
+     "id": "W4321174263",
+     "year": 2023,
+     "title": "Word class representations spontaneously emerge in a deep neural network trained on next word prediction",
+     "topic": "Language Development and Disorders",
+     "field": "Psychology",
+     "keywords": [
+      "parts of speech",
+      "emergent representations",
+      "next-word prediction",
+      "language acquisition",
+      "universal grammar"
+     ]
+    },
+    {
+     "id": "W1992987050",
+     "year": 2014,
+     "title": "The functional anatomy of schizophrenia: A dynamic causal modeling study of predictive coding",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "schizophrenia",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W7119481650",
+     "year": 2026,
+     "title": "Exposure to false cardiac feedback alters pain perception and anticipatory cardiac frequency",
+     "topic": "Psychosomatic Disorders and Their Treatments",
+     "field": "Medicine",
+     "keywords": [
+      "pain perception",
+      "pain anticipation",
+      "interoception",
+      "predictive coding",
+      "free energy principle"
+     ]
+    },
+    {
+     "id": "W7198518320",
+     "year": 2020,
+     "title": "The many levels of uncertainty – predictive coding as a basic principle of brain function",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "uncertainty",
+      "prediction error",
+      "internal models",
+      "sensory prediction"
+     ]
+    },
+    {
+     "id": "W4401551318",
+     "year": 2024,
+     "title": "Effective Connectivity Network of Aberrant Prediction Error Processing in Auditory Phantom Perception",
+     "topic": "Hearing, Cochlea, Tinnitus, Genetics",
+     "field": "Neuroscience",
+     "keywords": [
+      "tinnitus",
+      "prediction error",
+      "predictive coding",
+      "effective connectivity",
+      "posterior cingulate cortex"
+     ]
+    },
+    {
+     "id": "W2743740971",
+     "year": 2017,
+     "title": "Craving for the future: the brain as a nutritional prediction system",
+     "topic": "Neurobiology and Insect Physiology Research",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "nutrient homeostasis",
+      "feedforward control",
+      "negative feedback control",
+      "set point"
+     ]
+    },
+    {
+     "id": "W3174869278",
+     "year": 2021,
+     "title": "Predictive Neural Computations Support Spoken Word Recognition: Evidence from MEG and Competitor Priming",
+     "topic": "Neurobiology of Language and Bilingualism",
+     "field": "Neuroscience",
+     "keywords": [
+      "spoken word recognition",
+      "prediction error",
+      "predictive coding",
+      "TRACE model",
+      "posterior superior temporal gyrus"
+     ]
+    },
+    {
+     "id": "W3138326274",
+     "year": 2021,
+     "title": "Adjudicating Between Local and Global Architectures of Predictive Processing in the Subcortical Auditory Pathway",
+     "topic": "Neuroscience and Music Perception",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive processing",
+      "prediction error",
+      "generative models",
+      "oddball paradigm",
+      "auditory cortex"
+     ]
+    },
+    {
+     "id": "W7162076304",
+     "year": 2026,
+     "title": "The Architecture of Intelligence: Definition, Spectrum, and Ceiling",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "intelligence",
+      "system development",
+      "intelligence profiles",
+      "limits of intelligence"
+     ]
+    },
+    {
+     "id": "W2902105142",
+     "year": 2017,
+     "title": "Domain-general perspectives on the neurocognitive specialization of language",
+     "topic": "Neurobiology of Language and Bilingualism",
+     "field": "Neuroscience",
+     "keywords": [
+      "language processing",
+      "domain-general cognition",
+      "predictive processing",
+      "fronto-temporal network",
+      "prediction error"
+     ]
+    },
+    {
+     "id": "W2183549589",
+     "year": 2015,
+     "title": "Cortical Learning Algorithms with Predictive Coding for a Systems-Level Cognitive Architecture",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "predictive coding",
+      "approximate Bayesian inference",
+      "perceptual representation",
+      "perceptual inference",
+      "memory"
+     ]
+    },
+    {
+     "id": "W7208723814",
+     "year": 2026,
+     "title": "Predictive learning with local plasticity in excitatory-inhibitory networks",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "local plasticity",
+      "recurrent inhibition",
+      "BCM rule",
+      "Hebbian learning"
+     ]
+    },
+    {
+     "id": "W2291398827",
+     "year": 2016,
+     "title": "Computational modelling of movement-related beta-oscillatory dynamics in human motor cortex",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "beta oscillations",
+      "primary motor cortex",
+      "dynamic causal modeling",
+      "cortical excitability",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W7138238900",
+     "year": 2026,
+     "title": "Make Foundation Models Trustworthy Again: Causal Fine-Adaptation for Medical Image Segmentation",
+     "topic": "Medical Image Segmentation Techniques",
+     "field": "Computer Science",
+     "keywords": [
+      "vision foundation models",
+      "medical image segmentation",
+      "brain tumor segmentation",
+      "predictive coding",
+      "Bayesian brain"
+     ]
+    },
+    {
+     "id": "W2899121958",
+     "year": 2018,
+     "title": "Towards a Unifying Cognitive, Neurophysiological, and Computational Neuroscience Account of Schizophrenia",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "schizophrenia",
+      "psychosis"
+     ]
+    },
+    {
+     "id": "W3158914080",
+     "year": 2020,
+     "title": "Encoding of 3D Head Movement and Direction in Visual Cortex",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "primary visual cortex",
+      "head direction",
+      "direction selectivity",
+      "secondary motor cortex",
+      "retrosplenial cortex"
+     ]
+    },
+    {
+     "id": "W2981752126",
+     "year": 2019,
+     "title": "Suboptimal learning of tactile-spatial predictions in patients with complex regional pain syndrome",
+     "topic": "Pain Management and Treatment",
+     "field": "Medicine",
+     "keywords": [
+      "complex regional pain syndrome",
+      "statistical learning",
+      "predictive coding",
+      "Bayesian hierarchical model",
+      "prediction error"
+     ]
+    },
+    {
+     "id": "W2885863838",
+     "year": 2017,
+     "title": "Predictive processing and the phenomenology of time consciousness : a hierarchical extension of Rick Grush's trajectory estimation model",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive processing",
+      "time consciousness",
+      "phenomenology of time",
+      "continuity of consciousness",
+      "specious present"
+     ]
+    },
+    {
+     "id": "W4291904925",
+     "year": 2022,
+     "title": "Brain-correlates of processing local dependencies within a statistical learning paradigm",
+     "topic": "Neuroscience and Music Perception",
+     "field": "Neuroscience",
+     "keywords": [
+      "statistical learning",
+      "local dependence",
+      "superior temporal gyrus",
+      "orbitofrontal cortex",
+      "premotor cortex"
+     ]
+    },
+    {
+     "id": "W4416229569",
+     "year": 2025,
+     "title": "A Comparative Neurophenomenology of the Psychedelic State and Autism: Predictive Processing as a Unifying Lens",
+     "topic": "Psychedelics and Drug Studies",
+     "field": "Psychology",
+     "keywords": [
+      "psychedelic states",
+      "autism spectrum disorder",
+      "neurophenomenology",
+      "predictive processing",
+      "psilocybin"
+     ]
+    }
+   ]
+  }
+ },
+ "((\"predictive processing\" AND (\"prediction error\" OR Friston OR Clark OR Hohwy OR \"generative model\" OR \"free energy\" OR \"active inference\" OR hierarchical OR \"Bayesian brain\")) NOT (kriging OR geostatistical OR geostatistics OR \"spatial data\" OR \"spatial datasets\" OR \"point processes\" OR \"spatial process\")) OR (\"prediction error minimization\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR (\"prediction error minimisation\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR \"interoceptive inference\" OR ((\"predictive coding\" AND (cortex OR cortical OR perception OR brain)) NOT (\"image compression\" OR \"image coding\" OR \"video coding\" OR codec OR \"speech coding\" OR cDNA OR \"coding sequence\" OR \"linear predictive\"))": {
+  "to1979": {
+   "n": 3,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"interoceptive inference\" OR (stemmed \"predictive coding\" AND (brain OR cortex OR cortical OR perception) NOT (stemmed \"coding sequence\" OR stemmed \"image coding\" OR stemmed \"image compression\" OR stemmed \"linear predictive\" OR stemmed \"speech coding\" OR stemmed \"video coding\" OR cDNA OR codec)) OR (stemmed \"predictive processing\" AND (Clark OR Friston OR Hohwy OR stemmed \"Bayesian brain\" OR stemmed \"active inference\" OR stemmed \"free energy\" OR stemmed \"generative model\" OR stemmed \"prediction error\" OR hierarchical) NOT (stemmed \"point processes\" OR stemmed \"spatial data\" OR stemmed \"spatial datasets\" OR stemmed \"spatial process\" OR geostatistical OR geostatistics OR kriging)) OR (stemmed \"prediction error minimisation\" AND (Friston OR Hohwy OR brain OR cognition OR perception)) OR (stemmed \"prediction error minimization\" AND (Friston OR Hohwy OR brain OR cognition OR perception)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4390598103",
+     "year": 1970,
+     "title": "THE HÂRTIBACIU TABLELAND. GEOMORPHOLOGICAL RISKS",
+     "topic": "Landslides and related hazards",
+     "field": "Environmental Science",
+     "keywords": [
+      "geomorphological hazards",
+      "slope dynamics",
+      "landslide risk",
+      "slope stability",
+      "erosion"
+     ]
+    },
+    {
+     "id": "W2008686828",
+     "year": 1902,
+     "title": "The analytical methods for carbohydrates as applied to foods and feeding stuffs",
+     "topic": "Food composition and properties",
+     "field": "Nursing",
+     "keywords": [
+      "carbohydrates",
+      "food analysis",
+      "feed analysis",
+      "food composition"
+     ]
+    },
+    {
+     "id": "W2093228350",
+     "year": 1979,
+     "title": "Adaptive noise spectral shaping and entropy coding in predictive coding of speech",
+     "topic": "Speech and Audio Processing",
+     "field": "Computer Science",
+     "keywords": [
+      "adaptive predictive coding",
+      "speech coding",
+      "entropy coding",
+      "variable-length codes",
+      "granular noise"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 24,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"interoceptive inference\" OR (stemmed \"predictive coding\" AND (brain OR cortex OR cortical OR perception) NOT (stemmed \"coding sequence\" OR stemmed \"image coding\" OR stemmed \"image compression\" OR stemmed \"linear predictive\" OR stemmed \"speech coding\" OR stemmed \"video coding\" OR cDNA OR codec)) OR (stemmed \"predictive processing\" AND (Clark OR Friston OR Hohwy OR stemmed \"Bayesian brain\" OR stemmed \"active inference\" OR stemmed \"free energy\" OR stemmed \"generative model\" OR stemmed \"prediction error\" OR hierarchical) NOT (stemmed \"point processes\" OR stemmed \"spatial data\" OR stemmed \"spatial datasets\" OR stemmed \"spatial process\" OR geostatistical OR geostatistics OR kriging)) OR (stemmed \"prediction error minimisation\" AND (Friston OR Hohwy OR brain OR cognition OR perception)) OR (stemmed \"prediction error minimization\" AND (Friston OR Hohwy OR brain OR cognition OR perception)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1601361876",
+     "year": 1993,
+     "title": "Information Theory and Neural Networks",
+     "topic": "Neural Networks and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "information theory",
+      "artificial neural networks",
+      "entropy (information theory)",
+      "mutual information",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W586034877",
+     "year": 1988,
+     "title": "Biological determinants of reinforcement",
+     "topic": "Neurotransmitter Receptor Influence on Behavior",
+     "field": "Neuroscience",
+     "keywords": [
+      "reinforcement",
+      "reward pathways",
+      "electrical brain stimulation",
+      "self-stimulation",
+      "hypothalamus"
+     ]
+    },
+    {
+     "id": "W2114656789",
+     "year": 1997,
+     "title": "The move to Ex-Ante",
+     "topic": "Digital Platforms and Economics",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "electronic markets",
+      "information and communication technologies",
+      "online communities",
+      "e-commerce"
+     ]
+    },
+    {
+     "id": "W4242508762",
+     "year": 1988,
+     "title": "Fatigue crack propagation in fibre reinforced nylon 66",
+     "topic": "Mechanical Behavior of Composites",
+     "field": "Engineering",
+     "keywords": [
+      "fatigue crack growth",
+      "polymer composites",
+      "fiber-reinforced polymer",
+      "fracture mechanics"
+     ]
+    },
+    {
+     "id": "W2119885245",
+     "year": 1999,
+     "title": "Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "visual cortex",
+      "hierarchical neural model",
+      "simple cell receptive fields"
+     ]
+    },
+    {
+     "id": "W1987904497",
+     "year": 1995,
+     "title": "Daily rhythmicity of temperature, pulse and blood pressure in schizophrenic patients",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "schizophrenia",
+      "interoception"
+     ]
+    },
+    {
+     "id": "W1812809947",
+     "year": 1990,
+     "title": "Reading People's Minds: A Transformation Rule Model for Predicting Other's Thoughts and Feelings",
+     "topic": "Child and Animal Learning Development",
+     "field": "Psychology",
+     "keywords": [
+      "perspective taking",
+      "individual differences",
+      "declarative knowledge",
+      "information integration",
+      "self-centeredness"
+     ]
+    },
+    {
+     "id": "W42786895",
+     "year": 1999,
+     "title": "Hierarchial relations of ecological classification mapping systems within a mixed grass prairie ecosystem",
+     "topic": "Plant Ecology and Soil Science",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological classification",
+      "mixed-grass prairie",
+      "multi-scale mapping",
+      "terrain indices",
+      "Landsat imagery"
+     ]
+    },
+    {
+     "id": "W2104792070",
+     "year": 1993,
+     "title": "The Optimal Currency Hedging Policy with Biased Forward Rates",
+     "topic": "Risk Management in Financial Firms",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "currency hedging",
+      "hedging policy",
+      "exchange rate risk",
+      "optimal hedging"
+     ]
+    },
+    {
+     "id": "W2411801462",
+     "year": 1993,
+     "title": "Letter to the editor",
+     "topic": "Multisensory perception and integration",
+     "field": "Psychology",
+     "keywords": [
+      "interoception",
+      "heartbeat perception",
+      "multisensory integration",
+      "predictive coding",
+      "multisensory perception"
+     ]
+    },
+    {
+     "id": "W2060136339",
+     "year": 1994,
+     "title": "Validation of a correction procedure for the removal of respiratory sinus arrhythmia from single trial cardiac activity",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "respiratory sinus arrhythmia",
+      "ECG artifact removal",
+      "cardiac activity",
+      "predictive coding",
+      "olfactory perception"
+     ]
+    },
+    {
+     "id": "W4237356685",
+     "year": 1988,
+     "title": "Anna: An adaptive neural network associator for human/computer interfacing",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "adaptive neural networks",
+      "hierarchical neural architecture",
+      "parallel computing",
+      "predictive processing",
+      "humanoid robots"
+     ]
+    },
+    {
+     "id": "W2088483772",
+     "year": 1987,
+     "title": "Implications of multi-unit recordings in the visual cortex for models of visual processing",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "top-down modulation",
+      "prediction error minimization",
+      "cognitive penetration",
+      "visual cortex",
+      "perceptual priors"
+     ]
+    },
+    {
+     "id": "W4254396183",
+     "year": 1990,
+     "title": "Key word index (vol. 8)",
+     "topic": "Hearing, Cochlea, Tinnitus, Genetics",
+     "field": "Neuroscience",
+     "keywords": [
+      "tinnitus",
+      "predictive coding",
+      "focused attention",
+      "tinnitus pathophysiology",
+      "auditory cortex"
+     ]
+    },
+    {
+     "id": "W2153620882",
+     "year": 1994,
+     "title": "Optimal adaptive predictive control and fault detection of residential building heating systems",
+     "topic": "Fault Detection and Control Systems",
+     "field": "Engineering",
+     "keywords": [
+      "optimal predictive control",
+      "fault detection",
+      "residential space heating",
+      "HVAC systems",
+      "adaptive predictor"
+     ]
+    },
+    {
+     "id": "W338876771",
+     "year": 1999,
+     "title": "Predicting Process Difficulties in Multicultural Teams",
+     "topic": "Global and Cross-Cultural Management",
+     "field": "Social Sciences",
+     "keywords": [
+      "multicultural teams",
+      "leadership",
+      "cultural values",
+      "joint ventures",
+      "foreign direct investment"
+     ]
+    },
+    {
+     "id": "W2021120537",
+     "year": 1996,
+     "title": "CD8+ T lymphocytes in cytomegalovirus retinitis in a patient with AIDS.",
+     "topic": "Cytomegalovirus and herpesvirus research",
+     "field": "Medicine",
+     "keywords": [
+      "cytomegalovirus retinitis",
+      "CD8+ T cells",
+      "AIDS",
+      "cytomegalovirus infection"
+     ]
+    },
+    {
+     "id": "W2322126942",
+     "year": 1992,
+     "title": "Hemispheric specialization and psychological function",
+     "topic": "Hemispheric Asymmetry in Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "hemispheric lateralization",
+      "top-down attention",
+      "bottom-up attention",
+      "left parietal cortex",
+      "spatial attention"
+     ]
+    },
+    {
+     "id": "W1966580327",
+     "year": 1999,
+     "title": "Predicting process quality from structural quality in preschool programs: a cross-country comparison",
+     "topic": "Early Childhood Education and Development",
+     "field": "Social Sciences",
+     "keywords": [
+      "preschool programs",
+      "structural quality",
+      "process quality",
+      "classroom quality",
+      "caregiver interaction"
+     ]
+    },
+    {
+     "id": "W2090002935",
+     "year": 1997,
+     "title": "Understanding borderline personality disorder",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "neurovisceral integration model",
+      "cardiac vagal control",
+      "cognitive performance",
+      "emotional well-being",
+      "physical health"
+     ]
+    },
+    {
+     "id": "W1464426671",
+     "year": 1999,
+     "title": "A Model of Predictive Coding based on Spike Timing",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "spike timing",
+      "spike trains",
+      "neural coding",
+      "coincidence detection"
+     ]
+    },
+    {
+     "id": "W2921739217",
+     "year": 1990,
+     "title": "Geology and economics of platinum-group metals in Australia",
+     "topic": "Mining Techniques and Economics",
+     "field": "Engineering",
+     "keywords": [
+      "platinum group metals",
+      "mineral deposits",
+      "economic geology",
+      "Australia"
+     ]
+    },
+    {
+     "id": "W146436095",
+     "year": 1993,
+     "title": "A New Model for Spatial Frequency and Orientation Tuning in the Visual Cortex based on Delayed Inputs from the Retina",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "spatial frequency tuning",
+      "orientation selectivity",
+      "visual cortex",
+      "predictive coding",
+      "lateral inhibition"
+     ]
+    },
+    {
+     "id": "W1556342938",
+     "year": 1994,
+     "title": "Motion Analysis for Image Sequence Coding",
+     "topic": "Video Coding and Compression Technologies",
+     "field": "Computer Science",
+     "keywords": [
+      "image sequence coding",
+      "motion analysis",
+      "optical flow",
+      "motion compensation",
+      "predictive coding"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"interoceptive inference\" OR (stemmed \"predictive coding\" AND (brain OR cortex OR cortical OR perception) NOT (stemmed \"coding sequence\" OR stemmed \"image coding\" OR stemmed \"image compression\" OR stemmed \"linear predictive\" OR stemmed \"speech coding\" OR stemmed \"video coding\" OR cDNA OR codec)) OR (stemmed \"predictive processing\" AND (Clark OR Friston OR Hohwy OR stemmed \"Bayesian brain\" OR stemmed \"active inference\" OR stemmed \"free energy\" OR stemmed \"generative model\" OR stemmed \"prediction error\" OR hierarchical) NOT (stemmed \"point processes\" OR stemmed \"spatial data\" OR stemmed \"spatial datasets\" OR stemmed \"spatial process\" OR geostatistical OR geostatistics OR kriging)) OR (stemmed \"prediction error minimisation\" AND (Friston OR Hohwy OR brain OR cognition OR perception)) OR (stemmed \"prediction error minimization\" AND (Friston OR Hohwy OR brain OR cognition OR perception)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2086387392",
+     "year": 2014,
+     "title": "Mismatch negativity indexes illness-specific impairments of cortical plasticity in schizophrenia: A comparison with bipolar disorder and Alzheimer's disease",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "mismatch negativity",
+      "schizophrenia",
+      "cortical plasticity",
+      "memory impairment",
+      "NMDA receptor"
+     ]
+    },
+    {
+     "id": "W2137560425",
+     "year": 2014,
+     "title": "Rhythmic complexity and predictive coding: a novel approach to modeling rhythm and meter perception in music",
+     "topic": "Neuroscience and Music Perception",
+     "field": "Neuroscience",
+     "keywords": [
+      "musical rhythm",
+      "rhythmic complexity",
+      "predictive coding",
+      "meter perception",
+      "rhythm perception"
+     ]
+    },
+    {
+     "id": "W2943959060",
+     "year": 2019,
+     "title": "The unfolding argument: Why IIT and other causal structure theories cannot explain consciousness",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "consciousness",
+      "information integration theory",
+      "recurrent processing theory",
+      "causal structure",
+      "computational complexity"
+     ]
+    },
+    {
+     "id": "W7148375573",
+     "year": 2026,
+     "title": "The Self Machine",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "psychological suffering",
+      "self-referential processing",
+      "default mode network",
+      "predictive processing",
+      "self-narrative"
+     ]
+    },
+    {
+     "id": "W7128940510",
+     "year": 2026,
+     "title": "Loop-Based Learning: Why Education Is Built on a Theory Neuroscience Abandoned, and a Design Framework Derived from Predictive Processing",
+     "topic": "Neuroscience, Education and Cognitive Function",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive processing",
+      "constructivist teaching",
+      "prediction error",
+      "learning design framework",
+      "spacing effect"
+     ]
+    },
+    {
+     "id": "W4403471282",
+     "year": 2024,
+     "title": "Neurophysiological principles underlying predictive coding during dynamic perception-action integration",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "perception-action integration",
+      "predictability",
+      "theta activity",
+      "insula"
+     ]
+    },
+    {
+     "id": "W2751459088",
+     "year": 2018,
+     "title": "Drawing on a Sculpted Space of Actions: Educating for Expertise while Avoiding a Cognitive Monster",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "expertise",
+      "knowledge structure",
+      "perception-action cycle",
+      "predictive processing",
+      "generative models"
+     ]
+    },
+    {
+     "id": "W2111900560",
+     "year": 2014,
+     "title": "Toward a computational framework for cognitive biology: Unifying approaches from cognitive neuroscience and comparative cognition",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "cognitive biology",
+      "predictive coding",
+      "theory of computation",
+      "formal language theory",
+      "comparative cognition"
+     ]
+    },
+    {
+     "id": "W2910207897",
+     "year": 2019,
+     "title": "The epistemic and pragmatic value of non-action: a predictive coding perspective on meditation",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "mindfulness meditation",
+      "predictive processing",
+      "active inference",
+      "free energy principle",
+      "focused attention"
+     ]
+    },
+    {
+     "id": "W1992987050",
+     "year": 2014,
+     "title": "The functional anatomy of schizophrenia: A dynamic causal modeling study of predictive coding",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "schizophrenia",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W3010526025",
+     "year": 2019,
+     "title": "Learning from Unlabelled Videos Using Contrastive Predictive Neural 3D Mapping",
+     "topic": "Advanced Vision and Imaging",
+     "field": "Computer Science",
+     "keywords": [
+      "view prediction",
+      "contrastive predictive coding",
+      "self-supervised learning",
+      "3D object detection",
+      "depth video"
+     ]
+    },
+    {
+     "id": "W7198518320",
+     "year": 2020,
+     "title": "The many levels of uncertainty – predictive coding as a basic principle of brain function",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "uncertainty",
+      "prediction error",
+      "internal models",
+      "sensory prediction"
+     ]
+    },
+    {
+     "id": "W4401551318",
+     "year": 2024,
+     "title": "Effective Connectivity Network of Aberrant Prediction Error Processing in Auditory Phantom Perception",
+     "topic": "Hearing, Cochlea, Tinnitus, Genetics",
+     "field": "Neuroscience",
+     "keywords": [
+      "tinnitus",
+      "prediction error",
+      "predictive coding",
+      "effective connectivity",
+      "posterior cingulate cortex"
+     ]
+    },
+    {
+     "id": "W2743740971",
+     "year": 2017,
+     "title": "Craving for the future: the brain as a nutritional prediction system",
+     "topic": "Neurobiology and Insect Physiology Research",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "nutrient homeostasis",
+      "feedforward control",
+      "negative feedback control",
+      "set point"
+     ]
+    },
+    {
+     "id": "W3138326274",
+     "year": 2021,
+     "title": "Adjudicating Between Local and Global Architectures of Predictive Processing in the Subcortical Auditory Pathway",
+     "topic": "Neuroscience and Music Perception",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive processing",
+      "prediction error",
+      "generative models",
+      "oddball paradigm",
+      "auditory cortex"
+     ]
+    },
+    {
+     "id": "W2899121958",
+     "year": 2018,
+     "title": "Towards a Unifying Cognitive, Neurophysiological, and Computational Neuroscience Account of Schizophrenia",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "schizophrenia",
+      "psychosis"
+     ]
+    },
+    {
+     "id": "W7162076304",
+     "year": 2026,
+     "title": "The Architecture of Intelligence: Definition, Spectrum, and Ceiling",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "intelligence",
+      "system development",
+      "intelligence profiles",
+      "limits of intelligence"
+     ]
+    },
+    {
+     "id": "W2902105142",
+     "year": 2017,
+     "title": "Domain-general perspectives on the neurocognitive specialization of language",
+     "topic": "Neurobiology of Language and Bilingualism",
+     "field": "Neuroscience",
+     "keywords": [
+      "language processing",
+      "domain-general cognition",
+      "predictive processing",
+      "fronto-temporal network",
+      "prediction error"
+     ]
+    },
+    {
+     "id": "W2183549589",
+     "year": 2015,
+     "title": "Cortical Learning Algorithms with Predictive Coding for a Systems-Level Cognitive Architecture",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "predictive coding",
+      "approximate Bayesian inference",
+      "perceptual representation",
+      "perceptual inference",
+      "memory"
+     ]
+    },
+    {
+     "id": "W2048009237",
+     "year": 2013,
+     "title": "Reflections on agranular architecture: predictive coding in the motor cortex",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "active inference",
+      "motor cortex",
+      "ascending pathways",
+      "layer 4"
+     ]
+    },
+    {
+     "id": "W7208723814",
+     "year": 2026,
+     "title": "Predictive learning with local plasticity in excitatory-inhibitory networks",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "local plasticity",
+      "recurrent inhibition",
+      "BCM rule",
+      "Hebbian learning"
+     ]
+    },
+    {
+     "id": "W7138238900",
+     "year": 2026,
+     "title": "Make Foundation Models Trustworthy Again: Causal Fine-Adaptation for Medical Image Segmentation",
+     "topic": "Medical Image Segmentation Techniques",
+     "field": "Computer Science",
+     "keywords": [
+      "vision foundation models",
+      "medical image segmentation",
+      "brain tumor segmentation",
+      "predictive coding",
+      "Bayesian brain"
+     ]
+    },
+    {
+     "id": "W3158914080",
+     "year": 2020,
+     "title": "Encoding of 3D Head Movement and Direction in Visual Cortex",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "primary visual cortex",
+      "head direction",
+      "direction selectivity",
+      "secondary motor cortex",
+      "retrosplenial cortex"
+     ]
+    },
+    {
+     "id": "W2981752126",
+     "year": 2019,
+     "title": "Suboptimal learning of tactile-spatial predictions in patients with complex regional pain syndrome",
+     "topic": "Pain Management and Treatment",
+     "field": "Medicine",
+     "keywords": [
+      "complex regional pain syndrome",
+      "statistical learning",
+      "predictive coding",
+      "Bayesian hierarchical model",
+      "prediction error"
+     ]
+    },
+    {
+     "id": "W2610429044",
+     "year": 2017,
+     "title": "Visual Hallucinations Are Characterized by Impaired Sensory Evidence Accumulation: Insights From Hierarchical Drift Diffusion Modeling in Parkinson’s Disease",
+     "topic": "Hallucinations in medical conditions",
+     "field": "Neuroscience",
+     "keywords": [
+      "visual hallucinations",
+      "Parkinson's disease",
+      "sensory evidence accumulation",
+      "hierarchical drift diffusion model",
+      "perceptual decision making"
+     ]
+    }
+   ]
+  }
+ }
+}

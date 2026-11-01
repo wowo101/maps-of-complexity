@@ -1,0 +1,1460 @@
+{
+ "\"extended evolutionary synthesis\" OR (\"extended synthesis\" AND evolution) OR \"inclusive inheritance\" OR \"developmental bias\" OR \"plasticity-led evolution\" OR \"plasticity-first evolution\" OR (\"genetic accommodation\" AND plasticity) OR \"biological relativity\" OR (\"reciprocal causation\" AND evolution) OR (\"niche construction\" AND evolution)": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"biological relativity\" OR stemmed \"developmental bias\" OR stemmed \"extended evolutionary synthesis\" OR stemmed \"inclusive inheritance\" OR stemmed \"plasticity-first evolution\" OR stemmed \"plasticity-led evolution\" OR (stemmed \"extended synthesis\" AND evolution) OR (stemmed \"genetic accommodation\" AND plasticity) OR (stemmed \"niche construction\" AND evolution) OR (stemmed \"reciprocal causation\" AND evolution));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4252081344",
+     "year": 1952,
+     "title": "Biological Antagonism: The Theory of Biological Relativity . Gustav J. Martin. Philadelphia-Toronto. Blakiston, 1951. 516 pp. $8.50.",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biological antagonism",
+      "evolutionary theory",
+      "natural selection",
+      "Darwinism"
+     ]
+    },
+    {
+     "id": "W4237162165",
+     "year": 1978,
+     "title": "Editorial",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "Indigenous Australians",
+      "niche construction theory",
+      "subsistence systems",
+      "horticulture",
+      "Bismarck Archipelago"
+     ]
+    },
+    {
+     "id": "W2271778707",
+     "year": 1976,
+     "title": "Cross-Cultural Studies of Infant Intelligence",
+     "topic": "Cognitive Abilities and Testing",
+     "field": "Psychology",
+     "keywords": [
+      "infant intelligence",
+      "cross-cultural comparison",
+      "concept of intelligence",
+      "infant development",
+      "cultural diversity"
+     ]
+    },
+    {
+     "id": "W3006678618",
+     "year": 1952,
+     "title": "Biological Antagonism. The Theory of Biological Relativity",
+     "topic": "Agricultural safety and regulations",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "biological antagonism",
+      "food additives"
+     ]
+    },
+    {
+     "id": "W4213022820",
+     "year": 1951,
+     "title": "NEW BOOKS",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "biological antagonism",
+      "corrosion data",
+      "bacteriology",
+      "organic chemistry"
+     ]
+    },
+    {
+     "id": "W1774817242",
+     "year": 1978,
+     "title": "Fetal heart rate patterns and development in the first year of life",
+     "topic": "Infant Development and Preterm Care",
+     "field": "Medicine",
+     "keywords": [
+      "fetal heart rate patterns",
+      "intrapartum fetal monitoring",
+      "variable decelerations",
+      "late decelerations",
+      "neonatal development"
+     ]
+    },
+    {
+     "id": "W2053172481",
+     "year": 1975,
+     "title": "Some developmental and attentional biases in the contrast enhancement and short term memory of recurrent neural networks",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "recurrent neural networks",
+      "shunting inhibition",
+      "contrast enhancement",
+      "short-term memory",
+      "population weights"
+     ]
+    },
+    {
+     "id": "W4212836084",
+     "year": 1958,
+     "title": "Clinical Enzymology",
+     "topic": "Enzyme Catalysis and Immobilization",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "clinical enzymology",
+      "enzyme biochemistry",
+      "enzyme function",
+      "laboratory diagnosis"
+     ]
+    },
+    {
+     "id": "W4376544904",
+     "year": 1952,
+     "title": "Biological Antagonism. The Theory of Biological Relativity",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "biological antagonism",
+      "organism-environment interaction"
+     ]
+    },
+    {
+     "id": "W2508325084",
+     "year": 1952,
+     "title": "Biological Antagonism. The Theory of Biological Relativity. Gustav J. Martin",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biological antagonism",
+      "evolutionary theory",
+      "natural selection",
+      "Darwinism"
+     ]
+    },
+    {
+     "id": "W2004144135",
+     "year": 1979,
+     "title": "Position-related capacity for differentiation of limb mesenchyme in cell culture",
+     "topic": "Developmental Biology and Gene Regulation",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "limb mesenchyme",
+      "cartilage differentiation",
+      "myogenesis",
+      "chick wing bud",
+      "micromass culture"
+     ]
+    },
+    {
+     "id": "W2510456945",
+     "year": 1954,
+     "title": "Biological Antagonism. The Theory of Biological Relativity. Gustav J. Martin",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biological antagonism",
+      "evolutionary theory",
+      "natural selection",
+      "Darwinism"
+     ]
+    },
+    {
+     "id": "W4252290290",
+     "year": 1972,
+     "title": "Biologic Relativity.",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biological response",
+      "inductive reasoning",
+      "biomathematics"
+     ]
+    },
+    {
+     "id": "W1507254339",
+     "year": 1953,
+     "title": "Biological Antagonism: The Theory of Biological Relativity.",
+     "topic": "Biochemical and Molecular Research",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "biological antagonism",
+      "chemical analogues",
+      "p-aminobenzoic acid",
+      "sulfonamides",
+      "enzyme inhibition"
+     ]
+    },
+    {
+     "id": "W4250858618",
+     "year": 1972,
+     "title": "Biologic Relativity",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "historiography of science",
+      "history of biology"
+     ]
+    },
+    {
+     "id": "W4234043977",
+     "year": 1920,
+     "title": "Biological Relativity",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "relativity"
+     ]
+    },
+    {
+     "id": "W4235937615",
+     "year": 1952,
+     "title": "Review: Biological Antagonism: The Theory of Biological Relativity, by Gustav J. Martin",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biological antagonism",
+      "biological theory",
+      "organism-environment interaction"
+     ]
+    },
+    {
+     "id": "W612002314",
+     "year": 1952,
+     "title": "Biological Antagonism: The Theory of Biological Relativity.",
+     "topic": "Biochemical and Molecular Research",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "biological antagonism",
+      "anticancer agents",
+      "antimetabolites",
+      "vitamins",
+      "amino acids"
+     ]
+    },
+    {
+     "id": "W2043542185",
+     "year": 1956,
+     "title": "Biological relativity: The concept as it relates to chemotherapy and pharmacology",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "chemotherapy",
+      "pharmacology",
+      "drug action"
+     ]
+    },
+    {
+     "id": "W3159603182",
+     "year": 1920,
+     "title": "Dance to the Tune of Life",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "molecular networks",
+      "cellular networks",
+      "reductionism",
+      "mathematical biology",
+      "organism-environment interaction"
+     ]
+    },
+    {
+     "id": "W3027956419",
+     "year": 1931,
+     "title": "Biological Relativity: 1. Psychic Regression and Biology",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "mind-body problem",
+      "psychoanalysis",
+      "philosophy of biology"
+     ]
+    },
+    {
+     "id": "W4300543336",
+     "year": 1965,
+     "title": "BIOLOGICAL RELATIVITY.",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": []
+    },
+    {
+     "id": "W2021705847",
+     "year": 1973,
+     "title": "Isorhamnetin 3-O-glucoside 7-O-arabinoside from Eschscholzia mexicana",
+     "topic": "Phytochemistry and Biological Activities",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "flavonoid glycosides",
+      "genetic correlation",
+      "developmental constraints",
+      "pleiotropy",
+      "floral evolution"
+     ]
+    },
+    {
+     "id": "W2314650124",
+     "year": 1952,
+     "title": "Biological Antagonism. The Theory of Biological Relativity",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biological antagonism"
+     ]
+    },
+    {
+     "id": "W2035937607",
+     "year": 1978,
+     "title": "Side-effects of planning in the aid control system",
+     "topic": "International Development and Aid",
+     "field": "Social Sciences",
+     "keywords": [
+      "planning",
+      "project lead time",
+      "administrative costs",
+      "implementation delays",
+      "power relations"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 17,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"biological relativity\" OR stemmed \"developmental bias\" OR stemmed \"extended evolutionary synthesis\" OR stemmed \"inclusive inheritance\" OR stemmed \"plasticity-first evolution\" OR stemmed \"plasticity-led evolution\" OR (stemmed \"extended synthesis\" AND evolution) OR (stemmed \"genetic accommodation\" AND plasticity) OR (stemmed \"niche construction\" AND evolution) OR (stemmed \"reciprocal causation\" AND evolution));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2042835412",
+     "year": 1986,
+     "title": "Time Concepts in Physics, Biology, and Pharmacokinetics",
+     "topic": "Relativity and Gravitational Theory",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "physical time",
+      "biological time",
+      "psychological time",
+      "block universe",
+      "allometry"
+     ]
+    },
+    {
+     "id": "W1997922516",
+     "year": 1990,
+     "title": "Measuring pain quality: validity and reliability of children's and adolescents' pain language",
+     "topic": "Pediatric Pain Management Techniques",
+     "field": "Medicine",
+     "keywords": [
+      "pain quality",
+      "adolescents",
+      "word lists",
+      "pain assessment",
+      "sensory pain"
+     ]
+    },
+    {
+     "id": "W1968289069",
+     "year": 1994,
+     "title": "The generation of generativity: a response to Bloom",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "epigenetic inheritance",
+      "quantum biology",
+      "David Bohm",
+      "biological causation",
+      "homeostasis"
+     ]
+    },
+    {
+     "id": "W2029708507",
+     "year": 1993,
+     "title": "Isolation and Analysis of Neural Crest Cell Subsets Using Fluorescence-Activated Cell Sorting and Cell Culture",
+     "topic": "Developmental Biology and Gene Regulation",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "neural crest cells",
+      "cell surface receptors",
+      "cell differentiation",
+      "lineage commitment",
+      "growth factors"
+     ]
+    },
+    {
+     "id": "W1997823830",
+     "year": 1982,
+     "title": "Differentiation of avian neural crest cells in vitro: Absence of a developmental bias toward melanogenesis",
+     "topic": "melanin and skin pigmentation",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "neural crest cells",
+      "melanocyte differentiation",
+      "melanogenesis",
+      "quail embryo",
+      "chick embryo extract"
+     ]
+    },
+    {
+     "id": "W2008245738",
+     "year": 1983,
+     "title": "The structure of evolutionary theory: A semantic approach",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Extended Evolutionary Synthesis",
+      "niche construction",
+      "evolutionary theory",
+      "semantic approach",
+      "theoretical structure"
+     ]
+    },
+    {
+     "id": "W22673912",
+     "year": 1995,
+     "title": "The Development of Feature Spaces for Similarity and Categorization",
+     "topic": "Categorization, perception, and language",
+     "field": "Psychology",
+     "keywords": [
+      "feature space",
+      "similarity",
+      "categorization",
+      "conceptual development",
+      "perceptual bias"
+     ]
+    },
+    {
+     "id": "W2033890406",
+     "year": 1995,
+     "title": "Niche construction, genetic evolution and cultural change",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "niche construction",
+      "genetic evolution",
+      "cultural change",
+      "formal models",
+      "selection pressure"
+     ]
+    },
+    {
+     "id": "W4240680252",
+     "year": 1998,
+     "title": "Developmental Exposure to Lead Causes Persistent Immunotoxicity in Fischer 344 Rats",
+     "topic": "Heavy Metal Exposure and Toxicity",
+     "field": "Environmental Science",
+     "keywords": [
+      "lead",
+      "early life exposure",
+      "immunotoxicity",
+      "prenatal lead exposure",
+      "lead acetate"
+     ]
+    },
+    {
+     "id": "W2444323237",
+     "year": 1980,
+     "title": "Universal relativity. A concept unifying physical and biological relativity.",
+     "topic": "Relativity and Gravitational Theory",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "relativity"
+     ]
+    },
+    {
+     "id": "W2035622877",
+     "year": 1993,
+     "title": "VASCULAR SYSTEM OF THE FERTILE FLORET OF PANICUM (GRAMINEAE: PANICOIDEAE: PANICEAE)",
+     "topic": "Plant Taxonomy and Phylogenetics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "Panicum",
+      "rachilla",
+      "vascular bundle development",
+      "transfer cells",
+      "lodicules"
+     ]
+    },
+    {
+     "id": "W2089938084",
+     "year": 1999,
+     "title": "Evolutionary consequences of niche construction and their implications for ecology",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "niche construction",
+      "evolutionary implications",
+      "resource allocation",
+      "stable polymorphism",
+      "evolutionary dynamics"
+     ]
+    },
+    {
+     "id": "W2142288647",
+     "year": 1992,
+     "title": "Chromosomal organization of the heavy chain variable region gene segments comprising the human fetal antibody repertoire.",
+     "topic": "T-cell and B-cell Immunology",
+     "field": "Immunology and Microbiology",
+     "keywords": [
+      "V(D)J recombination",
+      "immunoglobulin gene rearrangement"
+     ]
+    },
+    {
+     "id": "W2080253904",
+     "year": 1996,
+     "title": "The evolutionary consequences of niche construction: a theoretical investigation using two‐locus theory",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "niche construction",
+      "two-locus model",
+      "population genetics",
+      "stable polymorphism",
+      "disequilibrium"
+     ]
+    },
+    {
+     "id": "W2051232174",
+     "year": 1999,
+     "title": "A Developmental Bias in Reading Frame Usage by HumanFetal Thymic TCRBDJ Transcripts is not Present inGenomic TCRBDJ Rearrangements",
+     "topic": "T-cell and B-cell Immunology",
+     "field": "Immunology and Microbiology",
+     "keywords": [
+      "T cell receptor beta chain",
+      "fetal thymus",
+      "genome rearrangement"
+     ]
+    },
+    {
+     "id": "W2017567222",
+     "year": 1994,
+     "title": "Pattern, Process, and Hierarchy in the Evolution of Culture",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "Southern Levant",
+      "Holocene climate change",
+      "transhumance",
+      "Pre-Pottery Neolithic B",
+      "niche construction theory"
+     ]
+    },
+    {
+     "id": "W2036207368",
+     "year": 1998,
+     "title": "Expression level of a transgenic λ2 chain results in isotype exclusion and commitment to B1 cells",
+     "topic": "T-cell and B-cell Immunology",
+     "field": "Immunology and Microbiology",
+     "keywords": [
+      "transgenic mice",
+      "allelic exclusion",
+      "B-1 cells",
+      "B cell development",
+      "pre-B cells"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"biological relativity\" OR stemmed \"developmental bias\" OR stemmed \"extended evolutionary synthesis\" OR stemmed \"inclusive inheritance\" OR stemmed \"plasticity-first evolution\" OR stemmed \"plasticity-led evolution\" OR (stemmed \"extended synthesis\" AND evolution) OR (stemmed \"genetic accommodation\" AND plasticity) OR (stemmed \"niche construction\" AND evolution) OR (stemmed \"reciprocal causation\" AND evolution));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2177677379",
+     "year": 2015,
+     "title": "New frontiers in phenotypic plasticity and evolution",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "phenotypic plasticity",
+      "evolution",
+      "Extended Evolutionary Synthesis",
+      "Baldwin effect",
+      "cryptic genetic variation"
+     ]
+    },
+    {
+     "id": "W7160626614",
+     "year": 2026,
+     "title": "Post-Collapse Complexity Cascade (PCCC v2.3): A Phenomenological Model of Post-Extinction Macroevolutionary Recovery Dynamics",
+     "topic": "Evolution and Paleontology Studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "mass extinction",
+      "punctuated evolution",
+      "thermodynamic gradients",
+      "emergence rate",
+      "Great Oxidation Event"
+     ]
+    },
+    {
+     "id": "W2086383382",
+     "year": 2011,
+     "title": "Spreading order: religion, cooperative niche construction, and risky coordination problems",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolution of religion",
+      "evolutionary stability",
+      "Nash equilibrium",
+      "religious cognition",
+      "religious culture"
+     ]
+    },
+    {
+     "id": "W2090718670",
+     "year": 2005,
+     "title": "Epigenetic Regulation of Trinucleotide Repeat Expansions and Contractions and the “Biased Embryos” Hypothesis for Rapid Morphological Evolution",
+     "topic": "Chromosomal and Genetic Variations",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "trinucleotide repeat expansion",
+      "repeat contraction",
+      "morphological evolution",
+      "developmental bias",
+      "epigenetic regulation"
+     ]
+    },
+    {
+     "id": "W4398766187",
+     "year": 2021,
+     "title": "Preface",
+     "topic": "Pleistocene-Era Hominins and Archaeology",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolution of human society",
+      "major transitions",
+      "hominin evolution",
+      "niche construction",
+      "adaptive plasticity"
+     ]
+    },
+    {
+     "id": "W1163587385",
+     "year": 2014,
+     "title": "Flame of the red flag : cogntive ecologies of the Paris commune",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "Paris Commune of 1871",
+      "cognitive ecology",
+      "material engagement theory",
+      "extended mind",
+      "entanglement theory"
+     ]
+    },
+    {
+     "id": "W4281563883",
+     "year": 2022,
+     "title": "How Learning Affects Evolution",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "animal learning",
+      "evolution of learning",
+      "heredity (biology)",
+      "niche construction",
+      "developmental bias"
+     ]
+    },
+    {
+     "id": "W1900202648",
+     "year": 2013,
+     "title": "Evolution ‘on purpose’: how behaviour has shaped the evolutionary process",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "evolution of behavior",
+      "teleonomy",
+      "multilevel selection",
+      "niche construction",
+      "gene-culture coevolution"
+     ]
+    },
+    {
+     "id": "W3211134879",
+     "year": 2021,
+     "title": "CONTROVERSIES PAST AND PRESENT: PHENOTYPIC PLASTICITY AND PLASTICITY‐LED EVOLUTION",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "phenotypic plasticity",
+      "evolutionary theory",
+      "history of evolutionary theory",
+      "natural selection"
+     ]
+    },
+    {
+     "id": "W2173571303",
+     "year": 2010,
+     "title": "Natural Selection and the Unity of Functional Analyses",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "natural selection",
+      "functional analysis",
+      "Philip Kitcher",
+      "unification",
+      "niche construction"
+     ]
+    },
+    {
+     "id": "W2164825442",
+     "year": 2009,
+     "title": "Radial cytoarchitecture and patterns of cortical connectivity in autism",
+     "topic": "Autism Spectrum Disorder Research",
+     "field": "Neuroscience",
+     "keywords": [
+      "autism spectrum disorder",
+      "cortical connectivity",
+      "minicolumns",
+      "long-range connections",
+      "cortical disconnection"
+     ]
+    },
+    {
+     "id": "W4409074649",
+     "year": 2025,
+     "title": "Resistance evolution driven by niche construction – the role of microbiota and beetle secretions",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "niche construction",
+      "resistance evolution",
+      "Tribolium castaneum",
+      "Bacillus thuringiensis",
+      "antimicrobial agents"
+     ]
+    },
+    {
+     "id": "W1506888295",
+     "year": 2003,
+     "title": "Evolution and Learning: The Baldwin Effect Reconsidered",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Baldwin effect",
+      "learned behavior",
+      "evolution of the mind",
+      "niche construction",
+      "developmental systems theory"
+     ]
+    },
+    {
+     "id": "W4403206636",
+     "year": 2024,
+     "title": "Developmental Bias",
+     "topic": "Economic and Social Development",
+     "field": "Social Sciences",
+     "keywords": [
+      "developmental bias"
+     ]
+    },
+    {
+     "id": "W4387679012",
+     "year": 2023,
+     "title": "The Evolution of the Sustainability Story: Strategic Sustainability Communication as Niche Construction",
+     "topic": "Corporate Social Responsibility Reporting",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "corporate sustainability reporting",
+      "sustainability reports",
+      "corporate social responsibility reports",
+      "environmental reports",
+      "energy companies"
+     ]
+    },
+    {
+     "id": "W7167614776",
+     "year": 2026,
+     "title": "Working to Do and Working to Be: Adolescent Girls’ Labor and Identity in a Rural Migrant Community in Bolivia",
+     "topic": "Gender, Health, and Social Inequality",
+     "field": "Social Sciences",
+     "keywords": [
+      "adolescent girls",
+      "gendered labor",
+      "Quechua",
+      "social reproduction",
+      "recognition theory"
+     ]
+    },
+    {
+     "id": "W2963948724",
+     "year": 2019,
+     "title": "What Is a Biological Individual?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biological individuality",
+      "organism concept",
+      "indivisibility",
+      "Extended Evolutionary Synthesis",
+      "holobiont"
+     ]
+    },
+    {
+     "id": "W2381065176",
+     "year": 2014,
+     "title": "Economic Growth Patternsin China Based on Low Carbon Economy Targets",
+     "topic": "Energy, Environment, Economic Growth",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "economic growth patterns",
+      "CO2 emissions",
+      "carbon intensity",
+      "low-carbon economy",
+      "green growth"
+     ]
+    },
+    {
+     "id": "W3203966819",
+     "year": 2021,
+     "title": "Biosociological ethodiversity in the social system",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "biosociology",
+      "sociotypes",
+      "social behavior",
+      "niche construction",
+      "heuristic framework"
+     ]
+    },
+    {
+     "id": "W2289074187",
+     "year": 2010,
+     "title": "Herbert Spencer’s functionalism",
+     "topic": "Legal and Social Philosophy",
+     "field": "Social Sciences",
+     "keywords": [
+      "Herbert Spencer",
+      "functionalism",
+      "history of sociology",
+      "equilibrium model",
+      "social subsystems"
+     ]
+    },
+    {
+     "id": "W2127446384",
+     "year": 2007,
+     "title": "The niche construction perspective",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "niche construction",
+      "neo-Darwinism",
+      "selection pressure",
+      "learning",
+      "culture"
+     ]
+    },
+    {
+     "id": "W3180999724",
+     "year": 2021,
+     "title": "Convergence of Social Strategies in Carrion Breeding Insects",
+     "topic": "Forensic Entomology and Diptera Studies",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "social behavior",
+      "group living",
+      "necrophagy",
+      "parental care",
+      "microbial competition"
+     ]
+    },
+    {
+     "id": "W2040707059",
+     "year": 2014,
+     "title": "Intrinsic estimates of fitness affect the causal structure of evolutionary change",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "natural selection",
+      "fitness estimation",
+      "feedback loops",
+      "mutation rate control",
+      "randomness"
+     ]
+    },
+    {
+     "id": "W4401350531",
+     "year": 2020,
+     "title": "The role of cryptic developmental plasticity in the origination of new phenotypes",
+     "topic": "Morphological variations and asymmetry",
+     "field": "Mathematics",
+     "keywords": [
+      "phenotypic diversification",
+      "Anostomidae",
+      "morphospace",
+      "finite element analysis",
+      "genetic accommodation"
+     ]
+    },
+    {
+     "id": "W1537064447",
+     "year": 2005,
+     "title": "An emerging focus on plant ecological development",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "phenotypic plasticity",
+      "environmental influences on development",
+      "plant development",
+      "ontogenetic trajectories",
+      "life history strategies"
+     ]
+    }
+   ]
+  }
+ },
+ "\"extended evolutionary synthesis\" OR (\"extended synthesis\" AND evolution) OR \"inclusive inheritance\" OR (\"developmental bias\" AND (evolution OR evolutionary OR evolvability OR \"phenotypic variation\")) OR \"plasticity-led evolution\" OR \"plasticity-first evolution\" OR (\"genetic accommodation\" AND plasticity) OR (\"biological relativity\" AND (Noble OR causation OR \"levels of organization\" OR \"levels of organisation\")) OR (\"reciprocal causation\" AND (evolutionary OR \"natural selection\" OR \"niche construction\")) OR (\"niche construction\" AND evolution)": {
+  "to1979": {
+   "n": 6,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"extended evolutionary synthesis\" OR stemmed \"inclusive inheritance\" OR stemmed \"plasticity-first evolution\" OR stemmed \"plasticity-led evolution\" OR (stemmed \"biological relativity\" AND (Noble OR stemmed \"levels of organisation\" OR stemmed \"levels of organization\" OR causation)) OR (stemmed \"developmental bias\" AND (stemmed \"phenotypic variation\" OR evolution OR evolutionary OR evolvability)) OR (stemmed \"extended synthesis\" AND evolution) OR (stemmed \"genetic accommodation\" AND plasticity) OR (stemmed \"niche construction\" AND evolution) OR (stemmed \"reciprocal causation\" AND (stemmed \"natural selection\" OR stemmed \"niche construction\" OR evolutionary)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4237162165",
+     "year": 1978,
+     "title": "Editorial",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "Indigenous Australians",
+      "niche construction theory",
+      "subsistence systems",
+      "horticulture",
+      "Bismarck Archipelago"
+     ]
+    },
+    {
+     "id": "W3159603182",
+     "year": 1920,
+     "title": "Dance to the Tune of Life",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "molecular networks",
+      "cellular networks",
+      "reductionism",
+      "mathematical biology",
+      "organism-environment interaction"
+     ]
+    },
+    {
+     "id": "W2098801487",
+     "year": 1959,
+     "title": "Evolutionary Systems–Animal and Human",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "evolutionary systems",
+      "animal evolution",
+      "human evolution",
+      "eco-evo-devo",
+      "behavioral plasticity"
+     ]
+    },
+    {
+     "id": "W2021705847",
+     "year": 1973,
+     "title": "Isorhamnetin 3-O-glucoside 7-O-arabinoside from Eschscholzia mexicana",
+     "topic": "Phytochemistry and Biological Activities",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "flavonoid glycosides",
+      "genetic correlation",
+      "developmental constraints",
+      "pleiotropy",
+      "floral evolution"
+     ]
+    },
+    {
+     "id": "W2035937607",
+     "year": 1978,
+     "title": "Side-effects of planning in the aid control system",
+     "topic": "International Development and Aid",
+     "field": "Social Sciences",
+     "keywords": [
+      "planning",
+      "project lead time",
+      "administrative costs",
+      "implementation delays",
+      "power relations"
+     ]
+    },
+    {
+     "id": "W1805378909",
+     "year": 1932,
+     "title": "A Study of Bunt Resistance and Its Inheritance in Winter Wheat",
+     "topic": "Wheat and Barley Genetics and Pathology",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "winter wheat",
+      "disease resistance inheritance",
+      "wheat breeding",
+      "resistant cultivars"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 7,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"extended evolutionary synthesis\" OR stemmed \"inclusive inheritance\" OR stemmed \"plasticity-first evolution\" OR stemmed \"plasticity-led evolution\" OR (stemmed \"biological relativity\" AND (Noble OR stemmed \"levels of organisation\" OR stemmed \"levels of organization\" OR causation)) OR (stemmed \"developmental bias\" AND (stemmed \"phenotypic variation\" OR evolution OR evolutionary OR evolvability)) OR (stemmed \"extended synthesis\" AND evolution) OR (stemmed \"genetic accommodation\" AND plasticity) OR (stemmed \"niche construction\" AND evolution) OR (stemmed \"reciprocal causation\" AND (stemmed \"natural selection\" OR stemmed \"niche construction\" OR evolutionary)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1968289069",
+     "year": 1994,
+     "title": "The generation of generativity: a response to Bloom",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "epigenetic inheritance",
+      "quantum biology",
+      "David Bohm",
+      "biological causation",
+      "homeostasis"
+     ]
+    },
+    {
+     "id": "W1506233619",
+     "year": 1985,
+     "title": "Theories of Personality",
+     "topic": "Personality Traits and Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "personality theory",
+      "psychodynamic theory",
+      "humanistic theory",
+      "existential theory",
+      "individual psychology"
+     ]
+    },
+    {
+     "id": "W2008245738",
+     "year": 1983,
+     "title": "The structure of evolutionary theory: A semantic approach",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Extended Evolutionary Synthesis",
+      "niche construction",
+      "evolutionary theory",
+      "semantic approach",
+      "theoretical structure"
+     ]
+    },
+    {
+     "id": "W2033890406",
+     "year": 1995,
+     "title": "Niche construction, genetic evolution and cultural change",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "niche construction",
+      "genetic evolution",
+      "cultural change",
+      "formal models",
+      "selection pressure"
+     ]
+    },
+    {
+     "id": "W2089938084",
+     "year": 1999,
+     "title": "Evolutionary consequences of niche construction and their implications for ecology",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "niche construction",
+      "evolutionary implications",
+      "resource allocation",
+      "stable polymorphism",
+      "evolutionary dynamics"
+     ]
+    },
+    {
+     "id": "W2080253904",
+     "year": 1996,
+     "title": "The evolutionary consequences of niche construction: a theoretical investigation using two‐locus theory",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "niche construction",
+      "two-locus model",
+      "population genetics",
+      "stable polymorphism",
+      "disequilibrium"
+     ]
+    },
+    {
+     "id": "W2017567222",
+     "year": 1994,
+     "title": "Pattern, Process, and Hierarchy in the Evolution of Culture",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "Southern Levant",
+      "Holocene climate change",
+      "transhumance",
+      "Pre-Pottery Neolithic B",
+      "niche construction theory"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"extended evolutionary synthesis\" OR stemmed \"inclusive inheritance\" OR stemmed \"plasticity-first evolution\" OR stemmed \"plasticity-led evolution\" OR (stemmed \"biological relativity\" AND (Noble OR stemmed \"levels of organisation\" OR stemmed \"levels of organization\" OR causation)) OR (stemmed \"developmental bias\" AND (stemmed \"phenotypic variation\" OR evolution OR evolutionary OR evolvability)) OR (stemmed \"extended synthesis\" AND evolution) OR (stemmed \"genetic accommodation\" AND plasticity) OR (stemmed \"niche construction\" AND evolution) OR (stemmed \"reciprocal causation\" AND (stemmed \"natural selection\" OR stemmed \"niche construction\" OR evolutionary)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2177677379",
+     "year": 2015,
+     "title": "New frontiers in phenotypic plasticity and evolution",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "phenotypic plasticity",
+      "evolution",
+      "Extended Evolutionary Synthesis",
+      "Baldwin effect",
+      "cryptic genetic variation"
+     ]
+    },
+    {
+     "id": "W7160626614",
+     "year": 2026,
+     "title": "Post-Collapse Complexity Cascade (PCCC v2.3): A Phenomenological Model of Post-Extinction Macroevolutionary Recovery Dynamics",
+     "topic": "Evolution and Paleontology Studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "mass extinction",
+      "punctuated evolution",
+      "thermodynamic gradients",
+      "emergence rate",
+      "Great Oxidation Event"
+     ]
+    },
+    {
+     "id": "W2086383382",
+     "year": 2011,
+     "title": "Spreading order: religion, cooperative niche construction, and risky coordination problems",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolution of religion",
+      "evolutionary stability",
+      "Nash equilibrium",
+      "religious cognition",
+      "religious culture"
+     ]
+    },
+    {
+     "id": "W2090718670",
+     "year": 2005,
+     "title": "Epigenetic Regulation of Trinucleotide Repeat Expansions and Contractions and the “Biased Embryos” Hypothesis for Rapid Morphological Evolution",
+     "topic": "Chromosomal and Genetic Variations",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "trinucleotide repeat expansion",
+      "repeat contraction",
+      "morphological evolution",
+      "developmental bias",
+      "epigenetic regulation"
+     ]
+    },
+    {
+     "id": "W4398766187",
+     "year": 2021,
+     "title": "Preface",
+     "topic": "Pleistocene-Era Hominins and Archaeology",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolution of human society",
+      "major transitions",
+      "hominin evolution",
+      "niche construction",
+      "adaptive plasticity"
+     ]
+    },
+    {
+     "id": "W1163587385",
+     "year": 2014,
+     "title": "Flame of the red flag : cogntive ecologies of the Paris commune",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "Paris Commune of 1871",
+      "cognitive ecology",
+      "material engagement theory",
+      "extended mind",
+      "entanglement theory"
+     ]
+    },
+    {
+     "id": "W4281563883",
+     "year": 2022,
+     "title": "How Learning Affects Evolution",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "animal learning",
+      "evolution of learning",
+      "heredity (biology)",
+      "niche construction",
+      "developmental bias"
+     ]
+    },
+    {
+     "id": "W1900202648",
+     "year": 2013,
+     "title": "Evolution ‘on purpose’: how behaviour has shaped the evolutionary process",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "evolution of behavior",
+      "teleonomy",
+      "multilevel selection",
+      "niche construction",
+      "gene-culture coevolution"
+     ]
+    },
+    {
+     "id": "W3211134879",
+     "year": 2021,
+     "title": "CONTROVERSIES PAST AND PRESENT: PHENOTYPIC PLASTICITY AND PLASTICITY‐LED EVOLUTION",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "phenotypic plasticity",
+      "evolutionary theory",
+      "history of evolutionary theory",
+      "natural selection"
+     ]
+    },
+    {
+     "id": "W2173571303",
+     "year": 2010,
+     "title": "Natural Selection and the Unity of Functional Analyses",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "natural selection",
+      "functional analysis",
+      "Philip Kitcher",
+      "unification",
+      "niche construction"
+     ]
+    },
+    {
+     "id": "W4409074649",
+     "year": 2025,
+     "title": "Resistance evolution driven by niche construction – the role of microbiota and beetle secretions",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "niche construction",
+      "resistance evolution",
+      "Tribolium castaneum",
+      "Bacillus thuringiensis",
+      "antimicrobial agents"
+     ]
+    },
+    {
+     "id": "W1506888295",
+     "year": 2003,
+     "title": "Evolution and Learning: The Baldwin Effect Reconsidered",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Baldwin effect",
+      "learned behavior",
+      "evolution of the mind",
+      "niche construction",
+      "developmental systems theory"
+     ]
+    },
+    {
+     "id": "W4387679012",
+     "year": 2023,
+     "title": "The Evolution of the Sustainability Story: Strategic Sustainability Communication as Niche Construction",
+     "topic": "Corporate Social Responsibility Reporting",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "corporate sustainability reporting",
+      "sustainability reports",
+      "corporate social responsibility reports",
+      "environmental reports",
+      "energy companies"
+     ]
+    },
+    {
+     "id": "W2963948724",
+     "year": 2019,
+     "title": "What Is a Biological Individual?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biological individuality",
+      "organism concept",
+      "indivisibility",
+      "Extended Evolutionary Synthesis",
+      "holobiont"
+     ]
+    },
+    {
+     "id": "W3203966819",
+     "year": 2021,
+     "title": "Biosociological ethodiversity in the social system",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "biosociology",
+      "sociotypes",
+      "social behavior",
+      "niche construction",
+      "heuristic framework"
+     ]
+    },
+    {
+     "id": "W2127446384",
+     "year": 2007,
+     "title": "The niche construction perspective",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "niche construction",
+      "neo-Darwinism",
+      "selection pressure",
+      "learning",
+      "culture"
+     ]
+    },
+    {
+     "id": "W3180999724",
+     "year": 2021,
+     "title": "Convergence of Social Strategies in Carrion Breeding Insects",
+     "topic": "Forensic Entomology and Diptera Studies",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "social behavior",
+      "group living",
+      "necrophagy",
+      "parental care",
+      "microbial competition"
+     ]
+    },
+    {
+     "id": "W2040707059",
+     "year": 2014,
+     "title": "Intrinsic estimates of fitness affect the causal structure of evolutionary change",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "natural selection",
+      "fitness estimation",
+      "feedback loops",
+      "mutation rate control",
+      "randomness"
+     ]
+    },
+    {
+     "id": "W4401350531",
+     "year": 2020,
+     "title": "The role of cryptic developmental plasticity in the origination of new phenotypes",
+     "topic": "Morphological variations and asymmetry",
+     "field": "Mathematics",
+     "keywords": [
+      "phenotypic diversification",
+      "Anostomidae",
+      "morphospace",
+      "finite element analysis",
+      "genetic accommodation"
+     ]
+    },
+    {
+     "id": "W1537064447",
+     "year": 2005,
+     "title": "An emerging focus on plant ecological development",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "phenotypic plasticity",
+      "environmental influences on development",
+      "plant development",
+      "ontogenetic trajectories",
+      "life history strategies"
+     ]
+    },
+    {
+     "id": "W4410240928",
+     "year": 2025,
+     "title": "The causal role of constructive development in evolution",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "evolution and development",
+      "developmental systems theory",
+      "Extended Evolutionary Synthesis",
+      "eco-evo-devo",
+      "Modern Synthesis"
+     ]
+    },
+    {
+     "id": "W4401651309",
+     "year": 2024,
+     "title": "Liem’s paradox in parallel trophic diversifications of polyploid fish: from preadaptive polymorphism to trophic specialization",
+     "topic": "Fish Biology and Ecology Studies",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "polyploidy",
+      "Labeobarbus",
+      "trophic niche partitioning",
+      "adaptive radiation",
+      "polyploidization"
+     ]
+    },
+    {
+     "id": "W2778033310",
+     "year": 2017,
+     "title": "Darwinism in the Twentieth Century: Productive Encounters with Saltation, Acquired Characteristics, and Development",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Darwinism",
+      "natural selection",
+      "saltationism",
+      "mutationism",
+      "Lamarckism"
+     ]
+    },
+    {
+     "id": "W154217871",
+     "year": 2006,
+     "title": "Cultural evolution, the Baldwin effect, and social norms",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "Baldwin effect",
+      "cultural evolution",
+      "social norms",
+      "niche construction",
+      "deacons"
+     ]
+    },
+    {
+     "id": "W3199536733",
+     "year": 2018,
+     "title": "Evolutionary Ecology of Burrow Construction and Social Life",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "burrow construction",
+      "animal architecture",
+      "Crustacea",
+      "social evolution",
+      "extended phenotype"
+     ]
+    }
+   ]
+  }
+ }
+}

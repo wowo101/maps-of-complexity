@@ -1,0 +1,612 @@
+{
+ "date": "2026-10-15",
+ "state": "complete",
+ "cycle_candidates": [
+  {
+   "source": "Complexity Economics",
+   "target": "Complex Adaptive Systems",
+   "cycle": [
+    "Complex Adaptive Systems",
+    "Agent-Based Modelling",
+    "Complexity Economics",
+    "Complex Adaptive Systems"
+   ],
+   "mechanism": {
+    "work": "Arthur 1994, Inductive Reasoning and Bounded Rationality (El Farol), American Economic Review; Arthur, Durlauf & Lane (eds) 1997, The Economy as an Evolving Complex System II (SFI Studies 27, from an August 1996 SFI Economics Program workshop)",
+    "year": 1994,
+    "verified": "bibliographic details in OpenAlex and library catalogues; no account found of CAS theory building on them",
+    "act_of_influence_on_target": false
+   },
+   "type": "Application",
+   "type_reasoning": "not Critique; not Evolution (CAS is older); not Synthesis; at most Application (worked examples taken as they are)",
+   "measured": 5.0,
+   "measured_lifetime": {
+    "window": [
+     1986,
+     2010
+    ],
+    "citing": 143,
+    "n": 3520,
+    "measured": 5.5,
+    "without_shared_with_ABM": 5.0
+   },
+   "carriers": {
+    "Arthur, Durlauf & Lane 1997": 56,
+    "Holland & Miller 1991 (a CAS founder's paper in the economics canon)": 25,
+    "Arthur 1994 El Farol": 23
+   },
+   "narrative": 4,
+   "strength": 4,
+   "recommendation": "do not add",
+   "reasoning": "Neither significant strength nor a dated act of influence on CAS; the reach records a shared SFI literature, a quarter of it CAS citing Holland & Miller 1991. The documented traffic runs CAS to economics (7, 67).",
+   "confidence": "medium"
+  },
+  {
+   "source": "Agent-Based Modelling",
+   "target": "Complexity Science",
+   "cycle": [
+    "Complexity Science",
+    "Complex Adaptive Systems",
+    "Agent-Based Modelling",
+    "Complexity Science"
+   ],
+   "mechanism": {
+    "work": null,
+    "year": null,
+    "verified": "no act found; citing works point to Epstein & Axtell 1996, Gilbert & Troitzsch 1999, Axelrod 1997, Holland & Miller 1991, Schelling 1971",
+    "act_of_influence_on_target": false
+   },
+   "type": "Synthesis or Application",
+   "type_reasoning": "Synthesis if a complexity-science survey names ABM as one of its parts (unverified); otherwise Application",
+   "measured": 4.9,
+   "measured_lifetime": {
+    "window": [
+     1990,
+     2010
+    ],
+    "citing": 64,
+    "n": 2569,
+    "measured": 4.7,
+    "without_shared_with_economics": 4.5
+   },
+   "narrative": 4,
+   "strength": 4,
+   "recommendation": "do not add",
+   "cap": {
+    "sources_now": {
+     "Chaos Theory (5)": 7,
+     "Self-Organisation Theory (17)": 6,
+     "Phase Transitions (44)": 6,
+     "Artificial Life (55)": 6,
+     "Self-Organised Criticality (56)": 6,
+     "Cellular Automata (157)": 6
+    },
+    "gives_way": null,
+    "lift_cap": false,
+    "note": "if the cap were lifted, Information Theory -> Complexity Science (1989 SFI workshop; Zurek (ed.) 1990), left out by the cap, has the stronger claim"
+   },
+   "reasoning": "At 4-5 ABM outranks none of the six sources; no dated act of influence on the target.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Commons & Polycentric Governance",
+   "target": "Complex Adaptive Systems",
+   "cycle": [
+    "Complex Adaptive Systems",
+    "Agent-Based Modelling",
+    "Commons & Polycentric Governance",
+    "Complex Adaptive Systems"
+   ],
+   "mechanism": {
+    "work": "Levin et al. 2013 (online 2012-11-27), Social-ecological systems as complex adaptive systems, Environ. Dev. Econ. 18(2):111-132, citing Ostrom 2002 and 2005 (Crossref); Levin 1999, Fragile Dominion (Perseus)",
+    "year": 2012,
+    "verified": "Crossref for Levin et al.; Levin 1999's use of Ostrom not checked",
+    "act_of_influence_on_target": "only after CAS's end year (2010); CAS applied to commons questions"
+   },
+   "type": "Foundation at most",
+   "type_reasoning": "CAS work reworking institutional analysis; Levin 1999 reads more as CAS -> Commons",
+   "measured": 4.6,
+   "measured_lifetime": {
+    "window": [
+     1986,
+     2010
+    ],
+    "citing": 39,
+    "n": 3520,
+    "measured": 3.7,
+    "without_hardin": 3.3
+   },
+   "narrative": 3,
+   "strength": 3,
+   "recommendation": "do not add",
+   "reasoning": "Inside the background over CAS's own life; the clearest act is dated after the target ends and sits in resilience thinking, where 63 and 151 already join the two. CAS -> Commons (no cycle) may be the missing influence; not researched.",
+   "confidence": "medium"
+  },
+  {
+   "source": "More-than-Human Anthropology",
+   "target": "Gaia Theory",
+   "cycle": [
+    "Gaia Theory",
+    "Actor-Network Theory",
+    "More-than-Human Anthropology",
+    "Gaia Theory"
+   ],
+   "mechanism": {
+    "work": null,
+    "year": null,
+    "verified": "no act found; reach is mostly Haraway 2016, Staying with the Trouble; Lenton & Latour 2018 (Science 361:1066) cites Facing Gaia, no Haraway among Crossref-resolved references",
+    "act_of_influence_on_target": false
+   },
+   "type": "Foundation (if it existed)",
+   "type_reasoning": "no act fits",
+   "measured": 4.7,
+   "measured_lifetime": {
+    "window": [
+     2000,
+     2024
+    ],
+    "citing": 25,
+    "n": 1217,
+    "measured": 4.3
+   },
+   "narrative": 3,
+   "strength": 3,
+   "recommendation": "do not add",
+   "reasoning": "The reach is Gaia's reception in the humanities, read through Latour (ANT). Gaia -> More-than-Human Anthropology (no cycle) may be missing; unverified.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Complexity Science",
+   "target": "Dynamic Systems Approach to Development",
+   "cycle": [
+    "Dynamic Systems Approach to Development",
+    "Autopoiesis & Enactivism",
+    "Artificial Life",
+    "Complexity Science",
+    "Dynamic Systems Approach to Development"
+   ],
+   "mechanism": {
+    "work": null,
+    "year": null,
+    "verified": "no act found; reach is Kauffman 1993, The Origins of Order; Smith & Thelen 2003 (TiCS 7:343) cites no complexity-science work among 38 references (Crossref)",
+    "act_of_influence_on_target": false
+   },
+   "type": "Application at most",
+   "type_reasoning": "Kauffman's self-organisation used as it is; already carried by Self-Organisation Theory (152)",
+   "measured": 4.6,
+   "measured_lifetime": {
+    "window": [
+     1987,
+     2010
+    ],
+    "citing": 26,
+    "n": 669,
+    "measured": 5.1
+   },
+   "narrative": 3,
+   "strength": 4,
+   "recommendation": "do not add",
+   "reasoning": "Single-work reach without an act of influence, thematically redundant with 152.",
+   "confidence": "medium"
+  }
+ ],
+ "reversals": [
+  {
+   "id": 8,
+   "source": "Complexity Science",
+   "target": "Network Science",
+   "type": "Foundation",
+   "strength": 6,
+   "measured": 5.3,
+   "reverse_measured": 5.7,
+   "direction_kept": "forward",
+   "forward_evidence": "Watts SFI postdoc 1998-99; Small Worlds (1999) in Princeton Studies in Complexity; Newman at SFI to 2002; 102/2738 network-science works cite the complexity canon in 1998-2007",
+   "reverse_evidence": "238/5224 complexity-science works in 2010-24 (after the target's 2010 end), 0/134 in 1972-93; no dated act",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "note": "Complexity Science at six sources"
+  },
+  {
+   "id": 57,
+   "source": "Second-order Cybernetics",
+   "target": "Autopoiesis & Enactivism",
+   "type": "Evolution",
+   "strength": 6,
+   "measured": 4.6,
+   "reverse_measured": 7.3,
+   "direction_kept": "forward",
+   "forward_evidence": "Maturana at von Foerster's BCL heuristics course 1968-69; Biology of Cognition as BCL Report 9.0 (1970)",
+   "reverse_evidence": "von Foerster 1972, Notes on an Epistemology for Living Things, cites Maturana 1970 (Biology of Cognition; Neurophysiology of Cognition) and Maturana & Varela 1972 Autopoiesis (reference list of the 2003 reprint, doi:10.1007/0-387-21722-3_10, Crossref); 15/112 second-order-cybernetics works 1968-94 with both Maturana and Varela works in the autopoiesis canon only",
+   "recommendation": "keep",
+   "add_reverse": "only if two-way pairs are allowed",
+   "proposed_reverse": {
+    "source": "Autopoiesis & Enactivism",
+    "target": "Second-order Cybernetics",
+    "year": 1972,
+    "transmitting_work": "von Foerster 1972, Notes on an Epistemology for Living Things",
+    "type": "Foundation",
+    "strength": 5,
+    "confidence": "medium"
+   }
+  },
+  {
+   "id": 154,
+   "source": "Dynamic Systems Approach to Development",
+   "target": "Autopoiesis & Enactivism",
+   "type": "Synthesis",
+   "strength": 5,
+   "measured": 4.4,
+   "reverse_measured": 6.3,
+   "direction_kept": "forward",
+   "forward_evidence": "Thompson 2007, Mind in Life, builds on Thelen & Smith 1994, Kelso 1995, Port & van Gelder 1995",
+   "reverse_evidence": "3/106 DSA works 1987-97; 2010-24 after DSA's end and inflated by the DSA query's 'embodied'/'enactive' terms; Smith & Thelen 2003 (TiCS 7:343) cites no enactivist work among 38 references; Thelen & Smith 1994 bibliography unchecked",
+   "recommendation": "keep",
+   "add_reverse": false
+  },
+  {
+   "id": 116,
+   "source": "Ecological Anthropology",
+   "target": "More-than-Human Anthropology",
+   "type": "Critique",
+   "strength": 5,
+   "measured": 2.7,
+   "reverse_measured": 5.0,
+   "direction_kept": "forward",
+   "forward_evidence": "Ingold 1992 against Rappaport's cognized/operational split; Biersack 1999",
+   "reverse_evidence": "21/543 in 2010-24, today's environmental anthropology citing Ingold and Descola; undrawable (source starts 2000, target ended 1985)",
+   "recommendation": "keep",
+   "add_reverse": false
+  },
+  {
+   "id": 112,
+   "source": "Gaia Theory",
+   "target": "Actor-Network Theory",
+   "type": "Foundation",
+   "strength": 4,
+   "measured": 1.0,
+   "reverse_measured": 3.5,
+   "direction_kept": "forward",
+   "forward_evidence": "Latour 2011 lecture Waiting for Gaia; Facing Gaia 2013/2017; Lenton & Latour 2018",
+   "reverse_evidence": "10/840 Gaia works 2010-24 cite ANT canon; Lenton & Latour 2018, Gaia 2.0, Science 361:1066-1068 (Crossref; cites Facing Gaia)",
+   "recommendation": "keep at 4",
+   "add_reverse": "only if two-way pairs are allowed, network view only",
+   "proposed_reverse": {
+    "source": "Actor-Network Theory",
+    "target": "Gaia Theory",
+    "year": 2018,
+    "transmitting_work": "Lenton & Latour 2018, Gaia 2.0, Science 361:1066",
+    "type": "Foundation",
+    "strength": 4,
+    "timeline": false,
+    "confidence": "medium"
+   }
+  },
+  {
+   "id": 136,
+   "source": "Complex Adaptive Systems",
+   "target": "Complexity Sociology",
+   "type": "Foundation",
+   "strength": 5,
+   "measured": 3.6,
+   "reverse_measured": 4.1,
+   "direction_kept": "forward",
+   "forward_evidence": "Urry 2005 and Walby 2007 cite Holland and Kauffman",
+   "reverse_evidence": "110/7803 CAS works in 2010-24, after CAS's end; 0/137 at founding",
+   "recommendation": "keep",
+   "add_reverse": false
+  },
+  {
+   "id": 25,
+   "source": "Bayesian Brain",
+   "target": "Predictive Processing",
+   "type": "Foundation",
+   "strength": 7,
+   "measured": 7.5,
+   "reverse_measured": 7.8,
+   "direction_kept": "forward",
+   "forward_evidence": "Rao & Ballard 1999; Clark 2013",
+   "reverse_evidence": "180/1293 Bayesian-brain works 2010-24 (13.9 %); Lee & Mumford 2003, JOSA A 20(7):1434, references include Rao 1997 and Mumford 1991, 1992 (Crossref; paper not read)",
+   "recommendation": "keep",
+   "add_reverse": "only if two-way pairs are allowed, after reading Lee & Mumford",
+   "proposed_reverse": {
+    "source": "Predictive Processing",
+    "target": "Bayesian Brain",
+    "year": 2003,
+    "transmitting_work": "Lee & Mumford 2003, Hierarchical Bayesian inference in the visual cortex, JOSA A 20(7):1434",
+    "type": "Foundation or Application",
+    "strength": 6,
+    "confidence": "low"
+   }
+  },
+  {
+   "id": 4,
+   "source": "System Dynamics",
+   "target": "Systems Thinking",
+   "type": "Evolution",
+   "strength": 8,
+   "measured": 5.7,
+   "reverse_measured": 6.1,
+   "direction_kept": "forward",
+   "forward_evidence": "The Fifth Discipline; Thinking in Systems; Richmond 1993, SDR 9(2):113-133, calls system dynamics a subset of systems thinking",
+   "reverse_evidence": "709/13486 SD works 2010-24, after SD's end; Forrester 1994, SDR 10(2-3):245-256 (with Ackoff and Checkland & Haynes in the same issue): systems thinking lacks explicit modelling but should contribute insights",
+   "reverse_type": "Critique (excluded by the ruling)",
+   "recommendation": "keep",
+   "add_reverse": false
+  },
+  {
+   "id": 106,
+   "source": "Resilience Thinking",
+   "target": "Planetary Boundaries & Tipping Points",
+   "type": "Synthesis",
+   "strength": 7,
+   "measured": 6.3,
+   "reverse_measured": 6.4,
+   "direction_kept": "forward",
+   "forward_evidence": "Rockström et al. 2009 at the Stockholm Resilience Centre with Folke, Walker, Scheffer",
+   "reverse_evidence": "357/5522 resilience works 2010-24; Folke et al. 2011 Ambio 40(7):719 cites Rockström 2009; Folke et al. 2016 Ecol. Soc. 21(3):41 uses the boundaries as context, not foundation",
+   "recommendation": "keep",
+   "add_reverse": false
+  },
+  {
+   "id": 6,
+   "source": "Complexity Science",
+   "target": "Complex Adaptive Systems",
+   "type": "Evolution",
+   "strength": 8,
+   "measured": 6.1,
+   "reverse_measured": 6.2,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "equal; entangled; Complexity Science at six sources"
+  },
+  {
+   "id": 7,
+   "source": "Complex Adaptive Systems",
+   "target": "Agent-Based Modelling",
+   "type": "Application",
+   "strength": 7,
+   "measured": 4.8,
+   "reverse_measured": 5.4,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "reverse after CAS's end"
+  },
+  {
+   "id": 58,
+   "source": "Autopoiesis & Enactivism",
+   "target": "Social Systems Theory",
+   "type": "Foundation",
+   "strength": 8,
+   "measured": 5.0,
+   "reverse_measured": 5.4,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "under the rule; shared canon book, re-measurement pending"
+  },
+  {
+   "id": 3,
+   "source": "General Systems Theory",
+   "target": "Systems Thinking",
+   "type": "Evolution",
+   "strength": 7,
+   "measured": 4.8,
+   "reverse_measured": 5.0,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "reverse after GST's end"
+  },
+  {
+   "id": 44,
+   "source": "Phase Transitions & Critical Phenomena",
+   "target": "Complexity Science",
+   "type": "Foundation",
+   "strength": 6,
+   "measured": 2.6,
+   "reverse_measured": 3.8,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "both below 5"
+  },
+  {
+   "id": 43,
+   "source": "Phase Transitions & Critical Phenomena",
+   "target": "Network Science",
+   "type": "Application",
+   "strength": 6,
+   "measured": 2.8,
+   "reverse_measured": 4.2,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "both below 5"
+  },
+  {
+   "id": 56,
+   "source": "Self-Organised Criticality",
+   "target": "Complexity Science",
+   "type": "Synthesis",
+   "strength": 6,
+   "measured": 4.7,
+   "reverse_measured": 4.8,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "equal; target at six sources"
+  },
+  {
+   "id": 1,
+   "source": "General Systems Theory",
+   "target": "Social Systems Theory",
+   "type": "Foundation",
+   "strength": 6,
+   "measured": 3.4,
+   "reverse_measured": 4.0,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "both near background"
+  },
+  {
+   "id": 161,
+   "source": "Cellular Automata",
+   "target": "Complex Adaptive Systems",
+   "type": "Foundation",
+   "strength": 4,
+   "measured": 3.1,
+   "reverse_measured": 3.5,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "both inside background"
+  },
+  {
+   "id": 150,
+   "source": "Agent-Based Modelling",
+   "target": "Commons & Polycentric Governance",
+   "type": "Application",
+   "strength": 4,
+   "measured": 3.2,
+   "reverse_measured": 3.8,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "both inside background"
+  },
+  {
+   "id": 65,
+   "source": "Catastrophe Theory",
+   "target": "Resilience Thinking",
+   "type": "Application",
+   "strength": 5,
+   "measured": 2.4,
+   "reverse_measured": 3.4,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "both inside background"
+  },
+  {
+   "id": 89,
+   "source": "Systems Ecology",
+   "target": "Resilience Thinking",
+   "type": "Evolution",
+   "strength": 6,
+   "measured": 3.3,
+   "reverse_measured": 4.3,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "both below 5"
+  },
+  {
+   "id": 113,
+   "source": "Symbiogenesis & Holobiont Biology",
+   "target": "More-than-Human Anthropology",
+   "type": "Foundation",
+   "strength": 5,
+   "measured": 2.1,
+   "reverse_measured": 3.2,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "both inside background"
+  },
+  {
+   "id": 132,
+   "source": "General & Critical Complexity",
+   "target": "Complexity Sociology",
+   "type": "Foundation",
+   "strength": 6,
+   "measured": 1.0,
+   "reverse_measured": 3.0,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "100-work target corpus"
+  },
+  {
+   "id": 85,
+   "source": "Operations Research & Systems Analysis",
+   "target": "Systems Thinking",
+   "type": "Critique",
+   "strength": 8,
+   "measured": 1.6,
+   "reverse_measured": 3.9,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "critique"
+  },
+  {
+   "id": 86,
+   "source": "Operations Research & Systems Analysis",
+   "target": "System Dynamics",
+   "type": "Critique",
+   "strength": 5,
+   "measured": 1.1,
+   "reverse_measured": 2.9,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "critique"
+  },
+  {
+   "id": 118,
+   "source": "Agent-Based Modelling",
+   "target": "Actor-Network Theory",
+   "type": "Critique",
+   "strength": 4,
+   "measured": 1.0,
+   "reverse_measured": 1.6,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "critique"
+  },
+  {
+   "id": 120,
+   "source": "Autopoiesis & Enactivism",
+   "target": "More-than-Human Anthropology",
+   "type": "Critique",
+   "strength": 4,
+   "measured": 2.7,
+   "reverse_measured": 3.5,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "critique"
+  },
+  {
+   "id": 131,
+   "source": "Complexity Science",
+   "target": "General & Critical Complexity",
+   "type": "Critique",
+   "strength": 7,
+   "measured": 3.7,
+   "reverse_measured": 4.2,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "critique"
+  },
+  {
+   "id": 119,
+   "source": "Cybernetics",
+   "target": "More-than-Human Anthropology",
+   "type": "Synthesis",
+   "strength": 5,
+   "measured": 1.8,
+   "reverse_measured": 2.0,
+   "direction_kept": "forward",
+   "recommendation": "keep",
+   "add_reverse": false,
+   "reason": "both inside background"
+  }
+ ],
+ "two_way_pairs_open": true
+}

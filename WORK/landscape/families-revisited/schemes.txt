@@ -1,0 +1,156 @@
+
+## as is
+
+| scheme | Q evidence | Q audit | Q strength | entries under 0.25 inside (evidence) |
+|---|---|---|---|---|
+| proposal | 0.451 | 0.458 | 0.379 | Operations Research & Systems Analysis 0.22 |
+| K: proposal, Cybernetics & Systems kept, Mind apart | 0.441 | 0.438 | 0.357 | none |
+| X: Cybernetics & Information | Mind | Systems & Social Complexity | 0.454 | 0.434 | 0.352 | Operations Research & Systems Analysis 0.22 |
+| X, Cognitive Science and Neural Networks in Mind | 0.449 | 0.433 | 0.357 | Operations Research & Systems Analysis 0.22 |
+| X, Control Theory in Dynamics | 0.454 | 0.430 | 0.349 | Operations Research & Systems Analysis 0.22 |
+| X, Autopoiesis in Cybernetics | 0.440 | 0.431 | 0.355 | Operations Research & Systems Analysis 0.22, Dynamic Systems Approach to Development 0.25 |
+| X, Systems Biology in Symbiosis & Relational | 0.454 | 0.432 | 0.349 | Operations Research & Systems Analysis 0.22 |
+| X, Systems Biology in Cybernetics | 0.452 | 0.432 | 0.353 | Systems Biology 0.21, Operations Research & Systems Analysis 0.22 |
+| X, Systems Biology in Dynamics | 0.447 | 0.421 | 0.342 | Systems Biology 0.0, Operations Research & Systems Analysis 0.22 |
+| X, Population Genetics in Symbiosis & Relational | 0.447 | 0.427 | 0.350 | Population Genetics 0.0, Operations Research & Systems Analysis 0.22 |
+| X, Social Systems Theory in Systems & Social | 0.449 | 0.431 | 0.355 | Social Systems Theory 0.18, Operations Research & Systems Analysis 0.22 |
+| K, Systems Biology in Cybernetics & Systems (recommended) | 0.441 | 0.439 | 0.362 | none |
+| K, Systems Biology in Symbiosis & Relational | 0.441 | 0.436 | 0.354 | none |
+| K, Systems Biology in Symbiosis & Relational, Information Theory in Mind | 0.441 | 0.437 | 0.367 | none |
+| K, Systems Biology and Population Genetics in Symbiosis & Relational | 0.434 | 0.429 | 0.352 | Population Genetics 0.0 |
+
+X: internal shares (evidence)
+  Complex Systems: 0.62; 14 members, pairs tied 0.46, mean hops 1.67
+  Cybernetics & Information: 0.49; 7 members, pairs tied 0.48, mean hops 1.71
+  Dynamics & Self-Organisation: 0.52; 8 members, pairs tied 0.57, mean hops 1.43
+  Ecology & Earth Systems: 0.67; 8 members, pairs tied 0.50, mean hops 1.54
+  Mind & Cognition: 0.74; 6 members, pairs tied 1.00, mean hops 1.00
+  Symbiosis & Relational Ontologies: 0.64; 8 members, pairs tied 0.39, mean hops 1.89
+  Systems & Social Complexity: 0.60; 8 members, pairs tied 0.61, mean hops 1.43
+
+recommended: internal shares (evidence)
+  Complex Systems: 0.61; 13 members, pairs tied 0.49, mean hops 1.64
+  Cybernetics & Systems: 0.57; 10 members, pairs tied 0.42, mean hops 1.64
+  Dynamics & Self-Organisation: 0.52; 8 members, pairs tied 0.57, mean hops 1.43
+  Ecology & Earth Systems: 0.67; 8 members, pairs tied 0.50, mean hops 1.54
+  Mind & Cognition: 0.73; 8 members, pairs tied 0.64, mean hops 1.50
+  Social & Organisational Complexity: 0.43; 4 members, pairs tied 0.83, mean hops 1.17
+  Symbiosis & Relational Ontologies: 0.64; 8 members, pairs tied 0.39, mean hops 1.89
+
+shares per recommended family
+- Social Systems Theory (in Cybernetics & Systems): Cybernetics & Systems 0.54, Mind & Cognition 0.38, Complex Systems 0.06, Social & Organisational Complexity 0.02
+- Cybernetics (in Cybernetics & Systems): Cybernetics & Systems 0.54, Mind & Cognition 0.17, Symbiosis & Relational Ontologies 0.12, Ecology & Earth Systems 0.06, Complex Systems 0.05, Social & Organisational Complexity 0.04, Dynamics & Self-Organisation 0.02
+- Second-order Cybernetics (in Cybernetics & Systems): Cybernetics & Systems 0.64, Mind & Cognition 0.26, Social & Organisational Complexity 0.06, Complex Systems 0.02, Dynamics & Self-Organisation 0.01
+- Autopoiesis & Enactivism (in Mind & Cognition): Mind & Cognition 0.47, Cybernetics & Systems 0.30, Complex Systems 0.15, Symbiosis & Relational Ontologies 0.07
+- Control Theory (in Cybernetics & Systems): Cybernetics & Systems 0.61, Dynamics & Self-Organisation 0.36, Mind & Cognition 0.04
+- Information Theory (in Cybernetics & Systems): Mind & Cognition 0.32, Cybernetics & Systems 0.31, Dynamics & Self-Organisation 0.24, Complex Systems 0.14
+- Cognitive Science (in Mind & Cognition): Cybernetics & Systems 0.67, Mind & Cognition 0.28, Complex Systems 0.06
+- Neural Networks & Deep Learning (in Mind & Cognition): Mind & Cognition 0.43, Dynamics & Self-Organisation 0.23, Cybernetics & Systems 0.21, Social & Organisational Complexity 0.08, Complex Systems 0.04
+- Systems Biology (in Cybernetics & Systems): Complex Systems 0.40, Cybernetics & Systems 0.35, Symbiosis & Relational Ontologies 0.25
+- Population Genetics (in Complex Systems): Complex Systems 1.00
+- Social Network Analysis (in Complex Systems): Complex Systems 1.00
+- Network Science (in Complex Systems): Complex Systems 0.47, Dynamics & Self-Organisation 0.30, Cybernetics & Systems 0.23
+
+## + ties
+
+| scheme | Q evidence | Q audit | Q strength | entries under 0.25 inside (evidence) |
+|---|---|---|---|---|
+| proposal | 0.447 | 0.452 | 0.371 | Operations Research & Systems Analysis 0.22 |
+| K: proposal, Cybernetics & Systems kept, Mind apart | 0.439 | 0.436 | 0.355 | none |
+| X: Cybernetics & Information | Mind | Systems & Social Complexity | 0.450 | 0.429 | 0.346 | Operations Research & Systems Analysis 0.22 |
+| X, Cognitive Science and Neural Networks in Mind | 0.445 | 0.427 | 0.352 | Operations Research & Systems Analysis 0.22 |
+| X, Control Theory in Dynamics | 0.450 | 0.425 | 0.343 | Operations Research & Systems Analysis 0.22 |
+| X, Autopoiesis in Cybernetics | 0.436 | 0.426 | 0.349 | Operations Research & Systems Analysis 0.22 |
+| X, Systems Biology in Symbiosis & Relational | 0.451 | 0.427 | 0.345 | Operations Research & Systems Analysis 0.22, Systems Biology 0.22 |
+| X, Systems Biology in Cybernetics | 0.449 | 0.427 | 0.347 | Systems Biology 0.19, Operations Research & Systems Analysis 0.22 |
+| X, Systems Biology in Dynamics | 0.445 | 0.419 | 0.343 | Systems Biology 0.06, Operations Research & Systems Analysis 0.22 |
+| X, Population Genetics in Symbiosis & Relational | 0.444 | 0.422 | 0.344 | Population Genetics 0.0, Operations Research & Systems Analysis 0.22 |
+| X, Social Systems Theory in Systems & Social | 0.444 | 0.425 | 0.344 | Social Systems Theory 0.17, Operations Research & Systems Analysis 0.22 |
+| K, Systems Biology in Cybernetics & Systems (recommended) | 0.440 | 0.437 | 0.360 | none |
+| K, Systems Biology in Symbiosis & Relational | 0.440 | 0.434 | 0.354 | Systems Biology 0.22 |
+| K, Systems Biology in Symbiosis & Relational, Information Theory in Mind | 0.440 | 0.436 | 0.367 | Systems Biology 0.22 |
+| K, Systems Biology and Population Genetics in Symbiosis & Relational | 0.433 | 0.427 | 0.351 | Population Genetics 0.0, Systems Biology 0.22 |
+
+X: internal shares (evidence)
+  Complex Systems: 0.62; 14 members, pairs tied 0.46, mean hops 1.67
+  Cybernetics & Information: 0.47; 7 members, pairs tied 0.52, mean hops 1.48
+  Dynamics & Self-Organisation: 0.52; 8 members, pairs tied 0.57, mean hops 1.43
+  Ecology & Earth Systems: 0.67; 8 members, pairs tied 0.50, mean hops 1.54
+  Mind & Cognition: 0.74; 6 members, pairs tied 1.00, mean hops 1.00
+  Symbiosis & Relational Ontologies: 0.64; 8 members, pairs tied 0.39, mean hops 1.89
+  Systems & Social Complexity: 0.60; 8 members, pairs tied 0.61, mean hops 1.43
+
+recommended: internal shares (evidence)
+  Complex Systems: 0.61; 13 members, pairs tied 0.49, mean hops 1.64
+  Cybernetics & Systems: 0.56; 10 members, pairs tied 0.44, mean hops 1.58
+  Dynamics & Self-Organisation: 0.52; 8 members, pairs tied 0.57, mean hops 1.43
+  Ecology & Earth Systems: 0.67; 8 members, pairs tied 0.50, mean hops 1.54
+  Mind & Cognition: 0.73; 8 members, pairs tied 0.64, mean hops 1.50
+  Social & Organisational Complexity: 0.43; 4 members, pairs tied 0.83, mean hops 1.17
+  Symbiosis & Relational Ontologies: 0.64; 8 members, pairs tied 0.39, mean hops 1.89
+
+shares per recommended family
+- Social Systems Theory (in Cybernetics & Systems): Cybernetics & Systems 0.58, Mind & Cognition 0.34, Complex Systems 0.06, Social & Organisational Complexity 0.02
+- Cybernetics (in Cybernetics & Systems): Cybernetics & Systems 0.53, Mind & Cognition 0.17, Symbiosis & Relational Ontologies 0.13, Ecology & Earth Systems 0.06, Complex Systems 0.05, Social & Organisational Complexity 0.04, Dynamics & Self-Organisation 0.02
+- Second-order Cybernetics (in Cybernetics & Systems): Cybernetics & Systems 0.59, Mind & Cognition 0.30, Social & Organisational Complexity 0.07, Complex Systems 0.03, Dynamics & Self-Organisation 0.01
+- Autopoiesis & Enactivism (in Mind & Cognition): Mind & Cognition 0.48, Cybernetics & Systems 0.29, Complex Systems 0.15, Symbiosis & Relational Ontologies 0.07
+- Control Theory (in Cybernetics & Systems): Cybernetics & Systems 0.61, Dynamics & Self-Organisation 0.36, Mind & Cognition 0.04
+- Information Theory (in Cybernetics & Systems): Mind & Cognition 0.32, Cybernetics & Systems 0.31, Dynamics & Self-Organisation 0.24, Complex Systems 0.14
+- Cognitive Science (in Mind & Cognition): Cybernetics & Systems 0.66, Mind & Cognition 0.28, Complex Systems 0.06
+- Neural Networks & Deep Learning (in Mind & Cognition): Mind & Cognition 0.44, Dynamics & Self-Organisation 0.23, Cybernetics & Systems 0.21, Social & Organisational Complexity 0.08, Complex Systems 0.04
+- Systems Biology (in Cybernetics & Systems): Complex Systems 0.36, Cybernetics & Systems 0.31, Symbiosis & Relational Ontologies 0.22, Dynamics & Self-Organisation 0.06, Mind & Cognition 0.05
+- Population Genetics (in Complex Systems): Complex Systems 1.00
+- Social Network Analysis (in Complex Systems): Complex Systems 1.00
+- Network Science (in Complex Systems): Complex Systems 0.47, Dynamics & Self-Organisation 0.30, Cybernetics & Systems 0.23
+
+## + critique 0.3
+
+| scheme | Q evidence | Q audit | Q strength | entries under 0.25 inside (evidence) |
+|---|---|---|---|---|
+| proposal | 0.445 | 0.452 | 0.371 | none |
+| K: proposal, Cybernetics & Systems kept, Mind apart | 0.438 | 0.436 | 0.355 | none |
+| X: Cybernetics & Information | Mind | Systems & Social Complexity | 0.448 | 0.429 | 0.346 | none |
+| X, Cognitive Science and Neural Networks in Mind | 0.445 | 0.427 | 0.352 | none |
+| X, Control Theory in Dynamics | 0.448 | 0.425 | 0.343 | none |
+| X, Autopoiesis in Cybernetics | 0.435 | 0.426 | 0.349 | Dynamic Systems Approach to Development 0.25 |
+| X, Systems Biology in Symbiosis & Relational | 0.449 | 0.427 | 0.345 | Systems Biology 0.22 |
+| X, Systems Biology in Cybernetics | 0.447 | 0.427 | 0.347 | Systems Biology 0.19 |
+| X, Systems Biology in Dynamics | 0.443 | 0.419 | 0.343 | Systems Biology 0.06 |
+| X, Population Genetics in Symbiosis & Relational | 0.443 | 0.422 | 0.344 | Population Genetics 0.12 |
+| X, Social Systems Theory in Systems & Social | 0.443 | 0.425 | 0.344 | Social Systems Theory 0.2 |
+| K, Systems Biology in Cybernetics & Systems (recommended) | 0.438 | 0.437 | 0.360 | none |
+| K, Systems Biology in Symbiosis & Relational | 0.438 | 0.434 | 0.354 | Systems Biology 0.22 |
+| K, Systems Biology in Symbiosis & Relational, Information Theory in Mind | 0.438 | 0.436 | 0.367 | Systems Biology 0.22 |
+| K, Systems Biology and Population Genetics in Symbiosis & Relational | 0.433 | 0.427 | 0.351 | Population Genetics 0.12, Systems Biology 0.22 |
+
+X: internal shares (evidence)
+  Complex Systems: 0.61; 14 members, pairs tied 0.46, mean hops 1.67
+  Cybernetics & Information: 0.47; 7 members, pairs tied 0.52, mean hops 1.48
+  Dynamics & Self-Organisation: 0.52; 8 members, pairs tied 0.57, mean hops 1.43
+  Ecology & Earth Systems: 0.67; 8 members, pairs tied 0.50, mean hops 1.54
+  Mind & Cognition: 0.74; 6 members, pairs tied 1.00, mean hops 1.00
+  Symbiosis & Relational Ontologies: 0.63; 8 members, pairs tied 0.39, mean hops 1.89
+  Systems & Social Complexity: 0.61; 8 members, pairs tied 0.64, mean hops 1.39
+
+recommended: internal shares (evidence)
+  Complex Systems: 0.60; 13 members, pairs tied 0.49, mean hops 1.64
+  Cybernetics & Systems: 0.56; 10 members, pairs tied 0.47, mean hops 1.56
+  Dynamics & Self-Organisation: 0.52; 8 members, pairs tied 0.57, mean hops 1.43
+  Ecology & Earth Systems: 0.67; 8 members, pairs tied 0.50, mean hops 1.54
+  Mind & Cognition: 0.74; 8 members, pairs tied 0.71, mean hops 1.29
+  Social & Organisational Complexity: 0.42; 4 members, pairs tied 0.83, mean hops 1.17
+  Symbiosis & Relational Ontologies: 0.63; 8 members, pairs tied 0.39, mean hops 1.89
+
+shares per recommended family
+- Social Systems Theory (in Cybernetics & Systems): Cybernetics & Systems 0.56, Mind & Cognition 0.33, Complex Systems 0.06, Social & Organisational Complexity 0.05
+- Cybernetics (in Cybernetics & Systems): Cybernetics & Systems 0.53, Mind & Cognition 0.17, Symbiosis & Relational Ontologies 0.13, Ecology & Earth Systems 0.06, Complex Systems 0.05, Social & Organisational Complexity 0.04, Dynamics & Self-Organisation 0.02
+- Second-order Cybernetics (in Cybernetics & Systems): Cybernetics & Systems 0.59, Mind & Cognition 0.30, Social & Organisational Complexity 0.06, Complex Systems 0.03, Dynamics & Self-Organisation 0.01
+- Autopoiesis & Enactivism (in Mind & Cognition): Mind & Cognition 0.48, Cybernetics & Systems 0.29, Complex Systems 0.15, Symbiosis & Relational Ontologies 0.08
+- Control Theory (in Cybernetics & Systems): Cybernetics & Systems 0.60, Dynamics & Self-Organisation 0.36, Mind & Cognition 0.04
+- Information Theory (in Cybernetics & Systems): Mind & Cognition 0.31, Cybernetics & Systems 0.31, Dynamics & Self-Organisation 0.24, Complex Systems 0.13
+- Cognitive Science (in Mind & Cognition): Cybernetics & Systems 0.53, Mind & Cognition 0.42, Complex Systems 0.05
+- Neural Networks & Deep Learning (in Mind & Cognition): Mind & Cognition 0.45, Dynamics & Self-Organisation 0.22, Cybernetics & Systems 0.21, Social & Organisational Complexity 0.08, Complex Systems 0.04
+- Systems Biology (in Cybernetics & Systems): Complex Systems 0.36, Cybernetics & Systems 0.31, Symbiosis & Relational Ontologies 0.22, Dynamics & Self-Organisation 0.06, Mind & Cognition 0.05
+- Population Genetics (in Complex Systems): Complex Systems 0.88, Symbiosis & Relational Ontologies 0.12
+- Social Network Analysis (in Complex Systems): Complex Systems 1.00
+- Network Science (in Complex Systems): Complex Systems 0.46, Dynamics & Self-Organisation 0.31, Cybernetics & Systems 0.23

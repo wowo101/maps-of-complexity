@@ -1,0 +1,336 @@
+---
+import Base from "../layouts/Base.astro";
+import { CONFIG } from "../lib/config";
+import { FIT_LABELS, FITS, GROUP_LABELS, GROUPS, SORT_LABELS, SORTS } from "../lib/lifecycles";
+import { RELATIONSHIP_TYPES } from "../lib/model";
+import { RIVER } from "../lib/river/config";
+import { LENS_KEY, LENSES } from "../lib/river/lens";
+import { categoryDeclarations, categoryIndex } from "../lib/palette";
+import { buildViewData, embed, splitViewData } from "../lib/view/data";
+import { HOME, VIEW_SPECS, VIEWS, viewSpec, type ViewKind } from "../lib/view/registry";
+
+const data = buildViewData();
+// The surface and the category fills and second inks per theme, as custom properties, and the
+// river's drawn height, which its scrolling area is never taller than (river.css). The media block
+// is the fallback when no script has set html[data-theme].
+const light = `--bg: ${CONFIG.colors.surface.light}; ${categoryDeclarations("light")}`;
+const dark = `--bg: ${CONFIG.colors.surface.dark}; ${categoryDeclarations("dark")}`;
+const categoryCss = `:root { --river-height: ${RIVER.height}px; ${light} } html[data-theme="dark"] { ${dark} } @media (prefers-color-scheme: dark) { html:not([data-theme]) { ${dark} } }`;
+// A control or strip that declares its views (`data-views="river lifecycles"`) shows only in
+// them, and in none before the page script names the current view on the body
+const viewCss = [
+    "body:not([data-view]) [data-views] { display: none; }",
+    ...VIEW_SPECS.map((v) => `body[data-view="${v.kind}"] [data-views]:not([data-views~="${v.kind}"]) { display: none; }`),
+].join(" ");
+// Before the page script loads, a hash that opens the river preloads its reading last chosen (the
+// default when none is stored or storage is blocked), which the river's fetch then takes, and one
+// that opens the Lifecycles view its indices: every name the hash may give a view, the view it
+// opens, and the home view for any other
+const viewNames = Object.fromEntries(VIEW_SPECS.flatMap((v) => [v.kind, ...("aliases" in v ? v.aliases : [])].map((n) => [n, v.kind])));
+const preloadView = `(function (names, home, base, lenses, key) {
+  var head = location.hash.slice(1).split("/")[0];
+  var view = Object.prototype.hasOwnProperty.call(names, head) ? names[head] : home;
+  var link = document.createElement("link");
+  link.rel = "preload";
+  link.as = "fetch";
+  link.crossOrigin = "anonymous";
+  if (view === "lifecycles") {
+    link.href = base + "/data/lifecycles.json";
+    document.head.appendChild(link);
+  }
+  if (view !== "river") return;
+  var lens = null;
+  try { lens = localStorage.getItem(key); } catch (e) {}
+  if (lenses.indexOf(lens) < 0) lens = lenses[0];
+  link.href = base + "/timeline/" + lens + ".svg";
+  document.head.appendChild(link);
+})(${JSON.stringify(viewNames)}, ${JSON.stringify(HOME)}, ${JSON.stringify(import.meta.env.BASE_URL.replace(/\/$/, ""))}, ${JSON.stringify(LENSES)}, ${JSON.stringify(LENS_KEY)});`;
+const counts = new Map<string, number>();
+for (const p of data.paradigms)
+    counts.set(p.category, (counts.get(p.category) ?? 0) + 1);
+// One switch per relationship type the data uses, in the model's order
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const typeCounts = RELATIONSHIP_TYPES.map(
+    (t) => [t, data.relationships.filter((r) => r.type === t).length] as const,
+).filter(([, n]) => n > 0);
+// The Show switches and the views each applies to (`data-views`), where it shows and where the
+// Show button counts it when off, and whether it starts on (as `display` in page.ts does); the
+// Influences switch and its types share one list. A switch naming no view, or a view the registry
+// lacks, stops the build.
+const switches: { id: string; label: string; views: ViewKind[]; on: boolean }[] = [
+    { id: "optDisciplines", label: "Disciplines", views: ["network"], on: false },
+    { id: "optWorks", label: "Works and events", views: ["river", "lifecycles"], on: true },
+    { id: "optPeople", label: "People", views: ["network"], on: false },
+];
+const influenceViews: ViewKind[] = ["network"];
+for (const [name, views] of [...switches.map((s) => [s.id, s.views] as const), ["optConnections", influenceViews] as const])
+    if (views.length === 0 || views.some((v) => !VIEWS.includes(v)))
+        throw new Error(`index.astro: the Show switch ${name} must name its views among ${VIEWS.join(", ")}; it names ${JSON.stringify(views)}`);
+---
+
+<Base
+    title="Maps of Complexity"
+    description="Interactive maps of the research programmes that study complexity, from cybernetics and chaos to Gaia, actor-network theory and active inference, and the influences between them."
+>
+    <Fragment slot="head">
+        <style set:html={`${categoryCss} ${viewCss}`} />
+        <script is:inline set:html={preloadView} />
+    </Fragment>
+    <Fragment slot="masthead">
+        <h1>Maps of Complexity</h1>
+        <p class="lede">
+            Complexity is studied by dozens of research programmes across
+            physics, biology, computing, the social sciences and philosophy.
+            They borrow from each other constantly, yet each keeps its own
+            questions, assumptions and methods. Maps of Complexity uses
+            different lenses to look at the programmes, their content and
+            development over time, and the relationships between them. This
+            helps you see patterns – and understand the complexity of complexity
+            studies a little better.
+        </p>
+        <p class="masthead-link">
+            <a href={`${base}/method/`}>How the maps were made</a>
+        </p>
+    </Fragment>
+
+    <div
+        class="categories"
+        role="group"
+        aria-label="Categories: click to hide or show"
+    >
+        <div class="categories-row">
+            {data.categories.map((c) => (
+                <button type="button" data-category={c} aria-pressed="true">
+                    <span
+                        class="swatch"
+                        style={`background: var(--cat-${categoryIndex(c)})`}
+                    />
+                    {c}
+                    <span class="count">{counts.get(c)}</span>
+                </button>
+            ))}
+        </div>
+    </div>
+
+    <main class="page">
+        <div class="map-column">
+            <div class="map-head">
+                <div class="map-tools">
+                    <div class="view-switch" role="tablist" aria-label="View">
+                        {VIEW_SPECS.map((v) => (
+                            <button
+                                type="button"
+                                role="tab"
+                                id={`tab-${v.kind}`}
+                                data-view={v.kind}
+                                aria-controls={`view-${v.kind}`}
+                                aria-selected={v.kind === HOME ? "true" : "false"}
+                                tabindex={v.kind === HOME ? undefined : "-1"}
+                            >
+                                {v.label}
+                            </button>
+                        ))}
+                    </div>
+                    <div class="search">
+                        <label for="search">Find</label>
+                        <span class="search-field">
+                            <input
+                                type="search"
+                                id="search"
+                                placeholder="Paradigm, person or idea"
+                                data-short="Name or idea"
+                                autocomplete="off"
+                            />
+                            <button
+                                type="button"
+                                class="search-clear"
+                                id="searchClear"
+                                aria-label="Clear search"
+                                hidden
+                            >
+                                ×
+                            </button>
+                        </span>
+                    </div>
+                    <div class="display">
+                        <button
+                            type="button"
+                            id="displayButton"
+                            aria-expanded="false"
+                            aria-controls="displayPanel"
+                            title="Choose what the map shows: disciplines, works and events, people, each kind of influence, and how the timeline and the lifecycles read"
+                        >
+                            Show
+                            <span
+                                class="display-hidden"
+                                id="displayHidden"
+                            ></span>
+                        </button>
+                        <div
+                            class="display-panel"
+                            id="displayPanel"
+                            role="group"
+                            aria-labelledby="displayHeading"
+                            hidden
+                        >
+                            <p class="display-heading" id="displayHeading">
+                                Show
+                            </p>
+                            <fieldset class="display-choice" data-views="lifecycles">
+                                <legend>Scale</legend>
+                                <label>
+                                    <input
+                                        type="radio"
+                                        name="lifecyclesScale"
+                                        value="peak"
+                                        checked
+                                    />{" "}
+                                    Relative to peak
+                                </label>
+                                <label>
+                                    <input
+                                        type="radio"
+                                        name="lifecyclesScale"
+                                        value="works"
+                                    />{" "}
+                                    Works per million in its fields
+                                </label>
+                            </fieldset>
+                            <fieldset class="display-choice" data-views="river">
+                                <legend>Uptake and generativity</legend>
+                                <label>
+                                    <input
+                                        type="radio"
+                                        name="riverLens"
+                                        value="shade"
+                                        checked
+                                    />{" "}
+                                    Shape and shade
+                                </label>
+                                <label>
+                                    <input
+                                        type="radio"
+                                        name="riverLens"
+                                        value="halo"
+                                    />{" "}
+                                    Core and halo
+                                </label>
+                            </fieldset>
+                            {switches.map((s) => (
+                                <label data-views={s.views.join(" ")}>
+                                    <input type="checkbox" id={s.id} checked={s.on} />{" "}
+                                    {s.label}
+                                </label>
+                            ))}
+                            <label data-views={influenceViews.join(" ")}>
+                                <input
+                                    type="checkbox"
+                                    id="optConnections"
+                                    data-group
+                                    checked
+                                />{" "}
+                                Influences
+                            </label>
+                            <div
+                                class="display-types"
+                                data-views={influenceViews.join(" ")}
+                                role="group"
+                                aria-label="Influence types"
+                            >
+                                {typeCounts.map(([t, n]) => (
+                                    <label>
+                                        <input
+                                            type="checkbox"
+                                            data-type={t}
+                                            checked
+                                        />{" "}
+                                        {t}
+                                        <span class="count">{n}</span>
+                                    </label>
+                                ))}
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lifecycles-order" data-views="lifecycles">
+                        <label>
+                            Group by
+                            <select id="lifecyclesGroup">
+                                {GROUPS.map((g) => <option value={g}>{GROUP_LABELS[g]}</option>)}
+                            </select>
+                        </label>
+                        <label class="lifecycles-fit">
+                            Fit into
+                            <select id="lifecyclesFit">
+                                {FITS.map((f) => <option value={f}>{FIT_LABELS[f]}</option>)}
+                            </select>
+                        </label>
+                        <label>
+                            Sort by
+                            <select id="lifecyclesSort">
+                                {SORTS.map((s) => <option value={s}>{SORT_LABELS[s]}</option>)}
+                            </select>
+                        </label>
+                    </div>
+                    <div class="zoom" role="group" aria-label="Zoom">
+                        <button
+                            type="button"
+                            id="zoomOut"
+                            aria-label="Zoom out"
+                        >
+                            −
+                        </button>
+                        <button type="button" id="zoomIn" aria-label="Zoom in">
+                            +
+                        </button>
+                        <button
+                            type="button"
+                            id="zoomReset"
+                            aria-label={viewSpec(HOME).fitLabel}
+                        >
+                            Fit
+                        </button>
+                    </div>
+                </div>
+
+                {VIEW_SPECS.map((v) => "strip" in v && (
+                    <div
+                        class={v.strip.className}
+                        data-strip={v.kind}
+                        data-views={v.kind}
+                        aria-hidden="true"
+                    ></div>
+                ))}
+            </div>
+            {VIEW_SPECS.map((v) => (
+                <div
+                    class="map"
+                    id={`view-${v.kind}`}
+                    role="tabpanel"
+                    aria-labelledby={`tab-${v.kind}`}
+                    hidden={v.kind !== HOME}
+                >
+                    <div
+                        id={v.surface.id}
+                        class={v.surface.className}
+                        role={v.surface.role}
+                        aria-label={v.surface.label}
+                    ></div>
+                    <p class="view-note">{v.note.loading}</p>
+                </div>
+            ))}
+        </div>
+        <aside class="panel">
+            <div class="panel-reading" id="panel"></div>
+        </aside>
+    </main>
+
+    <script
+        is:inline
+        type="application/json"
+        id="viz-data"
+        set:html={embed(splitViewData(data).page)}
+    />
+    <script>
+        import "../lib/view/page";
+    </script>
+</Base>

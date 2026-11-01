@@ -1,0 +1,46 @@
+{
+ "query": "((\"dynamical disease\" OR \"dynamical diseases\") AND (nonlinear OR bifurcation OR bifurcations OR chaos OR chaotic OR oscillation OR oscillations OR \"control system\" OR \"control systems\" OR \"differential equation\" OR \"differential equations\" OR attractor OR attractors OR Glass OR Mackey)) OR ((\"physiological control system\" OR \"physiological control systems\") AND (chaos OR chaotic OR bifurcation OR bifurcations OR oscillation OR oscillations OR \"nonlinear dynamics\")) OR ((\"physiological complexity\" OR \"physiologic complexity\") AND (aging OR ageing OR entropy OR fractal OR multifractal OR multiscale OR \"heart rate\" OR gait OR frailty OR nonlinear OR \"loss of complexity\" OR variability OR \"time series\")) OR \"fractal physiology\" OR \"network physiology\" OR (\"loss of complexity\" AND (aging OR ageing OR frailty OR senescence) AND (physiological OR physiologic OR \"heart rate\" OR gait OR entropy OR fractal OR variability)) OR ((fractal OR fractals OR multifractal OR \"nonlinear dynamics\" OR \"chaos theory\" OR \"deterministic chaos\" OR \"chaotic dynamics\") AND (physiological OR physiologic) AND (aging OR ageing OR disease OR diseases OR health)) OR (\"heart rate variability\" AND (fractal OR multifractal OR \"detrended fluctuation\" OR \"approximate entropy\" OR \"sample entropy\" OR \"multiscale entropy\" OR \"nonlinear dynamics\" OR chaos OR chaotic)) OR (\"detrended fluctuation analysis\" AND (heartbeat OR \"heart rate\" OR gait OR \"stride interval\" OR physiological OR physiologic OR EEG OR \"postural sway\")) OR ((\"multiscale entropy\" OR \"approximate entropy\" OR \"sample entropy\") AND (physiological OR physiologic OR \"heart rate\" OR heartbeat OR gait OR \"postural sway\" OR \"blood pressure\" OR EEG)) OR (\"Mackey-Glass\" AND (physiological OR hematopoiesis OR haematopoiesis OR \"blood cell\" OR respiration OR disease))",
+ "years": [
+  1975,
+  1976
+ ],
+ "works": [
+  {
+   "id": "W35470642",
+   "year": 1958,
+   "title": "Dr. Jose Rizal's Teachings and Influence",
+   "top10": false,
+   "matched": false
+  },
+  {
+   "id": "W1910696685",
+   "year": 1970,
+   "title": "Bioinformática multifractal: Una propuesta hacia la interpretación no-lineal del genoma",
+   "top10": false,
+   "matched": false
+  },
+  {
+   "id": "W2156342738",
+   "year": 1970,
+   "title": "QRS Detection Optimization in Stress Test Recordings Using Evolutionary Algorithms",
+   "top10": false,
+   "matched": false
+  },
+  {
+   "id": "W2067288427",
+   "year": 1976,
+   "title": "Possible role of ionic changes in the appearance of arrhythmias",
+   "topic": "Cardiac electrophysiology and arrhythmias",
+   "subfield": "Cardiology and Cardiovascular Medicine",
+   "field": "Medicine",
+   "top10": false,
+   "keywords": [
+    "acute alcohol withdrawal",
+    "cardiac arrhythmias",
+    "QT interval variability",
+    "QT variability index",
+    "approximate entropy"
+   ]
+  }
+ ]
+}

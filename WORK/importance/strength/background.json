@@ -1,0 +1,789 @@
+{
+ "distribution": {
+  "founding": {
+   "min": 0.0,
+   "p10": 0.0,
+   "p25": 0.0,
+   "median": 0.0,
+   "p75": 0.006221517733306915,
+   "p90": 0.017994505494505496,
+   "max": 0.03773584905660377
+  },
+  "sustained": {
+   "min": 0.0,
+   "p10": 0.0,
+   "p25": 4.3729228616407205e-05,
+   "median": 0.0015756912956019918,
+   "p75": 0.005302190275034174,
+   "p90": 0.028354845766790635,
+   "max": 0.04033169996230682
+  },
+  "chosen_rule": "larger",
+  "chosen": {
+   "min": 0.0,
+   "p10": 0.0,
+   "p25": 0.00021421657990435282,
+   "median": 0.002055206539522319,
+   "p75": 0.011151676447841317,
+   "p90": 0.02942914515203673,
+   "max": 0.04033169996230682
+  },
+  "overlap": {
+   "median": 0.00740790766251964,
+   "p90": 0.02770567182765976
+  }
+ },
+ "n": 30,
+ "pairs": [
+  {
+   "a": "29",
+   "b": "18",
+   "pair": "Autopoiesis & Enactivism -> Predictive Processing",
+   "template": 148,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.017857142857142856,
+    "low": 0.007446231117268222,
+    "flow": 2,
+    "n": 112,
+    "from": 1999,
+    "to": 2010
+   },
+   "sustained": {
+    "reach": 0.04033169996230682,
+    "low": 0.03571419677639315,
+    "flow": 107,
+    "n": 2653
+   },
+   "chosen": 0.04033169996230682,
+   "chosen_low": 0.03571419677639315,
+   "overlap": 0.015317286652078774,
+   "top_work_dependence": 0.2018348623853211
+  },
+  {
+   "a": "33",
+   "b": "9",
+   "pair": "Complexity Economics -> Complex Adaptive Systems",
+   "template": 94,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.034482758620689655,
+    "low": 0.01846372422098483,
+    "flow": 4,
+    "n": 116,
+    "from": 1986,
+    "to": 1996
+   },
+   "sustained": {
+    "reach": 0.03714859437751004,
+    "low": 0.034138189266376476,
+    "flow": 222,
+    "n": 5976
+   },
+   "chosen": 0.03714859437751004,
+   "chosen_low": 0.034138189266376476,
+   "overlap": 0.005994005994005994,
+   "top_work_dependence": 0.06865671641791049
+  },
+  {
+   "a": "11",
+   "b": "7",
+   "pair": "Agent-Based Modelling -> Complexity Science",
+   "template": 63,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.007462686567164179,
+    "low": 0.0022347586086841407,
+    "flow": 1,
+    "n": 134,
+    "from": 1972,
+    "to": 1993
+   },
+   "sustained": {
+    "reach": 0.028330781010719754,
+    "low": 0.02553378463579619,
+    "flow": 148,
+    "n": 5224
+   },
+   "chosen": 0.028330781010719754,
+   "chosen_low": 0.02553378463579619,
+   "overlap": 0.04797145500198229,
+   "top_work_dependence": 0.10476190476190472
+  },
+  {
+   "a": "52",
+   "b": "9",
+   "pair": "Commons & Polycentric Governance -> Complex Adaptive Systems",
+   "template": 8,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 116,
+    "from": 1986,
+    "to": 1996
+   },
+   "sustained": {
+    "reach": 0.027610441767068273,
+    "low": 0.02502105098464835,
+    "flow": 165,
+    "n": 5976
+   },
+   "chosen": 0.027610441767068273,
+   "chosen_low": 0.02502105098464835,
+   "overlap": 0.004995004995004995,
+   "top_work_dependence": 0.11734693877551017
+  },
+  {
+   "a": "46",
+   "b": "41",
+   "pair": "More-than-Human Anthropology -> Gaia Theory",
+   "template": 150,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 112,
+    "from": 1972,
+    "to": 1993
+   },
+   "sustained": {
+    "reach": 0.02857142857142857,
+    "low": 0.022074459630390484,
+    "flow": 24,
+    "n": 840
+   },
+   "chosen": 0.02857142857142857,
+   "chosen_low": 0.022074459630390484,
+   "overlap": 0.024844720496894408,
+   "top_work_dependence": 0.6
+  },
+  {
+   "a": "7",
+   "b": "53",
+   "pair": "Complexity Science -> Dynamic Systems Approach to Development",
+   "template": 112,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.03773584905660377,
+    "low": 0.020216510017754458,
+    "flow": 4,
+    "n": 106,
+    "from": 1987,
+    "to": 1997
+   },
+   "sustained": {
+    "reach": 0.0224791265253693,
+    "low": 0.01814402829596795,
+    "flow": 35,
+    "n": 1557
+   },
+   "chosen": 0.03773584905660377,
+   "chosen_low": 0.020216510017754458,
+   "overlap": 0.020939972080037228,
+   "top_work_dependence": 0.017857142857142905
+  },
+  {
+   "a": "29",
+   "b": "16",
+   "pair": "Autopoiesis & Enactivism -> Bayesian Brain",
+   "template": 11,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 117,
+    "from": 1995,
+    "to": 2004
+   },
+   "sustained": {
+    "reach": 0.01160092807424594,
+    "low": 0.008356468180957526,
+    "flow": 15,
+    "n": 1293
+   },
+   "chosen": 0.01160092807424594,
+   "chosen_low": 0.008356468180957526,
+   "overlap": 0.027599486521181,
+   "top_work_dependence": 0.2666666666666667
+  },
+  {
+   "a": "26",
+   "b": "29",
+   "pair": "Cellular Automata -> Autopoiesis & Enactivism",
+   "template": 120,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.019230769230769232,
+    "low": 0.008020929045722342,
+    "flow": 2,
+    "n": 104,
+    "from": 1972,
+    "to": 1988
+   },
+   "sustained": {
+    "reach": 0.0029453015427769987,
+    "low": 0.0022294514525699172,
+    "flow": 21,
+    "n": 7130
+   },
+   "chosen": 0.019230769230769232,
+   "chosen_low": 0.008020929045722342,
+   "overlap": 0.012244013435908549,
+   "top_work_dependence": 0.5319148936170213
+  },
+  {
+   "a": "9",
+   "b": "10",
+   "pair": "Complex Adaptive Systems -> Network Science",
+   "template": 66,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.007304601899196494,
+    "low": 0.005494140281638938,
+    "flow": 20,
+    "n": 2738,
+    "from": 1998,
+    "to": 2007
+   },
+   "sustained": {
+    "reach": 0.004267986514597231,
+    "low": 0.0037960018529212885,
+    "flow": 119,
+    "n": 27882
+   },
+   "chosen": 0.007304601899196494,
+   "chosen_low": 0.005494140281638938,
+   "overlap": 0.028661339585968594,
+   "top_work_dependence": 0.5510204081632653
+  },
+  {
+   "a": "41",
+   "b": "27",
+   "pair": "Gaia Theory -> Artificial Life",
+   "template": 160,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.004073319755600814,
+    "low": 0.0016944911928723483,
+    "flow": 2,
+    "n": 491,
+    "from": 1987,
+    "to": 1996
+   },
+   "sustained": {
+    "reach": 0.005569007263922518,
+    "low": 0.004268828994547183,
+    "flow": 23,
+    "n": 4130
+   },
+   "chosen": 0.005569007263922518,
+   "chosen_low": 0.004268828994547183,
+   "overlap": 0.02108433734939759,
+   "top_work_dependence": 0.0
+  },
+  {
+   "a": "24",
+   "b": "28",
+   "pair": "Catastrophe Theory -> Self-Organised Criticality",
+   "template": 86,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.006934812760055479,
+    "low": 0.003943470242839515,
+    "flow": 5,
+    "n": 721,
+    "from": 1987,
+    "to": 1996
+   },
+   "sustained": {
+    "reach": 0.001643655489809336,
+    "low": 0.0009338864572451237,
+    "flow": 5,
+    "n": 3042
+   },
+   "chosen": 0.006934812760055479,
+   "chosen_low": 0.003943470242839515,
+   "overlap": 0.022505508341202393,
+   "top_work_dependence": 0.4736842105263158
+  },
+  {
+   "a": "22",
+   "b": "17",
+   "pair": "Phase Transitions & Critical Phenomena -> Dissipative Structures & Synergetics",
+   "template": 51,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 108,
+    "from": 1967,
+    "to": 1976
+   },
+   "sustained": {
+    "reach": 0.004501739308369143,
+    "low": 0.0034299078914557485,
+    "flow": 22,
+    "n": 4887
+   },
+   "chosen": 0.004501739308369143,
+   "chosen_low": 0.0034299078914557485,
+   "overlap": 0.00913499492500282,
+   "top_work_dependence": 0.20408163265306123
+  },
+  {
+   "a": "52",
+   "b": "49",
+   "pair": "Commons & Polycentric Governance -> Complexity Sociology",
+   "template": 95,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.00980392156862745,
+    "low": 0.0029369737211017706,
+    "flow": 1,
+    "n": 102,
+    "from": 1992,
+    "to": 2020
+   },
+   "sustained": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 100
+   },
+   "chosen": 0.00980392156862745,
+   "chosen_low": 0.0029369737211017706,
+   "overlap": 0.0,
+   "top_work_dependence": null
+  },
+  {
+   "a": "7",
+   "b": "45",
+   "pair": "Complexity Science -> Actor-Network Theory",
+   "template": 112,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 1.7072320429172247e-18,
+    "flow": 0,
+    "n": 102,
+    "from": 1986,
+    "to": 1998
+   },
+   "sustained": {
+    "reach": 0.0017902274641954507,
+    "low": 0.0013138329631023316,
+    "flow": 17,
+    "n": 9496
+   },
+   "chosen": 0.0017902274641954507,
+   "chosen_low": 0.0013138329631023316,
+   "overlap": 0.0069599357544391895,
+   "top_work_dependence": 0.6363636363636364
+  },
+  {
+   "a": "4",
+   "b": "39",
+   "pair": "General Systems Theory -> Basal Cognition & Diverse Intelligence",
+   "template": 77,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.004081632653061225,
+    "low": 0.0012216074445681785,
+    "flow": 1,
+    "n": 245,
+    "from": 2015,
+    "to": 2024
+   },
+   "sustained": {
+    "reach": 0.004016064257028112,
+    "low": 0.0012019704839664551,
+    "flow": 1,
+    "n": 249
+   },
+   "chosen": 0.004081632653061225,
+   "chosen_low": 0.0012216074445681785,
+   "overlap": 0.040160642570281124,
+   "top_work_dependence": null
+  },
+  {
+   "a": "31",
+   "b": "16",
+   "pair": "Evolutionary Game Theory -> Bayesian Brain",
+   "template": 160,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 117,
+    "from": 1995,
+    "to": 2004
+   },
+   "sustained": {
+    "reach": 0.002320185614849188,
+    "low": 0.0011252702097492902,
+    "flow": 3,
+    "n": 1293
+   },
+   "chosen": 0.002320185614849188,
+   "chosen_low": 0.0011252702097492902,
+   "overlap": 0.025673940949935817,
+   "top_work_dependence": null
+  },
+  {
+   "a": "39",
+   "b": "18",
+   "pair": "Basal Cognition & Diverse Intelligence -> Predictive Processing",
+   "template": 154,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 112,
+    "from": 1999,
+    "to": 2010
+   },
+   "sustained": {
+    "reach": 0.0015077271013946476,
+    "low": 0.0008029478437287615,
+    "flow": 4,
+    "n": 2653
+   },
+   "chosen": 0.0015077271013946476,
+   "chosen_low": 0.0008029478437287615,
+   "overlap": 0.0,
+   "top_work_dependence": null
+  },
+  {
+   "a": "48",
+   "b": "47",
+   "pair": "Complex Thought & Critical Complexity -> Assemblage Theory & New Materialism",
+   "template": 3,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 127,
+    "from": 1997,
+    "to": 2011
+   },
+   "sustained": {
+    "reach": 0.001343183344526528,
+    "low": 0.0008007755061148333,
+    "flow": 6,
+    "n": 4467
+   },
+   "chosen": 0.001343183344526528,
+   "chosen_low": 0.0008007755061148333,
+   "overlap": 0.006423034330011074,
+   "top_work_dependence": 0.0
+  },
+  {
+   "a": "29",
+   "b": "8",
+   "pair": "Autopoiesis & Enactivism -> Chaos Theory",
+   "template": 133,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 623,
+    "from": 1975,
+    "to": 1984
+   },
+   "sustained": {
+    "reach": 0.0009604362239365493,
+    "low": 0.0007634120212469866,
+    "flow": 31,
+    "n": 32277
+   },
+   "chosen": 0.0009604362239365493,
+   "chosen_low": 0.0007634120212469866,
+   "overlap": 0.0007679017085813016,
+   "top_work_dependence": 0.1728395061728395
+  },
+  {
+   "a": "43",
+   "b": "12",
+   "pair": "Planetary Boundaries & Tipping Points -> Free Energy Principle & Active Inference",
+   "template": 50,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 107,
+    "from": 2005,
+    "to": 2014
+   },
+   "sustained": {
+    "reach": 0.0012254901960784314,
+    "low": 0.0005095515470663826,
+    "flow": 2,
+    "n": 1632
+   },
+   "chosen": 0.0012254901960784314,
+   "chosen_low": 0.0005095515470663826,
+   "overlap": 0.0,
+   "top_work_dependence": null
+  },
+  {
+   "a": "48",
+   "b": "46",
+   "pair": "Complex Thought & Critical Complexity -> More-than-Human Anthropology",
+   "template": 148,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 1.7077525045389076e-18,
+    "flow": 0,
+    "n": 104,
+    "from": 2000,
+    "to": 2011
+   },
+   "sustained": {
+    "reach": 0.0005247507433968865,
+    "low": 0.0002544227097790132,
+    "flow": 3,
+    "n": 5717
+   },
+   "chosen": 0.0005247507433968865,
+   "chosen_low": 0.0002544227097790132,
+   "overlap": 0.005719237435008666,
+   "top_work_dependence": 0.0
+  },
+  {
+   "a": "12",
+   "b": "43",
+   "pair": "Free Energy Principle & Active Inference -> Planetary Boundaries & Tipping Points",
+   "template": 101,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 135,
+    "from": 2000,
+    "to": 2012
+   },
+   "sustained": {
+    "reach": 0.00033211557622052476,
+    "low": 9.933994669847476e-05,
+    "flow": 1,
+    "n": 3011
+   },
+   "chosen": 0.00033211557622052476,
+   "chosen_low": 9.933994669847476e-05,
+   "overlap": 0.01209941137998692,
+   "top_work_dependence": null
+  },
+  {
+   "a": "26",
+   "b": "46",
+   "pair": "Cellular Automata -> More-than-Human Anthropology",
+   "template": 119,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 1.7077525045389076e-18,
+    "flow": 0,
+    "n": 104,
+    "from": 2000,
+    "to": 2011
+   },
+   "sustained": {
+    "reach": 0.00017491691446562882,
+    "low": 5.2318522107055265e-05,
+    "flow": 1,
+    "n": 5717
+   },
+   "chosen": 0.00017491691446562882,
+   "chosen_low": 5.2318522107055265e-05,
+   "overlap": 0.006065857885615251,
+   "top_work_dependence": null
+  },
+  {
+   "a": "6",
+   "b": "49",
+   "pair": "System Dynamics -> Complexity Sociology",
+   "template": 137,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 1.7072320429172247e-18,
+    "flow": 0,
+    "n": 102,
+    "from": 1992,
+    "to": 2020
+   },
+   "sustained": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 100
+   },
+   "chosen": 0.0,
+   "chosen_low": 1.7072320429172247e-18,
+   "overlap": 0.0,
+   "top_work_dependence": null
+  },
+  {
+   "a": "53",
+   "b": "49",
+   "pair": "Dynamic Systems Approach to Development -> Complexity Sociology",
+   "template": 128,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 1.7072320429172247e-18,
+    "flow": 0,
+    "n": 102,
+    "from": 1992,
+    "to": 2020
+   },
+   "sustained": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 100
+   },
+   "chosen": 0.0,
+   "chosen_low": 1.7072320429172247e-18,
+   "overlap": 0.0,
+   "top_work_dependence": null
+  },
+  {
+   "a": "24",
+   "b": "49",
+   "pair": "Catastrophe Theory -> Complexity Sociology",
+   "template": 95,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 1.7072320429172247e-18,
+    "flow": 0,
+    "n": 102,
+    "from": 1992,
+    "to": 2020
+   },
+   "sustained": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 100
+   },
+   "chosen": 0.0,
+   "chosen_low": 1.7072320429172247e-18,
+   "overlap": 0.0,
+   "top_work_dependence": null
+  },
+  {
+   "a": "22",
+   "b": "5",
+   "pair": "Phase Transitions & Critical Phenomena -> Systems Thinking",
+   "template": 161,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 1.706964206168848e-18,
+    "flow": 0,
+    "n": 101,
+    "from": 1968,
+    "to": 1981
+   },
+   "sustained": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 19258
+   },
+   "chosen": 0.0,
+   "chosen_low": 1.706964206168848e-18,
+   "overlap": 0.007855879570600091,
+   "top_work_dependence": null
+  },
+  {
+   "a": "13",
+   "b": "33",
+   "pair": "Second-order Cybernetics -> Complexity Economics",
+   "template": 156,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 8.551480043730162e-19,
+    "flow": 0,
+    "n": 115,
+    "from": 1987,
+    "to": 2001
+   },
+   "sustained": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 874
+   },
+   "chosen": 0.0,
+   "chosen_low": 8.551480043730162e-19,
+   "overlap": 0.0,
+   "top_work_dependence": null
+  },
+  {
+   "a": "37",
+   "b": "48",
+   "pair": "Operations Research & Systems Analysis -> Complex Thought & Critical Complexity",
+   "template": 137,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 103,
+    "from": 1977,
+    "to": 2001
+   },
+   "sustained": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 3787
+   },
+   "chosen": 0.0,
+   "chosen_low": 0.0,
+   "overlap": 0.00043956043956043956,
+   "top_work_dependence": null
+  },
+  {
+   "a": "33",
+   "b": "16",
+   "pair": "Complexity Economics -> Bayesian Brain",
+   "template": 87,
+   "connected_now": false,
+   "founding": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 117,
+    "from": 1995,
+    "to": 2004
+   },
+   "sustained": {
+    "reach": 0.0,
+    "low": 0.0,
+    "flow": 0,
+    "n": 1293
+   },
+   "chosen": 0.0,
+   "chosen_low": 0.0,
+   "overlap": 0.025673940949935817,
+   "top_work_dependence": null
+  }
+ ]
+}

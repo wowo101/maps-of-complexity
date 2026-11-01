@@ -1,0 +1,1583 @@
+{
+ "((\"4E cognition\" OR \"4EA cognition\" OR ((\"4E approach\" OR \"4E approaches\" OR \"4E framework\" OR \"4E perspective\") AND (cognition OR cognitive OR embodied OR enactive OR mind)) OR \"embodied cognition\" OR \"embedded cognition\" OR \"extended cognition\" OR \"extended mind\" OR \"situated cognition\" OR \"distributed cognition\" OR \"grounded cognition\" OR \"radical embodied cognitive science\" OR \"embodied cognitive science\" OR \"cognitive extension\") NOT (\"cognitive radio\" OR \"cognitive radios\" OR \"spectrum sensing\"))": {
+  "start": 1991,
+  "window_end": 2000,
+  "matched": 476,
+  "decades": {
+   "1960": {
+    "count": 4,
+    "mode": "all",
+    "n": 4,
+    "works": [
+     {
+      "id": "W2055938325",
+      "year": 1965,
+      "title": "Some aspects of deindividuation: Identification and conformity",
+      "topic": "Psychology of Social Influence",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "deindividuation",
+       "identification",
+       "conformity",
+       "Hawthorne studies",
+       "physical work environment"
+      ]
+     },
+     {
+      "id": "W4233049209",
+      "year": 1961,
+      "title": "Some simple features of the Mössbauer effect. II. Sum rules and the moments of the energy spectrum",
+      "topic": "Crystallography and Radiation Phenomena",
+      "subfield": "Condensed Matter Physics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "Mössbauer effect",
+       "sum rules",
+       "nuclear energy levels",
+       "hyperfine interaction"
+      ]
+     },
+     {
+      "id": "W4252641703",
+      "year": 1961,
+      "title": "Author index",
+      "topic": "Semiotics and Representation Studies",
+      "subfield": "Literature and Literary Theory",
+      "field": "Arts and Humanities",
+      "top10": false,
+      "keywords": [
+       "semiotics",
+       "semiosis",
+       "Peircean semiotics",
+       "critical realism",
+       "sociomateriality"
+      ]
+     },
+     {
+      "id": "W2963740376",
+      "year": 1969,
+      "title": "The Pointe Shoe",
+      "topic": "Arts and Performance Studies",
+      "subfield": "Visual Arts and Performing Arts",
+      "field": "Arts and Humanities",
+      "top10": false,
+      "keywords": [
+       "gender performativity",
+       "Judith Butler",
+       "Teresa de Lauretis",
+       "Tim Ingold",
+       "extended mind"
+      ]
+     }
+    ]
+   },
+   "1970": {
+    "count": 3,
+    "mode": "all",
+    "n": 3,
+    "works": [
+     {
+      "id": "W4230780168",
+      "year": 1977,
+      "title": "Copyright page",
+      "topic": "Narrative Theory and Analysis",
+      "subfield": "Literature and Literary Theory",
+      "field": "Arts and Humanities",
+      "top10": false,
+      "keywords": [
+       "narrative in learning",
+       "situated cognition",
+       "virtual worlds",
+       "game-based learning",
+       "dialogic interaction"
+      ]
+     },
+     {
+      "id": "W1517242720",
+      "year": 1970,
+      "title": "Choosing between different AI approaches? The scientific benefits of the confrontation, and the new collaborative era between humans and machines",
+      "topic": "Artificial Intelligence Applications",
+      "subfield": "Artificial Intelligence",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "artificial intelligence",
+       "human-machine interaction",
+       "distributed computing",
+       "supercomputers",
+       "grid computing"
+      ]
+     },
+     {
+      "id": "W1532675130",
+      "year": 1970,
+      "title": "Information Structure Representation And Extraction From A Corpus Of Patient Data, Using An Ontology",
+      "topic": "Biomedical Text Mining and Ontologies",
+      "subfield": "Molecular Biology",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "top10": false,
+      "keywords": [
+       "information structure",
+       "information flow",
+       "ontology (information science)",
+       "medical texts",
+       "patient information"
+      ]
+     }
+    ]
+   },
+   "1980": {
+    "count": 10,
+    "mode": "all",
+    "n": 10,
+    "works": [
+     {
+      "id": "W2164599981",
+      "year": 1989,
+      "title": "Situated Cognition and the Culture of Learning",
+      "topic": "Innovative Education and Learning Practices",
+      "subfield": "Human Factors and Ergonomics",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "situated cognition",
+       "learning culture",
+       "cognitive apprenticeship",
+       "situated knowledge",
+       "school culture"
+      ]
+     },
+     {
+      "id": "W4229996701",
+      "year": 1989,
+      "title": "Situated Cognition and the Culture of Learning",
+      "topic": "Innovative Education and Learning Practices",
+      "subfield": "Human Factors and Ergonomics",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "situated cognition",
+       "situated knowledge",
+       "learning culture",
+       "cognitive apprenticeship",
+       "mathematics education"
+      ]
+     },
+     {
+      "id": "W4214880555",
+      "year": 1988,
+      "title": "Situated Cognition and the Culture of Learning",
+      "topic": "Innovative Education and Learning Practices",
+      "subfield": "Human Factors and Ergonomics",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "situated cognition",
+       "situated knowledge",
+       "learning culture",
+       "cognitive apprenticeship",
+       "mathematics education"
+      ]
+     },
+     {
+      "id": "W1485653317",
+      "year": 1989,
+      "title": "Situated cognition and intelligent tutoring systems",
+      "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+      "subfield": "Artificial Intelligence",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "situated cognition",
+       "intelligent tutoring systems",
+       "situated learning",
+       "knowledge construction"
+      ]
+     },
+     {
+      "id": "W2726586789",
+      "year": 1988,
+      "title": "Situated Cognition and the Culture of Learning. Technical Report.",
+      "topic": "Innovative Education and Learning Practices",
+      "subfield": "Human Factors and Ergonomics",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "situated cognition",
+       "learning culture",
+       "learning environment",
+       "social context of learning"
+      ]
+     },
+     {
+      "id": "W1528420260",
+      "year": 1989,
+      "title": "Situated Cognition and Intelligent Tutoring Systems (Invited Paper)",
+      "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+      "subfield": "Artificial Intelligence",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "situated cognition",
+       "intelligent tutoring systems",
+       "situated learning",
+       "knowledge construction"
+      ]
+     },
+     {
+      "id": "W864330706",
+      "year": 1988,
+      "title": "Extended mind, power, & prayer",
+      "topic": "Jungian Analytical Psychology",
+      "subfield": "Social Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "extended mind",
+       "Rupert Sheldrake",
+       "Jungian psychology",
+       "prayer",
+       "mind-body problem"
+      ]
+     },
+     {
+      "id": "W270291747",
+      "year": 1983,
+      "title": "Pretend the world is funny and forever: A psychological analysis of comedians, clowns and actors",
+      "topic": "Creativity in Education and Neuroscience",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "embodied creativity",
+       "comedians",
+       "clowns",
+       "actors",
+       "performing arts"
+      ]
+     },
+     {
+      "id": "W308651512",
+      "year": 1982,
+      "title": "Groping in the dark: The first decade of global modelling",
+      "topic": "Visual and Cognitive Learning Processes",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "working memory",
+       "embodied cognition",
+       "spatial ability",
+       "gender differences",
+       "computer-assisted instruction"
+      ]
+     },
+     {
+      "id": "W4239954022",
+      "year": 1988,
+      "title": "Enhanced toolset includes event-driven inferencing",
+      "topic": "AI-based Problem Solving and Planning",
+      "subfield": "Artificial Intelligence",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "Ripple Down Rules",
+       "situated cognition",
+       "knowledge acquisition",
+       "knowledge maintenance",
+       "case-based learning"
+      ]
+     }
+    ]
+   },
+   "1990": {
+    "count": 375,
+    "mode": "sample",
+    "seed": 20261012,
+    "n": 40,
+    "works": [
+     {
+      "id": "W2018829627",
+      "year": 1994,
+      "title": "Reconstructing educational psychology: Situated cognition and Deweyian pragmatism",
+      "topic": "Pragmatism in Philosophy and Education",
+      "subfield": "Philosophy",
+      "field": "Arts and Humanities",
+      "top10": true,
+      "keywords": [
+       "situated cognition",
+       "John Dewey",
+       "pragmatism",
+       "language and reality",
+       "mind-body problem"
+      ]
+     },
+     {
+      "id": "W1966662998",
+      "year": 1994,
+      "title": "Designing Information Technology to Support Distributed Cognition",
+      "topic": "Information Systems Theories and Implementation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "distributed cognition",
+       "organizational cognition",
+       "organizational learning",
+       "hermeneutics",
+       "inquiry systems"
+      ]
+     },
+     {
+      "id": "W73803702",
+      "year": 1996,
+      "title": "Learners as designers: computers as cognitive tools inarchitecture education",
+      "topic": "Design Education and Practice",
+      "subfield": "Mechanical Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "architectural education",
+       "computer-aided design",
+       "3D modeling",
+       "problem-based learning",
+       "constructivism"
+      ]
+     },
+     {
+      "id": "W4299830491",
+      "year": 1999,
+      "title": "Understanding Intelligence",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": true,
+      "keywords": [
+       "embodied cognition",
+       "subsumption architecture",
+       "Braitenberg vehicles",
+       "evolutionary robotics",
+       "artificial life"
+      ]
+     },
+     {
+      "id": "W14941712",
+      "year": 1999,
+      "title": "CMUnited-98: a team of robotic soccer agents",
+      "topic": "Reinforcement Learning in Robotics",
+      "subfield": "Artificial Intelligence",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "robot soccer",
+       "multi-agent systems",
+       "RoboCup",
+       "distributed cognition",
+       "robot motion control"
+      ]
+     },
+     {
+      "id": "W7172193126",
+      "year": 1998,
+      "title": "Negotiating the transition of university learning : a descriptive study of the experience of three returning women students",
+      "topic": "Adult and Continuing Education Topics",
+      "subfield": "Education",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "returning students",
+       "female students",
+       "transition to college",
+       "student experience",
+       "higher education"
+      ]
+     },
+     {
+      "id": "W1993101648",
+      "year": 1996,
+      "title": "Updating our knowledge of adult learning",
+      "topic": "Adult and Continuing Education Topics",
+      "subfield": "Education",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "andragogy",
+       "self-directed learning",
+       "transformative learning",
+       "situated cognition",
+       "feminist pedagogy"
+      ]
+     },
+     {
+      "id": "W2764800534",
+      "year": 1998,
+      "title": "A situated action view of the role of plans and planning in program design and program debugging",
+      "topic": "Teaching and Learning Programming",
+      "subfield": "Computer Science Applications",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "situated action",
+       "planning",
+       "program design",
+       "debugging",
+       "situated cognition"
+      ]
+     },
+     {
+      "id": "W409322034",
+      "year": 1999,
+      "title": "Designing for Diversity within Online Learning Environments",
+      "topic": "Online and Blended Learning",
+      "subfield": "Education",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "diversity in higher education",
+       "virtual learning environments",
+       "social constructivism",
+       "situated learning",
+       "situated cognition"
+      ]
+     },
+     {
+      "id": "W99192189",
+      "year": 1999,
+      "title": "Embodiment As Metaphor: Metaphorizing- in the Environment",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": true,
+      "keywords": [
+       "embodiment",
+       "metaphor",
+       "autonomous agents",
+       "schemas",
+       "environmental niche"
+      ]
+     },
+     {
+      "id": "W1840655160",
+      "year": 1997,
+      "title": "The 1996 Fall Symposium Series",
+      "topic": "AI-based Problem Solving and Planning",
+      "subfield": "Artificial Intelligence",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "configuration",
+       "assistive technology",
+       "people with disabilities",
+       "embodied cognition",
+       "adaptive intelligent systems"
+      ]
+     },
+     {
+      "id": "W2293184739",
+      "year": 1998,
+      "title": "Transactive Peer Tutoring: Distributing Cognition and Metacognition",
+      "topic": "Innovative Teaching and Learning Methods",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "metacognition",
+       "inquiry-based learning",
+       "questioning",
+       "explanation",
+       "problem solving"
+      ]
+     },
+     {
+      "id": "W2088289359",
+      "year": 1999,
+      "title": "THE HETEROGENEOUSLY DISTRIBUTED SELF",
+      "topic": "Social Representations and Identity",
+      "subfield": "Social Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "distributed cognition",
+       "situated cognition",
+       "self",
+       "autobiographical narrative",
+       "Bakhtin"
+      ]
+     },
+     {
+      "id": "W1592782129",
+      "year": 1998,
+      "title": "Time-Scale Dynamics and the Development of an Embodied Cognition",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": true,
+      "keywords": [
+       "embodied cognition",
+       "cognitive development",
+       "embodiment",
+       "time perception"
+      ]
+     },
+     {
+      "id": "W1525687841",
+      "year": 1994,
+      "title": "Lessons from learning : proceedings of the IFIP TC3/WG3.3 Working Conference on Lessons from Learning, Archamps, France, 6-8 September 1993",
+      "topic": "Innovative Teaching and Learning Methods",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "learning theory",
+       "cognitive psychology of learning",
+       "knowledge acquisition",
+       "hypertext learning",
+       "learning styles"
+      ]
+     },
+     {
+      "id": "W2073122613",
+      "year": 1998,
+      "title": "Worlds of Information: The Geographic Metaphor in the Visualization of Complex Information",
+      "topic": "Data Visualization and Analytics",
+      "subfield": "Computer Vision and Pattern Recognition",
+      "field": "Computer Science",
+      "top10": true,
+      "keywords": [
+       "spatialization",
+       "information space",
+       "place",
+       "way",
+       "regions"
+      ]
+     },
+     {
+      "id": "W4230698534",
+      "year": 1993,
+      "title": "Reconsidering P-Prims Theory From the Viewpoint of Situated Cognition",
+      "topic": "Science Education and Pedagogy",
+      "subfield": "Education",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "situated cognition",
+       "conceptual change",
+       "conceptual change theory",
+       "cognitive development"
+      ]
+     },
+     {
+      "id": "W2148024162",
+      "year": 1998,
+      "title": "The dynamics of what?",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "dynamical systems",
+       "digital computation",
+       "embedded cognition",
+       "embodied cognition",
+       "enactive cognition"
+      ]
+     },
+     {
+      "id": "W2419546790",
+      "year": 1994,
+      "title": "A distributed model for tacit design knowledge exchange",
+      "topic": "Design Education and Practice",
+      "subfield": "Mechanical Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "distributed cognition",
+       "tacit knowledge",
+       "connectionist models",
+       "knowledge sharing",
+       "architects"
+      ]
+     },
+     {
+      "id": "W1597406052",
+      "year": 1997,
+      "title": "Discourse, Tools, and Reasoning: Essays on Situated Cognition",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": true,
+      "keywords": [
+       "situated cognition",
+       "activity theory",
+       "intentionality",
+       "affect",
+       "discourse"
+      ]
+     },
+     {
+      "id": "W2090278578",
+      "year": 1998,
+      "title": "The emergence of complex cognition during a unit on static electricity",
+      "topic": "Science Education and Pedagogy",
+      "subfield": "Education",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "situated cognition",
+       "cognitive development",
+       "static electricity",
+       "electrostatics",
+       "physics education"
+      ]
+     },
+     {
+      "id": "W45644206",
+      "year": 1998,
+      "title": "Primary student teachers' school-based learning and the limits of 'situated cognition'",
+      "topic": "Teacher Education and Leadership Studies",
+      "subfield": "Education",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "pre-service primary teachers",
+       "school-based learning",
+       "situated cognition",
+       "teacher professional development"
+      ]
+     },
+     {
+      "id": "W4239232206",
+      "year": 1998,
+      "title": "The Extended Mind",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "extended mind",
+       "philosophy of mind",
+       "cognitive science",
+       "mind-body problem",
+       "embodied cognition"
+      ]
+     },
+     {
+      "id": "W2043991740",
+      "year": 1999,
+      "title": "Embodied cognition, perceptual symbols, and situation models",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "embodied cognition",
+       "situation model",
+       "discourse comprehension",
+       "narrative comprehension",
+       "Roth"
+      ]
+     },
+     {
+      "id": "W599513286",
+      "year": 1997,
+      "title": "Solving instructional design problems",
+      "topic": "Visual and Cognitive Learning Processes",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "instructional design",
+       "instructional design theory",
+       "instructional design model",
+       "instructional planning",
+       "instructional analysis"
+      ]
+     },
+     {
+      "id": "W180619272",
+      "year": 1996,
+      "title": "How prayer heals: a theoretical model.",
+      "topic": "Religion, Spirituality, and Psychology",
+      "subfield": "Health",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "prayer",
+       "healing",
+       "nonlocal effects",
+       "naturalism",
+       "supernatural"
+      ]
+     },
+     {
+      "id": "W7207498774",
+      "year": 1999,
+      "title": "The Presence of Mind",
+      "topic": "Philosophy and Theoretical Science",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "intentional content",
+       "eliminativism",
+       "naturalism",
+       "non-conceptual content",
+       "propositional content"
+      ]
+     },
+     {
+      "id": "W2070794948",
+      "year": 1997,
+      "title": "Student-centred instruction and learning processes in physics",
+      "topic": "Science Education and Pedagogy",
+      "subfield": "Education",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "student-centred instruction",
+       "situated cognition",
+       "physics curriculum development",
+       "lesson design",
+       "individual learning processes"
+      ]
+     },
+     {
+      "id": "W2148932770",
+      "year": 1997,
+      "title": "Cultural context in musical instrument learning",
+      "topic": "Diverse Music Education Insights",
+      "subfield": "Music",
+      "field": "Arts and Humanities",
+      "top10": true,
+      "keywords": [
+       "instrumental music education",
+       "cultural context",
+       "situated cognition",
+       "cultural validity",
+       "virtuosity"
+      ]
+     },
+     {
+      "id": "W2061457936",
+      "year": 1998,
+      "title": "Embedded neural networks: exploiting constraints",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "embedded neural networks",
+       "embodied cognition",
+       "robot morphology",
+       "constraint-based learning",
+       "motor system"
+      ]
+     },
+     {
+      "id": "W2099248462",
+      "year": 1998,
+      "title": "Distributed cognition and knowledge-based controlled medical terminologies",
+      "topic": "Biomedical Text Mining and Ontologies",
+      "subfield": "Molecular Biology",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "top10": false,
+      "keywords": [
+       "distributed cognition",
+       "expert systems",
+       "medical knowledge base",
+       "clinical information systems",
+       "terminology maintenance"
+      ]
+     },
+     {
+      "id": "W437201687",
+      "year": 1996,
+      "title": "Using situated learning in the design of interactive multimedia-based learning environments",
+      "topic": "Visual and Cognitive Learning Processes",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "situated learning",
+       "situated cognition",
+       "interactive multimedia",
+       "instructional design",
+       "learning environment"
+      ]
+     },
+     {
+      "id": "W1514495343",
+      "year": 1998,
+      "title": "Limits of Constructivism: Kant, Piaget and Peirce",
+      "topic": "History and Theory of Mathematics",
+      "subfield": "Theoretical Computer Science",
+      "field": "Mathematics",
+      "top10": true,
+      "keywords": [
+       "constructivism",
+       "Immanuel Kant",
+       "Piaget",
+       "Charles Sanders Peirce",
+       "mathematical knowledge"
+      ]
+     },
+     {
+      "id": "W153864488",
+      "year": 1999,
+      "title": "Professional Development",
+      "topic": "Innovative Education and Learning Practices",
+      "subfield": "Human Factors and Ergonomics",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "professional development",
+       "physiotherapists",
+       "professional knowledge",
+       "professional learning",
+       "theory-practice integration"
+      ]
+     },
+     {
+      "id": "W2028878459",
+      "year": 1994,
+      "title": "Things That Make Us Smart: Defending Human Attributes in the Age of the Machine",
+      "topic": "Innovative Human-Technology Interaction",
+      "subfield": "Human-Computer Interaction",
+      "field": "Computer Science",
+      "top10": true,
+      "keywords": [
+       "human-centered technology",
+       "human qualities",
+       "human mind",
+       "distributed cognition",
+       "representation"
+      ]
+     },
+     {
+      "id": "W4248173987",
+      "year": 1995,
+      "title": "REVIEWS",
+      "topic": "Innovative Teaching and Learning Methods",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "distributed cognition",
+       "cognitive psychology",
+       "educational psychology",
+       "cooperative learning",
+       "knowledge construction"
+      ]
+     },
+     {
+      "id": "W151119584",
+      "year": 1999,
+      "title": "Distrubuted Cognition, Coordination and Environmental Design",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "distributed cognition",
+       "coordination",
+       "environmental design",
+       "cognitive engineering",
+       "workplace design"
+      ]
+     },
+     {
+      "id": "W1548024342",
+      "year": 1999,
+      "title": "Theoretical Foundations of Computer Supported Sustainable Learning Processes (CSSLP)",
+      "topic": "Innovative Teaching and Learning Methods",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "cooperative learning",
+       "distance education",
+       "situated cognition",
+       "situated learning",
+       "constructivism"
+      ]
+     },
+     {
+      "id": "W98722723",
+      "year": 1998,
+      "title": "Real World Use of Scientific Concepts: Integrating Situated Cognition with Explicit Instruction",
+      "topic": "Science Education and Pedagogy",
+      "subfield": "Education",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "situated cognition",
+       "explicit instruction",
+       "students with disabilities",
+       "science instruction",
+       "special education"
+      ]
+     },
+     {
+      "id": "W2018079125",
+      "year": 1996,
+      "title": "When Are Images Conscious? The Curious Disconnection between Imagery and Consciousness in the Scientific Literature",
+      "topic": "Philosophy and Theoretical Science",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "mental imagery",
+       "consciousness",
+       "imagination",
+       "theory of descriptions",
+       "creativity"
+      ]
+     }
+    ]
+   },
+   "2000": {
+    "count": 84,
+    "mode": "sample",
+    "seed": 20261012,
+    "n": 40,
+    "works": [
+     {
+      "id": "W616548972",
+      "year": 2000,
+      "title": "Transitions : writing in academic and workplace settings",
+      "topic": "Innovative Education and Learning Practices",
+      "subfield": "Human Factors and Ergonomics",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "academic writing",
+       "workplace writing",
+       "genre theory",
+       "genre system",
+       "distributed cognition"
+      ]
+     },
+     {
+      "id": "W176181030",
+      "year": 2000,
+      "title": "Different Perspectives of Computer-Supported Collaborative Learning: The Case of the Software Design Project",
+      "topic": "Innovative Teaching and Learning Methods",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "computer-supported collaborative learning",
+       "social constructivism",
+       "sociocultural psychology",
+       "situated cognition",
+       "collaborative learning environments"
+      ]
+     },
+     {
+      "id": "W2096940348",
+      "year": 2000,
+      "title": "DISTRIBUTED COGNITION, COMPUTERS AND THE INTERPRETATION OF GRAPHS",
+      "topic": "Mathematics Education and Teaching Techniques",
+      "subfield": "Education",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "distributed cognition",
+       "graph interpretation",
+       "computer-assisted instruction",
+       "mathematics learning",
+       "high school students"
+      ]
+     },
+     {
+      "id": "W2292877252",
+      "year": 2000,
+      "title": "Authenticity of Situated Cognition in Web-Based Instruction Environment - Potentials",
+      "topic": "Online and Blended Learning",
+      "subfield": "Education",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "situated cognition",
+       "online learning",
+       "authenticity",
+       "virtual learning environments",
+       "educational technology"
+      ]
+     },
+     {
+      "id": "W2029247950",
+      "year": 2000,
+      "title": "Situating vision in the world",
+      "topic": "Visual perception and processing mechanisms",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "situated cognition",
+       "visual representation",
+       "visual index",
+       "indexing theory",
+       "demonstrative reference"
+      ]
+     },
+     {
+      "id": "W2507139781",
+      "year": 2000,
+      "title": "Interactive Relationship of Distributed Cognition and Community Construction",
+      "topic": "Innovative Teaching and Learning Methods",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "distributed cognition",
+       "community building",
+       "interactive relationships"
+      ]
+     },
+     {
+      "id": "W658305007",
+      "year": 2000,
+      "title": "Doing Educational Administration: A Theory of Administrative Practice",
+      "topic": "Educational Leadership and Practices",
+      "subfield": "Education",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "educational management",
+       "administrative practice",
+       "cognitive science",
+       "distributed cognition",
+       "knowledge of practice"
+      ]
+     },
+     {
+      "id": "W4254240579",
+      "year": 2000,
+      "title": "Interacting With Audiences",
+      "topic": "Discourse Analysis in Language Studies",
+      "subfield": "Literature and Literary Theory",
+      "field": "Arts and Humanities",
+      "top10": true,
+      "keywords": [
+       "audience research",
+       "scientific writing",
+       "communities of practice",
+       "situated cognition",
+       "situated learning"
+      ]
+     },
+     {
+      "id": "W2016540947",
+      "year": 2000,
+      "title": "Distributed cognition",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": true,
+      "keywords": [
+       "distributed cognition",
+       "human-computer interaction theory",
+       "networked computers",
+       "computer-mediated interaction",
+       "human-technology interaction"
+      ]
+     },
+     {
+      "id": "W309936082",
+      "year": 2000,
+      "title": "An Examination of the State of Workplace Learning at the End of the 20th Century",
+      "topic": "Innovative Education and Learning Practices",
+      "subfield": "Human Factors and Ergonomics",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "workplace learning",
+       "situated cognition",
+       "regulatory behavior",
+       "self-efficacy",
+       "shared mental models"
+      ]
+     },
+     {
+      "id": "W1546434388",
+      "year": 2000,
+      "title": "The Collaborative System with Situated Agents for Activating Observation Learning",
+      "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+      "subfield": "Artificial Intelligence",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "situated agents",
+       "observational learning",
+       "learning by teaching",
+       "collaborative learning platforms",
+       "student model"
+      ]
+     },
+     {
+      "id": "W2109167535",
+      "year": 2000,
+      "title": "Changing Conceptions of Human Intelligence and Reasoning: Implications for the Classroom",
+      "topic": "Chaos, Complexity, and Education",
+      "subfield": "Computational Theory and Mathematics",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "human intelligence",
+       "reasoning",
+       "theory of instruction",
+       "complexity theory",
+       "connectionism"
+      ]
+     },
+     {
+      "id": "W2120978898",
+      "year": 2000,
+      "title": "Ecological interface enabling human-embodied cognition in mobile robot teleoperation",
+      "topic": "Teleoperation and Haptic Systems",
+      "subfield": "Mechanical Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "mobile robot teleoperation",
+       "situated cognition",
+       "abstraction",
+       "state-space model",
+       "coordination"
+      ]
+     },
+     {
+      "id": "W2165197950",
+      "year": 2000,
+      "title": "Analyzing Human-Computer Interaction as Distributed Cognition: The Resources Model",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": true,
+      "keywords": [
+       "distributed cognition",
+       "information resources",
+       "interaction strategies",
+       "information structure",
+       "user actions"
+      ]
+     },
+     {
+      "id": "W7139131507",
+      "year": 2000,
+      "title": "International Review: Around the Globe",
+      "topic": "Online and Blended Learning",
+      "subfield": "Education",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "open and distance learning",
+       "ICT in education",
+       "educational technology innovation",
+       "Minnesota schools",
+       "media specialists"
+      ]
+     },
+     {
+      "id": "W825478393",
+      "year": 2000,
+      "title": "Constraints of embodiment on action coordination",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "embodiment",
+       "action coordination",
+       "joint action",
+       "environmental feedback",
+       "group coordination"
+      ]
+     },
+     {
+      "id": "W2048493925",
+      "year": 2000,
+      "title": "Autobiography and the paradox of change: (Dis)locating ourselves in the process",
+      "topic": "Science Education and Pedagogy",
+      "subfield": "Education",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "autobiographical writing",
+       "situated cognition",
+       "cultural production",
+       "power in education",
+       "institutional change"
+      ]
+     },
+     {
+      "id": "W600662652",
+      "year": 2000,
+      "title": "The Wealth of Reality: An Ecology of Composition",
+      "topic": "Chaos, Complexity, and Education",
+      "subfield": "Computational Theory and Mathematics",
+      "field": "Computer Science",
+      "top10": true,
+      "keywords": [
+       "ecosystems",
+       "complex systems",
+       "distributed cognition",
+       "embodiment",
+       "emergence"
+      ]
+     },
+     {
+      "id": "W2344514452",
+      "year": 2000,
+      "title": "The Diffusion and Appropriation of Ideas: An Investigation of Events Occurring Between Groups of Learners in Science Classrooms",
+      "topic": "Innovative Teaching and Learning Methods",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "intergroup interaction",
+       "diffusion of ideas",
+       "appropriation of ideas",
+       "distributed cognition",
+       "group work"
+      ]
+     },
+     {
+      "id": "W2039545922",
+      "year": 2000,
+      "title": "A Cognitive-Embodiment Approach to Emotioning and Rationality, Illustrated in the Story of Job",
+      "topic": "Religion, Spirituality, and Psychology",
+      "subfield": "Health",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "embodied cognition",
+       "emotions",
+       "faith",
+       "religious emotions",
+       "rationality of emotions"
+      ]
+     },
+     {
+      "id": "W2003620711",
+      "year": 2000,
+      "title": "Activity theory, cognitive ergonomics and distributed cognition: three views of a transport company",
+      "topic": "Innovative Education and Learning Practices",
+      "subfield": "Human Factors and Ergonomics",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "activity theory",
+       "cognitive ergonomics",
+       "distributed cognition",
+       "collaboration",
+       "transport companies"
+      ]
+     },
+     {
+      "id": "W2128726787",
+      "year": 2000,
+      "title": "Social Informatics and Aviation Technology",
+      "topic": "Human-Automation Interaction and Safety",
+      "subfield": "Social Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "social informatics",
+       "aviation accidents",
+       "human error",
+       "situational awareness",
+       "controlled flight into terrain"
+      ]
+     },
+     {
+      "id": "W1490814984",
+      "year": 2000,
+      "title": "If You Build It, Will It Know?",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "embodied cognition",
+       "artificial intelligence",
+       "robotics",
+       "robot construction",
+       "cognitive science"
+      ]
+     },
+     {
+      "id": "W2765341937",
+      "year": 2000,
+      "title": "The influence of Source and Cost of Information Access on Correct and Errorful Interactive Behavior - eScholarship",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "access to information",
+       "embodied cognition",
+       "information sources",
+       "error detection and correction",
+       "human-computer interaction"
+      ]
+     },
+     {
+      "id": "W1608112733",
+      "year": 2000,
+      "title": "The Welfare to Work Transition in the United States: Implications for Work-Related Learning",
+      "topic": "Education Systems and Policy",
+      "subfield": "Education",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "welfare-to-work transition",
+       "work-related learning",
+       "welfare recipients",
+       "employment subsidies",
+       "unemployment benefits"
+      ]
+     },
+     {
+      "id": "W2108336459",
+      "year": 2000,
+      "title": "From individual action to collective activity and back: developmental work research as an interventionist methodology",
+      "topic": "Information Systems Theories and Implementation",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "developmental work research",
+       "ethnography of work",
+       "technology adoption",
+       "organizational change",
+       "researcher role"
+      ]
+     },
+     {
+      "id": "W1537361074",
+      "year": 2000,
+      "title": "The Impact of Theory on Technology Use in the Classroom",
+      "topic": "Education and Technology Integration",
+      "subfield": "Education",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "learning theory",
+       "educational technology",
+       "technology integration in the classroom",
+       "community of learners",
+       "situated cognition"
+      ]
+     },
+     {
+      "id": "W2021687531",
+      "year": 2000,
+      "title": "Towards a network theory of cognition",
+      "topic": "Functional Brain Connectivity Studies",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": true,
+      "keywords": [
+       "brain connectivity",
+       "neuroplasticity",
+       "cognitive function",
+       "mind-brain relationship"
+      ]
+     },
+     {
+      "id": "W2586123338",
+      "year": 2000,
+      "title": "Situated Cognition in Theoretical and Practical Context [Book Chapter]",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "situated cognition",
+       "theory-practice integration",
+       "practical knowledge"
+      ]
+     },
+     {
+      "id": "W2066789938",
+      "year": 2000,
+      "title": "Advancing Socio-Technical Systems Design Via the Living Laboratory",
+      "topic": "Ergonomics and Human Factors",
+      "subfield": "Biomedical Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "living labs",
+       "participatory ergonomics",
+       "distributed cognition",
+       "complexity",
+       "in situ evaluation"
+      ]
+     },
+     {
+      "id": "W2042240466",
+      "year": 2000,
+      "title": "Bridging embodied cognition and brain function: The role of phenomenology",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "embodied cognition",
+       "phenomenology",
+       "organism-environment interaction",
+       "brain function",
+       "embodiment"
+      ]
+     },
+     {
+      "id": "W634437274",
+      "year": 2000,
+      "title": "Interacting With Audiences: Social Influences on the Production of Scientific Writing",
+      "topic": "Discourse Analysis in Language Studies",
+      "subfield": "Literature and Literary Theory",
+      "field": "Arts and Humanities",
+      "top10": true,
+      "keywords": [
+       "scientific writing",
+       "audience research",
+       "communities of practice",
+       "situated cognition",
+       "situated learning"
+      ]
+     },
+     {
+      "id": "W2224406289",
+      "year": 2000,
+      "title": "The Study of Distributed Cognition in Free Flight: A Human Performance Modeling Tool Structural Comparison",
+      "topic": "Air Traffic Management and Optimization",
+      "subfield": "Aerospace Engineering",
+      "field": "Engineering",
+      "top10": true,
+      "keywords": [
+       "free flight",
+       "distributed cognition",
+       "human performance modeling",
+       "point of closest approach",
+       "aircraft separation"
+      ]
+     },
+     {
+      "id": "W2767234684",
+      "year": 2000,
+      "title": "Modeling Embodied Cognition in a Complex Real-Time Task",
+      "topic": "Human-Automation Interaction and Safety",
+      "subfield": "Social Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "embodied cognition",
+       "MicroStrategy",
+       "mental workload",
+       "eye movements",
+       "visual attention"
+      ]
+     },
+     {
+      "id": "W4724538",
+      "year": 2000,
+      "title": "Situierte interkulturelle Lernumgebungen",
+      "topic": "Innovative Education and Learning Practices",
+      "subfield": "Human Factors and Ergonomics",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "situated cognition",
+       "learning environment design",
+       "intercultural education"
+      ]
+     },
+     {
+      "id": "W2470606556",
+      "year": 2000,
+      "title": "On the way to a vision of situated cognition through Heidegger's concept of being-in-the-world",
+      "topic": "Phenomenology and Existential Philosophy",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "Martin Heidegger",
+       "being-in-the-world",
+       "situated cognition",
+       "embodied cognition",
+       "color vision"
+      ]
+     },
+     {
+      "id": "W886593227",
+      "year": 2000,
+      "title": "The sentiments and beliefs of distributed cognition",
+      "topic": "Emotions and Moral Behavior",
+      "subfield": "Social Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "distributed cognition",
+       "emotions",
+       "belief",
+       "social emotions",
+       "mood"
+      ]
+     },
+     {
+      "id": "W2528126339",
+      "year": 2000,
+      "title": "Parallel distributed processing, distributed cognition, and a cognitive science of culture",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "parallel distributed processing",
+       "distributed cognition",
+       "cultural cognition"
+      ]
+     },
+     {
+      "id": "W2228071302",
+      "year": 2000,
+      "title": "Insights into the Mental Imagery and Gestural Awareness of Representational Gestures Produced in Everyday Talk: An Exploratory Study of Using Participants' Comments as Data",
+      "topic": "Language, Discourse, Communication Strategies",
+      "subfield": "Language and Linguistics",
+      "field": "Arts and Humanities",
+      "top10": false,
+      "keywords": [
+       "representational gestures",
+       "mental imagery",
+       "embodied cognition",
+       "self-reported data",
+       "everyday conversation"
+      ]
+     },
+     {
+      "id": "W2144722274",
+      "year": 2000,
+      "title": "Extending the classical view of representation",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "representation",
+       "representational theory of mind",
+       "perceptual symbol systems",
+       "situated action",
+       "embodied cognition"
+      ]
+     }
+    ]
+   }
+  },
+  "complete": true
+ }
+}

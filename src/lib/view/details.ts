@@ -1,0 +1,223 @@
+// Builds the reading view of a paradigm or an influence as DOM. Buttons carry `data-select` ("p12", "r3" or "none") for the host to act on
+// and `data-rel` so hovering a row can light its connection.
+
+import { categoryVar } from "../palette";
+import { citationNode } from "./cite";
+import type { ViewContext, ViewData, ViewParadigm, ViewPerson, ViewRelationship, ViewWork } from "./types";
+import { viewSpec, type ViewKind } from "./registry";
+import { linkPhrase, typeLabel } from "./words";
+
+export function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string): HTMLElementTagNameMap[K] {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text !== undefined) e.textContent = text;
+  return e;
+}
+
+// Prose from the data, where `*…*` marks a title set in italics: "Wiener's *Cybernetics* (1948)"
+export function emphasisRuns(text: string): { text: string; em: boolean }[] {
+  return text.split(/\*([^*]+)\*/).map((t, i) => ({ text: t, em: i % 2 === 1 })).filter((r) => r.text);
+}
+
+// The same text without its marks, for a native tooltip, which cannot set italics
+export const plainText = (text: string): string => emphasisRuns(text).map((r) => r.text).join("");
+
+export function prose(cls: string, text: string): HTMLParagraphElement {
+  const p = el("p", cls);
+  for (const r of emphasisRuns(text)) p.append(r.em ? el("em", undefined, r.text) : r.text);
+  return p;
+}
+
+const yearsOf = (p: ViewParadigm) => (p.ongoing ? `since ${p.startYear}` : `${p.startYear}–${p.endYear}`);
+
+export function selectButton(label: string, select: string, cls = "text"): HTMLButtonElement {
+  const b = el("button", cls, label);
+  b.type = "button";
+  b.dataset.select = select;
+  return b;
+}
+
+function linkButton(p: ViewParadigm, meta: string, relId?: number): HTMLButtonElement {
+  const b = el("button");
+  b.type = "button";
+  b.dataset.select = `p${p.id}`;
+  if (relId !== undefined) b.dataset.rel = String(relId);
+  const bar = el("span", "bar");
+  bar.style.background = categoryVar(p.category);
+  b.append(bar, el("span", undefined, p.name), el("span", "meta", meta));
+  return b;
+}
+
+function influenceList(ctx: ViewContext, edges: { id: number; sourceId: number; targetId: number }[], other: (e: { sourceId: number; targetId: number }) => number): HTMLUListElement {
+  const ul = el("ul", "panel-links");
+  const rows = edges
+    .map((e) => ({ r: ctx.relationships.get(e.id)!, p: ctx.paradigms.get(other(e))! }))
+    .sort((a, b) => (a.r.year ?? 0) - (b.r.year ?? 0));
+  for (const { r, p } of rows) {
+    const li = el("li");
+    li.append(linkButton(p, `${r.year ?? ""} ${r.type.toLowerCase()}`.trim(), r.id));
+    ul.append(li);
+  }
+  return ul;
+}
+
+export function paradigmDetails(ctx: ViewContext, p: ViewParadigm): DocumentFragment {
+  const f = document.createDocumentFragment();
+  const cat = el("p", "panel-cat", p.category);
+  cat.style.color = categoryVar(p.category);
+  f.append(cat, el("h2", undefined, p.name));
+  const years = p.kind === "discipline" ? `A discipline, ${yearsOf(p)}.` : `Active ${yearsOf(p)}, at its peak ${p.peakStart}–${p.peakEnd}.`;
+  if (p.summary) f.append(prose("panel-summary", p.summary));
+  f.append(el("p", "panel-years", years));
+  if (p.description) f.append(prose("panel-desc", p.description));
+  if (p.keyProponents.length || p.otherPeople.length) f.append(el("h3", undefined, "People"), peopleList(ctx, p.keyProponents));
+  // The others fold away behind a count, since some paradigms have a dozen or more
+  if (p.otherPeople.length) {
+    const more = el("details", "panel-more");
+    more.append(el("summary", undefined, `${p.otherPeople.length} more`), peopleList(ctx, p.otherPeople));
+    f.append(more);
+  }
+  if (p.keyConcepts.length) f.append(el("h3", undefined, "Ideas"), namedList(p.keyConcepts, ctx.data.wikipedia));
+  const { anchored, touching } = worksOf(ctx.data, p.id);
+  if (anchored.length) f.append(el("h3", undefined, "Key works and events"), workList(anchored));
+  if (touching.length) f.append(el("h3", undefined, "Also shaped by"), workList(touching, "panel-works is-secondary"));
+  const sources = ctx.graph.sources(p.id);
+  const targets = ctx.graph.targets(p.id);
+  f.append(el("h3", undefined, sources.length ? `Fed by ${sources.length}` : "Fed by nothing on this map"));
+  if (sources.length) f.append(influenceList(ctx, sources, (e) => e.sourceId));
+  f.append(el("h3", undefined, targets.length ? `Fed into ${targets.length}` : "Fed into nothing on this map"));
+  if (targets.length) f.append(influenceList(ctx, targets, (e) => e.targetId));
+  return f;
+}
+
+// A paradigm's own works by year, then the works anchored elsewhere that shaped it
+export function worksOf(data: ViewData, id: number): { anchored: ViewWork[]; touching: ViewWork[] } {
+  const byYear = (a: ViewWork, b: ViewWork) => a.year - b.year;
+  return {
+    anchored: data.works.filter((w) => w.anchorId === id).sort(byYear),
+    touching: data.works.filter((w) => w.touches.includes(id)).sort(byYear),
+  };
+}
+
+function workList(works: ViewWork[], cls = "panel-works"): HTMLUListElement {
+  const ul = el("ul", cls);
+  for (const w of works) {
+    const li = el("li");
+    li.title = plainText(w.note);
+    li.append(citationNode(w), el("span", "meta", w.type));
+    ul.append(li);
+  }
+  return ul;
+}
+
+// A person: their name, their biography where there is one, a link to read more (their own page,
+// else their Wikipedia article), and their part in each paradigm
+export function personDetails(ctx: ViewContext, person: ViewPerson): DocumentFragment {
+  const f = document.createDocumentFragment();
+  f.append(el("p", "panel-cat", "Person"), el("h2", undefined, person.name));
+  if (person.bio) f.append(prose("panel-bio", person.bio));
+  const title = ctx.data.wikipedia[person.name];
+  const more = person.more ?? (title ? { label: "Wikipedia", url: wikiUrl(title) } : undefined);
+  if (more) {
+    const a = el("a", undefined, `More on ${more.label}`) as HTMLAnchorElement;
+    a.href = more.url;
+    a.target = "_blank";
+    a.rel = "noopener";
+    const p = el("p", "panel-more");
+    p.append(a);
+    f.append(p);
+  }
+  const n = person.affiliations.length;
+  f.append(el("h3", undefined, n === 1 ? "Part of one paradigm" : `Part of ${n} paradigms`));
+  const ul = el("ul", "panel-links");
+  for (const a of person.affiliations) {
+    const p = ctx.paradigms.get(a.paradigmId)!;
+    const li = el("li");
+    li.append(linkButton(p, a.key ? "key figure" : ""), prose("panel-note", a.note));
+    ul.append(li);
+  }
+  f.append(ul);
+  return f;
+}
+
+// The English Wikipedia URL of an article title, which may carry a "#Section"
+export function wikiUrl(title: string): string {
+  const [page, section] = title.split("#");
+  const part = (s: string) => encodeURIComponent(s.replace(/ /g, "_"));
+  return `https://en.wikipedia.org/wiki/${part(page!)}${section ? `#${part(section)}` : ""}`;
+}
+
+// A comma-separated list of people, each a button that selects the person (their names alone
+// until the people have arrived, `later.ts`); their own panel links to Wikipedia
+function peopleList(ctx: ViewContext, names: string[]): HTMLElement {
+  const bySlug = new Map([...ctx.people.values()].map((q) => [q.name, q.slug]));
+  const p = el("p", "panel-list");
+  names.forEach((name, i) => {
+    if (i) p.append(", ");
+    const slug = bySlug.get(name);
+    p.append(slug ? selectButton(name, `q-${slug}`, "name") : name);
+  });
+  return p;
+}
+
+// A comma-separated list of names, each linked to its Wikipedia article where it has one
+function namedList(names: string[], articles: Record<string, string>): HTMLElement {
+  const p = el("p", "panel-list");
+  names.forEach((name, i) => {
+    if (i) p.append(", ");
+    const title = articles[name];
+    if (!title) return p.append(name);
+    const a = el("a", undefined, name) as HTMLAnchorElement;
+    a.href = wikiUrl(title);
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.title = `${title} on Wikipedia`;
+    p.append(a);
+  });
+  return p;
+}
+
+export function relationshipDetails(ctx: ViewContext, r: ViewRelationship): DocumentFragment {
+  const s = ctx.paradigms.get(r.sourceId)!;
+  const t = ctx.paradigms.get(r.targetId)!;
+  const f = document.createDocumentFragment();
+  f.append(el("p", "panel-cat", typeLabel(r.type)));
+  const h = el("h2");
+  h.append(el("span", undefined, s.name), el("span", "arrow", linkPhrase(r.type)), el("span", undefined, t.name));
+  f.append(h);
+  f.append(el("p", "panel-years", `Strength ${r.strength} of 10.`));
+  if (r.yearNote) f.append(prose("panel-desc", r.yearNote));
+  const ul = el("ul", "panel-links");
+  for (const p of [s, t]) {
+    const li = el("li");
+    li.append(linkButton(p, yearsOf(p), r.id));
+    ul.append(li);
+  }
+  f.append(el("h3", undefined, "Read about either"), ul);
+  return f;
+}
+
+function keyItem(svgMarkup: string, text: string): HTMLLIElement {
+  const li = el("li");
+  const holder = el("span");
+  holder.innerHTML = svgMarkup;
+  li.append(holder, el("span", undefined, text));
+  return li;
+}
+
+// The panel while nothing is selected or hovered: a key for the view and a few starts
+export function emptyPanel(ctx: ViewContext, view: ViewKind, starts: number[]): HTMLElement {
+  const spec = viewSpec(view);
+  const wrap = el("div", "panel-empty");
+  wrap.append(el("h2", undefined, spec.heading), el("p", "panel-intro", spec.intro(ctx.data.paradigms.length, ctx.data.relationships.length, ctx.data)));
+  const key = el("ul", "key");
+  for (const [svg, text] of spec.keys(categoryVar("Complex Systems"))) key.append(keyItem(svg, text));
+  wrap.append(key, el("p", undefined, spec.how));
+  const row = el("div", "starts");
+  for (const id of starts) {
+    const p = ctx.paradigms.get(id);
+    if (p) row.append(selectButton(p.name, `p${p.id}`));
+  }
+  wrap.append(row);
+  return wrap;
+}

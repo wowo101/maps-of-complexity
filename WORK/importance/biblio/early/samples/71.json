@@ -1,0 +1,345 @@
+{
+ "((\"dynamical disease\" OR \"dynamical diseases\") AND (nonlinear OR bifurcation OR bifurcations OR chaos OR chaotic OR oscillation OR oscillations OR \"control system\" OR \"control systems\" OR \"differential equation\" OR \"differential equations\" OR attractor OR attractors OR Glass OR Mackey)) OR ((\"physiological control system\" OR \"physiological control systems\") AND (chaos OR chaotic OR bifurcation OR bifurcations OR oscillation OR oscillations OR \"nonlinear dynamics\")) OR ((\"physiological complexity\" OR \"physiologic complexity\") AND (aging OR ageing OR entropy OR fractal OR multifractal OR multiscale OR \"heart rate\" OR gait OR frailty OR nonlinear OR \"loss of complexity\" OR variability OR \"time series\")) OR \"fractal physiology\" OR \"network physiology\" OR (\"loss of complexity\" AND (aging OR ageing OR frailty OR senescence) AND (physiological OR physiologic OR \"heart rate\" OR gait OR entropy OR fractal OR variability)) OR ((fractal OR fractals OR multifractal OR \"nonlinear dynamics\" OR \"chaos theory\" OR \"deterministic chaos\" OR \"chaotic dynamics\") AND (physiological OR physiologic) AND (aging OR ageing OR disease OR diseases OR health)) OR (\"heart rate variability\" AND (fractal OR multifractal OR \"detrended fluctuation\" OR \"approximate entropy\" OR \"sample entropy\" OR \"multiscale entropy\" OR \"nonlinear dynamics\" OR chaos OR chaotic)) OR (\"detrended fluctuation analysis\" AND (heartbeat OR \"heart rate\" OR gait OR \"stride interval\" OR physiological OR physiologic OR EEG OR \"postural sway\")) OR ((\"multiscale entropy\" OR \"approximate entropy\" OR \"sample entropy\") AND (physiological OR physiologic OR \"heart rate\" OR heartbeat OR gait OR \"postural sway\" OR \"blood pressure\" OR EEG)) OR (\"Mackey-Glass\" AND (physiological OR hematopoiesis OR haematopoiesis OR \"blood cell\" OR respiration OR disease))": {
+  "start": 1977,
+  "window_end": 1986,
+  "matched": 19,
+  "decades": {
+   "1940": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W2415283135",
+      "year": 1941,
+      "title": "The treatment of subacute bacterial endocarditis",
+      "topic": "Infective Endocarditis Diagnosis and Management",
+      "subfield": "Epidemiology",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "subacute bacterial endocarditis",
+       "heart rate complexity",
+       "multiscale entropy",
+       "traumatic brain injury",
+       "torso injuries"
+      ]
+     }
+    ]
+   },
+   "1950": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W2050788534",
+      "year": 1958,
+      "title": "Myoelastic-Aerodynamic Theory of Voice Production",
+      "topic": "Voice and Speech Disorders",
+      "subfield": "Physiology",
+      "field": "Medicine",
+      "top10": true,
+      "keywords": [
+       "phonation",
+       "vocal cords",
+       "larynx",
+       "aerodynamic forces",
+       "vocal fold mechanics"
+      ]
+     }
+    ]
+   },
+   "1960": {
+    "count": 6,
+    "mode": "all",
+    "n": 6,
+    "works": [
+     {
+      "id": "W2079721463",
+      "year": 1965,
+      "title": "The Association of Nocturnal Angina Pectoris with Dreaming",
+      "topic": "Heart rate and cardiovascular health",
+      "subfield": "Cardiology and Cardiovascular Medicine",
+      "field": "Medicine",
+      "top10": true,
+      "keywords": [
+       "dreams",
+       "sleep",
+       "chest pain",
+       "angina pectoris",
+       "sleep disorders"
+      ]
+     },
+     {
+      "id": "W2031753087",
+      "year": 1968,
+      "title": "Fractional Brownian Motions, Fractional Noises and Applications",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "fractional Brownian motion",
+       "fractional noise",
+       "long-range dependence",
+       "Hurst exponent",
+       "self-similar processes"
+      ]
+     },
+     {
+      "id": "W2040373134",
+      "year": 1960,
+      "title": "Anaesthesia in the Fowl",
+      "topic": "Veterinary Pharmacology and Anesthesia",
+      "subfield": "Small Animals",
+      "field": "Veterinary",
+      "top10": false,
+      "keywords": [
+       "poultry",
+       "electroconvulsive therapy",
+       "seizure duration",
+       "sample entropy",
+       "EEG"
+      ]
+     },
+     {
+      "id": "W1549451595",
+      "year": 1960,
+      "title": "ELECTROLYTE METABOLISM AND ALDOSTERONE SECRETION IN BENIGN AND MALIGNANT HYPERTENSION",
+      "topic": "Hormonal Regulation and Hypertension",
+      "subfield": "Endocrinology, Diabetes and Metabolism",
+      "field": "Medicine",
+      "top10": true,
+      "keywords": [
+       "benign hypertension",
+       "malignant hypertension",
+       "aldosterone secretion",
+       "electrolyte metabolism",
+       "sodium balance"
+      ]
+     },
+     {
+      "id": "W2137295153",
+      "year": 1969,
+      "title": "Non-Parametric Estimation of a Multivariate Probability Density",
+      "topic": "Probability and Statistical Research",
+      "subfield": "Statistics and Probability",
+      "field": "Mathematics",
+      "top10": false,
+      "keywords": [
+       "nonparametric density estimation",
+       "kernel density estimation",
+       "Epanechnikov kernel",
+       "Parzen window",
+       "bivariate density estimation"
+      ]
+     },
+     {
+      "id": "W2030378442",
+      "year": 1966,
+      "title": "The Circus Movement (Entrapped Circuit Wave) Hypothesis and Atrial Flutter",
+      "topic": "Cardiac Arrhythmias and Treatments",
+      "subfield": "Cardiology and Cardiovascular Medicine",
+      "field": "Medicine",
+      "top10": true,
+      "keywords": [
+       "atrial flutter",
+       "cardiac arrhythmia mechanisms",
+       "scyphomedusae",
+       "nerve conduction",
+       "atrial fibrillation"
+      ]
+     }
+    ]
+   },
+   "1970": {
+    "count": 5,
+    "mode": "all",
+    "n": 5,
+    "works": [
+     {
+      "id": "W2094631910",
+      "year": 1977,
+      "title": "Oscillation and Chaos in Physiological Control Systems",
+      "topic": "Chaos control and synchronization",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": true,
+      "keywords": [
+       "physiological control systems",
+       "limit cycle oscillations",
+       "chaotic dynamics",
+       "aperiodic solutions",
+       "respiratory diseases"
+      ]
+     },
+     {
+      "id": "W2036611761",
+      "year": 1979,
+      "title": "Periodic auto-immune hemolytic anemia: An induced dynamical disease",
+      "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+      "subfield": "Public Health, Environmental and Occupational Health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "Hopf bifurcation",
+       "rabbit model"
+      ]
+     },
+     {
+      "id": "W2287577100",
+      "year": 1977,
+      "title": null,
+      "topic": "Heart Rate Variability and Autonomic Control",
+      "subfield": "Cardiology and Cardiovascular Medicine",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "heart rate variability",
+       "fuzzy entropy",
+       "approximate entropy",
+       "sample entropy",
+       "fuzzy set theory"
+      ]
+     },
+     {
+      "id": "W2067288427",
+      "year": 1976,
+      "title": "Possible role of ionic changes in the appearance of arrhythmias",
+      "topic": "Cardiac electrophysiology and arrhythmias",
+      "subfield": "Cardiology and Cardiovascular Medicine",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "acute alcohol withdrawal",
+       "cardiac arrhythmias",
+       "QT interval variability",
+       "QT variability index",
+       "approximate entropy"
+      ]
+     },
+     {
+      "id": "W2616526000",
+      "year": 1979,
+      "title": "Pattern generation in the lobster (Panulirus) stomatogastric ganglion",
+      "topic": "Neural dynamics and brain function",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": true,
+      "keywords": [
+       "stomatogastric ganglion",
+       "pyloric network",
+       "motor pattern generation",
+       "pyloric dilator neuron",
+       "neuronal bursting"
+      ]
+     }
+    ]
+   },
+   "1980": {
+    "count": 6,
+    "mode": "all",
+    "n": 6,
+    "works": [
+     {
+      "id": "W2170428299",
+      "year": 1986,
+      "title": "Experimental Studies of Chaotic Neural Behavior: Cellular Activity and Electroencephalographic Signals",
+      "topic": "Chaos control and synchronization",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": true,
+      "keywords": [
+       "deterministic chaos",
+       "epileptogenesis",
+       "information dimension",
+       "EEG signals",
+       "squirrel monkey"
+      ]
+     },
+     {
+      "id": "W2168179235",
+      "year": 1986,
+      "title": "Technique that works",
+      "topic": "Sepsis Diagnosis and Treatment",
+      "subfield": "Epidemiology",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "heart rate variability",
+       "fractal complexity",
+       "detrended fluctuation analysis",
+       "sepsis",
+       "septic shock"
+      ]
+     },
+     {
+      "id": "W2063281354",
+      "year": 1983,
+      "title": "Periodic solutions and chaos in a delay-differential equation modelling haematopoesis",
+      "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+      "subfield": "Public Health, Environmental and Occupational Health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "delay differential equations",
+       "periodic solutions",
+       "chaos",
+       "oscillations",
+       "blood cell count"
+      ]
+     },
+     {
+      "id": "W4248420734",
+      "year": 1985,
+      "title": "1071732 AD-A142 532/1 PRISM: A practical real-time imaging stereo matcher",
+      "topic": "Advanced Vision and Imaging",
+      "subfield": "Computer Vision and Pattern Recognition",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "stereo matching",
+       "real-time imaging",
+       "stereo vision",
+       "PRISM"
+      ]
+     },
+     {
+      "id": "W2991244847",
+      "year": 1981,
+      "title": "Use of tissue culture for the improvement of salt tolerance in pasture legumes",
+      "topic": "Plant tissue culture and regeneration",
+      "subfield": "Molecular Biology",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "top10": false,
+      "keywords": [
+       "salt tolerance",
+       "forage legumes",
+       "callus culture",
+       "cell suspension culture",
+       "plant regeneration"
+      ]
+     },
+     {
+      "id": "W4241278178",
+      "year": 1985,
+      "title": "Circular Law",
+      "topic": "Random Matrices and Applications",
+      "subfield": "Statistics and Probability",
+      "field": "Mathematics",
+      "top10": false,
+      "keywords": [
+       "circular law",
+       "random matrices",
+       "eigenvalue distribution",
+       "spectral function",
+       "central limit theorem"
+      ]
+     }
+    ]
+   }
+  },
+  "complete": true
+ }
+}

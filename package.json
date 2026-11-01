@@ -1,0 +1,57 @@
+{
+  "name": "maps-of-complexity",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive maps of the research programmes that study complexity, their influences and their measured uptake and generativity",
+  "author": "Wolfgang Wopperer",
+  "license": "MPL-2.0",
+  "homepage": "https://maps-of-complexity.pages.dev/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wowo101/maps-of-complexity.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wowo101/maps-of-complexity/issues"
+  },
+  "packageManager": "pnpm@11.26.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "screenshot": "node scripts/screenshot.mjs",
+    "verify": "node scripts/verify-views.mjs",
+    "palette": "tsx scripts/dark-palette.mjs",
+    "wikipedia": "node scripts/wikipedia-candidates.mjs",
+    "river-index": "tsx scripts/river-index.ts",
+    "river-solve": "tsx scripts/river-solve.ts",
+    "river-lanes": "tsx scripts/river-lanes.ts",
+    "river-gaps": "node scripts/river-gaps.mjs",
+    "method-shots": "node scripts/method-shots.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.0",
+    "@fontsource-variable/literata": "^5.3.0",
+    "astro": "^7.3.2",
+    "d3": "^7.9.0",
+    "d3-force-3d": "3.0.6",
+    "three": "0.186.0",
+    "zod": "^4.5.4"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.10",
+    "@playwright/test": "1.63.0",
+    "@types/d3": "^7.4.3",
+    "@types/node": "^24",
+    "@types/three": "0.186.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.0.0"
+  }
+}

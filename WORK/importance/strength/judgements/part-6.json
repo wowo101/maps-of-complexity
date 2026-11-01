@@ -1,0 +1,645 @@
+[
+ {
+  "id": 66,
+  "source": "Complexity Science",
+  "target": "Complexity Economics",
+  "type": "Evolution",
+  "current_strength": 7,
+  "measured": 6.2,
+  "reverse_measured": 4.7,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Evolution"
+  },
+  "reasoning": "Re-measured on Complexity Economics' query v2, which leaves econophysics out: M 6.2 (5.5 on v1), reliable, reverse 4.7. N 7: the 1987 SFI economics workshop. Blend 6.6; kept at 7.",
+  "references": [],
+  "confidence": "high",
+  "flags": []
+ },
+ {
+  "id": 67,
+  "source": "Agent-Based Modelling",
+  "target": "Complexity Economics",
+  "type": "Application",
+  "current_strength": 7,
+  "measured": 8.4,
+  "reverse_measured": 3.8,
+  "narrative": 7,
+  "decision": {
+   "strength": 8,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "Re-measured on Complexity Economics' query v2: M 8.4 (7.1 on v1), reliable (top work 2 %), reverse 3.8. Without econophysics the programme's literature is agent-based computational economics, artificial stock markets and agent-based macroeconomics, built on agent-based modelling. N 7. Blend 7.7, so 8.",
+  "references": [
+   {
+    "cite": "Tesfatsion & Judd (eds) 2006, Handbook of Computational Economics vol. 2",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 68,
+  "source": "Network Science",
+  "target": "Complexity Economics",
+  "type": "Application",
+  "current_strength": 6,
+  "measured": 5.9,
+  "reverse_measured": 2.6,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "Re-measured on query v2: M 5.9 (5.5), partly reliable (39 % of citing works cite only the source's top work), reverse 2.6. N 6. Kept.",
+  "references": [],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 160,
+  "source": "Dissipative Structures & Synergetics",
+  "target": "Complexity Economics",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": 4.1,
+  "reverse_measured": 2.2,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Re-measured on query v2: M 4.1 (4.0), partly reliable (founding window on fewer than 5 citing works), reverse 2.2. N 5: Arthur read Prigogine at IIASA in 1979. Kept.",
+  "references": [],
+  "confidence": "medium",
+  "flags": [
+   "founding window rests on fewer than 5 citing works"
+  ]
+ },
+ {
+  "id": 192,
+  "source": "Systems Ecology",
+  "target": "Ecological Economics",
+  "type": "Evolution",
+  "current_strength": 6,
+  "measured": 4.7,
+  "reverse_measured": 5.4,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Evolution"
+  },
+  "reasoning": "Measured again on Ecological Economics' query v2: M 4.7 (4.8 on v1), reverse 5.4, under the two-point rule. Kept.",
+  "references": [],
+  "confidence": "medium",
+  "flags": [
+   "reverse direction cited more (4.0% against 0.7%)"
+  ]
+ },
+ {
+  "id": 193,
+  "source": "System Dynamics",
+  "target": "Ecological Economics",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": 4.7,
+  "reverse_measured": 2.1,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Measured again on query v2: M 4.7 (4.8), reverse 2.1. Kept.",
+  "references": [],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 195,
+  "source": "Ecological Economics",
+  "target": "Planetary Boundaries & Tipping Points",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": 4.7,
+  "reverse_measured": 6.9,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Measured again on query v2: M 4.7, reverse 6.9 (6.4 on v1), now 2.2 points above, since degrowth and post-growth work cites the planetary-boundaries canon; the documented act runs from ecological economics to Rockström et al. 2009 (the scale of human action), so the direction is kept and flagged.",
+  "references": [],
+  "confidence": "medium",
+  "flags": [
+   "reverse direction cited more (8.2% against 1.7%)"
+  ]
+ },
+ {
+  "id": 206,
+  "source": "Cybernetics",
+  "target": "Social Systems Theory",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": 4.4,
+  "reverse_measured": 3.0,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "First measurement: M 4.4, partly reliable (founding window before 1980, under 5 citing works), reverse 3.0. N 6 (Wolfgang, 2026-10-21): Parsons's cybernetic hierarchy of control (1959, 1961, 1966) and Buckley 1967. Blend 5.6, so 6.",
+  "references": [],
+  "confidence": "medium",
+  "flags": [
+   "founding window rests on fewer than 5 citing works",
+   "founding window before 1980 (thin coverage)"
+  ]
+ },
+ {
+  "id": 207,
+  "source": "Cybernetics",
+  "target": "General Systems Theory",
+  "type": "Synthesis",
+  "current_strength": 5,
+  "measured": 5.6,
+  "reverse_measured": 4.0,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Synthesis"
+  },
+  "reasoning": "First measurement: M 5.6, partly reliable (founding window before 1980), reverse 4.0. N 5: Boulding 1956. Blend 5.2; kept.",
+  "references": [],
+  "confidence": "medium",
+  "flags": [
+   "founding window before 1980 (thin coverage)"
+  ]
+ },
+ {
+  "id": 210,
+  "source": "Process Philosophy",
+  "target": "Dissipative Structures & Synergetics",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Source a discipline, so no M. N 5: Order Out of Chaos gives Whitehead and Bergson a chapter section each and closes on irreversibility as a new content for Whitehead's speculation, and Prigogine named his 1980 book From Being to Becoming; a frame of the programme's self-understanding rather than a scientific input, and Stengers's later Penser avec Whitehead (2002) is her own turn.",
+  "references": [
+   {
+    "cite": "Prigogine & Stengers 1984, Order Out of Chaos, ch. III and conclusion",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 211,
+  "source": "Process Philosophy",
+  "target": "General Systems Theory",
+  "type": "Foundation",
+  "current_strength": 4,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 4,
+  "decision": {
+   "strength": 4,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Source a discipline, so no M. N 4: Bertalanffy names Whitehead among the parallel developers of the organismic conception his systems theory grew from, and cites Science and the Modern World; a named affinity, not a transmitted method.",
+  "references": [
+   {
+    "cite": "Bertalanffy 1968, General System Theory, pp. 47 and 208",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 212,
+  "source": "Process Philosophy",
+  "target": "Actor-Network Theory",
+  "type": "Foundation",
+  "current_strength": 4,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 4,
+  "decision": {
+   "strength": 4,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Source a discipline, so no M. N 4: Latour's turn to Whitehead (2004, the 2005 Spinoza lectures) is documented and shaped his late work, but actor-network theory's founding core of the 1980s does not depend on it.",
+  "references": [
+   {
+    "cite": "Latour 2004, Critical Inquiry 30:225",
+    "doi_or_url": "https://doi.org/10.1086/421123"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 213,
+  "source": "Process Philosophy",
+  "target": "More-than-Human Anthropology",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Source a discipline, so no M. N 5: Haraway reads companion species through Whitehead's prehension and concrescence and Stengers's Whitehead (When Species Meet, 2008; Staying with the Trouble, 2016), and Ingold's lines of becoming have the same root; a real but secondary input beside the ethnographic ones.",
+  "references": [
+   {
+    "cite": "Haraway 2008, When Species Meet",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 214,
+  "source": "Process Philosophy",
+  "target": "Assemblage Theory & New Materialism",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Source a discipline, so no M. N 6: Deleuze's philosophy, which DeLanda rebuilds, is built on Bergson's multiplicity and duration and, in Le Pli, Whitehead's event; Bennett's vibrant matter works through Bergson's vitalism. A documented input of the philosophical half of the programme.",
+  "references": [
+   {
+    "cite": "DeLanda 2002, Intensive Science and Virtual Philosophy, ch. 1 n. 1 and ch. 3",
+    "doi_or_url": null
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 215,
+  "source": "Phase Transitions & Critical Phenomena",
+  "target": "Econophysics & Sociophysics",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": 4.8,
+  "reverse_measured": 3.4,
+  "narrative": 7,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 4.8, reliable (founding window 1995-2004), inside the background's upper band; reverse 3.4. N 7: Mantegna & Stanley's scaling and Stanley et al. 1996 carry the scaling and universality of critical phenomena into finance, and Stanley's 1971 textbook is in the source's canon; but econophysics' literature, much of it multifractal and random-matrix analysis of markets, cites the critical-phenomena canon little. Blend 5.9, so 6.",
+  "references": [
+   {
+    "cite": "Mantegna & Stanley 1995, Nature 376:46",
+    "doi_or_url": "https://doi.org/10.1038/376046a0"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 216,
+  "source": "Statistical Mechanics",
+  "target": "Econophysics & Sociophysics",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Source a discipline, so no M. N 6: sociophysics begins with Galam's mean-field model of a strike (1982), and the kinetic exchange models treat money as energy in a gas (Drăgulescu & Yakovenko 2000).",
+  "references": [
+   {
+    "cite": "Galam, Gefen & Shapir 1982, J. Math. Sociol. 9:1",
+    "doi_or_url": "https://doi.org/10.1080/0022250X.1982.9989929"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 217,
+  "source": "Chaos Theory",
+  "target": "Econophysics & Sociophysics",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": 4.7,
+  "reverse_measured": 1.9,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 4.7, partly reliable (71 % of citing works cite only The Fractal Geometry of Nature); reverse 1.9. N 5: Mandelbrot's stable distributions of prices (1963) are the founding paper's starting point. Blend 4.9, so 5.",
+  "references": [],
+  "confidence": "medium",
+  "flags": [
+   "71% of citing works cite only The Fractal Geometry of Nature"
+  ]
+ },
+ {
+  "id": 218,
+  "source": "Self-Organised Criticality",
+  "target": "Econophysics & Sociophysics",
+  "type": "Foundation",
+  "current_strength": 4,
+  "measured": 4.5,
+  "reverse_measured": 4.0,
+  "narrative": 4,
+  "decision": {
+   "strength": 4,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 4.5, reliable; reverse 4.0. N 4: Mantegna & Stanley 1995 cite Bak, Tang & Wiesenfeld 1987, and Bak, Paczuski & Shubik 1997 model a market at criticality; a narrow dependence. Blend 4.25, so 4.",
+  "references": [],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 219,
+  "source": "Complexity Economics",
+  "target": "Econophysics & Sociophysics",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": 7.2,
+  "reverse_measured": 5.3,
+  "narrative": 5,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 7.2, reliable (founding window 1995-2004, top work 2 %); reverse 5.3. N 5: the minority game is built on Arthur's El Farol problem, and the agent-based market models econophysics took up came from the SFI artificial stock market. Blend 6.1, so 6.",
+  "references": [
+   {
+    "cite": "Challet & Zhang 1997, Physica A 246:407",
+    "doi_or_url": "https://doi.org/10.1016/S0378-4371(97)00419-6"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 220,
+  "source": "Network Science",
+  "target": "Econophysics & Sociophysics",
+  "type": "Application",
+  "current_strength": 5,
+  "measured": 7.0,
+  "reverse_measured": 4.4,
+  "narrative": 5,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "M 7.0, reliable (sustained window, top work 12 %); reverse 4.4. N 5: opinion and consensus models on small-world and scale-free networks are a large part of sociophysics (Castellano, Fortunato & Loreto 2009). Blend 6.0, so 6.",
+  "references": [
+   {
+    "cite": "Castellano, Fortunato & Loreto 2009, Rev. Mod. Phys. 81:591",
+    "doi_or_url": "https://doi.org/10.1103/RevModPhys.81.591"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 221,
+  "source": "Autopoiesis & Enactivism",
+  "target": "Embodied & Extended Cognition",
+  "type": "Synthesis",
+  "current_strength": 7,
+  "measured": 7.3,
+  "reverse_measured": 6.9,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Synthesis"
+  },
+  "reasoning": "M 7.3, reliable (top work 39 %), reverse 6.9, equal within the two-point rule. N 7: the enactive strand is one of the four Es (Menary 2010) and The Embodied Mind is cited by Clark & Chalmers 1998. Blend 7.15, so 7.",
+  "references": [],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 222,
+  "source": "Cognitive Science",
+  "target": "Embodied & Extended Cognition",
+  "type": "Critique",
+  "current_strength": 7,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Critique"
+  },
+  "reasoning": "A critique, so N alone: the extended, distributed and behaviour-based camps define themselves against cognition as computation over central representations (Brooks 1991; Hutchins 1995; Clark & Chalmers 1998).",
+  "references": [],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 223,
+  "source": "Dynamic Systems Approach to Development",
+  "target": "Embodied & Extended Cognition",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": 6.1,
+  "reverse_measured": 5.8,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 6.1, reliable (top work 41 %); reverse 5.8. N 6: Clark & Chalmers 1998 cite Thelen & Smith 1994 and van Gelder 1995. Blend 6.05, so 6.",
+  "references": [],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 224,
+  "source": "Artificial Life",
+  "target": "Embodied & Extended Cognition",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": 3.6,
+  "reverse_measured": 4.4,
+  "narrative": 5,
+  "decision": {
+   "strength": 4,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 3.6, reliable and inside the background; reverse 4.4. N 5: Pfeifer & Scheier 1999 build embodied cognitive science on behaviour-based robots and artificial agents. Blend 4.3, so 4: a narrow dependence, drawn as the minor influence it is.",
+  "references": [
+   {
+    "cite": "Pfeifer & Scheier 1999, Understanding Intelligence",
+    "doi_or_url": "https://doi.org/10.7551/mitpress/6979.001.0001"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 225,
+  "source": "Embodied & Extended Cognition",
+  "target": "Predictive Processing",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": 5.9,
+  "reverse_measured": 4.9,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 5.9, reliable; reverse 4.9. N 6: Clark 2013 brings the situated and extended mind into predictive processing. Blend 5.95, so 6.",
+  "references": [],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 226,
+  "source": "Population Genetics",
+  "target": "Cultural Evolution",
+  "type": "Foundation",
+  "current_strength": 8,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 8,
+  "decision": {
+   "strength": 8,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Source a discipline, so no M. N 8: the founding books model cultural transmission as population geneticists model genes (the Cultural Evolution Society's history), and Mesoudi, Whiten & Laland 2006 cite Fisher 1930, Crow & Kimura 1970 and Hartl & Clark.",
+  "references": [],
+  "confidence": "high",
+  "flags": []
+ },
+ {
+  "id": 227,
+  "source": "Evolutionary Game Theory",
+  "target": "Cultural Evolution",
+  "type": "Application",
+  "current_strength": 6,
+  "measured": 5.5,
+  "reverse_measured": 4.1,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "M 5.5, reliable (top work 28 %); reverse 4.1. N 6: Boyd & Richerson 1992 build on Axelrod & Hamilton and evolutionarily stable strategies; the cooperation models of cultural group selection are game-theoretic. Blend 5.75, so 6.",
+  "references": [],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 228,
+  "source": "Population Ecology",
+  "target": "Cultural Evolution",
+  "type": "Application",
+  "current_strength": 5,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "Source a discipline, so no M. N 5: Turchin's cliodynamics applies the population dynamics of his Complex Population Dynamics to history, a strand of the programme.",
+  "references": [],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 229,
+  "source": "Agent-Based Modelling",
+  "target": "Cultural Evolution",
+  "type": "Application",
+  "current_strength": 4,
+  "measured": 3.9,
+  "reverse_measured": 3.3,
+  "narrative": 4,
+  "decision": {
+   "strength": 4,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "M 3.9, reliable and inside the background; reverse 3.3. N 4: agent-based simulation of social and spatial processes (Kohler & Gumerman 2000), cited by Mesoudi et al. 2006. Kept at 4.",
+  "references": [],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 230,
+  "source": "Cultural Evolution",
+  "target": "Extended Evolutionary Synthesis",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": 8.4,
+  "reverse_measured": 6.3,
+  "narrative": 6,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 8.4, reliable (founding window 2007-2016, top work 4 %); reverse 6.3, under the two-point rule. N 6: niche construction came from gene-culture models (Laland, Odling-Smee & Feldman 2000), and Laland et al. 2015 cite Cavalli-Sforza & Feldman 1981, Boyd & Richerson 1985 and cultural niche construction. Blend 7.2, so 7.",
+  "references": [
+   {
+    "cite": "Laland, Odling-Smee & Feldman 2000, Behav. Brain Sci. 23:131",
+    "doi_or_url": "https://doi.org/10.1017/S0140525X00002417"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ }
+]

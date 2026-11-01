@@ -1,0 +1,1851 @@
+{
+ "\"complexity turn\" OR \"complex realism\" OR \"case-based complexity\" OR \"complexity sociology\" OR \"sociology of complexity\" OR (\"complexity theory\" AND (sociology OR \"social science\" OR \"social sciences\"))": {
+  "to1979": {
+   "n": 3,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"case-based complexity\" OR stemmed \"complex realism\" OR stemmed \"complexity sociology\" OR stemmed \"complexity turn\" OR stemmed \"sociology of complexity\" OR (stemmed \"complexity theory\" AND (stemmed \"social science\" OR stemmed \"social sciences\" OR sociology)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2333102621",
+     "year": 1974,
+     "title": "How to Play Two Roles and Survive.",
+     "topic": "Management and Organizational Studies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "role theory",
+      "role conflict",
+      "role overload",
+      "role shifting",
+      "consulting process"
+     ]
+    },
+    {
+     "id": "W257507163",
+     "year": 1979,
+     "title": "Applying the systems approach to urban development",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "transdisciplinarity",
+      "urban development",
+      "sustainability planning",
+      "stakeholder engagement",
+      "learning process"
+     ]
+    },
+    {
+     "id": "W2134687144",
+     "year": 1979,
+     "title": "Political Institutionalization in Primitive Societies: A Hologeistic Analysis",
+     "topic": "Cross-Cultural and Social Analysis",
+     "field": "Social Sciences",
+     "keywords": [
+      "political institutionalization",
+      "political complexity",
+      "primitive society",
+      "class stratification",
+      "social stratification"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"case-based complexity\" OR stemmed \"complex realism\" OR stemmed \"complexity sociology\" OR stemmed \"complexity turn\" OR stemmed \"sociology of complexity\" OR (stemmed \"complexity theory\" AND (stemmed \"social science\" OR stemmed \"social sciences\" OR sociology)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1994801595",
+     "year": 1998,
+     "title": "Complexity theory and the organization: beyond the metaphor",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "organizational behavior",
+      "complex adaptive systems",
+      "agent-based modeling",
+      "organizational change"
+     ]
+    },
+    {
+     "id": "W2109629425",
+     "year": 1997,
+     "title": "Complex Adaptive Systems in the Behavioral and Social Sciences",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex adaptive systems",
+      "complexity theory",
+      "attitude formation",
+      "majority-minority relations",
+      "social networks"
+     ]
+    },
+    {
+     "id": "W2107025690",
+     "year": 1991,
+     "title": "The number of spanning trees in buckminsterfullerene",
+     "topic": "Graph theory and applications",
+     "field": "Mathematics",
+     "keywords": [
+      "spanning trees",
+      "C60",
+      "graph enumeration",
+      "Chinese remainder theorem",
+      "modular arithmetic"
+     ]
+    },
+    {
+     "id": "W2768804785",
+     "year": 1990,
+     "title": "THE SYSTEM RESPONSE ANALYSER: A METHODOLOGY FOR MAN–MACHINE INTERACTION ANALYSIS",
+     "topic": "Human-Automation Interaction and Safety",
+     "field": "Psychology",
+     "keywords": [
+      "human-machine interaction",
+      "socio-technical systems",
+      "driver model",
+      "plant simulation",
+      "human operator modeling"
+     ]
+    },
+    {
+     "id": "W38147484",
+     "year": 1999,
+     "title": "'This Machine Is Obsolete'",
+     "topic": "Music History and Culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Nine Inch Nails",
+      "album analysis",
+      "Closer",
+      "music industry",
+      "canon formation"
+     ]
+    },
+    {
+     "id": "W1561015400",
+     "year": 1997,
+     "title": "Chaos And Complexity: Implications For Psychological Theory And Practice",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "chaos theory",
+      "complexity theory",
+      "nonlinear dynamics",
+      "psychological change",
+      "psychotherapy"
+     ]
+    },
+    {
+     "id": "W4312076236",
+     "year": 1999,
+     "title": "Sociology and Complexity in the Biosocial Paradigm in the XXI",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "complexity",
+      "sociology",
+      "epistemology of social science",
+      "environmental values",
+      "human-environment relationship"
+     ]
+    },
+    {
+     "id": "W2045245192",
+     "year": 1996,
+     "title": "Divided Spaces - Divided School: An Exploration of the Spatial Relations of Social Division",
+     "topic": "Social and Cultural Dynamics",
+     "field": "Social Sciences",
+     "keywords": [
+      "social division",
+      "secondary schools",
+      "school type",
+      "cultural capital",
+      "educational inequality"
+     ]
+    },
+    {
+     "id": "W84413126",
+     "year": 1998,
+     "title": "Complexity and Human Health: The Case for a Transdisciplinary Paradigm",
+     "topic": "Interdisciplinary Research and Collaboration",
+     "field": "Decision Sciences",
+     "keywords": [
+      "transdisciplinary thinking",
+      "complexity theory",
+      "human health",
+      "health social sciences",
+      "nonlinear relationship"
+     ]
+    },
+    {
+     "id": "W2326434314",
+     "year": 1998,
+     "title": "Personality, Creativity, and Aesthetic Preference: Comparing Psychoticism, Sensation Seeking, Schizotypy, and Openness to Experience",
+     "topic": "Creativity in Education and Neuroscience",
+     "field": "Psychology",
+     "keywords": [
+      "creativity",
+      "aesthetic preference",
+      "personality",
+      "psychoticism",
+      "sensation seeking"
+     ]
+    },
+    {
+     "id": "W2057543740",
+     "year": 1999,
+     "title": "Integrating Knowledge and Practice: The Case of Social Work and Social Science",
+     "topic": "Social Work Education and Practice",
+     "field": "Social Sciences",
+     "keywords": [
+      "theory-practice integration",
+      "social work education",
+      "social policy",
+      "grounded theory",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W2032444414",
+     "year": 1999,
+     "title": "Reviews: Complexity Theory and the Social Sciences: An Introduction, David Byrne",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "social sciences",
+      "nonlinear dynamics",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W4255994908",
+     "year": 1996,
+     "title": "Understanding the World as a Heterogeneous Whole: Insights into Systems from Work on Irrigation",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "irrigation systems",
+      "social complexity",
+      "complexity theory",
+      "emergent theory",
+      "relativity"
+     ]
+    },
+    {
+     "id": "W2103815408",
+     "year": 1996,
+     "title": "The Consequences of Chaos: Cleopatra's Sister and Postmodern Historiography.",
+     "topic": "Philosophy, History, and Historiography",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "chaos theory",
+      "postmodern historiography",
+      "Penelope Lively",
+      "causality",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W4238515723",
+     "year": 1997,
+     "title": "Complex adaptive systems in the behavioral and social sciences.",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex adaptive systems",
+      "complexity theory",
+      "attitude formation",
+      "majority-minority relations",
+      "social networks"
+     ]
+    },
+    {
+     "id": "W2050701397",
+     "year": 1996,
+     "title": "Understanding the world as a heterogeneous whole: Insights into systems from work on irrigation",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "irrigation systems",
+      "social complexity",
+      "complexity theory",
+      "emergent theory",
+      "relativity"
+     ]
+    },
+    {
+     "id": "W1501219137",
+     "year": 1998,
+     "title": "The Complexity of Cooperation: Agent-Based Models of Competition and Collaboration",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "cooperation",
+      "competition",
+      "collaboration",
+      "agent-based modeling",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W2155020285",
+     "year": 1996,
+     "title": "Fast generalized minimum-distance decoding of algebraic-geometry and Reed-Solomon codes",
+     "topic": "Coding theory and cryptography",
+     "field": "Computer Science",
+     "keywords": [
+      "generalized minimum distance decoding",
+      "Reed-Solomon codes",
+      "algebraic geometry codes",
+      "soft-decision decoding",
+      "decoding complexity"
+     ]
+    },
+    {
+     "id": "W2039958280",
+     "year": 1994,
+     "title": "Chaos and Complexity Theory for Management",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "chaos theory",
+      "complexity theory",
+      "nonlinear dynamics",
+      "organizations",
+      "social systems"
+     ]
+    },
+    {
+     "id": "W2166618767",
+     "year": 1998,
+     "title": "Multilevel Algorithms for Large‐scope Molecular DynamicsSimulations of Nanostructures on Parallel Computers",
+     "topic": "Parallel Computing and Optimization Techniques",
+     "field": "Computer Science",
+     "keywords": [
+      "multilevel algorithms",
+      "parallel computing",
+      "adaptive load balancing",
+      "curvilinear coordinates",
+      "hierarchical dynamics"
+     ]
+    },
+    {
+     "id": "W1598889997",
+     "year": 1999,
+     "title": "The Selection-Automaton Model of Creativity as Non-Linear System Dynamics - Culturing Creativity in East Asia Examined Using 50 Interviews to Study Culture Impacts on the Insight Process",
+     "topic": "Creativity in Education and Neuroscience",
+     "field": "Psychology",
+     "keywords": [
+      "creativity",
+      "emergence",
+      "East Asian culture",
+      "Japanese culture",
+      "creative performance"
+     ]
+    },
+    {
+     "id": "W577825481",
+     "year": 1999,
+     "title": "Science and Social Science: An Introduction",
+     "topic": "Social Science and Policy Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "philosophy of social science",
+      "objectivity in social science",
+      "natural science methodology",
+      "social constructionism",
+      "interpretive sociology"
+     ]
+    },
+    {
+     "id": "W2407064071",
+     "year": 1998,
+     "title": "Discussion",
+     "topic": "Shoulder Injury and Treatment",
+     "field": "Medicine",
+     "keywords": [
+      "shoulder joint",
+      "shoulder kinematics",
+      "arthrokinematics",
+      "joint modeling",
+      "degrees of freedom"
+     ]
+    },
+    {
+     "id": "W2068515143",
+     "year": 1998,
+     "title": "Planning for sustainability as a learning concept",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability planning",
+      "transdisciplinarity",
+      "learning process",
+      "stakeholder engagement",
+      "sustainable development"
+     ]
+    },
+    {
+     "id": "W1635542106",
+     "year": 1994,
+     "title": "The average case complexity of the parallel prefix problem",
+     "topic": "Complexity and Algorithms in Graphs",
+     "field": "Computer Science",
+     "keywords": [
+      "average-case complexity",
+      "average delay",
+      "confluence",
+      "circuit delay",
+      "threshold functions"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"case-based complexity\" OR stemmed \"complex realism\" OR stemmed \"complexity sociology\" OR stemmed \"complexity turn\" OR stemmed \"sociology of complexity\" OR (stemmed \"complexity theory\" AND (stemmed \"social science\" OR stemmed \"social sciences\" OR sociology)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7125789426",
+     "year": 2026,
+     "title": "A case-based complexity approach to health inequality: Understanding and tracing place-based differences to enhance policy calibration",
+     "topic": "Health disparities and outcomes",
+     "field": "Social Sciences",
+     "keywords": [
+      "health disparities",
+      "place-based health",
+      "socio-spatial processes",
+      "configurational analysis",
+      "multi-level governance"
+     ]
+    },
+    {
+     "id": "W2148573667",
+     "year": 2006,
+     "title": "Quantitative temporal logics over the reals: PSpace and below",
+     "topic": "Logic, Reasoning, and Knowledge",
+     "field": "Computer Science",
+     "keywords": [
+      "metric temporal logic",
+      "PSPACE-completeness",
+      "NP-completeness",
+      "real line",
+      "parameterized complexity"
+     ]
+    },
+    {
+     "id": "W3212464765",
+     "year": 2021,
+     "title": "De-democratization and the Politics of Knowledge: Unpacking the Cultural Marxism Narrative",
+     "topic": "Education, Politics, and Culture Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "de-democratization",
+      "politics of knowledge",
+      "epistemic configurations",
+      "gender studies",
+      "politics of truth"
+     ]
+    },
+    {
+     "id": "W113282148",
+     "year": 2010,
+     "title": "Theories of mathematics education: seeking new frontiers",
+     "topic": "Mathematics Education and Teaching Techniques",
+     "field": "Social Sciences",
+     "keywords": [
+      "theory development",
+      "complexity theory",
+      "neurobiology of mathematics",
+      "mathematical modeling",
+      "critical theory"
+     ]
+    },
+    {
+     "id": "W2032026745",
+     "year": 2014,
+     "title": "An Improvement of Coherence and Validity between CLD and SFD of System Dynamics",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "system dynamics",
+      "causal loop diagrams",
+      "model validation",
+      "population dynamics model",
+      "feedback loops"
+     ]
+    },
+    {
+     "id": "W4386946419",
+     "year": 2023,
+     "title": "JoVE Video Dataset",
+     "topic": "Infant Health and Development",
+     "field": "Health Professions",
+     "keywords": [
+      "maternal attachment",
+      "breastfeeding",
+      "breastfeeding failure",
+      "infant feeding",
+      "parental psychological stress"
+     ]
+    },
+    {
+     "id": "W1965142548",
+     "year": 2007,
+     "title": "Qualitative and quantitative descriptions of glenohumeral motion",
+     "topic": "Shoulder Injury and Treatment",
+     "field": "Medicine",
+     "keywords": [
+      "shoulder joint",
+      "shoulder joint kinematics",
+      "arthrokinematics",
+      "joint modeling",
+      "degrees of freedom"
+     ]
+    },
+    {
+     "id": "W4406210817",
+     "year": 2025,
+     "title": "Toward a Conceptual Framework of Holacracy: Drawing on Institutional Theory and Complexity Theory",
+     "topic": "Management and Organizational Studies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "holacracy",
+      "constitutional governance",
+      "self-managing organizations",
+      "self-organization",
+      "institutional theory"
+     ]
+    },
+    {
+     "id": "W2137102361",
+     "year": 2004,
+     "title": "Bridging the Micro–Macro Divide: A New Basis for Social Science",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "micro-macro link",
+      "autopoiesis",
+      "complexity theory",
+      "social systems",
+      "sociality"
+     ]
+    },
+    {
+     "id": "W4386946353",
+     "year": 2023,
+     "title": "A Common Marmoset Model of Mother-Infant Intervention for Breastfeeding Disorders in the Presence of Paternal Inhibition and Maternal Neglect",
+     "topic": "Breastfeeding Practices and Influences",
+     "field": "Medicine",
+     "keywords": [
+      "Callithrix jacchus",
+      "maternal attachment",
+      "breastfeeding failure",
+      "maternal neglect",
+      "infant feeding"
+     ]
+    },
+    {
+     "id": "W103449534",
+     "year": 2008,
+     "title": "Postscript: a manifesto for a progressive networked urbanism",
+     "topic": "Urban Planning and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "planning theory",
+      "urban planning",
+      "networks",
+      "communicative practices",
+      "environmental improvement"
+     ]
+    },
+    {
+     "id": "W7162787541",
+     "year": 2026,
+     "title": "Simplicity of Human Speech, THE MISCOMMUNICATION TRILOGY, \"The Entropy of Communication, Vol. II\", Part 25",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "language simplification",
+      "planned obsolescence of language",
+      "social networks",
+      "digital communication",
+      "information overload"
+     ]
+    },
+    {
+     "id": "W2282312296",
+     "year": 2012,
+     "title": "Competing realities, diverse needs : an inter-disciplinary approach to religious engagement with HIV prevention and care",
+     "topic": "HIV/AIDS Research and Interventions",
+     "field": "Medicine",
+     "keywords": [
+      "HIV",
+      "religion and HIV",
+      "practical theology",
+      "public health policy",
+      "HIV stigma"
+     ]
+    },
+    {
+     "id": "W2588385380",
+     "year": 2017,
+     "title": "The Complexity Turn",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "complexity theory",
+      "antecedent conditions",
+      "equifinality",
+      "interaction effects",
+      "main effects"
+     ]
+    },
+    {
+     "id": "W4404109430",
+     "year": 2024,
+     "title": "The Revolutionary Potential of Mode 4 Knowledge Production",
+     "topic": "University-Industry-Government Innovation Models",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "transdisciplinary research",
+      "knowledge co-creation",
+      "stakeholder engagement",
+      "research collaboration",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W2988598792",
+     "year": 2019,
+     "title": "THE FLUID COMPLEXITY OF RESIDENTIAL CHOICES IN LATER LIFE",
+     "topic": "Aging, Elder Care, and Social Issues",
+     "field": "Health Professions",
+     "keywords": [
+      "housing choice",
+      "old age",
+      "fluidity",
+      "complexity",
+      "time"
+     ]
+    },
+    {
+     "id": "W4408840799",
+     "year": 2025,
+     "title": "Photographic Transformation",
+     "topic": "Photography and Visual Culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "actor-network theory",
+      "complexity theory",
+      "distributed agency",
+      "relational sociology",
+      "activism"
+     ]
+    },
+    {
+     "id": "W1543275638",
+     "year": 2003,
+     "title": "Maximum-likelihood decoding and integer least-squares: The expected complexity",
+     "topic": "Complexity and Algorithms in Graphs",
+     "field": "Computer Science",
+     "keywords": [
+      "integer least squares",
+      "maximum likelihood decoding",
+      "sphere decoding",
+      "additive noise",
+      "NP-hardness"
+     ]
+    },
+    {
+     "id": "W4415506166",
+     "year": 2005,
+     "title": "The Observation, Inquiry, and Measurement Challenges Surfaced by Complexity Theory",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "measurement challenges",
+      "organizational inquiry",
+      "proxy measures",
+      "knowing subject"
+     ]
+    },
+    {
+     "id": "W2123516383",
+     "year": 2009,
+     "title": "The complexity turn in studies of organisations and leadership: relevance and implications",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity",
+      "organizational complexity",
+      "leadership",
+      "organizational dynamics",
+      "paradox"
+     ]
+    },
+    {
+     "id": "W1929040270",
+     "year": 2014,
+     "title": "Robust Wireless Localization in Harsh Mixed Line-of-Sight/Non-Line-of-Sight Environments",
+     "topic": "Indoor and Outdoor Localization Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "wireless positioning",
+      "cooperative localization",
+      "wireless sensor networks",
+      "cellular networks",
+      "kernel density estimation"
+     ]
+    },
+    {
+     "id": "W2396533627",
+     "year": 2004,
+     "title": "Robust reasoning with agent-based modeling.",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "agent-based modeling",
+      "complexity theory",
+      "chaos theory",
+      "computer simulation",
+      "disciplinary profile"
+     ]
+    },
+    {
+     "id": "W2787092590",
+     "year": 2018,
+     "title": "Resonances Between Social Narrative Theory and Complexity Theory",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "resonance",
+      "chaos theory",
+      "narrative translation",
+      "metanarrative"
+     ]
+    },
+    {
+     "id": "W2914801171",
+     "year": 2019,
+     "title": "The effect of authenticity perceptions and brand equity on brand choice intention",
+     "topic": "Consumer Behavior in Brand Consumption and Identification",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "perceived authenticity",
+      "brand equity",
+      "fuzzy-set qualitative comparative analysis",
+      "customer retention"
+     ]
+    },
+    {
+     "id": "W2589119496",
+     "year": 2017,
+     "title": "Taking the Complexity Turn in Strategic Management Theory and Research",
+     "topic": "Innovation and Knowledge Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "complexity theory",
+      "strategic management theory",
+      "firm heterogeneity",
+      "asymmetric models",
+      "competitive advantage"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"complexity turn\" AND (Urry OR sociology OR social)) OR (\"complex realism\" AND (Byrne OR \"critical realism\" OR Bhaskar)) OR \"case-based complexity\" OR \"complexity sociology\" OR \"sociology of complexity\" OR (\"complexity theory\" AND sociology) OR (complexity AND (\"David Byrne\" OR \"John Urry\" OR Walby OR Castellani) AND (social OR sociology))": {
+  "to1979": {
+   "n": 3,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"case-based complexity\" OR stemmed \"complexity sociology\" OR stemmed \"sociology of complexity\" OR (stemmed \"complex realism\" AND (Bhaskar OR Byrne OR stemmed \"critical realism\")) OR (stemmed \"complexity theory\" AND sociology) OR (stemmed \"complexity turn\" AND (Urry OR social OR sociology)) OR (complexity AND (Castellani OR Walby OR stemmed \"David Byrne\" OR stemmed \"John Urry\") AND (social OR sociology)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2333102621",
+     "year": 1974,
+     "title": "How to Play Two Roles and Survive.",
+     "topic": "Management and Organizational Studies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "role theory",
+      "role conflict",
+      "role overload",
+      "role shifting",
+      "consulting process"
+     ]
+    },
+    {
+     "id": "W257507163",
+     "year": 1979,
+     "title": "Applying the systems approach to urban development",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "transdisciplinarity",
+      "urban development",
+      "sustainability planning",
+      "stakeholder engagement",
+      "learning process"
+     ]
+    },
+    {
+     "id": "W2134687144",
+     "year": 1979,
+     "title": "Political Institutionalization in Primitive Societies: A Hologeistic Analysis",
+     "topic": "Cross-Cultural and Social Analysis",
+     "field": "Social Sciences",
+     "keywords": [
+      "political institutionalization",
+      "political complexity",
+      "primitive society",
+      "class stratification",
+      "social stratification"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 15,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"case-based complexity\" OR stemmed \"complexity sociology\" OR stemmed \"sociology of complexity\" OR (stemmed \"complex realism\" AND (Bhaskar OR Byrne OR stemmed \"critical realism\")) OR (stemmed \"complexity theory\" AND sociology) OR (stemmed \"complexity turn\" AND (Urry OR social OR sociology)) OR (complexity AND (Castellani OR Walby OR stemmed \"David Byrne\" OR stemmed \"John Urry\") AND (social OR sociology)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2109629425",
+     "year": 1997,
+     "title": "Complex Adaptive Systems in the Behavioral and Social Sciences",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex adaptive systems",
+      "complexity theory",
+      "attitude formation",
+      "majority-minority relations",
+      "social networks"
+     ]
+    },
+    {
+     "id": "W2768804785",
+     "year": 1990,
+     "title": "THE SYSTEM RESPONSE ANALYSER: A METHODOLOGY FOR MAN–MACHINE INTERACTION ANALYSIS",
+     "topic": "Human-Automation Interaction and Safety",
+     "field": "Psychology",
+     "keywords": [
+      "human-machine interaction",
+      "socio-technical systems",
+      "driver model",
+      "plant simulation",
+      "human operator modeling"
+     ]
+    },
+    {
+     "id": "W38147484",
+     "year": 1999,
+     "title": "'This Machine Is Obsolete'",
+     "topic": "Music History and Culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Nine Inch Nails",
+      "album analysis",
+      "Closer",
+      "music industry",
+      "canon formation"
+     ]
+    },
+    {
+     "id": "W4312076236",
+     "year": 1999,
+     "title": "Sociology and Complexity in the Biosocial Paradigm in the XXI",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "complexity",
+      "sociology",
+      "epistemology of social science",
+      "environmental values",
+      "human-environment relationship"
+     ]
+    },
+    {
+     "id": "W2045245192",
+     "year": 1996,
+     "title": "Divided Spaces - Divided School: An Exploration of the Spatial Relations of Social Division",
+     "topic": "Social and Cultural Dynamics",
+     "field": "Social Sciences",
+     "keywords": [
+      "social division",
+      "secondary schools",
+      "school type",
+      "cultural capital",
+      "educational inequality"
+     ]
+    },
+    {
+     "id": "W2032444414",
+     "year": 1999,
+     "title": "Reviews: Complexity Theory and the Social Sciences: An Introduction, David Byrne",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "social sciences",
+      "nonlinear dynamics",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W1566263448",
+     "year": 1986,
+     "title": "Patriarchy at Work: Patriarchal and Capitalist Relations in Employment",
+     "topic": "Employment, Labor, and Gender Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "patriarchy",
+      "capitalist patriarchy",
+      "gender relations",
+      "women's employment",
+      "Sylvia Walby"
+     ]
+    },
+    {
+     "id": "W2103815408",
+     "year": 1996,
+     "title": "The Consequences of Chaos: Cleopatra's Sister and Postmodern Historiography.",
+     "topic": "Philosophy, History, and Historiography",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "chaos theory",
+      "postmodern historiography",
+      "Penelope Lively",
+      "causality",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W4238515723",
+     "year": 1997,
+     "title": "Complex adaptive systems in the behavioral and social sciences.",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex adaptive systems",
+      "complexity theory",
+      "attitude formation",
+      "majority-minority relations",
+      "social networks"
+     ]
+    },
+    {
+     "id": "W2092100310",
+     "year": 1999,
+     "title": "Women's Education in Colonial Tamil Nadu, 1900-1930: The Coalescence of Patriarchy and Colonialism",
+     "topic": "Historical Education Studies Worldwide",
+     "field": "Social Sciences",
+     "keywords": [
+      "women's education",
+      "colonialism",
+      "patriarchy",
+      "Madras Presidency",
+      "colonial India"
+     ]
+    },
+    {
+     "id": "W1598889997",
+     "year": 1999,
+     "title": "The Selection-Automaton Model of Creativity as Non-Linear System Dynamics - Culturing Creativity in East Asia Examined Using 50 Interviews to Study Culture Impacts on the Insight Process",
+     "topic": "Creativity in Education and Neuroscience",
+     "field": "Psychology",
+     "keywords": [
+      "creativity",
+      "emergence",
+      "East Asian culture",
+      "Japanese culture",
+      "creative performance"
+     ]
+    },
+    {
+     "id": "W2068515143",
+     "year": 1998,
+     "title": "Planning for sustainability as a learning concept",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability planning",
+      "transdisciplinarity",
+      "learning process",
+      "stakeholder engagement",
+      "sustainable development"
+     ]
+    },
+    {
+     "id": "W2097209307",
+     "year": 1999,
+     "title": "Simulation in Sociology",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "history of simulation",
+      "system dynamics",
+      "cellular automata",
+      "distributed artificial intelligence",
+      "artificial neural networks"
+     ]
+    },
+    {
+     "id": "W1980924475",
+     "year": 1993,
+     "title": "Destabilizing Theory: Contemporary Feminist Debates",
+     "topic": "Feminist Theory and Gender Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "feminist theory",
+      "postmodernism",
+      "poststructuralism",
+      "women's interests",
+      "politics of experience"
+     ]
+    },
+    {
+     "id": "W90489154",
+     "year": 1989,
+     "title": "The System Response Analyser: A Methodology for Man-Machine Interaction Analysis",
+     "topic": "Human-Automation Interaction and Safety",
+     "field": "Psychology",
+     "keywords": [
+      "human-machine interaction",
+      "socio-technical systems",
+      "driver model",
+      "system modeling",
+      "nonlinearity"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"case-based complexity\" OR stemmed \"complexity sociology\" OR stemmed \"sociology of complexity\" OR (stemmed \"complex realism\" AND (Bhaskar OR Byrne OR stemmed \"critical realism\")) OR (stemmed \"complexity theory\" AND sociology) OR (stemmed \"complexity turn\" AND (Urry OR social OR sociology)) OR (complexity AND (Castellani OR Walby OR stemmed \"David Byrne\" OR stemmed \"John Urry\") AND (social OR sociology)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7125789426",
+     "year": 2026,
+     "title": "A case-based complexity approach to health inequality: Understanding and tracing place-based differences to enhance policy calibration",
+     "topic": "Health disparities and outcomes",
+     "field": "Social Sciences",
+     "keywords": [
+      "health disparities",
+      "place-based health",
+      "socio-spatial processes",
+      "configurational analysis",
+      "multi-level governance"
+     ]
+    },
+    {
+     "id": "W7162787541",
+     "year": 2026,
+     "title": "Simplicity of Human Speech, THE MISCOMMUNICATION TRILOGY, \"The Entropy of Communication, Vol. II\", Part 25",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "language simplification",
+      "planned obsolescence of language",
+      "social networks",
+      "digital communication",
+      "information overload"
+     ]
+    },
+    {
+     "id": "W2282312296",
+     "year": 2012,
+     "title": "Competing realities, diverse needs : an inter-disciplinary approach to religious engagement with HIV prevention and care",
+     "topic": "HIV/AIDS Research and Interventions",
+     "field": "Medicine",
+     "keywords": [
+      "HIV",
+      "religion and HIV",
+      "practical theology",
+      "public health policy",
+      "HIV stigma"
+     ]
+    },
+    {
+     "id": "W4393252509",
+     "year": 2023,
+     "title": "Introduction",
+     "topic": "Corporeality, Perception, and Education",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "pedagogy",
+      "mobile methods",
+      "Tim Cresswell",
+      "John Urry"
+     ]
+    },
+    {
+     "id": "W4408840799",
+     "year": 2025,
+     "title": "Photographic Transformation",
+     "topic": "Photography and Visual Culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "actor-network theory",
+      "complexity theory",
+      "distributed agency",
+      "relational sociology",
+      "activism"
+     ]
+    },
+    {
+     "id": "W2396533627",
+     "year": 2004,
+     "title": "Robust reasoning with agent-based modeling.",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "agent-based modeling",
+      "complexity theory",
+      "chaos theory",
+      "computer simulation",
+      "disciplinary profile"
+     ]
+    },
+    {
+     "id": "W2787092590",
+     "year": 2018,
+     "title": "Resonances Between Social Narrative Theory and Complexity Theory",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "resonance",
+      "chaos theory",
+      "narrative translation",
+      "metanarrative"
+     ]
+    },
+    {
+     "id": "W1972250129",
+     "year": 2006,
+     "title": "Understanding New Digital Media",
+     "topic": "Media and Communication Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "complexity theory",
+      "digital media",
+      "medium theory",
+      "digital networks",
+      "global communication"
+     ]
+    },
+    {
+     "id": "W4312619543",
+     "year": 2022,
+     "title": "Series Editor Preface",
+     "topic": "Criminal Justice and Penology",
+     "field": "Social Sciences",
+     "keywords": [
+      "complexity theory",
+      "public theology",
+      "forgiveness",
+      "repentance",
+      "René Girard"
+     ]
+    },
+    {
+     "id": "W2110458246",
+     "year": 2011,
+     "title": "Spirituality and nature in the transformation to a more sustainable world : perspectives of South African change agents",
+     "topic": "Religion, Ecology, and Ethics",
+     "field": "Social Sciences",
+     "keywords": [
+      "human-nature disconnection",
+      "sustainable development",
+      "anthropocentrism",
+      "indigenous knowledge",
+      "spiritual practice"
+     ]
+    },
+    {
+     "id": "W2953447181",
+     "year": 2019,
+     "title": "Ideologies of Self-Organisation",
+     "topic": "Anarchism and Radical Politics",
+     "field": "Social Sciences",
+     "keywords": [
+      "self-organization",
+      "social order",
+      "Friedrich Hayek",
+      "complexity theory",
+      "anarchism"
+     ]
+    },
+    {
+     "id": "W2966680262",
+     "year": 2018,
+     "title": "Integrative Sociological Theories and Crisis Social Management: on theWay to Theoretical – Practical Synthetic Conception",
+     "topic": "Contemporary Sociological Theory and Practice",
+     "field": "Social Sciences",
+     "keywords": [
+      "complexity theory",
+      "network paradigm",
+      "social technology",
+      "social tensions",
+      "holistic approach"
+     ]
+    },
+    {
+     "id": "W7162690843",
+     "year": 2026,
+     "title": "The Linguistic Entropy, THE MISCOMMUNICATION TRILOGY, \"The Entropy of Communication, Vol. II\", Part 23",
+     "topic": "Media, Communication, and Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "linguistic entropy",
+      "Shannon entropy",
+      "communication",
+      "noise",
+      "meaning"
+     ]
+    },
+    {
+     "id": "W4308885738",
+     "year": 2022,
+     "title": "Lessons from pragmatism: Organizational learning as resolving tensions at work",
+     "topic": "Organizational Learning and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "organizational learning",
+      "pragmatism",
+      "John Dewey",
+      "symbolic interactionism",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W4414051414",
+     "year": 2025,
+     "title": "Is the 'Jungle' Really a Symbol of Chaos? A Response to Satirical Dismissals of Social Science",
+     "topic": "Contemporary Sociological Theory and Practice",
+     "field": "Social Sciences",
+     "keywords": [
+      "complexity",
+      "social order",
+      "Thomas Hobbes",
+      "Émile Durkheim",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W2186337435",
+     "year": 2012,
+     "title": "Integrating Relative Standing and Market Discipline: A Complexity Theory Perspective of Post-Merger and Acquisition Executive Departure",
+     "topic": "Corporate Finance and Governance",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "mergers and acquisitions",
+      "executive departure",
+      "top management teams",
+      "relative standing",
+      "market discipline"
+     ]
+    },
+    {
+     "id": "W4285195992",
+     "year": 2022,
+     "title": "Philanthropy in Sustainable Urban Development: A Systems Perspective",
+     "topic": "Nonprofit Sector and Volunteering",
+     "field": "Social Sciences",
+     "keywords": [
+      "philanthropy",
+      "philanthropic foundations",
+      "sustainable urban development",
+      "organizational ecology"
+     ]
+    },
+    {
+     "id": "W2152718499",
+     "year": 2013,
+     "title": "Field Analysis in Cultural Sociology",
+     "topic": "Social and Cultural Dynamics",
+     "field": "Social Sciences",
+     "keywords": [
+      "field analysis",
+      "Pierre Bourdieu",
+      "field theory",
+      "distinction",
+      "comparative analysis"
+     ]
+    },
+    {
+     "id": "W1863542382",
+     "year": 2007,
+     "title": "Complexity Theory",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "cultural systems",
+      "adaptive systems",
+      "self-organizing systems",
+      "emergence"
+     ]
+    },
+    {
+     "id": "W4399332817",
+     "year": 2024,
+     "title": "Special Issue on Realist Complexity: An Introduction",
+     "topic": "Critical Realism in Sociology",
+     "field": "Social Sciences",
+     "keywords": [
+      "critical realism",
+      "complexity",
+      "complexity science"
+     ]
+    },
+    {
+     "id": "W3196353031",
+     "year": 2021,
+     "title": "Donor Love Will Tear Us Apart: How Complexity and Learning Marginalize Accountability in Peacebuilding Interventions",
+     "topic": "Peacebuilding and International Security",
+     "field": "Social Sciences",
+     "keywords": [
+      "peacebuilding",
+      "complexity theory",
+      "systems thinking",
+      "accountability",
+      "professional knowledge"
+     ]
+    },
+    {
+     "id": "W2037174208",
+     "year": 2006,
+     "title": "Complexity and Healing Relationships",
+     "topic": "Patient-Provider Communication in Healthcare",
+     "field": "Health Professions",
+     "keywords": [
+      "relationship-centered care",
+      "healing relationships",
+      "physician-patient relationship",
+      "patient-centered care",
+      "interpersonal and communication skills"
+     ]
+    },
+    {
+     "id": "W4387401602",
+     "year": 2023,
+     "title": "Extending the Scope of Multidisciplinary Research on Undercover Policing",
+     "topic": "Policing Practices and Perceptions",
+     "field": "Social Sciences",
+     "keywords": [
+      "undercover policing",
+      "covert policing",
+      "multidisciplinary research",
+      "police legitimacy",
+      "police-citizen interaction"
+     ]
+    },
+    {
+     "id": "W4232127339",
+     "year": 2020,
+     "title": "Leadership Across Boundaries",
+     "topic": "Leadership and Management in Organizations",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "leadership theory",
+      "aporia",
+      "pluralism",
+      "complexity theory",
+      "following"
+     ]
+    },
+    {
+     "id": "W4250524723",
+     "year": 2018,
+     "title": "Following",
+     "topic": "Contemporary Sociological Theory and Practice",
+     "field": "Social Sciences",
+     "keywords": [
+      "mobilities paradigm",
+      "complexity theory",
+      "transition theory",
+      "social practice theory",
+      "climate change mitigation"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"complexity turn\" AND (Urry OR sociology OR social)) OR (\"complex realism\" AND (Byrne OR \"critical realism\" OR Bhaskar)) OR \"case-based complexity\" OR \"complexity sociology\" OR \"sociology of complexity\" OR ((\"complexity theory\" AND sociology AND (Byrne OR Urry OR Walby OR Castellani OR \"critical realism\" OR \"social theory\" OR \"case-based\")) NOT (organizational OR organisational OR leadership)) OR ((\"complexity theory\" OR \"complex systems\" OR \"complexity turn\" OR \"complex realism\") AND (\"David Byrne\" OR \"John Urry\" OR Walby OR Castellani))": {
+  "to1979": {
+   "n": 2,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"case-based complexity\" OR stemmed \"complexity sociology\" OR stemmed \"sociology of complexity\" OR (stemmed \"complexity theory\" AND sociology AND (Byrne OR Castellani OR Urry OR Walby OR stemmed \"case-based\" OR stemmed \"critical realism\" OR stemmed \"social theory\") NOT (leadership OR organisational OR organizational)) OR (stemmed \"complex realism\" AND (Bhaskar OR Byrne OR stemmed \"critical realism\")) OR (stemmed \"complexity turn\" AND (Urry OR social OR sociology)) OR ((Castellani OR Walby OR stemmed \"David Byrne\" OR stemmed \"John Urry\") AND (stemmed \"complex realism\" OR stemmed \"complex systems\" OR stemmed \"complexity theory\" OR stemmed \"complexity turn\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W257507163",
+     "year": 1979,
+     "title": "Applying the systems approach to urban development",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "transdisciplinarity",
+      "urban development",
+      "sustainability planning",
+      "stakeholder engagement",
+      "learning process"
+     ]
+    },
+    {
+     "id": "W2134687144",
+     "year": 1979,
+     "title": "Political Institutionalization in Primitive Societies: A Hologeistic Analysis",
+     "topic": "Cross-Cultural and Social Analysis",
+     "field": "Social Sciences",
+     "keywords": [
+      "political institutionalization",
+      "political complexity",
+      "primitive society",
+      "class stratification",
+      "social stratification"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 6,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"case-based complexity\" OR stemmed \"complexity sociology\" OR stemmed \"sociology of complexity\" OR (stemmed \"complexity theory\" AND sociology AND (Byrne OR Castellani OR Urry OR Walby OR stemmed \"case-based\" OR stemmed \"critical realism\" OR stemmed \"social theory\") NOT (leadership OR organisational OR organizational)) OR (stemmed \"complex realism\" AND (Bhaskar OR Byrne OR stemmed \"critical realism\")) OR (stemmed \"complexity turn\" AND (Urry OR social OR sociology)) OR ((Castellani OR Walby OR stemmed \"David Byrne\" OR stemmed \"John Urry\") AND (stemmed \"complex realism\" OR stemmed \"complex systems\" OR stemmed \"complexity theory\" OR stemmed \"complexity turn\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2768804785",
+     "year": 1990,
+     "title": "THE SYSTEM RESPONSE ANALYSER: A METHODOLOGY FOR MAN–MACHINE INTERACTION ANALYSIS",
+     "topic": "Human-Automation Interaction and Safety",
+     "field": "Psychology",
+     "keywords": [
+      "human-machine interaction",
+      "socio-technical systems",
+      "driver model",
+      "plant simulation",
+      "human operator modeling"
+     ]
+    },
+    {
+     "id": "W38147484",
+     "year": 1999,
+     "title": "'This Machine Is Obsolete'",
+     "topic": "Music History and Culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Nine Inch Nails",
+      "album analysis",
+      "Closer",
+      "music industry",
+      "canon formation"
+     ]
+    },
+    {
+     "id": "W4312076236",
+     "year": 1999,
+     "title": "Sociology and Complexity in the Biosocial Paradigm in the XXI",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "complexity",
+      "sociology",
+      "epistemology of social science",
+      "environmental values",
+      "human-environment relationship"
+     ]
+    },
+    {
+     "id": "W2032444414",
+     "year": 1999,
+     "title": "Reviews: Complexity Theory and the Social Sciences: An Introduction, David Byrne",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "social sciences",
+      "nonlinear dynamics",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W2068515143",
+     "year": 1998,
+     "title": "Planning for sustainability as a learning concept",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability planning",
+      "transdisciplinarity",
+      "learning process",
+      "stakeholder engagement",
+      "sustainable development"
+     ]
+    },
+    {
+     "id": "W90489154",
+     "year": 1989,
+     "title": "The System Response Analyser: A Methodology for Man-Machine Interaction Analysis",
+     "topic": "Human-Automation Interaction and Safety",
+     "field": "Psychology",
+     "keywords": [
+      "human-machine interaction",
+      "socio-technical systems",
+      "driver model",
+      "system modeling",
+      "nonlinearity"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"case-based complexity\" OR stemmed \"complexity sociology\" OR stemmed \"sociology of complexity\" OR (stemmed \"complexity theory\" AND sociology AND (Byrne OR Castellani OR Urry OR Walby OR stemmed \"case-based\" OR stemmed \"critical realism\" OR stemmed \"social theory\") NOT (leadership OR organisational OR organizational)) OR (stemmed \"complex realism\" AND (Bhaskar OR Byrne OR stemmed \"critical realism\")) OR (stemmed \"complexity turn\" AND (Urry OR social OR sociology)) OR ((Castellani OR Walby OR stemmed \"David Byrne\" OR stemmed \"John Urry\") AND (stemmed \"complex realism\" OR stemmed \"complex systems\" OR stemmed \"complexity theory\" OR stemmed \"complexity turn\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7125789426",
+     "year": 2026,
+     "title": "A case-based complexity approach to health inequality: Understanding and tracing place-based differences to enhance policy calibration",
+     "topic": "Health disparities and outcomes",
+     "field": "Social Sciences",
+     "keywords": [
+      "health disparities",
+      "place-based health",
+      "socio-spatial processes",
+      "configurational analysis",
+      "multi-level governance"
+     ]
+    },
+    {
+     "id": "W4393252509",
+     "year": 2023,
+     "title": "Introduction",
+     "topic": "Corporeality, Perception, and Education",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "pedagogy",
+      "mobile methods",
+      "Tim Cresswell",
+      "John Urry"
+     ]
+    },
+    {
+     "id": "W1972250129",
+     "year": 2006,
+     "title": "Understanding New Digital Media",
+     "topic": "Media and Communication Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "complexity theory",
+      "digital media",
+      "medium theory",
+      "digital networks",
+      "global communication"
+     ]
+    },
+    {
+     "id": "W4399332817",
+     "year": 2024,
+     "title": "Special Issue on Realist Complexity: An Introduction",
+     "topic": "Critical Realism in Sociology",
+     "field": "Social Sciences",
+     "keywords": [
+      "critical realism",
+      "complexity",
+      "complexity science"
+     ]
+    },
+    {
+     "id": "W4387401602",
+     "year": 2023,
+     "title": "Extending the Scope of Multidisciplinary Research on Undercover Policing",
+     "topic": "Policing Practices and Perceptions",
+     "field": "Social Sciences",
+     "keywords": [
+      "undercover policing",
+      "covert policing",
+      "multidisciplinary research",
+      "police legitimacy",
+      "police-citizen interaction"
+     ]
+    },
+    {
+     "id": "W1621947318",
+     "year": 2009,
+     "title": "Cars, Climates and Subjectivity: Car Sharing and Resisting Hegemonic Automobile Culture?",
+     "topic": "Transportation and Mobility Innovations",
+     "field": "Engineering",
+     "keywords": [
+      "car sharing",
+      "car culture",
+      "automobility",
+      "climate change",
+      "hegemony"
+     ]
+    },
+    {
+     "id": "W3021503085",
+     "year": 2009,
+     "title": "Sociology and Complexity Science",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "computational sociology",
+      "sociocybernetics",
+      "assemblage"
+     ]
+    },
+    {
+     "id": "W2137486586",
+     "year": 2014,
+     "title": "When Complexity Theory Meets Critical Realism: A Platform for Research on Initial Teacher Education.",
+     "topic": "Teacher Education and Leadership Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "complexity theory",
+      "critical realism",
+      "initial teacher education",
+      "teacher education research",
+      "complex systems"
+     ]
+    },
+    {
+     "id": "W4401642458",
+     "year": 2024,
+     "title": "The Great Reset as a Realistic Utopia—A Critical Stance from Critical Realism and Complex Systems Theory",
+     "topic": "Critical Realism in Sociology",
+     "field": "Social Sciences",
+     "keywords": [
+      "Great Reset",
+      "World Economic Forum",
+      "realistic utopia",
+      "critical realism",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W622823963",
+     "year": 2021,
+     "title": "Approaches to Social Enquiry: Advancing Knowledge",
+     "topic": "Social Science and Policy Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "social investigation",
+      "research paradigms",
+      "research strategies",
+      "inductive reasoning",
+      "deductive reasoning"
+     ]
+    },
+    {
+     "id": "W2610396656",
+     "year": 2017,
+     "title": "Policy implementation in inclusive education: a complexity perspective",
+     "topic": "Global Educational Policies and Reforms",
+     "field": "Social Sciences",
+     "keywords": [
+      "inclusive education",
+      "policy implementation",
+      "complexity theory",
+      "behavioral public policy",
+      "mainstream secondary schools"
+     ]
+    },
+    {
+     "id": "W4400229093",
+     "year": 2024,
+     "title": "A complex systems lens can help us understand drivers of emerging challenges in work and health",
+     "topic": "Workplace Health and Well-being",
+     "field": "Health Professions",
+     "keywords": [
+      "work and health",
+      "complex adaptive systems",
+      "precarious employment",
+      "long working hours",
+      "migrant work"
+     ]
+    },
+    {
+     "id": "W82404552",
+     "year": 2016,
+     "title": "Soziologie als modus operandi. Wie interdisziplinaritätsfähig ist die Soziologie",
+     "topic": "Interdisciplinary Research and Collaboration",
+     "field": "Decision Sciences",
+     "keywords": [
+      "crisis of sociology",
+      "interdisciplinary research",
+      "sociological methodology",
+      "disciplinary practices",
+      "micro-macro distinction"
+     ]
+    },
+    {
+     "id": "W4390943604",
+     "year": 2021,
+     "title": "Case-Based Complexity : A Data Mining Vocabulary",
+     "topic": "Data Mining Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "case-based reasoning",
+      "complexity measures"
+     ]
+    },
+    {
+     "id": "W4399562434",
+     "year": 2024,
+     "title": "Getting philosophically real",
+     "topic": "Critical Realism in Sociology",
+     "field": "Social Sciences",
+     "keywords": [
+      "social complexity",
+      "Roy Bhaskar",
+      "Margaret Archer",
+      "philosophy of social science"
+     ]
+    },
+    {
+     "id": "W2358213746",
+     "year": 2014,
+     "title": "Social Computing and Its Application to the Study of Collective Behaviors of Public Safety:Progress and Prospect",
+     "topic": "Complex Network Analysis Techniques",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "social computing",
+      "collective behavior",
+      "public safety",
+      "complex networks",
+      "complexity science"
+     ]
+    },
+    {
+     "id": "W4249825272",
+     "year": 2000,
+     "title": "Sokal, Chaos and the Way Forward?",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Alan Sokal",
+      "postmodernism",
+      "social constructivism",
+      "scientific rigor",
+      "critique of social science"
+     ]
+    },
+    {
+     "id": "W396874672",
+     "year": 2002,
+     "title": "Complexity Theory and the Social Sciences",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "chaos theory",
+      "social research",
+      "urban studies",
+      "education"
+     ]
+    },
+    {
+     "id": "W174220415",
+     "year": 2014,
+     "title": "Estimating Case Base Complexity Using Fractal Dimension",
+     "topic": "Machine Learning and Data Classification",
+     "field": "Computer Science",
+     "keywords": [
+      "fractal dimension",
+      "case-based reasoning",
+      "decision boundaries",
+      "classification accuracy",
+      "complexity measures"
+     ]
+    },
+    {
+     "id": "W4235577455",
+     "year": 2000,
+     "title": "WILL COMPLEXITY TURN ECONOMICS INTO SOCIOLOGY?",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "complexity",
+      "complexity theory",
+      "economics",
+      "sociology",
+      "chaos theory"
+     ]
+    },
+    {
+     "id": "W4229070943",
+     "year": 2022,
+     "title": "Case-based complexity: within-case time variation and temporal casing",
+     "topic": "Qualitative Comparative Analysis Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "social dynamics",
+      "causal complexity",
+      "social complexity",
+      "megaprojects",
+      "qualitative time"
+     ]
+    },
+    {
+     "id": "W4286111063",
+     "year": 2022,
+     "title": "The complexity frame of reference and action",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "critical realism",
+      "Capitalocene",
+      "complexity theory",
+      "hierarchy",
+      "structure"
+     ]
+    },
+    {
+     "id": "W4206454569",
+     "year": 2022,
+     "title": "References",
+     "topic": "Education and Vocational Training",
+     "field": "Social Sciences",
+     "keywords": [
+      "out-of-school learning",
+      "youth learning",
+      "participatory action research",
+      "lived space",
+      "place-based research"
+     ]
+    },
+    {
+     "id": "W7218918635",
+     "year": 2018,
+     "title": "Globalização, complexidade e teoria social",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "globalization",
+      "complexity theory",
+      "social theory",
+      "global complexity",
+      "systems theory"
+     ]
+    },
+    {
+     "id": "W1522738824",
+     "year": 2007,
+     "title": "The Future of Childhood: Towards the Interdisciplinary Study of Children",
+     "topic": "Children's Rights and Participation",
+     "field": "Social Sciences",
+     "keywords": [
+      "future of childhood",
+      "childhood studies",
+      "nature-culture divide",
+      "globalization",
+      "technology and childhood"
+     ]
+    }
+   ]
+  }
+ }
+}

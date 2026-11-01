@@ -1,0 +1,1031 @@
+{
+ "\"general system theory\" OR \"general systems theory\" OR \"general systems research\" OR \"general theory of systems\" OR \"Society for General Systems Research\"": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"Society for General Systems Research\" OR stemmed \"general system theory\" OR stemmed \"general systems research\" OR stemmed \"general systems theory\" OR stemmed \"general theory of systems\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1969352709",
+     "year": 1975,
+     "title": "Interprocess communication systems",
+     "topic": "Distributed systems and fault tolerance",
+     "field": "Computer Science",
+     "keywords": [
+      "interprocess communication",
+      "distributed systems",
+      "existence theorems",
+      "hierarchical systems",
+      "general systems theory"
+     ]
+    },
+    {
+     "id": "W1971048996",
+     "year": 1975,
+     "title": "The meaning and significance of general system theory",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "general systems theory",
+      "integrated science",
+      "interdisciplinary research",
+      "system level",
+      "system types"
+     ]
+    },
+    {
+     "id": "W4302334370",
+     "year": 1966,
+     "title": "General Systems Theory and Psychoanalysis",
+     "topic": "Psychoanalysis and Psychopathology Research",
+     "field": "Psychology",
+     "keywords": [
+      "general systems theory",
+      "psychoanalysis",
+      "systems theory",
+      "psychoanalytic theory"
+     ]
+    },
+    {
+     "id": "W4246498173",
+     "year": 1975,
+     "title": "A Review of: “FOUNDATIONS OF GENERAL SYSTEMS THEORY (in Russian)”, by V. N. Sadovsky. Izd. Nauka, Moscow, 1974. 279 pages,",
+     "topic": "Diverse Interdisciplinary Research Studies",
+     "field": "Computer Science",
+     "keywords": [
+      "general systems theory"
+     ]
+    },
+    {
+     "id": "W2012196110",
+     "year": 1974,
+     "title": "Social Indicators for Analysis of Family Needs Related to the Life Cycle",
+     "topic": "Family Dynamics and Relationships",
+     "field": "Social Sciences",
+     "keywords": [
+      "family needs",
+      "life cycle",
+      "social indicators",
+      "nuclear family",
+      "family and society"
+     ]
+    },
+    {
+     "id": "W1479898862",
+     "year": 1976,
+     "title": "THE ARCHITECTURE OF REQUISITE VARIETY:",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "requisite variety",
+      "management control",
+      "cybernetics",
+      "general systems theory",
+      "control system design"
+     ]
+    },
+    {
+     "id": "W650285125",
+     "year": 1976,
+     "title": "ENERGY METHODOLOGIES FOR ASSESSING THE REGIONAL ROLE OF TRANSPORTATION SYSTEMS AND FOR EVALUATING ENVIRONMENTAL ECONOMIC TRADEOFFS",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "energy analysis",
+      "transport systems",
+      "fuel shortage",
+      "fuel prices",
+      "highway construction costs"
+     ]
+    },
+    {
+     "id": "W2050312946",
+     "year": 1978,
+     "title": "The McMaster Model of Family Functioning",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "family functioning",
+      "family therapy",
+      "general systems theory",
+      "family structure",
+      "family organization"
+     ]
+    },
+    {
+     "id": "W2409001772",
+     "year": 1972,
+     "title": "Phenomenology and General Systems Theory as Methods in Psychotherapy",
+     "topic": "Phenomenology and Existential Philosophy",
+     "field": "Psychology",
+     "keywords": [
+      "phenomenology",
+      "general systems theory",
+      "psychotherapy methods",
+      "psychotherapy theory"
+     ]
+    },
+    {
+     "id": "W2460810742",
+     "year": 1978,
+     "title": "Towards a Scientific Theory of Pedagogy",
+     "topic": "Educational theories and practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "teaching principles",
+      "general systems theory",
+      "teaching and learning methods"
+     ]
+    },
+    {
+     "id": "W224901465",
+     "year": 1970,
+     "title": "The Nature of Living Systems: An Exposition of the Basic Concepts in General Systems Theory.",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biological systems",
+      "general systems theory",
+      "nature of life",
+      "organismic theory"
+     ]
+    },
+    {
+     "id": "W2051024582",
+     "year": 1973,
+     "title": "An introduction to hierarchical systems theory",
+     "topic": "Advanced Control Systems Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "system decomposition",
+      "subsystem coordination",
+      "complexity",
+      "optimization",
+      "social systems"
+     ]
+    },
+    {
+     "id": "W2009751176",
+     "year": 1974,
+     "title": "A GENERAL SYSTEMS THEORY FOR STUDIES IN CYBERNETICS AND AUTOMATION—PART II",
+     "topic": "Diverse Interdisciplinary Research Studies",
+     "field": "Computer Science",
+     "keywords": [
+      "general systems theory",
+      "cybernetics",
+      "automation",
+      "automata",
+      "knowledge structure"
+     ]
+    },
+    {
+     "id": "W2142763092",
+     "year": 1976,
+     "title": "Computer performance measurement and evaluation methods : analysis and applications",
+     "topic": "Software System Performance and Reliability",
+     "field": "Computer Science",
+     "keywords": [
+      "computer performance evaluation",
+      "performance evaluation",
+      "P-model",
+      "general systems theory",
+      "performance indicators"
+     ]
+    },
+    {
+     "id": "W2107663905",
+     "year": 1978,
+     "title": "Review of: “APPLIED GENERAL SYSTEMS RESEARCH”: Recent Developments and Trends, edited by George J. Klir, Plenum Press, New York, 1978, 1020 pp.",
+     "topic": "Diverse Interdisciplinary Research Studies",
+     "field": "Computer Science",
+     "keywords": [
+      "general systems theory",
+      "systems science",
+      "research trends"
+     ]
+    },
+    {
+     "id": "W4241272588",
+     "year": 1978,
+     "title": "Game Theory's Wartime Connections and the Study of Industrial Conflict",
+     "topic": "Game Theory and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "game theory",
+      "labor disputes",
+      "collective bargaining",
+      "labor relations",
+      "World War II"
+     ]
+    },
+    {
+     "id": "W2810729948",
+     "year": 1975,
+     "title": "The Cybernetic Analysis of Human Population Growth",
+     "topic": "Insurance, Mortality, Demography, Risk Management",
+     "field": "Social Sciences",
+     "keywords": [
+      "human population growth",
+      "population dynamics",
+      "population theory",
+      "cybernetics",
+      "general systems theory"
+     ]
+    },
+    {
+     "id": "W1968213170",
+     "year": 1977,
+     "title": "General systems problem solving packages",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "heuristic methods"
+     ]
+    },
+    {
+     "id": "W2111070025",
+     "year": 1963,
+     "title": "Systems Concept of Stimulus",
+     "topic": "Motor Control and Adaptation",
+     "field": "Neuroscience",
+     "keywords": [
+      "general systems theory",
+      "controlled variables"
+     ]
+    },
+    {
+     "id": "W99902868",
+     "year": 1976,
+     "title": "General Systems Theory and Community Mental Health: A View from the Boiler Room",
+     "topic": "Psychiatric care and mental health services",
+     "field": "Psychology",
+     "keywords": [
+      "general systems theory",
+      "community mental health",
+      "mental health care organization"
+     ]
+    },
+    {
+     "id": "W2918257542",
+     "year": 1967,
+     "title": "New Directions in General Theory of Systems",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "general systems theory",
+      "systems theory"
+     ]
+    },
+    {
+     "id": "W4251809308",
+     "year": 1972,
+     "title": "General Systems Theory: Applications for Organization and Management",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "general systems theory",
+      "organizational theory",
+      "management"
+     ]
+    },
+    {
+     "id": "W4232450867",
+     "year": 1973,
+     "title": "Epistemology as General Systems Theory: An Approach to the Design of Complex Decision-Making Experiments",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "epistemology",
+      "general systems theory",
+      "complex decision-making",
+      "experimental design"
+     ]
+    },
+    {
+     "id": "W2166704766",
+     "year": 1975,
+     "title": "University education in future studies— a mark III critique: Part II",
+     "topic": "Scientific Research and Philosophical Inquiry",
+     "field": "Computer Science",
+     "keywords": [
+      "futures studies",
+      "university courses",
+      "technology forecasting",
+      "policy science",
+      "peace studies"
+     ]
+    },
+    {
+     "id": "W2059347482",
+     "year": 1979,
+     "title": "MBO, political rationality and information inductance",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "management by objectives",
+      "political rationality",
+      "public sector management",
+      "federal agencies",
+      "political strategy"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"Society for General Systems Research\" OR stemmed \"general system theory\" OR stemmed \"general systems research\" OR stemmed \"general systems theory\" OR stemmed \"general theory of systems\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2093275227",
+     "year": 1993,
+     "title": "SYSTEMS DECOMPOSITION AND COUPLING",
+     "topic": "Systems Engineering Methodologies and Applications",
+     "field": "Engineering",
+     "keywords": [
+      "subsystem coupling",
+      "model validation",
+      "general systems theory",
+      "complex systems modeling",
+      "subsystem integration"
+     ]
+    },
+    {
+     "id": "W2465433952",
+     "year": 1999,
+     "title": "Le Tout et les parties : Addition, reproduction, création",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "part-whole relations",
+      "reductionism",
+      "fractal geometry",
+      "self-similarity",
+      "complex systems"
+     ]
+    },
+    {
+     "id": "W1987233371",
+     "year": 1996,
+     "title": "DSS AS AN APPLICATION OF GENERAL SYSTEMS THEORY",
+     "topic": "Decision Support System Applications",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "decision support system",
+      "general systems theory",
+      "systems theory",
+      "DSS development",
+      "system model"
+     ]
+    },
+    {
+     "id": "W2033277913",
+     "year": 1992,
+     "title": "Eleven theses of general systems theory (GST)",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "general systems theory",
+      "systems thinking",
+      "theory development",
+      "philosophy of systems"
+     ]
+    },
+    {
+     "id": "W411031731",
+     "year": 1992,
+     "title": "Toward Better Theory and Practice",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "general systems theory",
+      "organized complexity",
+      "Mary Parker Follett",
+      "Ludwig von Bertalanffy",
+      "industrial systems"
+     ]
+    },
+    {
+     "id": "W1654804348",
+     "year": 1981,
+     "title": "Inertial surveying technology",
+     "topic": "Inertial Sensor and Navigation",
+     "field": "Engineering",
+     "keywords": [
+      "gravity field determination",
+      "positioning",
+      "accelerometer",
+      "gyroscope",
+      "inertial navigation"
+     ]
+    },
+    {
+     "id": "W2102429861",
+     "year": 1982,
+     "title": "Consultation Issues on a Cancer Ward: The Hidden Agenda",
+     "topic": "Healthcare Systems and Technology",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "consultation",
+      "hidden agendas",
+      "oncology ward",
+      "oncology unit",
+      "patient autonomy"
+     ]
+    },
+    {
+     "id": "W2317716628",
+     "year": 1985,
+     "title": "Public Sector Management, Systems, and Ethics.",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "public administration",
+      "organizational redesign",
+      "general systems theory",
+      "requisite variety",
+      "organizational crisis"
+     ]
+    },
+    {
+     "id": "W88049935",
+     "year": 1982,
+     "title": "How Do External Factors Influence School District Management: A Preliminary Inquiry.",
+     "topic": "Educational Leadership and Practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "school district administration",
+      "external environmental factors",
+      "general systems theory",
+      "superintendents",
+      "administrator selection"
+     ]
+    },
+    {
+     "id": "W302960995",
+     "year": 1988,
+     "title": "Technology Assessment in Ship Production (The National Shipbuilding Research Program)",
+     "topic": "Technology Assessment and Management",
+     "field": "Engineering",
+     "keywords": [
+      "technology assessment",
+      "shipbuilding",
+      "National Shipbuilding Research Program",
+      "general systems theory",
+      "technology policy evaluation"
+     ]
+    },
+    {
+     "id": "W4312912639",
+     "year": 1991,
+     "title": "Mutual Causality in Buddhism and General Systems Theory: The Dharma of Natural Systems",
+     "topic": "Indian and Buddhist Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "mutual causality",
+      "Buddhism",
+      "general systems theory",
+      "dharma",
+      "natural systems"
+     ]
+    },
+    {
+     "id": "W960259308",
+     "year": 1988,
+     "title": "Introduction",
+     "topic": "Political Science Research and Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "state",
+      "state theory",
+      "political sociology",
+      "structural functionalism",
+      "systemic paradigm"
+     ]
+    },
+    {
+     "id": "W179705604",
+     "year": 1995,
+     "title": "Frontiers of Efficiency Research",
+     "topic": "Efficiency Analysis Using DEA",
+     "field": "Decision Sciences",
+     "keywords": [
+      "efficiency measurement",
+      "data envelopment analysis",
+      "Pareto optimality",
+      "input-output systems",
+      "general systems theory"
+     ]
+    },
+    {
+     "id": "W16419058",
+     "year": 1988,
+     "title": "A Note on Ehrenpreis' Fundamental Principle on a Symmetric Space",
+     "topic": "Mathematical and Theoretical Analysis",
+     "field": "Mathematics",
+     "keywords": [
+      "symmetric spaces",
+      "Riemannian symmetric spaces",
+      "hyperfunctions",
+      "Paley-Wiener theorem",
+      "dual spaces"
+     ]
+    },
+    {
+     "id": "W2738351665",
+     "year": 1982,
+     "title": "Book Review: Management of Health Services",
+     "topic": "Healthcare Systems and Practices",
+     "field": "Health Professions",
+     "keywords": [
+      "health care delivery systems",
+      "health management",
+      "general systems theory",
+      "health care legislation",
+      "health care financing"
+     ]
+    },
+    {
+     "id": "W2086446840",
+     "year": 1993,
+     "title": "Categorical Methods in General Systems Theory and Linked Time Systems Series",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "general systems theory",
+      "category theory"
+     ]
+    },
+    {
+     "id": "W94453472",
+     "year": 1998,
+     "title": "General Systems Theory Underlies Postformal Thought",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "general systems theory",
+      "postformal thought",
+      "adult cognitive development",
+      "adult development",
+      "complex systems"
+     ]
+    },
+    {
+     "id": "W2073721537",
+     "year": 1988,
+     "title": "Strategies for developing general systems theories",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "general systems theory",
+      "isomorphism",
+      "heuristic value",
+      "biological systems"
+     ]
+    },
+    {
+     "id": "W2020743948",
+     "year": 1981,
+     "title": "Death is equifinal: Eighth annual ludwig von bertalanffy memorial lecture",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "equifinality",
+      "Ludwig von Bertalanffy",
+      "general systems theory",
+      "reductionism",
+      "complexity"
+     ]
+    },
+    {
+     "id": "W127966316",
+     "year": 1980,
+     "title": "Training Issues Faced by Both Psychoanalysis and Family Therapy: Discussion of Dr. Gottlieb’s Paper",
+     "topic": "Psychoanalysis and Psychopathology Research",
+     "field": "Psychology",
+     "keywords": [
+      "psychoanalysis",
+      "family therapy",
+      "psychoanalytic theory",
+      "general systems theory",
+      "professional identity"
+     ]
+    },
+    {
+     "id": "W2461536656",
+     "year": 1989,
+     "title": "Nurse practice centers and faculty job satisfaction.",
+     "topic": "Nursing education and management",
+     "field": "Nursing",
+     "keywords": [
+      "nursing education",
+      "nursing practice"
+     ]
+    },
+    {
+     "id": "W74927929",
+     "year": 1989,
+     "title": "Systems Thinking and Theory",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "systems thinking",
+      "systems theory",
+      "cybernetics",
+      "systems engineering",
+      "system dynamics"
+     ]
+    },
+    {
+     "id": "W2025308797",
+     "year": 1993,
+     "title": "A conceptual approach to integrated coastal management",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "integrated coastal zone management",
+      "Agenda 21",
+      "general systems theory",
+      "coastal ecosystem conservation",
+      "coastal systems"
+     ]
+    },
+    {
+     "id": "W2241269238",
+     "year": 1997,
+     "title": "Информационное поле Омского региона сегодня (Information space of Omsk region today)",
+     "topic": "Journalism and Media Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "information space",
+      "Omsk region",
+      "general systems theory"
+     ]
+    },
+    {
+     "id": "W2265292350",
+     "year": 1985,
+     "title": "Systems, the Laws of Systems, and the Systems Method",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "systems theory",
+      "systems methods",
+      "system concept",
+      "general systems theory",
+      "systems engineering"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"Society for General Systems Research\" OR stemmed \"general system theory\" OR stemmed \"general systems research\" OR stemmed \"general systems theory\" OR stemmed \"general theory of systems\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4413919710",
+     "year": 2025,
+     "title": "A First-Principles Definition of the Engineer",
+     "topic": "Systems Engineering Methodologies and Applications",
+     "field": "Engineering",
+     "keywords": [
+      "ingenium",
+      "Latin roots",
+      "history of engineering",
+      "thermodynamics",
+      "general systems theory"
+     ]
+    },
+    {
+     "id": "W4387574627",
+     "year": 2023,
+     "title": "Effectiveness of Awareness Programme on Knowledge of Teachers Regarding School Bullying Among Children at Selected Urban Schools of Bengaluru",
+     "topic": "Bullying, Victimization, and Aggression",
+     "field": "Psychology",
+     "keywords": [
+      "school bullying",
+      "teacher knowledge",
+      "public awareness campaigns",
+      "teacher professional development",
+      "bullying prevention"
+     ]
+    },
+    {
+     "id": "W7172502509",
+     "year": 2026,
+     "title": "Sustainable Supply Chain Resilience in Volatile International Markets",
+     "topic": "Supply Chain Resilience and Risk Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "supply chain volatility",
+      "general systems theory",
+      "resource-based view",
+      "dynamic capabilities",
+      "SCOR"
+     ]
+    },
+    {
+     "id": "W3112339183",
+     "year": 2020,
+     "title": "STRATEGIC DEVELOPMENT OF THE \"UKRAVTOPROM\" ASSOCIATION IN THE CONDITIONS OF UNCERTAINTY OF THE PASSENGER CARS MARKET OF UKRAINE",
+     "topic": "Economic Issues in Ukraine",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "passenger car market",
+      "development strategy",
+      "car manufacturers",
+      "consumer preferences"
+     ]
+    },
+    {
+     "id": "W4243508665",
+     "year": 2007,
+     "title": "The Subject Domain of System Analysis",
+     "topic": "Systems Engineering Methodologies and Applications",
+     "field": "Engineering",
+     "keywords": [
+      "systems analysis",
+      "cybernetics",
+      "general systems theory",
+      "systems engineering",
+      "decision theory"
+     ]
+    },
+    {
+     "id": "W2114723460",
+     "year": 2000,
+     "title": "An input-output approach to systems described using multiple models",
+     "topic": "Stability and Control of Uncertain Systems",
+     "field": "Engineering",
+     "keywords": [
+      "multiple models",
+      "input-output systems",
+      "stability characterization",
+      "local models",
+      "nonlinear systems"
+     ]
+    },
+    {
+     "id": "W4407091852",
+     "year": 2015,
+     "title": "RESEARCH PROSPECTS AND MANAGEMENT HORIZONS OF SYSTEM ECONOMICS",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "system economics",
+      "tetrads",
+      "economic management",
+      "economic policy",
+      "neoclassical economics"
+     ]
+    },
+    {
+     "id": "W4214892434",
+     "year": 2022,
+     "title": "Disruptions, systems and individual agents—Exploring the intersections",
+     "topic": "Supply Chain Resilience and Risk Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "disruption",
+      "open systems",
+      "individual agents",
+      "organizational systems",
+      "general systems theory"
+     ]
+    },
+    {
+     "id": "W2549961834",
+     "year": 2015,
+     "title": "Diseño de un sistema de información para la optimización del proceso de detección de talentos en la Unidad Educativa de Talento Deportivo Luis Paisa Salcedo",
+     "topic": "Engineering and Information Technology",
+     "field": "Computer Science",
+     "keywords": [
+      "information system design",
+      "sports talent identification",
+      "physical fitness tests"
+     ]
+    },
+    {
+     "id": "W7213768902",
+     "year": 2026,
+     "title": "Internal Control Strategies in The Face of Budget Constraints (A Case Study of The Inspector General's Office of The Ministry of Communications and Digital Technology)",
+     "topic": "Corporate Governance and Financial Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "internal control",
+      "budget constraints",
+      "COSO framework",
+      "internal audit",
+      "risk assessment"
+     ]
+    },
+    {
+     "id": "W2490408996",
+     "year": 2015,
+     "title": "Toward a General Systems Theory of Marketing",
+     "topic": "Management Theory and Practice",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "general systems theory",
+      "marketing theory",
+      "living systems theory",
+      "marketing subsystem",
+      "marketing process"
+     ]
+    },
+    {
+     "id": "W4214658886",
+     "year": 2022,
+     "title": "General Systems Theory and Remanufacturing / Teoría general de sistemas y remanufactura",
+     "topic": "Sustainable Supply Chain Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "general systems theory",
+      "remanufacturing",
+      "Ludwig von Bertalanffy",
+      "systems theory"
+     ]
+    },
+    {
+     "id": "W4401647061",
+     "year": 2024,
+     "title": "Robust Cybersecurity Measures: Strategies for Safeguarding Organizational Assets and Sensitive Information",
+     "topic": "Information and Cyber Security",
+     "field": "Computer Science",
+     "keywords": [
+      "cybersecurity",
+      "information security",
+      "security principles",
+      "security model",
+      "cyber threats"
+     ]
+    },
+    {
+     "id": "W4249370322",
+     "year": 2006,
+     "title": "Cognition and the renewal of systems theory: redundant idioms and disputed positions",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "general systems theory",
+      "homeodynamics",
+      "autopoiesis",
+      "Prigogine",
+      "Maturana and Varela"
+     ]
+    },
+    {
+     "id": "W2072078256",
+     "year": 2004,
+     "title": "Toward system principles: general system theory and the alternative approach",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "general systems theory",
+      "systems principles",
+      "unity of science",
+      "naturalism",
+      "realism"
+     ]
+    },
+    {
+     "id": "W2931083719",
+     "year": 2018,
+     "title": "A case study of two schools use of bullying prevention strategies after a systematic implementation led by a research team",
+     "topic": "Bullying, Victimization, and Aggression",
+     "field": "Psychology",
+     "keywords": [
+      "bullying prevention programs",
+      "program implementation",
+      "school culture",
+      "organizational learning",
+      "organizational change"
+     ]
+    },
+    {
+     "id": "W4210982291",
+     "year": 2009,
+     "title": "The future of general systems research: Obstacles, potentials, case studies",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "general systems theory",
+      "systems science",
+      "research challenges",
+      "systems methodology"
+     ]
+    },
+    {
+     "id": "W7215599875",
+     "year": 2023,
+     "title": "Synergetics: The Path from General Systems Theory to Self-Organization",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "synergetics",
+      "general systems theory",
+      "self-organization",
+      "cybernetics",
+      "systems approach"
+     ]
+    },
+    {
+     "id": "W7214067815",
+     "year": 2026,
+     "title": "THE MIRACULOUS NATURE OF THE VERSE OF LIGHT (AYAT AL-NUR)",
+     "topic": "Qur’anic Interpretation Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "bioluminescence",
+      "Quranic miracles",
+      "cellular biophysics",
+      "cell polarity",
+      "mitosis"
+     ]
+    },
+    {
+     "id": "W3113333802",
+     "year": 2020,
+     "title": "How Do Smart Villages Become a Way to Achieve Sustainable Development in Rural Areas? Smart Village Planning and Practices in China",
+     "topic": "Regional Development and Environment",
+     "field": "Social Sciences",
+     "keywords": [
+      "smart village",
+      "sustainable rural development",
+      "rural development",
+      "information and communication technologies",
+      "general systems theory"
+     ]
+    },
+    {
+     "id": "W1988239206",
+     "year": 2011,
+     "title": "Hegel and Ecologically Oriented System Theory",
+     "topic": "Nietzsche, Schopenhauer, and Hegel",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Hegel",
+      "systems theory",
+      "organic systems",
+      "whole organism",
+      "parts and wholes"
+     ]
+    },
+    {
+     "id": "W2155297125",
+     "year": 2006,
+     "title": "True, Good and General System Theories: How to Develop and Evaluate Them",
+     "topic": "Social Science and Policy Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "general systems theory",
+      "theory development",
+      "theory evaluation",
+      "meta-methodology",
+      "explanatory power"
+     ]
+    },
+    {
+     "id": "W2166827848",
+     "year": 2010,
+     "title": "Le rôle de l’appareil psychique, des mécanismes neuronaux et neurohormonaux dans les somatisations : l’approche de la psychosomatique intégrative",
+     "topic": "Psychosomatic Disorders and Their Treatments",
+     "field": "Medicine",
+     "keywords": [
+      "somatization",
+      "psychosomatic unity",
+      "psychic apparatus",
+      "neurohormonal mechanisms",
+      "neural mechanisms"
+     ]
+    },
+    {
+     "id": "W2187567731",
+     "year": 2008,
+     "title": "Evaluation of Virtual Learning Environments for Higher Education from a General System Theory Viewpoint",
+     "topic": "Online and Blended Learning",
+     "field": "Social Sciences",
+     "keywords": [
+      "virtual learning environments",
+      "higher education",
+      "general systems theory",
+      "educational technology evaluation",
+      "online learning"
+     ]
+    },
+    {
+     "id": "W1581303308",
+     "year": 2009,
+     "title": "Towards Coupled Interaction - Practical Integration of Physiological Signals",
+     "topic": "Emotion and Mood Recognition",
+     "field": "Psychology",
+     "keywords": [
+      "physiological signals",
+      "EEG",
+      "electrocardiogram",
+      "multimodal interaction",
+      "interaction design"
+     ]
+    }
+   ]
+  }
+ }
+}

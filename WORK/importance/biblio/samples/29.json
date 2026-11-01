@@ -1,0 +1,3166 @@
+{
+ "autopoiesis OR autopoietic OR enactivism OR enactive OR neurophenomenology OR \"embodied mind\" OR \"participatory sense-making\"": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"embodied mind\" OR stemmed \"participatory sense-making\" OR autopoiesis OR autopoietic OR enactive OR enactivism OR neurophenomenology);\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2325703062",
+     "year": 1975,
+     "title": "Government",
+     "topic": "Regulation and Compliance Studies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "94th Congress",
+      "federal research policy",
+      "patent law reform",
+      "copyright reform",
+      "toxic substances regulation"
+     ]
+    },
+    {
+     "id": "W180836507",
+     "year": 1937,
+     "title": "Judicial Districts in Northwestern Iowa",
+     "topic": "Historical Legal Studies and Society",
+     "field": "Social Sciences",
+     "keywords": [
+      "judicial districts",
+      "Iowa Supreme Court",
+      "territorial government",
+      "district courts",
+      "county jurisdiction"
+     ]
+    },
+    {
+     "id": "W3209071719",
+     "year": 1954,
+     "title": "SOME ECONOMIC ASPECTS OF DEVELOPTNG HILL COUNTRY",
+     "topic": "Pasture and Agricultural Systems",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "hill agriculture",
+      "economic factors",
+      "agricultural intensification",
+      "North Island",
+      "New Zealand agriculture"
+     ]
+    },
+    {
+     "id": "W7209272849",
+     "year": 1962,
+     "title": "South Carolina Wildlife, Summer 1962",
+     "topic": "Conservation, Ecology, Wildlife Education",
+     "field": "Environmental Science",
+     "keywords": [
+      "wildlife conservation",
+      "gizzard shad",
+      "fox hunting",
+      "mudfish",
+      "natural resource management"
+     ]
+    },
+    {
+     "id": "W4238867403",
+     "year": 1928,
+     "title": "The Swedish State College of Forestry Centenary Celebrations, 1928",
+     "topic": "Forest Management and Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "centenary celebrations",
+      "history of forestry education",
+      "Swedish forestry",
+      "forest management",
+      "timber industry"
+     ]
+    },
+    {
+     "id": "W2344458484",
+     "year": 1972,
+     "title": "The High Commission Territories, I: The Failure of Botha and Smuts, 1910–24",
+     "topic": "South African History and Culture",
+     "field": "Social Sciences",
+     "keywords": [
+      "Botha",
+      "smut",
+      "land hunger",
+      "land alienation",
+      "Swaziland"
+     ]
+    },
+    {
+     "id": "W1491962800",
+     "year": 1964,
+     "title": "Commercial Law—Uniform Commercial Code—Applicability to Federal Public Contracts.—In the Matter of the Appeal of Reeves Soundcraft Corp.",
+     "topic": "Legal principles and applications",
+     "field": "Social Sciences",
+     "keywords": [
+      "Uniform Commercial Code",
+      "Uniform Sales Act",
+      "contract termination",
+      "Swift v. Tyson"
+     ]
+    },
+    {
+     "id": "W2463410773",
+     "year": 1968,
+     "title": "The Popular Front in France",
+     "topic": "French Historical and Cultural Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Popular Front",
+      "interwar France",
+      "Great Depression",
+      "economic depression",
+      "unemployment"
+     ]
+    },
+    {
+     "id": "W2608607328",
+     "year": 1935,
+     "title": "Appraisal Methods of Federal Land Banks",
+     "topic": "Agricultural economics and policies",
+     "field": "Social Sciences",
+     "keywords": [
+      "land valuation",
+      "federal land banks",
+      "agricultural land values",
+      "loan-to-value limits"
+     ]
+    },
+    {
+     "id": "W2895237910",
+     "year": 1975,
+     "title": "Infusion of the Common Law into the Legal System of Israel",
+     "topic": "Historical Legal Studies and Society",
+     "field": "Social Sciences",
+     "keywords": [
+      "common law",
+      "legal transplants",
+      "British Mandate Palestine",
+      "British Mandate",
+      "sources of law"
+     ]
+    },
+    {
+     "id": "W2423299775",
+     "year": 1974,
+     "title": "Radiology now. Radiopharmaceutlcals and the Medicines Act",
+     "topic": "Radiopharmaceutical Chemistry and Applications",
+     "field": "Medicine",
+     "keywords": [
+      "radiopharmaceuticals",
+      "drug regulation",
+      "pharmaceutical law",
+      "hospital pharmacy",
+      "radiology"
+     ]
+    },
+    {
+     "id": "W7209682808",
+     "year": 1964,
+     "title": "1964 House Bill 1883. Resolutions Memorializing The Congress Of The United States To Enact Legislation To Increase Allowable Earnings Of Persons Receiving Social Security Benefits From Twelve Hundred Dollars To Two Thousand Dollars.",
+     "topic": "Retirement, Disability, and Employment",
+     "field": "Social Sciences",
+     "keywords": [
+      "social security benefits",
+      "social security law",
+      "memorializing resolutions",
+      "Massachusetts legislation"
+     ]
+    },
+    {
+     "id": "W1593591705",
+     "year": 1973,
+     "title": "THE LAW AND THE ABUSED AND NEGLECTED CHILD",
+     "topic": "Child Abuse and Related Trauma",
+     "field": "Medicine",
+     "keywords": [
+      "child abuse",
+      "child neglect",
+      "mandatory reporting laws",
+      "protective services",
+      "child abuse legislation"
+     ]
+    },
+    {
+     "id": "W4256394775",
+     "year": 1935,
+     "title": "Japanese Patents and Inventions",
+     "topic": "Intellectual Property and Patents",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "Japanese patent law",
+      "patent history",
+      "inventions",
+      "patent grants",
+      "industrialization"
+     ]
+    },
+    {
+     "id": "W2325467461",
+     "year": 1923,
+     "title": "Protecting American Bees against the Introduction of the Isle of Wight Disease",
+     "topic": "Insect and Pesticide Research",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "Apis mellifera",
+      "quarantine legislation",
+      "United States legislation"
+     ]
+    },
+    {
+     "id": "W3205578250",
+     "year": 1970,
+     "title": "Tttle 41 Chapter 03-05: Dealers to Insurance - 1970",
+     "topic": "Traffic and Road Safety",
+     "field": "Engineering",
+     "keywords": [
+      "medical advisory board",
+      "driver licensing",
+      "physician liability",
+      "judicial review"
+     ]
+    },
+    {
+     "id": "W226710005",
+     "year": 1964,
+     "title": "Property Interests within Nebraska Inheritance Tax Provisions",
+     "topic": "Taxation and Legal Issues",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "estate tax",
+      "property interests",
+      "federal estate tax"
+     ]
+    },
+    {
+     "id": "W306723270",
+     "year": 1971,
+     "title": "The Minnesota Teacher Attitude Inventory As A Prediction of Leadership Styles in a Recreation Setting",
+     "topic": "Outdoor and Experiential Education",
+     "field": "Psychology",
+     "keywords": [
+      "Minnesota Teacher Attitude Inventory",
+      "leadership styles",
+      "democratic leadership",
+      "authoritarian leadership",
+      "counselor attitudes"
+     ]
+    },
+    {
+     "id": "W1998703100",
+     "year": 1941,
+     "title": "Loans Versus Taxes in Defense Financing",
+     "topic": "Economic and Fiscal Studies",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "defense spending",
+      "federal budget"
+     ]
+    },
+    {
+     "id": "W4388899156",
+     "year": 1971,
+     "title": "The Vision",
+     "topic": "American Environmental and Regional History",
+     "field": "Environmental Science",
+     "keywords": [
+      "historical narratives",
+      "historical drama",
+      "Moundbuilders",
+      "Native Americans",
+      "fur traders"
+     ]
+    },
+    {
+     "id": "W229784475",
+     "year": 1964,
+     "title": "An Answer to Regulation Critics--Control of Administrative Agencies",
+     "topic": "Administrative Law and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "administrative law",
+      "federal administrative agencies",
+      "regulation",
+      "separation of powers",
+      "private property rights"
+     ]
+    },
+    {
+     "id": "W4237131357",
+     "year": 1973,
+     "title": "Telecommunications Policy",
+     "topic": "ICT Impact and Policies",
+     "field": "Engineering",
+     "keywords": [
+      "telecommunications policy",
+      "communication technology",
+      "telephone industry",
+      "newsprint",
+      "television broadcasting"
+     ]
+    },
+    {
+     "id": "W200760772",
+     "year": 1968,
+     "title": "Who’s Afraid of Jesus Christ?: Games in the Coliphizacio",
+     "topic": "Medieval Literature and History",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "games",
+      "Flagellation of Christ",
+      "medieval sermons",
+      "Passion of Christ",
+      "children's games"
+     ]
+    },
+    {
+     "id": "W2077437091",
+     "year": 1964,
+     "title": "Group Politics and the Disclosure Idea",
+     "topic": "Political Influence and Corporate Strategies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "disclosure regulation",
+      "lobbying disclosure",
+      "lobbying regulation",
+      "campaign finance disclosure",
+      "political process"
+     ]
+    },
+    {
+     "id": "W1966753235",
+     "year": 1976,
+     "title": "The Pro-Heroin Effects of Anti-Opium Laws in Asia",
+     "topic": "Opioid Use Disorder Treatment",
+     "field": "Medicine",
+     "keywords": [
+      "heroin use",
+      "opium addiction",
+      "drug policy",
+      "drug prices",
+      "law enforcement corruption"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"embodied mind\" OR stemmed \"participatory sense-making\" OR autopoiesis OR autopoietic OR enactive OR enactivism OR neurophenomenology);\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7165080057",
+     "year": 1985,
+     "title": "Enactiog local laws aside from People's Councils",
+     "topic": "Polish Law and Legal System",
+     "field": "Social Sciences",
+     "keywords": [
+      "local legislation",
+      "people's councils",
+      "inland navigation",
+      "legislative competence",
+      "maritime safety"
+     ]
+    },
+    {
+     "id": "W43221369",
+     "year": 1988,
+     "title": "淸代道光期のアヘン問題について : 「失察處分」問題を中心に",
+     "topic": "Chinese history and philosophy",
+     "field": "Social Sciences",
+     "keywords": [
+      "opium prohibition",
+      "Qing dynasty",
+      "local government officials",
+      "passive corruption",
+      "Opium War"
+     ]
+    },
+    {
+     "id": "W2131120901",
+     "year": 1988,
+     "title": "The Use of Optical Fiber in Safety-System Design",
+     "topic": "Advanced Fiber Optic Sensors",
+     "field": "Engineering",
+     "keywords": [
+      "optical fibers",
+      "safety systems",
+      "offshore production platforms",
+      "extreme environments",
+      "fiber optic cable installation"
+     ]
+    },
+    {
+     "id": "W2329928257",
+     "year": 1985,
+     "title": "A Stragegy of Containment: Center and Margin in Desperately Seeking Susan",
+     "topic": "Cinema History and Criticism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "center and margin",
+      "ideology",
+      "middle-class politics",
+      "contemporary culture",
+      "self-indulgence"
+     ]
+    },
+    {
+     "id": "W57963789",
+     "year": 1989,
+     "title": "That community government mob : local government in small Northern Territory communities",
+     "topic": "Local Governance and Planning",
+     "field": "Social Sciences",
+     "keywords": [
+      "community government",
+      "local government",
+      "small communities",
+      "Northern Territory",
+      "Aboriginal communities"
+     ]
+    },
+    {
+     "id": "W2006469232",
+     "year": 1992,
+     "title": "Examining the generality of eyewitness hypermnesia: A close look at time delay and question type",
+     "topic": "Memory Processes and Influences",
+     "field": "Neuroscience",
+     "keywords": [
+      "eyewitness memory",
+      "multiple accounts",
+      "free recall",
+      "confabulation",
+      "memory accuracy"
+     ]
+    },
+    {
+     "id": "W1542234195",
+     "year": 1998,
+     "title": "\"MACHISMO,\" DRUGS AND STREET SURVIVAL IN A US-MEXICO BORDER COMMUNITY",
+     "topic": "HIV, Drug Use, Sexual Risk",
+     "field": "Medicine",
+     "keywords": [
+      "machismo",
+      "heroin addiction",
+      "drug use",
+      "aggression",
+      "street survival"
+     ]
+    },
+    {
+     "id": "W2493894436",
+     "year": 1980,
+     "title": "Autopoiesis and Cognition",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "autopoiesis",
+      "cognition",
+      "biological systems",
+      "philosophy of mind",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W2525840432",
+     "year": 1998,
+     "title": "Public sector auditing: Victoria's future direction",
+     "topic": "Auditing, Earnings Management, Governance",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "public sector auditing",
+      "tendering",
+      "audit quality",
+      "auditor independence",
+      "performance evaluation"
+     ]
+    },
+    {
+     "id": "W2282542054",
+     "year": 1996,
+     "title": "Anti-competitive Clauses in Know-how Agreements FTC Decision of October 13, 1995",
+     "topic": "Intellectual Property Law",
+     "field": "Social Sciences",
+     "keywords": [
+      "licensing agreements",
+      "competition law",
+      "intellectual property",
+      "patent licensing",
+      "technology transfer"
+     ]
+    },
+    {
+     "id": "W3019628157",
+     "year": 1990,
+     "title": "Computer-assisted mechanistic evaluation of free radical reactions",
+     "topic": "Radical Photochemical Reactions",
+     "field": "Chemistry",
+     "keywords": [
+      "radical reactions",
+      "reaction mechanism prediction",
+      "radical chain propagation",
+      "radical abstraction",
+      "radical addition"
+     ]
+    },
+    {
+     "id": "W2063440144",
+     "year": 1980,
+     "title": "Who Reviews the Reviewers?",
+     "topic": "Healthcare Policy and Management",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "Medicare",
+      "registered nurses"
+     ]
+    },
+    {
+     "id": "W1989184569",
+     "year": 1993,
+     "title": "Offshore Platform Accidents,Regulations And Industry Standards",
+     "topic": "Risk and Safety Analysis",
+     "field": "Decision Sciences",
+     "keywords": [
+      "offshore safety regulation",
+      "industry standards",
+      "subsurface safety valves",
+      "offshore oil and gas"
+     ]
+    },
+    {
+     "id": "W2000714526",
+     "year": 1996,
+     "title": "Enacting traditional roles in a nontraditional setting: Women employed by the Red Cross in Viet Nam",
+     "topic": "Gender Diversity and Inequality",
+     "field": "Social Sciences",
+     "keywords": [
+      "women in male-dominated workplaces",
+      "role strain",
+      "perspective taking",
+      "role-making",
+      "role expectations"
+     ]
+    },
+    {
+     "id": "W2726039024",
+     "year": 1995,
+     "title": "The Impact of Training and Role Differentiation on the Nature and Quality of Mentoring Processes.",
+     "topic": "Teacher Education and Leadership Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "mentoring",
+      "initial teacher education",
+      "pre-service teachers",
+      "mentor role",
+      "role differentiation"
+     ]
+    },
+    {
+     "id": "W2037170693",
+     "year": 1997,
+     "title": "Planning mental health services for children and youth: Part I—A value-based approach",
+     "topic": "Evaluation and Performance Assessment",
+     "field": "Decision Sciences",
+     "keywords": [
+      "mental health service planning",
+      "child mental health services",
+      "child and adolescent mental health services",
+      "value-based planning",
+      "self-determination"
+     ]
+    },
+    {
+     "id": "W2147424153",
+     "year": 1994,
+     "title": "Religious Educational Institutions: Limitations and Liabilities Under ADEA and Title VII",
+     "topic": "Legal Issues in Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "religious educational institutions",
+      "religious schools",
+      "religious colleges",
+      "employment discrimination",
+      "Age Discrimination in Employment Act"
+     ]
+    },
+    {
+     "id": "W7113289672",
+     "year": 1986,
+     "title": "Logrolling in an Institutional Context: A Case Study of Food Stamp Legislation",
+     "topic": "Electoral Systems and Political Participation",
+     "field": "Social Sciences",
+     "keywords": [
+      "logrolling",
+      "farm programs",
+      "legislative bargaining",
+      "social welfare programs"
+     ]
+    },
+    {
+     "id": "W2801542925",
+     "year": 1990,
+     "title": "Sixth Amendment: Applicability of Right to Counsel of Choice to Forfeiture of Attorneys' Fees",
+     "topic": "Criminal Law and Evidence",
+     "field": "Social Sciences",
+     "keywords": [
+      "Sixth Amendment",
+      "attorney fees",
+      "criminal forfeiture",
+      "RICO",
+      "asset forfeiture"
+     ]
+    },
+    {
+     "id": "W2070927193",
+     "year": 1991,
+     "title": "Educating Women: the political economy of patriarchal states",
+     "topic": "Gender, Education, and Development Issues",
+     "field": "Social Sciences",
+     "keywords": [
+      "women's education",
+      "patriarchy",
+      "political economy of education",
+      "gender and class",
+      "illiteracy"
+     ]
+    },
+    {
+     "id": "W4230212501",
+     "year": 1997,
+     "title": "Reply",
+     "topic": "Maternal and Perinatal Health Interventions",
+     "field": "Medicine",
+     "keywords": [
+      "labor and delivery",
+      "delivery routes",
+      "elective cesarean section",
+      "patient autonomy",
+      "obstetric decision-making"
+     ]
+    },
+    {
+     "id": "W2127562887",
+     "year": 1998,
+     "title": "The Mechanistic Structure Shift and Strategic Reorientation in Declining Firms Attempting Turnarounds",
+     "topic": "Organizational Management and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "strategic realignment",
+      "declining firms",
+      "corporate turnaround",
+      "organizational decline",
+      "adaptive skills"
+     ]
+    },
+    {
+     "id": "W1588277883",
+     "year": 1996,
+     "title": "The Ute Mountain Ute Tribe (Weeminuche Band of Ute Nation)",
+     "topic": "Indigenous Cultures and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "tribal government",
+      "tribal constitutions",
+      "Southern Ute Reservation",
+      "traditional crafts",
+      "pottery"
+     ]
+    },
+    {
+     "id": "W32389464",
+     "year": 1999,
+     "title": "Structuring a Universal Long-Term-Care Program: The Experience in Germany",
+     "topic": "Social Policies and Healthcare Reform",
+     "field": "Health Professions",
+     "keywords": [
+      "long-term care",
+      "social insurance",
+      "health care financing",
+      "means-tested welfare",
+      "care management"
+     ]
+    },
+    {
+     "id": "W2736294018",
+     "year": 1989,
+     "title": "Note, Requiring Notice of the Right to Apply for Asylum: Orantes-Hernandez v. Meese",
+     "topic": "Immigration Law and Human Rights",
+     "field": "Social Sciences",
+     "keywords": [
+      "asylum",
+      "notice requirements",
+      "due process"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"embodied mind\" OR stemmed \"participatory sense-making\" OR autopoiesis OR autopoietic OR enactive OR enactivism OR neurophenomenology);\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7209337492",
+     "year": 2011,
+     "title": "1856 Chap. 0267. An Act Relating To The Public Cemetery Of The City Of Roxbury.",
+     "topic": "Death, Funerary Practices, and Mourning",
+     "field": "Social Sciences",
+     "keywords": [
+      "public cemeteries",
+      "Roxbury (Boston, Mass.)",
+      "Bristol County (Mass.)"
+     ]
+    },
+    {
+     "id": "W2290989768",
+     "year": 2014,
+     "title": "Enacting Advocacy-Oriented Visions of Bilingual Education: Lessons from Experienced Bilingual Educators",
+     "topic": "Multilingual Education and Policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "bilingual education",
+      "teacher advocacy",
+      "emergent bilingual learners",
+      "teacher preparation",
+      "teacher narratives"
+     ]
+    },
+    {
+     "id": "W2972680944",
+     "year": 2019,
+     "title": "Im·media·cy, Multimedia Multitasking and the Intra-active Experience",
+     "topic": "Media and Digital Communication",
+     "field": "Computer Science",
+     "keywords": [
+      "intra-action",
+      "real-time media",
+      "autopoiesis",
+      "sympoiesis",
+      "media ecology"
+     ]
+    },
+    {
+     "id": "W2171170164",
+     "year": 2003,
+     "title": "The New York State Postgraduate Fifth‐Year Dental Residency as a New Licensure Path: Concerns for Public Protection",
+     "topic": "Occupational and Professional Licensing Regulation",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "dental licensure",
+      "public protection",
+      "freedom of movement",
+      "dental education policy",
+      "New York State legislation"
+     ]
+    },
+    {
+     "id": "W7112841326",
+     "year": 2022,
+     "title": "One Step Further for Protection: Why Oregon Should Adopt Additional Requirements for the Appointment of Counsel to Youths Accused of Crime",
+     "topic": "Criminal Law and Evidence",
+     "field": "Social Sciences",
+     "keywords": [
+      "juvenile rights",
+      "appointment of counsel",
+      "juvenile detention",
+      "custodial interrogation",
+      "probable cause"
+     ]
+    },
+    {
+     "id": "W7213489207",
+     "year": 2026,
+     "title": "Bioperformativity: atmospheric forces and indigenous debt",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "climate crisis",
+      "ecological justice",
+      "interconnection",
+      "agency",
+      "performance art"
+     ]
+    },
+    {
+     "id": "W2092908692",
+     "year": 2005,
+     "title": "Enabling, enacting and maintaining action at a distance: An historical case study of the role of accounts in the reduction of the Navajo herds",
+     "topic": "Accounting and Organizational Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "livestock reduction",
+      "Navajo Reservation",
+      "federal policy",
+      "action at a distance",
+      "conditions of possibility"
+     ]
+    },
+    {
+     "id": "W7218616371",
+     "year": 2023,
+     "title": "The Integration of Agent-based Model and Social Force Model: Realistic Pedestrian Simulation",
+     "topic": "Evacuation and Crowd Dynamics",
+     "field": "Engineering",
+     "keywords": [
+      "pedestrian simulation",
+      "agent-based modeling",
+      "social force model",
+      "crowd evacuation",
+      "cellular automata"
+     ]
+    },
+    {
+     "id": "W7206648622",
+     "year": 2016,
+     "title": "The Cost of the Text",
+     "topic": "Judicial and Constitutional Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "constitutional interpretation",
+      "statutory interpretation",
+      "judicial precedent",
+      "textualism",
+      "judicial decision-making"
+     ]
+    },
+    {
+     "id": "W7155548943",
+     "year": 2026,
+     "title": "Body-worn camera footage analysis of use-of-force encounters–a closer look at the paradoxical effect of visual warnings",
+     "topic": "Policing Practices and Perceptions",
+     "field": "Social Sciences",
+     "keywords": [
+      "body-worn cameras",
+      "use of force",
+      "police",
+      "procedural justice",
+      "visual warning"
+     ]
+    },
+    {
+     "id": "W1993115374",
+     "year": 2007,
+     "title": "Democratizing the Air: The Salt Lake Women's Chamber of Commerce and Air Pollution, 1936–1945",
+     "topic": "American Environmental and Regional History",
+     "field": "Environmental Science",
+     "keywords": [
+      "women's organizations",
+      "air pollution",
+      "conservationism",
+      "environmentalism",
+      "urban environmental history"
+     ]
+    },
+    {
+     "id": "W7141496062",
+     "year": 2023,
+     "title": "Unfolding Disability Futures: Enacting care and transforming professionalization through disability art practices",
+     "topic": "Disability Rights and Representation",
+     "field": "Social Sciences",
+     "keywords": [
+      "disability arts",
+      "artists with disabilities",
+      "professionalization of art",
+      "care ethics",
+      "intergenerational mentorship"
+     ]
+    },
+    {
+     "id": "W606032508",
+     "year": 2009,
+     "title": "International cooperation in bankruptcy and insolvency matters : a joint research project of American College of Bankruptcy and International Insolvency Institute",
+     "topic": "Corporate Insolvency and Governance",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "international insolvency law",
+      "cross-border insolvency",
+      "insolvency law",
+      "insolvency law harmonization",
+      "territorialism"
+     ]
+    },
+    {
+     "id": "W2415740508",
+     "year": 2010,
+     "title": "Arguments against the Use of Recidivist Statutes That Contain Mandatory Minimum Sentences",
+     "topic": "Criminal Law and Policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "three-strikes laws",
+      "mandatory minimum sentences",
+      "criminal justice policy",
+      "deterrence",
+      "prison overcrowding"
+     ]
+    },
+    {
+     "id": "W7203900847",
+     "year": 2026,
+     "title": "Automatically distinguishing Rubin transients from AGN using variability metrics",
+     "topic": "Gamma-ray bursts and supernovae",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "active galactic nuclei",
+      "AGN contamination",
+      "extragalactic transients",
+      "Rubin Observatory Legacy Survey of Space and Time",
+      "photometric variability"
+     ]
+    },
+    {
+     "id": "W2555312036",
+     "year": 2016,
+     "title": "A Study on Charles Bernstein’s (anti)poetics",
+     "topic": "Poetry Analysis and Criticism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Charles Bernstein",
+      "American poetry",
+      "Language poetry",
+      "Walter Benjamin",
+      "non-Euclidean spaces"
+     ]
+    },
+    {
+     "id": "W2596944029",
+     "year": 2015,
+     "title": "Teachers' attitudes towards curriculum innovations: Introducingthe state-of-the-art",
+     "topic": "Education Pedagogy and Practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "teacher attitudes",
+      "curriculum innovation",
+      "curriculum change",
+      "textbooks",
+      "curriculum materials"
+     ]
+    },
+    {
+     "id": "W4410110958",
+     "year": 2025,
+     "title": "Unintended Consequences of Curbing Homebuying Demand on Bank Retail",
+     "topic": "Housing Market and Economics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "housing purchase restrictions",
+      "bank branch expansion",
+      "mortgage lending",
+      "Chinese cities"
+     ]
+    },
+    {
+     "id": "W2951142380",
+     "year": 2019,
+     "title": "Meditation, enactivism and introspective training",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "self-reflection",
+      "enactivism",
+      "meditation",
+      "Buddhist meditation",
+      "attention training"
+     ]
+    },
+    {
+     "id": "W7135865527",
+     "year": 2011,
+     "title": "The analysis of registered partnerships",
+     "topic": "Family and Matrimonial Law",
+     "field": "Social Sciences",
+     "keywords": [
+      "civil partnership",
+      "same-sex cohabitation",
+      "homosexuality",
+      "gay history",
+      "homoparentality"
+     ]
+    },
+    {
+     "id": "W335508049",
+     "year": 2008,
+     "title": "Cars, Carbon, and Climate Change",
+     "topic": "Climate Change Policy and Economics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "vehicle emission standards",
+      "greenhouse gas emissions",
+      "California Air Resources Board",
+      "federal preemption",
+      "race to the bottom"
+     ]
+    },
+    {
+     "id": "W2903601309",
+     "year": 2018,
+     "title": "Cancer-before-cancer",
+     "topic": "Medicine, History, and Philosophy",
+     "field": "Medicine",
+     "keywords": [
+      "cancer",
+      "anticipation",
+      "symptom awareness",
+      "early cancer detection",
+      "health awareness campaigns"
+     ]
+    },
+    {
+     "id": "W2609539095",
+     "year": 2016,
+     "title": "A Guide for Formlessness",
+     "topic": "Artistic and Creative Research",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "formlessness",
+      "material agency",
+      "materiality",
+      "decay",
+      "fermentation"
+     ]
+    },
+    {
+     "id": "W2585580179",
+     "year": 2017,
+     "title": "Transnational parenting practices of Chinese immigrant families in New Zealand",
+     "topic": "Parental Involvement in Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "transnational parenting",
+      "Chinese immigrant families",
+      "transnationalism",
+      "early childhood education",
+      "superdiversity"
+     ]
+    },
+    {
+     "id": "W2808391314",
+     "year": 2018,
+     "title": "Modernizing the Prospectus Directive",
+     "topic": "Finance, Markets, and Regulation",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "prospectus regulation",
+      "Prospectus Directive",
+      "Capital Markets Union",
+      "small and medium-sized enterprises",
+      "investor protection"
+     ]
+    }
+   ]
+  }
+ },
+ "autopoiesis OR autopoietic OR enactivism OR enactivist OR neurophenomenology OR \"embodied mind\" OR \"participatory sense-making\" OR (enactive AND (Varela OR cognition OR cognitive OR perception OR phenomenology OR autopoiesis))": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"embodied mind\" OR stemmed \"participatory sense-making\" OR autopoiesis OR autopoietic OR enactivism OR enactivist OR neurophenomenology OR (enactive AND (Varela OR autopoiesis OR cognition OR cognitive OR perception OR phenomenology)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1979603493",
+     "year": 1965,
+     "title": "The Embodied Mind",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "embodied mind",
+      "embodiment",
+      "mind-body problem",
+      "philosophy of mind",
+      "cognitive science"
+     ]
+    },
+    {
+     "id": "W2329632309",
+     "year": 1966,
+     "title": "The Embodied Mind.",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "embodied mind",
+      "mind-body problem",
+      "philosophy of mind"
+     ]
+    },
+    {
+     "id": "W2443412838",
+     "year": 1979,
+     "title": "The Case of Defendant Characteristics",
+     "topic": "Jury Decision Making Processes",
+     "field": "Social Sciences",
+     "keywords": [
+      "defendant characteristics",
+      "jury decision-making",
+      "social judgment",
+      "information integration theory",
+      "attribution theory"
+     ]
+    },
+    {
+     "id": "W2305073890",
+     "year": 1979,
+     "title": "Conceptual Shifts: Elementary Preservice Teachers’ Perceptions About a Social Studies Methods Course",
+     "topic": "Educator Training and Historical Pedagogy",
+     "field": "Social Sciences",
+     "keywords": [
+      "pre-service teachers",
+      "social studies methods course",
+      "teacher perceptions",
+      "conceptual change",
+      "constructivism"
+     ]
+    },
+    {
+     "id": "W4254060153",
+     "year": 1975,
+     "title": "Jefferson, England, and the Embargo : Trading Wealth and Republican Value in the Shaping of American Diplomacy, 1804-1809",
+     "topic": "American Constitutional Law and Politics",
+     "field": "Social Sciences",
+     "keywords": [
+      "Thomas Jefferson",
+      "Embargo Act of 1807",
+      "American diplomacy",
+      "economic diplomacy",
+      "republicanism"
+     ]
+    },
+    {
+     "id": "W1016286140",
+     "year": 1979,
+     "title": "Understanding Pictures: A Study in the Design of Appropriate Visual Materials for Education in Developing Countries",
+     "topic": "Visual and Cognitive Learning Processes",
+     "field": "Psychology",
+     "keywords": [
+      "image perception",
+      "visual communication",
+      "illiterate audiences",
+      "non-formal education",
+      "developing countries"
+     ]
+    },
+    {
+     "id": "W2091088202",
+     "year": 1972,
+     "title": "Some techniques for teaching rhetorical invention",
+     "topic": "Rhetoric and Communication Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "rhetorical invention",
+      "speech instruction",
+      "argumentation",
+      "discourse analysis",
+      "imagination"
+     ]
+    },
+    {
+     "id": "W96517068",
+     "year": 1977,
+     "title": "The development of political concepts in children between the ages of seven and eleven years",
+     "topic": "Citizenship Education and Democracy",
+     "field": "Social Sciences",
+     "keywords": [
+      "political concepts",
+      "cognitive development",
+      "Piagetian stages",
+      "rule of law",
+      "freedom"
+     ]
+    },
+    {
+     "id": "W2093723186",
+     "year": 1979,
+     "title": "Kindness in the Kindergarten: The Relative Influence of Role Playing and Prosocial Television in Facilitating Altruism",
+     "topic": "Child and Animal Learning Development",
+     "field": "Psychology",
+     "keywords": [
+      "altruism",
+      "prosocial behavior",
+      "role play",
+      "perspective taking",
+      "empathy"
+     ]
+    },
+    {
+     "id": "W4250076964",
+     "year": 1970,
+     "title": "The Cybersemiotic Model of Communication: An Evolutionary View on the Threshold between Semiosis and Informational Exchange",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybersemiotics",
+      "semiosis",
+      "biosemiotics",
+      "autopoiesis",
+      "second-order cybernetics"
+     ]
+    },
+    {
+     "id": "W176882497",
+     "year": 1979,
+     "title": "THEMATIC DEVELOPMENT IN THE POETRY OF CHARLES TOMLINSON",
+     "topic": "Poetry Analysis and Criticism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Charles Tomlinson",
+      "thematic development",
+      "perception",
+      "epistemology",
+      "The Necklace"
+     ]
+    },
+    {
+     "id": "W2039841514",
+     "year": 1971,
+     "title": "Implications of role-playing methodology for clinical procedure",
+     "topic": "Psychology, Coaching, and Therapy",
+     "field": "Psychology",
+     "keywords": [
+      "role play",
+      "psychodrama",
+      "Stanislavski method",
+      "psychodiagnosis",
+      "group therapy"
+     ]
+    },
+    {
+     "id": "W2142387403",
+     "year": 1972,
+     "title": "The negotiator's dilemma: Simultaneous in-group and out-group conflict",
+     "topic": "Conflict Management and Negotiation",
+     "field": "Social Sciences",
+     "keywords": [
+      "negotiation",
+      "contingency fees",
+      "wage contracts",
+      "labor-management negotiation",
+      "computer simulation"
+     ]
+    },
+    {
+     "id": "W2048651201",
+     "year": 1972,
+     "title": "Effects of Physical Appearance on Social Responsiveness",
+     "topic": "Evolutionary Psychology and Human Behavior",
+     "field": "Psychology",
+     "keywords": [
+      "physical attractiveness",
+      "physical appearance",
+      "social responsiveness",
+      "stimulus control",
+      "social behavior"
+     ]
+    },
+    {
+     "id": "W2012096217",
+     "year": 1979,
+     "title": "Privacy of data in education",
+     "topic": "Legal Issues in Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "student privacy",
+      "privacy law",
+      "data protection",
+      "access rights",
+      "control rights"
+     ]
+    },
+    {
+     "id": "W2571338537",
+     "year": 1974,
+     "title": "Crime Prevention and Drug Education: the Legislative Mandate and its Implementation by the Texas Education Agency and Nineteen Texas School Districts",
+     "topic": "Substance Abuse Treatment and Outcomes",
+     "field": "Medicine",
+     "keywords": [
+      "crime prevention education",
+      "drug education",
+      "Texas Education Agency",
+      "school districts",
+      "teacher perceptions"
+     ]
+    },
+    {
+     "id": "W2126070842",
+     "year": 1965,
+     "title": "THE EMBODIED MIND",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "embodied mind",
+      "mind-body problem",
+      "philosophy of mind",
+      "embodiment",
+      "cognitive science"
+     ]
+    },
+    {
+     "id": "W2311405849",
+     "year": 1978,
+     "title": "Aims and achievements of adults in remedial literacy schemes: With special reference to Cambridgeshire.",
+     "topic": "Adult and Continuing Education Topics",
+     "field": "Social Sciences",
+     "keywords": [
+      "adult literacy",
+      "adult education",
+      "literacy tutors",
+      "achievement standards",
+      "self-image"
+     ]
+    },
+    {
+     "id": "W2062479032",
+     "year": 1971,
+     "title": "Dilemmas of leadership in community mental health",
+     "topic": "Psychiatric care and mental health services",
+     "field": "Psychology",
+     "keywords": [
+      "leadership",
+      "role transition",
+      "role repertoire",
+      "community action groups",
+      "negotiation"
+     ]
+    },
+    {
+     "id": "W2050114733",
+     "year": 1974,
+     "title": "An Experimental Study of the Effects of Three Instructional Methods in Basic Probability and Statistics",
+     "topic": "Statistics Education and Methodologies",
+     "field": "Mathematics",
+     "keywords": [
+      "enactive learning",
+      "symbolic learning",
+      "pictorial instructions",
+      "cognitive levels",
+      "mathematics achievement"
+     ]
+    },
+    {
+     "id": "W4231977872",
+     "year": 1966,
+     "title": "IX.—NEW BOOKS",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "mind-body problem",
+      "embodiment",
+      "philosophy of mind"
+     ]
+    },
+    {
+     "id": "W2093020640",
+     "year": 1974,
+     "title": "Autopoiesis: The organization of living systems, its characterization and a model",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "autopoiesis",
+      "biological systems",
+      "autopoietic systems",
+      "computer simulation model"
+     ]
+    },
+    {
+     "id": "W2318377467",
+     "year": 1970,
+     "title": "A Knowledge Based Multimedia System For A General Cognitive Architecture",
+     "topic": "Cognitive Computing and Networks",
+     "field": "Computer Science",
+     "keywords": [
+      "cognitive architecture",
+      "expert systems",
+      "multimedia systems",
+      "constructivism",
+      "Piaget"
+     ]
+    },
+    {
+     "id": "W177064844",
+     "year": 1967,
+     "title": "Aspects of learning and memory",
+     "topic": "Neurology and Historical Studies",
+     "field": "Neuroscience",
+     "keywords": [
+      "neurophilosophy",
+      "learning",
+      "memory",
+      "consciousness",
+      "emergence of consciousness"
+     ]
+    },
+    {
+     "id": "W3114533522",
+     "year": 1969,
+     "title": "ESTRATÉGIA EMPRESARIAL NA SOCIEDADE DO CONHECIMENTO",
+     "topic": "Information Technology Governance and Strategy",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "information systems strategy",
+      "IT strategy",
+      "knowledge society",
+      "business strategy",
+      "self-organization"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"embodied mind\" OR stemmed \"participatory sense-making\" OR autopoiesis OR autopoietic OR enactivism OR enactivist OR neurophenomenology OR (enactive AND (Varela OR autopoiesis OR cognition OR cognitive OR perception OR phenomenology)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2493894436",
+     "year": 1980,
+     "title": "Autopoiesis and Cognition",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "autopoiesis",
+      "cognition",
+      "biological systems",
+      "philosophy of mind",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W2726039024",
+     "year": 1995,
+     "title": "The Impact of Training and Role Differentiation on the Nature and Quality of Mentoring Processes.",
+     "topic": "Teacher Education and Leadership Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "mentoring",
+      "initial teacher education",
+      "pre-service teachers",
+      "mentor role",
+      "role differentiation"
+     ]
+    },
+    {
+     "id": "W1543519457",
+     "year": 1995,
+     "title": "Escaping from the Cartesian mind-set: Heidegger and artificial life",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "Martin Heidegger",
+      "artificial life",
+      "animals",
+      "behavioral ecology",
+      "evolutionarily stable strategy"
+     ]
+    },
+    {
+     "id": "W55049412",
+     "year": 1992,
+     "title": "Assessment in a Social Context: Grading as an Interpretive Community.",
+     "topic": "Student Assessment and Feedback",
+     "field": "Social Sciences",
+     "keywords": [
+      "reader-response criticism",
+      "first-year composition",
+      "English 101",
+      "interpretive communities",
+      "active reading"
+     ]
+    },
+    {
+     "id": "W2579749509",
+     "year": 1995,
+     "title": "An Analysis of Local Response to State Initiated School Reform Legislation: Michigan Public Act 25",
+     "topic": "Educational Assessment and Improvement",
+     "field": "Decision Sciences",
+     "keywords": [
+      "shared responsibility model",
+      "elementary school principals",
+      "principal perceptions",
+      "core curriculum",
+      "school improvement planning"
+     ]
+    },
+    {
+     "id": "W57910221",
+     "year": 1998,
+     "title": "A Journey in Metaxis: Theatre of the Oppressed as Enactivist Praxis",
+     "topic": "Theatre and Performance Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Theatre of the Oppressed",
+      "Augusto Boal",
+      "enactivism",
+      "Francisco Varela",
+      "drama creation"
+     ]
+    },
+    {
+     "id": "W4249233476",
+     "year": 1993,
+     "title": "Do Enacted Dramatic Sketches That Introduce The Sunday Morning Sermons Significantly Enhance The Level of Cognitive Retention Of The Primary Lesson And The Practical Application Of The Sermon For Attenders Of The Sunday Morning Services At The",
+     "topic": "Contemporary Christian Leadership and Education",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "dramatic sketches",
+      "cognitive retention",
+      "religious education"
+     ]
+    },
+    {
+     "id": "W2079990224",
+     "year": 1980,
+     "title": "Professional encroachment: a comparison of the emergence of denturists in Canada and Oregon.",
+     "topic": "Occupational and Professional Licensing Regulation",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "denturists",
+      "professional regulation",
+      "ballot initiatives",
+      "Canada",
+      "consumer choice"
+     ]
+    },
+    {
+     "id": "W2244388956",
+     "year": 1990,
+     "title": "[\"An attribution theory of self-confidence.\"]",
+     "topic": "Personality Traits and Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "self-confidence",
+      "attribution theory",
+      "poise",
+      "communication skills",
+      "leadership"
+     ]
+    },
+    {
+     "id": "W2024674630",
+     "year": 1992,
+     "title": "Color enactivism: A return to Kant?",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "Immanuel Kant",
+      "color perception",
+      "enactivism",
+      "philosophy of color",
+      "embodied cognition"
+     ]
+    },
+    {
+     "id": "W2027635233",
+     "year": 1990,
+     "title": "Self-replicating reverse micelles and chemical autopoiesis",
+     "topic": "Origins and Evolution of Life",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "reverse micelles",
+      "self-replication",
+      "chemical oscillations",
+      "non-equilibrium chemistry",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W2141839616",
+     "year": 1996,
+     "title": "The Redesign Dialogue: Organizational Change and the Theory of Autopoietic Systems",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "organizational change",
+      "autopoietic systems",
+      "business process reengineering",
+      "learning organization",
+      "scientific management"
+     ]
+    },
+    {
+     "id": "W65250514",
+     "year": 1992,
+     "title": "System-Theoretical Prerequisites Concerning Paradoxical Intervention",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "paradoxical interventions",
+      "therapeutic communication",
+      "systems theory",
+      "Niklas Luhmann",
+      "structural coupling"
+     ]
+    },
+    {
+     "id": "W1502497848",
+     "year": 1996,
+     "title": "Trying to help S&Ls: How organizations with good intentions jointly enacted disaster",
+     "topic": "Banking stability, regulation, efficiency",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "savings and loan crisis",
+      "1980s financial crisis",
+      "Federal Savings and Loan Insurance Corporation",
+      "organizational decision processes",
+      "loosely coupled organizations"
+     ]
+    },
+    {
+     "id": "W2087283678",
+     "year": 1991,
+     "title": "Versions of Pygmalion (review)",
+     "topic": "Literary Theory and Cultural Hermeneutics",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "J. Hillis Miller",
+      "deconstructive criticism",
+      "personification",
+      "Ovid's Metamorphoses",
+      "Henry James"
+     ]
+    },
+    {
+     "id": "W298564702",
+     "year": 1988,
+     "title": "Perceived and Actual Role of Secondary School Physical Educators",
+     "topic": "Physical Education and Pedagogy",
+     "field": "Health Professions",
+     "keywords": [
+      "physical education teachers",
+      "secondary schools",
+      "role perception",
+      "role enactment",
+      "coaching"
+     ]
+    },
+    {
+     "id": "W2050373104",
+     "year": 1981,
+     "title": "Ecological laws of perceiving and acting: In reply to Fodor and Pylyshyn (1981)",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "reference",
+      "language as social action",
+      "reflexive practice",
+      "situated action",
+      "theory of reference"
+     ]
+    },
+    {
+     "id": "W2082161711",
+     "year": 1994,
+     "title": "Minded body/embodied mind",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "mind-body problem",
+      "embodied mind",
+      "mind",
+      "body",
+      "philosophy of mind"
+     ]
+    },
+    {
+     "id": "W2315312727",
+     "year": 1988,
+     "title": "Performative Acts and Gender Constitution : An Essay in Phenomenology and Feminist Theory",
+     "topic": "Phenomenology and Existential Philosophy",
+     "field": "Psychology",
+     "keywords": [
+      "gender identity",
+      "performativity",
+      "feminist phenomenology",
+      "Simone de Beauvoir",
+      "Merleau-Ponty"
+     ]
+    },
+    {
+     "id": "W259818729",
+     "year": 1992,
+     "title": "\"Duty, Desire to Learn, and a Mission from the Times\": Lord Curzon and His Travel Writings",
+     "topic": "Travel Writing and Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Lord Curzon",
+      "travel writing",
+      "imperialism",
+      "colonial India",
+      "India Office"
+     ]
+    },
+    {
+     "id": "W3127529032",
+     "year": 1996,
+     "title": "A sense of order: Two case studies of classroom organization",
+     "topic": "Teacher Education and Leadership Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "classroom organization",
+      "sense of order",
+      "primary school teachers",
+      "teacher beliefs and values",
+      "morning circle"
+     ]
+    },
+    {
+     "id": "W2068687467",
+     "year": 1992,
+     "title": "Comorbidity of anxiety and depression in youth: Treatment implications.",
+     "topic": "Child and Adolescent Psychosocial and Emotional Development",
+     "field": "Psychology",
+     "keywords": [
+      "comorbid depression and anxiety",
+      "youth",
+      "children",
+      "prevalence",
+      "family factors"
+     ]
+    },
+    {
+     "id": "W174622645",
+     "year": 1999,
+     "title": "Supra-Human Institutions and the Human Condition",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "institutions",
+      "emergence",
+      "autopoiesis",
+      "institutional dynamics",
+      "natural kinds"
+     ]
+    },
+    {
+     "id": "W2167009916",
+     "year": 1996,
+     "title": "Residents' Perceptions and Field Measurements of Helicopter Operations",
+     "topic": "Noise Effects and Management",
+     "field": "Health Professions",
+     "keywords": [
+      "helicopter operations",
+      "noise annoyance",
+      "resident perceptions",
+      "noise exposure",
+      "noise intensity"
+     ]
+    },
+    {
+     "id": "W2117312800",
+     "year": 1999,
+     "title": "Enactivism and the Experiential Reality of Culture: Rethinking the Epistemological Basis of Cultural Psychology",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "enactivism",
+      "cultural psychology",
+      "epistemology",
+      "human experience",
+      "Humberto Maturana"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"embodied mind\" OR stemmed \"participatory sense-making\" OR autopoiesis OR autopoietic OR enactivism OR enactivist OR neurophenomenology OR (enactive AND (Varela OR autopoiesis OR cognition OR cognitive OR perception OR phenomenology)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2972680944",
+     "year": 2019,
+     "title": "Im·media·cy, Multimedia Multitasking and the Intra-active Experience",
+     "topic": "Media and Digital Communication",
+     "field": "Computer Science",
+     "keywords": [
+      "intra-action",
+      "real-time media",
+      "autopoiesis",
+      "sympoiesis",
+      "media ecology"
+     ]
+    },
+    {
+     "id": "W2596944029",
+     "year": 2015,
+     "title": "Teachers' attitudes towards curriculum innovations: Introducingthe state-of-the-art",
+     "topic": "Education Pedagogy and Practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "teacher attitudes",
+      "curriculum innovation",
+      "curriculum change",
+      "textbooks",
+      "curriculum materials"
+     ]
+    },
+    {
+     "id": "W2951142380",
+     "year": 2019,
+     "title": "Meditation, enactivism and introspective training",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "self-reflection",
+      "enactivism",
+      "meditation",
+      "Buddhist meditation",
+      "attention training"
+     ]
+    },
+    {
+     "id": "W7212412928",
+     "year": 2026,
+     "title": "The idea of a better world as a click away : exploring digital platforms as enablers of user behaviour for social sustainability",
+     "topic": "Innovative Human-Technology Interaction",
+     "field": "Computer Science",
+     "keywords": [
+      "digital platforms",
+      "social sustainability",
+      "user behavior",
+      "Sustainable Development Goals",
+      "theory of planned behavior"
+     ]
+    },
+    {
+     "id": "W4205832028",
+     "year": 2021,
+     "title": "Who Are ‘Good’ Morals/Ethics Good for?",
+     "topic": "Philosophical Ethics and Theory",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "ethics",
+      "morality",
+      "interpersonal communication",
+      "conflict mitigation",
+      "values"
+     ]
+    },
+    {
+     "id": "W1824071703",
+     "year": 2013,
+     "title": "Opera Singing and Fictional Truth",
+     "topic": "Musicology and Musical Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "opera singing",
+      "fictional truth",
+      "musical communication",
+      "Kendall Walton",
+      "Gregory Currie"
+     ]
+    },
+    {
+     "id": "W2900386862",
+     "year": 2018,
+     "title": "Metaplasticity and the boundaries of social cognition: exploring scalar transformations in social interaction and intersubjectivity",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "metaplasticity",
+      "social cognition",
+      "intersubjectivity",
+      "material engagement theory",
+      "enactivism"
+     ]
+    },
+    {
+     "id": "W568611495",
+     "year": 2013,
+     "title": "[Pn. 3] Making Over Gender and Sexuality: Queer Exploration and Commodification on YouTube",
+     "topic": "Gender, Feminism, and Media",
+     "field": "Social Sciences",
+     "keywords": [
+      "YouTube",
+      "drag",
+      "gender performance",
+      "gender identity",
+      "sexuality"
+     ]
+    },
+    {
+     "id": "W2027609054",
+     "year": 2015,
+     "title": "Going the extra green mile: When others' actions fall short of their responsibility",
+     "topic": "Environmental Education and Sustainability",
+     "field": "Environmental Science",
+     "keywords": [
+      "environmental responsibility",
+      "energy-saving behavior",
+      "perceived responsibility",
+      "pro-environmental behavior"
+     ]
+    },
+    {
+     "id": "W4393241411",
+     "year": 2024,
+     "title": "What Is Artificial Life Today, and Where Should It Go?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "concept of life",
+      "digital evolution",
+      "philosophy of biology"
+     ]
+    },
+    {
+     "id": "W4223469729",
+     "year": 2022,
+     "title": "A qualitative exploration of neophyte sport psychology practitioners self-care experiences and perceptions",
+     "topic": "Sport Psychology and Performance",
+     "field": "Psychology",
+     "keywords": [
+      "self-care",
+      "sport psychologists",
+      "professional development",
+      "practitioner well-being",
+      "self-awareness"
+     ]
+    },
+    {
+     "id": "W7201991296",
+     "year": 2026,
+     "title": "The Epistemological Event Horizon: From the Autopoietic Circle of Distinction to the Theorem of Discursive Closure",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "epistemological limits",
+      "origin of being",
+      "information density",
+      "self-awareness",
+      "consciousness"
+     ]
+    },
+    {
+     "id": "W3123188821",
+     "year": 2008,
+     "title": "Transformational Technologies and the Creation of New Work Practices: Making Implicit Knowledge Explicit in Task-Based Offshoring1",
+     "topic": "Outsourcing and Supply Chain Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "transformational technologies",
+      "knowledge transfer",
+      "tacit knowledge",
+      "digital artifacts",
+      "computer-aided engineering"
+     ]
+    },
+    {
+     "id": "W2784757572",
+     "year": 2017,
+     "title": "Embodiment, Enaction, and Culture: Investigating the Constitution of the Shared World, Christoph Durt, Thomas Fuchs, Christian Tewes",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "embodiment",
+      "enaction",
+      "culture",
+      "shared world",
+      "intersubjectivity"
+     ]
+    },
+    {
+     "id": "W3034340567",
+     "year": 2020,
+     "title": "Uncovering what educators desire through Kierkegaard’s loving phenomenology",
+     "topic": "Kierkegaardian Philosophy and Influence",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Søren Kierkegaard",
+      "phenomenology",
+      "love",
+      "neoliberalism in education",
+      "educators"
+     ]
+    },
+    {
+     "id": "W4395683954",
+     "year": 2024,
+     "title": "Interpreting Teaching STEM Education to Pre-service Elementary Teachers Through Online Course",
+     "topic": "STEM Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "STEM education",
+      "pre-service primary teachers",
+      "online courses",
+      "teacher professional development",
+      "integrated STEM curriculum"
+     ]
+    },
+    {
+     "id": "W2290215802",
+     "year": 2011,
+     "title": "Enacting Musical Content",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "enactive perception",
+      "auditory experience",
+      "music perception",
+      "bodily skills",
+      "perceptual content"
+     ]
+    },
+    {
+     "id": "W2998519683",
+     "year": 2020,
+     "title": "Implicit Reactions to Women in High Power Body Postures: Less Wonderful But Still Weaker",
+     "topic": "Social and Intergroup Psychology",
+     "field": "Social Sciences",
+     "keywords": [
+      "gender stereotypes",
+      "power perception",
+      "posture",
+      "nonverbal behavior",
+      "implicit attitudes"
+     ]
+    },
+    {
+     "id": "W4308527395",
+     "year": 2022,
+     "title": "Hans Jonas and the phenomenological continuity of life and mind",
+     "topic": "Phenomenology and Existential Philosophy",
+     "field": "Psychology",
+     "keywords": [
+      "Hans Jonas",
+      "philosophy of organism",
+      "metabolism",
+      "phenomenology of life",
+      "mind-brain relationship"
+     ]
+    },
+    {
+     "id": "W2463360855",
+     "year": 2016,
+     "title": "Popularity, Performance, and Repetition",
+     "topic": "Renaissance Literature and Culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "broadside ballads",
+      "early modern England",
+      "ballad performance",
+      "popular culture",
+      "woodcuts"
+     ]
+    },
+    {
+     "id": "W4302571338",
+     "year": 2008,
+     "title": "4 Bateson’s Concept of Information in Light of the Theory of Autopoiesis",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Gregory Bateson",
+      "information",
+      "autopoiesis",
+      "cybernetics",
+      "organismic theory"
+     ]
+    },
+    {
+     "id": "W3032959696",
+     "year": 2020,
+     "title": "Gesturing Towards Decolonial Futures",
+     "topic": "Decolonial Thought and Epistemologies",
+     "field": "Social Sciences",
+     "keywords": [
+      "decolonization",
+      "decolonial theory",
+      "decolonial pedagogy",
+      "decolonial futures",
+      "ecological dimension"
+     ]
+    },
+    {
+     "id": "W4392939217",
+     "year": 2024,
+     "title": "Developing relational reflective practice for individuals and teams",
+     "topic": "Reflective Practices in Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "cognitive analytic therapy",
+      "therapeutic relationship",
+      "mental health professionals",
+      "interpersonal problems"
+     ]
+    },
+    {
+     "id": "W2735862649",
+     "year": 2017,
+     "title": "Knowledge Management: Managing Organizational Intelligence and Knowledge in Autopoietic Process Management Systems – Ten Years Into Industrial Application",
+     "topic": "Knowledge Management and Technology",
+     "field": "Decision Sciences",
+     "keywords": [
+      "knowledge management",
+      "organizational intelligence",
+      "autopoietic systems",
+      "process management system",
+      "manufacturing companies"
+     ]
+    },
+    {
+     "id": "W7125220696",
+     "year": 2026,
+     "title": "A Framework for Consciousness: Autopoiesis, Causal Poiesis, Causal Collapse",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "consciousness",
+      "autopoiesis",
+      "causal collapse",
+      "thermodynamics of living systems",
+      "self-organization"
+     ]
+    }
+   ]
+  }
+ },
+ "autopoiesis OR autopoietic OR enactivism OR enactivist OR neurophenomenology OR \"participatory sense-making\" OR \"enactive approach\" OR \"enactive cognition\" OR \"enactive mind\" OR (enactive AND (Varela OR autopoiesis OR enactivism OR \"sense-making\")) OR (\"embodied mind\" AND (Varela OR enactive OR phenomenology OR Thompson))": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"enactive approach\" OR stemmed \"enactive cognition\" OR stemmed \"enactive mind\" OR stemmed \"participatory sense-making\" OR autopoiesis OR autopoietic OR enactivism OR enactivist OR neurophenomenology OR (stemmed \"embodied mind\" AND (Thompson OR Varela OR enactive OR phenomenology)) OR (enactive AND (Varela OR stemmed \"sense-making\" OR autopoiesis OR enactivism)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4250076964",
+     "year": 1970,
+     "title": "The Cybersemiotic Model of Communication: An Evolutionary View on the Threshold between Semiosis and Informational Exchange",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybersemiotics",
+      "semiosis",
+      "biosemiotics",
+      "autopoiesis",
+      "second-order cybernetics"
+     ]
+    },
+    {
+     "id": "W2093020640",
+     "year": 1974,
+     "title": "Autopoiesis: The organization of living systems, its characterization and a model",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "autopoiesis",
+      "biological systems",
+      "autopoietic systems",
+      "computer simulation model"
+     ]
+    },
+    {
+     "id": "W2318377467",
+     "year": 1970,
+     "title": "A Knowledge Based Multimedia System For A General Cognitive Architecture",
+     "topic": "Cognitive Computing and Networks",
+     "field": "Computer Science",
+     "keywords": [
+      "cognitive architecture",
+      "expert systems",
+      "multimedia systems",
+      "constructivism",
+      "Piaget"
+     ]
+    },
+    {
+     "id": "W177064844",
+     "year": 1967,
+     "title": "Aspects of learning and memory",
+     "topic": "Neurology and Historical Studies",
+     "field": "Neuroscience",
+     "keywords": [
+      "neurophilosophy",
+      "learning",
+      "memory",
+      "consciousness",
+      "emergence of consciousness"
+     ]
+    },
+    {
+     "id": "W3114533522",
+     "year": 1969,
+     "title": "ESTRATÉGIA EMPRESARIAL NA SOCIEDADE DO CONHECIMENTO",
+     "topic": "Information Technology Governance and Strategy",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "information systems strategy",
+      "IT strategy",
+      "knowledge society",
+      "business strategy",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W1957783705",
+     "year": 1970,
+     "title": "The Cybersemiotic Model of Communication: An Evolutionary View on the Threshold between Semiosis and Informational Exchange",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybersemiotics",
+      "semiosis",
+      "biosemiotics",
+      "autopoiesis",
+      "second-order cybernetics"
+     ]
+    },
+    {
+     "id": "W2029444500",
+     "year": 1979,
+     "title": "AUTOPOIESIS AND SELF-ORGANIZATION",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "autopoiesis",
+      "self-organization",
+      "self-organizing systems",
+      "autopoietic systems"
+     ]
+    },
+    {
+     "id": "W2113753474",
+     "year": 1977,
+     "title": "SELF-ORGANIZATION OF LIVING SYSTEMS: A FORMAL MODEL OF AUTOPOIESIS",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "autopoiesis",
+      "self-organization",
+      "biological systems",
+      "formal models",
+      "rules"
+     ]
+    },
+    {
+     "id": "W4211265318",
+     "year": 1977,
+     "title": "Letter to the editor",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "autopoiesis",
+      "systems theory",
+      "interdisciplinary dialogue",
+      "biological systems",
+      "social systems"
+     ]
+    },
+    {
+     "id": "W2969433258",
+     "year": 1979,
+     "title": "56. Primacy Relations¹",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "relational ontology",
+      "semiosis",
+      "John Deely",
+      "Gilles Deleuze",
+      "univocity of being"
+     ]
+    },
+    {
+     "id": "W4250674615",
+     "year": 1966,
+     "title": "REVIEWS",
+     "topic": "Karl Barth and Christian Theology",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Gottlob Frege",
+      "Wittgenstein",
+      "phenomenology",
+      "metaphysics",
+      "existentialism"
+     ]
+    },
+    {
+     "id": "W2090635020",
+     "year": 1979,
+     "title": "Further Study of the Use of Manipulatives with Prospective Teachers",
+     "topic": "Mathematics Education and Teaching Techniques",
+     "field": "Social Sciences",
+     "keywords": [
+      "manipulative aids",
+      "pre-service primary teachers",
+      "enactive learning",
+      "hands-on learning",
+      "pictorial representation"
+     ]
+    },
+    {
+     "id": "W1949053319",
+     "year": 1944,
+     "title": "Consciousness and the Literary Engagement: Toward a Bio-Cultural Theory of Reading and Learning",
+     "topic": "Educational Philosophies and Pedagogies",
+     "field": "Social Sciences",
+     "keywords": [
+      "consciousness",
+      "literary engagement",
+      "reading",
+      "learning",
+      "enactivism"
+     ]
+    },
+    {
+     "id": "W4238658381",
+     "year": 1970,
+     "title": "Co-operation and Self-Organization",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "cooperation",
+      "self-organization",
+      "social self-organization",
+      "coaction",
+      "emergent properties"
+     ]
+    },
+    {
+     "id": "W3021446350",
+     "year": 1970,
+     "title": "Systemic therapy – A practical implementation of systemic thinking",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "systemic therapy",
+      "systems thinking",
+      "family therapy",
+      "constructivism",
+      "metatheory"
+     ]
+    },
+    {
+     "id": "W3063422909",
+     "year": 1979,
+     "title": "Brief Reports: Further Study of the Use of Manipulatives with Prospective Teachers",
+     "topic": "Mathematics Education and Teaching Techniques",
+     "field": "Social Sciences",
+     "keywords": [
+      "manipulative aids",
+      "pre-service primary teachers",
+      "enactive learning",
+      "hands-on learning",
+      "pictorial representation"
+     ]
+    },
+    {
+     "id": "W1892870219",
+     "year": 1970,
+     "title": "Towards a Global Sustainable Information Society (GSIS)?",
+     "topic": "Information Society and Technology Trends",
+     "field": "Social Sciences",
+     "keywords": [
+      "sustainable development",
+      "sustainability indicators",
+      "ICT sustainability",
+      "environmental impact of IT",
+      "environmental sustainability"
+     ]
+    },
+    {
+     "id": "W2171996447",
+     "year": 1979,
+     "title": "AUTOMATION OR AUTONOMY IN ORGANIZATIONAL DESIGN",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "organizational design",
+      "autopoiesis",
+      "organizational autonomy",
+      "organizational identity",
+      "input-output model"
+     ]
+    },
+    {
+     "id": "W1851523420",
+     "year": 1979,
+     "title": "Da strutture a processi: servizi, spazi e territori del welfare locale",
+     "topic": "Social Sciences and Policies",
+     "field": "Social Sciences",
+     "keywords": [
+      "local welfare",
+      "social services",
+      "organizational space",
+      "sensemaking",
+      "territorial integration"
+     ]
+    },
+    {
+     "id": "W1988401808",
+     "year": 1975,
+     "title": "The organization of the living: A theory of the living organization",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "autopoiesis",
+      "biological systems",
+      "autonomy",
+      "nervous system",
+      "neuronal activity"
+     ]
+    },
+    {
+     "id": "W4243453050",
+     "year": 1970,
+     "title": "Towards a Global Sustainable Information Society (GSIS)?",
+     "topic": "Information Society and Technology Trends",
+     "field": "Social Sciences",
+     "keywords": [
+      "sustainable development",
+      "sustainability indicators",
+      "ICT sustainability",
+      "environmental impact of IT",
+      "environmental sustainability"
+     ]
+    },
+    {
+     "id": "W1999458575",
+     "year": 1961,
+     "title": "Quanta and the concept of organismic law",
+     "topic": "Origins and Evolution of Life",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "concept of life",
+      "theory of life",
+      "metabolic regulation",
+      "metabolic control analysis",
+      "autopoiesis"
+     ]
+    },
+    {
+     "id": "W1515375022",
+     "year": 1970,
+     "title": "Co-operation and Self-Organization",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "cooperation",
+      "self-organization",
+      "social self-organization",
+      "coaction",
+      "emergent properties"
+     ]
+    },
+    {
+     "id": "W164693017",
+     "year": 1976,
+     "title": "1. autopoietic organization",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "autopoiesis",
+      "self-organization",
+      "biological systems"
+     ]
+    },
+    {
+     "id": "W2081837604",
+     "year": 1969,
+     "title": "An attack on “A defense of vitalism”",
+     "topic": "Origins and Evolution of Life",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "theory of life",
+      "vitalism",
+      "concept of life",
+      "metabolic regulation",
+      "metabolic control analysis"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"enactive approach\" OR stemmed \"enactive cognition\" OR stemmed \"enactive mind\" OR stemmed \"participatory sense-making\" OR autopoiesis OR autopoietic OR enactivism OR enactivist OR neurophenomenology OR (stemmed \"embodied mind\" AND (Thompson OR Varela OR enactive OR phenomenology)) OR (enactive AND (Varela OR stemmed \"sense-making\" OR autopoiesis OR enactivism)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2493894436",
+     "year": 1980,
+     "title": "Autopoiesis and Cognition",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "autopoiesis",
+      "cognition",
+      "biological systems",
+      "philosophy of mind",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W1543519457",
+     "year": 1995,
+     "title": "Escaping from the Cartesian mind-set: Heidegger and artificial life",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "Martin Heidegger",
+      "artificial life",
+      "animals",
+      "behavioral ecology",
+      "evolutionarily stable strategy"
+     ]
+    },
+    {
+     "id": "W57910221",
+     "year": 1998,
+     "title": "A Journey in Metaxis: Theatre of the Oppressed as Enactivist Praxis",
+     "topic": "Theatre and Performance Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Theatre of the Oppressed",
+      "Augusto Boal",
+      "enactivism",
+      "Francisco Varela",
+      "drama creation"
+     ]
+    },
+    {
+     "id": "W2024674630",
+     "year": 1992,
+     "title": "Color enactivism: A return to Kant?",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "Immanuel Kant",
+      "color perception",
+      "enactivism",
+      "philosophy of color",
+      "embodied cognition"
+     ]
+    },
+    {
+     "id": "W2027635233",
+     "year": 1990,
+     "title": "Self-replicating reverse micelles and chemical autopoiesis",
+     "topic": "Origins and Evolution of Life",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "reverse micelles",
+      "self-replication",
+      "chemical oscillations",
+      "non-equilibrium chemistry",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W2141839616",
+     "year": 1996,
+     "title": "The Redesign Dialogue: Organizational Change and the Theory of Autopoietic Systems",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "organizational change",
+      "autopoietic systems",
+      "business process reengineering",
+      "learning organization",
+      "scientific management"
+     ]
+    },
+    {
+     "id": "W65250514",
+     "year": 1992,
+     "title": "System-Theoretical Prerequisites Concerning Paradoxical Intervention",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "paradoxical interventions",
+      "therapeutic communication",
+      "systems theory",
+      "Niklas Luhmann",
+      "structural coupling"
+     ]
+    },
+    {
+     "id": "W2050373104",
+     "year": 1981,
+     "title": "Ecological laws of perceiving and acting: In reply to Fodor and Pylyshyn (1981)",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "reference",
+      "language as social action",
+      "reflexive practice",
+      "situated action",
+      "theory of reference"
+     ]
+    },
+    {
+     "id": "W174622645",
+     "year": 1999,
+     "title": "Supra-Human Institutions and the Human Condition",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "institutions",
+      "emergence",
+      "autopoiesis",
+      "institutional dynamics",
+      "natural kinds"
+     ]
+    },
+    {
+     "id": "W2117312800",
+     "year": 1999,
+     "title": "Enactivism and the Experiential Reality of Culture: Rethinking the Epistemological Basis of Cultural Psychology",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "enactivism",
+      "cultural psychology",
+      "epistemology",
+      "human experience",
+      "Humberto Maturana"
+     ]
+    },
+    {
+     "id": "W1547291896",
+     "year": 1996,
+     "title": "SYSTEMS THEORY AND POWER/KNOWLEDGE:",
+     "topic": "Foucault, Power, and Ethics",
+     "field": "Social Sciences",
+     "keywords": [
+      "Niklas Luhmann",
+      "systems theory",
+      "power and knowledge",
+      "Michel Foucault",
+      "social subsystems"
+     ]
+    },
+    {
+     "id": "W2542020812",
+     "year": 1988,
+     "title": "Autopoiesis oder ökonomischer Staatsinterventionismus?",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "autopoiesis",
+      "Niklas Luhmann",
+      "neoliberal deregulation",
+      "state interventionism",
+      "capitalist economic system"
+     ]
+    },
+    {
+     "id": "W589005084",
+     "year": 1996,
+     "title": "Schizophrenia : a neuropsychological perspective",
+     "topic": "Schizophrenia research and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "schizophrenia",
+      "neuropsychology of schizophrenia",
+      "cognitive impairment",
+      "intellectual functioning",
+      "attention deficits"
+     ]
+    },
+    {
+     "id": "W195360348",
+     "year": 1987,
+     "title": "Knowledge acquisition and metarepresentation: attribute autopoiesis",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "knowledge acquisition",
+      "metarepresentation",
+      "autopoiesis",
+      "knowledge representation",
+      "self-representation"
+     ]
+    },
+    {
+     "id": "W2543208625",
+     "year": 1994,
+     "title": "Diskurs oder Autopoiesis: Lassen sich Rechtstheorien operationalisieren?",
+     "topic": "Legal and Social Philosophy",
+     "field": "Social Sciences",
+     "keywords": [
+      "legal theory",
+      "discourse theory",
+      "autopoiesis",
+      "legal practice",
+      "legal discourse"
+     ]
+    },
+    {
+     "id": "W2146430767",
+     "year": 1996,
+     "title": "A comparison of maturana's autopoietic social theory and giddens' theory of structuration",
+     "topic": "Critical Realism in Sociology",
+     "field": "Social Sciences",
+     "keywords": [
+      "autopoiesis",
+      "Maturana",
+      "Varela",
+      "structuration theory",
+      "Anthony Giddens"
+     ]
+    },
+    {
+     "id": "W629462544",
+     "year": 1999,
+     "title": "Ontopoiesis of life and the human creative condition",
+     "topic": "Phenomenology and Existential Philosophy",
+     "field": "Psychology",
+     "keywords": [
+      "ontopoiesis",
+      "phenomenology of life",
+      "autopoiesis",
+      "origin of life",
+      "philosophical anthropology"
+     ]
+    },
+    {
+     "id": "W1764470471",
+     "year": 1997,
+     "title": "Samhället som system och dess ekologiska omvärld. En studie i Niklas Luhmanns sociologiska systemteori",
+     "topic": "Contemporary Sociological Theory and Practice",
+     "field": "Social Sciences",
+     "keywords": [
+      "Niklas Luhmann",
+      "sociological systems theory",
+      "autopoiesis",
+      "communication systems",
+      "functional differentiation"
+     ]
+    },
+    {
+     "id": "W2244283740",
+     "year": 1993,
+     "title": "Die Selbstbeschreibung der Gesellschaft: Der Begriff der Nation als missing link der Systemtheorie?",
+     "topic": "Nationalism and Cultural Identity",
+     "field": "Social Sciences",
+     "keywords": [
+      "concept of nation",
+      "nationalism",
+      "systems theory",
+      "Niklas Luhmann",
+      "Humberto Maturana"
+     ]
+    },
+    {
+     "id": "W4256660319",
+     "year": 1996,
+     "title": "Selbstreferenz",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-reference",
+      "complexity",
+      "system-environment distinction",
+      "autopoiesis",
+      "dialogism"
+     ]
+    },
+    {
+     "id": "W2312767045",
+     "year": 1992,
+     "title": "An Open or Shut Case? Law as an Autopoietic System",
+     "topic": "Legal and Social Justice Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "child welfare",
+      "Children Act 1989",
+      "legal discourse",
+      "sociological theory of law",
+      "Niklas Luhmann"
+     ]
+    },
+    {
+     "id": "W2061484651",
+     "year": 1994,
+     "title": "The autopoietic state: Communication and democratic potential in the net",
+     "topic": "Social Media and Politics",
+     "field": "Social Sciences",
+     "keywords": [
+      "democracy",
+      "network society",
+      "communication policy",
+      "new information technologies",
+      "second-order cybernetics"
+     ]
+    },
+    {
+     "id": "W637797745",
+     "year": 1990,
+     "title": "Varios, autopoietic law : a new approach to law and society (editado por gunther tevbner) nueva york, walter de gruyter, 1988, 380 p",
+     "topic": "Legal and Social Philosophy",
+     "field": "Social Sciences",
+     "keywords": [
+      "law and society",
+      "legal theory",
+      "Gunther Teubner"
+     ]
+    },
+    {
+     "id": "W1722814",
+     "year": 1996,
+     "title": "Humberto Maturana und Francisco Varela: Die Autopoiese",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "autopoiesis",
+      "Humberto Maturana",
+      "Francisco Varela",
+      "self-organization",
+      "biological systems"
+     ]
+    },
+    {
+     "id": "W156904728",
+     "year": 1995,
+     "title": "Die Umwelt sozialer Bewegungen",
+     "topic": "Communism, Protests, Social Movements",
+     "field": "Social Sciences",
+     "keywords": [
+      "social movements",
+      "autopoiesis",
+      "self-referential systems",
+      "systems theory",
+      "self-replication"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"enactive approach\" OR stemmed \"enactive cognition\" OR stemmed \"enactive mind\" OR stemmed \"participatory sense-making\" OR autopoiesis OR autopoietic OR enactivism OR enactivist OR neurophenomenology OR (stemmed \"embodied mind\" AND (Thompson OR Varela OR enactive OR phenomenology)) OR (enactive AND (Varela OR stemmed \"sense-making\" OR autopoiesis OR enactivism)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2972680944",
+     "year": 2019,
+     "title": "Im·media·cy, Multimedia Multitasking and the Intra-active Experience",
+     "topic": "Media and Digital Communication",
+     "field": "Computer Science",
+     "keywords": [
+      "intra-action",
+      "real-time media",
+      "autopoiesis",
+      "sympoiesis",
+      "media ecology"
+     ]
+    },
+    {
+     "id": "W2951142380",
+     "year": 2019,
+     "title": "Meditation, enactivism and introspective training",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "self-reflection",
+      "enactivism",
+      "meditation",
+      "Buddhist meditation",
+      "attention training"
+     ]
+    },
+    {
+     "id": "W4205832028",
+     "year": 2021,
+     "title": "Who Are ‘Good’ Morals/Ethics Good for?",
+     "topic": "Philosophical Ethics and Theory",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "ethics",
+      "morality",
+      "interpersonal communication",
+      "conflict mitigation",
+      "values"
+     ]
+    },
+    {
+     "id": "W2900386862",
+     "year": 2018,
+     "title": "Metaplasticity and the boundaries of social cognition: exploring scalar transformations in social interaction and intersubjectivity",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "metaplasticity",
+      "social cognition",
+      "intersubjectivity",
+      "material engagement theory",
+      "enactivism"
+     ]
+    },
+    {
+     "id": "W4393241411",
+     "year": 2024,
+     "title": "What Is Artificial Life Today, and Where Should It Go?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "concept of life",
+      "digital evolution",
+      "philosophy of biology"
+     ]
+    },
+    {
+     "id": "W7201991296",
+     "year": 2026,
+     "title": "The Epistemological Event Horizon: From the Autopoietic Circle of Distinction to the Theorem of Discursive Closure",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "epistemological limits",
+      "origin of being",
+      "information density",
+      "self-awareness",
+      "consciousness"
+     ]
+    },
+    {
+     "id": "W2784757572",
+     "year": 2017,
+     "title": "Embodiment, Enaction, and Culture: Investigating the Constitution of the Shared World, Christoph Durt, Thomas Fuchs, Christian Tewes",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "embodiment",
+      "enaction",
+      "culture",
+      "shared world",
+      "intersubjectivity"
+     ]
+    },
+    {
+     "id": "W2290215802",
+     "year": 2011,
+     "title": "Enacting Musical Content",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "enactive perception",
+      "auditory experience",
+      "music perception",
+      "bodily skills",
+      "perceptual content"
+     ]
+    },
+    {
+     "id": "W4308527395",
+     "year": 2022,
+     "title": "Hans Jonas and the phenomenological continuity of life and mind",
+     "topic": "Phenomenology and Existential Philosophy",
+     "field": "Psychology",
+     "keywords": [
+      "Hans Jonas",
+      "philosophy of organism",
+      "metabolism",
+      "phenomenology of life",
+      "mind-brain relationship"
+     ]
+    },
+    {
+     "id": "W4302571338",
+     "year": 2008,
+     "title": "4 Bateson’s Concept of Information in Light of the Theory of Autopoiesis",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Gregory Bateson",
+      "information",
+      "autopoiesis",
+      "cybernetics",
+      "organismic theory"
+     ]
+    },
+    {
+     "id": "W2735862649",
+     "year": 2017,
+     "title": "Knowledge Management: Managing Organizational Intelligence and Knowledge in Autopoietic Process Management Systems – Ten Years Into Industrial Application",
+     "topic": "Knowledge Management and Technology",
+     "field": "Decision Sciences",
+     "keywords": [
+      "knowledge management",
+      "organizational intelligence",
+      "autopoietic systems",
+      "process management system",
+      "manufacturing companies"
+     ]
+    },
+    {
+     "id": "W7125220696",
+     "year": 2026,
+     "title": "A Framework for Consciousness: Autopoiesis, Causal Poiesis, Causal Collapse",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "consciousness",
+      "autopoiesis",
+      "causal collapse",
+      "thermodynamics of living systems",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W4200270755",
+     "year": 2021,
+     "title": "Liminality as an Autopoietic Process within Spatial Identity",
+     "topic": "Place Attachment and Urban Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "liminality",
+      "autopoiesis",
+      "spatial identity",
+      "place attachment",
+      "ritual"
+     ]
+    },
+    {
+     "id": "W3028227429",
+     "year": 2020,
+     "title": "Enactivism and the “problem” of perceptual presence",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "enactivism",
+      "perceptual presence",
+      "Alva Noë",
+      "Merleau-Ponty",
+      "perceptual experience"
+     ]
+    },
+    {
+     "id": "W2156234359",
+     "year": 2002,
+     "title": "The viator approach: about four principles of autopoietic growth on the way to future hyperactive ne",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "autopoiesis"
+     ]
+    },
+    {
+     "id": "W2413272638",
+     "year": 2013,
+     "title": "Enactivism and the ‘Explanatory Trap’. A Wittgensteinian Perspective",
+     "topic": "Wittgensteinian philosophy and applications",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "enactivism",
+      "Wittgenstein",
+      "later Wittgenstein",
+      "explanatory gap",
+      "hard problem of consciousness"
+     ]
+    },
+    {
+     "id": "W7124138434",
+     "year": 2025,
+     "title": "Navigating the Spectrum of Advanced AI – Agentic, Autonomous, and Autopoietic",
+     "topic": "Artificial Intelligence Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "agentic AI",
+      "autonomous AI systems",
+      "self-aware AI"
+     ]
+    },
+    {
+     "id": "W1544490206",
+     "year": 2012,
+     "title": "Complexity and the Practices of Communities in Healthcare: Implications for an Internal Practice Consultant",
+     "topic": "Interprofessional Education and Collaboration",
+     "field": "Health Professions",
+     "keywords": [
+      "interprofessional collaboration",
+      "health care practices",
+      "practice-based evidence",
+      "evidence-based practice",
+      "systems thinking"
+     ]
+    },
+    {
+     "id": "W2277436006",
+     "year": 2015,
+     "title": "Blueprints and Circuits of Collective Authorship: Autopoietic Systems and Media Networks in Oral-Formulaic Theory",
+     "topic": "Folklore, Mythology, and Literature Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "oral-formulaic theory",
+      "Milman Parry",
+      "Albert Lord",
+      "collective authorship",
+      "oral composition"
+     ]
+    },
+    {
+     "id": "W2809243496",
+     "year": 2018,
+     "title": "Gender and the senses of agency",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "gender",
+      "sense of agency",
+      "enactive cognition",
+      "intention formation",
+      "minimal self"
+     ]
+    },
+    {
+     "id": "W1592540021",
+     "year": 2014,
+     "title": "Marco Caracciolo, The Experientiality of Narrative. An Enactivist Approach",
+     "topic": "Narrative Theory and Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "narrative",
+      "enactivism",
+      "experientiality",
+      "narrative cognition",
+      "embodied cognition"
+     ]
+    },
+    {
+     "id": "W2004181259",
+     "year": 2013,
+     "title": "CONCEPTUAL MIGRATION AND METHODOLOGICAL PATHOLOGY. ANALYSIS OF THE INCORPORATION OF THE CONCEPT RHIZOME IN THE STUDIES OF INFORMATION SYSTEMS",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "rhizome",
+      "information systems research",
+      "Deleuze and Guattari",
+      "autopoiesis",
+      "connectionism"
+     ]
+    },
+    {
+     "id": "W3011294325",
+     "year": 2020,
+     "title": "Climate change and the loss of non-human welfare",
+     "topic": "Environmental Philosophy and Ethics",
+     "field": "Environmental Science",
+     "keywords": [
+      "climate change",
+      "sentience",
+      "animal welfare assessment",
+      "conservation biology",
+      "benefits and harms"
+     ]
+    },
+    {
+     "id": "W4306651246",
+     "year": 2022,
+     "title": "Sociocybernetics and autopoiesis",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "sociocybernetics",
+      "autopoiesis",
+      "cybernetics",
+      "organizational communication",
+      "organizational theory"
+     ]
+    },
+    {
+     "id": "W972137566",
+     "year": 2010,
+     "title": "Neurofenomenologia: zaproszenie do dyskusji = Neurophenomenology : an invitation to discussion / Paweł Gładziejewski.",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "neurophenomenology",
+      "philosophy of mind",
+      "consciousness",
+      "brain and mind",
+      "phenomenology"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1095 @@
+[
+ {
+  "id": 95,
+  "source": "Artificial Life",
+  "target": "Diverse Intelligence",
+  "type": "Application",
+  "current_strength": 6,
+  "measured": 4.0,
+  "reverse_measured": 3.2,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "N 6: the Xenobot pipeline (Kriegman, Blackiston, Levin & Bongard 2020), one of the programme’s peak landmarks, takes its design method from evolutionary robotics; Levin’s TAME (2022) cites Bongard, Zykov & Lipson 2006 (OpenAlex reference list). The basal-cognition theory itself owes ALife little. M 4.0 is partly reliable: the founding window rests on 4 citing works in 181, and the ALife canon is its classic core (boids, Langton), not the evolved-morphology line (only Sims 1994) the Xenobot work draws on, so M undercounts. Blend about 5.5; kept at 6 because the canon misses the transmitting line.",
+  "references": [
+   {
+    "cite": "Kriegman, Blackiston, Levin & Bongard 2020, PNAS 117:1853",
+    "doi_or_url": "https://doi.org/10.1073/pnas.1910837117"
+   },
+   {
+    "cite": "Levin 2022, Technological Approach to Mind Everywhere, Front. Syst. Neurosci. 16:768201 (reference list via OpenAlex)",
+    "doi_or_url": "https://doi.org/10.3389/fnsys.2022.768201"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "measured reach partly reliable: founding window rests on fewer than 5 citing works; source canon lacks the evolutionary-robotics line"
+  ]
+ },
+ {
+  "id": 96,
+  "source": "Active Inference",
+  "target": "Diverse Intelligence",
+  "type": "Application",
+  "current_strength": 7,
+  "measured": 6.9,
+  "reverse_measured": 4.0,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "N 7: Friston, Levin, Sengupta & Pezzulo 2015 is one of the three founding statements of the programme; TAME (2022) cites Friston 2013 and other active-inference papers. M 6.9 is reliable (founding 2015, 245 works, top work 24 %). Blend 7; unchanged.",
+  "references": [
+   {
+    "cite": "Friston, Levin, Sengupta & Pezzulo 2015, J. R. Soc. Interface 12:20141383",
+    "doi_or_url": "https://doi.org/10.1098/rsif.2014.1383"
+   },
+   {
+    "cite": "Levin 2022, TAME (reference list via OpenAlex)",
+    "doi_or_url": "https://doi.org/10.3389/fnsys.2022.768201"
+   }
+  ],
+  "confidence": "high",
+  "flags": []
+ },
+ {
+  "id": 97,
+  "source": "Autopoiesis & Enactivism",
+  "target": "Diverse Intelligence",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": 7.9,
+  "reverse_measured": 3.2,
+  "narrative": 6,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "N 6: Lyon’s biogenic approach (2005/2006) is built on Maturana’s biology of cognition and carried into basal cognition (Lyon 2015); TAME (2022) cites Maturana & Varela 1980 and Di Paolo (OpenAlex reference list). M 7.9 is reliable (founding 2015, 245 works, no single-work dependence) and the highest of the target’s three sources, spread over The Embodied Mind, Mind in Life and the enactivist canon. Blend about 7: raised from 5. The README’s caution that canon-centred young targets draw high reach from every source applies, but autopoiesis out-reaches active inference here, so the order holds within the target.",
+  "references": [
+   {
+    "cite": "Lyon 2006, The biogenic approach to cognition, Cogn. Process. 7:11 (online 2005)",
+    "doi_or_url": "https://doi.org/10.1007/s10339-005-0016-8"
+   },
+   {
+    "cite": "Lyon 2015, The cognitive cell, Front. Microbiol. 6:264",
+    "doi_or_url": "https://doi.org/10.3389/fmicb.2015.00264"
+   },
+   {
+    "cite": "Levin 2022, TAME (reference list via OpenAlex)",
+    "doi_or_url": "https://doi.org/10.3389/fnsys.2022.768201"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 112,
+  "source": "Gaia Theory",
+  "target": "Actor-Network Theory",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": 1.0,
+  "reverse_measured": 3.5,
+  "narrative": 5,
+  "decision": {
+   "strength": 4,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "N 5: Latour’s Gaia lectures (2011, 2013) and Lenton & Latour 2018 are a real and documented late turn, and the record cites them as part of what keeps ANT ongoing; but ANT was founded in 1986 without Gaia and its wider literature (information systems, accounting, geography, education) does not use it. M 1.0 is reliable by the brief’s tests (founding 1986, 6 550 works in 2011–20) and sits at the background’s 30th percentile: 2 citing works in 6 550. Blend 3; set to 4 because the Gaia work belongs to the programme’s founder and is ANT’s only drawn incoming influence. The reverse (3.5: the Gaia literature citing Latour) is larger but below 5; kept.",
+  "references": [
+   {
+    "cite": "Lenton & Latour 2018, Gaia 2.0, Science 361:1066",
+    "doi_or_url": "https://doi.org/10.1126/science.aau0427"
+   },
+   {
+    "cite": "docs/data-review.md, section 5, id 112",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "strength 4: keep drawn or not is Wolfgang’s call; it is ANT’s only drawn incoming influence (118 is network-only)",
+   "reverse larger than forward (3.5 against 1.0) but below 5"
+  ]
+ },
+ {
+  "id": 113,
+  "source": "Symbiogenesis & Holobiont Biology",
+  "target": "More-than-Human Anthropology",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": 2.1,
+  "reverse_measured": 3.2,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "N 5: Haraway (When Species Meet, 2008; Staying with the Trouble, 2016, ch. 3) builds companion species and sympoiesis on Margulis, and Haraway is central to the target; beyond her the multispecies literature uses holobiont and symbiosis as images more than it builds on the biology. M 2.1 is reliable by the brief’s tests (founding 2000, 967 works in 2008–17) and inside the background (4 citing works; 46 % of them cite only McFall-Ngai et al. 2013). Blend about 3.5; set to 5 because sympoiesis travels through Haraway rather than by citing the symbiogenesis canon, which the measurement cannot see.",
+  "references": [
+   {
+    "cite": "docs/data-review.md, section 5, id 113",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Haraway 2016, Staying with the Trouble (OpenAlex W4235281224)",
+    "doi_or_url": "https://openalex.org/W4235281224"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 116,
+  "source": "Ecological Anthropology",
+  "target": "More-than-Human Anthropology",
+  "type": "Critique",
+  "current_strength": 5,
+  "measured": 2.7,
+  "reverse_measured": 5.0,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Critique"
+  },
+  "reasoning": "Critique, N alone: Ingold 1992 sets relational ecology against Rappaport’s cognized/operational split, and Biersack 1999 recounts the turn from the old ecological anthropology to the new ecologies; the target defined itself partly against it. Unchanged. Reverse measured 5.0 against 2.7 forward: the source’s query catches today’s environmental anthropology citing Ingold and Descola, not an influence on 1963–85 work; the reverse is undrawable (the source ends in 1985) and the narrative runs forward. Kept.",
+  "references": [
+   {
+    "cite": "Biersack 1999, Introduction: From the “New Ecology” to the New Ecologies, Am. Anthropol. 101:5",
+    "doi_or_url": "https://doi.org/10.1525/aa.1999.101.1.5"
+   },
+   {
+    "cite": "docs/data-review.md, section 5, id 116",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "reverse measured larger (5.0 against 2.7) but not above 5 and contradicted by the narrative; reversal undrawable"
+  ]
+ },
+ {
+  "id": 118,
+  "source": "Agent-Based Modelling",
+  "target": "Actor-Network Theory",
+  "type": "Critique",
+  "current_strength": 4,
+  "measured": 1.0,
+  "reverse_measured": 1.6,
+  "narrative": 4,
+  "decision": {
+   "strength": 4,
+   "direction": "keep",
+   "type": "Critique"
+  },
+  "reasoning": "Critique, N alone: one paper (Latour et al. 2012) sets a one-level standpoint against multi-agent models, after ANT’s peak; ANT did not define itself against agent-based modelling. Strength 4, network view only, as now.",
+  "references": [
+   {
+    "cite": "Latour, Jensen, Venturini, Grauwin & Boullier 2012, Br. J. Sociol. 63:590",
+    "doi_or_url": "https://doi.org/10.1111/j.1468-4446.2012.01428.x"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "strength 4: already off the timeline; keep so"
+  ]
+ },
+ {
+  "id": 119,
+  "source": "Cybernetics",
+  "target": "More-than-Human Anthropology",
+  "type": "Synthesis",
+  "current_strength": 5,
+  "measured": 3.5,
+  "reverse_measured": 2.0,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Synthesis"
+  },
+  "reasoning": "N 5: Ingold 2000 builds on Bateson’s ecology of mind and Kohn 2013 draws on Bateson; a real but secondary strand beside Gibson, phenomenology and Peirce. M 1.8 is not informative: the cybernetics canon lacks Steps to an Ecology of Mind (1972), the transmitting work, and holds only Bateson’s 1956 double-bind paper. N kept at 5. Re-measured 2026-10-15: with Bateson’s *Steps to an Ecology of Mind* in the cybernetics canon, 1.9 % of the target’s founding-window works (2 of 104, 2000–11) and 0.6 % in 2010–24: measured 1.8 → 3.5, at the background’s 75th percentile. M partly reliable (founding window on 2 works): ¾ × 5 + ¼ × 3.5 ≈ 4.6; kept at 5.",
+  "references": [
+   {
+    "cite": "docs/data-review.md, section 5, id 119",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "measured reach partly reliable: founding window rests on 2 citing works"
+  ],
+  "remeasured": {
+   "date": "2026-10-15",
+   "blind_spots": [
+    3
+   ],
+   "measured_before": 1.8,
+   "reverse_measured_before": 2.0,
+   "strength_before": 5
+  }
+ },
+ {
+  "id": 120,
+  "source": "Autopoiesis & Enactivism",
+  "target": "More-than-Human Anthropology",
+  "type": "Critique",
+  "current_strength": 4,
+  "measured": 2.7,
+  "reverse_measured": 3.5,
+  "narrative": 4,
+  "decision": {
+   "strength": 4,
+   "direction": "keep",
+   "type": "Critique"
+  },
+  "reasoning": "Critique, N alone: Haraway alone sets sympoiesis against autopoiesis (2016); the wider target does not define itself against autopoiesis. Strength 4, network view only, as now.",
+  "references": [
+   {
+    "cite": "docs/data-review.md, section 5, id 120",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "strength 4: already off the timeline; keep so"
+  ]
+ },
+ {
+  "id": 122,
+  "source": "Actor-Network Theory",
+  "target": "More-than-Human Anthropology",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": 7.4,
+  "reverse_measured": 4.2,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "N 7: Kirksey & Helmreich 2010, which named multispecies ethnography, place it at the meeting with STS, and de la Cadena 2010 takes up Stengers’s and Latour’s cosmopolitics. M 7.4 is reliable (1 792 works in 2010–19, 11 % citing; top work 34 %). Blend 7; unchanged. Reverse 4.2, kept.",
+  "references": [
+   {
+    "cite": "Kirksey & Helmreich 2010, Cult. Anthropol. 25:545",
+    "doi_or_url": "https://doi.org/10.1111/j.1548-1360.2010.01069.x"
+   },
+   {
+    "cite": "de la Cadena 2010, Cult. Anthropol. 25:334",
+    "doi_or_url": "https://doi.org/10.1111/j.1548-1360.2010.01061.x"
+   }
+  ],
+  "confidence": "high",
+  "flags": []
+ },
+ {
+  "id": 123,
+  "source": "Self-Organisation Theory",
+  "target": "Assemblage Theory & New Materialism",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": 2.2,
+  "reverse_measured": 1.2,
+  "narrative": 6,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "N 6: DeLanda 1997 and 2002 read cities, economies and the virtual through dissipative structures and far-from-equilibrium thermodynamics – a founding act for DeLanda’s half of the node – but Barad, Bennett and Braidotti do not build on Prigogine. M 2.2 is partly reliable (founding corpus 127) yet the 2010–24 window is large and still near zero (3 citing works in 4 467). Blend about 5: lowered from 7, a strong founding act that left little trace.",
+  "references": [
+   {
+    "cite": "docs/data-review.md, section 5, id 123",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 124,
+  "source": "Dynamical Systems",
+  "target": "Assemblage Theory & New Materialism",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Discipline, N alone. DeLanda 2002, ch. 1, models Deleuze’s virtual on state spaces, attractors and bifurcations, the core of his realist reading; the new-materialist strand (Barad, Bennett) does not depend on it. A founding act for DeLanda that stays narrow: lowered from 7 to 6, one above 123 because the dynamical-systems vocabulary is the frame in which DeLanda places Prigogine’s results.",
+  "references": [
+   {
+    "cite": "docs/data-review.md, section 5, id 124",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "low",
+  "flags": []
+ },
+ {
+  "id": 125,
+  "source": "Complexity Science",
+  "target": "Assemblage Theory & New Materialism",
+  "type": "Application",
+  "current_strength": 5,
+  "measured": 4.0,
+  "reverse_measured": 3.5,
+  "narrative": 4,
+  "decision": {
+   "strength": 4,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "N 4: DeLanda 2002 draws on Kauffman’s autocatalytic sets and Philosophy and Simulation (2011) works through simulation; narrow and confined to DeLanda. M 4.0 is partly reliable and inflated: two thirds of the citing works cite only Jane Jacobs’s Death and Life of Great American Cities, which sits in the complexity-science canon; without it the 2010–24 reach is 0.07 %. Lowered from 5 to 4; keep drawn as the node’s only link to the Santa Fe programme, or leave to the network view.",
+  "references": [
+   {
+    "cite": "docs/data-review.md, section 5, id 125",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "strength 4: drawn or network-only is Wolfgang’s call",
+   "measured reach rests on Jacobs 1961, a canon work that is not the transmitting work"
+  ]
+ },
+ {
+  "id": 126,
+  "source": "Actor-Network Theory",
+  "target": "Assemblage Theory & New Materialism",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": 7.7,
+  "reverse_measured": 6.3,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "N 7: Bennett 2004 and Vibrant Matter (2010) build thing-power on Latour’s actants, and the assemblage literature reads DeLanda beside ANT throughout; DeLanda himself departs from Latour. M 7.7 is reliable (founding 2004–13, 291 works, 14 % citing; Reassembling the Social 44 %, under half). Blend 7: raised from 6. Reverse 6.3 is high but below the forward value: much of it is ANT citing Deleuze & Guattari 1980, which the measurement files in this node’s canon though the record treats it as an antecedent; kept.",
+  "references": [
+   {
+    "cite": "Bennett 2004, The force of things, Political Theory 32:347 (OpenAlex W2159272757)",
+    "doi_or_url": "https://openalex.org/W2159272757"
+   },
+   {
+    "cite": "docs/data-review.md, section 5, id 126",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "reverse measured 6.3 (Deleuze & Guattari 1980 sits in the target canon and is cited by ANT); forward larger, kept"
+  ]
+ },
+ {
+  "id": 127,
+  "source": "Cybernetics",
+  "target": "General & Critical Complexity",
+  "type": "Synthesis",
+  "current_strength": 8,
+  "measured": 3.6,
+  "reverse_measured": 2.0,
+  "narrative": 8,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Synthesis"
+  },
+  "reasoning": "N 8: Morin met cybernetics in 1968 and La Méthode builds on it; Blay & Piqueira 2024 argue that Wiener’s cybernetics, von Bertalanffy’s general system theory and Shannon’s information theory are the chief sources of Morin’s complex thought. M 3.6 is partly reliable: founding window before 1980 (0 citing works in 128), a corpus partly French, Spanish and Portuguese with thin reference lists, and a canon partly unresolved (Complexity and Postmodernism resolves to a 2002 edition). Three quarters N gives about 7: lowered from 8. The Morin literature cites Morin, not his sources. Re-measured 2026-10-15: with the French, Spanish and Portuguese query, the six volumes of *La Méthode* resolved and *Steps to an Ecology of Mind* in the source canon, 1.0 % of 3 787 works in 2010–24 (2 of 103 in the founding window): measured 3.6 → 3.6. M partly reliable (founding window from 1977): ¾ × 8 + ¼ × 3.6 ≈ 6.9; kept at 7. The Morin literature cites Morin, not his sources.",
+  "references": [
+   {
+    "cite": "Blay & Piqueira 2024, The Emergence of Edgar Morin’s Complex Thinking, An. Acad. Bras. Ciênc.",
+    "doi_or_url": "https://doi.org/10.1590/0001-3765202420231112"
+   },
+   {
+    "cite": "docs/data-review.md, section 5, id 127",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "measured reach partly reliable: founding window before 1980"
+  ],
+  "remeasured": {
+   "date": "2026-10-15",
+   "blind_spots": [
+    3,
+    5
+   ],
+   "measured_before": 3.6,
+   "reverse_measured_before": 1.8,
+   "strength_before": 7
+  }
+ },
+ {
+  "id": 128,
+  "source": "Second-order Cybernetics",
+  "target": "General & Critical Complexity",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": 1.0,
+  "reverse_measured": 3.1,
+  "narrative": 7,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "N 7: von Foerster at Royaumont (1972) and On Constructing a Reality (1973) give Morin recursion and self-reference, and Morin 2007 uses non-trivial machines. M 2.9 is partly reliable and mostly not about von Foerster: 80 % of the citing works cite only Maturana & Varela’s Autopoiesis and Cognition, and von Foerster’s Royaumont paper resolves to 59 citations in all. Three quarters N gives 6: lowered from 7, below cybernetics (127), of which second-order cybernetics is the narrower strand in Morin. Re-measured 2026-10-15: with *Autopoiesis and Cognition* out of this source’s canon and the wider query, 0.1 % in 2010–24 (4 of 3 787): measured 2.9 → 1.4, inside the background; the earlier reach was Maturana and Varela’s, not von Foerster’s. M partly reliable (before 1980; von Foerster’s Royaumont paper resolves to 59 citations in all): ¾ × 7 + ¼ × 1.4 ≈ 5.6; kept at 6, below cybernetics (127). Re-measured again 2026-10-15: with Varela, Maturana & Uribe 1974 in Autopoiesis & Enactivism’s canon only, 2 of 3 787 works in 2010–24 cite the source canon: measured 1.4 → 1.0, the scale’s floor, so the reach left before was Maturana and Varela’s too. M partly reliable (founding window from 1977; von Foerster’s Royaumont paper resolves only to the English “Notes on an Epistemology for Living Things”, 59 citations in all, and *On Constructing a Reality* is in no canon): ¾ × 7 + ¼ × 1.0 = 5.5; kept at 6, below cybernetics (127). The Morin literature cites Morin, not his sources.",
+  "references": [
+   {
+    "cite": "Morin 2007, Restricted complexity, general complexity, in Gershenson, Aerts & Edmonds (eds), Worldviews, Science and Us",
+    "doi_or_url": "https://doi.org/10.1142/9789812707420_0002"
+   },
+   {
+    "cite": "docs/data-review.md, section 5, id 128",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "measured reach partly reliable: pre-1980 founding window, 2 citing works",
+   "inside the background"
+  ],
+  "remeasured": {
+   "date": "2026-10-15",
+   "blind_spots": [
+    4,
+    5
+   ],
+   "measured_before": 2.9,
+   "reverse_measured_before": 2.5,
+   "strength_before": 6
+  },
+  "remeasured_again": {
+   "date": "2026-10-15",
+   "change": "Varela, Maturana & Uribe 1974 out of the second-order cybernetics canon",
+   "measured_before": 1.4,
+   "reverse_measured_before": 3.1,
+   "strength_before": 6
+  }
+ },
+ {
+  "id": 129,
+  "source": "Self-Organisation Theory",
+  "target": "General & Critical Complexity",
+  "type": "Synthesis",
+  "current_strength": 6,
+  "measured": 2.9,
+  "reverse_measured": 1.9,
+  "narrative": 7,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Synthesis"
+  },
+  "reasoning": "N 7: order from disorder through Prigogine’s dissipative structures and Atlan’s noise is the core of La Méthode 1, and Juarrero 1999 grounds intentional causation in far-from-equilibrium dynamics. M 3.0 is partly reliable (pre-1980 founding window; Atlan’s Entre le cristal et la fumée is in the source canon but French-language citation is thin). Three quarters N gives about 6; unchanged. Re-measured 2026-10-15: with the wider query and canon, 0.6 % in 2010–24: measured 3.0 → 2.9. ¾ × 7 + ¼ × 2.9 ≈ 6.0; kept at 6.",
+  "references": [
+   {
+    "cite": "docs/data-review.md, section 5, id 129",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "measured reach partly reliable: pre-1980 founding window"
+  ],
+  "remeasured": {
+   "date": "2026-10-15",
+   "blind_spots": [
+    5
+   ],
+   "measured_before": 3.0,
+   "reverse_measured_before": 1.6,
+   "strength_before": 6
+  }
+ },
+ {
+  "id": 130,
+  "source": "Connectionism & Deep Learning",
+  "target": "General & Critical Complexity",
+  "type": "Synthesis",
+  "current_strength": 5,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Synthesis"
+  },
+  "reasoning": "Discipline, N alone: Cilliers 1998, chs 2–3, take connectionist networks as the model of complex systems; central to Cilliers, absent from Morin’s line. Unchanged, network view only.",
+  "references": [
+   {
+    "cite": "docs/data-review.md, section 5, id 130",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "high",
+  "flags": []
+ },
+ {
+  "id": 131,
+  "source": "Complexity Science",
+  "target": "General & Critical Complexity",
+  "type": "Critique",
+  "current_strength": 7,
+  "measured": 3.5,
+  "reverse_measured": 4.4,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Critique"
+  },
+  "reasoning": "Critique, N alone: Morin’s distinction of general from restricted complexity casts the Santa Fe programme as still inside classical epistemology, and the Stellenbosch school defines itself by that distinction (Human & Cilliers 2013; Woermann, Human & Preiser 2018). The measured reach (3.7, reverse 4.2) records engagement, not its sign. Unchanged. Re-measured 2026-10-15: with the wider query, measured 3.7 → 3.5 (reverse 4.4); a critique, N alone; kept at 7.",
+  "references": [
+   {
+    "cite": "Morin 2007, Restricted complexity, general complexity",
+    "doi_or_url": "https://doi.org/10.1142/9789812707420_0002"
+   },
+   {
+    "cite": "docs/data-review.md, section 5, id 131 and section 3, id 48",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "high",
+  "flags": [],
+  "remeasured": {
+   "date": "2026-10-15",
+   "blind_spots": [
+    5
+   ],
+   "measured_before": 3.7,
+   "reverse_measured_before": 4.2,
+   "strength_before": 7
+  }
+ },
+ {
+  "id": 132,
+  "source": "General & Critical Complexity",
+  "target": "Complexity Sociology",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": 1.0,
+  "reverse_measured": 2.7,
+  "narrative": 7,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "N 7: Urry 2005 and Walby 2007 cite Cilliers 1998, and Byrne & Callaghan 2014 adopt Morin’s general complexity; a major input. M 1.0 (no citing work in either window) is an artefact of a 100-work corpus with almost no reference lists – every source into this target totals 1–4 citing works – but it cannot support an 8. Three quarters N gives about 5.5; set to 6, a point below the hand value. Re-measured 2026-10-15: with the wider query and canon, still no citing work in either window of the 100-work target corpus: measured 1.0 → 1.0 (reverse 2.7). Kept at 6.",
+  "references": [
+   {
+    "cite": "Urry 2005, The Complexity Turn, Theory Cult. Soc. 22(5):1",
+    "doi_or_url": "https://doi.org/10.1177/0263276405057188"
+   },
+   {
+    "cite": "Walby 2007, Philos. Soc. Sci. 37:449",
+    "doi_or_url": "https://doi.org/10.1177/0048393107307663"
+   },
+   {
+    "cite": "docs/data-review.md, section 5, id 132",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "measured reach unreliable: target corpus of 100 works"
+  ],
+  "remeasured": {
+   "date": "2026-10-15",
+   "blind_spots": [
+    5
+   ],
+   "measured_before": 1.0,
+   "reverse_measured_before": 3.0,
+   "strength_before": 6
+  }
+ },
+ {
+  "id": 134,
+  "source": "Self-Organisation Theory",
+  "target": "Complexity Sociology",
+  "type": "Synthesis",
+  "current_strength": 6,
+  "measured": 4.6,
+  "reverse_measured": 1.6,
+  "narrative": 7,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Synthesis"
+  },
+  "reasoning": "N 7: Harvey & Reed 1994 build dissipative social systems on Prigogine, and Byrne & Callaghan 2014 anchor the European tradition they adopt in Prigogine and Stengers. M 4.6 is partly reliable (4 citing works in 102). Three quarters N gives about 6.4; unchanged at 6.",
+  "references": [
+   {
+    "cite": "Harvey & Reed 1994, J. Soc. Evol. Syst. 17:371",
+    "doi_or_url": "https://doi.org/10.1016/1061-7361(94)90020-5"
+   },
+   {
+    "cite": "docs/data-review.md, section 5, id 134",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "measured reach partly reliable: target corpus under 200"
+  ]
+ },
+ {
+  "id": 135,
+  "source": "Agent-Based Modelling",
+  "target": "Complexity Sociology",
+  "type": "Critique",
+  "current_strength": 6,
+  "measured": 4.5,
+  "reverse_measured": 1.7,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Critique"
+  },
+  "reasoning": "Critique, N alone: Byrne & Callaghan 2014 define their programme against restricted complexity as micro-emergence by simulation. Unchanged.",
+  "references": [
+   {
+    "cite": "docs/data-review.md, section 5, id 135",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 136,
+  "source": "Complex Adaptive Systems",
+  "target": "Complexity Sociology",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": 3.6,
+  "reverse_measured": 4.1,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "N 5: Urry 2005 and Walby 2007 cite Holland and Kauffman, but the programme’s mature statement (Byrne & Callaghan 2014) sets itself against the Santa Fe style, so CAS enters as vocabulary more than foundation. M 3.6 is partly reliable (2 citing works in 100–103); the reverse (4.1) is larger but below 5. Three quarters N gives 5: lowered from 6.",
+  "references": [
+   {
+    "cite": "Urry 2005, The Complexity Turn",
+    "doi_or_url": "https://doi.org/10.1177/0263276405057188"
+   },
+   {
+    "cite": "Walby 2007",
+    "doi_or_url": "https://doi.org/10.1177/0048393107307663"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "measured reach partly reliable: target corpus under 200",
+   "reverse larger (4.1 against 3.6) but below 5"
+  ]
+ },
+ {
+  "id": 137,
+  "source": "Social Systems Theory",
+  "target": "Complexity Sociology",
+  "type": "Critique",
+  "current_strength": 5,
+  "measured": 3.6,
+  "reverse_measured": 1.8,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Critique"
+  },
+  "reasoning": "Critique, N alone: Urry 2005 contrasts Luhmann’s complexity-reducing systems with complex relationality, and Walby 2007 revises the concept of system against Luhmann. Unchanged.",
+  "references": [
+   {
+    "cite": "Urry 2005, The Complexities of the Global, Theory Cult. Soc. 22(5):235",
+    "doi_or_url": "https://doi.org/10.1177/0263276405057201"
+   },
+   {
+    "cite": "Walby 2007",
+    "doi_or_url": "https://doi.org/10.1177/0048393107307663"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 138,
+  "source": "Actor-Network Theory",
+  "target": "Complexity Sociology",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": 4.7,
+  "reverse_measured": 1.6,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "N 5: Urry 2005 builds global complexity on Latour 1999; a real, secondary input centred on Urry. M 4.7 is partly reliable (4 citing works in 100). Three quarters N gives about 5; unchanged.",
+  "references": [
+   {
+    "cite": "Urry 2005, The Complexities of the Global",
+    "doi_or_url": "https://doi.org/10.1177/0263276405057201"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "measured reach partly reliable: target corpus under 200"
+  ]
+ },
+ {
+  "id": 139,
+  "source": "Chaos Theory",
+  "target": "Complexity & Organisation",
+  "type": "Application",
+  "current_strength": 6,
+  "measured": 6.5,
+  "reverse_measured": 1.7,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "N 7: the programme starts with Stacey’s The Chaos Frontier (1991), and chaos was its first frame before complex adaptive systems took over. M 6.5 is reliable (founding 1991–2001, 9 % of 120 works citing; Fractal Geometry only 5 %). Blend about 7: raised from 6, still below CAS (141), which out-reaches chaos in 2010–24 (4.1 % against 2.0 %).",
+  "references": [
+   {
+    "cite": "docs/data-review.md, section 5, id 139",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 140,
+  "source": "Self-Organisation Theory",
+  "target": "Complexity & Organisation",
+  "type": "Application",
+  "current_strength": 6,
+  "measured": 5.5,
+  "reverse_measured": 2.2,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "N 6: Stacey 1995 cites Prigogine & Stengers and Nicolis & Prigogine. M 5.5 is reliable. Blend about 6; unchanged.",
+  "references": [
+   {
+    "cite": "Stacey 1995, Strateg. Manag. J. 16:477",
+    "doi_or_url": "https://doi.org/10.1002/smj.4250160606"
+   }
+  ],
+  "confidence": "high",
+  "flags": []
+ },
+ {
+  "id": 141,
+  "source": "Complex Adaptive Systems",
+  "target": "Complexity & Organisation",
+  "type": "Application",
+  "current_strength": 8,
+  "measured": 5.9,
+  "reverse_measured": 5.4,
+  "narrative": 8,
+  "decision": {
+   "strength": 8,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "N 8: Stacey 1995 proposes a CAS perspective on strategy; health-care complexity (Plsek & Greenhalgh 2001) and complexity leadership (Uhl-Bien, Marion & McKelvey 2007) are framed as CAS throughout. M 5.9 is reliable and the target’s largest in 2010–24 (4.1 %). Blend about 7; kept at 8 because the dependence runs through the term itself – 41 % of the target’s works also match the CAS query – beyond what citations of Holland’s canon register. Reverse 5.4 is close but smaller and partly shared canon (Axelrod & Cohen 1999 sits in both); kept.",
+  "references": [
+   {
+    "cite": "Stacey 1995",
+    "doi_or_url": "https://doi.org/10.1002/smj.4250160606"
+   },
+   {
+    "cite": "Plsek & Greenhalgh 2001, BMJ 323:625",
+    "doi_or_url": "https://doi.org/10.1136/bmj.323.7313.625"
+   },
+   {
+    "cite": "Uhl-Bien, Marion & McKelvey 2007, Leadersh. Q. 18:298",
+    "doi_or_url": "https://doi.org/10.1016/j.leaqua.2007.04.002"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "reverse measured 5.4, forward 5.9: kept"
+  ]
+ },
+ {
+  "id": 142,
+  "source": "Systems Thinking",
+  "target": "Complexity & Organisation",
+  "type": "Critique",
+  "current_strength": 6,
+  "measured": 6.5,
+  "reverse_measured": 3.0,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Critique"
+  },
+  "reasoning": "Critique, N alone: Stacey, Griffin & Shaw 2000 frame the Hertfordshire school as a challenge to systems thinking; health care and leadership do not define themselves so. The high reach (6.5, 56 % The Fifth Discipline alone) shows engagement, not its sign. Unchanged.",
+  "references": [
+   {
+    "cite": "docs/data-review.md, section 5, id 142",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 143,
+  "source": "General & Critical Complexity",
+  "target": "Complexity & Organisation",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": 4.7,
+  "reverse_measured": 1.8,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "N 5: Richardson & Cilliers 2001 edit Emergence 3(1); Uhl-Bien et al. 2007 cite Cilliers 1998. M 4.6 is reliable (2001–10, 764 works). Blend about 5; unchanged. Re-measured 2026-10-15: with Juarrero 1999 in the source canon and the wider query, 2.8 % founding, 2.6 % in 2010–24: measured 4.6 → 4.7. Blend about 5; kept at 5.",
+  "references": [
+   {
+    "cite": "Richardson & Cilliers 2001, Emergence 3(1):5",
+    "doi_or_url": "https://doi.org/10.1207/s15327000em0301_02"
+   },
+   {
+    "cite": "Uhl-Bien, Marion & McKelvey 2007",
+    "doi_or_url": "https://doi.org/10.1016/j.leaqua.2007.04.002"
+   }
+  ],
+  "confidence": "high",
+  "flags": [],
+  "remeasured": {
+   "date": "2026-10-15",
+   "blind_spots": [
+    3,
+    5
+   ],
+   "measured_before": 4.6,
+   "reverse_measured_before": 1.9,
+   "strength_before": 5
+  }
+ },
+ {
+  "id": 144,
+  "source": "Complexity & Organisation",
+  "target": "Cynefin & Anthro-complexity",
+  "type": "Critique",
+  "current_strength": 6,
+  "measured": 6.2,
+  "reverse_measured": 4.2,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Critique"
+  },
+  "reasoning": "Critique, N alone: Snowden 2002 sets Stacey apart as an extreme position and counts the disagreement among the strongest influences on Cynefin. Unchanged. The reverse (Cynefin → Complexity & Organisation) is recorded as undrawable.",
+  "references": [
+   {
+    "cite": "Snowden 2002, J. Knowl. Manag. 6(2):100",
+    "doi_or_url": "https://doi.org/10.1108/13673270210424639"
+   },
+   {
+    "cite": "docs/data-review.md, section 5, id 144",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 145,
+  "source": "Systems Thinking",
+  "target": "Cynefin & Anthro-complexity",
+  "type": "Critique",
+  "current_strength": 6,
+  "measured": 6.2,
+  "reverse_measured": 3.3,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Critique"
+  },
+  "reasoning": "Critique, N alone: Kurtz & Snowden 2003 place systems thinking and the learning organisation in the knowable domain, a positioning Snowden repeats. Unchanged.",
+  "references": [
+   {
+    "cite": "Kurtz & Snowden 2003, IBM Syst. J. 42(3):462",
+    "doi_or_url": "https://doi.org/10.1147/sj.423.0462"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 146,
+  "source": "Agent-Based Modelling",
+  "target": "Cynefin & Anthro-complexity",
+  "type": "Critique",
+  "current_strength": 6,
+  "measured": 2.3,
+  "reverse_measured": 1.0,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Critique"
+  },
+  "reasoning": "Critique, N alone: anthro-complexity is defined in contrast to agent-based computational complexity (cynefin.io), and Kurtz & Snowden 2003 set out its challenges for human systems. Unchanged; the citation reach (2.3) is meaningless for a critique.",
+  "references": [
+   {
+    "cite": "Kurtz & Snowden 2003",
+    "doi_or_url": "https://doi.org/10.1147/sj.423.0462"
+   },
+   {
+    "cite": "docs/data-review.md, section 5, section 4, id 51",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 147,
+  "source": "Complex Adaptive Systems",
+  "target": "Cynefin & Anthro-complexity",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": 4.6,
+  "reverse_measured": 3.8,
+  "narrative": 7,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "N 7: Snowden 2002 credits the model to the science of complex adaptive systems and Kurtz & Snowden 2003 cite Holland, Kauffman and Axelrod & Cohen; but the programme later names itself against computational CAS (anthro-complexity), which tempers the dependence. M 4.6 is partly reliable (4 citing works in 108; 0.9 % in 2010–24). Three quarters N gives about 6.4: lowered from 7 to 6.",
+  "references": [
+   {
+    "cite": "Snowden 2002",
+    "doi_or_url": "https://doi.org/10.1108/13673270210424639"
+   },
+   {
+    "cite": "Kurtz & Snowden 2003",
+    "doi_or_url": "https://doi.org/10.1147/sj.423.0462"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "measured reach partly reliable: founding window rests on fewer than 5 citing works"
+  ]
+ },
+ {
+  "id": 148,
+  "source": "General & Critical Complexity",
+  "target": "Cynefin & Anthro-complexity",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": 4.1,
+  "reverse_measured": 1.0,
+  "narrative": 7,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "N 7: the complicated/complex distinction, Cynefin’s backbone, comes from Cilliers 1998, and the constraint typology from Juarrero 1999; the Cynefin wiki’s page on Dynamics in Action records Snowden saying that safe-to-fail, constraints and intentionality owe much to Juarrero, and current practice (estuarine mapping) is built on Juarrero 2023. M 2.9 is not a fair test: the general-complexity canon lacks Juarrero 1999, the work Snowden 2002 cites, and Cilliers 1998 resolves to a 2002 edition. Three quarters N would give 6; kept at 7 because the measurement misses the transmitting work. Re-measured 2026-10-15: with Juarrero 1999 in the source canon and the French, Spanish and Portuguese query, 2.8 % of Cynefin’s founding-window works (3 of 108, 2002–15) and 0.9 % in 2010–24, with Juarrero 40 % of the citing works: measured 2.9 → 4.1, reverse 1.0. M partly reliable (a corpus of 108 to 320 works; fewer than 5 citing works): ¾ × 7 + ¼ × 4.1 ≈ 6.3. Lowered to 6: the 7 stood above the blend only because the canon lacked Juarrero.",
+  "references": [
+   {
+    "cite": "Snowden 2002",
+    "doi_or_url": "https://doi.org/10.1108/13673270210424639"
+   },
+   {
+    "cite": "Cynefin wiki, Dynamics in Action",
+    "doi_or_url": "https://cynefin.io/wiki/Dynamics_in_Action"
+   },
+   {
+    "cite": "docs/data-review.md, section 5, id 148",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "measured reach partly reliable: small target corpus, fewer than 5 citing works"
+  ],
+  "remeasured": {
+   "date": "2026-10-15",
+   "blind_spots": [
+    3,
+    5
+   ],
+   "measured_before": 2.9,
+   "reverse_measured_before": 1.0,
+   "strength_before": 7
+  }
+ },
+ {
+  "id": 155,
+  "source": "Assemblage Theory & New Materialism",
+  "target": "Cynefin & Anthro-complexity",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": 2.3,
+  "reverse_measured": 1.0,
+  "narrative": 7,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "N 7 by the record (Wolfgang’s judgement of DeLanda’s weight in Snowden’s own work; Kurtz & Snowden 2003 cite DeLanda 1997 for order and un-order). M 2.3 is partly reliable but its canon does hold the transmitting book (A Thousand Years of Nonlinear History), and one citing work in 108, none in 320 for 2010–24, says the debt stayed in Snowden’s own writing rather than the programme’s literature. Three quarters N gives about 6: a strong founding act that left little trace. Lowered to 6, level with the agent-based critique (146) rather than above it.",
+  "references": [
+   {
+    "cite": "Kurtz & Snowden 2003",
+    "doi_or_url": "https://doi.org/10.1147/sj.423.0462"
+   },
+   {
+    "cite": "docs/data-review.md, section 5, id 155",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "conflicts with the record’s ordering of 155 above 146 (Wolfgang’s judgement); his call"
+  ]
+ }
+]

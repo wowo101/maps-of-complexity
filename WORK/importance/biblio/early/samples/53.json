@@ -1,0 +1,898 @@
+{
+ "((\"dynamic systems approach\" OR \"dynamic systems theory\" OR \"dynamic systems perspective\" OR \"dynamical systems approach\") AND (development OR developmental OR infant OR infants OR child OR children OR Thelen OR cognition OR embodied OR enactive OR \"second language\" OR motor)) OR \"dynamic field theory\" OR \"dynamic neural field\" || primary_topic.field.id:32|28|33|12": {
+  "start": 1987,
+  "window_end": 1996,
+  "matched": 82,
+  "decades": {
+   "1890": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W4235822282",
+      "year": 1892,
+      "title": "\"Ulcus Penis.\"",
+      "topic": "Functional Brain Connectivity Studies",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "penile ulcer",
+       "penile skin lesions",
+       "sexually transmitted infections",
+       "urethral discharge"
+      ]
+     }
+    ]
+   },
+   "1970": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W2759471789",
+      "year": 1979,
+      "title": "Verständigungsdynamik: Bausteine für ein dynamisches Sprachmodell",
+      "topic": "Syntax, Semantics, Linguistic Variation",
+      "subfield": "Language and Linguistics",
+      "field": "Arts and Humanities",
+      "top10": false,
+      "keywords": [
+       "dynamical systems theory",
+       "catastrophe theory",
+       "topological semantics",
+       "René Thom",
+       "linguistic theory"
+      ]
+     }
+    ]
+   },
+   "1980": {
+    "count": 13,
+    "mode": "all",
+    "n": 12,
+    "works": [
+     {
+      "id": "W2075349109",
+      "year": 1987,
+      "title": "Self-organizing systems and infant motor development",
+      "topic": "Motor Control and Adaptation",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": true,
+      "keywords": [
+       "infant motor development",
+       "self-organization",
+       "dynamical systems theory",
+       "muscle synergies",
+       "leg movement"
+      ]
+     },
+     {
+      "id": "W2000909520",
+      "year": 1987,
+      "title": "Development of early expressive and communicative action: Reinterpreting the evidence from a dynamic systems perspective.",
+      "topic": "Child and Animal Learning Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "expressive action",
+       "communicative action",
+       "infant development",
+       "first year of life",
+       "dynamical systems theory"
+      ]
+     },
+     {
+      "id": "W1140599436",
+      "year": 1983,
+      "title": "Theoretical Psychopathology: An Application of Dynamical Systems Theory to Human Behavior",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "dynamical systems theory",
+       "psychopathology",
+       "human behavior",
+       "nonlinear dynamics",
+       "schizophrenia"
+      ]
+     },
+     {
+      "id": "W2068661276",
+      "year": 1989,
+      "title": "Motor Development: Recognizing Our Roots, Charting Our Future",
+      "topic": "Children's Physical and Motor Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "motor development",
+       "lifespan perspective",
+       "general systems theory",
+       "dynamical systems theory",
+       "research paradigms"
+      ]
+     },
+     {
+      "id": "W2000106665",
+      "year": 1989,
+      "title": "A Developmental Study of the Interlimb Coordination in Running and Galloping",
+      "topic": "Motor Control and Adaptation",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "interlimb coordination",
+       "running",
+       "galloping",
+       "gait",
+       "dynamical systems"
+      ]
+     },
+     {
+      "id": "W177241633",
+      "year": 1989,
+      "title": "Evolving and Dissolving Synergies in the Development of Leg Coordination",
+      "topic": "Children's Physical and Motor Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "leg coordination",
+       "infant motor development",
+       "dynamical systems theory",
+       "motor synergies",
+       "movement emergence"
+      ]
+     },
+     {
+      "id": "W2090346932",
+      "year": 1989,
+      "title": "A Response to Gierut, Elbert, and Dinnsen (1987), “A Functional Analysis of Phonological Knowledge and Generalization Learning in Misarticulating Children”",
+      "topic": "Language Development and Disorders",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "phonological knowledge",
+       "misarticulation",
+       "articulation disorders",
+       "children",
+       "functional analysis"
+      ]
+     },
+     {
+      "id": "W1573805030",
+      "year": 1989,
+      "title": "Constraints on multi-joint movements: From the spontaneity of infancy to the skill of adults",
+      "topic": "Children's Physical and Motor Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "motor development",
+       "motor coordination",
+       "coordinative structures",
+       "dynamic systems approach",
+       "co-contraction"
+      ]
+     },
+     {
+      "id": "W2022802424",
+      "year": 1982,
+      "title": "The role of premotor and parietal cortex in the direction of action",
+      "topic": "Motor Control and Adaptation",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": true,
+      "keywords": [
+       "dorsal premotor cortex",
+       "parietal cortex",
+       "primary motor cortex",
+       "motor preparation",
+       "transcranial magnetic stimulation"
+      ]
+     },
+     {
+      "id": "W2079205678",
+      "year": 1988,
+      "title": "Coordinates transformation and learning control for visually-guided voluntary movement with iteration: A Newton-like method in a function space",
+      "topic": "Motor Control and Adaptation",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": true,
+      "keywords": [
+       "coordinate transformation",
+       "iterative learning control",
+       "motor command generation",
+       "trajectory tracking",
+       "convergence analysis"
+      ]
+     },
+     {
+      "id": "W2067556145",
+      "year": 1987,
+      "title": "Prophets and Profits—A Macromarketing Perspective on \"Economic Justice for all: Catholic Social Teaching and the U.S. Economy\"",
+      "topic": "Historical Economic and Legal Thought",
+      "subfield": "Political Science and International Relations",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "Catholic social teaching",
+       "National Conference of Catholic Bishops",
+       "economic justice",
+       "macromarketing",
+       "consumerism"
+      ]
+     },
+     {
+      "id": "W2124540284",
+      "year": 1988,
+      "title": "REALISM AND OPENNESS IN SCIENTIFIC INQUIRY",
+      "topic": "Philosophy and History of Science",
+      "subfield": "History and Philosophy of Science",
+      "field": "Arts and Humanities",
+      "top10": false,
+      "keywords": [
+       "critical realism",
+       "scientific realism",
+       "philosophy of science",
+       "classical mechanics",
+       "field theory"
+      ]
+     }
+    ]
+   },
+   "1990": {
+    "count": 67,
+    "mode": "sample",
+    "seed": 20261012,
+    "n": 40,
+    "works": [
+     {
+      "id": "W2206873391",
+      "year": 1991,
+      "title": "Timing in Motor Development as Emergent Process and Product",
+      "topic": "Motor Control and Adaptation",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "motor development",
+       "motor timing",
+       "dynamical systems theory",
+       "infant motor development",
+       "mass-spring system"
+      ]
+     },
+     {
+      "id": "W27085847",
+      "year": 1991,
+      "title": "Coordinative structures and the development of relative timing in a pointing task",
+      "topic": "Motor Control and Adaptation",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "interlimb coordination",
+       "coordinative structures",
+       "relative timing",
+       "pointing task",
+       "dynamical systems theory"
+      ]
+     },
+     {
+      "id": "W2136657819",
+      "year": 1990,
+      "title": "A Dynamical Systems Approach to Motor Development",
+      "topic": "Children's Physical and Motor Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "motor development",
+       "dynamical systems theory",
+       "kinematic analysis",
+       "kinetic analysis"
+      ]
+     },
+     {
+      "id": "W2026571520",
+      "year": 1993,
+      "title": "On Fitts's and Hooke's laws: Simple harmonic movement in upper-limb cyclical aiming",
+      "topic": "Motor Control and Adaptation",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": true,
+      "keywords": [
+       "Fitts' law",
+       "Hooke's law",
+       "upper limb movement",
+       "simple harmonic motion",
+       "discrete movements"
+      ]
+     },
+     {
+      "id": "W1586385167",
+      "year": 1995,
+      "title": "Chapter 7 Temporal coordination of human gait",
+      "topic": "Motor Control and Adaptation",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "human walking",
+       "temporal coordination",
+       "walking",
+       "running",
+       "relative timing"
+      ]
+     },
+     {
+      "id": "W2517256743",
+      "year": 1996,
+      "title": "Infant “surprise” expressions as coordinative motor structures",
+      "topic": "Face Recognition and Perception",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "infant facial expressions",
+       "surprise",
+       "mouth opening",
+       "facial action units",
+       "dynamical systems theory"
+      ]
+     },
+     {
+      "id": "W2061059559",
+      "year": 1994,
+      "title": "Body segment growth during infancy",
+      "topic": "Children's Physical and Motor Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "infancy",
+       "moment of inertia",
+       "motor development",
+       "growth rate",
+       "lower trunk"
+      ]
+     },
+     {
+      "id": "W3163890354",
+      "year": 1994,
+      "title": "A Dynamic Systems Approach to the Development of Cognition and Action",
+      "topic": "Child and Animal Learning Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "dynamical systems theory",
+       "early human development",
+       "cognition and action",
+       "motor development",
+       "perceptual development"
+      ]
+     },
+     {
+      "id": "W2038878460",
+      "year": 1995,
+      "title": "A dynamic systems approach to development: Applications",
+      "topic": "Child and Animal Learning Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "theory of mind",
+       "false belief",
+       "aspectuality",
+       "toddlers",
+       "helping behavior"
+      ]
+     },
+     {
+      "id": "W1971748760",
+      "year": 1996,
+      "title": "Dynamic systems theory and infant behavior: Promise and reality",
+      "topic": "Child and Animal Learning Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "infant temperament",
+       "gaze following",
+       "experimenter effects",
+       "effortful control",
+       "surgency"
+      ]
+     },
+     {
+      "id": "W2012063559",
+      "year": 1996,
+      "title": "A Simple Dynamic Model of Social Factors in Group Brainstorming",
+      "topic": "Team Dynamics and Performance",
+      "subfield": "Social Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "group brainstorming",
+       "dynamic system modeling",
+       "idea generation",
+       "production blocking",
+       "performance matching"
+      ]
+     },
+     {
+      "id": "W1998605468",
+      "year": 1992,
+      "title": "Social process theory of emotion: A dynamic systems approach",
+      "topic": "Child and Adolescent Psychosocial and Emotional Development",
+      "subfield": "Clinical Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "dynamical systems theory",
+       "infant emotional development",
+       "self-organization",
+       "smiling",
+       "laughter"
+      ]
+     },
+     {
+      "id": "W1575228712",
+      "year": 1996,
+      "title": "Neural field dynamics for motion perception",
+      "topic": "Visual perception and processing mechanisms",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "apparent motion",
+       "dynamic neural fields",
+       "perceptual organization",
+       "perceptual dynamics",
+       "hysteresis"
+      ]
+     },
+     {
+      "id": "W33023159",
+      "year": 1991,
+      "title": "The development of intralimb coordination in the first six months of walking",
+      "topic": "Children's Physical and Motor Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "infant walking",
+       "gait development",
+       "intralimb coordination",
+       "interlimb coordination",
+       "limit cycle attractor"
+      ]
+     },
+     {
+      "id": "W2071763743",
+      "year": 1995,
+      "title": "From Walking to Running: Applying a Dynamical Systems Approach to the Development of Locomotor Skills",
+      "topic": "Children's Physical and Motor Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "walking",
+       "running",
+       "dynamic systems approach",
+       "developmental transitions",
+       "collective variables"
+      ]
+     },
+     {
+      "id": "W3000244701",
+      "year": 1995,
+      "title": "Book review: a dynamic systems approach to the development of cognition and action by, esther thelen and linda b. smith, cambridge, ma",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "dynamical systems theory",
+       "cognitive development",
+       "embodied cognition",
+       "motor development"
+      ]
+     },
+     {
+      "id": "W2041534312",
+      "year": 1991,
+      "title": "Hidden Skills: A Dynamic Systems Analysis of Treadmill Stepping during the First Year",
+      "topic": "Children's Physical and Motor Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "treadmill stepping",
+       "dynamical systems theory",
+       "pattern formation",
+       "attractor stability",
+       "developmental transitions"
+      ]
+     },
+     {
+      "id": "W2009304744",
+      "year": 1993,
+      "title": "Season of birth and onset of locomotion: Theoretical and methodological implications",
+      "topic": "Children's Physical and Motor Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "season of birth",
+       "crawling",
+       "infant motor development",
+       "seasonal climate",
+       "monthly temperature"
+      ]
+     },
+     {
+      "id": "W593323072",
+      "year": 1993,
+      "title": "Variability and motor control",
+      "topic": "Motor Control and Adaptation",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": true,
+      "keywords": [
+       "movement variability",
+       "motor control",
+       "dynamic systems approach",
+       "force variability",
+       "speed-accuracy trade-off"
+      ]
+     },
+     {
+      "id": "W2081996209",
+      "year": 1995,
+      "title": "A Preliminary Investigation of the Relationship between Language and Gross Motor Skills in Preschool Children",
+      "topic": "Children's Physical and Motor Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "language skills",
+       "gross motor skills",
+       "preschool children",
+       "locomotor skills",
+       "object control"
+      ]
+     },
+     {
+      "id": "W2028557422",
+      "year": 1991,
+      "title": "The developmental effect of concurrent cognitive and locomotor skills: Time-sharing from a dynamical perspective",
+      "topic": "Children's Physical and Motor Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "dual-task interference",
+       "verbal cognition",
+       "locomotor skills",
+       "gait",
+       "control variables"
+      ]
+     },
+     {
+      "id": "W2046465556",
+      "year": 1993,
+      "title": "A Longitudinal Study of Intralimb Coordination in the First Year of Independent Walking: A Dynamical Systems Analysis",
+      "topic": "Children's Physical and Motor Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "intralimb coordination",
+       "walking development",
+       "infant locomotion",
+       "dynamical systems theory",
+       "gait stability"
+      ]
+     },
+     {
+      "id": "W86607710",
+      "year": 1995,
+      "title": "Chapter 8 The contribution of spontaneous movements in the acquisition of motor coordination in infants",
+      "topic": "Children's Physical and Motor Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "spontaneous movement",
+       "motor coordination",
+       "infant motor development",
+       "coordinative structures",
+       "dynamic systems approach"
+      ]
+     },
+     {
+      "id": "W8523706",
+      "year": 1991,
+      "title": "The Development of Timing across Four Limbs: Can Simplicity Produce Complexity?",
+      "topic": "Children's Physical and Motor Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "motor development",
+       "internal timing",
+       "limb coordination",
+       "hopping",
+       "entrainment"
+      ]
+     },
+     {
+      "id": "W1530979621",
+      "year": 1990,
+      "title": "Sensorimotor development in hand-reared and mother-reared tufted capuchins: A systems perspective on the contrasts",
+      "topic": "Primate Behavior and Ecology",
+      "subfield": "Social Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "sensorimotor development",
+       "Cebus apella",
+       "hand-rearing",
+       "comparative developmental psychology",
+       "dynamical systems theory"
+      ]
+     },
+     {
+      "id": "W321395528",
+      "year": 1996,
+      "title": "A Dynamic Systems Approach to the Development of Crawling by Blind and Sighted Infants.",
+      "topic": "Children's Physical and Motor Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "crawling",
+       "infant motor development",
+       "blind infants",
+       "dynamical systems theory",
+       "visual impairment"
+      ]
+     },
+     {
+      "id": "W2074979781",
+      "year": 1996,
+      "title": "Analysis of Current Motor Development Theory and Recently Published Infant Motor Assessments",
+      "topic": "Children's Physical and Motor Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "infant motor development",
+       "dynamical systems theory",
+       "infant motor assessment",
+       "perception-action coupling",
+       "movement synergies"
+      ]
+     },
+     {
+      "id": "W1542672086",
+      "year": 1995,
+      "title": "Chapter 1 Motor control and sensory-motor integration",
+      "topic": "Motor Control and Adaptation",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "motor control",
+       "sensorimotor integration",
+       "perception-action coupling",
+       "hierarchical models",
+       "dynamic systems approach"
+      ]
+     },
+     {
+      "id": "W109038177",
+      "year": 1995,
+      "title": "Mind as a Dynamical System",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "dynamical systems theory",
+       "cognitive science",
+       "connectionism",
+       "computation",
+       "mental representation"
+      ]
+     },
+     {
+      "id": "W115124126",
+      "year": 1990,
+      "title": "Early Perceptual-Motor Development: A Dynamical Systems Perspective",
+      "topic": "Motor Control and Adaptation",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "perceptual-motor development",
+       "dynamical systems theory",
+       "brain-behavior relationship",
+       "behavioral flexibility",
+       "behavioral stability"
+      ]
+     },
+     {
+      "id": "W2968529720",
+      "year": 1995,
+      "title": "Desenvolvimento motor na teoria dos sistemas dinâmicos",
+      "topic": "Motor Control and Adaptation",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "dynamical systems theory",
+       "motor development",
+       "motor coordination",
+       "motor control",
+       "self-organization"
+      ]
+     },
+     {
+      "id": "W2023591249",
+      "year": 1995,
+      "title": "A dynamic systems approach to the development of cognition and action",
+      "topic": "Child and Animal Learning Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "theory of mind",
+       "false belief",
+       "aspectuality",
+       "toddlers",
+       "helping behavior"
+      ]
+     },
+     {
+      "id": "W4242378329",
+      "year": 1995,
+      "title": "Book reviews",
+      "topic": "Child and Animal Learning Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "dynamical systems theory",
+       "child language acquisition",
+       "autism spectrum disorder",
+       "infancy",
+       "spatial ability"
+      ]
+     },
+     {
+      "id": "W37805881",
+      "year": 1993,
+      "title": "Chapter 14 Locomotor Coordination in Infancy: The Transition from Walking to Running",
+      "topic": "Children's Physical and Motor Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "infant locomotion",
+       "walking-to-running transition",
+       "locomotor coordination",
+       "dynamical systems",
+       "coupled limit-cycle oscillators"
+      ]
+     },
+     {
+      "id": "W4249844156",
+      "year": 1995,
+      "title": "Developmental Psychobiology",
+      "topic": "Child and Animal Learning Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "developmental psychobiology",
+       "behavioral development",
+       "evolution and development",
+       "cognitive neuroscience",
+       "animal behavior"
+      ]
+     },
+     {
+      "id": "W2514980662",
+      "year": 1996,
+      "title": "Action and Intelligence. Cognition and Autonomy of Robots: A Dynamical Systems Perspective.",
+      "topic": "Embodied and Extended Cognition",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "robot cognition",
+       "robot autonomy",
+       "dynamical systems",
+       "action",
+       "intelligence"
+      ]
+     },
+     {
+      "id": "W2019283755",
+      "year": 1995,
+      "title": "A normative study of representational play at the transition to language.",
+      "topic": "Language Development and Disorders",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "language acquisition",
+       "mental representation",
+       "cognitive development",
+       "dynamical systems theory",
+       "play development"
+      ]
+     },
+     {
+      "id": "W2562929711",
+      "year": 1996,
+      "title": "A dynamic systems approach to the development of cognition and action - Thelen,E, Smith,LB",
+      "topic": "Child and Animal Learning Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "dynamical systems theory",
+       "cognitive development",
+       "embodied cognition",
+       "motor development",
+       "developmental systems"
+      ]
+     },
+     {
+      "id": "W2063798953",
+      "year": 1996,
+      "title": "The spatiotemporal structure of control variables during catching",
+      "topic": "Motor Control and Adaptation",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "ball catching",
+       "load compensation",
+       "lambda model"
+      ]
+     },
+     {
+      "id": "W7145177697",
+      "year": 1994,
+      "title": "移動行動の自己体制化のダイナミックス",
+      "topic": "Motor Control and Adaptation",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "motor coordination",
+       "self-organization",
+       "dynamical systems theory",
+       "dissipative structures",
+       "thermodynamics"
+      ]
+     }
+    ]
+   }
+  },
+  "complete": true
+ }
+}

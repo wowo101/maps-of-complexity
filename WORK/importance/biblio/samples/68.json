@@ -1,0 +1,985 @@
+{
+ "(\"cultural evolution\" AND (Darwinian OR \"social learning\" OR \"cultural transmission\" OR \"transmission bias\" OR \"transmission biases\" OR conformist OR \"conformity bias\" OR \"prestige bias\" OR \"cumulative culture\" OR \"cultural inheritance\" OR \"dual inheritance\" OR phylogenetic OR phylogenetics OR \"cultural selection\" OR \"cultural drift\" OR \"population genetics\" OR \"gene-culture\" OR \"cultural variants\")) OR \"gene-culture coevolution\" OR \"dual inheritance theory\" OR \"dual-inheritance theory\" OR (\"cumulative culture\" AND (learning OR evolution OR transmission OR innovation OR primates OR chimpanzees OR humans OR ratchet)) OR \"cumulative cultural evolution\" OR (\"cultural transmission\" AND (evolution OR evolutionary) AND (\"social learning\" OR bias OR biases OR conformist OR \"population genetics\")) OR \"cultural group selection\" OR \"cultural phylogenetics\" OR \"cultural macroevolution\" OR \"cultural attraction theory\" OR cliodynamics OR cliodynamic OR \"structural-demographic theory\"": {
+  "to1979": {
+   "n": 19,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"cultural attraction theory\" OR stemmed \"cultural group selection\" OR stemmed \"cultural macroevolution\" OR stemmed \"cultural phylogenetics\" OR stemmed \"cumulative cultural evolution\" OR stemmed \"dual inheritance theory\" OR stemmed \"dual-inheritance theory\" OR stemmed \"gene-culture coevolution\" OR stemmed \"structural-demographic theory\" OR cliodynamic OR cliodynamics OR (stemmed \"cultural evolution\" AND (Darwinian OR stemmed \"conformity bias\" OR stemmed \"cultural drift\" OR stemmed \"cultural inheritance\" OR stemmed \"cultural selection\" OR stemmed \"cultural transmission\" OR stemmed \"cultural variants\" OR stemmed \"cumulative culture\" OR stemmed \"dual inheritance\" OR stemmed \"gene-culture\" OR stemmed \"population genetics\" OR stemmed \"prestige bias\" OR stemmed \"social learning\" OR stemmed \"transmission bias\" OR stemmed \"transmission biases\" OR conformist OR phylogenetic OR phylogenetics)) OR (stemmed \"cultural transmission\" AND (stemmed \"population genetics\" OR stemmed \"social learning\" OR bias OR biases OR conformist) AND (evolution OR evolutionary)) OR (stemmed \"cumulative culture\" AND (chimpanzees OR evolution OR humans OR innovation OR learning OR primates OR ratchet OR transmission)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1485953291",
+     "year": 1979,
+     "title": "Cultural Change and Its Relevance for Human Genetics",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural change",
+      "cultural transmission",
+      "cultural homogeneity",
+      "learning ability",
+      "spread of agriculture"
+     ]
+    },
+    {
+     "id": "W2031381349",
+     "year": 1973,
+     "title": "Models for cultural inheritance I. Group mean and within group variation",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural evolution",
+      "cultural transmission",
+      "group effect",
+      "within-group variation",
+      "group size"
+     ]
+    },
+    {
+     "id": "W2169162015",
+     "year": 1977,
+     "title": "Evolution of Destructive Aggression",
+     "topic": "Evolutionary Psychology and Human Behavior",
+     "field": "Psychology",
+     "keywords": [
+      "destructive aggression",
+      "evolution of aggression",
+      "territoriality",
+      "group identity",
+      "war"
+     ]
+    },
+    {
+     "id": "W1583633152",
+     "year": 1976,
+     "title": "Anthropology and contemporary human problems",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "environmental crisis",
+      "cultural evolution",
+      "cultural transmission",
+      "tribal society",
+      "2008 financial crisis"
+     ]
+    },
+    {
+     "id": "W1992589905",
+     "year": 1972,
+     "title": "Cultural evolution: The Darwinian model",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural evolution",
+      "natural selection",
+      "cultural transmission"
+     ]
+    },
+    {
+     "id": "W1557714804",
+     "year": 1979,
+     "title": "Perception, Representation, and the Forms of Action: Towards an Historical Epistemology",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "historical epistemology",
+      "perception",
+      "representation",
+      "forms of action",
+      "human action"
+     ]
+    },
+    {
+     "id": "W10103814",
+     "year": 1966,
+     "title": "Population genetics of haemoglobin variants, thalassaemia and glucose-6-phosphate dehydrogenase deficiency, with particular reference to the malaria hypothesis.",
+     "topic": "Hemoglobinopathies and Related Disorders",
+     "field": "Medicine",
+     "keywords": [
+      "thalassemia",
+      "glucose-6-phosphate dehydrogenase deficiency",
+      "hemoglobin variants",
+      "malaria",
+      "Sardinia"
+     ]
+    },
+    {
+     "id": "W1999861585",
+     "year": 1978,
+     "title": "Towards a Theory of Cultural Evolution",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural evolution",
+      "cultural transmission",
+      "transmission routes",
+      "cultural characteristics",
+      "cultural selection"
+     ]
+    },
+    {
+     "id": "W2015567341",
+     "year": 1978,
+     "title": "A model for accommodating the human need for small scale communities within the context of global cooperative systems",
+     "topic": "Place Attachment and Urban Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "small communities",
+      "proxemics",
+      "ethology",
+      "human evolution",
+      "social identity"
+     ]
+    },
+    {
+     "id": "W2071544084",
+     "year": 1970,
+     "title": "Cultural Evolution in the Late Pleistocene and Holocene of Southeast Asia1",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural evolution",
+      "cultural adaptation",
+      "Late Pleistocene",
+      "Holocene",
+      "Southeast Asia"
+     ]
+    },
+    {
+     "id": "W2037161534",
+     "year": 1955,
+     "title": "Darwin and Social Theory",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Charles Darwin",
+      "social theory",
+      "cultural evolution",
+      "social evolution",
+      "evolutionary theory"
+     ]
+    },
+    {
+     "id": "W3205490999",
+     "year": 1967,
+     "title": "Changing Man",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "human evolution",
+      "cultural evolution",
+      "evolution",
+      "natural selection",
+      "selective breeding"
+     ]
+    },
+    {
+     "id": "W2096456785",
+     "year": 1975,
+     "title": "Models for cultural inheritance: a general linear model",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural evolution",
+      "cultural transmission",
+      "transmission matrix",
+      "general linear model",
+      "convergence to equilibrium"
+     ]
+    },
+    {
+     "id": "W4233261403",
+     "year": 1979,
+     "title": "Perception, Representation, and the Forms of Action: Towards an Historical Epistemology",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "historical epistemology",
+      "perception",
+      "representation",
+      "forms of action",
+      "human action"
+     ]
+    },
+    {
+     "id": "W2032385045",
+     "year": 1976,
+     "title": "The adaptive significance of cultural behavior",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural evolution",
+      "human social behavior",
+      "inclusive fitness",
+      "natural selection",
+      "neo-Darwinian theory"
+     ]
+    },
+    {
+     "id": "W2081034003",
+     "year": 1978,
+     "title": "Natural Selection and Morphological Variability: The Case of Europe from Neolithic to Modern Times'",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "natural selection",
+      "intraspecific differentiation",
+      "human races",
+      "cultural evolution",
+      "gene flow"
+     ]
+    },
+    {
+     "id": "W2007871662",
+     "year": 1977,
+     "title": "Selection for traits which lower individual reproduction",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "parent-offspring conflict",
+      "gene-culture coevolution",
+      "cultural transmission",
+      "enculturation",
+      "social learning"
+     ]
+    },
+    {
+     "id": "W2491667170",
+     "year": 1978,
+     "title": "Brief Remarks on Cultural Evolution and the Oldest Examples of Rock-Art in Africa",
+     "topic": "Archaeology and Rock Art Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural evolution",
+      "rock art",
+      "African prehistory",
+      "hominid fossils",
+      "Olduvai Gorge"
+     ]
+    },
+    {
+     "id": "W4250646982",
+     "year": 1963,
+     "title": "Letters to and from the Editor",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "Julian Huxley",
+      "orthogenesis",
+      "fitness",
+      "natural selection",
+      "reproductive fitness"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"cultural attraction theory\" OR stemmed \"cultural group selection\" OR stemmed \"cultural macroevolution\" OR stemmed \"cultural phylogenetics\" OR stemmed \"cumulative cultural evolution\" OR stemmed \"dual inheritance theory\" OR stemmed \"dual-inheritance theory\" OR stemmed \"gene-culture coevolution\" OR stemmed \"structural-demographic theory\" OR cliodynamic OR cliodynamics OR (stemmed \"cultural evolution\" AND (Darwinian OR stemmed \"conformity bias\" OR stemmed \"cultural drift\" OR stemmed \"cultural inheritance\" OR stemmed \"cultural selection\" OR stemmed \"cultural transmission\" OR stemmed \"cultural variants\" OR stemmed \"cumulative culture\" OR stemmed \"dual inheritance\" OR stemmed \"gene-culture\" OR stemmed \"population genetics\" OR stemmed \"prestige bias\" OR stemmed \"social learning\" OR stemmed \"transmission bias\" OR stemmed \"transmission biases\" OR conformist OR phylogenetic OR phylogenetics)) OR (stemmed \"cultural transmission\" AND (stemmed \"population genetics\" OR stemmed \"social learning\" OR bias OR biases OR conformist) AND (evolution OR evolutionary)) OR (stemmed \"cumulative culture\" AND (chimpanzees OR evolution OR humans OR innovation OR learning OR primates OR ratchet OR transmission)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3123030612",
+     "year": 1997,
+     "title": "A Gene-Culture Coevolution Model for Brother-Sister Mating",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "gene-culture coevolution",
+      "sib mating",
+      "mate preferences",
+      "inbreeding depression",
+      "cultural evolution"
+     ]
+    },
+    {
+     "id": "W131750783",
+     "year": 1999,
+     "title": "The Observer in the Brain",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "consciousness",
+      "observer",
+      "self-awareness",
+      "theory of mind",
+      "metarepresentation"
+     ]
+    },
+    {
+     "id": "W566146698",
+     "year": 1995,
+     "title": "Survival and religion : biological evolution and cultural change",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural evolution",
+      "evolution",
+      "ecological inheritance",
+      "secularization",
+      "risk"
+     ]
+    },
+    {
+     "id": "W2014785616",
+     "year": 1996,
+     "title": "Cross-cultural patterns of marriage and inheritance: A phylogenetic approach",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "marriage system",
+      "inheritance",
+      "polygyny",
+      "monogamy",
+      "cultural evolution"
+     ]
+    },
+    {
+     "id": "W4255823618",
+     "year": 1999,
+     "title": "Was Hayek Right About Group Selection After All? Review Essay of Unto Others: The Evolution and Psychology of Unselfish Behavior",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "Friedrich Hayek",
+      "cultural group selection",
+      "altruism",
+      "cooperation",
+      "free-rider problem"
+     ]
+    },
+    {
+     "id": "W2387334211",
+     "year": 1994,
+     "title": "Archaeological Systematics and Cultural Evolution: Retrieving the Honour of Culture History",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural evolution",
+      "processual archaeology",
+      "biological taxonomy",
+      "evolutionary theory",
+      "archaeological classification"
+     ]
+    },
+    {
+     "id": "W1506121688",
+     "year": 1997,
+     "title": "Cultural Evolution in a Population of Neural Networks",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural evolution",
+      "imitation learning",
+      "cultural transmission",
+      "artificial neural networks",
+      "genetic algorithm"
+     ]
+    },
+    {
+     "id": "W2991208775",
+     "year": 1994,
+     "title": "Conclusions: moietal opposition, segmentation, and factionalism in New World political arenas",
+     "topic": "Indigenous Cultures and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "factionalism",
+      "segmentation",
+      "factional competition",
+      "social conflict",
+      "cultural evolution"
+     ]
+    },
+    {
+     "id": "W2186389250",
+     "year": 1998,
+     "title": "Illusions of 'identity'. Ethnicity as a false concept",
+     "topic": "Race, Genetics, and Society",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "ethnicity",
+      "ethnic identity",
+      "race",
+      "concept of race",
+      "population genetics"
+     ]
+    },
+    {
+     "id": "W4211219997",
+     "year": 1993,
+     "title": "Cultural learning",
+     "topic": "Child and Animal Learning Development",
+     "field": "Psychology",
+     "keywords": [
+      "cultural learning",
+      "social learning",
+      "perspective taking",
+      "intersubjectivity",
+      "imitation learning"
+     ]
+    },
+    {
+     "id": "W2071697210",
+     "year": 1994,
+     "title": "Social foraging: individual learning and cultural transmission of innovations",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "social foraging",
+      "individual learning",
+      "cultural transmission",
+      "innovation",
+      "frequency dependence"
+     ]
+    },
+    {
+     "id": "W2112830619",
+     "year": 1982,
+     "title": "Précis ofGenes, Mind, and Culture",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "gene-culture coevolution",
+      "cultural evolution",
+      "natural selection",
+      "cognitive biases",
+      "developmental pathways"
+     ]
+    },
+    {
+     "id": "W2253829626",
+     "year": 1996,
+     "title": "Introduction: Identifying and Defining Imitation",
+     "topic": "Primate Behavior and Ecology",
+     "field": "Psychology",
+     "keywords": [
+      "imitation",
+      "social learning",
+      "animal cognition",
+      "cultural transmission",
+      "bidirectional control"
+     ]
+    },
+    {
+     "id": "W1985884384",
+     "year": 1991,
+     "title": "A NATURALISTIC THEORY OF ARCHAIC MORAL ORDERS",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural evolution",
+      "division of labor",
+      "human nature",
+      "moral norms",
+      "afterlife beliefs"
+     ]
+    },
+    {
+     "id": "W2066939948",
+     "year": 1997,
+     "title": "Gene-Culture Coevolution and Sex Ratios: II. Sex-Chromosomal Distorters and Cultural Preferences for Offspring Sex",
+     "topic": "Demographic Trends and Gender Preferences",
+     "field": "Social Sciences",
+     "keywords": [
+      "gene-culture coevolution",
+      "sex ratio",
+      "sex-selective abortion",
+      "female infanticide",
+      "primary sex ratio"
+     ]
+    },
+    {
+     "id": "W2307406587",
+     "year": 1985,
+     "title": "Darwinian Selection, Symbolic Variation, and the Evolution of Culture [and Comments and Reply]",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural evolution",
+      "heritable variation",
+      "internal selection",
+      "cultural selection",
+      "typological thinking"
+     ]
+    },
+    {
+     "id": "W2578563524",
+     "year": 1986,
+     "title": "Book review",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural evolution",
+      "sociobiology",
+      "gene-culture coevolution",
+      "religious beliefs",
+      "afterlife beliefs"
+     ]
+    },
+    {
+     "id": "W2017214346",
+     "year": 1997,
+     "title": "The Concept of Evolution in Early Twentieth‐Century Americanist Archaeology",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural evolution",
+      "Darwinian evolution",
+      "Herbert Spencer",
+      "Leslie White",
+      "Franz Boas"
+     ]
+    },
+    {
+     "id": "W2079423586",
+     "year": 1995,
+     "title": "On Cultural Group Selection",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural group selection",
+      "cultural evolution",
+      "group selection",
+      "cultural transmission",
+      "kin selection"
+     ]
+    },
+    {
+     "id": "W2014324118",
+     "year": 1989,
+     "title": "A Model of Cultural Evolution of Chaffinch Song Derived with the Meme Concept",
+     "topic": "Animal Vocal Communication and Behavior",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "cultural evolution",
+      "bird song",
+      "common chaffinch",
+      "cultural transmission",
+      "cultural mutation"
+     ]
+    },
+    {
+     "id": "W2060458001",
+     "year": 1985,
+     "title": "Hypothesis on the genesis of homo intelligent",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "human evolution",
+      "gene-culture coevolution",
+      "sociobiology",
+      "paleoanthropology",
+      "information science"
+     ]
+    },
+    {
+     "id": "W2066682799",
+     "year": 1998,
+     "title": "Subsistence, Sex, and Cultural Transmission in Folsom Culture",
+     "topic": "Pleistocene-Era Hominins and Archaeology",
+     "field": "Social Sciences",
+     "keywords": [
+      "Folsom culture",
+      "gender roles",
+      "cultural transmission",
+      "bison hunting",
+      "male-biased sex ratio"
+     ]
+    },
+    {
+     "id": "W2012411944",
+     "year": 1984,
+     "title": "Mathematical models for gene–culture coevolution",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "gene-culture coevolution",
+      "mathematical model",
+      "cultural evolution",
+      "human evolution",
+      "cultural transmission"
+     ]
+    },
+    {
+     "id": "W2074304477",
+     "year": 1997,
+     "title": "Evolutionary approaches in archaeology",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "selectionism",
+      "processualism",
+      "cultural evolution",
+      "evolutionary archaeology",
+      "cultural characteristics"
+     ]
+    },
+    {
+     "id": "W2022988769",
+     "year": 1994,
+     "title": "Song rate and fertility in the chaffinch",
+     "topic": "Animal Vocal Communication and Behavior",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "common chaffinch",
+      "bird song",
+      "song learning",
+      "cultural evolution",
+      "cultural transmission"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"cultural attraction theory\" OR stemmed \"cultural group selection\" OR stemmed \"cultural macroevolution\" OR stemmed \"cultural phylogenetics\" OR stemmed \"cumulative cultural evolution\" OR stemmed \"dual inheritance theory\" OR stemmed \"dual-inheritance theory\" OR stemmed \"gene-culture coevolution\" OR stemmed \"structural-demographic theory\" OR cliodynamic OR cliodynamics OR (stemmed \"cultural evolution\" AND (Darwinian OR stemmed \"conformity bias\" OR stemmed \"cultural drift\" OR stemmed \"cultural inheritance\" OR stemmed \"cultural selection\" OR stemmed \"cultural transmission\" OR stemmed \"cultural variants\" OR stemmed \"cumulative culture\" OR stemmed \"dual inheritance\" OR stemmed \"gene-culture\" OR stemmed \"population genetics\" OR stemmed \"prestige bias\" OR stemmed \"social learning\" OR stemmed \"transmission bias\" OR stemmed \"transmission biases\" OR conformist OR phylogenetic OR phylogenetics)) OR (stemmed \"cultural transmission\" AND (stemmed \"population genetics\" OR stemmed \"social learning\" OR bias OR biases OR conformist) AND (evolution OR evolutionary)) OR (stemmed \"cumulative culture\" AND (chimpanzees OR evolution OR humans OR innovation OR learning OR primates OR ratchet OR transmission)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2149750331",
+     "year": 2009,
+     "title": "Editorial: New waves and purpose of comparative cognition study1",
+     "topic": "Primate Behavior and Ecology",
+     "field": "Psychology",
+     "keywords": [
+      "comparative cognition",
+      "cognitive evolution",
+      "animal cognition",
+      "nonhuman cognition",
+      "animal models"
+     ]
+    },
+    {
+     "id": "W3002626247",
+     "year": 2020,
+     "title": "Prehistoric Perspectives on “Others” and “Strangers”",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "social otherness",
+      "strangers",
+      "social categorization",
+      "social cognition",
+      "cognitive plasticity"
+     ]
+    },
+    {
+     "id": "W2811041808",
+     "year": 2018,
+     "title": "When Extremists Win: Cultural Transmission Via Iterated Learning When Populations Are Heterogeneous",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "iterated learning",
+      "cultural transmission",
+      "population heterogeneity",
+      "prior beliefs",
+      "cultural evolution"
+     ]
+    },
+    {
+     "id": "W7135823834",
+     "year": 2020,
+     "title": "Thoughts on Epistemology",
+     "topic": "Epistemology, Ethics, and Metaphysics",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "epistemology",
+      "history of epistemology",
+      "ontology",
+      "subject-object relationship",
+      "knowledge sources"
+     ]
+    },
+    {
+     "id": "W7168296140",
+     "year": 2026,
+     "title": "Evolutionary Dynamics of Dual-Inheritance Systems: Mathematical Modeling, Adaptive Mismatch, and Computational Frontiers in Gene-Culture Coevolution",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "gene-culture coevolution",
+      "evolutionary dynamics",
+      "mathematical modeling",
+      "cultural evolution"
+     ]
+    },
+    {
+     "id": "W2519374577",
+     "year": 2016,
+     "title": "Behavior Analysis, Darwinian Evolutionary Processes, and the Diversity of Human Behavior",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolution of behavior",
+      "cultural evolution",
+      "genetic evolution",
+      "Darwinian evolution",
+      "proximate and ultimate explanations"
+     ]
+    },
+    {
+     "id": "W2799645731",
+     "year": 2018,
+     "title": "Cultural evolution of normative motivations for sustainable behaviour",
+     "topic": "Environmental Education and Sustainability",
+     "field": "Environmental Science",
+     "keywords": [
+      "cultural evolution",
+      "normative motivation",
+      "sustainable behavior",
+      "gene-culture coevolution",
+      "prosocial behavior"
+     ]
+    },
+    {
+     "id": "W1577102227",
+     "year": 2015,
+     "title": "Gene–Culture Coevolution",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "gene-culture coevolution",
+      "cultural evolution",
+      "human evolution",
+      "cumulative cultural evolution",
+      "nutrition"
+     ]
+    },
+    {
+     "id": "W80700220",
+     "year": 2024,
+     "title": "The causes and evolutionary consequences of behavioural, morphological and molecular genetic variation in the Chowchilla, Orthonyx spaldingii",
+     "topic": "Animal Vocal Communication and Behavior",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "song dialects",
+      "geographic variation in song",
+      "cultural evolution",
+      "song learning",
+      "song imitation"
+     ]
+    },
+    {
+     "id": "W2022039123",
+     "year": 2013,
+     "title": "Agent-Based Models of Strategies for the Emergence and Evolution of Grammatical Agreement",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "grammatical agreement",
+      "agent-based modeling",
+      "grammaticalization",
+      "cultural transmission",
+      "social learning"
+     ]
+    },
+    {
+     "id": "W2000535292",
+     "year": 2014,
+     "title": "Synchrony and motor mimicking in chimpanzee observational learning",
+     "topic": "Primate Behavior and Ecology",
+     "field": "Psychology",
+     "keywords": [
+      "chimpanzees",
+      "observational learning",
+      "nut cracking",
+      "tool use",
+      "cultural transmission"
+     ]
+    },
+    {
+     "id": "W2521343920",
+     "year": 2016,
+     "title": "The empirical evidence that does not support cultural group selection models for the evolution of human cooperation",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural group selection",
+      "evolution of cooperation",
+      "human cooperation",
+      "empirical evidence",
+      "cultural evolution"
+     ]
+    },
+    {
+     "id": "W4404470060",
+     "year": 2024,
+     "title": "Forward and backward modeling of cultural evolutionary processes",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural evolution",
+      "forward modeling",
+      "social learning",
+      "information transmission",
+      "cultural characteristics"
+     ]
+    },
+    {
+     "id": "W201281462",
+     "year": 2009,
+     "title": "La evolución cultural del hombre. ¿una forma de transmisión darwiniana?",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural evolution",
+      "human evolution",
+      "cultural transmission",
+      "invention of writing",
+      "memes"
+     ]
+    },
+    {
+     "id": "W3175070446",
+     "year": 2021,
+     "title": "Experiments in artificial culture: from noisy imitation to storytelling robots",
+     "topic": "Social Robot Interaction and HRI",
+     "field": "Psychology",
+     "keywords": [
+      "cultural evolution",
+      "cultural transmission",
+      "imitation",
+      "social learning",
+      "theory of mind"
+     ]
+    },
+    {
+     "id": "W3200270107",
+     "year": 2021,
+     "title": "Evaluating the relative contributions of copying and reconstruction processes in cultural transmission episodes",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural transmission",
+      "social learning",
+      "transmission chains",
+      "pragmatic inference",
+      "cultural evolution"
+     ]
+    },
+    {
+     "id": "W1484638577",
+     "year": 2007,
+     "title": "Nietzsche and Evolutionary Theory",
+     "topic": "Nietzsche, Schopenhauer, and Hegel",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Friedrich Nietzsche",
+      "evolutionary theory",
+      "Darwinism",
+      "Herbert Spencer",
+      "struggle for existence"
+     ]
+    },
+    {
+     "id": "W4293740509",
+     "year": 2022,
+     "title": "Editorial: Imaginative culture and human nature: Evolutionary perspectives on the arts, religion, and ideology",
+     "topic": "Evolutionary Psychology and Human Behavior",
+     "field": "Psychology",
+     "keywords": [
+      "human nature",
+      "evolutionary perspective",
+      "art",
+      "religion",
+      "ideology"
+     ]
+    },
+    {
+     "id": "W3160512724",
+     "year": 2021,
+     "title": "Cultural evolution of genetic heritability",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural evolution",
+      "heritability",
+      "gene-culture coevolution",
+      "gene-environment interaction",
+      "cumulative culture"
+     ]
+    },
+    {
+     "id": "W2522257065",
+     "year": 2016,
+     "title": "Social selection is a powerful explanation for prosociality",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "social selection",
+      "prosocial behavior",
+      "human cooperation",
+      "runaway selection",
+      "partner choice"
+     ]
+    },
+    {
+     "id": "W2186161353",
+     "year": 2013,
+     "title": "Editor's Column: An Issue Devoted to Dialogue",
+     "topic": "Interdisciplinary Research and Collaboration",
+     "field": "Decision Sciences",
+     "keywords": [
+      "scientific dialogue",
+      "transdisciplinary research",
+      "cliodynamics",
+      "science and ideology",
+      "history of economic growth"
+     ]
+    },
+    {
+     "id": "W7163201539",
+     "year": 2025,
+     "title": "Spectacle and the Feed: Memetics and Media Parasitism",
+     "topic": "Digital Media and Philosophy",
+     "field": "Computer Science",
+     "keywords": [
+      "spectacle",
+      "memetics",
+      "social media feeds",
+      "algorithmic curation",
+      "Guy Debord"
+     ]
+    },
+    {
+     "id": "W4200401033",
+     "year": 2021,
+     "title": "Copy the In-group: Group Membership Trumps Perceived Reliability, Warmth, and Competence in a Social-Learning Task",
+     "topic": "Social and Intergroup Psychology",
+     "field": "Social Sciences",
+     "keywords": [
+      "social learning",
+      "group membership",
+      "perceived reliability",
+      "perceived warmth",
+      "perceived competence"
+     ]
+    },
+    {
+     "id": "W2067495158",
+     "year": 2009,
+     "title": "The evolution and cultural transmission of percussive technology: integrating evidence from palaeoanthropology and primatology",
+     "topic": "Pleistocene-Era Hominins and Archaeology",
+     "field": "Social Sciences",
+     "keywords": [
+      "Oldowan",
+      "Acheulean",
+      "Early Stone Age",
+      "cultural transmission",
+      "chimpanzees"
+     ]
+    },
+    {
+     "id": "W4214816624",
+     "year": 2008,
+     "title": "Cultural Transmission",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural transmission",
+      "cultural evolution",
+      "social imitation",
+      "learning",
+      "family socialization"
+     ]
+    }
+   ]
+  }
+ }
+}

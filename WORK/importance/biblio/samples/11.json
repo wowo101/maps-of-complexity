@@ -1,0 +1,1062 @@
+{
+ "\"agent-based model\" OR \"agent-based modelling\" OR \"agent-based modeling\" OR \"agent-based simulation\" OR \"individual-based model\" OR \"multi-agent simulation\" OR \"artificial societies\" OR NetLogo": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (NetLogo OR stemmed \"agent-based model\" OR stemmed \"agent-based modeling\" OR stemmed \"agent-based modelling\" OR stemmed \"agent-based simulation\" OR stemmed \"artificial societies\" OR stemmed \"individual-based model\" OR stemmed \"multi-agent simulation\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4250047577",
+     "year": 1914,
+     "title": "Three-phase towing locomotives for the Panama Canal",
+     "topic": "Simulation Techniques and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "Panama Canal",
+      "ship towing",
+      "tugboats",
+      "inland navigation"
+     ]
+    },
+    {
+     "id": "W2072564171",
+     "year": 1939,
+     "title": "Tuberculosis in the Last War",
+     "topic": "Polyomavirus and related diseases",
+     "field": "Medicine",
+     "keywords": [
+      "tuberculosis",
+      "World War I",
+      "military medicine",
+      "history of tuberculosis"
+     ]
+    },
+    {
+     "id": "W2163359251",
+     "year": 1976,
+     "title": "Decision Making within the Household",
+     "topic": "Consumer Behavior and Market Dynamics",
+     "field": "Social Sciences",
+     "keywords": [
+      "household decision-making",
+      "family roles",
+      "consumer behavior",
+      "agent-based modeling",
+      "market analysis"
+     ]
+    },
+    {
+     "id": "W3138985817",
+     "year": 1970,
+     "title": "Karakterkomedie of karikatuur?",
+     "topic": "Classical Antiquity Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "Menander",
+      "Dyscolus",
+      "misanthropy",
+      "philanthropy",
+      "Nicomachean Ethics"
+     ]
+    },
+    {
+     "id": "W2013064844",
+     "year": 1966,
+     "title": "Lysergic Acid Diethylamide",
+     "topic": "Mathematical Biology Tumor Growth",
+     "field": "Mathematics",
+     "keywords": [
+      "lysergic acid diethylamide",
+      "LSD",
+      "tumor growth simulation",
+      "agent-based modeling",
+      "multiscale modeling"
+     ]
+    },
+    {
+     "id": "W2022927279",
+     "year": 1976,
+     "title": "Coexistence of two competitors on one resource",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "agent-based modeling",
+      "bifurcation analysis",
+      "stationary solutions",
+      "stability analysis",
+      "extinction prediction"
+     ]
+    },
+    {
+     "id": "W4241328163",
+     "year": 1933,
+     "title": "Reviews",
+     "topic": "Zoonotic diseases and public health",
+     "field": "Medicine",
+     "keywords": [
+      "microbial dispersal",
+      "Escherichia coli",
+      "vector-borne pathogens",
+      "home range",
+      "endemism"
+     ]
+    },
+    {
+     "id": "W1971360948",
+     "year": 1976,
+     "title": "Neurological applications of surface-recorded electrocochleography.",
+     "topic": "Hearing, Cochlea, Tinnitus, Genetics",
+     "field": "Neuroscience",
+     "keywords": [
+      "SARS-CoV-2",
+      "COVID-19 pandemic",
+      "RT-PCR testing",
+      "nosocomial transmission",
+      "long-term care facilities"
+     ]
+    },
+    {
+     "id": "W833294328",
+     "year": 1966,
+     "title": "Experiments within natural and artificial societies",
+     "topic": "Marine and coastal ecosystems",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "nutrient effects",
+      "artificial seawater",
+      "nutrient enrichment",
+      "marine microorganisms"
+     ]
+    },
+    {
+     "id": "W2091607524",
+     "year": 1974,
+     "title": "Risk, stochastic preference, and the value of information",
+     "topic": "Economic and Environmental Valuation",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "value of information",
+      "stochastic preferences",
+      "environmental decision-making",
+      "forecast uncertainty",
+      "structured decision-making"
+     ]
+    },
+    {
+     "id": "W4205676777",
+     "year": 1857,
+     "title": "Accident to the dover submarine cables",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "agent-based modeling",
+      "business cycles",
+      "phase transitions",
+      "unemployment",
+      "tipping points"
+     ]
+    },
+    {
+     "id": "W2074360048",
+     "year": 1908,
+     "title": "THE ETIOLOGY OF RICKETS",
+     "topic": "Vitamin D Research Studies",
+     "field": "Medicine",
+     "keywords": [
+      "vitamin D deficiency",
+      "collective cell migration",
+      "cell proliferation",
+      "prostate cancer cells",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W2333038774",
+     "year": 1957,
+     "title": "Emerson's \"Frolic Health\"",
+     "topic": "Thoreau and American Literature",
+     "field": "Computer Science",
+     "keywords": [
+      "Ralph Waldo Emerson",
+      "Henry David Thoreau",
+      "concord",
+      "rural life",
+      "agrarianism"
+     ]
+    },
+    {
+     "id": "W2070751031",
+     "year": 1973,
+     "title": "Manifesto on the need to ban mechanical underwater fishing weapons",
+     "topic": "Marine animal studies overview",
+     "field": "Environmental Science",
+     "keywords": [
+      "underwater noise",
+      "ship noise",
+      "no-go areas",
+      "baleen whales",
+      "soundscape"
+     ]
+    },
+    {
+     "id": "W2265976539",
+     "year": 1970,
+     "title": "Simulated Shrubland Ecosystem Dynamics In TheSemi-arid Karoo, South Africa",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "grazing management",
+      "overgrazing",
+      "rangeland restoration",
+      "rainfall variability",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W2090723548",
+     "year": 1889,
+     "title": "On the dilatation or compressed liquids, particularly water",
+     "topic": "Pleistocene-Era Hominins and Archaeology",
+     "field": "Social Sciences",
+     "keywords": [
+      "human dispersal",
+      "sea crossing",
+      "water crossing",
+      "straits",
+      "Strait of Gibraltar"
+     ]
+    },
+    {
+     "id": "W4230254195",
+     "year": 1849,
+     "title": "Description of the Camden station of the London and north western railway",
+     "topic": "transportation and logistics systems",
+     "field": "Social Sciences",
+     "keywords": [
+      "load transport",
+      "hybrid locomotives",
+      "intermodal freight transport",
+      "freight train scheduling"
+     ]
+    },
+    {
+     "id": "W4210767818",
+     "year": 1839,
+     "title": "Col. Reid's law of storms examined",
+     "topic": "Advanced Manufacturing and Logistics Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "order picking",
+      "route deviation",
+      "workers",
+      "warehouse operations",
+      "routing policy"
+     ]
+    },
+    {
+     "id": "W3137291720",
+     "year": 1970,
+     "title": "Agent-gebaseerde modellering in de historische taalkunde",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "agent-based modeling",
+      "historical linguistics",
+      "computational modelling",
+      "model design",
+      "Dutch verbs"
+     ]
+    },
+    {
+     "id": "W2007741721",
+     "year": 1975,
+     "title": "A media/product class investigation of innovators and opinion leaders",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "supermarket sales",
+      "sales fluctuation",
+      "Lévy distribution",
+      "agent-based modeling",
+      "social networks"
+     ]
+    },
+    {
+     "id": "W2031753087",
+     "year": 1968,
+     "title": "Fractional Brownian Motions, Fractional Noises and Applications",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "fractional Brownian motion",
+      "fractional noise",
+      "long-range dependence",
+      "Hurst exponent",
+      "self-similar processes"
+     ]
+    },
+    {
+     "id": "W1993224543",
+     "year": 1937,
+     "title": "CRETINISM AND MYXOEDEMA",
+     "topic": "HIV/AIDS Research and Interventions",
+     "field": "Medicine",
+     "keywords": [
+      "men who have sex with men",
+      "sexually transmitted infections",
+      "sexual risk behavior",
+      "antiretroviral therapy",
+      "HIV transmission"
+     ]
+    },
+    {
+     "id": "W4214705504",
+     "year": 1877,
+     "title": "Amplitude of sound-waves",
+     "topic": "Transportation Systems and Safety",
+     "field": "Computer Science",
+     "keywords": [
+      "high-speed trains",
+      "acoustic waves",
+      "railway noise",
+      "system-level simulation",
+      "component interaction"
+     ]
+    },
+    {
+     "id": "W4247683323",
+     "year": 1972,
+     "title": "IFAC meetings and publications",
+     "topic": "Evacuation and Crowd Dynamics",
+     "field": "Engineering",
+     "keywords": [
+      "terrorist attacks",
+      "crowd evacuation",
+      "heroism",
+      "altruism",
+      "swarm intelligence"
+     ]
+    },
+    {
+     "id": "W2330621212",
+     "year": 1954,
+     "title": "Determination of the radioactivity of the Quincy [Massachusetts] granite by the photographic method",
+     "topic": "Radioactivity and Radon Measurements",
+     "field": "Health Professions",
+     "keywords": [
+      "photographic techniques",
+      "uranium-238",
+      "thorium-232",
+      "natural radioactivity",
+      "radionuclide analysis"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (NetLogo OR stemmed \"agent-based model\" OR stemmed \"agent-based modeling\" OR stemmed \"agent-based modelling\" OR stemmed \"agent-based simulation\" OR stemmed \"artificial societies\" OR stemmed \"individual-based model\" OR stemmed \"multi-agent simulation\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2214297168",
+     "year": 1995,
+     "title": "An agent based model for manufacturing system simulation",
+     "topic": "Simulation Techniques and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "agent-based modeling",
+      "manufacturing systems"
+     ]
+    },
+    {
+     "id": "W655564243",
+     "year": 1999,
+     "title": "Herbivores : between plants and predators : the 38th symposium of the British Ecological Society in cooperation with the Netherlands Ecological Society held at the Wageningen Agricultural University, The Netherlands, 1997",
+     "topic": "Insect-Plant Interactions and Control",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "herbivores",
+      "plant-insect coevolution",
+      "host range",
+      "butterflies",
+      "cytochrome P450"
+     ]
+    },
+    {
+     "id": "W2121098107",
+     "year": 1988,
+     "title": "Overall population stability despite local extinction: The stabilizing influence of prey dispersal from predator-invaded patches",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "predator-prey dynamics",
+      "local extinction",
+      "prey dispersal",
+      "prey refuge",
+      "Canada lynx"
+     ]
+    },
+    {
+     "id": "W2122356930",
+     "year": 1999,
+     "title": "Agent-based computational models and generative social science",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "agent-based modeling",
+      "computational social science",
+      "connectionism",
+      "neoclassical microeconomics",
+      "bottom-up model"
+     ]
+    },
+    {
+     "id": "W1985364421",
+     "year": 1999,
+     "title": "Comparison of a cellular automata network and an individual-based model for the simulation of forest dynamics",
+     "topic": "Forest ecology and management",
+     "field": "Environmental Science",
+     "keywords": [
+      "forest dynamics",
+      "agent-based modeling",
+      "spatialization",
+      "model comparison",
+      "spatiotemporal dynamics"
+     ]
+    },
+    {
+     "id": "W1485287235",
+     "year": 1999,
+     "title": "A Prisoner's Dilemma Game Causes Technical Trading",
+     "topic": "Financial Markets and Investment Strategies",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "technical trading",
+      "prisoner's dilemma",
+      "agent-based modeling",
+      "dominant strategy",
+      "Nash equilibrium"
+     ]
+    },
+    {
+     "id": "W4247147001",
+     "year": 1998,
+     "title": "Research on fish ecology in Japan: a brief history and selected review",
+     "topic": "Fish Ecology and Management Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "Lake Biwa",
+      "Plecoglossus altivelis",
+      "individual differences in behavior",
+      "life history",
+      "fish behavior"
+     ]
+    },
+    {
+     "id": "W279705948",
+     "year": 1994,
+     "title": "Streamflow effects on spawning, rearing, and outmigration of fall-run chinook salmon (Oncorhynchus tshawytscha) predicted by a spatial and individual-based model",
+     "topic": "Fish Ecology and Management Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "fall-run Chinook salmon",
+      "Oncorhynchus tshawytscha",
+      "spawning",
+      "rearing behavior",
+      "emigration"
+     ]
+    },
+    {
+     "id": "W3125457288",
+     "year": 1997,
+     "title": "On Incentives and Updating in Agent Based Models",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "incentives",
+      "updating",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W2015016621",
+     "year": 1999,
+     "title": "A Simple Individual-based Model of Insoluble Polysaccharide Hydrolysis: the Potential for Autosynergism with Dual-activity Glycosidases",
+     "topic": "Biofuel production and bioconversion",
+     "field": "Engineering",
+     "keywords": [
+      "polysaccharide hydrolysis",
+      "agent-based modeling",
+      "stochastic modeling",
+      "enzyme kinetics",
+      "enzyme synergy"
+     ]
+    },
+    {
+     "id": "W2028866198",
+     "year": 1989,
+     "title": "Resource partitioning and the stability of population dynamics: A reply to Łomnicki and Sedziwy",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "resource partitioning",
+      "agent-based modeling",
+      "resource dynamics",
+      "phase space",
+      "equilibrium states"
+     ]
+    },
+    {
+     "id": "W2950401779",
+     "year": 1999,
+     "title": "Restart Strategies and Internet Congestion",
+     "topic": "Network Traffic and Congestion Control",
+     "field": "Computer Science",
+     "keywords": [
+      "restart strategy",
+      "Internet congestion",
+      "bursty traffic",
+      "electronic transactions",
+      "mean-field analysis"
+     ]
+    },
+    {
+     "id": "W2132091862",
+     "year": 1999,
+     "title": "Implementing behaviour in individual-based models using neural networks and genetic algorithms",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "agent-based modeling",
+      "behavioral modeling",
+      "artificial neural networks",
+      "genetic algorithm",
+      "adaptive models"
+     ]
+    },
+    {
+     "id": "W2029687746",
+     "year": 1999,
+     "title": "An agent-based model for domain knowledge representation",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "domain knowledge representation",
+      "domain model",
+      "knowledge base",
+      "multi-agent systems",
+      "problem solving"
+     ]
+    },
+    {
+     "id": "W67917794",
+     "year": 1997,
+     "title": "Individual-based modeling of fish: Linking to physical models and water quality.",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "agent-based modeling",
+      "fish population dynamics",
+      "fish community dynamics",
+      "distribution models",
+      "configuration model"
+     ]
+    },
+    {
+     "id": "W2617867013",
+     "year": 1998,
+     "title": "Dealing with Intelligence in Manufacturing System",
+     "topic": "Flexible and Reconfigurable Manufacturing Systems",
+     "field": "Engineering",
+     "keywords": [
+      "smart manufacturing",
+      "agent-based modeling",
+      "agent-oriented programming",
+      "task coordination",
+      "decision-making"
+     ]
+    },
+    {
+     "id": "W1604607519",
+     "year": 1998,
+     "title": "Simulating Collective Misbelief",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial societies",
+      "agent beliefs",
+      "belief inconsistency",
+      "social simulation",
+      "ideology"
+     ]
+    },
+    {
+     "id": "W2740771976",
+     "year": 1997,
+     "title": "An individual based model for the allocation of time and money",
+     "topic": "Transportation Planning and Optimization",
+     "field": "Social Sciences",
+     "keywords": [
+      "time allocation",
+      "money allocation",
+      "activity patterns",
+      "time use survey",
+      "time use"
+     ]
+    },
+    {
+     "id": "W2024445204",
+     "year": 1994,
+     "title": "PCB Accumulation in Lake Michigan Coho and Chinook Salmon: Individual-Based Models Using Allometric Relationships",
+     "topic": "Toxic Organic Pollutants Impact",
+     "field": "Environmental Science",
+     "keywords": [
+      "polychlorinated biphenyls",
+      "PCB accumulation",
+      "coho salmon",
+      "Oncorhynchus tshawytscha",
+      "Lake Michigan"
+     ]
+    },
+    {
+     "id": "W2294547163",
+     "year": 1995,
+     "title": "Resource space, individuals and ecosystems : emergence and representations",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "multi-agent modelling",
+      "representation problem",
+      "common objects",
+      "agent interaction",
+      "interdisciplinary modeling"
+     ]
+    },
+    {
+     "id": "W5445352",
+     "year": 1998,
+     "title": "Simulating smallmouth bass reproductive success in reservoirs",
+     "topic": "Fish Ecology and Management Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "smallmouth bass",
+      "reproductive success",
+      "reservoirs",
+      "water level fluctuations",
+      "nest site selection"
+     ]
+    },
+    {
+     "id": "W1976714051",
+     "year": 1998,
+     "title": "Sustainability of an isolated beech-dwarf bamboo stand: analysis of forest dynamics with individual based model",
+     "topic": "Ecology and Vegetation Dynamics Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "Fagus crenata",
+      "forest fragmentation",
+      "forest dynamics",
+      "agent-based modeling",
+      "extinction risk"
+     ]
+    },
+    {
+     "id": "W2077784794",
+     "year": 1999,
+     "title": "What promotes persistence of a single population: an individual-based model",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "population persistence",
+      "population regulation",
+      "non-overlapping generations",
+      "interindividual variability",
+      "resource competition"
+     ]
+    },
+    {
+     "id": "W1992275010",
+     "year": 1991,
+     "title": "Living sites at Olduvai Gorge, Tanzania? Preliminary landscape archaeology results in the basal Bed II lake margin zone",
+     "topic": "Pleistocene-Era Hominins and Archaeology",
+     "field": "Social Sciences",
+     "keywords": [
+      "Oldowan",
+      "hominin tool use",
+      "agent-based modeling",
+      "flake production",
+      "Olduvai Gorge"
+     ]
+    },
+    {
+     "id": "W20815130",
+     "year": 1999,
+     "title": "A Multi-agent Approach to the Design of Peer-help Environments",
+     "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+     "field": "Computer Science",
+     "keywords": [
+      "multi-agent systems",
+      "peer assistance",
+      "collaborative learning environments",
+      "goal-oriented agents",
+      "automated negotiation"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (NetLogo OR stemmed \"agent-based model\" OR stemmed \"agent-based modeling\" OR stemmed \"agent-based modelling\" OR stemmed \"agent-based simulation\" OR stemmed \"artificial societies\" OR stemmed \"individual-based model\" OR stemmed \"multi-agent simulation\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2592925935",
+     "year": 2017,
+     "title": "A hybrid computational model to explore the topological characteristics of epithelial tissues",
+     "topic": "Cellular Mechanics and Interactions",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "cell proliferation",
+      "cell cycle",
+      "agent-based modeling",
+      "finite element mesh",
+      "cell rearrangement"
+     ]
+    },
+    {
+     "id": "W1568619910",
+     "year": 2008,
+     "title": "Developing a Conceptual Architecture for a Generalized Agent-based Modeling Environment (GAME)",
+     "topic": "Simulation Techniques and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "agent-based modeling",
+      "conceptual architecture",
+      "agent taxonomy",
+      "operations research and management science",
+      "model representation"
+     ]
+    },
+    {
+     "id": "W7218616371",
+     "year": 2023,
+     "title": "The Integration of Agent-based Model and Social Force Model: Realistic Pedestrian Simulation",
+     "topic": "Evacuation and Crowd Dynamics",
+     "field": "Engineering",
+     "keywords": [
+      "pedestrian simulation",
+      "agent-based modeling",
+      "social force model",
+      "crowd evacuation",
+      "cellular automata"
+     ]
+    },
+    {
+     "id": "W1562342058",
+     "year": 2001,
+     "title": "Artificial Life Simulation of Living Alga Cells and Its Sorption Mechanisms",
+     "topic": "Simulation Techniques and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "artificial life simulation",
+      "Chlorella kessleri",
+      "algae",
+      "heavy metal adsorption",
+      "arsenic removal"
+     ]
+    },
+    {
+     "id": "W7126163310",
+     "year": 2026,
+     "title": "Impacts of standards integration on the effectiveness of green certification: an agent-based model",
+     "topic": "Environmental Sustainability in Business",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "green certification",
+      "eco-labels",
+      "standards integration",
+      "consumer heterogeneity",
+      "bounded rationality"
+     ]
+    },
+    {
+     "id": "W2112589767",
+     "year": 2015,
+     "title": "Multiscale models of skeletal muscle reveal the complex effects of muscular dystrophy on tissue mechanics and damage susceptibility",
+     "topic": "Muscle Physiology and Disorders",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "Duchenne muscular dystrophy",
+      "skeletal muscle mechanics",
+      "agent-based modeling",
+      "finite element model",
+      "muscle fascicles"
+     ]
+    },
+    {
+     "id": "W3007079629",
+     "year": 2019,
+     "title": "Mixed-Mode Pandemic Modeling",
+     "topic": "Simulation Techniques and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "pandemic simulation",
+      "system dynamics",
+      "discrete event simulation",
+      "agent-based modeling",
+      "software agents"
+     ]
+    },
+    {
+     "id": "W33491299",
+     "year": 2010,
+     "title": "Understanding evolution as an emergent process: learning with agent-based models of evolutionary dynamics",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "evolution",
+      "emergence",
+      "agent-based modeling",
+      "evolutionary dynamics"
+     ]
+    },
+    {
+     "id": "W2185964295",
+     "year": 2011,
+     "title": "Simulation of Multi-agent Manufacturing Systems using Agent- based Modelling Platforms",
+     "topic": "Flexible and Reconfigurable Manufacturing Systems",
+     "field": "Engineering",
+     "keywords": [
+      "multi-agent systems",
+      "agent-based modeling",
+      "production system simulation",
+      "manufacturing execution system",
+      "adaptive process control"
+     ]
+    },
+    {
+     "id": "W3128443966",
+     "year": 2020,
+     "title": "Mechanisms for Goal Setting and Risk Management of Concession Projects in Seaports",
+     "topic": "Public-Private Partnership Projects",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "public-private partnerships",
+      "risk management",
+      "goal setting",
+      "stakeholder goals",
+      "risk allocation"
+     ]
+    },
+    {
+     "id": "W4361983695",
+     "year": 2023,
+     "title": "Can Social Norms Explain Long-Term Trends in Alcohol Use? Insights from Inverse Generative Social Science",
+     "topic": "Substance Abuse Treatment and Outcomes",
+     "field": "Medicine",
+     "keywords": [
+      "alcohol consumption",
+      "social norms",
+      "dual-process theory",
+      "agent-based modeling",
+      "descriptive norms"
+     ]
+    },
+    {
+     "id": "W3090083446",
+     "year": 2020,
+     "title": "Computational Sustainability",
+     "topic": "Green IT and Sustainability",
+     "field": "Engineering",
+     "keywords": [
+      "computational sustainability",
+      "green computing",
+      "biosurveillance",
+      "poverty mapping",
+      "renewable energy forecasting"
+     ]
+    },
+    {
+     "id": "W7220411145",
+     "year": 2021,
+     "title": "Modelling of an Agent Based-Job Shop Scheduling of Make Span Minimization in a Rigid Machine Setup",
+     "topic": "Scheduling and Optimization Algorithms",
+     "field": "Engineering",
+     "keywords": [
+      "job shop scheduling",
+      "agent-based modeling",
+      "makespan minimization",
+      "sequential machines",
+      "production scheduling"
+     ]
+    },
+    {
+     "id": "W1540495342",
+     "year": 2007,
+     "title": "Modeling e-Learning System Performance Evaluation with Agent-Based Approach",
+     "topic": "E-Learning and Knowledge Management",
+     "field": "Computer Science",
+     "keywords": [
+      "agent-based modeling",
+      "balanced scorecard",
+      "option pricing",
+      "learning models",
+      "knowledge dissemination"
+     ]
+    },
+    {
+     "id": "W3112620924",
+     "year": 2020,
+     "title": "JTang Dubhe: a Service Pattern Modeling and Analysis System",
+     "topic": "Business Process Modeling and Analysis",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "business process modeling",
+      "ontology modeling",
+      "multi-agent simulation",
+      "business process simulation",
+      "enterprise collaboration"
+     ]
+    },
+    {
+     "id": "W7201858413",
+     "year": 2026,
+     "title": "Methodological Framework of Computational Experiments",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "numerical experiments",
+      "cyber-physical-social systems",
+      "experimental design",
+      "causal analysis",
+      "black-box analysis"
+     ]
+    },
+    {
+     "id": "W2311874955",
+     "year": 2016,
+     "title": "The Dynamics of Avian Influenza: Individual-Based Model with Intervention Strategies in Traditional Trade Networks in Phitsanulok Province, Thailand",
+     "topic": "Influenza Virus Research Studies",
+     "field": "Medicine",
+     "keywords": [
+      "avian influenza",
+      "H5N1",
+      "agent-based modeling",
+      "disease transmission dynamics",
+      "intervention strategies"
+     ]
+    },
+    {
+     "id": "W2171024156",
+     "year": 2007,
+     "title": "Prediction horizons in polyagent models",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "prediction horizon",
+      "agent-based modeling",
+      "nonlinear interactions",
+      "trajectory divergence",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W4391131418",
+     "year": 2024,
+     "title": "Review of: \"Decoding Social Systems: Agent-Based Modeling in Understanding Tourism Dynamics, with a Case Study on Phu Quoc Island\"",
+     "topic": "Diverse Aspects of Tourism Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "agent-based modeling",
+      "tourism dynamics",
+      "social systems",
+      "Phu Quoc Island",
+      "tourism management"
+     ]
+    },
+    {
+     "id": "W4411688581",
+     "year": 2025,
+     "title": "Data-Driven Agent-Based Modeling for Animal Space Use Prediction – an Applied Example for Grizzly Bears in the Southern Interior of British Columbia",
+     "topic": "Wildlife Ecology and Conservation",
+     "field": "Environmental Science",
+     "keywords": [
+      "grizzly bear",
+      "animal space use",
+      "resource selection",
+      "black huckleberry",
+      "Vaccinium membranaceum"
+     ]
+    },
+    {
+     "id": "W2565359988",
+     "year": 2008,
+     "title": "Modeling and Evaluating Irregular Warfare in the Age of Complexity",
+     "topic": "Military Strategy and Technology",
+     "field": "Engineering",
+     "keywords": [
+      "irregular warfare",
+      "agent-based modeling",
+      "measures of effectiveness",
+      "war games",
+      "non-combatants"
+     ]
+    },
+    {
+     "id": "W1966151500",
+     "year": 2014,
+     "title": "The Agent Based Modeling of e-mobility",
+     "topic": "Electric Vehicles and Infrastructure",
+     "field": "Engineering",
+     "keywords": [
+      "electric vehicles",
+      "electric mobility",
+      "agent-based modeling",
+      "network reliability",
+      "urban transportation planning"
+     ]
+    },
+    {
+     "id": "W7152486110",
+     "year": 2026,
+     "title": "Different Strokes for Different Folks: a Spatial Analysis of Investments Needed to Increase the United States Post-Consumer Plastic Collection Rate",
+     "topic": "Municipal Solid Waste Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "plastic waste collection",
+      "plastic recycling",
+      "behavioral interventions",
+      "agent-based modeling",
+      "dynamic material flow analysis"
+     ]
+    },
+    {
+     "id": "W4240160005",
+     "year": 2013,
+     "title": "Investigations of DDDAS for command and control of UAV swarms with agent-based modeling",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "DDDAS",
+      "UAV swarms",
+      "command and control",
+      "swarm intelligence",
+      "mission scheduling"
+     ]
+    },
+    {
+     "id": "W4389650825",
+     "year": 2023,
+     "title": "Dealer Strategies in Agent-Based Models",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "liquidity provision",
+      "auction markets",
+      "agent-based modeling",
+      "market microstructure",
+      "risk aversion"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,3 @@
+/* The contract every SVG view shares with the interaction layer: marks are `.pbar` and `.pconn`
+   with a `data-id`, and a hidden one takes no pointer. Each view styles its own marks. */
+.pbar.is-hidden, .pconn.is-hidden { pointer-events: none; }

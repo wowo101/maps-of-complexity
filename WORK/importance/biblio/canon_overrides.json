@@ -1,0 +1,559 @@
+{
+ "43": {
+  "Tipping elements in the Earth’s climate system (2008)": {
+   "primary": {
+    "id": "W2073141004",
+    "title": "Tipping elements in the Earth's climate system",
+    "year": 2008,
+    "cited_by": 3976
+   },
+   "why": "autocomplete on the title without the apostrophe"
+  },
+  "Planetary boundaries: exploring the safe operating space for humanity (2009)": {
+   "primary": {
+    "id": "W2105414963",
+    "title": "Planetary Boundaries: Exploring the Safe Operating Space for Humanity",
+    "year": 2009,
+    "cited_by": 7159
+   },
+   "aliases": [],
+   "why": "aliases W4243421877 are other works (alias audit, 2026-11-01)"
+  },
+  "Planetary boundaries: guiding human development on a changing planet (2015)": {
+   "primary": {
+    "id": "W1999167944",
+    "title": "Planetary boundaries: Guiding human development on a changing planet",
+    "year": 2015,
+    "cited_by": 12515
+   },
+   "aliases": [],
+   "why": "aliases W4243421877 are other works (alias audit, 2026-11-01)"
+  }
+ },
+ "45": {
+  "On actor-network theory: a few clarifications (1996)": {
+   "primary": {
+    "id": "W2606831904",
+    "title": "On Actor-Network Theory. A Few Clarifications, Plus More Than a Few Complications",
+    "year": 2017,
+    "cited_by": 578
+   },
+   "why": "Soziale Welt paper, full title adds 'plus more than a few complications'"
+  },
+  "Technology and heterogeneous engineering: the case of Portuguese expansion (1987)": {
+   "primary": {
+    "id": "W2764631299",
+    "title": "TECHNOLOGY AND HETEROGENEOUS ENGINEERING: THE CASE OF PORTUGUESE EXPANSION",
+    "year": 2018,
+    "cited_by": 822
+   },
+   "why": "record lists no authors"
+  }
+ },
+ "13": {
+  "Notes on an Epistemology for Living Things (1972)": {
+   "primary": {
+    "id": "W200240360",
+    "title": "Notes on an Epistemology for Living Things",
+    "year": 2003,
+    "cited_by": 59
+   },
+   "why": "record lists no authors"
+  },
+  "Autopoiesis and Cognition: The Realization of the Living (1980)": {
+   "exclude": true,
+   "why": "assigned to Autopoiesis & Enactivism's canon only, where the record puts Maturana and Varela (Wolfgang, 2026-10-15, blind spot 4)"
+  },
+  "Autopoiesis: The Organization of Living Systems, Its Characterization and a Model (1974)": {
+   "exclude": true,
+   "why": "assigned to Autopoiesis & Enactivism's canon only, where works.json files it (Wolfgang, 2026-10-15, blind spot 4, as Autopoiesis and Cognition)"
+  },
+  "Cybernetics of Cybernetics: Or, the Control of Control and the Communication of Communication (1974)": {
+   "primary": null,
+   "why": "OpenAlex holds no record of the BCL volume; W4201387, the match, is the 2003 reprint of the 1979 essay, which is a canon work of its own (group-1.json)"
+  }
+ },
+ "26": {
+  "Winning Ways for Your Mathematical Plays, Vol. 2 (1982)": {
+   "primary": {
+    "id": "W2894564506",
+    "title": "Winning Ways for Your Mathematical Plays.",
+    "year": 1986,
+    "cited_by": 1452
+   },
+   "why": "most-cited record of the book"
+  },
+  "Mathematical Games: The fantastic combinations of John Conway’s new solitaire game “life” (1970)": {
+   "primary": {
+    "id": "W4243099941",
+    "title": "Mathematical Games",
+    "year": 1970,
+    "cited_by": 1667
+   },
+   "aliases": [
+    "W4232038591"
+   ],
+   "why": "aliases W4230710217, W4235533694, W4236675772, W4248220687 are other works (alias audit, 2026-11-01)"
+  },
+  "Rechnender Raum (1969)": {
+   "primary": {
+    "id": "W4253200003",
+    "title": "Rechnender Raum",
+    "year": 1969,
+    "cited_by": 137
+   },
+   "aliases": [],
+   "why": "aliases W2913612627 are other works (alias audit, 2026-11-01)"
+  }
+ },
+ "1": {
+  "Cybernetics: Circular Causal and Feedback Mechanisms in Biological and Social Systems (Transactions of the Macy Conferences) (1951)": {
+   "primary": {
+    "id": "W2033732092",
+    "title": "Cybernetics: Circular causal and feedback mechanisms in biological and social systems.",
+    "year": 1952,
+    "cited_by": 25
+   },
+   "why": "Macy transactions record found in the precision sample; autocomplete matched only the bare main title"
+  }
+ },
+ "48": {
+  "La Méthode, tome 1: La Nature de la nature (1977)": {
+   "primary": {
+    "id": "W29116596",
+    "title": "La méthode. 1 : La Nature de la Nature",
+    "year": 1977,
+    "cited_by": 101
+   },
+   "aliases": [
+    "W1552407639"
+   ],
+   "why": "autocomplete on 'La nature de la nature'; the 1992 record of the same title is an alias (2026-10-15, blind spot 5)"
+  },
+  "La Vie de la vie (1980)": {
+   "primary": {
+    "id": "W2259694766",
+    "title": "La méthode. 2 : la vie de la vie",
+    "year": 1980,
+    "cited_by": 43
+   },
+   "aliases": [
+    "W1568869525"
+   ],
+   "why": "the 1980 record is numbered as volume 2 and carries most citations; the 1985 record is an alias (2026-10-15, blind spot 5)"
+  },
+  "La Connaissance de la connaissance (1986)": {
+   "primary": {
+    "id": "W3203697262",
+    "title": "La Connaissance de la connaissance",
+    "year": 1986,
+    "cited_by": 52
+   },
+   "aliases": [
+    "W588956454",
+    "W19029235"
+   ],
+   "why": "the record numbered as a volume of La Méthode is the same work (2026-10-15, blind spot 5)"
+  },
+  "Les Idées: leur habitat, leur vie, leurs mœurs, leur organisation (1991)": {
+   "primary": {
+    "id": "W1581544927",
+    "title": "Les idées : leur habitat, leur vie, leurs mœurs, leur organisation",
+    "year": 1991,
+    "cited_by": 33
+   },
+   "aliases": [
+    "W7029697311"
+   ],
+   "why": "the record numbered as a volume of La Méthode is the same work (2026-10-15, blind spot 5)"
+  },
+  "L'Humanité de l'humanité: L'identité humaine (2001)": {
+   "primary": {
+    "id": "W7020446657",
+    "title": "L'humanité de l'humanité. [1] : L'identité humaine",
+    "year": 2003,
+    "cited_by": 0
+   },
+   "aliases": [
+    "W6992265835",
+    "W569660121"
+   ],
+   "why": "the record numbered as a volume of La Méthode is the same work (2026-10-15, blind spot 5); L'identité humaine (2001, 8 citations) is its subtitle"
+  },
+  "Éthique (2004)": {
+   "primary": {
+    "id": "W7029809290",
+    "title": "La méthode. 6, : Éthique",
+    "year": 2014,
+    "cited_by": 7
+   },
+   "why": "autocomplete on 'La méthode 6 éthique'; the bare title matches only namesakes (2026-10-15, blind spot 5)"
+  }
+ },
+ "22": {
+  "Percolation processes I. Crystals and mazes (1957)": {
+   "primary": {
+    "id": "W1610677200",
+    "title": "Percolation processes",
+    "year": 1957,
+    "cited_by": 2032
+   },
+   "why": "DOI hit; OpenAlex drops the subtitle 'I. Crystals and mazes' (Crossref has it) (2026-10-15, blind spot 2)"
+  },
+  "On the theory of phase transitions (1937)": {
+   "primary": {
+    "id": "W3129339083",
+    "title": "On the theory of phase transitions. I.",
+    "year": 1937,
+    "cited_by": 75
+   },
+   "aliases": [
+    "W2587800796",
+    "W2336209363"
+   ],
+   "why": "one work in two parts, as the Collected Papers print it (no. 29): part I the primary record, part II (W2587800796) and the English translation in the Collected Papers of 1965, pp. 193-216, a record without authors (W2336209363, Crossref 10.1016/b978-0-08-010586-4.50034-1), as aliases (2026-10-18, Wolfgang: the programme starts in 1937)"
+  },
+  "Scaling theory of percolation clusters (1979)": {
+   "primary": {
+    "id": "W2016972073",
+    "title": "Scaling theory of percolation clusters",
+    "year": 1979,
+    "cited_by": 2365
+   },
+   "aliases": [
+    "W4246923636"
+   ],
+   "why": "aliases W4232176974, W4253071580 are other works (alias audit, 2026-11-01)"
+  },
+  "Theory of dynamic critical phenomena (1977)": {
+   "primary": {
+    "id": "W2066359652",
+    "title": "Theory of dynamic critical phenomena",
+    "year": 1977,
+    "cited_by": 6920
+   },
+   "aliases": [],
+   "why": "aliases W2911796104 are other works (alias audit, 2026-11-01)"
+  }
+ },
+ "63": {
+  "The value of the world’s ecosystem services and natural capital (1997)": {
+   "primary": {
+    "id": "W2746485780",
+    "title": "The value of the world's ecosystem services and natural capital",
+    "year": 1997,
+    "cited_by": 22483
+   },
+   "why": "resolved by its DOI, 10.1038/387253a0; autocomplete returned no candidate for the title with a curly apostrophe"
+  },
+  "Ecological Economics: Principles and Applications (2004)": {
+   "primary": {
+    "id": "W1530567397",
+    "title": "Ecological economics: principles and applications",
+    "year": 2004,
+    "cited_by": 1168
+   },
+   "aliases": [
+    "W1999061137"
+   ],
+   "why": "aliases W4313015950 are other works (alias audit, 2026-11-01)"
+  }
+ },
+ "62": {
+  "Zoosemiotics: Juncture of Semiotics and the Biological Study of Behavior (1965)": {
+   "primary": {
+    "id": "W2068295833",
+    "title": "Zoosemiotics: Juncture of Semiotics and the Biological Study of Behavior",
+    "year": 1965,
+    "cited_by": 4
+   },
+   "aliases": [],
+   "why": "the Science record carries the title of the book Sebeok reviewed in it (Frings & Frings, Animal Communication) after his own; the matched 1975 record is a later essay; aliases W563454878 are other works (alias audit, 2026-11-01)"
+  }
+ },
+ "71": {
+  "Dynamical Disease: Mathematical Analysis of Human Illness (1995)": {
+   "primary": {
+    "id": "W610664722",
+    "title": "Dynamical disease : mathematical analysis of human illness",
+    "year": 1995,
+    "cited_by": 70
+   },
+   "aliases": [],
+   "why": "the most-cited title match is Mackey & Milton 1987, “Dynamical diseases” (Ann. N.Y. Acad. Sci. 504:16), another work"
+  },
+  "Oscillation and Chaos in Physiological Control Systems (1977)": {
+   "primary": {
+    "id": "W2094631910",
+    "title": "Oscillation and Chaos in Physiological Control Systems",
+    "year": 1977,
+    "cited_by": 4142
+   },
+   "aliases": [],
+   "why": "aliases W3211800462 are other works (alias audit, 2026-11-01)"
+  }
+ },
+ "11": {
+  "Agent-Based Computational Economics: Growing Economies from the Bottom Up (2002)": {
+   "primary": {
+    "id": "W2743210443",
+    "title": "Agent-Based Computational Economics: Growing Economies From the Bottom Up",
+    "year": 2002,
+    "cited_by": 728
+   },
+   "aliases": [
+    "W2122875695"
+   ],
+   "why": "aliases W1968069570 are other works (alias audit, 2026-11-01)"
+  }
+ },
+ "17": {
+  "Swarm Intelligence: From Natural to Artificial Systems (1999)": {
+   "primary": {
+    "id": "W2126554879",
+    "title": "Swarm Intelligence",
+    "year": 1999,
+    "cited_by": 6462
+   },
+   "aliases": [
+    "W2131235969",
+    "W7062417688",
+    "W4246438277"
+   ],
+   "why": "aliases W4229881848 are other works (alias audit, 2026-11-01)"
+  }
+ },
+ "18": {
+  "Perceptions as hypotheses (1980)": {
+   "primary": {
+    "id": "W2127531110",
+    "title": "Perceptions as hypotheses",
+    "year": 1980,
+    "cited_by": 776
+   },
+   "aliases": [
+    "W4229915299"
+   ],
+   "why": "aliases W4238809789 are other works (alias audit, 2026-11-01)"
+  }
+ },
+ "24": {
+  "Catastrophe Theory (1976)": {
+   "primary": {
+    "id": "W4241217300",
+    "title": "Catastrophe Theory",
+    "year": 1976,
+    "cited_by": 681
+   },
+   "aliases": [],
+   "why": "aliases W4245801350 are other works (alias audit, 2026-11-01)"
+  },
+  "Catastrophe Theory: Selected Papers 1972-1977 (1977)": {
+   "primary": {
+    "id": "W2008467996",
+    "title": "Catastrophe Theory, Selected Papers 1972-1977",
+    "year": 1979,
+    "cited_by": 367
+   },
+   "aliases": [
+    "W2579392681",
+    "W2032292003",
+    "W2142075349",
+    "W2159496929"
+   ],
+   "why": "W4241217300 is Zeeman's Scientific American article of 1976, a canon work of its own; the book's citations sit on review records (two list Zeeman, three list their reviewers and pass canon.py's carrier test) (alias audit, 2026-11-01)"
+  }
+ },
+ "27": {
+  "Artificial life: organization, adaptation and complexity from the bottom up (2003)": {
+   "primary": {
+    "id": "W2122739151",
+    "title": "Artificial life: organization, adaptation and complexity from the bottom up",
+    "year": 2003,
+    "cited_by": 204
+   },
+   "aliases": [
+    "W2911367913"
+   ],
+   "why": "aliases W4214553788 are other works (alias audit, 2026-11-01)"
+  }
+ },
+ "28": {
+  "Self-organized criticality (1988)": {
+   "primary": {
+    "id": "W2008879046",
+    "title": "Self-organized criticality",
+    "year": 1988,
+    "cited_by": 4747
+   },
+   "aliases": [],
+   "why": "aliases W2017809445, W2161567336, W2692057942 are other works (alias audit, 2026-11-01)"
+  },
+  "Self-organized criticality: An explanation of the 1/f noise (1987)": {
+   "primary": {
+    "id": "W2075514521",
+    "title": "Self-organized criticality: An explanation of the 1/ f noise",
+    "year": 1987,
+    "cited_by": 7644
+   },
+   "aliases": [],
+   "why": "aliases W2008879046, W2017809445, W2161567336, W2692057942 are other works (alias audit, 2026-11-01)"
+  }
+ },
+ "29": {
+  "Mind in Life: Biology, Phenomenology, and the Sciences of Mind (2007)": {
+   "primary": {
+    "id": "W1729777349",
+    "title": "Mind in life: biology, phenomenology, and the sciences of mind",
+    "year": 2008,
+    "cited_by": 2709
+   },
+   "aliases": [
+    "W3173778416"
+   ],
+   "why": "aliases W2184291277 are other works (alias audit, 2026-11-01)"
+  }
+ },
+ "31": {
+  "The Evolution of Cooperation (1981)": {
+   "primary": {
+    "id": "W2062663664",
+    "title": "The Evolution of Cooperation",
+    "year": 1981,
+    "cited_by": 20249
+   },
+   "aliases": [],
+   "why": "aliases W2127966545, W4243845907 are other works (alias audit, 2026-11-01)"
+  },
+  "The Evolution of Cooperation (1984)": {
+   "primary": {
+    "id": "W4243845907",
+    "title": "The Evolution of Cooperation",
+    "year": 1985,
+    "cited_by": 6324
+   },
+   "aliases": [
+    "W2331296304",
+    "W2127966545",
+    "W1544552255"
+   ],
+   "why": "W2062663664 is Axelrod & Hamilton's Science paper of 1981, a canon work of its own; the book's citations sit on review records that list Axelrod (alias audit, 2026-11-01)"
+  }
+ },
+ "4": {
+  "General Systems Theory – The Skeleton of Science (1956)": {
+   "primary": {
+    "id": "W2098978150",
+    "title": "General Systems Theory—The Skeleton of Science",
+    "year": 1956,
+    "cited_by": 2269
+   },
+   "aliases": [
+    "W4234038438"
+   ],
+   "why": "aliases W3035410188 are other works (alias audit, 2026-11-01)"
+  }
+ },
+ "41": {
+  "Gaia as seen through the atmosphere (1972)": {
+   "primary": {
+    "id": "W2047880376",
+    "title": "Gaia as seen through the atmosphere",
+    "year": 1972,
+    "cited_by": 565
+   },
+   "aliases": [],
+   "why": "aliases W4244482184 are other works (alias audit, 2026-11-01)"
+  }
+ },
+ "49": {
+  "Complexity Theory and the Social Sciences: An Introduction (1998)": {
+   "primary": {
+    "id": "W396874672",
+    "title": "Complexity Theory and the Social Sciences",
+    "year": 2002,
+    "cited_by": 673
+   },
+   "aliases": [
+    "W4247494148",
+    "W7018083759"
+   ],
+   "why": "aliases W636964427, W73572444 are other works (alias audit, 2026-11-01)"
+  },
+  "Complexity Theory and the Social Sciences: The State of the Art (2014)": {
+   "primary": {
+    "id": "W636964427",
+    "title": "Complexity Theory and the Social Sciences",
+    "year": 2013,
+    "cited_by": 662
+   },
+   "aliases": [
+    "W73572444",
+    "W7027751795"
+   ],
+   "why": "W396874672 is Byrne's book of 1998, a canon work of its own; Byrne & Callaghan's first edition (2013) and second (2022) are this work (alias audit, 2026-11-01)"
+  }
+ },
+ "53": {
+  "Development as a dynamic system (2003)": {
+   "primary": {
+    "id": "W2146671902",
+    "title": "Development as a dynamic system",
+    "year": 2003,
+    "cited_by": 1141
+   },
+   "aliases": [],
+   "why": "aliases W2049759372 are other works (alias audit, 2026-11-01)"
+  }
+ },
+ "61": {
+  "Niche Construction: The Neglected Process in Evolution (2003)": {
+   "primary": {
+    "id": "W1533696952",
+    "title": "Niche Construction: The Neglected Process in Evolution",
+    "year": 2003,
+    "cited_by": 2897
+   },
+   "aliases": [
+    "W2504521553"
+   ],
+   "why": "aliases W4229646408 are other works (alias audit, 2026-11-01)"
+  }
+ },
+ "67": {
+  "The bounds of cognition (2001)": {
+   "primary": {
+    "id": "W2035910815",
+    "title": "The bounds of cognition",
+    "year": 2001,
+    "cited_by": 763
+   },
+   "aliases": [],
+   "why": "aliases W2490560733 are other works (alias audit, 2026-11-01)"
+  }
+ },
+ "7": {
+  "Self-Organized Criticality: An Explanation of the 1/f Noise (1987)": {
+   "primary": {
+    "id": "W2075514521",
+    "title": "Self-organized criticality: An explanation of the 1/ f noise",
+    "year": 1987,
+    "cited_by": 7644
+   },
+   "aliases": [],
+   "why": "aliases W2008879046, W2017809445, W2161567336, W2692057942 are other works (alias audit, 2026-11-01)"
+  }
+ },
+ "33": {
+  "Complexity and the Economy (2015)": {
+   "primary": {
+    "id": "W4234618862",
+    "title": "Complexity and the economy",
+    "year": 2015,
+    "cited_by": 364
+   },
+   "aliases": [],
+   "why": "W2114499604 and W2600029952 are Arthur's Science paper of 1999, a canon work of its own; the book's citations sit on an authorless Choice record of 2015 (alias audit, 2026-11-01)"
+  }
+ }
+}

@@ -1,0 +1,716 @@
+{
+ "1": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Buckley 1967 rebuilds Parsons's sociology on GST and feedback into a new morphogenetic theory; not Critique, since Luhmann's move beyond open systems treats them as a superseded stage, not an opponent"
+ },
+ "2": {
+  "type": "Synthesis",
+  "was": "Foundation",
+  "confidence": "high",
+  "reason": "Synthesis: Wiener 1948 (Introduction) names the unity of control engineering and communication engineering and calls 'the entire field of control and communication theory' cybernetics, crediting Maxwell's governors paper; control theory is a named strand"
+ },
+ "3": {
+  "type": "Evolution",
+  "was": "Evolution",
+  "confidence": "medium",
+  "reason": "Evolution: systems thinking was made inside GST's institution; Checkland (1986), Ackoff (1987) and Churchman (1989) presided over SGSR/ISSS (Wikipedia, ISSS), and Emery's 1969 reader opens with Bertalanffy"
+ },
+ "4": {
+  "type": "Evolution",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Evolution: carried by Forrester's own MIT group; Senge and Meadows came out of system dynamics and made its learning-organisation and leverage-point strand (Lane & Sterman 2011 trace Senge 1990 to Forrester's focus on implementation)"
+ },
+ "5": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: complexity science built edge of chaos and autocatalysis on chaos results; Evolution fails because the Santa Cruz group was one of several founding communities, and chaos (1963) is older than the umbrella, so the Synthesis clause does not apply"
+ },
+ "6": {
+  "type": "Evolution",
+  "was": "Evolution",
+  "confidence": "high",
+  "reason": "Evolution: CAS was made at SFI by SFI people (1986 workshop, Holland), a branch of a parent that continues"
+ },
+ "7": {
+  "type": "Application",
+  "was": "Application",
+  "confidence": "medium",
+  "reason": "Application: ABM takes CAS's adaptive agents as a ready-made model and makes them computational; its novelty is the simulation method; Evolution fails because Holland & Miller did not found ABM (Epstein & Axtell, Swarm, NetLogo did)"
+ },
+ "8": {
+  "type": "Foundation",
+  "was": "Synthesis",
+  "confidence": "low",
+  "reason": "Foundation: network science's founding works (Watts & Strogatz, Cornell; Barabasi & Albert, Notre Dame) were not SFI's, and network science does not present itself as unifying complexity science with other strands; the umbrella clause runs the other way; the tie is institutional (Watts's and Newman's SFI years), so strength rather than type carries its weakness"
+ },
+ "11": {
+  "type": "Evolution",
+  "was": "Evolution",
+  "confidence": "high",
+  "reason": "Evolution: von Foerster, Mead and the ASC/BCL cybernetics community turned cybernetics on itself"
+ },
+ "12": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "high",
+  "reason": "Foundation: Luhmann rebuilds second-order observation into his own theory of observing social systems; he was not of the BCL community"
+ },
+ "17": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Arthur's increasing returns and SFI's vocabulary of self-organisation rework Prigogine's ideas; Brussels people did not make SFI"
+ },
+ "25": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Rao & Ballard derive predictive coding from a hierarchical generative model, reworking the Bayesian-brain idea into prediction-error passing; Rao's later Bayesian-brain editing (2002, 2007) postdates the founding paper, so Evolution is not shown"
+ },
+ "27": {
+  "type": "Synthesis",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Synthesis: Friston 2010 ('a unified brain theory?') presents the free-energy principle as unifying several named global brain theories, the Bayesian brain hypothesis among them (abstract names neural Darwinism, information theory, optimal control)"
+ },
+ "29": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: chaos theory builds its own theory of deterministic unpredictability on phase-space concepts; Evolution fails because the founding work is Lorenz's, a meteorologist, though Smale and Ruelle were dynamicists"
+ },
+ "33": {
+  "type": "Synthesis",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Synthesis: Wiener 1948 names communication theory and the statistical theory of information (crediting Shannon) as one of the strands cybernetics unifies with control"
+ },
+ "34": {
+  "type": "Evolution",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Evolution: Forrester, Gordon Brown's servomechanisms student and director of MIT's Servomechanisms Laboratory work, himself adapted feedback control theory to management (Lane & Sterman 2011); Application would also fit, but Evolution is tested first"
+ },
+ "35": {
+  "type": "Application",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Application: control theory takes Lyapunov's second method as a ready-made stability tool (Lur'e & Postnikov 1944; Kalman & Bertram 1960 'via the second method of Lyapunov'); its novelty is design"
+ },
+ "36": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Shannon derived his entropy independently and noted its Boltzmann-Gibbs form; information theory rebuilds entropy as a measure of information"
+ },
+ "37": {
+  "type": "Evolution",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Evolution: dissipative structures were made by Prigogine's Brussels school of non-equilibrium thermodynamics and statistical mechanics, the same people turned to pattern formation; the discipline continues"
+ },
+ "38": {
+  "type": "Evolution",
+  "was": "Evolution",
+  "confidence": "high",
+  "reason": "Evolution: Ising, Landau and Onsager carried statistical mechanics on to the critical-point problem; a branch of a parent that continues"
+ },
+ "41": {
+  "type": "Application",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Application: Hopfield 1982 and the Boltzmann machine take the Ising spin-glass energy and the Boltzmann distribution largely as they stand; connectionism's novelty is memory and learning"
+ },
+ "42": {
+  "type": "Evolution",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Evolution: Bak, Tang and Wiesenfeld, critical-phenomena physicists, made SOC by asking why criticality needs no tuning; the field later merged back into the study of criticality"
+ },
+ "43": {
+  "type": "Application",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Application: network science takes percolation and finite-size scaling as ready-made tools (Newman & Watts 1999); its novelty is network structure; Evolution is arguable for the physicists (Barabasi, Newman, Vespignani) but the founding small-world paper was not theirs"
+ },
+ "44": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Anderson's broken-symmetry argument grounds emergence in complexity science; phase transitions (1925) is older than the umbrella, and SFI was founded by several communities, not by critical-phenomena physicists alone"
+ },
+ "45": {
+  "type": "Evolution",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Evolution: catastrophe theory was made by mathematicians of structural stability (Thom, resting on Andronov-Pontryagin and Smale per Aubin & Dahan Dalmedico 2002; Zeeman) carrying it on to morphogenesis; its mathematics returned to singularity and bifurcation theory; medium because 'community' for a discipline is loose"
+ },
+ "46": {
+  "type": "Application",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Application: the Brussels and Stuttgart schools use Lyapunov stability and bifurcation theory as ready-made tools (Glansdorff & Prigogine 1971; Nicolis & Prigogine 1977); their novelty is the physics of far-from-equilibrium order"
+ },
+ "50": {
+  "type": "Evolution",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Evolution: von Neumann, a Macy-conference cybernetician, built the founding self-reproducing automaton from McCulloch-Pitts neurons (Hixon 1948)"
+ },
+ "51": {
+  "type": "Evolution",
+  "was": "Foundation",
+  "confidence": "high",
+  "reason": "Evolution: Langton made artificial life out of his own cellular-automata research (Langton's loops, Physica D 1984, 1986; Michigan PhD 1990 on CA at the edge of chaos); CA's grids passed to it"
+ },
+ "52": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Epstein & Axtell rework CA lattices and local rules into mobile, heterogeneous agents, a new kind of model"
+ },
+ "54": {
+  "type": "Application",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Application: ABM takes ALife's Swarm toolkit and boids-style local rules as ready-made tools; Langton's group built Swarm but did not found ABM, so Evolution is not met"
+ },
+ "55": {
+  "type": "Synthesis",
+  "was": "Synthesis",
+  "confidence": "medium",
+  "reason": "Synthesis (umbrella clause): SFI's complexity science took in the younger ALife as one of its parts; its proceedings appeared as SFI Studies in the Sciences of Complexity, and Kauffman & Johnsen 1991 build its edge of chaos into SFI work"
+ },
+ "56": {
+  "type": "Synthesis",
+  "was": "Synthesis",
+  "confidence": "medium",
+  "reason": "Synthesis (umbrella clause): complexity science took in the younger SOC as one of its parts, joined to NK landscapes in Kauffman & Johnsen 1991"
+ },
+ "57": {
+  "type": "Evolution",
+  "was": "Foundation",
+  "confidence": "high",
+  "reason": "Evolution: Maturana's biology of cognition developed within second-order cybernetics at von Foerster's BCL (BCL Report 9.0) and became autopoiesis with Varela"
+ },
+ "58": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "high",
+  "reason": "Foundation: Luhmann reworks autopoiesis into self-reproducing communication, against Maturana's own objection"
+ },
+ "60": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: ALife builds on the autopoietic tessellation model and Varela's notion of autonomy; Varela co-edited ECAL, but ALife was founded by Langton"
+ },
+ "61": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "high",
+  "reason": "Foundation: Maynard Smith & Price rework Nash equilibrium into the ESS, with populations in place of rational players"
+ },
+ "62": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: ABM builds on Axelrod's tournaments and spatial games; Axelrod's agent-based work (1997) is later and ABM was not founded by EGT people"
+ },
+ "63": {
+  "type": "Application",
+  "was": "Synthesis",
+  "confidence": "low",
+  "reason": "Application: Levin 1998 applies Holland's CAS properties to ecosystems as they stand, and SES research frames its object as a CAS; resilience's novelty lies in the adaptive cycle and regime shifts. Synthesis fails: resilience is older than CAS, and CAS is its frame, not a named strand it unifies"
+ },
+ "65": {
+  "type": "Application",
+  "was": "Application",
+  "confidence": "high",
+  "reason": "Application: Jones & Walters 1976 fit the cusp catastrophe to fisheries as it stands"
+ },
+ "66": {
+  "type": "Evolution",
+  "was": "Application",
+  "confidence": "medium",
+  "reason": "Evolution: complexity economics grew inside the source's institution; SFI's first research programme, from the 1987 workshop convened by SFI's Anderson with Arrow, directed by Arthur at SFI; parallel to edge 6"
+ },
+ "67": {
+  "type": "Application",
+  "was": "Application",
+  "confidence": "high",
+  "reason": "Application: the SFI artificial stock market and ACE use agent-based simulation as a ready-made method"
+ },
+ "68": {
+  "type": "Application",
+  "was": "Application",
+  "confidence": "high",
+  "reason": "Application: network contagion models taken as they stand into financial systems (Schweitzer et al. 2009; Haldane & May 2011)"
+ },
+ "71": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Rosenblatt reworks the McCulloch-Pitts neuron and Hebbian ideas into a learning machine; he was not of the Macy circle"
+ },
+ "77": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Friston reworks Ashby's self-organising system and good regulator into the free-energy bound; cybernetics is not among the theories named in Friston 2010's unification"
+ },
+ "80": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "low",
+  "reason": "Foundation: predictive coding reworks efficient coding and redundancy reduction (Barlow; Srinivasan et al. 1982) into a cortical hierarchy; Application is arguable, since predictive coding began as a signal-compression technique"
+ },
+ "82": {
+  "type": "Evolution",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Evolution: Friston's own predictive-coding work under empirical Bayes (2002, 2003; data-review sect. 3 places it in 18) turned into the free-energy principle in 2005; the same person carried it on under a new question"
+ },
+ "83": {
+  "type": "Foundation",
+  "was": "Synthesis",
+  "confidence": "medium",
+  "reason": "Foundation: Friston 2013 derives 'a simple form of autopoiesis' from Markov blankets (abstract), reworking the concept; autopoiesis is not among the named strands of a programmatic unification"
+ },
+ "84": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: von Neumann's minimax reworked into LP duality at the 1947 meeting; a new result, not a tool used as it stands"
+ },
+ "85": {
+  "type": "Critique",
+  "was": "Evolution",
+  "confidence": "medium",
+  "reason": "Critique, by test order: systems thinking defines itself partly against hard OR and systems analysis (Churchman 1968 against the efficiency and science approaches; Checkland's soft vs hard; Ackoff 1979 'The Future of OR Is Past'); Evolution also holds, since its founders came out of OR"
+ },
+ "86": {
+  "type": "Critique",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Critique: Industrial Dynamics opens with a critique of 'today's management science', and Forrester 'definitively stepped away from MS/OR', presenting SD as separate from it (Lane 2022, 'Fons et origo', Syst. Dyn. Rev. 38:292, citing Forrester 1959, 1968); year_note should cite this"
+ },
+ "87": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "low",
+  "reason": "Foundation: the Odums build the energy-circuit ecosystem on open-systems ideas; the Bertalanffy citation itself is still open (data-review)"
+ },
+ "88": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: the Odums build systems ecology on Hutchinson's circular causal systems; Hutchinson was their teacher, not the founder of systems ecology"
+ },
+ "89": {
+  "type": "Evolution",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Evolution: Holling came out of systems-analysis ecology (Watt 1966, with Walters) and resilience took over its view of the ecosystem as a whole; a programme handing on to its successor"
+ },
+ "90": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "low",
+  "reason": "Foundation: BTW offer SOC as the origin of fractal structure and 1/f noise, taking chaos theory's objects as explananda"
+ },
+ "91": {
+  "type": "Synthesis",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Synthesis: Friston 2010's abstract names information theory among the global brain theories the free-energy principle unifies; Application would fit the use of surprise and KL divergence, but Synthesis is tested first"
+ },
+ "92": {
+  "type": "Application",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Application: the variational free-energy bound of Hinton & van Camp, Neal & Hinton and the Helmholtz machine is taken as the ready-made objective; the FEP's novelty is treating it as a principle of brains and life"
+ },
+ "93": {
+  "type": "Evolution",
+  "was": "Foundation",
+  "confidence": "low",
+  "reason": "Evolution: the Bayesian brain's founding text, the Helmholtz machine, came from Hinton's connectionist group, and Dayan is a proponent of 16; low confidence because the psychophysical strand (Knill, Ernst, Kording) did not come from connectionism"
+ },
+ "94": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Ruelle & Takens drew on Thom's unpublished book and rework it into strange attractors"
+ },
+ "95": {
+  "type": "Application",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Application: the Xenobot design pipeline takes ALife's evolutionary design of bodies (Sims 1994; Bongard) as a ready-made tool; diverse intelligence's novelty is bioelectric cognition"
+ },
+ "96": {
+  "type": "Application",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Application: Friston, Levin, Sengupta & Pezzulo 2015 formulate morphogenesis in variational free-energy minimisation 'of the sort that has been used to explain action and perception in neuroscience' (abstract); Evolution is arguable (Pezzulo, Friston co-authored founding statements) but the programme's core is Levin's bioelectric work"
+ },
+ "97": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Lyon's biogenic approach reworks Maturana's account of cognition into basal cognition"
+ },
+ "98": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Gaia builds atmospheric regulation on Margulis's microbial mechanisms; Evolution is arguable (Margulis co-framed Gaia in 1974), but Gaia was founded in 1972 by Lovelock outside her community"
+ },
+ "99": {
+  "type": "Application",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Application: Lovelock & Margulis 1974 define Gaia as an active adaptive control system and Lovelock 1979 (ch. 4) explains it through standard cybernetics; the concept is taken as it stands and Gaia's novelty is the planetary claim"
+ },
+ "100": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Lovelock builds the disequilibrium signature of life on steady-state thermodynamics and entropy reduction, reworked into a life-detection argument"
+ },
+ "101": {
+  "type": "Foundation",
+  "was": "Synthesis",
+  "confidence": "medium",
+  "reason": "Foundation: Margulis and Sagan recast Gaia through autopoiesis; Gaia does not present itself as a union of named programmes, and autopoiesis (1972) is not younger than Gaia (1972), so neither Synthesis clause is met"
+ },
+ "102": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Earth system science's self-regulating Earth reworks Gaian ideas (Daisyworld run geophysiologically, von Bloh et al. 1997; Lenton 1998)"
+ },
+ "103": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Hasselmann and climate predictability rework Lorenz's sensitivity into stochastic and ensemble climate modelling"
+ },
+ "104": {
+  "type": "Application",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Application: Hasselmann 1976 takes the Brownian-motion/Langevin formalism as a ready-made model of weather forcing climate; stochastic resonance is borderline, as a new mechanism"
+ },
+ "105": {
+  "type": "Evolution",
+  "was": "Evolution",
+  "confidence": "high",
+  "reason": "Evolution: Crutzen, Steffen and IGBP carried Earth system science on under the Anthropocene and boundaries questions; Rockstrom et al. also name ESS as a branch, but Evolution is tested first"
+ },
+ "106": {
+  "type": "Synthesis",
+  "was": "Foundation",
+  "confidence": "high",
+  "reason": "Synthesis: Rockstrom et al. 2009 (Ecol. Soc. 14(2):32) name three branches the approach draws on, the third 'the framework of resilience (Holling 1973, Gunderson and Holling 2002...)'"
+ },
+ "107": {
+  "type": "Application",
+  "was": "Foundation",
+  "confidence": "high",
+  "reason": "Application: bifurcation theory and critical slowing down used as ready-made detection tools (Held & Kleinen 2004; Livina & Lenton 2007)"
+ },
+ "108": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Rockstrom et al. build on and extend the limits to growth, but the three named branches do not include it (first branch cites Costanza, Odum, Boulding, Arrow), so Synthesis is not met"
+ },
+ "110": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Holling 1973 builds the new concept of resilience on domains of attraction, reworked against engineering stability"
+ },
+ "112": {
+  "type": "Foundation",
+  "was": "Synthesis",
+  "confidence": "medium",
+  "reason": "Foundation: Latour reworks Gaia into a political theology of the Anthropocene (Facing Gaia); ANT (1986) is younger than Gaia and does not present itself as unifying named programmes"
+ },
+ "113": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Haraway builds companion species and sympoiesis on symbiogenesis, reworking it"
+ },
+ "114": {
+  "type": "Application",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Application: Rappaport measures Maring energy flows and ritual cycles with Odum's ecosystem model as it stands; Vayda & McCay call it the systems-ecology approach in anthropology; the novelty is ritual as regulator"
+ },
+ "115": {
+  "type": "Application",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Application: Rappaport casts ritual as a homeostat in cybernetic terms, taking the regulator concept as it stands (Ritual, sanctity, and cybernetics, 1971)"
+ },
+ "116": {
+  "type": "Critique",
+  "was": "Critique",
+  "confidence": "high",
+  "reason": "Critique: Ingold's relational anthropology defines itself against Rappaport's split between cognized and operational models"
+ },
+ "118": {
+  "type": "Critique",
+  "was": "Critique",
+  "confidence": "high",
+  "reason": "Critique: Latour et al. 2012 set a one-level standpoint against multi-agent models"
+ },
+ "119": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Ingold and Kohn rework Bateson's ecology of mind"
+ },
+ "120": {
+  "type": "Critique",
+  "was": "Critique",
+  "confidence": "high",
+  "reason": "Critique: Haraway sets sympoiesis against self-making autopoiesis"
+ },
+ "122": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: multispecies ethnography builds on STS and ANT's non-human actors (Kirksey & Helmreich 2010), reworked ethnographically"
+ },
+ "123": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: DeLanda reworks dissipative structures into a realist ontology of cities and economies"
+ },
+ "124": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: DeLanda rebuilds Deleuze's virtual on state spaces, attractors and bifurcations"
+ },
+ "125": {
+  "type": "Foundation",
+  "was": "Synthesis",
+  "confidence": "medium",
+  "reason": "Foundation: DeLanda reworks Kauffman's autocatalytic sets and simulation results into assemblage ontology; assemblage theory presents itself as Deleuze plus the sciences, not as a union of named complexity programmes; parallel to 123 and 124"
+ },
+ "126": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Bennett reworks Latour's actants into vibrant matter"
+ },
+ "127": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Morin builds La Methode on cybernetics learnt through the Groupe des Dix and Atlan; he was not of the cybernetics community"
+ },
+ "128": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "high",
+  "reason": "Foundation: Morin builds recursion and auto-reference on von Foerster"
+ },
+ "129": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Morin's order-disorder-organisation and Juarrero's constraints rework dissipative structures"
+ },
+ "130": {
+  "type": "Application",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Application: Cilliers 1998 takes connectionist networks as they stand as the model of complex systems; his novelty is the postmodern reading"
+ },
+ "131": {
+  "type": "Critique",
+  "was": "Critique",
+  "confidence": "high",
+  "reason": "Critique: Morin sets general complexity against the Santa Fe programme as restricted complexity"
+ },
+ "132": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Urry, Walby and Byrne & Callaghan build complex realism on Cilliers and Morin's general complexity"
+ },
+ "133": {
+  "type": "Foundation",
+  "was": "Synthesis",
+  "confidence": "low",
+  "reason": "Foundation: SES research (Cilliers et al. 2013; Preiser et al. 2018) builds on critical complexity's view of models and organising principles; resilience does not present critical complexity as a named strand, and it is not the younger programme"
+ },
+ "134": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Reed & Harvey rework dissipative structures through critical realism into dissipative social systems"
+ },
+ "135": {
+  "type": "Critique",
+  "was": "Critique",
+  "confidence": "high",
+  "reason": "Critique: Byrne & Callaghan 2014 define complexity sociology against micro-emergence by simulation"
+ },
+ "136": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Urry and Walby rework Holland's and Kauffman's CAS into a theory of social systems and intersecting inequalities"
+ },
+ "137": {
+  "type": "Critique",
+  "was": "Critique",
+  "confidence": "high",
+  "reason": "Critique: Walby and Urry set complexity against Luhmann's closed, complexity-reducing systems"
+ },
+ "138": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Urry builds global complexity on Latour's networks"
+ },
+ "139": {
+  "type": "Application",
+  "was": "Foundation",
+  "confidence": "low",
+  "reason": "Application: Stacey 1991 carries chaos concepts (bounded instability, strange attractors) into strategy as they stand; the node's novelty is managerial; Foundation is arguable for his later complex responsive processes"
+ },
+ "140": {
+  "type": "Application",
+  "was": "Foundation",
+  "confidence": "low",
+  "reason": "Application: Stacey 1995 carries Prigogine's self-organisation into strategic change as it stands; same judgement as 139 and 141"
+ },
+ "141": {
+  "type": "Application",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Application: the node's own programme is organisations and health care understood as CAS; Stacey 1995, Plsek & Greenhalgh 2001 and Uhl-Bien et al. 2007 take CAS as a ready-made frame, their novelty lying in management practice"
+ },
+ "142": {
+  "type": "Critique",
+  "was": "Critique",
+  "confidence": "high",
+  "reason": "Critique: Stacey, Griffin & Shaw 2000 set complexity against systems thinking"
+ },
+ "143": {
+  "type": "Foundation",
+  "was": "Synthesis",
+  "confidence": "low",
+  "reason": "Foundation: Cilliers's view of complexity feeds E:CO and complexity leadership (Richardson & Cilliers 2001; Uhl-Bien et al. 2007); C&O is older and does not present critical complexity as a named strand it unifies"
+ },
+ "144": {
+  "type": "Foundation",
+  "was": "Synthesis",
+  "confidence": "low",
+  "reason": "Foundation: Snowden builds on Stacey's complex responsive processes and his distinction of complexity from systems thinking; Cynefin's named sources (Juarrero, Cilliers, Klein, Boisot) do not make it a Synthesis of Stacey's programme"
+ },
+ "145": {
+  "type": "Critique",
+  "was": "Critique",
+  "confidence": "high",
+  "reason": "Critique: Kurtz & Snowden 2003 place systems thinking in the knowable domain, defining Cynefin against it"
+ },
+ "146": {
+  "type": "Critique",
+  "was": "Critique",
+  "confidence": "high",
+  "reason": "Critique: Kurtz & Snowden 2003 reject agent-based simulation of people; anthro-complexity is named by this contrast"
+ },
+ "147": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Cynefin reworks CAS into its complex domain (probe-sense-respond), distinguishing human from computational complexity"
+ },
+ "148": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Cynefin's enabling and governing constraints extend Juarrero's"
+ },
+ "149": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: IAD's action situations rework game structure into an institutional framework; Critique is arguable (Governing the Commons argues against the PD model of the commons) but the target keeps game theory as its method"
+ },
+ "150": {
+  "type": "Application",
+  "was": "Application",
+  "confidence": "high",
+  "reason": "Application: Janssen & Ostrom use agent-based models as a ready-made method"
+ },
+ "151": {
+  "type": "Synthesis",
+  "was": "Synthesis",
+  "confidence": "medium",
+  "reason": "Synthesis: the Beijer property-rights programme and Berkes & Folke 1998, 'Linking Social and Ecological Systems', explicitly join commons institutions with ecological resilience"
+ },
+ "152": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Thelen builds a developmental theory on synergetics' order parameters; Evolution is arguable (Kelso co-authored the 1987 paper, Schoner modelled it) but the programme's core, Thelen & Smith, came from developmental psychology"
+ },
+ "153": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "low",
+  "reason": "Foundation: Thelen & Smith rework attractors and phase shifts into a theory of development over nested timescales; Application is arguable"
+ },
+ "154": {
+  "type": "Synthesis",
+  "was": "Foundation",
+  "confidence": "high",
+  "reason": "Synthesis (umbrella clause): enactivism took in the younger dynamic systems approach as one of its parts; Thompson 2007 joins autopoiesis, phenomenology and dynamical systems (Thelen & Smith) into embodied dynamicism"
+ },
+ "155": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Snowden builds on DeLanda's assemblage reading of Deleuze"
+ },
+ "156": {
+  "type": "Application",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Application: Watt (ed.) 1966 and Patten's volumes carry OR's systems analysis and simulation techniques into ecology as they stand"
+ },
+ "157": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Wolfram's CA results enter complexity science's founding workshop; the workshop's title claims syntheses across science, not a union of named programmes, and CA (1948) is older than the umbrella; Synthesis is arguable"
+ },
+ "159": {
+  "type": "Synthesis",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Synthesis: Flood & Jackson 1991's Total Systems Intervention is a meta-methodology that combines named methodologies, Beer's viable system model among them"
+ },
+ "160": {
+  "type": "Foundation",
+  "was": "Foundation",
+  "confidence": "medium",
+  "reason": "Foundation: Arthur reworks Prigogine's self-reinforcing fluctuations into increasing returns and lock-in"
+ }
+}

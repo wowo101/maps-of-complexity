@@ -1,0 +1,3156 @@
+{
+ "\"ecological anthropology\" OR \"cultural ecology\" OR (\"ecosystem approach\" AND anthropology) OR (Rappaport AND ritual) OR (\"human ecology\" AND anthropology)": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"cultural ecology\" OR stemmed \"ecological anthropology\" OR (Rappaport AND ritual) OR (stemmed \"ecosystem approach\" AND anthropology) OR (stemmed \"human ecology\" AND anthropology));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2236531812",
+     "year": 1966,
+     "title": "The Cultural Ecology of India's Sacred Cattle [and Comments and Replies]",
+     "topic": "Religion, Ecology, and Ethics",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "milk production",
+      "cattle manure",
+      "resource mismanagement",
+      "religious doctrine"
+     ]
+    },
+    {
+     "id": "W2418973016",
+     "year": 1971,
+     "title": "James D. Clarkson, The cultural ecology of a Chinese village : Cameron Highlands, Malaysia.",
+     "topic": "Pacific and Southeast Asian Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "Chinese villages",
+      "Cameron Highlands",
+      "Malaysian Chinese",
+      "rural communities"
+     ]
+    },
+    {
+     "id": "W4237719654",
+     "year": 1967,
+     "title": "Archeological Report: Early Cultures and Human Ecology in South Coastal Guatemala . Michael D. Coe and Kent V. Flannery. Smithsonian Press, Washington, D.C., 1967. 179 pp., illus., plates. Available from the Government Printing Office, $3.50. Smithsonian Contributions to Anthropology, vol. 3.",
+     "topic": "Historical Studies in Central America",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "early cultures",
+      "human ecology",
+      "Maya archaeology",
+      "pre-Columbian societies"
+     ]
+    },
+    {
+     "id": "W3022628064",
+     "year": 1969,
+     "title": "Hill Farmers of Nigeria: Cultural Ecology of the Kofyar of the Jos Plateau",
+     "topic": "Indigenous Knowledge Systems and Agriculture",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "cultural ecology",
+      "Jos Plateau",
+      "agroforestry",
+      "traditional agriculture",
+      "ethnic groups"
+     ]
+    },
+    {
+     "id": "W1826505804",
+     "year": 1978,
+     "title": "Physical Anthropology: Ecological Anthropology. Donald L. Hardesty",
+     "topic": "Forensic Anthropology and Bioarchaeology Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "ecological anthropology",
+      "human-environment relations",
+      "human adaptation"
+     ]
+    },
+    {
+     "id": "W233196105",
+     "year": 1979,
+     "title": "Guinea Pigs, Protein, and Ritual",
+     "topic": "Food, Nutrition, and Cultural Practices",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "ritual cycle",
+      "food deprivation",
+      "food redistribution",
+      "salmon runs",
+      "pork distribution"
+     ]
+    },
+    {
+     "id": "W4210912778",
+     "year": 1977,
+     "title": "BOOK NOTES",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "African geography",
+      "contemporary Africa",
+      "hydraulic civilization",
+      "cultural ecology",
+      "pastoralism"
+     ]
+    },
+    {
+     "id": "W3081937828",
+     "year": 1978,
+     "title": "Noncapitalist Economies: Peasant Livelihood . Studies in Economic Anthropology and Cultural Ecology. Rhoda Halperin and James Dow, Eds. St. Martin's, New York, 1977. xii, 332 pp. Cloth, $14.95; paper, $6.95.",
+     "topic": "Cross-Cultural and Social Analysis",
+     "field": "Social Sciences",
+     "keywords": [
+      "peasant livelihoods",
+      "subsistence",
+      "rural economy",
+      "peasant society",
+      "economic anthropology"
+     ]
+    },
+    {
+     "id": "W2317455376",
+     "year": 1972,
+     "title": "Rising Sea Level and Prehistoric Cultural Ecology in Northern New England",
+     "topic": "Maritime and Coastal Archaeology",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "sea level rise",
+      "northern New England",
+      "coastal archaeology",
+      "Bay of Fundy",
+      "marine resources"
+     ]
+    },
+    {
+     "id": "W2968500136",
+     "year": 1978,
+     "title": "Waswanipi realities and adaptations : resource management and cognitive structure",
+     "topic": "Indigenous Studies and Ecology",
+     "field": "Health Professions",
+     "keywords": [
+      "resource management",
+      "cognitive structure",
+      "ecological anthropology",
+      "ethnoecology",
+      "hunting"
+     ]
+    },
+    {
+     "id": "W2097158204",
+     "year": 1972,
+     "title": "The Human Ecological Niche1",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "niche concept",
+      "human ecology",
+      "ecological specialization",
+      "competitive exclusion",
+      "habitat"
+     ]
+    },
+    {
+     "id": "W1970895350",
+     "year": 1979,
+     "title": "On Food Taboos and Amazon Cultural Ecology",
+     "topic": "Amazonian Archaeology and Ethnohistory",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "food taboos",
+      "Amazonian peoples",
+      "cultural ecology",
+      "diet",
+      "subsistence"
+     ]
+    },
+    {
+     "id": "W2129198968",
+     "year": 1977,
+     "title": "Cultural Ecology and Ecological Dynamics of the Ceramic Period in Southwestern Manitoba",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "prehistoric pottery",
+      "ceramic variability",
+      "southwestern Manitoba",
+      "Middle Woodland",
+      "Late Woodland"
+     ]
+    },
+    {
+     "id": "W2509051017",
+     "year": 1978,
+     "title": "NEW GUINEA: ECOLOGY, .9615 SOCIETY, AND CULTURE",
+     "topic": "Pacific and Southeast Asian Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "New Guinea",
+      "ecology and society",
+      "adaptation",
+      "agricultural intensity",
+      "population density"
+     ]
+    },
+    {
+     "id": "W7213657545",
+     "year": 1978,
+     "title": "Waswanipi Realities and Adaptations: Resource Management and Cognitive Structure.",
+     "topic": "Indigenous Studies and Ecology",
+     "field": "Health Professions",
+     "keywords": [
+      "resource management",
+      "hunting",
+      "cognitive models",
+      "religious beliefs",
+      "ecological anthropology"
+     ]
+    },
+    {
+     "id": "W2481305655",
+     "year": 1969,
+     "title": "The Clovis Hunters: An Alternate View of their Environment and Ecology",
+     "topic": "Pleistocene-Era Hominins and Archaeology",
+     "field": "Social Sciences",
+     "keywords": [
+      "Clovis culture",
+      "mammoth",
+      "projectile points",
+      "cultural ecology",
+      "artifact assemblages"
+     ]
+    },
+    {
+     "id": "W2026840802",
+     "year": 1975,
+     "title": "Early Historic Populations In Northwestern Ontario: Archaeological And Ethnohistorical Interpretations",
+     "topic": "Indigenous Cultures and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "Ojibwe",
+      "Assiniboine",
+      "Cree",
+      "ethnic boundaries",
+      "fur trade"
+     ]
+    },
+    {
+     "id": "W2499553131",
+     "year": 1976,
+     "title": "Prologue: Images of Man and Nature",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "human-environment relations",
+      "history of anthropology",
+      "human adaptation to nature"
+     ]
+    },
+    {
+     "id": "W2030152133",
+     "year": 1967,
+     "title": "GEOGRAPHIC PERSPECTIVES IN ANTHROPOLOGY",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "cultural geography",
+      "interdisciplinary collaboration",
+      "history of anthropology",
+      "social organization"
+     ]
+    },
+    {
+     "id": "W2002521913",
+     "year": 1979,
+     "title": "An applied human ecological approach to regional planning",
+     "topic": "Urban Planning and Landscape Design",
+     "field": "Environmental Science",
+     "keywords": [
+      "regional planning",
+      "land use planning",
+      "general systems theory",
+      "ecological anthropology",
+      "community-based research"
+     ]
+    },
+    {
+     "id": "W2334325989",
+     "year": 1977,
+     "title": "The Use of Cultural Ecology in an Urban Occupational Group",
+     "topic": "Urban and sociocultural dynamics",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "occupational culture",
+      "urban workers"
+     ]
+    },
+    {
+     "id": "W4231748271",
+     "year": 1978,
+     "title": "Ecological Anthropology.",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecological anthropology",
+      "human-environment relations",
+      "human ecology"
+     ]
+    },
+    {
+     "id": "W4385530312",
+     "year": 1973,
+     "title": "Cultural Ecology",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "human-environment relations",
+      "culture and environment"
+     ]
+    },
+    {
+     "id": "W2570489882",
+     "year": 1979,
+     "title": "The natural history of the chimpanzee (Pan troglodytes verus) at Mt. Assirik, Senegal",
+     "topic": "Primate Behavior and Ecology",
+     "field": "Psychology",
+     "keywords": [
+      "chimpanzees",
+      "Pan troglodytes verus",
+      "habitat use",
+      "home range",
+      "population density"
+     ]
+    },
+    {
+     "id": "W2087114942",
+     "year": 1968,
+     "title": "The Cultural Ecology of a Chinese Village: Cameron Highlands, Malaysia. By James D. Clarkson. [Department of Geography Research Paper No. 114, The University of Chicago, 1968. 174 pp. Price $4.]",
+     "topic": "Pacific and Southeast Asian Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "Chinese villages",
+      "Cameron Highlands",
+      "Malaysian Chinese",
+      "ethnic Chinese communities"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"cultural ecology\" OR stemmed \"ecological anthropology\" OR (Rappaport AND ritual) OR (stemmed \"ecosystem approach\" AND anthropology) OR (stemmed \"human ecology\" AND anthropology));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W597819908",
+     "year": 1999,
+     "title": "Quest : reading and writing in the academic world",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cultural anthropology",
+      "physical anthropology",
+      "primates",
+      "human evolution",
+      "poetry"
+     ]
+    },
+    {
+     "id": "W2730741774",
+     "year": 1999,
+     "title": "Review: the encyclopedia of housing",
+     "topic": "Place Attachment and Urban Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "housing",
+      "housing research",
+      "residential environment",
+      "social aspects of housing",
+      "housing design"
+     ]
+    },
+    {
+     "id": "W2109931630",
+     "year": 1995,
+     "title": "Failures of Explanation in Darwinian Ecological Anthropology: Part II",
+     "topic": "Evolutionary Psychology and Human Behavior",
+     "field": "Psychology",
+     "keywords": [
+      "evolutionary ecology",
+      "human behavior",
+      "evolutionary explanation",
+      "critique of evolutionary theory",
+      "human evolution"
+     ]
+    },
+    {
+     "id": "W137737815",
+     "year": 1992,
+     "title": "Perspektiven der Kulturökologie",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "human ecology",
+      "Chicago School",
+      "history of anthropology"
+     ]
+    },
+    {
+     "id": "W2409587829",
+     "year": 1997,
+     "title": "[Human ecology and tropical medicine].",
+     "topic": "History of Medicine and Tropical Health",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "human ecology",
+      "tropical medicine",
+      "physical anthropology",
+      "population genetics",
+      "environmental adaptability"
+     ]
+    },
+    {
+     "id": "W4255650682",
+     "year": 1995,
+     "title": "Functionalism defended",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "functionalism",
+      "teleological explanation",
+      "causal explanation",
+      "naturalism",
+      "social science methodology"
+     ]
+    },
+    {
+     "id": "W2027874304",
+     "year": 1990,
+     "title": "Changing the Terms of Rural Development: Collaborative Research in Cultural Ecology in the Sahel",
+     "topic": "Rangeland Management and Livestock Ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "rural development",
+      "cultural ecology",
+      "natural resource management",
+      "Sahel",
+      "research collaboration"
+     ]
+    },
+    {
+     "id": "W2298093350",
+     "year": 1998,
+     "title": "Co-existence and cultural difference: postcolonial ecology in the contemporary Pacific",
+     "topic": "Environmental and Cultural Studies in Latin America and Beyond",
+     "field": "Environmental Science",
+     "keywords": [
+      "postcolonial ecology",
+      "cultural ecology",
+      "indigenous culture",
+      "neocolonialism",
+      "conservation management"
+     ]
+    },
+    {
+     "id": "W3035254885",
+     "year": 1996,
+     "title": "Making Cultural Ecology Relevant to Archaeological Research IV: Late Glacial - Early Glacial Hunting Strategied and Land-Use in the Swabian Alb (Southwestern B.R.D.)",
+     "topic": "Pleistocene-Era Hominins and Archaeology",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "hunting strategies",
+      "land use",
+      "Late Glacial",
+      "Swabian Alb"
+     ]
+    },
+    {
+     "id": "W777771670",
+     "year": 1987,
+     "title": "Information : International Union of anthropological and ethnological sciences - Commission of human ecology",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "human ecology",
+      "international research projects",
+      "scientific cooperation"
+     ]
+    },
+    {
+     "id": "W1993585707",
+     "year": 1992,
+     "title": "Anthropological structure and culture adaptive strategies of the Neolithic Populations in Central Europe",
+     "topic": "Forensic Anthropology and Bioarchaeology Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Neolithic populations",
+      "Central Europe",
+      "cultural ecology",
+      "adaptation strategies",
+      "Linear Pottery culture"
+     ]
+    },
+    {
+     "id": "W4407975145",
+     "year": 1996,
+     "title": "6. Cultural Ecology of Mathematics: Ojibway and Inuit Hunters",
+     "topic": "History and Theory of Mathematics",
+     "field": "Mathematics",
+     "keywords": [
+      "cultural ecology",
+      "mathematics",
+      "Ojibway",
+      "Inuit",
+      "hunter-gatherers"
+     ]
+    },
+    {
+     "id": "W2315645695",
+     "year": 1986,
+     "title": "The Ecological Approach in Human Geography",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecological approach",
+      "human ecology",
+      "Chicago School of sociology",
+      "cultural ecology",
+      "ecological anthropology"
+     ]
+    },
+    {
+     "id": "W4249765411",
+     "year": 1998,
+     "title": "Cultural Ecology: Arts of the Mountain Culture",
+     "topic": "Art Education and Development",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cultural ecology",
+      "mountain culture"
+     ]
+    },
+    {
+     "id": "W2797932230",
+     "year": 1991,
+     "title": "Culture Contact, Cultural Ecology, and Dani Warfare",
+     "topic": "Indigenous Cultures and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "Dani people",
+      "war",
+      "cultural contact",
+      "cultural ecology"
+     ]
+    },
+    {
+     "id": "W4252125913",
+     "year": 1996,
+     "title": "Introduction",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "human ecology",
+      "human-nature relationship",
+      "anthropogenic impacts",
+      "population growth",
+      "human well-being"
+     ]
+    },
+    {
+     "id": "W2334625429",
+     "year": 1987,
+     "title": "Clashing Cultures, Clashing Symbols: Histories and Meanings of the Latok War",
+     "topic": "African history and culture studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "British colonial rule",
+      "colonial violence",
+      "cultural symbols",
+      "forced relocation",
+      "Jos Plateau"
+     ]
+    },
+    {
+     "id": "W1996238688",
+     "year": 1986,
+     "title": "Himalayan Households: Tamang Demography and Domestic Processes.",
+     "topic": "Sociopolitical Dynamics in Nepal",
+     "field": "Social Sciences",
+     "keywords": [
+      "Tamang people",
+      "demography",
+      "household organization",
+      "cultural ecology",
+      "socio-economic change"
+     ]
+    },
+    {
+     "id": "W2299376649",
+     "year": 1995,
+     "title": "Anthropology theorizes reproduction: Integrating practice, political economic, and feminist perspectives",
+     "topic": "Anthropological Studies and Insights",
+     "field": "Social Sciences",
+     "keywords": [
+      "human reproduction",
+      "fertility decline",
+      "birth rate",
+      "overpopulation",
+      "neo-Malthusianism"
+     ]
+    },
+    {
+     "id": "W2796626875",
+     "year": 1992,
+     "title": "Footprints in the Snow: High-Altitude Cultural Ecology of the Colorado Front Range, U.S.A.",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "prehistoric human occupation",
+      "Colorado Front Range",
+      "alpine environment",
+      "river headwaters",
+      "alpine archaeology"
+     ]
+    },
+    {
+     "id": "W52937813",
+     "year": 1994,
+     "title": "Les Nations Unies et l'anthropologie appliquée : un projet de civilisation",
+     "topic": "Anthropology: Ethics, History, Culture",
+     "field": "Social Sciences",
+     "keywords": [
+      "applied anthropology",
+      "United Nations",
+      "Bronislaw Malinowski",
+      "functionalism",
+      "basic needs"
+     ]
+    },
+    {
+     "id": "W381690750",
+     "year": 1996,
+     "title": "Case Studies in Human Ecology",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "human ecology",
+      "cultural ecology",
+      "cultural geography",
+      "case studies"
+     ]
+    },
+    {
+     "id": "W2252964780",
+     "year": 1993,
+     "title": "Teaching of Scriptures as a Guide to Realization of divinity in Humankind: A Historical Perspective.\" Vision 2000: centenary of Swami Vivekananda's World Parliament of Religions, Nairobi, 1993.",
+     "topic": "Indian and Buddhist Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "archaeological site",
+      "cultural ecology",
+      "environmental interaction",
+      "settlement archaeology",
+      "Swami Vivekananda"
+     ]
+    },
+    {
+     "id": "W4237217441",
+     "year": 1997,
+     "title": "Book reviews",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "economic institutions",
+      "global change",
+      "sustainable forest management",
+      "indigenous peoples",
+      "Amazon basin"
+     ]
+    },
+    {
+     "id": "W19561027",
+     "year": 1984,
+     "title": "Alcohol Use in the Perspective of Cultural Ecology",
+     "topic": "Substance Abuse Treatment and Outcomes",
+     "field": "Medicine",
+     "keywords": [
+      "alcohol consumption",
+      "cultural ecology",
+      "drinking behavior",
+      "acculturation",
+      "modernization"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"cultural ecology\" OR stemmed \"ecological anthropology\" OR (Rappaport AND ritual) OR (stemmed \"ecosystem approach\" AND anthropology) OR (stemmed \"human ecology\" AND anthropology));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2566627990",
+     "year": 2016,
+     "title": "Corporeità e qualità dell’abitare tra etica ed ecologia",
+     "topic": "Phenomenology and Existential Philosophy",
+     "field": "Psychology",
+     "keywords": [
+      "home",
+      "embodiment",
+      "human ecology",
+      "bioethics",
+      "human-environment relationship"
+     ]
+    },
+    {
+     "id": "W2376262406",
+     "year": 2012,
+     "title": "Imbalance of Cultural Ecology and Construction of Cultural Ecology",
+     "topic": "Cultural Heritage Management and Preservation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cultural ecology",
+      "intangible cultural heritage",
+      "interpersonal relationships",
+      "cultural awareness",
+      "marginalized communities"
+     ]
+    },
+    {
+     "id": "W7196952683",
+     "year": 2026,
+     "title": "The Transmission Lineage of Sai Opera in Tanyin Village, Shexian",
+     "topic": "Cultural Heritage Management and Preservation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "transmission lineages",
+      "intangible cultural heritage",
+      "oral transmission",
+      "cultural ecology"
+     ]
+    },
+    {
+     "id": "W30896836",
+     "year": 2000,
+     "title": "Perspectives on ecological approaches in Australian archaeology",
+     "topic": "Australian Indigenous Culture and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "human ecology",
+      "environmental determinism",
+      "processual archaeology",
+      "Aboriginal Australians"
+     ]
+    },
+    {
+     "id": "W2269846606",
+     "year": 2015,
+     "title": "Food, Fighting, and Fortifications in Pre-European New Zealand: Beyond the Ecological Model of Maori Warfare",
+     "topic": "Pacific and Southeast Asian Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "hillfort",
+      "PA",
+      "chiefdoms",
+      "food resources",
+      "horticulture"
+     ]
+    },
+    {
+     "id": "W7113344710",
+     "year": 2014,
+     "title": "Revisiting the Multicultural Myths",
+     "topic": "Global Education and Multiculturalism",
+     "field": "Social Sciences",
+     "keywords": [
+      "multicultural education",
+      "interethnic relations",
+      "academic performance",
+      "Indigenous students",
+      "cultural identity"
+     ]
+    },
+    {
+     "id": "W2504352711",
+     "year": 2013,
+     "title": "Ritual Topographies: Sacrifice and Divination",
+     "topic": "Ancient and Medieval Archaeology Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "sacrifice",
+      "divination",
+      "burial",
+      "ritualization",
+      "religion and archaeology"
+     ]
+    },
+    {
+     "id": "W4416722918",
+     "year": 2025,
+     "title": "Multi-scale spatial patterns and driving factors of intangible cultural heritage in Jiangxi Province, China",
+     "topic": "Cultural Heritage Management and Preservation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "intangible cultural heritage",
+      "spatial distribution",
+      "multiscale analysis",
+      "driving factors",
+      "Jiangxi Province"
+     ]
+    },
+    {
+     "id": "W2904334364",
+     "year": 2018,
+     "title": "Entre lo ritual y lo comercial. Reflexiones etnográficas sobre las prácticas religiosas del Movimiento Misionero Mundial en Lima, Perú",
+     "topic": "Religion and Society in Latin America",
+     "field": "Social Sciences",
+     "keywords": [
+      "Pentecostalism",
+      "religious rituals",
+      "religious hybridity",
+      "congregational life",
+      "Lima"
+     ]
+    },
+    {
+     "id": "W4235165698",
+     "year": 2002,
+     "title": "Environmentalism and Cultural Theory",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "environmentalism",
+      "culture",
+      "cultural theory",
+      "human ecology",
+      "social anthropology"
+     ]
+    },
+    {
+     "id": "W3204876103",
+     "year": 2015,
+     "title": "Late Soviet Discourses of Nature and the Natural: Musical Avtentyka, Native Faith, and “Cultural Ecology” after Chornobyl",
+     "topic": "Soviet and Russian History",
+     "field": "Social Sciences",
+     "keywords": [
+      "Soviet discourse",
+      "nature",
+      "the natural",
+      "cultural ecology",
+      "Chernobyl accident"
+     ]
+    },
+    {
+     "id": "W4417380319",
+     "year": 2001,
+     "title": "Power of the Machine",
+     "topic": "Political Economy and Marxism",
+     "field": "Social Sciences",
+     "keywords": [
+      "machine power",
+      "technocracy",
+      "economic anthropology",
+      "capital accumulation",
+      "money and capital"
+     ]
+    },
+    {
+     "id": "W2353229432",
+     "year": 2012,
+     "title": "Probe into the Social Factor Behind High Occurrence of Depression Among College Students and the Research of the Countermeasure",
+     "topic": "Student Stress and Coping",
+     "field": "Psychology",
+     "keywords": [
+      "depression",
+      "university students",
+      "social factors",
+      "cultural ecology",
+      "personality development"
+     ]
+    },
+    {
+     "id": "W3024522458",
+     "year": 2010,
+     "title": "Cultural ecology: Adaptation - retrofitting a concept?",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "climate change adaptation",
+      "cultural ecology",
+      "concept of adaptation",
+      "everyday practices",
+      "scale"
+     ]
+    },
+    {
+     "id": "W7215733038",
+     "year": 2026,
+     "title": "บทบนทกความทรงจา ในภาพวาด ของชาวบานแพะดนแดง อาเภอฮอด จงหวดเชยงใหม",
+     "topic": "Artistic and Creative Research",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "collective memory",
+      "Ping River",
+      "sand mining",
+      "cultural ecology",
+      "community art"
+     ]
+    },
+    {
+     "id": "W202233232",
+     "year": 2014,
+     "title": "Land, Labor, Water, and Technology in Pre-Columbian South America",
+     "topic": "Archaeology and Natural History",
+     "field": "Social Sciences",
+     "keywords": [
+      "pre-Columbian agriculture",
+      "raised fields",
+      "Tiwanaku",
+      "Lake Titicaca Basin",
+      "irrigation"
+     ]
+    },
+    {
+     "id": "W7165445545",
+     "year": 2026,
+     "title": "Lé Co Crie ‘Cocolîncheux’: The Arts as a Resource for Language Planning in Jersey.",
+     "topic": "Linguistic and Sociocultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "language planning",
+      "Jersey",
+      "endangered languages",
+      "performing arts",
+      "creative arts"
+     ]
+    },
+    {
+     "id": "W2699519044",
+     "year": 2017,
+     "title": "New(s) Readers: Multimodal Meaning-Making in AJ+ Captioned Video",
+     "topic": "Subtitles and Audiovisual Media",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "captions",
+      "multimodality",
+      "meaning-making",
+      "audience engagement",
+      "literacy"
+     ]
+    },
+    {
+     "id": "W4362571375",
+     "year": 2023,
+     "title": "Carl Sauer’s Contributions to Historical Geography and Human Ecology",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "Carl Sauer",
+      "historical geography",
+      "human ecology",
+      "anthropogenic environmental change",
+      "environmental history"
+     ]
+    },
+    {
+     "id": "W3113694968",
+     "year": 2020,
+     "title": "Multiculturalism and Socio-Cultural Integration in Bottom-Up Approach to Rural Housing: A Multi-Case Study in Assam, India",
+     "topic": "Architecture and Cultural Influences",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "multiculturalism",
+      "sociocultural integration",
+      "rural housing",
+      "bottom-up approach",
+      "smart village"
+     ]
+    },
+    {
+     "id": "W3201416450",
+     "year": 2010,
+     "title": "Changing Adaptive System of Limbu Community (An Ecological –Anthropological Study of Tiringe VDC of Taplejung District)",
+     "topic": "Indigenous Cultures and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "adaptive systems",
+      "ecological anthropology",
+      "livelihood adaptation",
+      "Taplejung District"
+     ]
+    },
+    {
+     "id": "W3048316298",
+     "year": 2020,
+     "title": "Research on the Teaching Practice of the Folk Art Course in the Master of Arts in Inner Mongolia Agricultural University",
+     "topic": "Art Education and Development",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "folk art education",
+      "Chinese traditional culture",
+      "flipped classroom",
+      "cultural confidence",
+      "art and design education"
+     ]
+    },
+    {
+     "id": "W4388284962",
+     "year": 2001,
+     "title": "Terrace and Irrigation Origins and Abandonment in the Colca Valley",
+     "topic": "Archaeology and Natural History",
+     "field": "Social Sciences",
+     "keywords": [
+      "terraces",
+      "irrigation",
+      "terrace abandonment",
+      "Colca Valley",
+      "Andes"
+     ]
+    },
+    {
+     "id": "W3135302060",
+     "year": 2020,
+     "title": "Do This in Remembrance of Me Online? Irenic and Elenctic Normativity in Liturgical Studies",
+     "topic": "Catholicism and Religious Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "law and gospel",
+      "sacraments",
+      "mystery of life",
+      "Roy Rappaport"
+     ]
+    },
+    {
+     "id": "W2136655727",
+     "year": 2009,
+     "title": "Local Knowledge of the Link between Tuberculosis and HIV-1/AIDS among the Turkana of Lodwar Township: Implications for Tuberculosis and HIV-1/AIDS Prevention",
+     "topic": "HIV/AIDS Research and Interventions",
+     "field": "Medicine",
+     "keywords": [
+      "tuberculosis",
+      "Turkana",
+      "local knowledge",
+      "HIV/TB coinfection",
+      "illness attribution"
+     ]
+    }
+   ]
+  }
+ },
+ "\"ecological anthropology\" OR (\"cultural ecology\" AND (anthropology OR anthropological OR Steward OR subsistence OR archaeology OR archaeological OR ethnography OR pastoralists OR hunter-gatherers)) OR (\"ecosystem approach\" AND anthropology NOT \"Ecosystem Approaches to Human Health\") OR (Rappaport AND ritual AND (ecology OR ecological OR cybernetics OR homeostasis OR pigs))": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"ecological anthropology\" OR (stemmed \"ecosystem approach\" AND anthropology NOT stemmed \"Ecosystem Approaches to Human Health\") OR (Rappaport AND ritual AND (cybernetics OR ecological OR ecology OR homeostasis OR pigs)) OR (stemmed \"cultural ecology\" AND (Steward OR anthropological OR anthropology OR archaeological OR archaeology OR ethnography OR hunter-gatherers OR pastoralists OR subsistence)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1826505804",
+     "year": 1978,
+     "title": "Physical Anthropology: Ecological Anthropology. Donald L. Hardesty",
+     "topic": "Forensic Anthropology and Bioarchaeology Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "ecological anthropology",
+      "human-environment relations",
+      "human adaptation"
+     ]
+    },
+    {
+     "id": "W233196105",
+     "year": 1979,
+     "title": "Guinea Pigs, Protein, and Ritual",
+     "topic": "Food, Nutrition, and Cultural Practices",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "ritual cycle",
+      "food deprivation",
+      "food redistribution",
+      "salmon runs",
+      "pork distribution"
+     ]
+    },
+    {
+     "id": "W3081937828",
+     "year": 1978,
+     "title": "Noncapitalist Economies: Peasant Livelihood . Studies in Economic Anthropology and Cultural Ecology. Rhoda Halperin and James Dow, Eds. St. Martin's, New York, 1977. xii, 332 pp. Cloth, $14.95; paper, $6.95.",
+     "topic": "Cross-Cultural and Social Analysis",
+     "field": "Social Sciences",
+     "keywords": [
+      "peasant livelihoods",
+      "subsistence",
+      "rural economy",
+      "peasant society",
+      "economic anthropology"
+     ]
+    },
+    {
+     "id": "W2317455376",
+     "year": 1972,
+     "title": "Rising Sea Level and Prehistoric Cultural Ecology in Northern New England",
+     "topic": "Maritime and Coastal Archaeology",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "sea level rise",
+      "northern New England",
+      "coastal archaeology",
+      "Bay of Fundy",
+      "marine resources"
+     ]
+    },
+    {
+     "id": "W2968500136",
+     "year": 1978,
+     "title": "Waswanipi realities and adaptations : resource management and cognitive structure",
+     "topic": "Indigenous Studies and Ecology",
+     "field": "Health Professions",
+     "keywords": [
+      "resource management",
+      "cognitive structure",
+      "ecological anthropology",
+      "ethnoecology",
+      "hunting"
+     ]
+    },
+    {
+     "id": "W2129198968",
+     "year": 1977,
+     "title": "Cultural Ecology and Ecological Dynamics of the Ceramic Period in Southwestern Manitoba",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "prehistoric pottery",
+      "ceramic variability",
+      "southwestern Manitoba",
+      "Middle Woodland",
+      "Late Woodland"
+     ]
+    },
+    {
+     "id": "W2509051017",
+     "year": 1978,
+     "title": "NEW GUINEA: ECOLOGY, .9615 SOCIETY, AND CULTURE",
+     "topic": "Pacific and Southeast Asian Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "New Guinea",
+      "ecology and society",
+      "adaptation",
+      "agricultural intensity",
+      "population density"
+     ]
+    },
+    {
+     "id": "W7213657545",
+     "year": 1978,
+     "title": "Waswanipi Realities and Adaptations: Resource Management and Cognitive Structure.",
+     "topic": "Indigenous Studies and Ecology",
+     "field": "Health Professions",
+     "keywords": [
+      "resource management",
+      "hunting",
+      "cognitive models",
+      "religious beliefs",
+      "ecological anthropology"
+     ]
+    },
+    {
+     "id": "W2481305655",
+     "year": 1969,
+     "title": "The Clovis Hunters: An Alternate View of their Environment and Ecology",
+     "topic": "Pleistocene-Era Hominins and Archaeology",
+     "field": "Social Sciences",
+     "keywords": [
+      "Clovis culture",
+      "mammoth",
+      "projectile points",
+      "cultural ecology",
+      "artifact assemblages"
+     ]
+    },
+    {
+     "id": "W2026840802",
+     "year": 1975,
+     "title": "Early Historic Populations In Northwestern Ontario: Archaeological And Ethnohistorical Interpretations",
+     "topic": "Indigenous Cultures and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "Ojibwe",
+      "Assiniboine",
+      "Cree",
+      "ethnic boundaries",
+      "fur trade"
+     ]
+    },
+    {
+     "id": "W2499553131",
+     "year": 1976,
+     "title": "Prologue: Images of Man and Nature",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "human-environment relations",
+      "history of anthropology",
+      "human adaptation to nature"
+     ]
+    },
+    {
+     "id": "W2030152133",
+     "year": 1967,
+     "title": "GEOGRAPHIC PERSPECTIVES IN ANTHROPOLOGY",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "cultural geography",
+      "interdisciplinary collaboration",
+      "history of anthropology",
+      "social organization"
+     ]
+    },
+    {
+     "id": "W2002521913",
+     "year": 1979,
+     "title": "An applied human ecological approach to regional planning",
+     "topic": "Urban Planning and Landscape Design",
+     "field": "Environmental Science",
+     "keywords": [
+      "regional planning",
+      "land use planning",
+      "general systems theory",
+      "ecological anthropology",
+      "community-based research"
+     ]
+    },
+    {
+     "id": "W2334325989",
+     "year": 1977,
+     "title": "The Use of Cultural Ecology in an Urban Occupational Group",
+     "topic": "Urban and sociocultural dynamics",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "occupational culture",
+      "urban workers"
+     ]
+    },
+    {
+     "id": "W4231748271",
+     "year": 1978,
+     "title": "Ecological Anthropology.",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecological anthropology",
+      "human-environment relations",
+      "human ecology"
+     ]
+    },
+    {
+     "id": "W2570489882",
+     "year": 1979,
+     "title": "The natural history of the chimpanzee (Pan troglodytes verus) at Mt. Assirik, Senegal",
+     "topic": "Primate Behavior and Ecology",
+     "field": "Psychology",
+     "keywords": [
+      "chimpanzees",
+      "Pan troglodytes verus",
+      "habitat use",
+      "home range",
+      "population density"
+     ]
+    },
+    {
+     "id": "W2326447363",
+     "year": 1970,
+     "title": "Archaeological Pollen Studies of the Colorado Plateau",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "pollen analysis",
+      "Colorado Plateau",
+      "cultural reconstruction",
+      "paleoclimate reconstruction",
+      "archaeological chronology"
+     ]
+    },
+    {
+     "id": "W4247843964",
+     "year": 1977,
+     "title": "Book reviews",
+     "topic": "Middle East Politics and Society",
+     "field": "Social Sciences",
+     "keywords": [
+      "Middle East politics",
+      "Saudi Arabia",
+      "British foreign policy",
+      "House of Saud",
+      "Lebanon"
+     ]
+    },
+    {
+     "id": "W2309247678",
+     "year": 1974,
+     "title": "The central Kalahari Bushmen : a study of ecological anthropology",
+     "topic": "Archaeology and Rock Art Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "San people"
+     ]
+    },
+    {
+     "id": "W2101195892",
+     "year": 1977,
+     "title": "individual decisions and functional systems: economic rationality and environmental adaptation",
+     "topic": "Cross-Cultural and Social Analysis",
+     "field": "Social Sciences",
+     "keywords": [
+      "economic rationality",
+      "environmental adaptation",
+      "functional explanation",
+      "land use",
+      "land tenure"
+     ]
+    },
+    {
+     "id": "W1278919886",
+     "year": 1979,
+     "title": "Ecological anthropology of the Caribou-eater Chipewyan of the Wollaston Lake region of northern Saskatchewan",
+     "topic": "Indigenous Studies and Ecology",
+     "field": "Health Professions",
+     "keywords": [
+      "Chipewyan",
+      "northern Saskatchewan",
+      "ecological anthropology",
+      "subsistence",
+      "caribou hunting"
+     ]
+    },
+    {
+     "id": "W2739694780",
+     "year": 1979,
+     "title": "A note on the ecological anthropology in the Chalco Basin of the Valley of Mexico.",
+     "topic": "Latin American history and culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "ecological anthropology",
+      "Valley of Mexico",
+      "human-environment relations",
+      "pre-Columbian archaeology"
+     ]
+    },
+    {
+     "id": "W623500885",
+     "year": 1977,
+     "title": "Peasant livelihood : studies in economic anthropology and cultural ecology",
+     "topic": "Cross-Cultural and Social Analysis",
+     "field": "Social Sciences",
+     "keywords": [
+      "peasant livelihoods",
+      "peasant economy",
+      "subsistence",
+      "rural livelihoods",
+      "agricultural communities"
+     ]
+    },
+    {
+     "id": "W2475983148",
+     "year": 1976,
+     "title": "Culture and Ecology: The Use of Biological Concepts",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "biological concepts",
+      "pastoralism",
+      "ethnology"
+     ]
+    },
+    {
+     "id": "W2133690284",
+     "year": 1978,
+     "title": "From Hutchinsonian Niche to Ecotope: An Examination of Donald L. Hardesty's Application of the Hutchinsonian Niche Concept",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecotopes",
+      "human ecology",
+      "ecological anthropology",
+      "Inuit subsistence",
+      "theoretical ecology"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"ecological anthropology\" OR (stemmed \"ecosystem approach\" AND anthropology NOT stemmed \"Ecosystem Approaches to Human Health\") OR (Rappaport AND ritual AND (cybernetics OR ecological OR ecology OR homeostasis OR pigs)) OR (stemmed \"cultural ecology\" AND (Steward OR anthropological OR anthropology OR archaeological OR archaeology OR ethnography OR hunter-gatherers OR pastoralists OR subsistence)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2109931630",
+     "year": 1995,
+     "title": "Failures of Explanation in Darwinian Ecological Anthropology: Part II",
+     "topic": "Evolutionary Psychology and Human Behavior",
+     "field": "Psychology",
+     "keywords": [
+      "evolutionary ecology",
+      "human behavior",
+      "evolutionary explanation",
+      "critique of evolutionary theory",
+      "human evolution"
+     ]
+    },
+    {
+     "id": "W137737815",
+     "year": 1992,
+     "title": "Perspektiven der Kulturökologie",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "human ecology",
+      "Chicago School",
+      "history of anthropology"
+     ]
+    },
+    {
+     "id": "W4255650682",
+     "year": 1995,
+     "title": "Functionalism defended",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "functionalism",
+      "teleological explanation",
+      "causal explanation",
+      "naturalism",
+      "social science methodology"
+     ]
+    },
+    {
+     "id": "W2298093350",
+     "year": 1998,
+     "title": "Co-existence and cultural difference: postcolonial ecology in the contemporary Pacific",
+     "topic": "Environmental and Cultural Studies in Latin America and Beyond",
+     "field": "Environmental Science",
+     "keywords": [
+      "postcolonial ecology",
+      "cultural ecology",
+      "indigenous culture",
+      "neocolonialism",
+      "conservation management"
+     ]
+    },
+    {
+     "id": "W3035254885",
+     "year": 1996,
+     "title": "Making Cultural Ecology Relevant to Archaeological Research IV: Late Glacial - Early Glacial Hunting Strategied and Land-Use in the Swabian Alb (Southwestern B.R.D.)",
+     "topic": "Pleistocene-Era Hominins and Archaeology",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "hunting strategies",
+      "land use",
+      "Late Glacial",
+      "Swabian Alb"
+     ]
+    },
+    {
+     "id": "W1993585707",
+     "year": 1992,
+     "title": "Anthropological structure and culture adaptive strategies of the Neolithic Populations in Central Europe",
+     "topic": "Forensic Anthropology and Bioarchaeology Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Neolithic populations",
+      "Central Europe",
+      "cultural ecology",
+      "adaptation strategies",
+      "Linear Pottery culture"
+     ]
+    },
+    {
+     "id": "W2315645695",
+     "year": 1986,
+     "title": "The Ecological Approach in Human Geography",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecological approach",
+      "human ecology",
+      "Chicago School of sociology",
+      "cultural ecology",
+      "ecological anthropology"
+     ]
+    },
+    {
+     "id": "W2334625429",
+     "year": 1987,
+     "title": "Clashing Cultures, Clashing Symbols: Histories and Meanings of the Latok War",
+     "topic": "African history and culture studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "British colonial rule",
+      "colonial violence",
+      "cultural symbols",
+      "forced relocation",
+      "Jos Plateau"
+     ]
+    },
+    {
+     "id": "W2299376649",
+     "year": 1995,
+     "title": "Anthropology theorizes reproduction: Integrating practice, political economic, and feminist perspectives",
+     "topic": "Anthropological Studies and Insights",
+     "field": "Social Sciences",
+     "keywords": [
+      "human reproduction",
+      "fertility decline",
+      "birth rate",
+      "overpopulation",
+      "neo-Malthusianism"
+     ]
+    },
+    {
+     "id": "W2252964780",
+     "year": 1993,
+     "title": "Teaching of Scriptures as a Guide to Realization of divinity in Humankind: A Historical Perspective.\" Vision 2000: centenary of Swami Vivekananda's World Parliament of Religions, Nairobi, 1993.",
+     "topic": "Indian and Buddhist Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "archaeological site",
+      "cultural ecology",
+      "environmental interaction",
+      "settlement archaeology",
+      "Swami Vivekananda"
+     ]
+    },
+    {
+     "id": "W4237217441",
+     "year": 1997,
+     "title": "Book reviews",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "economic institutions",
+      "global change",
+      "sustainable forest management",
+      "indigenous peoples",
+      "Amazon basin"
+     ]
+    },
+    {
+     "id": "W1004709194",
+     "year": 1994,
+     "title": "Early Holocene Cultural Ecology on the California Coast",
+     "topic": "Maritime and Coastal Archaeology",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Early Holocene",
+      "California coast",
+      "cultural ecology",
+      "coastal hunter-gatherers",
+      "site distribution"
+     ]
+    },
+    {
+     "id": "W2768127171",
+     "year": 1986,
+     "title": "Late Holocene Cultural Ecology In the Southern Plains: Perspectives From Delaware Canyon, Oklahoma",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "cultural ecology",
+      "Late Holocene",
+      "Southern Plains",
+      "Late Archaic period",
+      "paleoenvironment"
+     ]
+    },
+    {
+     "id": "W2798086526",
+     "year": 1982,
+     "title": "The San, Hunter-Gatherers of the Kalahari: A Study in Ecological Anthropology.",
+     "topic": "Archaeology and Rock Art Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "San people",
+      "hunter-gatherers",
+      "Kalahari",
+      "ecological anthropology",
+      "subsistence strategies"
+     ]
+    },
+    {
+     "id": "W2019888537",
+     "year": 1982,
+     "title": "A taste for freedom: The case of the Gomal nomads",
+     "topic": "Indigenous Cultures and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "nomadism",
+      "sedentarization",
+      "ideology",
+      "ecological adaptation",
+      "political agency"
+     ]
+    },
+    {
+     "id": "W153319511",
+     "year": 1988,
+     "title": "Extensive commercial pastoralism in the Queensland Gulf : a sociocultural profile of its people",
+     "topic": "Rangeland Management and Livestock Ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "pastoral stations",
+      "pastoralists",
+      "pastoral adaptation",
+      "cultural ecology",
+      "social exchange theory"
+     ]
+    },
+    {
+     "id": "W183501895",
+     "year": 1987,
+     "title": "Prehistoric, Plains-Mountain, Large-Mammal, Communal Hunting Strategies",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "communal hunting",
+      "hunter-gatherer subsistence",
+      "cultural ecology",
+      "prehistoric subsistence"
+     ]
+    },
+    {
+     "id": "W2113717004",
+     "year": 1981,
+     "title": "Sexual Division of Labor in African Agriculture: A Network Autocorrelation Analysis",
+     "topic": "Gender, Labor, and Family Dynamics",
+     "field": "Social Sciences",
+     "keywords": [
+      "gender division of labor",
+      "polygyny",
+      "slavery",
+      "crop types",
+      "residence patterns"
+     ]
+    },
+    {
+     "id": "W2512698223",
+     "year": 1981,
+     "title": "Human Adaptability: An Introduction to Ecological Anthropology. Emilio F. Moran",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "human adaptability",
+      "ecological anthropology",
+      "human-environment relations",
+      "human adaptation"
+     ]
+    },
+    {
+     "id": "W2589529659",
+     "year": 1986,
+     "title": "Environment, Economics, and Family Farm Systems: Farm Expansion and Adaptation on the Western Slopes of Andean Ecuador (Cultural Ecology)",
+     "topic": "Latin American rural development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "family farming",
+      "farm expansion",
+      "agricultural adaptation",
+      "environmental change",
+      "Andean agriculture"
+     ]
+    },
+    {
+     "id": "W4246213085",
+     "year": 1982,
+     "title": "Environment, Subsistence and System",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "human ecology",
+      "subsistence systems",
+      "small-scale societies",
+      "human-environment relations",
+      "determinism"
+     ]
+    },
+    {
+     "id": "W2090124148",
+     "year": 1986,
+     "title": "Holism and individualism in ecological anthropology",
+     "topic": "Anthropological Studies and Insights",
+     "field": "Social Sciences",
+     "keywords": [
+      "holism",
+      "individualism",
+      "ecological anthropology",
+      "human ecology",
+      "subsistence"
+     ]
+    },
+    {
+     "id": "W2070943109",
+     "year": 1985,
+     "title": "Wood Identification and Archaeology in the Northeast",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "wood identification",
+      "wood anatomy",
+      "archaeological wood",
+      "charcoal",
+      "cultural ecology"
+     ]
+    },
+    {
+     "id": "W1969725070",
+     "year": 1997,
+     "title": "Guardians of Marovo Lagoon: practice, place, and politics in maritime Melanesia",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "customary marine tenure",
+      "New Georgia",
+      "customary resource management",
+      "maritime communities",
+      "customary law"
+     ]
+    },
+    {
+     "id": "W4312490531",
+     "year": 1996,
+     "title": "Editor's Note",
+     "topic": "Pacific and Southeast Asian Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "customary marine tenure",
+      "customary law",
+      "New Georgia",
+      "Solomon Islands",
+      "island communities"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"ecological anthropology\" OR (stemmed \"ecosystem approach\" AND anthropology NOT stemmed \"Ecosystem Approaches to Human Health\") OR (Rappaport AND ritual AND (cybernetics OR ecological OR ecology OR homeostasis OR pigs)) OR (stemmed \"cultural ecology\" AND (Steward OR anthropological OR anthropology OR archaeological OR archaeology OR ethnography OR hunter-gatherers OR pastoralists OR subsistence)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W30896836",
+     "year": 2000,
+     "title": "Perspectives on ecological approaches in Australian archaeology",
+     "topic": "Australian Indigenous Culture and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "human ecology",
+      "environmental determinism",
+      "processual archaeology",
+      "Aboriginal Australians"
+     ]
+    },
+    {
+     "id": "W2269846606",
+     "year": 2015,
+     "title": "Food, Fighting, and Fortifications in Pre-European New Zealand: Beyond the Ecological Model of Maori Warfare",
+     "topic": "Pacific and Southeast Asian Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "hillfort",
+      "PA",
+      "chiefdoms",
+      "food resources",
+      "horticulture"
+     ]
+    },
+    {
+     "id": "W4362571375",
+     "year": 2023,
+     "title": "Carl Sauer’s Contributions to Historical Geography and Human Ecology",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "Carl Sauer",
+      "historical geography",
+      "human ecology",
+      "anthropogenic environmental change",
+      "environmental history"
+     ]
+    },
+    {
+     "id": "W3201416450",
+     "year": 2010,
+     "title": "Changing Adaptive System of Limbu Community (An Ecological –Anthropological Study of Tiringe VDC of Taplejung District)",
+     "topic": "Indigenous Cultures and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "adaptive systems",
+      "ecological anthropology",
+      "livelihood adaptation",
+      "Taplejung District"
+     ]
+    },
+    {
+     "id": "W4386036375",
+     "year": 2023,
+     "title": "Microbes",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "microorganisms",
+      "microbial metabolism",
+      "symbiosis",
+      "pathogenicity",
+      "scale"
+     ]
+    },
+    {
+     "id": "W123735595",
+     "year": 2010,
+     "title": "\"Anthropology Gets Religion: Cultural Ecology, Pantheism, and Paper Dolls among the Nahua People of Mexico.\"",
+     "topic": "Latin American history and culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cultural ecology",
+      "pantheism",
+      "paper dolls",
+      "Nahuas",
+      "anthropology of religion"
+     ]
+    },
+    {
+     "id": "W4241620577",
+     "year": 2017,
+     "title": "Land Use and the Extended Family in Moala, Fiji",
+     "topic": "Pacific and Southeast Asian Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "land use",
+      "extended family",
+      "Fiji",
+      "kinship",
+      "customary land tenure"
+     ]
+    },
+    {
+     "id": "W76521825",
+     "year": 2002,
+     "title": "Central Place Foraging and Prehistoric Pinyon Utilization in the Great Basin",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "central place foraging",
+      "prehistoric subsistence",
+      "resource allocation",
+      "settlement patterns",
+      "mobility strategies"
+     ]
+    },
+    {
+     "id": "W2015016346",
+     "year": 2001,
+     "title": "Political Ecology and the Rural Southern Vote: A Note on the 2000 Presidential Election",
+     "topic": "Electoral Systems and Political Participation",
+     "field": "Social Sciences",
+     "keywords": [
+      "2000 presidential election",
+      "political ecology",
+      "Southern United States",
+      "Al Gore",
+      "George W. Bush"
+     ]
+    },
+    {
+     "id": "W7169572356",
+     "year": 2026,
+     "title": "Contributors",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "trans representation",
+      "Pakistani literature",
+      "Pakistani cinema",
+      "queer literature",
+      "anti-Blackness"
+     ]
+    },
+    {
+     "id": "W3209134818",
+     "year": 2021,
+     "title": "Biomass Potential of the Marginal Land of the Polish Sudetes Mountain Range",
+     "topic": "Bioenergy crop production and management",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "marginal land",
+      "bioenergy potential",
+      "mountain agriculture",
+      "Miscanthus sacchariflorus",
+      "Helianthus tuberosus"
+     ]
+    },
+    {
+     "id": "W2784360730",
+     "year": 2017,
+     "title": "Family and Group Dynamics in a Pastoralist Society",
+     "topic": "Evolutionary Psychology and Human Behavior",
+     "field": "Psychology",
+     "keywords": [
+      "Tibetan pastoralists",
+      "pastoralism",
+      "family dynamics",
+      "group dynamics",
+      "parental investment"
+     ]
+    },
+    {
+     "id": "W4226220306",
+     "year": 2022,
+     "title": "Some Final Considerations and Conclusions",
+     "topic": "Indigenous Knowledge Systems and Agriculture",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "traditional agriculture",
+      "smallholder farmers",
+      "neoliberal reforms",
+      "agricultural history",
+      "ethnobotany"
+     ]
+    },
+    {
+     "id": "W2031746442",
+     "year": 2003,
+     "title": "Dam Impacts in a Time of Globalization: Using Multiple Methods to Document Social and Environmental Change in Rural Honduras",
+     "topic": "Hydropower, Displacement, Environmental Impact",
+     "field": "Social Sciences",
+     "keywords": [
+      "dam impacts",
+      "social and environmental change",
+      "globalization",
+      "rural livelihoods",
+      "agricultural land use change"
+     ]
+    },
+    {
+     "id": "W2150711053",
+     "year": 2012,
+     "title": "PERILAKU EKSPLOITASI SUMBERDAYA PERIKANAN TAKA DAN KONSEKUENSI LINGKUNGAN DALAM KONTEKS INTERNAL DAN EKSTERNAL: STUDI KASUS PADA NELAYAN PULAU SEMBILAN",
+     "topic": "Marine and Coastal Ecosystems",
+     "field": "Environmental Science",
+     "keywords": [
+      "fisheries exploitation",
+      "overfishing",
+      "dynamite fishing",
+      "poaching",
+      "coral reef degradation"
+     ]
+    },
+    {
+     "id": "W2363711290",
+     "year": 2013,
+     "title": "Orientation and Value of Ethnic Cultures in \"Ecological Migration\": A Study of the Ecological Restoration in Liangshan Prefecture",
+     "topic": "Hydropower, Displacement, Environmental Impact",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecological migration",
+      "ethnic culture",
+      "cultural ecology",
+      "Julian Steward",
+      "ecological restoration"
+     ]
+    },
+    {
+     "id": "W7165357673",
+     "year": 2026,
+     "title": "A New Interdisciplinary Five-Dimensional Bidirectional Closed-Loop Framework of \"Ecology-Livelihood-Language-Cognition-Culture\" Based on Köppen Climate Classification",
+     "topic": "Language and Culture",
+     "field": "Social Sciences",
+     "keywords": [
+      "Köppen-Geiger climate zones",
+      "cognitive patterns",
+      "Chinese dialects",
+      "dialect geography",
+      "cultural ecology"
+     ]
+    },
+    {
+     "id": "W4402677015",
+     "year": 2024,
+     "title": "Risk and uncertainty in the ‘original affluent society’: evolutionary ecology of resource-sharing and land tenure",
+     "topic": "Cross-Cultural and Social Analysis",
+     "field": "Social Sciences",
+     "keywords": [
+      "resource sharing",
+      "land tenure",
+      "evolutionary ecology",
+      "hunter-gatherer economy",
+      "foraging societies"
+     ]
+    },
+    {
+     "id": "W4223549347",
+     "year": 2022,
+     "title": "HUMAN-NATURE IN INDONESIA-MALUKU",
+     "topic": "Cultural and Religious Practices in Indonesia",
+     "field": "Social Sciences",
+     "keywords": [
+      "local wisdom",
+      "human-nature relationship",
+      "environmental knowledge",
+      "ecological anthropology",
+      "indigenous culture"
+     ]
+    },
+    {
+     "id": "W1994163557",
+     "year": 2006,
+     "title": "The Human Revolution and the Adaptive Function of Literature",
+     "topic": "Evolutionary Psychology and Human Behavior",
+     "field": "Psychology",
+     "keywords": [
+      "human nature",
+      "evolutionary psychology",
+      "sociobiology",
+      "evolutionary anthropology",
+      "cognitive archaeology"
+     ]
+    },
+    {
+     "id": "W2617047206",
+     "year": 2016,
+     "title": "An impulse for the ethnoecological research in Bolivia",
+     "topic": "Environmental and Cultural Studies in Latin America and Beyond",
+     "field": "Environmental Science",
+     "keywords": [
+      "ethnoecology",
+      "ecological anthropology",
+      "human-environment relationship",
+      "indigenous knowledge",
+      "Bolivian indigenous peoples"
+     ]
+    },
+    {
+     "id": "W4416739273",
+     "year": 2025,
+     "title": "Editorial: Netnography and qualitative digital methods to advance service theory and practice",
+     "topic": "Focus Groups and Qualitative Methods",
+     "field": "Social Sciences",
+     "keywords": [
+      "netnography",
+      "service theory",
+      "service experience",
+      "digital platforms",
+      "metaverse"
+     ]
+    },
+    {
+     "id": "W7120710891",
+     "year": 2022,
+     "title": "For an archeology of the subjective plantation: poststructuralist flights from contemporary ecological anthropology",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "plantations",
+      "subjectivity",
+      "poststructuralism",
+      "ecological anthropology",
+      "critique of poststructuralism"
+     ]
+    },
+    {
+     "id": "W2509656949",
+     "year": 2015,
+     "title": "Sustentabilidad, diseño y reciclaje",
+     "topic": "Sustainable Design and Development",
+     "field": "Engineering",
+     "keywords": [
+      "sustainability",
+      "recycling",
+      "material reuse",
+      "sustainable design",
+      "sustainable consumption"
+     ]
+    },
+    {
+     "id": "W1990755229",
+     "year": 2008,
+     "title": "Social Relations and the Green Critique of Capitalism in Melanesia",
+     "topic": "Anthropological Studies and Insights",
+     "field": "Social Sciences",
+     "keywords": [
+      "Melanesia",
+      "environmental activism",
+      "interpersonal relationships",
+      "political ecology",
+      "cultural ecology"
+     ]
+    }
+   ]
+  }
+ },
+ "\"ecological anthropology\" OR ((\"cultural ecology\" AND (anthropology OR anthropological OR Steward OR subsistence OR archaeology OR archaeological OR pastoralists OR hunter-gatherers)) NOT (netnography OR \"intangible cultural heritage\")) OR ((\"ecosystem approach\" AND anthropology) NOT \"Ecosystem Approaches to Human Health\") OR (Rappaport AND ritual AND (ecology OR ecological OR cybernetics OR homeostasis OR pigs))": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"ecological anthropology\" OR (stemmed \"ecosystem approach\" AND anthropology NOT stemmed \"Ecosystem Approaches to Human Health\") OR (stemmed \"cultural ecology\" AND (Steward OR anthropological OR anthropology OR archaeological OR archaeology OR hunter-gatherers OR pastoralists OR subsistence) NOT (stemmed \"intangible cultural heritage\" OR netnography)) OR (Rappaport AND ritual AND (cybernetics OR ecological OR ecology OR homeostasis OR pigs)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1826505804",
+     "year": 1978,
+     "title": "Physical Anthropology: Ecological Anthropology. Donald L. Hardesty",
+     "topic": "Forensic Anthropology and Bioarchaeology Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "ecological anthropology",
+      "human-environment relations",
+      "human adaptation"
+     ]
+    },
+    {
+     "id": "W233196105",
+     "year": 1979,
+     "title": "Guinea Pigs, Protein, and Ritual",
+     "topic": "Food, Nutrition, and Cultural Practices",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "ritual cycle",
+      "food deprivation",
+      "food redistribution",
+      "salmon runs",
+      "pork distribution"
+     ]
+    },
+    {
+     "id": "W3081937828",
+     "year": 1978,
+     "title": "Noncapitalist Economies: Peasant Livelihood . Studies in Economic Anthropology and Cultural Ecology. Rhoda Halperin and James Dow, Eds. St. Martin's, New York, 1977. xii, 332 pp. Cloth, $14.95; paper, $6.95.",
+     "topic": "Cross-Cultural and Social Analysis",
+     "field": "Social Sciences",
+     "keywords": [
+      "peasant livelihoods",
+      "subsistence",
+      "rural economy",
+      "peasant society",
+      "economic anthropology"
+     ]
+    },
+    {
+     "id": "W2317455376",
+     "year": 1972,
+     "title": "Rising Sea Level and Prehistoric Cultural Ecology in Northern New England",
+     "topic": "Maritime and Coastal Archaeology",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "sea level rise",
+      "northern New England",
+      "coastal archaeology",
+      "Bay of Fundy",
+      "marine resources"
+     ]
+    },
+    {
+     "id": "W2968500136",
+     "year": 1978,
+     "title": "Waswanipi realities and adaptations : resource management and cognitive structure",
+     "topic": "Indigenous Studies and Ecology",
+     "field": "Health Professions",
+     "keywords": [
+      "resource management",
+      "cognitive structure",
+      "ecological anthropology",
+      "ethnoecology",
+      "hunting"
+     ]
+    },
+    {
+     "id": "W2129198968",
+     "year": 1977,
+     "title": "Cultural Ecology and Ecological Dynamics of the Ceramic Period in Southwestern Manitoba",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "prehistoric pottery",
+      "ceramic variability",
+      "southwestern Manitoba",
+      "Middle Woodland",
+      "Late Woodland"
+     ]
+    },
+    {
+     "id": "W2509051017",
+     "year": 1978,
+     "title": "NEW GUINEA: ECOLOGY, .9615 SOCIETY, AND CULTURE",
+     "topic": "Pacific and Southeast Asian Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "New Guinea",
+      "ecology and society",
+      "adaptation",
+      "agricultural intensity",
+      "population density"
+     ]
+    },
+    {
+     "id": "W7213657545",
+     "year": 1978,
+     "title": "Waswanipi Realities and Adaptations: Resource Management and Cognitive Structure.",
+     "topic": "Indigenous Studies and Ecology",
+     "field": "Health Professions",
+     "keywords": [
+      "resource management",
+      "hunting",
+      "cognitive models",
+      "religious beliefs",
+      "ecological anthropology"
+     ]
+    },
+    {
+     "id": "W2481305655",
+     "year": 1969,
+     "title": "The Clovis Hunters: An Alternate View of their Environment and Ecology",
+     "topic": "Pleistocene-Era Hominins and Archaeology",
+     "field": "Social Sciences",
+     "keywords": [
+      "Clovis culture",
+      "mammoth",
+      "projectile points",
+      "cultural ecology",
+      "artifact assemblages"
+     ]
+    },
+    {
+     "id": "W2026840802",
+     "year": 1975,
+     "title": "Early Historic Populations In Northwestern Ontario: Archaeological And Ethnohistorical Interpretations",
+     "topic": "Indigenous Cultures and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "Ojibwe",
+      "Assiniboine",
+      "Cree",
+      "ethnic boundaries",
+      "fur trade"
+     ]
+    },
+    {
+     "id": "W2499553131",
+     "year": 1976,
+     "title": "Prologue: Images of Man and Nature",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "human-environment relations",
+      "history of anthropology",
+      "human adaptation to nature"
+     ]
+    },
+    {
+     "id": "W2030152133",
+     "year": 1967,
+     "title": "GEOGRAPHIC PERSPECTIVES IN ANTHROPOLOGY",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "cultural geography",
+      "interdisciplinary collaboration",
+      "history of anthropology",
+      "social organization"
+     ]
+    },
+    {
+     "id": "W2002521913",
+     "year": 1979,
+     "title": "An applied human ecological approach to regional planning",
+     "topic": "Urban Planning and Landscape Design",
+     "field": "Environmental Science",
+     "keywords": [
+      "regional planning",
+      "land use planning",
+      "general systems theory",
+      "ecological anthropology",
+      "community-based research"
+     ]
+    },
+    {
+     "id": "W2334325989",
+     "year": 1977,
+     "title": "The Use of Cultural Ecology in an Urban Occupational Group",
+     "topic": "Urban and sociocultural dynamics",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "occupational culture",
+      "urban workers"
+     ]
+    },
+    {
+     "id": "W4231748271",
+     "year": 1978,
+     "title": "Ecological Anthropology.",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecological anthropology",
+      "human-environment relations",
+      "human ecology"
+     ]
+    },
+    {
+     "id": "W2570489882",
+     "year": 1979,
+     "title": "The natural history of the chimpanzee (Pan troglodytes verus) at Mt. Assirik, Senegal",
+     "topic": "Primate Behavior and Ecology",
+     "field": "Psychology",
+     "keywords": [
+      "chimpanzees",
+      "Pan troglodytes verus",
+      "habitat use",
+      "home range",
+      "population density"
+     ]
+    },
+    {
+     "id": "W2326447363",
+     "year": 1970,
+     "title": "Archaeological Pollen Studies of the Colorado Plateau",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "pollen analysis",
+      "Colorado Plateau",
+      "cultural reconstruction",
+      "paleoclimate reconstruction",
+      "archaeological chronology"
+     ]
+    },
+    {
+     "id": "W4247843964",
+     "year": 1977,
+     "title": "Book reviews",
+     "topic": "Middle East Politics and Society",
+     "field": "Social Sciences",
+     "keywords": [
+      "Middle East politics",
+      "Saudi Arabia",
+      "British foreign policy",
+      "House of Saud",
+      "Lebanon"
+     ]
+    },
+    {
+     "id": "W2309247678",
+     "year": 1974,
+     "title": "The central Kalahari Bushmen : a study of ecological anthropology",
+     "topic": "Archaeology and Rock Art Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "San people"
+     ]
+    },
+    {
+     "id": "W2101195892",
+     "year": 1977,
+     "title": "individual decisions and functional systems: economic rationality and environmental adaptation",
+     "topic": "Cross-Cultural and Social Analysis",
+     "field": "Social Sciences",
+     "keywords": [
+      "economic rationality",
+      "environmental adaptation",
+      "functional explanation",
+      "land use",
+      "land tenure"
+     ]
+    },
+    {
+     "id": "W1278919886",
+     "year": 1979,
+     "title": "Ecological anthropology of the Caribou-eater Chipewyan of the Wollaston Lake region of northern Saskatchewan",
+     "topic": "Indigenous Studies and Ecology",
+     "field": "Health Professions",
+     "keywords": [
+      "Chipewyan",
+      "northern Saskatchewan",
+      "ecological anthropology",
+      "subsistence",
+      "caribou hunting"
+     ]
+    },
+    {
+     "id": "W2739694780",
+     "year": 1979,
+     "title": "A note on the ecological anthropology in the Chalco Basin of the Valley of Mexico.",
+     "topic": "Latin American history and culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "ecological anthropology",
+      "Valley of Mexico",
+      "human-environment relations",
+      "pre-Columbian archaeology"
+     ]
+    },
+    {
+     "id": "W623500885",
+     "year": 1977,
+     "title": "Peasant livelihood : studies in economic anthropology and cultural ecology",
+     "topic": "Cross-Cultural and Social Analysis",
+     "field": "Social Sciences",
+     "keywords": [
+      "peasant livelihoods",
+      "peasant economy",
+      "subsistence",
+      "rural livelihoods",
+      "agricultural communities"
+     ]
+    },
+    {
+     "id": "W2475983148",
+     "year": 1976,
+     "title": "Culture and Ecology: The Use of Biological Concepts",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "biological concepts",
+      "pastoralism",
+      "ethnology"
+     ]
+    },
+    {
+     "id": "W2133690284",
+     "year": 1978,
+     "title": "From Hutchinsonian Niche to Ecotope: An Examination of Donald L. Hardesty's Application of the Hutchinsonian Niche Concept",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecotopes",
+      "human ecology",
+      "ecological anthropology",
+      "Inuit subsistence",
+      "theoretical ecology"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"ecological anthropology\" OR (stemmed \"ecosystem approach\" AND anthropology NOT stemmed \"Ecosystem Approaches to Human Health\") OR (stemmed \"cultural ecology\" AND (Steward OR anthropological OR anthropology OR archaeological OR archaeology OR hunter-gatherers OR pastoralists OR subsistence) NOT (stemmed \"intangible cultural heritage\" OR netnography)) OR (Rappaport AND ritual AND (cybernetics OR ecological OR ecology OR homeostasis OR pigs)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2109931630",
+     "year": 1995,
+     "title": "Failures of Explanation in Darwinian Ecological Anthropology: Part II",
+     "topic": "Evolutionary Psychology and Human Behavior",
+     "field": "Psychology",
+     "keywords": [
+      "evolutionary ecology",
+      "human behavior",
+      "evolutionary explanation",
+      "critique of evolutionary theory",
+      "human evolution"
+     ]
+    },
+    {
+     "id": "W137737815",
+     "year": 1992,
+     "title": "Perspektiven der Kulturökologie",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "human ecology",
+      "Chicago School",
+      "history of anthropology"
+     ]
+    },
+    {
+     "id": "W4255650682",
+     "year": 1995,
+     "title": "Functionalism defended",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "functionalism",
+      "teleological explanation",
+      "causal explanation",
+      "naturalism",
+      "social science methodology"
+     ]
+    },
+    {
+     "id": "W3035254885",
+     "year": 1996,
+     "title": "Making Cultural Ecology Relevant to Archaeological Research IV: Late Glacial - Early Glacial Hunting Strategied and Land-Use in the Swabian Alb (Southwestern B.R.D.)",
+     "topic": "Pleistocene-Era Hominins and Archaeology",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "hunting strategies",
+      "land use",
+      "Late Glacial",
+      "Swabian Alb"
+     ]
+    },
+    {
+     "id": "W1993585707",
+     "year": 1992,
+     "title": "Anthropological structure and culture adaptive strategies of the Neolithic Populations in Central Europe",
+     "topic": "Forensic Anthropology and Bioarchaeology Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Neolithic populations",
+      "Central Europe",
+      "cultural ecology",
+      "adaptation strategies",
+      "Linear Pottery culture"
+     ]
+    },
+    {
+     "id": "W2315645695",
+     "year": 1986,
+     "title": "The Ecological Approach in Human Geography",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecological approach",
+      "human ecology",
+      "Chicago School of sociology",
+      "cultural ecology",
+      "ecological anthropology"
+     ]
+    },
+    {
+     "id": "W2299376649",
+     "year": 1995,
+     "title": "Anthropology theorizes reproduction: Integrating practice, political economic, and feminist perspectives",
+     "topic": "Anthropological Studies and Insights",
+     "field": "Social Sciences",
+     "keywords": [
+      "human reproduction",
+      "fertility decline",
+      "birth rate",
+      "overpopulation",
+      "neo-Malthusianism"
+     ]
+    },
+    {
+     "id": "W2252964780",
+     "year": 1993,
+     "title": "Teaching of Scriptures as a Guide to Realization of divinity in Humankind: A Historical Perspective.\" Vision 2000: centenary of Swami Vivekananda's World Parliament of Religions, Nairobi, 1993.",
+     "topic": "Indian and Buddhist Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "archaeological site",
+      "cultural ecology",
+      "environmental interaction",
+      "settlement archaeology",
+      "Swami Vivekananda"
+     ]
+    },
+    {
+     "id": "W4237217441",
+     "year": 1997,
+     "title": "Book reviews",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "economic institutions",
+      "global change",
+      "sustainable forest management",
+      "indigenous peoples",
+      "Amazon basin"
+     ]
+    },
+    {
+     "id": "W1004709194",
+     "year": 1994,
+     "title": "Early Holocene Cultural Ecology on the California Coast",
+     "topic": "Maritime and Coastal Archaeology",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Early Holocene",
+      "California coast",
+      "cultural ecology",
+      "coastal hunter-gatherers",
+      "site distribution"
+     ]
+    },
+    {
+     "id": "W2768127171",
+     "year": 1986,
+     "title": "Late Holocene Cultural Ecology In the Southern Plains: Perspectives From Delaware Canyon, Oklahoma",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "cultural ecology",
+      "Late Holocene",
+      "Southern Plains",
+      "Late Archaic period",
+      "paleoenvironment"
+     ]
+    },
+    {
+     "id": "W2798086526",
+     "year": 1982,
+     "title": "The San, Hunter-Gatherers of the Kalahari: A Study in Ecological Anthropology.",
+     "topic": "Archaeology and Rock Art Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "San people",
+      "hunter-gatherers",
+      "Kalahari",
+      "ecological anthropology",
+      "subsistence strategies"
+     ]
+    },
+    {
+     "id": "W153319511",
+     "year": 1988,
+     "title": "Extensive commercial pastoralism in the Queensland Gulf : a sociocultural profile of its people",
+     "topic": "Rangeland Management and Livestock Ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "pastoral stations",
+      "pastoralists",
+      "pastoral adaptation",
+      "cultural ecology",
+      "social exchange theory"
+     ]
+    },
+    {
+     "id": "W183501895",
+     "year": 1987,
+     "title": "Prehistoric, Plains-Mountain, Large-Mammal, Communal Hunting Strategies",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "communal hunting",
+      "hunter-gatherer subsistence",
+      "cultural ecology",
+      "prehistoric subsistence"
+     ]
+    },
+    {
+     "id": "W2113717004",
+     "year": 1981,
+     "title": "Sexual Division of Labor in African Agriculture: A Network Autocorrelation Analysis",
+     "topic": "Gender, Labor, and Family Dynamics",
+     "field": "Social Sciences",
+     "keywords": [
+      "gender division of labor",
+      "polygyny",
+      "slavery",
+      "crop types",
+      "residence patterns"
+     ]
+    },
+    {
+     "id": "W2512698223",
+     "year": 1981,
+     "title": "Human Adaptability: An Introduction to Ecological Anthropology. Emilio F. Moran",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "human adaptability",
+      "ecological anthropology",
+      "human-environment relations",
+      "human adaptation"
+     ]
+    },
+    {
+     "id": "W2589529659",
+     "year": 1986,
+     "title": "Environment, Economics, and Family Farm Systems: Farm Expansion and Adaptation on the Western Slopes of Andean Ecuador (Cultural Ecology)",
+     "topic": "Latin American rural development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "family farming",
+      "farm expansion",
+      "agricultural adaptation",
+      "environmental change",
+      "Andean agriculture"
+     ]
+    },
+    {
+     "id": "W4246213085",
+     "year": 1982,
+     "title": "Environment, Subsistence and System",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "human ecology",
+      "subsistence systems",
+      "small-scale societies",
+      "human-environment relations",
+      "determinism"
+     ]
+    },
+    {
+     "id": "W2090124148",
+     "year": 1986,
+     "title": "Holism and individualism in ecological anthropology",
+     "topic": "Anthropological Studies and Insights",
+     "field": "Social Sciences",
+     "keywords": [
+      "holism",
+      "individualism",
+      "ecological anthropology",
+      "human ecology",
+      "subsistence"
+     ]
+    },
+    {
+     "id": "W2070943109",
+     "year": 1985,
+     "title": "Wood Identification and Archaeology in the Northeast",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "wood identification",
+      "wood anatomy",
+      "archaeological wood",
+      "charcoal",
+      "cultural ecology"
+     ]
+    },
+    {
+     "id": "W1969725070",
+     "year": 1997,
+     "title": "Guardians of Marovo Lagoon: practice, place, and politics in maritime Melanesia",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "customary marine tenure",
+      "New Georgia",
+      "customary resource management",
+      "maritime communities",
+      "customary law"
+     ]
+    },
+    {
+     "id": "W4312490531",
+     "year": 1996,
+     "title": "Editor's Note",
+     "topic": "Pacific and Southeast Asian Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "customary marine tenure",
+      "customary law",
+      "New Georgia",
+      "Solomon Islands",
+      "island communities"
+     ]
+    },
+    {
+     "id": "W1991658735",
+     "year": 1983,
+     "title": "To what are humans adapting?",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "human adaptability",
+      "ecological anthropology",
+      "human-environment relations",
+      "adaptation"
+     ]
+    },
+    {
+     "id": "W2044982376",
+     "year": 1998,
+     "title": "Ecological Consciousness and the Decline of 'Civilisations': The Ontology, Cosmology and Ideology of Non-equilibrium Living Systems",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "environmental awareness",
+      "ecological thought",
+      "cosmology",
+      "ontology",
+      "social construction of nature"
+     ]
+    },
+    {
+     "id": "W4384257085",
+     "year": 1988,
+     "title": "Preface to the First Edition",
+     "topic": "Indigenous Cultures and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "ethnohistory",
+      "Iroquoian peoples",
+      "Huronia",
+      "economic and cultural change",
+      "settlement patterns"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"ecological anthropology\" OR (stemmed \"ecosystem approach\" AND anthropology NOT stemmed \"Ecosystem Approaches to Human Health\") OR (stemmed \"cultural ecology\" AND (Steward OR anthropological OR anthropology OR archaeological OR archaeology OR hunter-gatherers OR pastoralists OR subsistence) NOT (stemmed \"intangible cultural heritage\" OR netnography)) OR (Rappaport AND ritual AND (cybernetics OR ecological OR ecology OR homeostasis OR pigs)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W30896836",
+     "year": 2000,
+     "title": "Perspectives on ecological approaches in Australian archaeology",
+     "topic": "Australian Indigenous Culture and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural ecology",
+      "human ecology",
+      "environmental determinism",
+      "processual archaeology",
+      "Aboriginal Australians"
+     ]
+    },
+    {
+     "id": "W4362571375",
+     "year": 2023,
+     "title": "Carl Sauer’s Contributions to Historical Geography and Human Ecology",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "Carl Sauer",
+      "historical geography",
+      "human ecology",
+      "anthropogenic environmental change",
+      "environmental history"
+     ]
+    },
+    {
+     "id": "W3201416450",
+     "year": 2010,
+     "title": "Changing Adaptive System of Limbu Community (An Ecological –Anthropological Study of Tiringe VDC of Taplejung District)",
+     "topic": "Indigenous Cultures and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "adaptive systems",
+      "ecological anthropology",
+      "livelihood adaptation",
+      "Taplejung District"
+     ]
+    },
+    {
+     "id": "W4386036375",
+     "year": 2023,
+     "title": "Microbes",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "microorganisms",
+      "microbial metabolism",
+      "symbiosis",
+      "pathogenicity",
+      "scale"
+     ]
+    },
+    {
+     "id": "W123735595",
+     "year": 2010,
+     "title": "\"Anthropology Gets Religion: Cultural Ecology, Pantheism, and Paper Dolls among the Nahua People of Mexico.\"",
+     "topic": "Latin American history and culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cultural ecology",
+      "pantheism",
+      "paper dolls",
+      "Nahuas",
+      "anthropology of religion"
+     ]
+    },
+    {
+     "id": "W4241620577",
+     "year": 2017,
+     "title": "Land Use and the Extended Family in Moala, Fiji",
+     "topic": "Pacific and Southeast Asian Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "land use",
+      "extended family",
+      "Fiji",
+      "kinship",
+      "customary land tenure"
+     ]
+    },
+    {
+     "id": "W76521825",
+     "year": 2002,
+     "title": "Central Place Foraging and Prehistoric Pinyon Utilization in the Great Basin",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "central place foraging",
+      "prehistoric subsistence",
+      "resource allocation",
+      "settlement patterns",
+      "mobility strategies"
+     ]
+    },
+    {
+     "id": "W2015016346",
+     "year": 2001,
+     "title": "Political Ecology and the Rural Southern Vote: A Note on the 2000 Presidential Election",
+     "topic": "Electoral Systems and Political Participation",
+     "field": "Social Sciences",
+     "keywords": [
+      "2000 presidential election",
+      "political ecology",
+      "Southern United States",
+      "Al Gore",
+      "George W. Bush"
+     ]
+    },
+    {
+     "id": "W7169572356",
+     "year": 2026,
+     "title": "Contributors",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "trans representation",
+      "Pakistani literature",
+      "Pakistani cinema",
+      "queer literature",
+      "anti-Blackness"
+     ]
+    },
+    {
+     "id": "W3209134818",
+     "year": 2021,
+     "title": "Biomass Potential of the Marginal Land of the Polish Sudetes Mountain Range",
+     "topic": "Bioenergy crop production and management",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "marginal land",
+      "bioenergy potential",
+      "mountain agriculture",
+      "Miscanthus sacchariflorus",
+      "Helianthus tuberosus"
+     ]
+    },
+    {
+     "id": "W2784360730",
+     "year": 2017,
+     "title": "Family and Group Dynamics in a Pastoralist Society",
+     "topic": "Evolutionary Psychology and Human Behavior",
+     "field": "Psychology",
+     "keywords": [
+      "Tibetan pastoralists",
+      "pastoralism",
+      "family dynamics",
+      "group dynamics",
+      "parental investment"
+     ]
+    },
+    {
+     "id": "W4226220306",
+     "year": 2022,
+     "title": "Some Final Considerations and Conclusions",
+     "topic": "Indigenous Knowledge Systems and Agriculture",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "traditional agriculture",
+      "smallholder farmers",
+      "neoliberal reforms",
+      "agricultural history",
+      "ethnobotany"
+     ]
+    },
+    {
+     "id": "W2031746442",
+     "year": 2003,
+     "title": "Dam Impacts in a Time of Globalization: Using Multiple Methods to Document Social and Environmental Change in Rural Honduras",
+     "topic": "Hydropower, Displacement, Environmental Impact",
+     "field": "Social Sciences",
+     "keywords": [
+      "dam impacts",
+      "social and environmental change",
+      "globalization",
+      "rural livelihoods",
+      "agricultural land use change"
+     ]
+    },
+    {
+     "id": "W2150711053",
+     "year": 2012,
+     "title": "PERILAKU EKSPLOITASI SUMBERDAYA PERIKANAN TAKA DAN KONSEKUENSI LINGKUNGAN DALAM KONTEKS INTERNAL DAN EKSTERNAL: STUDI KASUS PADA NELAYAN PULAU SEMBILAN",
+     "topic": "Marine and Coastal Ecosystems",
+     "field": "Environmental Science",
+     "keywords": [
+      "fisheries exploitation",
+      "overfishing",
+      "dynamite fishing",
+      "poaching",
+      "coral reef degradation"
+     ]
+    },
+    {
+     "id": "W2363711290",
+     "year": 2013,
+     "title": "Orientation and Value of Ethnic Cultures in \"Ecological Migration\": A Study of the Ecological Restoration in Liangshan Prefecture",
+     "topic": "Hydropower, Displacement, Environmental Impact",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecological migration",
+      "ethnic culture",
+      "cultural ecology",
+      "Julian Steward",
+      "ecological restoration"
+     ]
+    },
+    {
+     "id": "W7165357673",
+     "year": 2026,
+     "title": "A New Interdisciplinary Five-Dimensional Bidirectional Closed-Loop Framework of \"Ecology-Livelihood-Language-Cognition-Culture\" Based on Köppen Climate Classification",
+     "topic": "Language and Culture",
+     "field": "Social Sciences",
+     "keywords": [
+      "Köppen-Geiger climate zones",
+      "cognitive patterns",
+      "Chinese dialects",
+      "dialect geography",
+      "cultural ecology"
+     ]
+    },
+    {
+     "id": "W4402677015",
+     "year": 2024,
+     "title": "Risk and uncertainty in the ‘original affluent society’: evolutionary ecology of resource-sharing and land tenure",
+     "topic": "Cross-Cultural and Social Analysis",
+     "field": "Social Sciences",
+     "keywords": [
+      "resource sharing",
+      "land tenure",
+      "evolutionary ecology",
+      "hunter-gatherer economy",
+      "foraging societies"
+     ]
+    },
+    {
+     "id": "W4223549347",
+     "year": 2022,
+     "title": "HUMAN-NATURE IN INDONESIA-MALUKU",
+     "topic": "Cultural and Religious Practices in Indonesia",
+     "field": "Social Sciences",
+     "keywords": [
+      "local wisdom",
+      "human-nature relationship",
+      "environmental knowledge",
+      "ecological anthropology",
+      "indigenous culture"
+     ]
+    },
+    {
+     "id": "W1994163557",
+     "year": 2006,
+     "title": "The Human Revolution and the Adaptive Function of Literature",
+     "topic": "Evolutionary Psychology and Human Behavior",
+     "field": "Psychology",
+     "keywords": [
+      "human nature",
+      "evolutionary psychology",
+      "sociobiology",
+      "evolutionary anthropology",
+      "cognitive archaeology"
+     ]
+    },
+    {
+     "id": "W2617047206",
+     "year": 2016,
+     "title": "An impulse for the ethnoecological research in Bolivia",
+     "topic": "Environmental and Cultural Studies in Latin America and Beyond",
+     "field": "Environmental Science",
+     "keywords": [
+      "ethnoecology",
+      "ecological anthropology",
+      "human-environment relationship",
+      "indigenous knowledge",
+      "Bolivian indigenous peoples"
+     ]
+    },
+    {
+     "id": "W7120710891",
+     "year": 2022,
+     "title": "For an archeology of the subjective plantation: poststructuralist flights from contemporary ecological anthropology",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "plantations",
+      "subjectivity",
+      "poststructuralism",
+      "ecological anthropology",
+      "critique of poststructuralism"
+     ]
+    },
+    {
+     "id": "W2509656949",
+     "year": 2015,
+     "title": "Sustentabilidad, diseño y reciclaje",
+     "topic": "Sustainable Design and Development",
+     "field": "Engineering",
+     "keywords": [
+      "sustainability",
+      "recycling",
+      "material reuse",
+      "sustainable design",
+      "sustainable consumption"
+     ]
+    },
+    {
+     "id": "W1990755229",
+     "year": 2008,
+     "title": "Social Relations and the Green Critique of Capitalism in Melanesia",
+     "topic": "Anthropological Studies and Insights",
+     "field": "Social Sciences",
+     "keywords": [
+      "Melanesia",
+      "environmental activism",
+      "interpersonal relationships",
+      "political ecology",
+      "cultural ecology"
+     ]
+    },
+    {
+     "id": "W2139960495",
+     "year": 2004,
+     "title": "Cultural ecology: placing households in human-environment studies - the cases of tropical forest transitions and agrobiodiversity change",
+     "topic": "Agriculture, Land Use, Rural Development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "cultural ecology",
+      "human-nature relationship",
+      "households",
+      "political ecology",
+      "human ecology"
+     ]
+    },
+    {
+     "id": "W4290960809",
+     "year": 2016,
+     "title": "Contextualizing Historical And Socio-Anthropological Literature On Indigenous Education In Enhancing Environmental Conservation: Case Of Ogiek Of Mau Forest, Kenya",
+     "topic": "Environmental and sustainability education",
+     "field": "Environmental Science",
+     "keywords": [
+      "Ogiek",
+      "indigenous education",
+      "environmental protection",
+      "Mau Forest",
+      "apprenticeship"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,2990 @@
+{
+ "method": "ancestors.json: the works older than each programme's start that the river draws as its ancestors.",
+ "cap": 4,
+ "min_cited": 2,
+ "programmes": {
+  "1": {
+   "name": "Cybernetics",
+   "start": 1943,
+   "canon_with_references": "5 of 13",
+   "ancestors": [],
+   "not_drawn": []
+  },
+  "4": {
+   "name": "General Systems Theory",
+   "start": 1949,
+   "canon_with_references": "1 of 10",
+   "ancestors": [
+    {
+     "year": 1912,
+     "title": "Tectology: Universal Organizational Science (Tektologiya)",
+     "authors": [
+      "Alexander Bogdanov"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": []
+  },
+  "5": {
+   "name": "Systems Thinking",
+   "start": 1968,
+   "canon_with_references": "4 of 13",
+   "ancestors": [],
+   "not_drawn": [
+    {
+     "id": "W4239554095",
+     "year": 1963,
+     "title": "Appreciative behaviour",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "6": {
+   "name": "System Dynamics",
+   "start": 1956,
+   "canon_with_references": "2 of 13",
+   "ancestors": [],
+   "not_drawn": []
+  },
+  "7": {
+   "name": "Complexity Science",
+   "start": 1972,
+   "canon_with_references": "8 of 12",
+   "ancestors": [
+    {
+     "year": 1948,
+     "title": "Science and Complexity",
+     "authors": [
+      "Warren Weaver"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1961,
+     "title": "The Death and Life of Great American Cities",
+     "authors": [
+      "Jane Jacobs"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1962,
+     "title": "The Architecture of Complexity",
+     "authors": [
+      "Herbert A. Simon"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1969,
+     "title": "Metabolic Stability and Epigenesis in Randomly Constructed Genetic Nets",
+     "authors": [
+      "Stuart A. Kauffman"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W2005428437",
+     "year": 1962,
+     "title": "The Emerging Unity of Science",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2982433520",
+     "year": 1970,
+     "title": "Organized complexities",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "8": {
+   "name": "Chaos Theory",
+   "start": 1975,
+   "canon_with_references": "10 of 14",
+   "ancestors": [
+    {
+     "year": 1898,
+     "title": "Les surfaces à courbures opposées et leurs lignes géodésiques",
+     "authors": [
+      "Jacques Hadamard"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1963,
+     "title": "Deterministic Nonperiodic Flow",
+     "authors": [
+      "Edward Lorenz"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1967,
+     "title": "How Long Is the Coast of Britain? Statistical Self-Similarity and Fractional Dimension",
+     "authors": [
+      "Benoit B. Mandelbrot"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1971,
+     "title": "On the nature of turbulence",
+     "authors": [
+      "David Ruelle",
+      "Floris Takens"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W1667871771",
+     "year": 1972,
+     "title": "Strange attractors as a mathematical explanation of turbulence",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "9": {
+   "name": "Complex Adaptive Systems",
+   "start": 1986,
+   "canon_with_references": "5 of 12",
+   "ancestors": [
+    {
+     "year": 1962,
+     "title": "Outline for a Logical Theory of Adaptive Systems",
+     "authors": [
+      "John H. Holland"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1968,
+     "title": "Modern Systems Research for the Behavioral Scientist: A Sourcebook",
+     "authors": [
+      "Walter Buckley"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1975,
+     "title": "Adaptation in Natural and Artificial Systems",
+     "authors": [
+      "John H. Holland"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W1966383018",
+     "year": 1980,
+     "title": "Whither cybernetics: past achievements and future prospects",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2065776780",
+     "year": 1984,
+     "title": "Buckley: die moderne oop-sisteembenadering",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "10": {
+   "name": "Network Science",
+   "start": 1998,
+   "canon_with_references": "4 of 13",
+   "ancestors": [
+    {
+     "year": 1960,
+     "title": "On the Evolution of Random Graphs",
+     "authors": [
+      "Paul Erdős",
+      "Alfréd Rényi"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1965,
+     "title": "Networks of Scientific Papers",
+     "authors": [
+      "Derek J. de Solla Price"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1976,
+     "title": "A General Theory of Bibliometric and Other Cumulative Advantage Processes",
+     "authors": [
+      "Derek J. de Solla Price"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": []
+  },
+  "11": {
+   "name": "Agent-Based Modelling",
+   "start": 1990,
+   "canon_with_references": "10 of 11",
+   "ancestors": [
+    {
+     "year": 1971,
+     "title": "Dynamic models of segregation",
+     "authors": [
+      "Thomas C. Schelling"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W1988348070",
+     "year": 1989,
+     "title": "A theory of the spatial and temporal dynamics of plant communities",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2028866198",
+     "year": 1989,
+     "title": "Resource partitioning and the stability of population dynamics: A reply to Łomnicki and Sedziwy",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "12": {
+   "name": "Free Energy Principle & Active Inference",
+   "start": 2005,
+   "canon_with_references": "3 of 13",
+   "ancestors": [],
+   "not_drawn": []
+  },
+  "13": {
+   "name": "Second-order Cybernetics",
+   "start": 1968,
+   "canon_with_references": "2 of 9",
+   "ancestors": [],
+   "not_drawn": []
+  },
+  "14": {
+   "name": "Social Systems Theory",
+   "start": 1951,
+   "canon_with_references": "0 of 15",
+   "ancestors": [],
+   "not_drawn": [
+    {
+     "id": "W2424468355",
+     "year": 1949,
+     "title": "Some Psychiatric Views on “Freedom” and the Theory of Social Systems",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "16": {
+   "name": "Bayesian Brain",
+   "start": 1995,
+   "canon_with_references": "11 of 13",
+   "ancestors": [
+    {
+     "year": 1994,
+     "title": "Autoencoders, Minimum Description Length and Helmholtz Free Energy",
+     "authors": [
+      "Geoffrey E. Hinton",
+      "Richard S. Zemel"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W1584471444",
+     "year": 1990,
+     "title": "Bayesian Models for Seeing Shapes and Depth",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2034813979",
+     "year": 1991,
+     "title": "Shape from X: Psychophysics and Computation",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W4255657430",
+     "year": 1991,
+     "title": "Shape from X: Psychophysics and Computation",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2117863806",
+     "year": 1992,
+     "title": "Effect of random background inhomogeneity on observer detection performance",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W4321261938",
+     "year": 1992,
+     "title": "Efficiency of human observers relative to linear-discriminant models",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W4321262844",
+     "year": 1992,
+     "title": "Combining multiple cues to spatial location",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2141299556",
+     "year": 1993,
+     "title": "A perturbation analysis of depth perception from combinations of texture and motion cues",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2517370538",
+     "year": 1993,
+     "title": "Shape from texture: Ideal observers and human psychophysics",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W802687524",
+     "year": 1994,
+     "title": "Psychophysical support for a Bayesian framework for depth-cue integration",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "17": {
+   "name": "Dissipative Structures & Synergetics",
+   "start": 1967,
+   "canon_with_references": "4 of 13",
+   "ancestors": [
+    {
+     "year": 1947,
+     "title": "Principles of the Self-Organizing Dynamic System",
+     "authors": [
+      "W. Ross Ashby"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1960,
+     "title": "On Self-Organizing Systems and Their Environments",
+     "authors": [
+      "Heinz von Foerster"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": []
+  },
+  "18": {
+   "name": "Predictive Processing",
+   "start": 1999,
+   "canon_with_references": "3 of 13",
+   "ancestors": [
+    {
+     "year": 1980,
+     "title": "Perceptions as hypotheses",
+     "authors": [
+      "Richard L. Gregory"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": []
+  },
+  "22": {
+   "name": "Phase Transitions & Critical Phenomena",
+   "start": 1937,
+   "canon_with_references": "13 of 18",
+   "ancestors": [
+    {
+     "year": 1925,
+     "title": "Beitrag zur Theorie des Ferromagnetismus",
+     "authors": [
+      "Ernst Ising"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1936,
+     "title": "On Ising's model of ferromagnetism",
+     "authors": [
+      "Rudolf Peierls"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W2094713084",
+     "year": 1933,
+     "title": "An investigation of the density of a vapor in equilibrium with a liquid near the critical temperature",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2325209129",
+     "year": 1935,
+     "title": "Critical phenomena of the system argon–boron trifluoride",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "24": {
+   "name": "Catastrophe Theory",
+   "start": 1970,
+   "canon_with_references": "5 of 13",
+   "ancestors": [],
+   "not_drawn": []
+  },
+  "26": {
+   "name": "Cellular Automata",
+   "start": 1960,
+   "canon_with_references": "7 of 12",
+   "ancestors": [],
+   "not_drawn": []
+  },
+  "27": {
+   "name": "Artificial Life",
+   "start": 1987,
+   "canon_with_references": "9 of 13",
+   "ancestors": [
+    {
+     "year": 1963,
+     "title": "Numerical testing of evolution theories",
+     "authors": [
+      "Nils Aall Barricelli"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1984,
+     "title": "Self-reproduction in cellular automata",
+     "authors": [
+      "Christopher G. Langton"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1984,
+     "title": "Vehicles: Experiments in Synthetic Psychology",
+     "authors": [
+      "Valentino Braitenberg"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1986,
+     "title": "Studying artificial life with cellular automata",
+     "authors": [
+      "Christopher G. Langton"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "1990 Computation at the edge of chaos: Phase transitions and emergent computation (canon)",
+      "2000 Open Problems in Artificial Life (canon)",
+      "2003 Artificial life: organization, adaptation and complexity from the bottom up (canon)"
+     ],
+     "top10": false
+    }
+   ],
+   "not_drawn": []
+  },
+  "28": {
+   "name": "Self-Organised Criticality",
+   "start": 1987,
+   "canon_with_references": "3 of 13",
+   "ancestors": [],
+   "not_drawn": []
+  },
+  "29": {
+   "name": "Autopoiesis & Enactivism",
+   "start": 1972,
+   "canon_with_references": "2 of 13",
+   "ancestors": [],
+   "not_drawn": []
+  },
+  "31": {
+   "name": "Evolutionary Game Theory",
+   "start": 1973,
+   "canon_with_references": "4 of 14",
+   "ancestors": [],
+   "not_drawn": []
+  },
+  "32": {
+   "name": "Resilience Thinking",
+   "start": 1973,
+   "canon_with_references": "2 of 11",
+   "ancestors": [],
+   "not_drawn": []
+  },
+  "33": {
+   "name": "Complexity Economics",
+   "start": 1987,
+   "canon_with_references": "10 of 12",
+   "ancestors": [],
+   "not_drawn": [
+    {
+     "id": "W2338267152",
+     "year": 1983,
+     "title": "On Competing Technologies and Historical Small Events: The Dynamics of Choice under Increasing Returns",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "38": {
+   "name": "Systems Ecology",
+   "start": 1953,
+   "canon_with_references": "1 of 13",
+   "ancestors": [],
+   "not_drawn": []
+  },
+  "39": {
+   "name": "Basal Cognition & Diverse Intelligence",
+   "start": 2015,
+   "canon_with_references": "11 of 12",
+   "ancestors": [
+    {
+     "year": 2006,
+     "title": "The biogenic approach to cognition",
+     "authors": [
+      "Pamela Lyon"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 2006,
+     "title": "Principles of minimal cognition: Casting cognition as sensorimotor coordination",
+     "authors": [
+      "Marc van Duijn",
+      "Fred Keijzer",
+      "Daan Franken"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 2007,
+     "title": "Large-scale biophysics: ion flows and regeneration",
+     "authors": [
+      "Michael G. Levin"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "2008 A New Tool for Tissue Engineers: Ions As Regulators of Morphogenesis During Deve",
+      "2008 Tail Regeneration in Xenopus laevis as a Model for Understanding Tissue Repair",
+      "2010 Transmembrane potential of GlyCl-expressing instructor cells induces a neoplasti",
+      "2011 V‐ATPase‐dependent ectodermal voltage and ph regionalization are required for cr",
+      "2011 Transmembrane voltage potential controls embryonic eye patterning in Xenopus lae",
+      "2012 Morphogenetic fields in embryogenesis, regeneration, and cancer: Non-local contr",
+      "2012 Regulation of Cell Behavior and Tissue Patterning by Bioelectrical Signals: Chal",
+      "2013 Reprogramming cells and tissue patterning via bioelectrical pathways: molecular ",
+      "2013 Transmembrane voltage potential is an essential cellular parameter for the detec",
+      "2014 Endogenous bioelectrical networks store non‐genetic patterning information durin"
+     ],
+     "top10": false
+    },
+    {
+     "year": 2010,
+     "title": "Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway",
+     "authors": [
+      "Douglas J. Blackiston",
+      "Dany Spencer Adams",
+      "Joan M. Lemire",
+      "Maria Lobikin",
+      "Michael G. Levin"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "2022 Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework  (canon)",
+      "2015 Re-membering the body: applications of computational neuroscience to the top-dow (canon)",
+      "2011 V‐ATPase‐dependent ectodermal voltage and ph regionalization are required for cr",
+      "2011 Transmembrane voltage potential controls embryonic eye patterning in Xenopus lae",
+      "2012 Morphogenetic fields in embryogenesis, regeneration, and cancer: Non-local contr",
+      "2012 Neurally Derived Tissues in Xenopus laevis Embryos Exhibit a Consistent Bioelect",
+      "2012 Regulation of Cell Behavior and Tissue Patterning by Bioelectrical Signals: Chal",
+      "2013 Reprogramming cells and tissue patterning via bioelectrical pathways: molecular ",
+      "2013 Transmembrane voltage potential is an essential cellular parameter for the detec",
+      "2014 Endogenous bioelectrical networks store non‐genetic patterning information durin"
+     ],
+     "top10": true
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W2022050663",
+     "year": 1970,
+     "title": "Differentiation During Regeneration Caused by Migration of Repressors in Bioelectric Fields",
+     "top10": false,
+     "cited_by": 1,
+     "why": "cited by 1 of the programme's works, outside the top decile"
+    },
+    {
+     "id": "W2006769369",
+     "year": 1983,
+     "title": "Morphogenesis, bioelectrical polarity and intracellular streaming in a giant cell, Acetabularia mediterranea: Studies on their recovery after prolonged dark period",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W209997589",
+     "year": 1983,
+     "title": "Bioelectricity and Cartilage",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2331464686",
+     "year": 1992,
+     "title": "Study of Information Field in Morphogenesis of Plants. 1st Report. Measurement of Bioelectric Potential Distribution on Callus Surface and around Primary Root.",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2025429547",
+     "year": 1995,
+     "title": "On representation, goals and cognition",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W771341",
+     "year": 1996,
+     "title": "The Plasma Membrane of Acetabularia: an Integrating Function Regulated by Circadian Rhythmicity",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2475143732",
+     "year": 2000,
+     "title": "Philosophical Perspectives on Representation, Goals, and Cognition",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2011566031",
+     "year": 2001,
+     "title": "Electrophysiology of growth control and acupuncture",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2019819764",
+     "year": 2003,
+     "title": "Making Decisions does not Suffice for Minimal Cognition",
+     "top10": false,
+     "cited_by": 2,
+     "why": "over the cap"
+    },
+    {
+     "id": "W1525870543",
+     "year": 2005,
+     "title": "Action-Based Cognition: How Robots with No Sensory System Orient Themselves in an Open Field Box",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2010142066",
+     "year": 2006,
+     "title": "Of Minds and Embryos: Left-Right Asymmetry and the Serotonergic Controls of Pre-Neural Morphogenesis",
+     "top10": true,
+     "cited_by": 4,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2102283162",
+     "year": 2006,
+     "title": "Bioelectrical controls of morphogenesis",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2141442097",
+     "year": 2006,
+     "title": "Principles of Minimal Cognition: Casting Cognition as Sensorimotor Coordination",
+     "top10": true,
+     "cited_by": 3,
+     "why": "in the canon"
+    },
+    {
+     "id": "W3006185881",
+     "year": 2006,
+     "title": "Strategies and Techniques for Investigation of Biophysical Signals in Patterning",
+     "top10": true,
+     "cited_by": 4,
+     "why": "over the cap"
+    },
+    {
+     "id": "W3023222503",
+     "year": 2006,
+     "title": "Principles of Minimal Cognition: Casting Cognition as Sensorimotor Coordination",
+     "top10": false,
+     "cited_by": 1,
+     "why": "in the canon"
+    },
+    {
+     "id": "W1604315786",
+     "year": 2007,
+     "title": "Neural Uncertainty and Sensorimotor Robustness",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2070836611",
+     "year": 2008,
+     "title": "A New Tool for Tissue Engineers: Ions As Regulators of Morphogenesis During Development and Regeneration",
+     "top10": false,
+     "cited_by": 6,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2076535503",
+     "year": 2008,
+     "title": "Tail Regeneration in Xenopus laevis as a Model for Understanding Tissue Repair",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2050308603",
+     "year": 2009,
+     "title": "Macroscopic Singularity In Morphogen Gradient And Bioelectric Field Of Growth Control",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2039922706",
+     "year": 2010,
+     "title": "Chemical Basis for Minimal Cognition",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1969477307",
+     "year": 2011,
+     "title": "The role of robotic modelling in cognitive science",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1989874421",
+     "year": 2011,
+     "title": "V‐ATPase‐dependent ectodermal voltage and ph regionalization are required for craniofacial morphogenesis",
+     "top10": true,
+     "cited_by": 8,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2125682417",
+     "year": 2011,
+     "title": "Plants: Adaptive behavior, root-brains, and minimal cognition",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2149733855",
+     "year": 2011,
+     "title": "Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis",
+     "top10": true,
+     "cited_by": 8,
+     "why": "over the cap"
+    },
+    {
+     "id": "W136260268",
+     "year": 2012,
+     "title": "The Search for Beauty: Evolution of Minimal Cognition in an Animat Controlled by a Gene Regulatory Network and Powered by a Metabolic System",
+     "top10": false,
+     "cited_by": 1,
+     "why": "cited by 1 of the programme's works, outside the top decile"
+    },
+    {
+     "id": "W2101542661",
+     "year": 2012,
+     "title": "Morphogenetic fields in embryogenesis, regeneration, and cancer: Non-local control of complex patterning",
+     "top10": true,
+     "cited_by": 4,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2132898622",
+     "year": 2012,
+     "title": "Neurally Derived Tissues in Xenopus laevis Embryos Exhibit a Consistent Bioelectrical Left-Right Asymmetry",
+     "top10": false,
+     "cited_by": 1,
+     "why": "cited by 1 of the programme's works, outside the top decile"
+    },
+    {
+     "id": "W2149659626",
+     "year": 2012,
+     "title": "Regulation of Cell Behavior and Tissue Patterning by Bioelectrical Signals: Challenges and Opportunities for Biomedical Engineering",
+     "top10": false,
+     "cited_by": 2,
+     "why": "over the cap"
+    },
+    {
+     "id": "W1927644290",
+     "year": 2013,
+     "title": "Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities",
+     "top10": true,
+     "cited_by": 2,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2100967971",
+     "year": 2013,
+     "title": "Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model",
+     "top10": true,
+     "cited_by": 4,
+     "why": "over the cap"
+    },
+    {
+     "id": "W4404943972",
+     "year": 2013,
+     "title": "Principles of minimal cognition in smart slime molds and social bacteria",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2117636863",
+     "year": 2014,
+     "title": "Endogenous bioelectrical networks store non‐genetic patterning information during development and regeneration",
+     "top10": true,
+     "cited_by": 2,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2331312463",
+     "year": 2014,
+     "title": "Evolution of Animats Following a Moving Target in an Artificial Ecosystem",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2919222488",
+     "year": 2014,
+     "title": "Evolution of Animats Following a Moving Target in an Artificial Ecosystem",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2950173070",
+     "year": 2014,
+     "title": "Bioelectric Controls of Stem Cell Function",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "40": {
+   "name": "Symbiogenesis & Holobiont Biology",
+   "start": 1967,
+   "canon_with_references": "8 of 13",
+   "ancestors": [
+    {
+     "year": 1905,
+     "title": "Über Natur und Ursprung der Chromatophoren im Pflanzenreiche",
+     "authors": [
+      "Konstantin Mereschkowski"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1924,
+     "title": "Novyi printsip biologii: ocherk teorii simbiogeneza (A New Principle of Biology: Essay on the Theory of Symbiogenesis)",
+     "authors": [
+      "Boris Kozo-Polyansky"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1927,
+     "title": "Symbionticism and the Origin of Species",
+     "authors": [
+      "Ivan E. Wallin"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W3011244588",
+     "year": 1963,
+     "title": "Numerical testing of evolution theories",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "41": {
+   "name": "Gaia Theory",
+   "start": 1972,
+   "canon_with_references": "3 of 14",
+   "ancestors": [],
+   "not_drawn": []
+  },
+  "43": {
+   "name": "Planetary Boundaries & Tipping Points",
+   "start": 2000,
+   "canon_with_references": "3 of 13",
+   "ancestors": [],
+   "not_drawn": []
+  },
+  "44": {
+   "name": "Ecological Anthropology",
+   "start": 1963,
+   "canon_with_references": "1 of 13",
+   "ancestors": [
+    {
+     "year": 1955,
+     "title": "Theory of Culture Change: The Methodology of Multilinear Evolution",
+     "authors": [
+      "Julian H. Steward"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1962,
+     "title": "Cultural ecology and ethnography",
+     "authors": [
+      "Charles O. Frake"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": []
+  },
+  "45": {
+   "name": "Actor-Network Theory",
+   "start": 1986,
+   "canon_with_references": "7 of 13",
+   "ancestors": [
+    {
+     "year": 1984,
+     "title": "Science for Social Scientists",
+     "authors": [
+      "John Law",
+      "Peter Lodge"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W2167757977",
+     "year": 1984,
+     "title": "Some Elements of a Sociology of Translation: Domestication of the Scallops and the Fishermen of St Brieuc Bay",
+     "top10": true,
+     "cited_by": 1,
+     "why": "in the canon"
+    }
+   ]
+  },
+  "46": {
+   "name": "More-than-Human Anthropology",
+   "start": 2000,
+   "canon_with_references": "7 of 12",
+   "ancestors": [
+    {
+     "year": 1994,
+     "title": "In the Society of Nature: A Native Ecology in Amazonia",
+     "authors": [
+      "Philippe Descola"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1998,
+     "title": "Cosmological deixis and Amerindian perspectivism",
+     "authors": [
+      "Eduardo Viveiros de Castro"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W2161451571",
+     "year": 1999,
+     "title": "Book Review: The Embodiment and Ecology of Language and Literacy",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "47": {
+   "name": "Assemblage Theory & New Materialism",
+   "start": 1997,
+   "canon_with_references": "0 of 11",
+   "ancestors": [
+    {
+     "year": 1980,
+     "title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+     "authors": [
+      "Gilles Deleuze",
+      "Félix Guattari"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": []
+  },
+  "48": {
+   "name": "Complex Thought & Critical Complexity",
+   "start": 1977,
+   "canon_with_references": "1 of 18",
+   "ancestors": [
+    {
+     "year": 1973,
+     "title": "Le Paradigme perdu: la nature humaine",
+     "authors": [
+      "Edgar Morin"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": []
+  },
+  "49": {
+   "name": "Complexity Sociology",
+   "start": 1992,
+   "canon_with_references": "3 of 11",
+   "ancestors": [],
+   "not_drawn": []
+  },
+  "50": {
+   "name": "Complexity & Organisation",
+   "start": 1991,
+   "canon_with_references": "1 of 13",
+   "ancestors": [],
+   "not_drawn": []
+  },
+  "51": {
+   "name": "Cynefin",
+   "start": 1999,
+   "canon_with_references": "4 of 11",
+   "ancestors": [],
+   "not_drawn": []
+  },
+  "52": {
+   "name": "Commons & Polycentric Governance",
+   "start": 1961,
+   "canon_with_references": "2 of 13",
+   "ancestors": [],
+   "not_drawn": []
+  },
+  "53": {
+   "name": "Dynamic Systems Approach to Development",
+   "start": 1987,
+   "canon_with_references": "2 of 13",
+   "ancestors": [
+    {
+     "year": 1984,
+     "title": "The relationship between physical growth and a newborn reflex",
+     "authors": [
+      "Esther Thelen",
+      "Donna M. Fisher",
+      "Robyn Ridley-Johnson"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": []
+  },
+  "61": {
+   "name": "Extended Evolutionary Synthesis",
+   "start": 2007,
+   "canon_with_references": "8 of 10",
+   "ancestors": [
+    {
+     "year": 1996,
+     "title": "The evolutionary consequences of niche construction: a theoretical investigation using two‐locus theory",
+     "authors": [
+      "Kevin N. Laland",
+      "F. John Odling-Smee",
+      "Marcus William Feldman"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "2015 The extended evolutionary synthesis: its structure, assumptions and predictions (canon)",
+      "1995 Niche construction, genetic evolution and cultural change",
+      "1999 Evolutionary consequences of niche construction and their implications for ecolo",
+      "2000 Niche Construction and Gene-Culture Coevolution: An Evolutionary Basis for the H",
+      "2001 Cultural niche construction and human evolution",
+      "2002 Genetic niche‐hiking: an alternative explanation for the evolution of flammabili",
+      "2003 Cultural niche construction and the evolution of small family size",
+      "2004 The Importance of a Constructivist View",
+      "2005 How Niche Construction Can Guide Coevolution",
+      "2005 Evolution and Niche Construction in NKES Fitness Landscape",
+      "2005 EVOLUTION OF ANTIBIOTIC RESISTANCE BY HUMAN AND BACTERIAL NICHE CONSTRUCTION",
+      "2005 EVOLUTION O ANTIBIOTIC RESISTANCE BY HUMAN AND BACTERIAL NECHE CONSTRUCTION",
+      "2006 Cultural niche construction in a metapopulation",
+      "2006 Niche construction, human behavior, and the adaptive-lag hypothesis",
+      "2006 PERSPECTIVE: SEVEN REASONS (NOT) TO NEGLECT NICHE CONSTRUCTION",
+      "2006 Spatial effects favour the evolution of niche construction"
+     ],
+     "top10": false
+    },
+    {
+     "year": 1999,
+     "title": "Evolutionary consequences of niche construction and their implications for ecology",
+     "authors": [
+      "Kevin N. Laland",
+      "F. John Odling-Smee",
+      "Marcus William Feldman"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "2010 Evolution – the Extended Synthesis (canon)",
+      "2015 The extended evolutionary synthesis: its structure, assumptions and predictions (canon)",
+      "2017 Why an extended evolutionary synthesis is necessary (canon)",
+      "2001 Cultural niche construction and human evolution",
+      "2002 Genetic niche‐hiking: an alternative explanation for the evolution of flammabili",
+      "2003 Cultural niche construction and the evolution of small family size",
+      "2004 The Importance of a Constructivist View",
+      "2004 Causing a commotion",
+      "2004 Niche Construction and the Evolution of Complexity",
+      "2005 EVOLUTION OF ANTIBIOTIC RESISTANCE BY HUMAN AND BACTERIAL NICHE CONSTRUCTION",
+      "2005 EVOLUTION O ANTIBIOTIC RESISTANCE BY HUMAN AND BACTERIAL NECHE CONSTRUCTION",
+      "2006 Niche construction, human behavior, and the adaptive-lag hypothesis",
+      "2006 PERSPECTIVE: SEVEN REASONS (NOT) TO NEGLECT NICHE CONSTRUCTION",
+      "2006 Spatial effects favour the evolution of niche construction"
+     ],
+     "top10": false
+    },
+    {
+     "year": 2003,
+     "title": "Niche Construction: The Neglected Process in Evolution",
+     "authors": [
+      "F. John Odling-Smee",
+      "Kevin N. Laland",
+      "Marcus W. Feldman"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 2003,
+     "title": "Developmental Plasticity and Evolution",
+     "authors": [
+      "Mary Jane West-Eberhard"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W2033890406",
+     "year": 1995,
+     "title": "Niche construction, genetic evolution and cultural change",
+     "top10": true,
+     "cited_by": 2,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2045837057",
+     "year": 2000,
+     "title": "Big brains as shelters for odd genes: How fast does complex behavior evolve?",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2059941139",
+     "year": 2000,
+     "title": "Human creativity, cultural evolution, and niche construction",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2089978214",
+     "year": 2000,
+     "title": "Niche construction earns its keep",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2092287337",
+     "year": 2000,
+     "title": "The compound interest effect: Why cultural evolution is not niche construction",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2103596824",
+     "year": 2000,
+     "title": "Niche construction, biological evolution, and cultural change",
+     "top10": true,
+     "cited_by": 4,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2166105269",
+     "year": 2000,
+     "title": "Evolution, the criterion problem, and complexity",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2168294502",
+     "year": 2000,
+     "title": "Niche construction, social co-construction, and the development of the human mind",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2171127247",
+     "year": 2000,
+     "title": "Niche construction: A pervasive force in evolution?",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W3088402818",
+     "year": 2000,
+     "title": "Gene-culture coevolution does not replace standard evolutionary theory. A commentary on “Niche construction, biological evolution, and cultural change” by Laland K.N., Odling-Smee, J., Feldman M.W.",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W971308941",
+     "year": 2000,
+     "title": "Niche Construction and Gene-Culture Coevolution: An Evolutionary Basis for the Human Sciences",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2166988219",
+     "year": 2001,
+     "title": "Cultural niche construction and human evolution",
+     "top10": true,
+     "cited_by": 6,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2029149719",
+     "year": 2002,
+     "title": "The interaction between developmental bias and natural selection: from centipede segments to a general hypothesis",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2083763343",
+     "year": 2002,
+     "title": "Genetic niche‐hiking: an alternative explanation for the evolution of flammability",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1506888295",
+     "year": 2003,
+     "title": "Evolution and Learning: The Baldwin Effect Reconsidered",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1533696952",
+     "year": 2003,
+     "title": "Niche Construction: The Neglected Process in Evolution",
+     "top10": true,
+     "cited_by": 14,
+     "why": "in the canon"
+    },
+    {
+     "id": "W1567062883",
+     "year": 2003,
+     "title": "Beyond the Baldwin Effect: James Mark Baldwin's \"Social Heredity,\" Epigenetic Inheritance, and Niche Construction",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1975970973",
+     "year": 2003,
+     "title": "Cultural niche construction and the evolution of small family size",
+     "top10": true,
+     "cited_by": 6,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2083586464",
+     "year": 2003,
+     "title": "Behavioural processes affecting development: Tinbergen's fourth question comes of age",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2091411888",
+     "year": 2003,
+     "title": "Changing the world",
+     "top10": true,
+     "cited_by": 1,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2290063418",
+     "year": 2003,
+     "title": "A review of Niche Construction: The Neglected Process in Evolution by J. Olding-",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W4252891102",
+     "year": 2003,
+     "title": "Evolution and Learning",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1573308877",
+     "year": 2004,
+     "title": "The Importance of a Constructivist View",
+     "top10": true,
+     "cited_by": 2,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2040943464",
+     "year": 2004,
+     "title": "Causing a commotion",
+     "top10": false,
+     "cited_by": 2,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2053296699",
+     "year": 2004,
+     "title": "The effect of development on the direction of evolution: toward a twenty‐first century consensus",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2094119537",
+     "year": 2004,
+     "title": "Beyond Darwin – towards an inclusive evolutionary synthesis",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2095987257",
+     "year": 2004,
+     "title": "Niche Construction and the Evolution of Complexity",
+     "top10": true,
+     "cited_by": 2,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2159456297",
+     "year": 2004,
+     "title": "MAKING THEMSELVES AT HOME",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2389429835",
+     "year": 2004,
+     "title": "Theory of niche construction and application of its two-locus population genetic model",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2508398894",
+     "year": 2004,
+     "title": "Niche Construction: The Neglected Process in Evolution. Monographs in Population Biology, Volume 37. By F John Odling‐Smee,, Kevin N Laland, and, Marcus W Feldman. Princeton (New Jersey): Princeton University Press. $75.00 (hardcover); $39.50 (paper). xiii + 472 p; ill.; index. ISBN: 0–691–04438–4 (hc); 0–691–04437–6 (pb). 2003.",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2548612026",
+     "year": 2004,
+     "title": "Niche Construction and the Evolution of Complexity",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W4244077075",
+     "year": 2004,
+     "title": "Niche Construction: The Neglected Process in Evolution (review)",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1537064447",
+     "year": 2005,
+     "title": "An emerging focus on plant ecological development",
+     "top10": true,
+     "cited_by": 1,
+     "why": "over the cap"
+    },
+    {
+     "id": "W1576676160",
+     "year": 2005,
+     "title": "How Niche Construction Can Guide Coevolution",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2044728916",
+     "year": 2005,
+     "title": "Environmental Change, Phenotypic Plasticity, and Genetic Compensation",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2057250255",
+     "year": 2005,
+     "title": "Developmental plasticity and the origin of species differences",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2090718670",
+     "year": 2005,
+     "title": "Epigenetic Regulation of Trinucleotide Repeat Expansions and Contractions and the “Biased Embryos” Hypothesis for Rapid Morphological Evolution",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2112193814",
+     "year": 2005,
+     "title": "NICHE CONSTRUCTION THROUGH GERMINATION CUEING: LIFE-HISTORY RESPONSES TO TIMING OF GERMINATION IN ARABIDOPSIS THALIANA",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2148940491",
+     "year": 2005,
+     "title": "Genetic Basis and Consequences of Niche Construction: Plasticity‐Induced Genetic Constraints on the Evolution of Seed Dispersal inArabidopsis thaliana",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2171923067",
+     "year": 2005,
+     "title": "Evolution and Niche Construction in NKES Fitness Landscape",
+     "top10": false,
+     "cited_by": 1,
+     "why": "cited by 1 of the programme's works, outside the top decile"
+    },
+    {
+     "id": "W3144113900",
+     "year": 2005,
+     "title": "Genetic Basis and Consequences of Niche Construction: Plasticity-Induced Genetic Constraints on the Evolution of Seed Dispersal in Arabidopsis thaliana",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W4240365872",
+     "year": 2005,
+     "title": "EVOLUTION OF ANTIBIOTIC RESISTANCE BY HUMAN AND BACTERIAL NICHE CONSTRUCTION",
+     "top10": true,
+     "cited_by": 3,
+     "why": "over the cap"
+    },
+    {
+     "id": "W4245350654",
+     "year": 2005,
+     "title": "CAUTION: NICHE CONSTRUCTION AHEAD",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W633250218",
+     "year": 2005,
+     "title": "Holistic Darwinism: Synergy, Cybernetics, and the Bioeconomics of Evolution",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W7214158459",
+     "year": 2005,
+     "title": "EVOLUTION O ANTIBIOTIC RESISTANCE BY HUMAN AND BACTERIAL NECHE CONSTRUCTION",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1971459665",
+     "year": 2006,
+     "title": "Policing stabilizes construction of social niches in primates",
+     "top10": true,
+     "cited_by": 2,
+     "why": "over the cap"
+    },
+    {
+     "id": "W1983971273",
+     "year": 2006,
+     "title": "Cultural niche construction in a metapopulation",
+     "top10": true,
+     "cited_by": 2,
+     "why": "over the cap"
+    },
+    {
+     "id": "W1992887698",
+     "year": 2006,
+     "title": "Mind the gap: the emerging synthesis of plant ‘eco‐devo’",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2068619874",
+     "year": 2006,
+     "title": "The evolution of trans‐generational altruism: kin selection meets niche construction",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2109754847",
+     "year": 2006,
+     "title": "Evo-devo and constraints on selection",
+     "top10": true,
+     "cited_by": 3,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2113664131",
+     "year": 2006,
+     "title": "Developmental plasticity mirrors differences among taxa in spadefoot toads linking plasticity and diversity",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2115997727",
+     "year": 2006,
+     "title": "Niche construction, human behavior, and the adaptive-lag hypothesis",
+     "top10": true,
+     "cited_by": 2,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2118113983",
+     "year": 2006,
+     "title": "PERSPECTIVE: SEVEN REASONS (NOT) TO NEGLECT NICHE CONSTRUCTION",
+     "top10": true,
+     "cited_by": 2,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2129423375",
+     "year": 2006,
+     "title": "Evolution in Four Dimensions",
+     "top10": true,
+     "cited_by": 2,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2167415945",
+     "year": 2006,
+     "title": "Spatial effects favour the evolution of niche construction",
+     "top10": true,
+     "cited_by": 3,
+     "why": "over the cap"
+    },
+    {
+     "id": "W289867372",
+     "year": 2006,
+     "title": "The Role of Niche Construction in the Evolution and Future of the Human Brain",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W4240575515",
+     "year": 2006,
+     "title": "Evolutionary Developmental Biology: Developmental Bias and Constraint",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W4242486486",
+     "year": 2006,
+     "title": "How Niche Construction Contributes to Human Gene-Culture Coevolution",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W4255785886",
+     "year": 2006,
+     "title": "Lamarck Redux",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "62": {
+   "name": "Biosemiotics",
+   "start": 1992,
+   "canon_with_references": "5 of 10",
+   "ancestors": [
+    {
+     "year": 1965,
+     "title": "Zoosemiotics: Juncture of Semiotics and the Biological Study of Behavior",
+     "authors": [
+      "Thomas A. Sebeok"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1965,
+     "title": "Animal Communication",
+     "authors": [
+      "Thomas A. Sebeok"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "1969 8 TIME, SPACE, AND HIERARCHY IN ZOOSEMIOTICS"
+     ],
+     "top10": true
+    },
+    {
+     "year": 1972,
+     "title": "Perspectives in Zoosemiotics",
+     "authors": [
+      "Thomas A. Sebeok"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W2029712061",
+     "year": 1965,
+     "title": "Mimicry and the Evolution of Animal Communication",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2068295833",
+     "year": 1965,
+     "title": "Zoosemiotics: Juncture of Semiotics and the Biological Study of Behavior:Animal Communication. By Hubert Frings and Mable Frings. Blaisdell (Ginn), New York, 1964. 216 pp. $2.50.",
+     "top10": true,
+     "cited_by": 1,
+     "why": "in the canon"
+    },
+    {
+     "id": "W2031195267",
+     "year": 1968,
+     "title": "A selected and annotated guide to the literature of zoosemiotics and its background",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W4252566993",
+     "year": 1968,
+     "title": "\"Zoosemiotics\"",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2494746676",
+     "year": 1969,
+     "title": "8 TIME, SPACE, AND HIERARCHY IN ZOOSEMIOTICS",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2048731865",
+     "year": 1973,
+     "title": "Biosemiotic analysis of the body‐mind relation",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2326464660",
+     "year": 1973,
+     "title": "Perspectives in Zoosemiotics Thomas A. Sebeok",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1694184899",
+     "year": 1974,
+     "title": "Linguistics: Perspectives in Zoosemiotics. THOMAS A. SEBEOK",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2020787761",
+     "year": 1974,
+     "title": "Thomas A. Sebeok, Perspectives in Zoosemiotics. The Hague: Mouton, 1972. Pp. 188. - Robert A. Hinde (ed.), Non-verbal communication. Cambridge: University Press, 1972. Pp. xiii + 443.",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2936324173",
+     "year": 1974,
+     "title": "ZOOSEMIOTICS: ETHOLOGY AND THE THEORY OF SIGNS",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W628399363",
+     "year": 1974,
+     "title": "Perspectives in Zoosemiotics",
+     "top10": true,
+     "cited_by": 0,
+     "why": "in the canon"
+    },
+    {
+     "id": "W4250108127",
+     "year": 1975,
+     "title": "Zoosemiotics: At the Intersection of Nature and Culture",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W563454878",
+     "year": 1975,
+     "title": "Zoosemiotics",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2465011511",
+     "year": 1977,
+     "title": "The body mind problem from the viewpoint of psychoanalysis and of biosemiotic.",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2503212313",
+     "year": 1977,
+     "title": "Biosemiotic Interpretations of Perceptual-Motor Processes and Their Involvement in Higher Cognitive Functions",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W3137452077",
+     "year": 1979,
+     "title": "Zoosemiotic Components of Human Communication",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W4249252534",
+     "year": 1981,
+     "title": "Phytosemiotics",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2488158851",
+     "year": 1982,
+     "title": "\"On the Notion of Phytosemiotics\"",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2033878275",
+     "year": 1985,
+     "title": "Ethology, Zoosemiotic and Sociobiology",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W167949490",
+     "year": 1988,
+     "title": "Possible contribution of biosemiotics to the problem of communication among lymphocyts",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W4256320162",
+     "year": 1990,
+     "title": "Zoosemiotics, Ethology, and Semiogenesis",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "63": {
+   "name": "Ecological Economics",
+   "start": 1989,
+   "canon_with_references": "3 of 7",
+   "ancestors": [
+    {
+     "year": 1971,
+     "title": "The Entropy Law and the Economic Process",
+     "authors": [
+      "Nicholas Georgescu-Roegen"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1973,
+     "title": "Toward a steady-state economy",
+     "authors": [
+      "Herman Edward Daly"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "1987 Competruism and the steady state economy",
+      "1987 Global sustainability: Toward definition"
+     ],
+     "top10": true
+    },
+    {
+     "year": 1977,
+     "title": "Steady-State Economics",
+     "authors": [
+      "Herman E. Daly"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1987,
+     "title": "Ecological Economics: Energy, Environment and Society",
+     "authors": [
+      "Juan Martínez-Alier"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W1966203770",
+     "year": 1970,
+     "title": "Modern environmental deterioration as a natural process",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2000766462",
+     "year": 1972,
+     "title": "In Defense of a Steady‐State Economy",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2513945644",
+     "year": 1972,
+     "title": "Nicholas Georgescu-Roegen. The entropy law and the economic process. Cambridge: Harvard University Press, 1971. 457 pp.",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W3011842348",
+     "year": 1972,
+     "title": "Search for Time's Arrow: The Entropy Law and the Economic Process . Nicholas Georgescu-Roegen. Harvard University Press, Cambridge, Mass., 1971. xviii, 458 pp. $16.",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W4243137970",
+     "year": 1972,
+     "title": "BOOK REVIEWS",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1976996517",
+     "year": 1973,
+     "title": "New Models for Managing a ‘Steady State Economy’",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W4296206609",
+     "year": 1973,
+     "title": "Herman E. Daly Toward a Steady-State Economy. Reading, Freeman and Company Limited, 1973, VI p. - 332 p., $ 3.95.",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1496255153",
+     "year": 1974,
+     "title": "Arithmomorphism and EntropyThe Entropy Law and the Economic Process. Nicholas Georgescu-Roegen",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1510162544",
+     "year": 1974,
+     "title": "Resource and Amenity Implications of Population Changes",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1964799058",
+     "year": 1974,
+     "title": "Steady-state economics versus growthmania: A critique of the orthodox conceptions of growth, wants, scarcity, and efficiency",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1977027396",
+     "year": 1974,
+     "title": "Structure, entropy and a steady state economy",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2009075905",
+     "year": 1974,
+     "title": "Georgescu-Roegen (N.) - The Entropy Law and the Economic Process.",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2032759114",
+     "year": 1975,
+     "title": "A Review of: “The Entropy Law and the Economic Process”. By Nicholas Georgescu-Roegen. Harvard University Press, 1971",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1583633152",
+     "year": 1976,
+     "title": "Anthropology and contemporary human problems",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2215970730",
+     "year": 1976,
+     "title": "Ecology and Economics: Synthesis or Antithesis?",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2036672641",
+     "year": 1977,
+     "title": "Entropic Models in Biology: The Next Scientific Revolution?",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2259559234",
+     "year": 1977,
+     "title": "Steady-state economics",
+     "top10": true,
+     "cited_by": 4,
+     "why": "in the canon"
+    },
+    {
+     "id": "W2320041491",
+     "year": 1977,
+     "title": "An Applied Geographer in Latin America",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W578084117",
+     "year": 1977,
+     "title": "Steady-state economics: The economics of biophysical equilibrium and moral growth",
+     "top10": false,
+     "cited_by": 0,
+     "why": "in the canon"
+    },
+    {
+     "id": "W2057272678",
+     "year": 1979,
+     "title": "KEYNES AND THE STEADY STATE ECONOMY",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2550126086",
+     "year": 1979,
+     "title": "Nicholas Georgescu-Roegen and the Methodology of Economic Science",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W3158897064",
+     "year": 1979,
+     "title": "The Steady State: A Combined Review & Commentary, Managine the Commons, by G. Hardin and J. Baden, Eds., Beyond Growth: Essays on Alternative Futures, by W. Burch and F. H. Bormann, Eds., Toward a Steady State Economy, by H. Daly, Ed., Exploring New Ethic",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W656337699",
+     "year": 1980,
+     "title": "Economics, ecology, ethics : essays toward a steady-state economy",
+     "top10": true,
+     "cited_by": 2,
+     "why": "over the cap"
+    },
+    {
+     "id": "W38212202",
+     "year": 1981,
+     "title": "Die physikalischen Grenzen des Wachstums — Überwindungsmöglichkeiten durch unerschöpfliche Energiequellen",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1614687134",
+     "year": 1982,
+     "title": "The sustainability of welfare : physical and economic aspects of intertemporal resource allocation",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2148985048",
+     "year": 1983,
+     "title": "Toward an Ecological Economics",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W4241126301",
+     "year": 1983,
+     "title": "Reviews",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1521686264",
+     "year": 1984,
+     "title": "Irrigation Water Supply as a Bioeconomic Process",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2468653034",
+     "year": 1984,
+     "title": "Marx and Resource Scarcity: An Institutionalist Approach",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2785075849",
+     "year": 1985,
+     "title": "Natural Energy & Social Power: Metaphors from Physics to Politics",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2065047670",
+     "year": 1986,
+     "title": "Entropy and “The end of the world”",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2215937639",
+     "year": 1986,
+     "title": "Toward a new economic model",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1976192272",
+     "year": 1987,
+     "title": "Competruism and the steady state economy",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1990438016",
+     "year": 1987,
+     "title": "Foundations of an ecological economics",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2004087404",
+     "year": 1987,
+     "title": "Neoclassical economics and principles of sustainable development",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2018550605",
+     "year": 1987,
+     "title": "Global sustainability: Toward definition",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2027437241",
+     "year": 1987,
+     "title": "Toward an ecological economics",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2068084815",
+     "year": 1987,
+     "title": "Biophysical economics: Historical perspective and current research trends",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2122461672",
+     "year": 1987,
+     "title": "Classical roots for a modern materials-energy analysis",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2163700975",
+     "year": 1987,
+     "title": "The economic growth debate: What some economists have learned but many have not",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1994393332",
+     "year": 1988,
+     "title": "Entropy and Bioeconomics — The New Paradigm Nicholas Georgescu‐Roegen",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1995782530",
+     "year": 1988,
+     "title": "The Need for a Steady State Economy",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2032756131",
+     "year": 1988,
+     "title": "Ecological economics and eco‐socialism",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2081983176",
+     "year": 1988,
+     "title": "The Cassandra Conference: resources and the human predicament",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2289916084",
+     "year": 1988,
+     "title": "Europe in the energy transition: the case for a smaller population.",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2324550751",
+     "year": 1988,
+     "title": "Ecological economics: energy, environment and society",
+     "top10": true,
+     "cited_by": 0,
+     "why": "in the canon"
+    },
+    {
+     "id": "W3198289744",
+     "year": 1988,
+     "title": "Ecological Economics: Energy, Environment and Society.",
+     "top10": true,
+     "cited_by": 0,
+     "why": "in the canon"
+    }
+   ]
+  },
+  "64": {
+   "name": "Urban Complexity & Scaling",
+   "start": 1994,
+   "canon_with_references": "6 of 11",
+   "ancestors": [
+    {
+     "year": 1987,
+     "title": "Fractal-Based Description of Urban Form",
+     "authors": [
+      "Michael Batty",
+      "Paul Longley"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "1993 Complex Dynamics and Fractal Urban Form"
+     ],
+     "top10": true
+    },
+    {
+     "year": 1989,
+     "title": "Urban Growth and Form: Scaling, Fractal Geometry, and Diffusion-Limited Aggregation",
+     "authors": [
+      "Michael Batty",
+      "Paul Longley",
+      "Alexander Stewart Fotheringham"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "1989 DIFFUSION‐LIMITED AGGREGATION AND THE FRACTAL NATURE OF URBAN GROWTH",
+      "1991 Generating Urban Forms from Diffusive Growth",
+      "1992 Form Follows Function: Reformulating Urban Population Density Functions",
+      "1993 Complex Dynamics and Fractal Urban Form"
+     ],
+     "top10": true
+    },
+    {
+     "year": 1989,
+     "title": "DIFFUSION‐LIMITED AGGREGATION AND THE FRACTAL NATURE OF URBAN GROWTH",
+     "authors": [
+      "Alexander Stewart Fotheringham",
+      "Michael Batty",
+      "Paul Longley"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "1992 Form Follows Function: Reformulating Urban Population Density Functions",
+      "1993 Complex Dynamics and Fractal Urban Form"
+     ],
+     "top10": true
+    },
+    {
+     "year": 1991,
+     "title": "Generating Urban Forms from Diffusive Growth",
+     "authors": [
+      "Michael Batty"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "1992 Form Follows Function: Reformulating Urban Population Density Functions",
+      "1993 Complex Dynamics and Fractal Urban Form"
+     ],
+     "top10": true
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W2059046831",
+     "year": 1991,
+     "title": "Fractals et structure des réseaux urbains d'assainissement eau pluviale",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2089422350",
+     "year": 1991,
+     "title": "The Size, Shape and Dimension of Urban Settlements",
+     "top10": true,
+     "cited_by": 1,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2101669779",
+     "year": 1992,
+     "title": "Form Follows Function: Reformulating Urban Population Density Functions",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1595682329",
+     "year": 1993,
+     "title": "Fractal geometry and urban morphology",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2139728325",
+     "year": 1993,
+     "title": "Complex Dynamics and Fractal Urban Form",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "65": {
+   "name": "Collective Behaviour",
+   "start": 1995,
+   "canon_with_references": "12 of 12",
+   "ancestors": [
+    {
+     "year": 1983,
+     "title": "Heuristic definitions of fish shoaling behaviour",
+     "authors": [
+      "T. J. Pitcher"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "2012 Collective motion (canon)"
+     ],
+     "top10": true
+    },
+    {
+     "year": 1989,
+     "title": "Collective patterns and decision-making",
+     "authors": [
+      "Jean‐Louis Deneubourg",
+      "Simon Goss"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "1995 Long-Range Order in a Two-Dimensional Dynamical XY Model: How Birds Fly Together (canon)",
+      "2012 Collective motion (canon)",
+      "2006 The principles of collective animal behaviour (canon)",
+      "2010 Collective Animal Behavior (canon)"
+     ],
+     "top10": true
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W1945132399",
+     "year": 1993,
+     "title": "Kinetic Theory of Fish Schooling(Mathematical Topics in Biology)",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2024747931",
+     "year": 1994,
+     "title": "Self-organizing Dynamic Model of Fish Schooling",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "66": {
+   "name": "Econophysics & Sociophysics",
+   "start": 1995,
+   "canon_with_references": "11 of 13",
+   "ancestors": [
+    {
+     "year": 1959,
+     "title": "Brownian Motion in the Stock Market",
+     "authors": [
+      "M. F. M. Osborne"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "1995 Scaling behaviour in the dynamics of an economic index (canon)"
+     ],
+     "top10": true
+    },
+    {
+     "year": 1989,
+     "title": "Coalescing Random Walks and Voter Model Consensus Times on the Torus in $\\mathbb{Z}^d$",
+     "authors": [
+      "J. Theodore Cox"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "2009 Statistical physics of social dynamics (canon)"
+     ],
+     "top10": true
+    },
+    {
+     "year": 1991,
+     "title": "Physics and social science — The approach of synergetics",
+     "authors": [
+      "Wolfgang Weidlich"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "2009 Statistical physics of social dynamics (canon)",
+      "1994 Synergetic modelling concepts for sociodynamics with application to collective p"
+     ],
+     "top10": true
+    },
+    {
+     "year": 1991,
+     "title": "Nonlinear Voter Models",
+     "authors": [
+      "J. Theodore Cox",
+      "Richard T Durrett"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "1992 Clustering in one-dimensional threshold voter models"
+     ],
+     "top10": true
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W150641167",
+     "year": 1980,
+     "title": "Local Interactions with a Global Signal: A Voter Model",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2022143789",
+     "year": 1982,
+     "title": "Sociophysics: A new approach of sociological collective behaviour. I. mean‐behaviour description of a strike",
+     "top10": false,
+     "cited_by": 1,
+     "why": "cited by 1 of the programme's works, outside the top decile"
+    },
+    {
+     "id": "W32612542",
+     "year": 1983,
+     "title": "Opinion Formation — an Elementary Example of Semi-Quantitative Sociology",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2003424691",
+     "year": 1984,
+     "title": "Statistical mechanics of nonlinear nonequilibrium financial markets",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2060754969",
+     "year": 1991,
+     "title": "Understanding macroeconomic time series using complex systems theory",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2007930123",
+     "year": 1992,
+     "title": "Clustering in one-dimensional threshold voter models",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2226179384",
+     "year": 1993,
+     "title": "No Evidence of Chaos But Some Evidence of Multifractals in the Foreign Exchange and the Stock Markets",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2069168253",
+     "year": 1994,
+     "title": "Synergetic modelling concepts for sociodynamics with application to collective political opinion formation",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "67": {
+   "name": "Embodied & Extended Cognition",
+   "start": 1991,
+   "canon_with_references": "9 of 13",
+   "ancestors": [
+    {
+     "year": 1989,
+     "title": "Situated Cognition and the Culture of Learning",
+     "authors": [
+      "John Seely Brown",
+      "Allan Collins",
+      "Paul Duguid"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "1990 Anchored Instruction and Its Relationship to Situated Cognition"
+     ],
+     "top10": true
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W2726586789",
+     "year": 1988,
+     "title": "Situated Cognition and the Culture of Learning. Technical Report.",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W4214880555",
+     "year": 1988,
+     "title": "Situated Cognition and the Culture of Learning",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1485653317",
+     "year": 1989,
+     "title": "Situated cognition and intelligent tutoring systems",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1528420260",
+     "year": 1989,
+     "title": "Situated Cognition and Intelligent Tutoring Systems (Invited Paper)",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2164599981",
+     "year": 1989,
+     "title": "Situated Cognition and the Culture of Learning",
+     "top10": true,
+     "cited_by": 0,
+     "why": "same work as a drawn ancestor"
+    },
+    {
+     "id": "W4242480649",
+     "year": 1990,
+     "title": "Anchored Instruction and Its Relationship to Situated Cognition",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W4247579275",
+     "year": 1990,
+     "title": "Anchored Instruction and Its Relationship to Situated Cognition",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W88063510",
+     "year": 1990,
+     "title": "The Interaction of Internal and External Information in a Problem-Solving Task",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W92866305",
+     "year": 1990,
+     "title": "Treating Estimation and Mental Computation as Situated Mathematical Processes.",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "68": {
+   "name": "Cultural Evolution",
+   "start": 1981,
+   "canon_with_references": "7 of 14",
+   "ancestors": [
+    {
+     "year": 1973,
+     "title": "Models for cultural inheritance I. Group mean and within group variation",
+     "authors": [
+      "Luigi Luca Cavalli-Sforza",
+      "Marcus William Feldman"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "1976 Cultural and biological evolutionary processes, selection for a trait under comp (canon)",
+      "1975 Models for cultural inheritance: a general linear model",
+      "1976 The adaptive significance of cultural behavior",
+      "1978 Towards a Theory of Cultural Evolution",
+      "1979 Cultural Change and Its Relevance for Human Genetics",
+      "1980 Animal cultures and a general theory of cultural evolution"
+     ],
+     "top10": true
+    },
+    {
+     "year": 1975,
+     "title": "Models for cultural inheritance: a general linear model",
+     "authors": [
+      "Marcus William Feldman",
+      "Luigi Luca Cavalli-Sforza"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "1976 Cultural and biological evolutionary processes, selection for a trait under comp (canon)",
+      "1978 Towards a Theory of Cultural Evolution",
+      "1979 Cultural Change and Its Relevance for Human Genetics",
+      "1980 Animal cultures and a general theory of cultural evolution"
+     ],
+     "top10": true
+    },
+    {
+     "year": 1976,
+     "title": "Cultural and biological evolutionary processes, selection for a trait under complex transmission",
+     "authors": [
+      "Marcus W. Feldman",
+      "Luigi Luca Cavalli-Sforza"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1976,
+     "title": "The adaptive significance of cultural behavior",
+     "authors": [
+      "William H. Durham"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "1980 Animal cultures and a general theory of cultural evolution"
+     ],
+     "top10": true
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W3205490999",
+     "year": 1967,
+     "title": "Changing Man",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1992589905",
+     "year": 1972,
+     "title": "Cultural evolution: The Darwinian model",
+     "top10": false,
+     "cited_by": 1,
+     "why": "cited by 1 of the programme's works, outside the top decile"
+    },
+    {
+     "id": "W2007871662",
+     "year": 1977,
+     "title": "Selection for traits which lower individual reproduction",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1999861585",
+     "year": 1978,
+     "title": "Towards a Theory of Cultural Evolution",
+     "top10": true,
+     "cited_by": 1,
+     "why": "over the cap"
+    },
+    {
+     "id": "W1485953291",
+     "year": 1979,
+     "title": "Cultural Change and Its Relevance for Human Genetics",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2003798206",
+     "year": 1980,
+     "title": "Animal cultures and a general theory of cultural evolution",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2082291181",
+     "year": 1980,
+     "title": "Translation of epigenetic rules of individual behavior into ethnographic patterns",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "70": {
+   "name": "Network Approach to Psychopathology",
+   "start": 2008,
+   "canon_with_references": "6 of 12",
+   "ancestors": [],
+   "not_drawn": []
+  },
+  "71": {
+   "name": "Dynamical Disease & Physiological Complexity",
+   "start": 1977,
+   "canon_with_references": "12 of 14",
+   "ancestors": [],
+   "not_drawn": [
+    {
+     "id": "W2031753087",
+     "year": 1968,
+     "title": "Fractional Brownian Motions, Fractional Noises and Applications",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  },
+  "72": {
+   "name": "Sustainability Transitions",
+   "start": 2002,
+   "canon_with_references": "10 of 12",
+   "ancestors": [
+    {
+     "year": 1994,
+     "title": "Strategies for shifting technological systems",
+     "authors": [
+      "Johan Schot",
+      "Remco Hoogma",
+      "Boelie Elzen"
+     ],
+     "source": "precursor",
+     "cited_by": [
+      "1998 Regime shifts to sustainability through processes of niche formation: The approa (canon)",
+      "2002 Technological transitions as evolutionary reconfiguration processes: a multi-lev (canon)",
+      "2007 Functions of innovation systems: A new approach for analysing technological chan (canon)",
+      "2008 Strategic niche management and sustainable innovation journeys: theory, findings (canon)",
+      "2012 Sustainability transitions: An emerging field of research and its prospects (canon)",
+      "1997 The past and future of constructive technology assessment",
+      "2000 Strategic Niche Management for Sustainable Mobility"
+     ],
+     "top10": false
+    },
+    {
+     "year": 1998,
+     "title": "Regime shifts to sustainability through processes of niche formation: The approach of strategic niche management",
+     "authors": [
+      "René Kemp",
+      "Johan Schot",
+      "Remco Hoogma"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 1998,
+     "title": "Technological change",
+     "authors": [
+      "Arie Rip",
+      "René Kemp"
+     ],
+     "source": "canon"
+    },
+    {
+     "year": 2001,
+     "title": "More evolution than revolution: transition management in public policy",
+     "authors": [
+      "Jan Rotmans",
+      "René Kemp",
+      "Marjolein van Asselt"
+     ],
+     "source": "canon"
+    }
+   ],
+   "not_drawn": [
+    {
+     "id": "W2147233604",
+     "year": 1997,
+     "title": "The past and future of constructive technology assessment",
+     "top10": true,
+     "cited_by": 2,
+     "why": "over the cap"
+    },
+    {
+     "id": "W2058869237",
+     "year": 1998,
+     "title": "Regime shifts to sustainability through processes of niche formation: The approach of strategic niche management",
+     "top10": true,
+     "cited_by": 10,
+     "why": "in the canon"
+    },
+    {
+     "id": "W2737060942",
+     "year": 1998,
+     "title": "Integrating EVs in a Sustainable Transport System: Strategic niche management as a new policy-instrument. In: Rip A. (editor).",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W1816017135",
+     "year": 1999,
+     "title": "Experimenting with sustainable transport innovations : a workbook for strategic niche management",
+     "top10": false,
+     "cited_by": 1,
+     "why": "cited by 1 of the programme's works, outside the top decile"
+    },
+    {
+     "id": "W2736934559",
+     "year": 1999,
+     "title": "EVs as a Stepping Stone Towards a Sustainable Transportation Regime: Stimulating Renewal by Means of Strategic Niche Management",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W148704683",
+     "year": 2000,
+     "title": "Strategic Niche Management for Sustainable Mobility",
+     "top10": true,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2134266809",
+     "year": 2000,
+     "title": "Sustainable Infrasystem Synergies: A Conceptual Framework",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W567945100",
+     "year": 2000,
+     "title": "EVS AS A STEPPING STONE TOWARDS A SUSTAINABLE TRANSPORTATION REGIME: STIMULATING RENEWAL BY MEANS OF STRATEGIC NICHE MANAGEMENT. IN: ELECTRIC VEHICLES: SOCIO-ECONOMIC PROSPECTS AND TECHNOLOGICAL CHALLENGES",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    },
+    {
+     "id": "W2135145829",
+     "year": 2001,
+     "title": "Maize and socio technical regimes",
+     "top10": false,
+     "cited_by": 0,
+     "why": "not cited by the programme"
+    }
+   ]
+  }
+ }
+}

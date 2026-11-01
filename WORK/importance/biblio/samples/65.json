@@ -1,0 +1,1822 @@
+{
+ "((\"collective motion\" AND (animal OR animals OR bird OR birds OR fish OR flock OR flocks OR flocking OR herd OR herds OR swarm OR swarms OR swarming OR locust OR locusts OR insects OR \"self-propelled\" OR Vicsek OR midges)) OR \"collective animal behavior\" OR \"collective animal behaviour\" OR ((\"collective behavior\" OR \"collective behaviour\") AND (flock OR flocks OR flocking OR \"fish schools\" OR \"animal groups\")) OR \"Vicsek model\" OR \"Vicsek-type\" OR \"Toner-Tu\" OR (\"self-propelled particles\" AND (flocking OR Vicsek OR \"collective motion\")) OR (flocking AND (\"self-propelled\" OR starlings OR \"phase transition\" OR \"animal groups\")) OR \"starling flocks\") NOT (\"swarm robotics\" OR \"multi-agent\" OR multiagent OR \"multi-robot\" OR robots OR robot OR UAV OR UAVs OR drones OR nucleon OR nucleons OR \"particle swarm\" OR \"bee colony\" OR \"swarm intelligence\" OR \"swarm optimization\" OR \"autonomous agents\" OR \"mobile agents\" OR \"formation control\")": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"Toner-Tu\" OR stemmed \"Vicsek model\" OR stemmed \"Vicsek-type\" OR stemmed \"collective animal behavior\" OR stemmed \"collective animal behaviour\" OR stemmed \"starling flocks\" OR (stemmed \"collective motion\" AND (Vicsek OR stemmed \"self-propelled\" OR animal OR animals OR bird OR birds OR fish OR flock OR flocking OR flocks OR herd OR herds OR insects OR locust OR locusts OR midges OR swarm OR swarming OR swarms)) OR (stemmed \"self-propelled particles\" AND (Vicsek OR stemmed \"collective motion\" OR flocking)) OR (flocking AND (stemmed \"animal groups\" OR stemmed \"phase transition\" OR stemmed \"self-propelled\" OR starlings)) OR ((stemmed \"animal groups\" OR stemmed \"fish schools\" OR flock OR flocking OR flocks) AND (stemmed \"collective behavior\" OR stemmed \"collective behaviour\"))) NOT (UAV OR UAVs OR stemmed \"autonomous agents\" OR stemmed \"bee colony\" OR stemmed \"formation control\" OR stemmed \"mobile agents\" OR stemmed \"multi-agent\" OR stemmed \"multi-robot\" OR stemmed \"particle swarm\" OR stemmed \"swarm intelligence\" OR stemmed \"swarm optimization\" OR stemmed \"swarm robotics\" OR drones OR multiagent OR nucleon OR nucleons OR robot OR robots));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2331335264",
+     "year": 1943,
+     "title": "Migration and Fate of Transported Juvenile Waterfowl",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "waterfowl migration",
+      "homing instinct",
+      "migratory flyways",
+      "nesting sites",
+      "wintering grounds"
+     ]
+    },
+    {
+     "id": "W33951819",
+     "year": 1978,
+     "title": "A Report on a preliminary study of the foraging behavior of starlings in central Ohio farm areas",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Sturnidae",
+      "Sturnus vulgaris",
+      "foraging behavior",
+      "insectivory",
+      "livestock disturbance"
+     ]
+    },
+    {
+     "id": "W4243952334",
+     "year": 1916,
+     "title": "Belated Migrants",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "autumn migration",
+      "swallows",
+      "bird migration",
+      "vagrant birds"
+     ]
+    },
+    {
+     "id": "W58493446",
+     "year": 1979,
+     "title": "AN EXPERIMENTAL DESIGN FOR INVESTIGATING WINTER BIRD DEPREDATION AT SOUTH TEXAS FEEDLOTS",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "feed losses",
+      "Sturnidae",
+      "red-winged blackbird",
+      "cowbirds",
+      "feed intake"
+     ]
+    },
+    {
+     "id": "W2318634221",
+     "year": 1933,
+     "title": "The Names of Two Genera of Timaline Birds",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "bird names",
+      "Sturnidae",
+      "bird mimicry",
+      "bird song",
+      "bird identification"
+     ]
+    },
+    {
+     "id": "W158324590",
+     "year": 1968,
+     "title": "4th Bird Control Seminar -- INTRODUCTORY COMMENTS",
+     "topic": "Wildlife Ecology and Conservation",
+     "field": "Environmental Science",
+     "keywords": [
+      "bird control",
+      "agricultural pest control",
+      "bird damage to crops",
+      "aviation hazards",
+      "repellents"
+     ]
+    },
+    {
+     "id": "W2317356287",
+     "year": 1946,
+     "title": "The Economic Status of Flocking Birds",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "crop damage by birds",
+      "economic ornithology",
+      "bird control",
+      "blackbirds",
+      "Bobolink"
+     ]
+    },
+    {
+     "id": "W4251195772",
+     "year": 1889,
+     "title": "Nature near London",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "rabbits",
+      "woodpeckers",
+      "jays",
+      "pheasants",
+      "partridges"
+     ]
+    },
+    {
+     "id": "W78144854",
+     "year": 1976,
+     "title": "SURVEY OF EFFECTIVENESS OF AVITROL FC CORN CHOPS-99 IN FIELD CORN IN NORTHERN OHIO",
+     "topic": "Wildlife Ecology and Conservation",
+     "field": "Environmental Science",
+     "keywords": [
+      "4-aminopyridine",
+      "bird repellents",
+      "field corn",
+      "crop damage by birds",
+      "red-winged blackbird"
+     ]
+    },
+    {
+     "id": "W4391356867",
+     "year": 1925,
+     "title": "Observations on the Chinese Starling (Ethiopsar cristatellus)",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "bird observations",
+      "shorebirds",
+      "Long-billed Curlew",
+      "Numenius americanus",
+      "Semipalmated Plover"
+     ]
+    },
+    {
+     "id": "W7148199927",
+     "year": 1936,
+     "title": "The Round Table",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "winter bird census",
+      "winter bird records",
+      "Passeriformes",
+      "saw-whet owl",
+      "Sturnidae"
+     ]
+    },
+    {
+     "id": "W2327767974",
+     "year": 1961,
+     "title": "The roosting behaviour system in the Grey Starling",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "roosting behavior",
+      "Sturnus unicolor",
+      "feeding behaviour",
+      "flocking",
+      "predator avoidance"
+     ]
+    },
+    {
+     "id": "W2081400476",
+     "year": 1959,
+     "title": "ROOSTING MOVEMENTS OF BIRDS AND MIGRATION DEPARTURES FROM ROOSTS AS SEEN BY RADAR",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "bird migration",
+      "radar echo",
+      "Sturnidae",
+      "Sturnus vulgaris",
+      "nocturnal migration"
+     ]
+    },
+    {
+     "id": "W4232771829",
+     "year": 1969,
+     "title": "Microwave ICs—I. New problems, but newer solutions",
+     "topic": "Microwave Engineering and Waveguides",
+     "field": "Engineering",
+     "keywords": [
+      "collective motion",
+      "surf scoter",
+      "Melanitta perspicillata",
+      "flocking",
+      "repolarization"
+     ]
+    },
+    {
+     "id": "W2088349864",
+     "year": 1972,
+     "title": "Kluane National Park, Yukon territory",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "individual heterogeneity",
+      "phenotypic variability",
+      "collective behavior",
+      "animal sociality",
+      "group structure"
+     ]
+    },
+    {
+     "id": "W2322475456",
+     "year": 1959,
+     "title": "Flocking behaviour of resident birds",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "flocking",
+      "resident birds",
+      "ravens",
+      "Passer domesticus",
+      "Eurasian tree sparrow"
+     ]
+    },
+    {
+     "id": "W2163604243",
+     "year": 1960,
+     "title": "MIGRATION ACROSS THE NORTH SEA STUDIED BY RADAR PART 2. THE SPRING DEPARTURE 1956–59",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "bird migration",
+      "spring migration",
+      "North Sea",
+      "East Anglia",
+      "temperature effects on migration"
+     ]
+    },
+    {
+     "id": "W2475844533",
+     "year": 1878,
+     "title": "Tallyho : sketches of hunting, coaching, etc., etc",
+     "topic": "Literature and Culture Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "hunting",
+      "hunting dogs"
+     ]
+    },
+    {
+     "id": "W2316774852",
+     "year": 1969,
+     "title": "Starling Dispersal From a Winter Roost",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Sturnidae",
+      "winter roosting",
+      "dispersal",
+      "energy gain",
+      "flocking"
+     ]
+    },
+    {
+     "id": "W3200978974",
+     "year": 1873,
+     "title": "Merlin, Falco æsalon [Pl. 19]",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Merlin",
+      "Falco naumanni",
+      "falcons",
+      "raptors",
+      "falconry"
+     ]
+    },
+    {
+     "id": "W2331735392",
+     "year": 1934,
+     "title": "The Winter Starling Roosts of Great Britain, 1932-1933",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Sturnidae",
+      "Sturnus vulgaris",
+      "winter roosts",
+      "flocking",
+      "roost site use"
+     ]
+    },
+    {
+     "id": "W1565908996",
+     "year": 1966,
+     "title": "Agricultural bird problems in the Southeast",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "farmland birds",
+      "blackbirds",
+      "Sturnidae",
+      "crop damage",
+      "bird control"
+     ]
+    },
+    {
+     "id": "W2293705832",
+     "year": 1972,
+     "title": "The feeding ecology, productivity and management of Starlings in Canterbury, New Zealand.",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Sturnus vulgaris",
+      "feeding ecology",
+      "diet",
+      "breeding biology",
+      "reproductive output"
+     ]
+    },
+    {
+     "id": "W191226611",
+     "year": 1964,
+     "title": "STARLINGS IN THE PACIFIC NORTHWEST",
+     "topic": "Wildlife Ecology and Conservation",
+     "field": "Environmental Science",
+     "keywords": [
+      "Sturnidae",
+      "invasive birds",
+      "winter roosting",
+      "feed contamination",
+      "live traps"
+     ]
+    },
+    {
+     "id": "W2327921466",
+     "year": 1901,
+     "title": "Acanthis linaria rostrata and Xanthocephalus xanthocephalus in Connecticut",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Xanthocephalus xanthocephalus",
+      "snow bunting",
+      "Sturnidae",
+      "redpoll",
+      "wintering birds"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"Toner-Tu\" OR stemmed \"Vicsek model\" OR stemmed \"Vicsek-type\" OR stemmed \"collective animal behavior\" OR stemmed \"collective animal behaviour\" OR stemmed \"starling flocks\" OR (stemmed \"collective motion\" AND (Vicsek OR stemmed \"self-propelled\" OR animal OR animals OR bird OR birds OR fish OR flock OR flocking OR flocks OR herd OR herds OR insects OR locust OR locusts OR midges OR swarm OR swarming OR swarms)) OR (stemmed \"self-propelled particles\" AND (Vicsek OR stemmed \"collective motion\" OR flocking)) OR (flocking AND (stemmed \"animal groups\" OR stemmed \"phase transition\" OR stemmed \"self-propelled\" OR starlings)) OR ((stemmed \"animal groups\" OR stemmed \"fish schools\" OR flock OR flocking OR flocks) AND (stemmed \"collective behavior\" OR stemmed \"collective behaviour\"))) NOT (UAV OR UAVs OR stemmed \"autonomous agents\" OR stemmed \"bee colony\" OR stemmed \"formation control\" OR stemmed \"mobile agents\" OR stemmed \"multi-agent\" OR stemmed \"multi-robot\" OR stemmed \"particle swarm\" OR stemmed \"swarm intelligence\" OR stemmed \"swarm optimization\" OR stemmed \"swarm robotics\" OR drones OR multiagent OR nucleon OR nucleons OR robot OR robots));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4214927686",
+     "year": 1984,
+     "title": "Books Received",
+     "topic": "Ecology and Vegetation Dynamics Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "species account",
+      "herpetofauna",
+      "mammals",
+      "birds",
+      "insects"
+     ]
+    },
+    {
+     "id": "W2555508161",
+     "year": 1990,
+     "title": "BIRDS OF DHARMAPURI DIS''fRICT, TAMILNADU, INDIA",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Dharmapuri district",
+      "avifauna",
+      "bird species checklist",
+      "resident birds",
+      "winter visitors"
+     ]
+    },
+    {
+     "id": "W108716486",
+     "year": 1997,
+     "title": "Understanding the Complex Song of the European Starling: An Integrated Ethological Approach",
+     "topic": "Animal Vocal Communication and Behavior",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "Sturnus vulgaris",
+      "songbird vocalizations",
+      "flocking",
+      "social motivation",
+      "dopamine"
+     ]
+    },
+    {
+     "id": "W2208138210",
+     "year": 1996,
+     "title": "Individual Group Flight of European Starlings and Budgerigars in a Wind Tunnel Without a Horizon Reference",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Sturnus vulgaris",
+      "budgerigars",
+      "flocking",
+      "group flight",
+      "visual orientation"
+     ]
+    },
+    {
+     "id": "W6633282",
+     "year": 1991,
+     "title": "LINES TO SELECTIVELY REPEL HOUSE SPARROWS FROM BACKYARD FEEDERS",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Passer domesticus",
+      "bird repellents",
+      "blue jay",
+      "common grackle",
+      "northern cardinal"
+     ]
+    },
+    {
+     "id": "W2125978483",
+     "year": 1999,
+     "title": "Alternating steady state in one-dimensional flocking",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "flocking",
+      "one-dimensional lattice model",
+      "nonequilibrium phase transitions",
+      "spontaneous symmetry breaking",
+      "condensate phase"
+     ]
+    },
+    {
+     "id": "W2023723821",
+     "year": 1999,
+     "title": "On the Nature of Starlings, and: The Heaven of Memory, and: Vernacular, and: Landscape of Heaven, and: Honey and John the Baptist, and: Dogwood, and: Provision",
+     "topic": "Poetry Analysis and Criticism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Sturnidae",
+      "grief",
+      "memory",
+      "loss",
+      "autumn"
+     ]
+    },
+    {
+     "id": "W1983989693",
+     "year": 1992,
+     "title": "A Flock of Rosy Finch Leucosticte arctoa feeding on Gray Starling Sturnus cineraceus Feces in Downtown Sapporo",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "bird behavior",
+      "Sapporo"
+     ]
+    },
+    {
+     "id": "W2581759774",
+     "year": 1999,
+     "title": "Iron Storage Disease: (Hermochromatosis) in Softbilled Birds",
+     "topic": "Iron Metabolism and Disorders",
+     "field": "Medicine",
+     "keywords": [
+      "hemochromatosis",
+      "iron storage disease",
+      "hemosiderosis",
+      "toucans",
+      "birds of paradise"
+     ]
+    },
+    {
+     "id": "W2323794528",
+     "year": 1985,
+     "title": "Starling Response to Three Auditory Stimuli",
+     "topic": "Animal Vocal Communication and Behavior",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "Sturnus vulgaris",
+      "distress calls",
+      "auditory stimuli",
+      "bird dispersal",
+      "predator calls"
+     ]
+    },
+    {
+     "id": "W2071318663",
+     "year": 1980,
+     "title": "Influence of position in the flock and flock size on vigilance in the starling, Sturnus vulgaris",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Sturnidae",
+      "Sturnus vulgaris",
+      "flock size",
+      "sustained attention",
+      "predator avoidance"
+     ]
+    },
+    {
+     "id": "W2325558231",
+     "year": 1998,
+     "title": "Are Bird-Consumed Fruits Complementary Resources?",
+     "topic": "Plant and animal studies",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "resource complementarity",
+      "frugivory",
+      "fleshy fruits",
+      "bird-plant interactions",
+      "seed predation"
+     ]
+    },
+    {
+     "id": "W2089485478",
+     "year": 1996,
+     "title": "ORIENTATION-INDUCED PATTERN FORMATION: SWARM DYNAMICS IN A LATTICE-GAS AUTOMATON MODEL",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "pattern formation",
+      "collective motion",
+      "orientation dynamics",
+      "aggregation patterns",
+      "nonlocal interactions"
+     ]
+    },
+    {
+     "id": "W2317202825",
+     "year": 1990,
+     "title": "Flock Size and Position Effects on Vigilance, Aggression, and Prey Capture in the European Starling",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Sturnus vulgaris",
+      "flock size",
+      "sustained attention",
+      "aggression",
+      "agonistic behavior"
+     ]
+    },
+    {
+     "id": "W2159815929",
+     "year": 1986,
+     "title": "BEEFMAN: COMPUTER SYSTEMS FOR EVALUATING MANAGEMENT OPTIONS FOR BEEF CATTLE IN NORTHERN AUSTRALIA",
+     "topic": "Livestock Farming and Management",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "replacement policy",
+      "mortality rates",
+      "reproductive rate",
+      "grass-legume mixtures",
+      "forage crops"
+     ]
+    },
+    {
+     "id": "W1522727408",
+     "year": 1997,
+     "title": "Animal Groups in Three Dimensions",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "animal collective behavior",
+      "collective motion",
+      "fish schools",
+      "bird flocks",
+      "insect swarms"
+     ]
+    },
+    {
+     "id": "W2076386159",
+     "year": 1985,
+     "title": "Influence of habitat and season on foraging flock composition in the European Starling (Sturnus vulgaris)",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Sturnus vulgaris",
+      "foraging flocks",
+      "flock size",
+      "flock composition",
+      "social foraging"
+     ]
+    },
+    {
+     "id": "W2020982711",
+     "year": 1989,
+     "title": "Collective patterns and decision-making",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "collective behavior",
+      "decision-making",
+      "social insects",
+      "animal groups",
+      "schooling behavior"
+     ]
+    },
+    {
+     "id": "W2600777503",
+     "year": 1980,
+     "title": "Preparing for the Future in Rothschild's Myna Breeding",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Leucopsar rothschildi",
+      "captive breeding",
+      "bird keeping",
+      "bird conservation",
+      "population decline (ecology)"
+     ]
+    },
+    {
+     "id": "W2319886648",
+     "year": 1993,
+     "title": "Male and Female Choice in Zebra Finches",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "zebra finch",
+      "male choice",
+      "female mate choice",
+      "mate choice",
+      "sexual selection"
+     ]
+    },
+    {
+     "id": "W2040082397",
+     "year": 1991,
+     "title": "THE BEHAVIOUR OF PALEWINGED STARLINGS AND A COMPARISON WITH OTHERONYCHOGNATHVSSPECIES",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "flocking",
+      "roosting behavior",
+      "territory",
+      "wing display",
+      "interspecific aggression"
+     ]
+    },
+    {
+     "id": "W2024747931",
+     "year": 1994,
+     "title": "Self-organizing Dynamic Model of Fish Schooling",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "fish schooling",
+      "collective motion",
+      "self-organization",
+      "polarization",
+      "order-disorder transition"
+     ]
+    },
+    {
+     "id": "W2596465435",
+     "year": 1990,
+     "title": "Editorial- Eradicating Avian Exotics: an Avicultural Responsibility?",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "bird keeping",
+      "parrots",
+      "ecological integrity",
+      "native vs exotic species",
+      "crop pests"
+     ]
+    },
+    {
+     "id": "W2420669928",
+     "year": 1980,
+     "title": "FLOCKING AS A POSSIBLE PREDATOR DEFENSE IN DARK-EYED JUNCOS",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "flocking",
+      "dark-eyed junco",
+      "Junco hyemalis",
+      "predator defense",
+      "sustained attention"
+     ]
+    },
+    {
+     "id": "W4232003346",
+     "year": 1996,
+     "title": "Oligochaeta and Aphanoneura in ancient lakes: a review",
+     "topic": "Invertebrate Taxonomy and Ecology",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "Oligochaeta",
+      "ancient lakes",
+      "endemic fauna",
+      "Lake Baikal",
+      "Lake Tanganyika"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"Toner-Tu\" OR stemmed \"Vicsek model\" OR stemmed \"Vicsek-type\" OR stemmed \"collective animal behavior\" OR stemmed \"collective animal behaviour\" OR stemmed \"starling flocks\" OR (stemmed \"collective motion\" AND (Vicsek OR stemmed \"self-propelled\" OR animal OR animals OR bird OR birds OR fish OR flock OR flocking OR flocks OR herd OR herds OR insects OR locust OR locusts OR midges OR swarm OR swarming OR swarms)) OR (stemmed \"self-propelled particles\" AND (Vicsek OR stemmed \"collective motion\" OR flocking)) OR (flocking AND (stemmed \"animal groups\" OR stemmed \"phase transition\" OR stemmed \"self-propelled\" OR starlings)) OR ((stemmed \"animal groups\" OR stemmed \"fish schools\" OR flock OR flocking OR flocks) AND (stemmed \"collective behavior\" OR stemmed \"collective behaviour\"))) NOT (UAV OR UAVs OR stemmed \"autonomous agents\" OR stemmed \"bee colony\" OR stemmed \"formation control\" OR stemmed \"mobile agents\" OR stemmed \"multi-agent\" OR stemmed \"multi-robot\" OR stemmed \"particle swarm\" OR stemmed \"swarm intelligence\" OR stemmed \"swarm optimization\" OR stemmed \"swarm robotics\" OR drones OR multiagent OR nucleon OR nucleons OR robot OR robots));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7164724769",
+     "year": 2024,
+     "title": "Simulations on dynamics and structure formation of active and passive anisotropic colloids in quasi-two-dimensional systems",
+     "topic": "Micro and Nano Robotics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "anisotropic colloids",
+      "active matter",
+      "Brownian dynamics",
+      "dumbbells",
+      "spherocylinders"
+     ]
+    },
+    {
+     "id": "W1916691925",
+     "year": 2015,
+     "title": "Short-range interactions versus long-range correlations in bird flocks",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "bird flocks",
+      "collective motion",
+      "velocity correlations",
+      "short-range interactions",
+      "long-range correlations"
+     ]
+    },
+    {
+     "id": "W2046793438",
+     "year": 2013,
+     "title": "Bidirectional Sorting of Self-Propelled Microswimmers in the Presence of Asymmetric Barriers",
+     "topic": "Micro and Nano Robotics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-propelled microswimmers",
+      "flocking",
+      "Vicsek model",
+      "asymmetric barriers",
+      "steric interactions"
+     ]
+    },
+    {
+     "id": "W4230141716",
+     "year": 2018,
+     "title": "Two Poems",
+     "topic": "Poetry Analysis and Criticism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "contemporary Chinese poetry",
+      "personal poetics",
+      "authenticity in poetry",
+      "Misty Poetry",
+      "depressive realism"
+     ]
+    },
+    {
+     "id": "W4210700451",
+     "year": 2019,
+     "title": "Hybrid Starling Social Spider Algorithm for Energy and Load Aware Task Scheduling in Cloud Computing",
+     "topic": "Cloud Computing and Resource Management",
+     "field": "Computer Science",
+     "keywords": [
+      "task scheduling",
+      "cloud computing",
+      "energy efficiency",
+      "load balancing",
+      "social spider algorithm"
+     ]
+    },
+    {
+     "id": "W3004410354",
+     "year": 2020,
+     "title": "Consensus-Based Optimization on the Sphere I: Well-Posedness and Mean-Field Limit",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "consensus-based optimization",
+      "non-convex optimization",
+      "sphere",
+      "well-posedness",
+      "mean-field limit"
+     ]
+    },
+    {
+     "id": "W3095565034",
+     "year": 2020,
+     "title": "Dry Active Matter Exhibits a Self-Organized Cross Sea Phase",
+     "topic": "Micro and Nano Robotics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Vicsek model",
+      "self-propelled particles",
+      "active matter",
+      "polar order",
+      "phase separation"
+     ]
+    },
+    {
+     "id": "W3021678593",
+     "year": 2020,
+     "title": "Inferring the Dynamics of Underdamped Stochastic Systems",
+     "topic": "stochastic dynamics and bifurcation",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "stochastic dynamics",
+      "inverse problems",
+      "cell migration",
+      "alignment interactions",
+      "measurement error"
+     ]
+    },
+    {
+     "id": "W2141597435",
+     "year": 2007,
+     "title": "A hybrid method for optimization (discrete PSO + CLA)",
+     "topic": "Metaheuristic Optimization Algorithms Research",
+     "field": "Computer Science",
+     "keywords": [
+      "discrete particle swarm optimization",
+      "cellular learning automata",
+      "hybrid optimization algorithm",
+      "premature convergence",
+      "local optima avoidance"
+     ]
+    },
+    {
+     "id": "W2413940261",
+     "year": 2015,
+     "title": "Dynamic clustering of driven colloidal particles on a circular path",
+     "topic": "Micro and Nano Robotics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "circular path",
+      "optical vortices",
+      "collective motion",
+      "dynamic clustering",
+      "hydrodynamic interactions"
+     ]
+    },
+    {
+     "id": "W4414847292",
+     "year": 2025,
+     "title": "Belonging and refueling: Group dynamics in foraging flocks",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "collective motion",
+      "foraging flocks",
+      "social cohesion",
+      "phase transitions",
+      "switching behavior"
+     ]
+    },
+    {
+     "id": "W7116602859",
+     "year": 2025,
+     "title": "Principles of tissue self-organization : differential contractility and collective aggregation",
+     "topic": "Cellular Mechanics and Interactions",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "tissue self-organization",
+      "cell segregation",
+      "active matter",
+      "coagulation theory",
+      "self-propelled particles"
+     ]
+    },
+    {
+     "id": "W2028137471",
+     "year": 2012,
+     "title": "Selfish-herd behaviour of sheep under threat",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "flocking",
+      "collective behavior",
+      "sheep",
+      "herding dogs",
+      "predation risk"
+     ]
+    },
+    {
+     "id": "W4382467400",
+     "year": 2023,
+     "title": "Geometry-induced dynamics of confined chiral active matter",
+     "topic": "Micro and Nano Robotics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "chiral active matter",
+      "self-propelled particles",
+      "collective motion",
+      "rotational symmetry breaking",
+      "pattern formation"
+     ]
+    },
+    {
+     "id": "W7113334621",
+     "year": 2013,
+     "title": "Kollektiivisen liikkeen ohjaaminen",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "collective motion",
+      "Vicsek model",
+      "flocking",
+      "agent-based modeling",
+      "swarm control"
+     ]
+    },
+    {
+     "id": "W3035938396",
+     "year": 2020,
+     "title": "The relationship between personality and the collective motion of schooling fish",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "personality",
+      "collective motion",
+      "fish schooling",
+      "boldness",
+      "sociability"
+     ]
+    },
+    {
+     "id": "W4402953542",
+     "year": 2024,
+     "title": "Phase behaviors and dynamics of active particle systems in double-well potential",
+     "topic": "Micro and Nano Robotics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "active particles",
+      "self-propelled particles",
+      "double-well potential",
+      "asymmetric potential",
+      "flocking"
+     ]
+    },
+    {
+     "id": "W7202286810",
+     "year": 2026,
+     "title": "Group and Network Impacts on Collective Behavior (Data, R code and READMEs)",
+     "topic": "Insect and Arachnid Ecology and Behavior",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "Apis mellifera",
+      "group size",
+      "social networks",
+      "collective behavior",
+      "social coordination"
+     ]
+    },
+    {
+     "id": "W2901555207",
+     "year": 2018,
+     "title": "Enhanced Removal of Toxic Heavy Metals Using Swarming Biohybrid Adsorbents",
+     "topic": "Adsorption and biosorption for pollutant removal",
+     "field": "Environmental Science",
+     "keywords": [
+      "heavy metal removal",
+      "Fe3O4 magnetic nanoparticles",
+      "fungal spores",
+      "hydrothermal treatment",
+      "lead adsorption"
+     ]
+    },
+    {
+     "id": "W2055427159",
+     "year": 2013,
+     "title": "HYDRODYNAMICS OF THE KURAMOTO–VICSEK MODEL OF ROTATING SELF-PROPELLED PARTICLES",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "self-propelled particles",
+      "collective rotation",
+      "synchronization",
+      "local alignment",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W7207840076",
+     "year": 2026,
+     "title": "Active Quantum Matter from Monitored Pure-State Dynamics",
+     "topic": "Quantum many-body systems",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Luttinger liquid",
+      "measurement-induced dynamics",
+      "quantum correlations",
+      "Kosterlitz-Thouless transition",
+      "short-range correlations"
+     ]
+    },
+    {
+     "id": "W2109541537",
+     "year": 2008,
+     "title": "Habitat affects escape behaviour and alarm calling in Common StarlingsSturnus vulgaris",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Sturnus vulgaris",
+      "escape behavior",
+      "alarm calling",
+      "habitat structure",
+      "predator detection"
+     ]
+    },
+    {
+     "id": "W2513526535",
+     "year": 2015,
+     "title": "Collective Motions of Fluidic Auto-Propulsive Particle by Vortex Pair Model",
+     "topic": "Micro and Nano Robotics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "collective motion",
+      "self-propelled particles",
+      "flappers",
+      "animal aggregation",
+      "flocking"
+     ]
+    },
+    {
+     "id": "W4320063430",
+     "year": 2022,
+     "title": "Review for \"Visual processing and collective motion-related decision-making in desert locusts\"",
+     "topic": "Neurobiology and Insect Physiology Research",
+     "field": "Neuroscience",
+     "keywords": [
+      "Schistocerca gregaria",
+      "visual processing",
+      "collective motion",
+      "decision-making",
+      "swarming"
+     ]
+    },
+    {
+     "id": "W4386306531",
+     "year": 2023,
+     "title": "Swarming Multifunctional Heater–Thermometer Nanorobots for Precise Feedback Hyperthermia Delivery",
+     "topic": "Micro and Nano Robotics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "nanorobots",
+      "photothermal hyperthermia",
+      "Fe3O4 magnetic nanoparticles",
+      "thermosensitive hydrogel",
+      "rotating magnetic field"
+     ]
+    }
+   ]
+  }
+ },
+ "((\"collective motion\" AND (animal OR animals OR bird OR birds OR fish OR flock OR flocks OR flocking OR herd OR herds OR swarm OR swarms OR swarming OR locust OR locusts OR insects OR \"self-propelled\" OR Vicsek OR midges)) OR \"collective animal behavior\" OR \"collective animal behaviour\" OR ((\"collective behavior\" OR \"collective behaviour\") AND (\"fish schools\" OR \"animal groups\" OR \"bird flocks\")) OR \"Vicsek model\" OR \"Vicsek-type\" OR \"Toner-Tu\" OR (\"self-propelled particles\" AND (flocking OR Vicsek OR \"collective motion\")) OR (flocking AND (\"self-propelled\" OR Vicsek OR \"phase transition\" OR \"collective motion\" OR \"animal groups\"))) NOT (\"swarm robotics\" OR \"multi-agent\" OR multiagent OR \"multi-robot\" OR robots OR robot OR UAV OR UAVs OR drones OR nucleon OR nucleons OR \"particle swarm\" OR \"bee colony\" OR \"swarm intelligence\" OR \"swarm optimization\" OR \"autonomous agents\" OR \"mobile agents\" OR \"formation control\" OR nanorobots OR nanorobot OR microrobots OR microrobot OR microrobotic OR \"consensus-based optimization\")": {
+  "to1979": {
+   "n": 3,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"Toner-Tu\" OR stemmed \"Vicsek model\" OR stemmed \"Vicsek-type\" OR stemmed \"collective animal behavior\" OR stemmed \"collective animal behaviour\" OR (stemmed \"collective motion\" AND (Vicsek OR stemmed \"self-propelled\" OR animal OR animals OR bird OR birds OR fish OR flock OR flocking OR flocks OR herd OR herds OR insects OR locust OR locusts OR midges OR swarm OR swarming OR swarms)) OR (stemmed \"self-propelled particles\" AND (Vicsek OR stemmed \"collective motion\" OR flocking)) OR (flocking AND (Vicsek OR stemmed \"animal groups\" OR stemmed \"collective motion\" OR stemmed \"phase transition\" OR stemmed \"self-propelled\")) OR ((stemmed \"animal groups\" OR stemmed \"bird flocks\" OR stemmed \"fish schools\") AND (stemmed \"collective behavior\" OR stemmed \"collective behaviour\"))) NOT (UAV OR UAVs OR stemmed \"autonomous agents\" OR stemmed \"bee colony\" OR stemmed \"consensus-based optimization\" OR stemmed \"formation control\" OR stemmed \"mobile agents\" OR stemmed \"multi-agent\" OR stemmed \"multi-robot\" OR stemmed \"particle swarm\" OR stemmed \"swarm intelligence\" OR stemmed \"swarm optimization\" OR stemmed \"swarm robotics\" OR drones OR microrobot OR microrobotic OR microrobots OR multiagent OR nanorobot OR nanorobots OR nucleon OR nucleons OR robot OR robots));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4232771829",
+     "year": 1969,
+     "title": "Microwave ICs—I. New problems, but newer solutions",
+     "topic": "Microwave Engineering and Waveguides",
+     "field": "Engineering",
+     "keywords": [
+      "collective motion",
+      "surf scoter",
+      "Melanitta perspicillata",
+      "flocking",
+      "repolarization"
+     ]
+    },
+    {
+     "id": "W2088349864",
+     "year": 1972,
+     "title": "Kluane National Park, Yukon territory",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "individual heterogeneity",
+      "phenotypic variability",
+      "collective behavior",
+      "animal sociality",
+      "group structure"
+     ]
+    },
+    {
+     "id": "W4235563624",
+     "year": 1969,
+     "title": "Getting beneath the surface of multilayer integrated circuits",
+     "topic": "Integrated Circuits and Semiconductor Failure Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "collective motion",
+      "polarization",
+      "surf scoter",
+      "Melanitta perspicillata",
+      "flocking"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"Toner-Tu\" OR stemmed \"Vicsek model\" OR stemmed \"Vicsek-type\" OR stemmed \"collective animal behavior\" OR stemmed \"collective animal behaviour\" OR (stemmed \"collective motion\" AND (Vicsek OR stemmed \"self-propelled\" OR animal OR animals OR bird OR birds OR fish OR flock OR flocking OR flocks OR herd OR herds OR insects OR locust OR locusts OR midges OR swarm OR swarming OR swarms)) OR (stemmed \"self-propelled particles\" AND (Vicsek OR stemmed \"collective motion\" OR flocking)) OR (flocking AND (Vicsek OR stemmed \"animal groups\" OR stemmed \"collective motion\" OR stemmed \"phase transition\" OR stemmed \"self-propelled\")) OR ((stemmed \"animal groups\" OR stemmed \"bird flocks\" OR stemmed \"fish schools\") AND (stemmed \"collective behavior\" OR stemmed \"collective behaviour\"))) NOT (UAV OR UAVs OR stemmed \"autonomous agents\" OR stemmed \"bee colony\" OR stemmed \"consensus-based optimization\" OR stemmed \"formation control\" OR stemmed \"mobile agents\" OR stemmed \"multi-agent\" OR stemmed \"multi-robot\" OR stemmed \"particle swarm\" OR stemmed \"swarm intelligence\" OR stemmed \"swarm optimization\" OR stemmed \"swarm robotics\" OR drones OR microrobot OR microrobotic OR microrobots OR multiagent OR nanorobot OR nanorobots OR nucleon OR nucleons OR robot OR robots));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4214927686",
+     "year": 1984,
+     "title": "Books Received",
+     "topic": "Ecology and Vegetation Dynamics Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "species account",
+      "herpetofauna",
+      "mammals",
+      "birds",
+      "insects"
+     ]
+    },
+    {
+     "id": "W2555508161",
+     "year": 1990,
+     "title": "BIRDS OF DHARMAPURI DIS''fRICT, TAMILNADU, INDIA",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "Dharmapuri district",
+      "avifauna",
+      "bird species checklist",
+      "resident birds",
+      "winter visitors"
+     ]
+    },
+    {
+     "id": "W2125978483",
+     "year": 1999,
+     "title": "Alternating steady state in one-dimensional flocking",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "flocking",
+      "one-dimensional lattice model",
+      "nonequilibrium phase transitions",
+      "spontaneous symmetry breaking",
+      "condensate phase"
+     ]
+    },
+    {
+     "id": "W2089485478",
+     "year": 1996,
+     "title": "ORIENTATION-INDUCED PATTERN FORMATION: SWARM DYNAMICS IN A LATTICE-GAS AUTOMATON MODEL",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "pattern formation",
+      "collective motion",
+      "orientation dynamics",
+      "aggregation patterns",
+      "nonlocal interactions"
+     ]
+    },
+    {
+     "id": "W2159815929",
+     "year": 1986,
+     "title": "BEEFMAN: COMPUTER SYSTEMS FOR EVALUATING MANAGEMENT OPTIONS FOR BEEF CATTLE IN NORTHERN AUSTRALIA",
+     "topic": "Livestock Farming and Management",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "replacement policy",
+      "mortality rates",
+      "reproductive rate",
+      "grass-legume mixtures",
+      "forage crops"
+     ]
+    },
+    {
+     "id": "W1522727408",
+     "year": 1997,
+     "title": "Animal Groups in Three Dimensions",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "animal collective behavior",
+      "collective motion",
+      "fish schools",
+      "bird flocks",
+      "insect swarms"
+     ]
+    },
+    {
+     "id": "W2020982711",
+     "year": 1989,
+     "title": "Collective patterns and decision-making",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "collective behavior",
+      "decision-making",
+      "social insects",
+      "animal groups",
+      "schooling behavior"
+     ]
+    },
+    {
+     "id": "W2024747931",
+     "year": 1994,
+     "title": "Self-organizing Dynamic Model of Fish Schooling",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "fish schooling",
+      "collective motion",
+      "self-organization",
+      "polarization",
+      "order-disorder transition"
+     ]
+    },
+    {
+     "id": "W4232003346",
+     "year": 1996,
+     "title": "Oligochaeta and Aphanoneura in ancient lakes: a review",
+     "topic": "Invertebrate Taxonomy and Ecology",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "Oligochaeta",
+      "ancient lakes",
+      "endemic fauna",
+      "Lake Baikal",
+      "Lake Tanganyika"
+     ]
+    },
+    {
+     "id": "W1553267721",
+     "year": 1997,
+     "title": "Perspectives on sensory integration systems: Problems, opportunities, and predictions",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "animal group dynamics",
+      "animal aggregation",
+      "schooling behavior",
+      "flocking",
+      "predator-prey interactions"
+     ]
+    },
+    {
+     "id": "W2516623418",
+     "year": 1999,
+     "title": "Collective animal behaviour.",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "animal collective behavior",
+      "animal social behavior",
+      "group behavior"
+     ]
+    },
+    {
+     "id": "W2037694127",
+     "year": 1999,
+     "title": "Principles of biological pattern formation: swarming and aggregation viewed as selforganization phenomena",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "biological pattern formation",
+      "self-organization",
+      "collective motion",
+      "cell aggregation",
+      "myxobacteria"
+     ]
+    },
+    {
+     "id": "W2112737456",
+     "year": 1990,
+     "title": "Respiratory sequelae and lung function after whooping cough in infancy.",
+     "topic": "Bacterial Infections and Vaccines",
+     "field": "Immunology and Microbiology",
+     "keywords": [
+      "pertussis",
+      "pulmonary sequelae",
+      "lung function",
+      "infancy"
+     ]
+    },
+    {
+     "id": "W1999082240",
+     "year": 1995,
+     "title": "A one-dimensional model of trail propagation by army ants",
+     "topic": "Evacuation and Crowd Dynamics",
+     "field": "Engineering",
+     "keywords": [
+      "army ants",
+      "trail formation",
+      "collective motion",
+      "pheromone trails",
+      "traveling wave solutions"
+     ]
+    },
+    {
+     "id": "W1998632207",
+     "year": 1996,
+     "title": "Oligochaeta and Aphanoneura in ancient lakes: a review",
+     "topic": "Invertebrate Taxonomy and Ecology",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "Oligochaeta",
+      "ancient lakes",
+      "endemic fauna",
+      "Lake Baikal",
+      "Lake Tanganyika"
+     ]
+    },
+    {
+     "id": "W64634856",
+     "year": 1986,
+     "title": "Methods for The Recording of Behavioural Frequencies",
+     "topic": "Animal Behavior and Welfare Studies",
+     "field": "Veterinary",
+     "keywords": [
+      "continuous recording",
+      "flock behavior",
+      "viewing distance"
+     ]
+    },
+    {
+     "id": "W1968367630",
+     "year": 1983,
+     "title": "Heuristic definitions of fish shoaling behaviour",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "fish schooling",
+      "collective behavior",
+      "shoaling behaviour",
+      "predation risk",
+      "predator attack"
+     ]
+    },
+    {
+     "id": "W1945132399",
+     "year": 1993,
+     "title": "Kinetic Theory of Fish Schooling(Mathematical Topics in Biology)",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "fish schooling",
+      "collective motion",
+      "kinetic theory",
+      "polarization",
+      "spontaneous pattern formation"
+     ]
+    },
+    {
+     "id": "W2090034886",
+     "year": 1991,
+     "title": "A response to “ignorance, myopia, and naiveté in computer vision systems” by R. C. Jain and T. O. Binford",
+     "topic": "Advanced Vision and Imaging",
+     "field": "Computer Science",
+     "keywords": [
+      "bird flocking",
+      "animal collective behavior",
+      "Sturnidae",
+      "aerial display",
+      "flock density"
+     ]
+    },
+    {
+     "id": "W1835749370",
+     "year": 1997,
+     "title": "Trail following as an adaptable mechanism for popular behavior",
+     "topic": "Evacuation and Crowd Dynamics",
+     "field": "Engineering",
+     "keywords": [
+      "trail following",
+      "trail marking",
+      "collective behavior",
+      "ant behavior",
+      "social insects"
+     ]
+    },
+    {
+     "id": "W2037572788",
+     "year": 1997,
+     "title": "Mean-Field Analysis of a Dynamical Phase Transition in a Cellular Automaton Model for Collective Motion",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "dynamical phase transitions",
+      "cellular automata model",
+      "collective motion",
+      "swarming",
+      "random walkers"
+     ]
+    },
+    {
+     "id": "W4245470014",
+     "year": 1996,
+     "title": "Keyword index",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "animal collective behavior",
+      "group decision making",
+      "swarming",
+      "school education",
+      "flocking"
+     ]
+    },
+    {
+     "id": "W2053612859",
+     "year": 1996,
+     "title": "Formation of complex bacterial colonies via self-generated vortices",
+     "topic": "Micro and Nano Robotics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "bacterial colony formation",
+      "collective motion",
+      "Bacillus subtilis",
+      "multicellular behavior",
+      "nutrient diffusion"
+     ]
+    },
+    {
+     "id": "W2090465694",
+     "year": 1999,
+     "title": "Collective Motion of Self-Propelled Particles: Kinetic Phase Transition in One Dimension",
+     "topic": "Micro and Nano Robotics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-propelled particles",
+      "collective motion",
+      "kinetic phase transition",
+      "spontaneous symmetry breaking",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W2063134919",
+     "year": 1995,
+     "title": "Long-Range Order in a Two-Dimensional Dynamical XY Model: How Birds Fly Together",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "long-range order",
+      "collective motion",
+      "flocking",
+      "birds",
+      "scaling exponents"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"Toner-Tu\" OR stemmed \"Vicsek model\" OR stemmed \"Vicsek-type\" OR stemmed \"collective animal behavior\" OR stemmed \"collective animal behaviour\" OR (stemmed \"collective motion\" AND (Vicsek OR stemmed \"self-propelled\" OR animal OR animals OR bird OR birds OR fish OR flock OR flocking OR flocks OR herd OR herds OR insects OR locust OR locusts OR midges OR swarm OR swarming OR swarms)) OR (stemmed \"self-propelled particles\" AND (Vicsek OR stemmed \"collective motion\" OR flocking)) OR (flocking AND (Vicsek OR stemmed \"animal groups\" OR stemmed \"collective motion\" OR stemmed \"phase transition\" OR stemmed \"self-propelled\")) OR ((stemmed \"animal groups\" OR stemmed \"bird flocks\" OR stemmed \"fish schools\") AND (stemmed \"collective behavior\" OR stemmed \"collective behaviour\"))) NOT (UAV OR UAVs OR stemmed \"autonomous agents\" OR stemmed \"bee colony\" OR stemmed \"consensus-based optimization\" OR stemmed \"formation control\" OR stemmed \"mobile agents\" OR stemmed \"multi-agent\" OR stemmed \"multi-robot\" OR stemmed \"particle swarm\" OR stemmed \"swarm intelligence\" OR stemmed \"swarm optimization\" OR stemmed \"swarm robotics\" OR drones OR microrobot OR microrobotic OR microrobots OR multiagent OR nanorobot OR nanorobots OR nucleon OR nucleons OR robot OR robots));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1916691925",
+     "year": 2015,
+     "title": "Short-range interactions versus long-range correlations in bird flocks",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "bird flocks",
+      "collective motion",
+      "velocity correlations",
+      "short-range interactions",
+      "long-range correlations"
+     ]
+    },
+    {
+     "id": "W2046793438",
+     "year": 2013,
+     "title": "Bidirectional Sorting of Self-Propelled Microswimmers in the Presence of Asymmetric Barriers",
+     "topic": "Micro and Nano Robotics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-propelled microswimmers",
+      "flocking",
+      "Vicsek model",
+      "asymmetric barriers",
+      "steric interactions"
+     ]
+    },
+    {
+     "id": "W3095565034",
+     "year": 2020,
+     "title": "Dry Active Matter Exhibits a Self-Organized Cross Sea Phase",
+     "topic": "Micro and Nano Robotics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Vicsek model",
+      "self-propelled particles",
+      "active matter",
+      "polar order",
+      "phase separation"
+     ]
+    },
+    {
+     "id": "W3021678593",
+     "year": 2020,
+     "title": "Inferring the Dynamics of Underdamped Stochastic Systems",
+     "topic": "stochastic dynamics and bifurcation",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "stochastic dynamics",
+      "inverse problems",
+      "cell migration",
+      "alignment interactions",
+      "measurement error"
+     ]
+    },
+    {
+     "id": "W2141597435",
+     "year": 2007,
+     "title": "A hybrid method for optimization (discrete PSO + CLA)",
+     "topic": "Metaheuristic Optimization Algorithms Research",
+     "field": "Computer Science",
+     "keywords": [
+      "discrete particle swarm optimization",
+      "cellular learning automata",
+      "hybrid optimization algorithm",
+      "premature convergence",
+      "local optima avoidance"
+     ]
+    },
+    {
+     "id": "W2413940261",
+     "year": 2015,
+     "title": "Dynamic clustering of driven colloidal particles on a circular path",
+     "topic": "Micro and Nano Robotics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "circular path",
+      "optical vortices",
+      "collective motion",
+      "dynamic clustering",
+      "hydrodynamic interactions"
+     ]
+    },
+    {
+     "id": "W4414847292",
+     "year": 2025,
+     "title": "Belonging and refueling: Group dynamics in foraging flocks",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "collective motion",
+      "foraging flocks",
+      "social cohesion",
+      "phase transitions",
+      "switching behavior"
+     ]
+    },
+    {
+     "id": "W7116602859",
+     "year": 2025,
+     "title": "Principles of tissue self-organization : differential contractility and collective aggregation",
+     "topic": "Cellular Mechanics and Interactions",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "tissue self-organization",
+      "cell segregation",
+      "active matter",
+      "coagulation theory",
+      "self-propelled particles"
+     ]
+    },
+    {
+     "id": "W2028137471",
+     "year": 2012,
+     "title": "Selfish-herd behaviour of sheep under threat",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "flocking",
+      "collective behavior",
+      "sheep",
+      "herding dogs",
+      "predation risk"
+     ]
+    },
+    {
+     "id": "W4382467400",
+     "year": 2023,
+     "title": "Geometry-induced dynamics of confined chiral active matter",
+     "topic": "Micro and Nano Robotics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "chiral active matter",
+      "self-propelled particles",
+      "collective motion",
+      "rotational symmetry breaking",
+      "pattern formation"
+     ]
+    },
+    {
+     "id": "W7113334621",
+     "year": 2013,
+     "title": "Kollektiivisen liikkeen ohjaaminen",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "collective motion",
+      "Vicsek model",
+      "flocking",
+      "agent-based modeling",
+      "swarm control"
+     ]
+    },
+    {
+     "id": "W3035938396",
+     "year": 2020,
+     "title": "The relationship between personality and the collective motion of schooling fish",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "personality",
+      "collective motion",
+      "fish schooling",
+      "boldness",
+      "sociability"
+     ]
+    },
+    {
+     "id": "W4402953542",
+     "year": 2024,
+     "title": "Phase behaviors and dynamics of active particle systems in double-well potential",
+     "topic": "Micro and Nano Robotics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "active particles",
+      "self-propelled particles",
+      "double-well potential",
+      "asymmetric potential",
+      "flocking"
+     ]
+    },
+    {
+     "id": "W7202286810",
+     "year": 2026,
+     "title": "Group and Network Impacts on Collective Behavior (Data, R code and READMEs)",
+     "topic": "Insect and Arachnid Ecology and Behavior",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "Apis mellifera",
+      "group size",
+      "social networks",
+      "collective behavior",
+      "social coordination"
+     ]
+    },
+    {
+     "id": "W2055427159",
+     "year": 2013,
+     "title": "HYDRODYNAMICS OF THE KURAMOTO–VICSEK MODEL OF ROTATING SELF-PROPELLED PARTICLES",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "self-propelled particles",
+      "collective rotation",
+      "synchronization",
+      "local alignment",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W7207840076",
+     "year": 2026,
+     "title": "Active Quantum Matter from Monitored Pure-State Dynamics",
+     "topic": "Quantum many-body systems",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Luttinger liquid",
+      "measurement-induced dynamics",
+      "quantum correlations",
+      "Kosterlitz-Thouless transition",
+      "short-range correlations"
+     ]
+    },
+    {
+     "id": "W2513526535",
+     "year": 2015,
+     "title": "Collective Motions of Fluidic Auto-Propulsive Particle by Vortex Pair Model",
+     "topic": "Micro and Nano Robotics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "collective motion",
+      "self-propelled particles",
+      "flappers",
+      "animal aggregation",
+      "flocking"
+     ]
+    },
+    {
+     "id": "W4320063430",
+     "year": 2022,
+     "title": "Review for \"Visual processing and collective motion-related decision-making in desert locusts\"",
+     "topic": "Neurobiology and Insect Physiology Research",
+     "field": "Neuroscience",
+     "keywords": [
+      "Schistocerca gregaria",
+      "visual processing",
+      "collective motion",
+      "decision-making",
+      "swarming"
+     ]
+    },
+    {
+     "id": "W2414859589",
+     "year": 2015,
+     "title": "Bifurcation phenomena of two self-propelled camphor disks on an annular field depending on system length",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "self-propelled particles",
+      "mode bifurcation",
+      "synchronization",
+      "collective motion",
+      "reaction-diffusion systems"
+     ]
+    },
+    {
+     "id": "W4400412590",
+     "year": 2024,
+     "title": "Integrating Diverse Evolutionary Patterns of Collective Animal Behaviours into a Unified Selfish Herd Model",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "animal collective behavior",
+      "evolutionary patterns",
+      "unified model",
+      "animal evolution",
+      "predator-prey interactions"
+     ]
+    },
+    {
+     "id": "W4407840816",
+     "year": 2025,
+     "title": "Emergent flocking in mixtures of antialigning self-propelled particles",
+     "topic": "Micro and Nano Robotics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "flocking",
+      "self-propelled particles",
+      "binary mixtures",
+      "interspecies interactions",
+      "polar order"
+     ]
+    },
+    {
+     "id": "W2067064165",
+     "year": 2006,
+     "title": "Statistical tests for analysing directed movement of self-organising animal groups",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "directional data",
+      "collective motion",
+      "animal group movement",
+      "Apis mellifera",
+      "social interaction"
+     ]
+    },
+    {
+     "id": "W4321593484",
+     "year": 2023,
+     "title": "Molecular chaos in dense active systems",
+     "topic": "Micro and Nano Robotics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "molecular chaos",
+      "active matter",
+      "self-propelled particles",
+      "collision avoidance",
+      "many-body interactions"
+     ]
+    },
+    {
+     "id": "W2989953592",
+     "year": 2019,
+     "title": "The Role of Individual Heterogeneity in Collective Animal Behaviour",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "individual heterogeneity",
+      "animal collective behavior",
+      "social grouping",
+      "phenotypic variability",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W2305066384",
+     "year": 2009,
+     "title": "Modeling collective motion in animal groups : from mathematical analysis to field data",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "collective motion",
+      "animal group dynamics",
+      "Lagrangian model",
+      "existence of solutions",
+      "stability analysis"
+     ]
+    }
+   ]
+  }
+ }
+}

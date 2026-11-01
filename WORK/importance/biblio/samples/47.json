@@ -1,0 +1,1497 @@
+{
+ "\"assemblage theory\" OR \"new materialism\" OR \"new materialisms\" OR \"new materialist\" OR \"agential realism\" OR \"vibrant matter\" OR \"material feminism\" OR \"feminist new materialism\"": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"agential realism\" OR stemmed \"assemblage theory\" OR stemmed \"feminist new materialism\" OR stemmed \"material feminism\" OR stemmed \"new materialism\" OR stemmed \"new materialisms\" OR stemmed \"new materialist\" OR stemmed \"vibrant matter\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W612854576",
+     "year": 1970,
+     "title": "A Religion for the New Materialism",
+     "topic": "Study and Philosophy of Religion",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "materialism",
+      "science and religion",
+      "philosophy of religion",
+      "atheism"
+     ]
+    },
+    {
+     "id": "W2552417654",
+     "year": 1922,
+     "title": "Pragmatism and the New Materialism",
+     "topic": "Pragmatism in Philosophy and Education",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "pragmatism",
+      "new materialism",
+      "materialism",
+      "philosophy of mind",
+      "philosophy of science"
+     ]
+    },
+    {
+     "id": "W2418594071",
+     "year": 1975,
+     "title": "Selection of chlortetracycline-resistant strain of Coxiella burnetii.",
+     "topic": "Vector-borne infectious diseases",
+     "field": "Immunology and Microbiology",
+     "keywords": [
+      "Coxiella burnetii",
+      "antibiotic resistance",
+      "bacterial strain selection",
+      "Q fever"
+     ]
+    },
+    {
+     "id": "W2486265631",
+     "year": 1890,
+     "title": "The new materialism : dictatorial scientific utterances and the decline of thought / by Lionel S. Beale.",
+     "topic": "Marxism and Critical Theory",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "new materialism",
+      "scientism",
+      "scientific authority",
+      "critique of science",
+      "philosophy of science"
+     ]
+    },
+    {
+     "id": "W4235800523",
+     "year": 1872,
+     "title": "Max Muller on Darwin's Philosophy of Language *",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "Max Müller",
+      "Charles Darwin",
+      "origin of language",
+      "The Descent of Man",
+      "materialism and idealism"
+     ]
+    },
+    {
+     "id": "W4248744941",
+     "year": 1970,
+     "title": "The New Materialism",
+     "topic": "Marxism and Critical Theory",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "materialism",
+      "theory of matter",
+      "modern physics",
+      "philosophy of physics",
+      "metaphysics of matter"
+     ]
+    },
+    {
+     "id": "W3027690858",
+     "year": 1922,
+     "title": "The New Materialism",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "new materialism",
+      "materialism",
+      "philosophy of mind",
+      "ontology of objects"
+     ]
+    },
+    {
+     "id": "W7204355925",
+     "year": 1965,
+     "title": "Notes on proletarian literature",
+     "topic": "Russian Literature and Bakhtin Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "proletarian literature",
+      "Czech literature",
+      "literary circles",
+      "Devětsil",
+      "postwar generation"
+     ]
+    },
+    {
+     "id": "W2195075619",
+     "year": 1963,
+     "title": "Man and His Alienation",
+     "topic": "Marxism and Critical Theory",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "alienation",
+      "human alienation",
+      "Karl Marx",
+      "Friedrich Engels",
+      "private property"
+     ]
+    },
+    {
+     "id": "W2012830668",
+     "year": 1970,
+     "title": "Full Concreteness and the Re-Materialization of Matter",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "idealism",
+      "materialism",
+      "psychological constructs",
+      "sense impressions",
+      "equations"
+     ]
+    },
+    {
+     "id": "W4244018277",
+     "year": 1964,
+     "title": "Man and his Alienation",
+     "topic": "Marxism and Critical Theory",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "alienation",
+      "human alienation",
+      "private property",
+      "monetary economy",
+      "materialism"
+     ]
+    },
+    {
+     "id": "W4248405837",
+     "year": 1970,
+     "title": "Chip Power",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "Jane Bennett",
+      "vibrant matter",
+      "things",
+      "materiality",
+      "philosophy of technology"
+     ]
+    },
+    {
+     "id": "W2772562470",
+     "year": 1970,
+     "title": "Encountering Bodies, Prosthetics, and Bleeding: A Rhizomatic Arts-Based Inquiry",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "body",
+      "prosthetics",
+      "hemorrhage",
+      "posthumanism",
+      "new materialism"
+     ]
+    },
+    {
+     "id": "W4234614318",
+     "year": 1967,
+     "title": "Full Concreteness and the Re-Materialization of Matter",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "idealism",
+      "materialism",
+      "psychological constructs",
+      "sense impressions",
+      "equations"
+     ]
+    },
+    {
+     "id": "W2439718602",
+     "year": 1921,
+     "title": "III.—The New Materialism",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "new materialism",
+      "materialism",
+      "philosophy of mind",
+      "mind-body problem"
+     ]
+    },
+    {
+     "id": "W1840429844",
+     "year": 1969,
+     "title": "Translating Indigenous Civic Ecologies",
+     "topic": "Art, Politics, and Modernism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "new materialism",
+      "settler colonialism",
+      "indigenous knowledge",
+      "relationality",
+      "care work"
+     ]
+    },
+    {
+     "id": "W2612042426",
+     "year": 1969,
+     "title": "The Deep End: Pedagogy, Poetry and the Public Pool",
+     "topic": "Artistic and Creative Research",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "new materialism",
+      "poetry",
+      "arts-based research",
+      "public swimming pools",
+      "public space"
+     ]
+    },
+    {
+     "id": "W2077749382",
+     "year": 1974,
+     "title": "The 'New Materialism' And The Sociology Of Knowledge",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "new materialism",
+      "sociology of knowledge",
+      "materialism",
+      "epistemology"
+     ]
+    },
+    {
+     "id": "W2802961212",
+     "year": 1970,
+     "title": "Enacting affirmative critique: exploring the conjunctions and overlaps among Actor-network theory and Feminist New Materialist methodologies",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "actor-network theory",
+      "feminist new materialism",
+      "critique",
+      "curriculum documents",
+      "preschool"
+     ]
+    },
+    {
+     "id": "W4248706871",
+     "year": 1963,
+     "title": "Quantum relaxation, the shape of lattice absorption and inelastic neutron scattering lines",
+     "topic": "Advanced Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "quantum relaxation",
+      "lattice absorption",
+      "inelastic neutron scattering",
+      "phonon linewidth",
+      "materialism"
+     ]
+    },
+    {
+     "id": "W648823460",
+     "year": 1970,
+     "title": "The New Materialism",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "new materialism",
+      "materialism",
+      "philosophy of materiality"
+     ]
+    },
+    {
+     "id": "W2032713208",
+     "year": 1901,
+     "title": "Theorems concerning positive definitions of finite assemblage and infinite assemblage",
+     "topic": "Advanced Topology and Set Theory",
+     "field": "Mathematics",
+     "keywords": [
+      "assemblage theory",
+      "undefined terms",
+      "Occam's razor",
+      "foundations of mathematics",
+      "mathematical infinity"
+     ]
+    },
+    {
+     "id": "W2205652020",
+     "year": 1953,
+     "title": "I. Christianity Versus Science: A Conflict of Ideas in Meiji Japan",
+     "topic": "Japanese History and Culture",
+     "field": "Social Sciences",
+     "keywords": [
+      "Japanese Christianity",
+      "Meiji period",
+      "science and religion",
+      "American Protestant missionaries",
+      "Westernization"
+     ]
+    },
+    {
+     "id": "W3008433517",
+     "year": 1979,
+     "title": "Neolithic macedonia. As reflected by excavation at Anza, southeast Yugoslavia",
+     "topic": "Archaeological and Geological Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "visibility analysis",
+      "assemblage theory",
+      "affordances",
+      "relationality",
+      "archaeological GIS"
+     ]
+    },
+    {
+     "id": "W2081238564",
+     "year": 1967,
+     "title": "THE NEW MATERIALISM",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "new materialism",
+      "materialism",
+      "philosophy of mind",
+      "philosophy of science"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"agential realism\" OR stemmed \"assemblage theory\" OR stemmed \"feminist new materialism\" OR stemmed \"material feminism\" OR stemmed \"new materialism\" OR stemmed \"new materialisms\" OR stemmed \"new materialist\" OR stemmed \"vibrant matter\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1983188369",
+     "year": 1999,
+     "title": "Interpreting ASEM: Interregionalism and the new materialism",
+     "topic": "Political Economy and Marxism",
+     "field": "Social Sciences",
+     "keywords": [
+      "interregionalism",
+      "new materialism",
+      "capitalist accumulation",
+      "counter-hegemonic politics",
+      "cultural pluralism"
+     ]
+    },
+    {
+     "id": "W395129160",
+     "year": 1986,
+     "title": "Marx ' New Materialism--Reading The German Ideology",
+     "topic": "Marxism and Critical Theory",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Karl Marx",
+      "The German Ideology",
+      "new materialism",
+      "materialism",
+      "Marxist theory"
+     ]
+    },
+    {
+     "id": "W134683905",
+     "year": 1985,
+     "title": "A political geography of community Europe",
+     "topic": "Marxism and Critical Theory",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "political geography",
+      "Marxism",
+      "new materialism",
+      "historical materialism",
+      "class struggle"
+     ]
+    },
+    {
+     "id": "W1488074771",
+     "year": 1992,
+     "title": "Performing Politics: Propaganda, Parody and a Women's Parliament",
+     "topic": "Theatre and Performance Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "women's drama",
+      "feminist theatre",
+      "suffragism",
+      "suffragettes",
+      "theatrical parody"
+     ]
+    },
+    {
+     "id": "W2149189686",
+     "year": 1987,
+     "title": "Class and Patriarchy as Competing Paradigms for the Study of Middle Eastern Women",
+     "topic": "Islamic Studies and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "Middle Eastern women",
+      "class analysis",
+      "patriarchy",
+      "Marxism and feminism",
+      "social reproduction"
+     ]
+    },
+    {
+     "id": "W38442709",
+     "year": 1997,
+     "title": "Theory and craft : a case study of the Kootenay Christmas Faire",
+     "topic": "Crafts, Textile, and Design",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "crafts",
+      "craft theory",
+      "modernism",
+      "material feminism"
+     ]
+    },
+    {
+     "id": "W1024409542",
+     "year": 1991,
+     "title": "The Geographical Vision and the Popular Order of Disciplines, 1848–1870",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "history of geography",
+      "worldview",
+      "new materialism",
+      "middle class",
+      "Bildungsbürgertum"
+     ]
+    },
+    {
+     "id": "W196324087",
+     "year": 1992,
+     "title": "The Mind-Body Problem",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "mind-body problem",
+      "mental states",
+      "brain states",
+      "mind-brain identity",
+      "new materialism"
+     ]
+    },
+    {
+     "id": "W4256477144",
+     "year": 1992,
+     "title": "Performing Politics: Propaganda, Parody and a Women's Parliament",
+     "topic": "Theatre and Performance Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "women's drama",
+      "feminist theatre",
+      "suffragism",
+      "suffragettes",
+      "theatrical parody"
+     ]
+    },
+    {
+     "id": "W2013911403",
+     "year": 1981,
+     "title": "Some Crucial Issues of Mind-Body Monism",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "mind-body problem",
+      "monism",
+      "sentience",
+      "consciousness",
+      "physicalism"
+     ]
+    },
+    {
+     "id": "W2803519065",
+     "year": 1998,
+     "title": "Summa Theologiae: Sharpening up Theology",
+     "topic": "Study and Philosophy of Religion",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "existence of God",
+      "Richard Swinburne",
+      "Keith Ward",
+      "new materialism",
+      "atheism"
+     ]
+    },
+    {
+     "id": "W2118211786",
+     "year": 1998,
+     "title": "The New Materialism? The Challenge of Consumption",
+     "topic": "Consumer Behavior in Brand Consumption and Identification",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "consumerism",
+      "consumption",
+      "materialism",
+      "customer experience",
+      "taste"
+     ]
+    },
+    {
+     "id": "W2059784035",
+     "year": 1994,
+     "title": "Landscape architecture and landscape planning in Europe: developments in education and the need for a theoretical basis",
+     "topic": "Landscape and Cultural Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "landscape architecture education",
+      "landscape planning education",
+      "landscape architecture history",
+      "therapeutic landscapes",
+      "hot-air bath"
+     ]
+    },
+    {
+     "id": "W4231614249",
+     "year": 1984,
+     "title": "Comparative political studies",
+     "topic": "Marxism and Critical Theory",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Karl Marx",
+      "Friedrich Engels",
+      "new materialism",
+      "historical materialism",
+      "class struggle"
+     ]
+    },
+    {
+     "id": "W2051104310",
+     "year": 1980,
+     "title": "The new materialism in marxist aesthetics",
+     "topic": "Marxism and Critical Theory",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "new materialism",
+      "Marxist aesthetics",
+      "materialism",
+      "philosophy of art",
+      "Marxist theory"
+     ]
+    },
+    {
+     "id": "W632688430",
+     "year": 1990,
+     "title": "Social Semiotics As Praxis: Text, Social Meaning Making, and Nabokov's Ada",
+     "topic": "Vladimir Nabokov Literary Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "social semiotics",
+      "praxis",
+      "Vladimir Nabokov",
+      "social construction of meaning",
+      "contextual dynamics"
+     ]
+    },
+    {
+     "id": "W656913077",
+     "year": 1999,
+     "title": "Feminism and Christian tradition: an annotated bibliography and critical introduction to the literature",
+     "topic": "Theological Perspectives and Practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "feminism",
+      "Christian tradition",
+      "feminist theology",
+      "womanist theology",
+      "women's religious leadership"
+     ]
+    },
+    {
+     "id": "W1570034920",
+     "year": 1987,
+     "title": "High Touch the New Materialism In Design",
+     "topic": "Innovative Human-Technology Interaction",
+     "field": "Computer Science",
+     "keywords": [
+      "materialism",
+      "design",
+      "materiality",
+      "material culture"
+     ]
+    },
+    {
+     "id": "W2014495529",
+     "year": 1986,
+     "title": "Leibniz and Locke. A Study of the \"New Essays on Human Understanding\" (review)",
+     "topic": "Seventeenth-Century Political and Philosophical Thought",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Leibniz",
+      "John Locke",
+      "immaterialism",
+      "immortality of the soul",
+      "Socinianism"
+     ]
+    },
+    {
+     "id": "W4237433141",
+     "year": 1986,
+     "title": "Newsletter July, 1986",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "sociomateriality",
+      "agential realism",
+      "critical realism",
+      "organizational practices",
+      "theoretical foundations"
+     ]
+    },
+    {
+     "id": "W2133994684",
+     "year": 1984,
+     "title": "Possible causes and consequences of upper mantle decoupling and ophiolite displacement",
+     "topic": "Geological and Geochemical Analysis",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "lithosphere-asthenosphere boundary",
+      "overthrusting",
+      "granulite facies metamorphism",
+      "spreading centers"
+     ]
+    },
+    {
+     "id": "W2085851677",
+     "year": 1998,
+     "title": "Macromolecular assemblages Theory and simulation Web alert",
+     "topic": "Protein Structure and Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "macromolecular complexes",
+      "protein-protein interaction",
+      "molecular assembly"
+     ]
+    },
+    {
+     "id": "W2050241145",
+     "year": 1990,
+     "title": "A New Kind of Doctor: The General Practitioner's Part in the Health of the Community (review)",
+     "topic": "Primary Care and Health Outcomes",
+     "field": "Health Professions",
+     "keywords": [
+      "general practitioners",
+      "National Health Service",
+      "quality of care",
+      "inverse care law",
+      "health disparities"
+     ]
+    },
+    {
+     "id": "W1964919262",
+     "year": 1999,
+     "title": "Introduction: From the “New Ecology” to the New Ecologies",
+     "topic": "Anthropological Studies and Insights",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecological anthropology",
+      "new ecology",
+      "new materialism",
+      "idealism versus materialism",
+      "nature-culture dichotomy"
+     ]
+    },
+    {
+     "id": "W4206837977",
+     "year": 1998,
+     "title": "The New Materialism? The Challenge of Consumption",
+     "topic": "Consumer Behavior in Brand Consumption and Identification",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "new materialism",
+      "consumption",
+      "material culture",
+      "consumerism",
+      "materiality"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"agential realism\" OR stemmed \"assemblage theory\" OR stemmed \"feminist new materialism\" OR stemmed \"material feminism\" OR stemmed \"new materialism\" OR stemmed \"new materialisms\" OR stemmed \"new materialist\" OR stemmed \"vibrant matter\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3018079086",
+     "year": 2020,
+     "title": "Bio-poetics and the Dynamic Multiplicity of Bios: How Literature Challenges the Politics, Economics and Sciences of Life",
+     "topic": "Philosophical and Cultural Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biopoetics",
+      "biopolitics",
+      "bios",
+      "human exceptionalism",
+      "new materialism"
+     ]
+    },
+    {
+     "id": "W931635603",
+     "year": 2013,
+     "title": "Sewing an Account of Oneself: Materiality, Femininity, and Germanness in Larissa Boehning’s Lichte Stoffe",
+     "topic": "German Literature and Culture Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Germanness",
+      "Heimat",
+      "material feminism",
+      "femininity",
+      "hybridity"
+     ]
+    },
+    {
+     "id": "W2930332174",
+     "year": 2019,
+     "title": "Theorising Things, Building Worlds: Why the New Materialisms Deserve Literary Imagination",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "new materialism",
+      "non-human agency",
+      "thing-power",
+      "Jane Bennett",
+      "Bruno Latour"
+     ]
+    },
+    {
+     "id": "W4233019782",
+     "year": 2017,
+     "title": "Dinge, Leiblichkeit und Weltzugang. Fragen zur Ästhetik und Aisthesis von Kindheit und Jugend",
+     "topic": "Phenomenology and Existential Philosophy",
+     "field": "Psychology",
+     "keywords": [
+      "childhood",
+      "youth",
+      "aisthesis",
+      "embodiment",
+      "materiality"
+     ]
+    },
+    {
+     "id": "W2911837265",
+     "year": 2019,
+     "title": "Experimenting with creativity, immigration, language, power, and technology: a research agencement",
+     "topic": "Education and experiences of immigrants and refugees",
+     "field": "Social Sciences",
+     "keywords": [
+      "immigrant students",
+      "school experience",
+      "new materialism",
+      "Deleuze and Guattari",
+      "agencements"
+     ]
+    },
+    {
+     "id": "W2918450217",
+     "year": 2019,
+     "title": "The New Materialisms and Indigenous Theories of Non-Human Agency: Making the Case for Respectful Anti-Colonial Engagement",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "new materialism",
+      "Indigenous studies",
+      "non-human agency",
+      "agential realism",
+      "Karen Barad"
+     ]
+    },
+    {
+     "id": "W4409813165",
+     "year": 2024,
+     "title": "Experimental pedagogies: Towards strange and unknown regions of future coexistence",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "experimental pedagogy",
+      "new materialism",
+      "Gaia hypothesis",
+      "embodied cognition",
+      "affectivity"
+     ]
+    },
+    {
+     "id": "W4385079537",
+     "year": 2023,
+     "title": "BOOK REVIEW Manuel DeLanda, 2016, Assemblage Theory, Edinburgh, Edinburgh University Press. ISBN Paperback 9781474413633",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "assemblage theory",
+      "Manuel DeLanda",
+      "actor-network theory",
+      "philosophy of technology"
+     ]
+    },
+    {
+     "id": "W3127048742",
+     "year": 2020,
+     "title": "Thinking with Trans Now",
+     "topic": "Gender and Feminist Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "trans theory",
+      "racialization",
+      "empire",
+      "political economy",
+      "materiality"
+     ]
+    },
+    {
+     "id": "W7125647436",
+     "year": 2026,
+     "title": "Mapping People, Labor, and Movement in the First Decades (1788–1825) of Colonial Parramatta, Australia, with Historical Spatial Data Infrastructure",
+     "topic": "Historical and Cultural Archaeology Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "labor history",
+      "prison labor",
+      "settler colonialism",
+      "spatial networks",
+      "new materialism"
+     ]
+    },
+    {
+     "id": "W4286546128",
+     "year": 2021,
+     "title": "Interferences of the Multitude",
+     "topic": "Art, Technology, and Culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "arts-based research",
+      "new materialism",
+      "care ethics",
+      "feminist ethics",
+      "human-computer interaction"
+     ]
+    },
+    {
+     "id": "W4405875010",
+     "year": 2024,
+     "title": "Queer Literary Assemblages: Justin Torres’s Blackouts (2023)",
+     "topic": "Gender and Feminist Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "blackouts",
+      "assemblage theory",
+      "queer studies",
+      "queer literature",
+      "Deleuze and Guattari"
+     ]
+    },
+    {
+     "id": "W2888876279",
+     "year": 2018,
+     "title": "Sweetgrass Stories: Listening for Animate Land",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "sweetgrass",
+      "new materialism",
+      "Indigenous stories",
+      "medicinal plants",
+      "Robin Wall Kimmerer"
+     ]
+    },
+    {
+     "id": "W3173375161",
+     "year": 2021,
+     "title": "Orpheus in Pieces",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "shipwreck",
+      "Manukau Harbour",
+      "Royal Navy",
+      "new materialism",
+      "non-human agency"
+     ]
+    },
+    {
+     "id": "W4283268547",
+     "year": 2022,
+     "title": "Beyond Imperial Aesthetics: Theories of Art and Politics in East Asia",
+     "topic": "Cultural Studies and Colonialism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biopolitics",
+      "aesthetics",
+      "Giorgio Agamben",
+      "Michel Foucault",
+      "biopower"
+     ]
+    },
+    {
+     "id": "W4409990157",
+     "year": 2025,
+     "title": "Museum Ecologies",
+     "topic": "Museums and Cultural Heritage",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "museum collections",
+      "climate change",
+      "environmental humanities",
+      "new materialism",
+      "posthumanism"
+     ]
+    },
+    {
+     "id": "W4236966785",
+     "year": 2017,
+     "title": "Voicetracks",
+     "topic": "Sound Studies and Aurality",
+     "field": "Psychology",
+     "keywords": [
+      "voice",
+      "listening",
+      "new materialism",
+      "animal sounds",
+      "installation art"
+     ]
+    },
+    {
+     "id": "W7214842592",
+     "year": 2018,
+     "title": "Lightning, Frogs and Chaos. The Promise of Happiness of New Materialism or Why Trans* Materializations are Vital",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "Karen Barad",
+      "Susan Stryker",
+      "new materialism",
+      "quantum field theory",
+      "transgender studies"
+     ]
+    },
+    {
+     "id": "W3080546374",
+     "year": 2020,
+     "title": "Understanding how a learning phenomenon in which children were visually documenting their learning processes matters and intra-acts with the spaces of the school",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "visual documentation",
+      "children's learning processes",
+      "entanglement",
+      "Deleuze and Guattari",
+      "new materialism"
+     ]
+    },
+    {
+     "id": "W4377220473",
+     "year": 2023,
+     "title": "Notes on [post]human nursing: What It MIGHT Be, What it is Not",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "posthumanism",
+      "transhumanism",
+      "critical posthumanism",
+      "feminist new materialism",
+      "speculative ethics"
+     ]
+    },
+    {
+     "id": "W7164871392",
+     "year": 2026,
+     "title": "The Vitality of Biosemiotics: What Aspen Trees Teach Us About Rhetoric",
+     "topic": "Rhetoric and Communication Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biosemiotics",
+      "plant communication",
+      "speech act theory",
+      "new materialism",
+      "ownership"
+     ]
+    },
+    {
+     "id": "W3109554956",
+     "year": 2020,
+     "title": "Feminist Science Studies",
+     "topic": "Feminist Epistemology and Gender Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "feminist science studies",
+      "gender and science",
+      "women in science",
+      "feminist science",
+      "queer theory"
+     ]
+    },
+    {
+     "id": "W4404319569",
+     "year": 2024,
+     "title": "Qualitative Research in Marketing and Management",
+     "topic": "Business and Management Studies",
+     "field": "Decision Sciences",
+     "keywords": [
+      "qualitative research",
+      "market analysis",
+      "management research",
+      "interpretive research",
+      "digital ethnography"
+     ]
+    },
+    {
+     "id": "W7154553137",
+     "year": 2026,
+     "title": "El ensamblaje perceptivo de la ciencia: Instrumentos y experimentos en el proceso de percepción-acción",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "enactive perception",
+      "extended cognition",
+      "scientific instruments",
+      "experimentation",
+      "theory-ladenness of observation"
+     ]
+    },
+    {
+     "id": "W2922379163",
+     "year": 2018,
+     "title": "Vox Machinae: Phonographs and the Birth of Sonic Modernity, 1870-1930",
+     "topic": "Music History and Culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "phonograph",
+      "sound recording industry",
+      "Thomas Edison",
+      "home entertainment",
+      "sound recording technology"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"assemblage theory\" AND (DeLanda OR Deleuze OR Guattari OR social OR \"new materialism\")) OR ((\"new materialism\" OR \"new materialisms\" OR \"new materialist\") AND (Barad OR Bennett OR DeLanda OR Braidotti OR posthuman OR posthumanism OR Deleuze OR \"more-than-human\" OR agency OR agential)) OR \"agential realism\" OR \"vibrant matter\" OR \"feminist new materialism\"": {
+  "to1979": {
+   "n": 2,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"agential realism\" OR stemmed \"feminist new materialism\" OR stemmed \"vibrant matter\" OR (stemmed \"assemblage theory\" AND (DeLanda OR Deleuze OR Guattari OR stemmed \"new materialism\" OR social)) OR ((Barad OR Bennett OR Braidotti OR DeLanda OR Deleuze OR stemmed \"more-than-human\" OR agency OR agential OR posthuman OR posthumanism) AND (stemmed \"new materialism\" OR stemmed \"new materialisms\" OR stemmed \"new materialist\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4248405837",
+     "year": 1970,
+     "title": "Chip Power",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "Jane Bennett",
+      "vibrant matter",
+      "things",
+      "materiality",
+      "philosophy of technology"
+     ]
+    },
+    {
+     "id": "W2772562470",
+     "year": 1970,
+     "title": "Encountering Bodies, Prosthetics, and Bleeding: A Rhizomatic Arts-Based Inquiry",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "body",
+      "prosthetics",
+      "hemorrhage",
+      "posthumanism",
+      "new materialism"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 3,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"agential realism\" OR stemmed \"feminist new materialism\" OR stemmed \"vibrant matter\" OR (stemmed \"assemblage theory\" AND (DeLanda OR Deleuze OR Guattari OR stemmed \"new materialism\" OR social)) OR ((Barad OR Bennett OR Braidotti OR DeLanda OR Deleuze OR stemmed \"more-than-human\" OR agency OR agential OR posthuman OR posthumanism) AND (stemmed \"new materialism\" OR stemmed \"new materialisms\" OR stemmed \"new materialist\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2059784035",
+     "year": 1994,
+     "title": "Landscape architecture and landscape planning in Europe: developments in education and the need for a theoretical basis",
+     "topic": "Landscape and Cultural Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "landscape architecture education",
+      "landscape planning education",
+      "landscape architecture history",
+      "therapeutic landscapes",
+      "hot-air bath"
+     ]
+    },
+    {
+     "id": "W4237433141",
+     "year": 1986,
+     "title": "Newsletter July, 1986",
+     "topic": "Information Systems Theories and Implementation",
+     "field": "Social Sciences",
+     "keywords": [
+      "sociomateriality",
+      "agential realism",
+      "critical realism",
+      "organizational practices",
+      "theoretical foundations"
+     ]
+    },
+    {
+     "id": "W1987626576",
+     "year": 1996,
+     "title": "Nestedness and discontinuities in species-range-size distributions",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "nestedness",
+      "discontinuities",
+      "biological scaling",
+      "organism-environment interaction",
+      "epigenetics"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"agential realism\" OR stemmed \"feminist new materialism\" OR stemmed \"vibrant matter\" OR (stemmed \"assemblage theory\" AND (DeLanda OR Deleuze OR Guattari OR stemmed \"new materialism\" OR social)) OR ((Barad OR Bennett OR Braidotti OR DeLanda OR Deleuze OR stemmed \"more-than-human\" OR agency OR agential OR posthuman OR posthumanism) AND (stemmed \"new materialism\" OR stemmed \"new materialisms\" OR stemmed \"new materialist\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2930332174",
+     "year": 2019,
+     "title": "Theorising Things, Building Worlds: Why the New Materialisms Deserve Literary Imagination",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "new materialism",
+      "non-human agency",
+      "thing-power",
+      "Jane Bennett",
+      "Bruno Latour"
+     ]
+    },
+    {
+     "id": "W2918450217",
+     "year": 2019,
+     "title": "The New Materialisms and Indigenous Theories of Non-Human Agency: Making the Case for Respectful Anti-Colonial Engagement",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "new materialism",
+      "Indigenous studies",
+      "non-human agency",
+      "agential realism",
+      "Karen Barad"
+     ]
+    },
+    {
+     "id": "W4409813165",
+     "year": 2024,
+     "title": "Experimental pedagogies: Towards strange and unknown regions of future coexistence",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "experimental pedagogy",
+      "new materialism",
+      "Gaia hypothesis",
+      "embodied cognition",
+      "affectivity"
+     ]
+    },
+    {
+     "id": "W4385079537",
+     "year": 2023,
+     "title": "BOOK REVIEW Manuel DeLanda, 2016, Assemblage Theory, Edinburgh, Edinburgh University Press. ISBN Paperback 9781474413633",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "assemblage theory",
+      "Manuel DeLanda",
+      "actor-network theory",
+      "philosophy of technology"
+     ]
+    },
+    {
+     "id": "W4405875010",
+     "year": 2024,
+     "title": "Queer Literary Assemblages: Justin Torres’s Blackouts (2023)",
+     "topic": "Gender and Feminist Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "blackouts",
+      "assemblage theory",
+      "queer studies",
+      "queer literature",
+      "Deleuze and Guattari"
+     ]
+    },
+    {
+     "id": "W3173375161",
+     "year": 2021,
+     "title": "Orpheus in Pieces",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "shipwreck",
+      "Manukau Harbour",
+      "Royal Navy",
+      "new materialism",
+      "non-human agency"
+     ]
+    },
+    {
+     "id": "W4283268547",
+     "year": 2022,
+     "title": "Beyond Imperial Aesthetics: Theories of Art and Politics in East Asia",
+     "topic": "Cultural Studies and Colonialism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biopolitics",
+      "aesthetics",
+      "Giorgio Agamben",
+      "Michel Foucault",
+      "biopower"
+     ]
+    },
+    {
+     "id": "W4409990157",
+     "year": 2025,
+     "title": "Museum Ecologies",
+     "topic": "Museums and Cultural Heritage",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "museum collections",
+      "climate change",
+      "environmental humanities",
+      "new materialism",
+      "posthumanism"
+     ]
+    },
+    {
+     "id": "W4236966785",
+     "year": 2017,
+     "title": "Voicetracks",
+     "topic": "Sound Studies and Aurality",
+     "field": "Psychology",
+     "keywords": [
+      "voice",
+      "listening",
+      "new materialism",
+      "animal sounds",
+      "installation art"
+     ]
+    },
+    {
+     "id": "W7214842592",
+     "year": 2018,
+     "title": "Lightning, Frogs and Chaos. The Promise of Happiness of New Materialism or Why Trans* Materializations are Vital",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "Karen Barad",
+      "Susan Stryker",
+      "new materialism",
+      "quantum field theory",
+      "transgender studies"
+     ]
+    },
+    {
+     "id": "W3080546374",
+     "year": 2020,
+     "title": "Understanding how a learning phenomenon in which children were visually documenting their learning processes matters and intra-acts with the spaces of the school",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "visual documentation",
+      "children's learning processes",
+      "entanglement",
+      "Deleuze and Guattari",
+      "new materialism"
+     ]
+    },
+    {
+     "id": "W4377220473",
+     "year": 2023,
+     "title": "Notes on [post]human nursing: What It MIGHT Be, What it is Not",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "posthumanism",
+      "transhumanism",
+      "critical posthumanism",
+      "feminist new materialism",
+      "speculative ethics"
+     ]
+    },
+    {
+     "id": "W7154553137",
+     "year": 2026,
+     "title": "El ensamblaje perceptivo de la ciencia: Instrumentos y experimentos en el proceso de percepción-acción",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "enactive perception",
+      "extended cognition",
+      "scientific instruments",
+      "experimentation",
+      "theory-ladenness of observation"
+     ]
+    },
+    {
+     "id": "W2936778107",
+     "year": 2018,
+     "title": "Ingen äger skogen : Människa och natur i Astrid Lindgrens Bröderna Lejonhjärta och Ronja Rövardotter",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Astrid Lindgren",
+      "human-nature relationship",
+      "anthropocentrism",
+      "ecocentrism",
+      "ecocriticism"
+     ]
+    },
+    {
+     "id": "W4412133939",
+     "year": 2025,
+     "title": "A feminist new materialist ontology of masculinity",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "masculinity",
+      "feminist new materialism",
+      "ontology",
+      "agency of matter",
+      "assemblage"
+     ]
+    },
+    {
+     "id": "W7160286850",
+     "year": 2026,
+     "title": "The coffee maker and the cyborg",
+     "topic": "Digital Education and Society",
+     "field": "Computer Science",
+     "keywords": [
+      "cyborg",
+      "human-technology entanglement",
+      "chronic disease",
+      "agency",
+      "presence and absence"
+     ]
+    },
+    {
+     "id": "W7161212187",
+     "year": 2026,
+     "title": "POSTHUMAN PROFESSIONAL: Transsubjective Matrixial Literacies and Assemblages of Whiteness",
+     "topic": "Teacher Education and Leadership Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "professional identity formation",
+      "neoliberalism in education",
+      "further education",
+      "relational pedagogy",
+      "whiteness"
+     ]
+    },
+    {
+     "id": "W4313823966",
+     "year": 2023,
+     "title": "Tingens oskuldsfulla hemlighet",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "Orhan Pamuk",
+      "posthumanism",
+      "new materialism",
+      "intra-action",
+      "entanglement"
+     ]
+    },
+    {
+     "id": "W4402305565",
+     "year": 2024,
+     "title": "Creating Edinburgh: diffracting interdisciplinary learning and teaching in the contemporary city",
+     "topic": "Interdisciplinary Research and Collaboration",
+     "field": "Decision Sciences",
+     "keywords": [
+      "interdisciplinary learning",
+      "interdisciplinary teaching",
+      "contemporary city",
+      "Edinburgh",
+      "Karen Barad"
+     ]
+    },
+    {
+     "id": "W4396676560",
+     "year": 2024,
+     "title": "Women’s Corporeality and Slime in Shakespeare: Staging the Anthropocene",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "slime",
+      "Shakespeare",
+      "Anthropocene",
+      "new materialism",
+      "misogyny"
+     ]
+    },
+    {
+     "id": "W4251807948",
+     "year": 2019,
+     "title": "Concrete Cracks – Tracing Material Movements",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "concrete cracking",
+      "fissures",
+      "rupture",
+      "tears",
+      "materiality"
+     ]
+    },
+    {
+     "id": "W4321225252",
+     "year": 2023,
+     "title": "Organization Studies, feminisms and new materialisms: on thinking-saying-doing otherwise",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "feminist new materialism",
+      "critical posthumanism",
+      "organization studies",
+      "more-than-human",
+      "decentering the human"
+     ]
+    },
+    {
+     "id": "W4281855050",
+     "year": 2022,
+     "title": "Thinking with Theory in Qualitative Research",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "qualitative research methodology",
+      "Karen Barad",
+      "agential realism",
+      "intra-action",
+      "performativity"
+     ]
+    },
+    {
+     "id": "W3167387277",
+     "year": 2021,
+     "title": "An affirmative-diffractive re-reading of the policy instrumentation approach through agential realism and the accreditation instrument",
+     "topic": "Global Educational Policies and Reforms",
+     "field": "Social Sciences",
+     "keywords": [
+      "policy instruments",
+      "agential realism",
+      "higher education accreditation",
+      "material turn",
+      "performative effects"
+     ]
+    },
+    {
+     "id": "W4393037324",
+     "year": 2024,
+     "title": "A Posthumanist Pedagogical Praxis through Agential Realism",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "posthumanism",
+      "agential realism",
+      "pedagogical praxis",
+      "diffraction",
+      "pedagogical documentation"
+     ]
+    }
+   ]
+  }
+ }
+}

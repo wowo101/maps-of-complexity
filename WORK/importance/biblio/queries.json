@@ -1,0 +1,1288 @@
+{
+ "1": {
+  "name": "Cybernetics",
+  "query": "(cybernetics OR cybernetic OR \"requisite variety\" OR \"circular causality\" OR \"viable system model\") NOT (\"Institute of Cybernetics\" OR \"Media Cybernetics\" OR \"Man and Cybernetics\" OR \"Department of Cybernetics\" OR \"Faculty of Cybernetics\" OR \"Cybernetics and Informatics\" OR \"Journal on Cybernetics\" OR \"Computer Science and Cybernetics\" OR \"Applied Mathematics and Cybernetics\" OR \"Robotics and Cybernetics\" OR \"mathematical cybernetics\" OR \"cybernetic risk\" OR \"cybernetic modeling\" OR \"cybernetic model\" OR \"cybernetic controls\" OR \"Cross Ref\")",
+  "filter": null,
+  "ngram": [
+   "cybernetics"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "cybernetics OR cybernetic OR \"requisite variety\" OR homeostat OR \"circular causality\" OR \"viable system model\"",
+    "filter": null,
+    "replaced_because": "v1 precision 0.65 (1980-99) and 0.50 (2000-26): homeostat stem matched homeostasis; affiliations, journal and company names; metabolic cybernetic modelling"
+   },
+   {
+    "version": 2,
+    "query": "(cybernetics OR cybernetic OR \"requisite variety\" OR \"circular causality\" OR \"viable system model\") NOT (\"Institute of Cybernetics\" OR \"Media Cybernetics\" OR \"Man and Cybernetics\" OR \"Department of Cybernetics\" OR \"Faculty of Cybernetics\" OR \"Cybernetics and Informatics\" OR \"cybernetic risk\" OR \"cybernetic modeling\" OR \"cybernetic model\")",
+    "filter": null,
+    "replaced_because": "v2 precision 2000-26 0.52: further institute, faculty and journal names"
+   },
+   {
+    "version": 3,
+    "query": "(cybernetics OR cybernetic OR \"requisite variety\" OR \"circular causality\" OR \"viable system model\") NOT (\"Institute of Cybernetics\" OR \"Media Cybernetics\" OR \"Man and Cybernetics\" OR \"Department of Cybernetics\" OR \"Faculty of Cybernetics\" OR \"Cybernetics and Informatics\" OR \"Journal on Cybernetics\" OR \"Computer Science and Cybernetics\" OR \"Applied Mathematics and Cybernetics\" OR \"mathematical cybernetics\" OR \"cybernetic risk\" OR \"cybernetic modeling\" OR \"cybernetic model\")",
+    "filter": null,
+    "replaced_because": "v3 precision 2000-26 0.64: IEEE chapter name, management-accounting 'cybernetic controls'; scraped cited-by lists"
+   }
+  ],
+  "version": 4,
+  "status": "final",
+  "accepted_note": "2000-26 0.64 after three refinements: the rest is diffuse (cyborg sense, project names, passing mentions); gating the bare term would cut the title-only 1950s records in the programme's peak era"
+ },
+ "4": {
+  "name": "General Systems Theory",
+  "query": "\"general system theory\" OR \"general systems theory\" OR \"general systems research\" OR \"general theory of systems\" OR \"Society for General Systems Research\"",
+  "filter": null,
+  "ngram": [
+   "general systems theory",
+   "general system theory"
+  ],
+  "history": [],
+  "version": 1,
+  "status": "final"
+ },
+ "5": {
+  "name": "Systems Thinking",
+  "query": "\"systems thinking\" OR \"soft systems methodology\" OR \"critical systems thinking\" OR \"critical systems heuristics\"",
+  "filter": null,
+  "ngram": [
+   "systems thinking",
+   "soft systems methodology"
+  ],
+  "history": [],
+  "version": 1,
+  "status": "final",
+  "accepted_note": "2000-26 0.60: 'systems thinking' used as a generic competency; narrowing to co-terms would drop about 6 of 15 relevant hits, so kept and corrected by precision"
+ },
+ "6": {
+  "name": "System Dynamics",
+  "query": "\"system dynamics model\" OR \"system dynamics modeling\" OR \"system dynamics modelling\" OR \"system dynamics approach\" OR \"system dynamics simulation\" OR \"system dynamics methodology\" OR \"causal loop diagram\" OR \"causal loop diagrams\" OR \"group model building\" OR (World3 AND (Meadows OR model OR \"limits to growth\"))",
+  "filter": "primary_topic.field.id:!21,primary_topic.subfield.id:!2203,primary_topic.subfield.id:!2202",
+  "ngram": [
+   "system dynamics model",
+   "system dynamics approach",
+   "causal loop diagram"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"system dynamics model\" OR \"system dynamics modeling\" OR \"system dynamics modelling\" OR \"system dynamics approach\" OR \"system dynamics simulation\" OR \"system dynamics methodology\" OR \"causal loop diagram\" OR \"causal loop diagrams\" OR \"group model building\" OR World3",
+    "filter": "primary_topic.field.id:!21",
+    "replaced_because": "top-decile review 2026-10-12: bare World3 matches world or Third-world followed by a footnote 3 (Ockham, nuclear weapons, arbitration law; about 80 of 198 World3 matches lack any SD context); vehicle and autopilot system dynamics models sit in Automotive and Aerospace Engineering. Drops 4 off-topic top-decile works and no core or application"
+   }
+  ],
+  "version": 2,
+  "status": "final"
+ },
+ "7": {
+  "name": "Complexity Science",
+  "query": "(\"complexity science\" OR \"complexity sciences\" OR \"organized complexity\" OR \"organised complexity\" OR \"complex systems science\" OR \"edge of chaos\" OR \"autocatalytic set\" OR \"autocatalytic sets\" OR \"Santa Fe Institute\" OR ((\"science of complexity\" OR \"sciences of complexity\") AND (emergence OR \"self-organization\" OR \"self-organisation\" OR chaos OR adaptive OR nonlinear))) NOT (\"Systems Science and Complexity\" OR \"Nonlinear Science and Complexity\" OR \"Cross Ref\")",
+  "filter": null,
+  "ngram": [
+   "complexity science",
+   "sciences of complexity",
+   "organized complexity"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"complexity science\" OR \"complexity sciences\" OR \"science of complexity\" OR \"sciences of complexity\" OR \"organized complexity\" OR \"organised complexity\" OR \"complex systems science\" OR \"edge of chaos\" OR \"autocatalytic set\" OR \"autocatalytic sets\" OR \"Santa Fe Institute\"",
+    "filter": null,
+    "replaced_because": "v1 precision to1979 0.26: \"science(s) of complexity\" matched journal names in scraped reference lists and across sentence boundaries"
+   },
+   {
+    "version": 2,
+    "query": "\"complexity science\" OR \"complexity sciences\" OR \"organized complexity\" OR \"organised complexity\" OR \"complex systems science\" OR \"edge of chaos\" OR \"autocatalytic set\" OR \"autocatalytic sets\" OR \"Santa Fe Institute\" OR ((\"science of complexity\" OR \"sciences of complexity\") AND (emergence OR \"self-organization\" OR \"self-organisation\" OR chaos OR adaptive OR nonlinear) NOT (\"Systems Science and Complexity\" OR \"Nonlinear Science and Complexity\"))",
+    "filter": null,
+    "replaced_because": "v2 precision to1979 0.60: scraped cited-by lists ('Cross Ref'), boundary matches"
+   }
+  ],
+  "version": 3,
+  "status": "final",
+  "accepted_note": "to1979 0.64 on 14 judgeable works (11 unclear): one-off records, mismatched metadata"
+ },
+ "8": {
+  "name": "Chaos Theory",
+  "query": "(\"chaos theory\" OR \"deterministic chaos\" OR \"chaotic dynamics\" OR \"strange attractor\" OR \"chaotic attractor\" OR \"Lyapunov exponent\" OR \"period-doubling bifurcation\" OR \"period-doubling route\") NOT \"Cross Ref\"",
+  "filter": null,
+  "ngram": [
+   "chaos theory",
+   "deterministic chaos",
+   "strange attractor"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"chaos theory\" OR \"deterministic chaos\" OR \"chaotic dynamics\" OR \"strange attractor\" OR \"chaotic attractor\" OR \"Lyapunov exponent\" OR \"period doubling\"",
+    "filter": null,
+    "replaced_because": "v1 precision 0.65 to 1979: \"period doubling\" matched \"period ... doubling\" in unrelated abstracts"
+   },
+   {
+    "version": 2,
+    "query": "\"chaos theory\" OR \"deterministic chaos\" OR \"chaotic dynamics\" OR \"strange attractor\" OR \"chaotic attractor\" OR \"Lyapunov exponent\" OR \"period-doubling bifurcation\" OR \"period-doubling route\"",
+    "filter": null,
+    "replaced_because": "early-tail pass 2026-10-13: SIAM records whose abstract is a scraped cited-by list ('Cross Ref') matched Lyapunov-exponent and chaotic-dynamics citations; 16 matches, all off-topic, 7 of the 16 matches of 1963-72; nothing judged relevant lost, canon recall unchanged"
+   }
+  ],
+  "version": 3,
+  "status": "final",
+  "accepted_note": "to1979 0.46 under v3 (0.61 was v2's sample, a different seeded draw): records whose hidden abstracts match but whose titles are unrelated, no-abstract mathematics records and a later edition's blurb; v3 removed the scraped cited-by lists ('Cross Ref'), and no further term change reaches the rest (second noise pass, 2026-10-13)"
+ },
+ "9": {
+  "name": "Complex Adaptive Systems",
+  "query": "(\"complex adaptive system\" OR \"complex adaptive systems\") NOT (\"complex responsive processes\" OR \"complexity leadership\" OR \"Stacey matrix\" OR (((\"complexity theory\" OR \"complexity science\") AND (\"organizational change\" OR \"organisational change\" OR \"organization theory\" OR \"organisation theory\" OR \"organization science\" OR \"organizational behavior\" OR \"strategic management\" OR \"change management\" OR \"management science\" OR leadership OR \"health care\" OR healthcare)) NOT (\"computational complexity\" OR \"cognitive complexity\")) OR (\"complex adaptive system\" AND (\"health care\" OR healthcare OR leadership OR \"organizational change\" OR \"organisational change\" OR \"strategic management\")))",
+  "filter": null,
+  "ngram": [
+   "complex adaptive systems",
+   "complex adaptive system"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"complex adaptive system\" OR \"complex adaptive systems\" OR \"learning classifier system\"",
+    "filter": null,
+    "replaced_because": "Complexity & Organisation owns the complex adaptive systems literature of organisations, health care and leadership by its definition (audit.md 4: 41 % of its works matched both queries, 1 704 works in all years); v2 excludes every work C&O's v3 query matches, so the two are disjoint (0 in both, checked 2026-10-19). The learning-classifier-system branch goes too: classifier systems are evolutionary machine learning, not SFI's complex adaptive systems (refactoring.md 2.1), and phase 2's Evolutionary Computation takes them. 13 632 matches in all years before, 10 450 after."
+   }
+  ],
+  "version": 2,
+  "status": "final",
+  "accepted_note": "to1979 has 8 hits, mostly misdated modern records"
+ },
+ "10": {
+  "name": "Network Science",
+  "query": "(\"network science\" AND (complex OR social OR \"small-world\" OR \"scale-free\" OR graph OR graphs)) OR \"complex network theory\" OR \"small-world network\" OR \"small-world networks\" OR \"scale-free network\" OR \"scale-free networks\" OR (\"community detection\" AND (network OR networks OR graph OR graphs OR modularity)) OR (\"preferential attachment\" AND (\"degree distribution\" OR \"scale-free\" OR \"power law\" OR \"random graph\")) NOT \"Cross Ref\"",
+  "filter": null,
+  "ngram": [
+   "network science",
+   "scale-free network",
+   "small-world network"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"network science\" OR \"complex network theory\" OR \"complex network analysis\" OR \"small-world network\" OR \"small-world networks\" OR \"scale-free network\" OR \"scale-free networks\" OR \"preferential attachment\" OR \"community detection\" OR \"degree distribution\"",
+    "filter": null,
+    "replaced_because": "v1 precision to1979 0.04, 1980-99 0.25: preferential attachment in cell biology and chemistry; \"degree, distribution\" across punctuation"
+   },
+   {
+    "version": 2,
+    "query": "\"network science\" OR \"complex network theory\" OR \"complex network analysis\" OR \"small-world network\" OR \"small-world networks\" OR \"scale-free network\" OR \"scale-free networks\" OR \"community detection\" OR ((\"preferential attachment\" OR \"degree distribution\") AND (network OR networks OR graph OR graphs))",
+    "filter": null,
+    "replaced_because": "v2 precision to1979 0.05, 1980-99 0.53: cited-by lists, community detection in health screening, electrical 'network science', preferential attachment of atoms"
+   }
+  ],
+  "version": 3,
+  "status": "final",
+  "accepted_note": "to1979 0.18 on 13 hits: misdated records and records with no abstract, before the programme"
+ },
+ "11": {
+  "name": "Agent-Based Modelling",
+  "query": "\"agent-based model\" OR \"agent-based modelling\" OR \"agent-based modeling\" OR \"agent-based simulation\" OR \"individual-based model\" OR \"multi-agent simulation\" OR \"artificial societies\" OR NetLogo",
+  "filter": null,
+  "ngram": [
+   "agent-based model",
+   "agent-based modeling",
+   "agent-based simulation"
+  ],
+  "history": [],
+  "version": 1,
+  "status": "final",
+  "accepted_note": "to1979 0.08: before the programme began (1990); metadata errors (modern abstracts on old records); correction scales it to near zero"
+ },
+ "12": {
+  "name": "Free Energy Principle & Active Inference",
+  "query": "(\"active inference\" OR ((\"free energy principle\" OR \"free-energy principle\" OR \"expected free energy\") AND (Friston OR brain OR inference OR perception OR cognition OR \"Markov blanket\" OR agent))) NOT (\"collective classification\" OR \"network tomography\" OR \"finite state machine\" OR \"finite state machines\" OR FSM OR FSMs OR \"state machines\" OR \"anomaly detection\" OR \"semantic web\" OR OLAP)",
+  "filter": null,
+  "ngram": [
+   "active inference",
+   "free energy principle"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"active inference\" OR \"free energy principle\" OR \"free-energy principle\" OR \"expected free energy\"",
+    "filter": null,
+    "replaced_because": "v1 precision 0.00 to 1999: thermodynamic free energy principle in chemistry and physics"
+   },
+   {
+    "version": 2,
+    "query": "\"active inference\" OR ((\"free energy principle\" OR \"free-energy principle\" OR \"expected free energy\") AND (Friston OR brain OR inference OR perception OR cognition OR \"Markov blanket\" OR agent))",
+    "filter": null,
+    "replaced_because": "early-tail pass 2026-10-13: 'active inference' in the machine-learning and testing senses (collective classification, network tomography, active automata/FSM learning, active anomaly detection, semantic-web reasoning); about 45 matches, nearly all off-topic; nothing judged relevant lost, canon recall unchanged"
+   }
+  ],
+  "version": 3,
+  "status": "final",
+  "accepted_note": "before 2000 only 8 hits (active vision, 'active inferencing'); fewer than 25, no refinement required"
+ },
+ "13": {
+  "name": "Second-order Cybernetics",
+  "query": "(\"second-order cybernetics\" OR \"second order cybernetics\" OR \"cybernetics of cybernetics\" OR \"radical constructivism\" OR \"Biological Computer Laboratory\" OR (\"conversation theory\" AND (Pask OR cybernetic OR cybernetics OR learning)) OR ((eigenform OR eigenforms) AND (Foerster OR cybernetics OR \"self-reference\"))) OR (\"radikaler Konstruktivismus\" OR \"radikale Konstruktivismus\" OR \"radikalen Konstruktivismus\" OR \"Kybernetik zweiter Ordnung\")",
+  "filter": null,
+  "ngram": [
+   "second-order cybernetics",
+   "cybernetics of cybernetics",
+   "radical constructivism"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"second-order cybernetics\" OR \"second order cybernetics\" OR \"cybernetics of cybernetics\" OR \"radical constructivism\" OR \"conversation theory\" OR eigenform OR eigenforms OR \"Biological Computer Laboratory\"",
+    "filter": null,
+    "replaced_because": "v1 precision 0.24/0.63/0.42: eigenform in number theory and anatomy; non-Pask conversation theory"
+   },
+   {
+    "version": 2,
+    "query": "\"second-order cybernetics\" OR \"second order cybernetics\" OR \"cybernetics of cybernetics\" OR \"radical constructivism\" OR \"Biological Computer Laboratory\" OR (\"conversation theory\" AND (Pask OR cybernetic OR cybernetics OR learning)) OR ((eigenform OR eigenforms) AND (Foerster OR cybernetics OR \"self-reference\"))",
+    "filter": null,
+    "replaced_because": "the language round (2026-10-22): the German terms of radical constructivism and second-order cybernetics (de.wikipedia, Radikaler Konstruktivismus; Kybernetik zweiter Ordnung), German a school of real size (WORK/importance/languages/README.md)"
+   }
+  ],
+  "version": 3,
+  "status": "final",
+  "accepted_note": "to1979 0.69 on 13 hits: first-order cybernetics items and a cited-by list",
+  "added": "\"radikaler Konstruktivismus\" OR \"radikale Konstruktivismus\" OR \"radikalen Konstruktivismus\" OR \"Kybernetik zweiter Ordnung\"",
+  "added_base": 2
+ },
+ "14": {
+  "name": "Social Systems Theory",
+  "query": "(\"social systems theory\" OR \"theory of social systems\" OR \"social system theory\" OR Luhmann OR (\"social system\" AND Parsons)) OR ((\"soziale Systeme\" OR \"sozialer Systeme\" OR \"sozialen Systemen\" OR \"sozialen Systeme\" OR \"funktionale Differenzierung\" OR \"funktionaler Differenzierung\" OR \"funktional differenzierte\" OR \"funktional differenzierten\" OR \"funktional differenzierter\" OR \"Beobachtung zweiter Ordnung\" OR \"Beobachter zweiter Ordnung\" OR ((Funktionssystem OR Funktionssysteme OR Funktionssystems OR Funktionssystemen OR systemtheoretisch OR systemtheoretische OR systemtheoretischen OR systemtheoretischer OR systemtheoretisches OR Systemtheorie OR Weltgesellschaft) AND (Gesellschaft OR gesellschaftlichen OR Kommunikation OR Soziologie OR soziologische OR soziologischen OR Luhmann OR Autopoiesis OR autopoietisch OR autopoietische OR autopoietischen OR Funktionssysteme OR Differenzierung))) OR (\"autopoietic social\" OR \"social autopoiesis\" OR \"autopoiesis of social\" OR \"autopoietic law\" OR \"legal autopoiesis\" OR \"autopoiesis of law\" OR \"autopoietic theory of law\" OR \"autopoietic system of communication\" OR \"autopoietic communication\"))",
+  "filter": null,
+  "ngram": [
+   "social systems theory",
+   "theory of social systems"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"social systems theory\" OR \"theory of social systems\" OR \"social system theory\" OR Luhmann OR (\"social system\" AND Parsons)",
+    "filter": null,
+    "replaced_because": "the language round (2026-10-22): the German school's terms (de.wikipedia, Systemtheorie (Luhmann)) and the autopoietic social and legal terms (Luhmann 1986, Teubner's autopoietic law; Rogowski 2007, p. 2677), German a school of real size (WORK/importance/languages/README.md)"
+   },
+   {
+    "version": 2,
+    "query": "(\"social systems theory\" OR \"theory of social systems\" OR \"social system theory\" OR Luhmann OR (\"social system\" AND Parsons)) OR ((\"soziale Systeme\" OR \"sozialer Systeme\" OR \"sozialen Systemen\" OR \"sozialen Systeme\" OR Funktionssystem OR Funktionssysteme OR Funktionssystems OR Funktionssystemen OR \"funktionale Differenzierung\" OR \"funktionaler Differenzierung\" OR \"funktional differenzierte\" OR \"funktional differenzierten\" OR \"funktional differenzierter\" OR \"Beobachtung zweiter Ordnung\" OR \"Beobachter zweiter Ordnung\" OR systemtheoretisch OR systemtheoretische OR systemtheoretischen OR systemtheoretischer OR systemtheoretisches OR (Systemtheorie AND (Gesellschaft OR Kommunikation OR Soziologie OR soziologische OR Organisation OR Recht OR Politik OR Autopoiesis)) OR (Weltgesellschaft AND (Funktionssysteme OR Differenzierung OR Kommunikation OR Systemtheorie OR systemtheoretisch))) OR (\"autopoietic social\" OR \"social autopoiesis\" OR \"autopoiesis of social\" OR \"autopoietic law\" OR \"legal autopoiesis\" OR \"autopoiesis of law\" OR \"autopoietic theory of law\" OR \"autopoietic system of communication\" OR \"autopoietic communication\"))",
+    "filter": null,
+    "replaced_because": "the German clause refined (2026-10-22): the generic systemtheoretisch, Systemtheorie, Funktionssystem and Weltgesellschaft gated to the theory's social vocabulary, since the added stratum's precision was 0.29 to 1979 and 0.52 in 1980-1999 (technical system theory, business management)",
+    "added": "(\"soziale Systeme\" OR \"sozialer Systeme\" OR \"sozialen Systemen\" OR \"sozialen Systeme\" OR Funktionssystem OR Funktionssysteme OR Funktionssystems OR Funktionssystemen OR \"funktionale Differenzierung\" OR \"funktionaler Differenzierung\" OR \"funktional differenzierte\" OR \"funktional differenzierten\" OR \"funktional differenzierter\" OR \"Beobachtung zweiter Ordnung\" OR \"Beobachter zweiter Ordnung\" OR systemtheoretisch OR systemtheoretische OR systemtheoretischen OR systemtheoretischer OR systemtheoretisches OR (Systemtheorie AND (Gesellschaft OR Kommunikation OR Soziologie OR soziologische OR Organisation OR Recht OR Politik OR Autopoiesis)) OR (Weltgesellschaft AND (Funktionssysteme OR Differenzierung OR Kommunikation OR Systemtheorie OR systemtheoretisch))) OR (\"autopoietic social\" OR \"social autopoiesis\" OR \"autopoiesis of social\" OR \"autopoietic law\" OR \"legal autopoiesis\" OR \"autopoiesis of law\" OR \"autopoietic theory of law\" OR \"autopoietic system of communication\" OR \"autopoietic communication\")",
+    "added_base": 1
+   }
+  ],
+  "version": 3,
+  "status": "final",
+  "added": "(\"soziale Systeme\" OR \"sozialer Systeme\" OR \"sozialen Systemen\" OR \"sozialen Systeme\" OR \"funktionale Differenzierung\" OR \"funktionaler Differenzierung\" OR \"funktional differenzierte\" OR \"funktional differenzierten\" OR \"funktional differenzierter\" OR \"Beobachtung zweiter Ordnung\" OR \"Beobachter zweiter Ordnung\" OR ((Funktionssystem OR Funktionssysteme OR Funktionssystems OR Funktionssystemen OR systemtheoretisch OR systemtheoretische OR systemtheoretischen OR systemtheoretischer OR systemtheoretisches OR Systemtheorie OR Weltgesellschaft) AND (Gesellschaft OR gesellschaftlichen OR Kommunikation OR Soziologie OR soziologische OR soziologischen OR Luhmann OR Autopoiesis OR autopoietisch OR autopoietische OR autopoietischen OR Funktionssysteme OR Differenzierung))) OR (\"autopoietic social\" OR \"social autopoiesis\" OR \"autopoiesis of social\" OR \"autopoietic law\" OR \"legal autopoiesis\" OR \"autopoiesis of law\" OR \"autopoietic theory of law\" OR \"autopoietic system of communication\" OR \"autopoietic communication\")",
+  "added_base": 1
+ },
+ "16": {
+  "name": "Bayesian Brain",
+  "query": "\"Bayesian brain\" OR \"probabilistic population code\" OR \"probabilistic population codes\" OR \"Helmholtz machine\" OR (\"Bayesian observer\" AND (perception OR perceptual OR psychophysics)) OR ((\"cue integration\" OR \"cue combination\") AND (Bayesian OR optimal OR reliability OR \"maximum likelihood\" OR multisensory)) OR (Bayesian AND sensorimotor)",
+  "filter": null,
+  "ngram": [
+   "Bayesian brain",
+   "cue integration"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"Bayesian brain\" OR \"Bayesian observer\" OR \"Bayesian coding\" OR \"probabilistic population code\" OR \"Helmholtz machine\" OR \"cue integration\" OR \"cue combination\" OR (Bayesian AND sensorimotor)",
+    "filter": null,
+    "replaced_because": "v1 precision 0.06/0.28/0.64: generic cue integration; \"Bayesian coding\" stemmed onto Bayesian codes; image-quality ideal observers"
+   }
+  ],
+  "version": 2,
+  "status": "final",
+  "accepted_note": "to1979 0.00 on 6 hits, before the programme; 2000-26 0.75"
+ },
+ "17": {
+  "name": "Dissipative Structures & Synergetics",
+  "query": "(\"dissipative structure\" OR \"dissipative structures\" OR \"slaving principle\" OR Brusselator OR (synergetics AND (Haken OR \"order parameter\" OR \"order parameters\" OR \"self-organization\" OR \"self-organisation\" OR nonequilibrium OR \"non-equilibrium\")) OR ((\"self-organization\" OR \"self-organisation\") AND (Prigogine OR Haken OR nonequilibrium OR \"non-equilibrium\" OR \"far from equilibrium\" OR dissipative)) OR \"non-equilibrium self-organization\" OR \"nonequilibrium self-organization\") NOT (\"energy dissipating structure\" OR \"energy dissipating structures\" OR \"heat dissipating structure\" OR \"heat dissipating structures\")",
+  "filter": null,
+  "ngram": [
+   "dissipative structures",
+   "slaving principle"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"dissipative structure\" OR \"dissipative structures\" OR synergetics OR \"slaving principle\" OR Brusselator OR (Prigogine AND (\"self-organization\" OR \"self-organisation\")) OR \"non-equilibrium self-organization\" OR \"nonequilibrium self-organization\"",
+    "filter": null,
+    "replaced_because": "v1 precision 0.48/0.50/0.20: synergetics is stemmed and matched synergetic (synergistic) in chemistry and pharmacology"
+   },
+   {
+    "version": 2,
+    "query": "\"dissipative structure\" OR \"dissipative structures\" OR \"slaving principle\" OR Brusselator OR (synergetics AND (Haken OR \"order parameter\" OR \"order parameters\" OR \"self-organization\" OR \"self-organisation\" OR nonequilibrium OR \"non-equilibrium\")) OR ((\"self-organization\" OR \"self-organisation\") AND (Prigogine OR Haken OR nonequilibrium OR \"non-equilibrium\" OR \"far from equilibrium\" OR dissipative)) OR \"non-equilibrium self-organization\" OR \"nonequilibrium self-organization\"",
+    "filter": null,
+    "replaced_because": "early-tail pass 2026-10-13: 'dissipative structures' stemmed onto engineering 'energy/heat dissipating structures' (stilling basins, crash and heat-sink structures, seal skin); 166 matches, about 160 off-topic, 6 of 17 pre-1970 matches; nothing judged core lost, canon recall unchanged"
+   }
+  ],
+  "version": 3,
+  "status": "final",
+  "ngram_history": [
+   {
+    "phrases": [
+     "dissipative structures",
+     "synergetics"
+    ],
+    "replaced": [
+     "synergetics"
+    ],
+    "by": [
+     "slaving principle"
+    ],
+    "replaced_because": "'synergetics' is also Buckminster Fuller's geometry (books 1975 and 1979) and stands at 5e-09 in 1955-65 before Haken's usage; 'slaving principle' is Haken's own term and near zero before 1975",
+    "date": "2026-10-12"
+   }
+  ]
+ },
+ "18": {
+  "name": "Predictive Processing",
+  "query": "((\"predictive processing\" AND (\"prediction error\" OR Friston OR Clark OR Hohwy OR \"generative model\" OR \"free energy\" OR \"active inference\" OR hierarchical OR \"Bayesian brain\")) NOT (kriging OR geostatistical OR geostatistics OR \"spatial data\" OR \"spatial datasets\" OR \"point processes\" OR \"spatial process\")) OR (\"prediction error minimization\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR (\"prediction error minimisation\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR \"interoceptive inference\" OR ((\"predictive coding\" AND (cortex OR cortical OR perception OR brain)) NOT (\"image compression\" OR \"image coding\" OR \"video coding\" OR codec OR \"speech coding\" OR cDNA OR \"coding sequence\" OR \"linear predictive\"))",
+  "filter": null,
+  "ngram": [
+   "predictive processing",
+   "predictive brain"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"predictive processing\" OR \"predictive brain\" OR \"predictive mind\" OR \"prediction error minimization\" OR \"prediction error minimisation\" OR \"interoceptive inference\" OR (\"predictive coding\" AND (brain OR cortex OR cortical OR perception OR cognition OR neurons))",
+    "filter": null,
+    "replaced_because": "v1 precision 0.00/0.04/0.43: \"predictive processing\" stemmed onto predict process in engineering; predictive coding in speech and cDNA"
+   },
+   {
+    "version": 2,
+    "query": "(\"predictive processing\" AND (brain OR mind OR cognition OR cognitive OR perception OR \"prediction error\" OR Clark OR Friston)) OR \"prediction error minimization\" OR \"prediction error minimisation\" OR \"interoceptive inference\" OR ((\"predictive coding\" AND (cortex OR cortical OR \"prediction error\" OR hierarchical OR perception)) NOT (cDNA OR \"coding sequence\" OR speech OR codec))",
+    "filter": null,
+    "replaced_because": "v2 precision 1980-99 0.04: prediction error minimisation in control and finance; image and video compression"
+   },
+   {
+    "version": 3,
+    "query": "(\"predictive processing\" AND (brain OR mind OR cognition OR cognitive OR perception OR \"prediction error\" OR Clark OR Friston)) OR (\"prediction error minimization\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR (\"prediction error minimisation\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR \"interoceptive inference\" OR ((\"predictive coding\" AND (cortex OR cortical OR perception OR brain)) NOT (cDNA OR \"coding sequence\" OR speech OR codec OR image OR video OR compression OR coder OR \"linear predictive\"))",
+    "filter": null,
+    "replaced_because": "v3 lost Rao and Ballard 1999 to the broad NOT (image, compression); 'predictive processing' stemmed onto predict process with generic qualifiers"
+   },
+   {
+    "version": 4,
+    "query": "(\"predictive processing\" AND (\"prediction error\" OR Friston OR Clark OR Hohwy OR \"generative model\" OR \"free energy\" OR \"active inference\" OR hierarchical OR \"Bayesian brain\")) OR (\"prediction error minimization\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR (\"prediction error minimisation\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR \"interoceptive inference\" OR ((\"predictive coding\" AND (cortex OR cortical OR perception OR brain)) NOT (\"image compression\" OR \"image coding\" OR \"video coding\" OR codec OR \"speech coding\" OR cDNA OR \"coding sequence\" OR \"linear predictive\"))",
+    "filter": null,
+    "replaced_because": "top-decile review 2026-10-12: Gaussian predictive-process models of spatial statistics stem to predictive processing and carry hierarchical; 5 of 14 off-topic top-decile works, no relevant work dropped"
+   }
+  ],
+  "version": 5,
+  "status": "final",
+  "accepted_note": "before 2000 at most 24 hits, nearly all 'predict process' stemming noise and image coding; the programme starts in 1999"
+ },
+ "22": {
+  "name": "Phase Transitions & Critical Phenomena",
+  "query": "((\"critical phenomena\" OR \"critical exponent\" OR \"critical exponents\" OR \"renormalization group\" OR \"renormalisation group\" OR \"Ising model\" OR \"universality class\" OR \"spin glass\") NOT (\"density matrix renormalization group\" OR \"density-matrix renormalization group\" OR \"numerical renormalization group\" OR \"similarity renormalization group\" OR \"RNG k-epsilon\")) NOT (\"k-epsilon\" OR \"k-ε\" OR \"κ-ε\" OR \"turbulence model\" OR \"turbulence models\" OR \"RNG turbulence\")",
+  "filter": null,
+  "ngram": [
+   "critical phenomena",
+   "renormalization group",
+   "critical exponents"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"critical phenomena\" OR \"critical exponent\" OR \"critical exponents\" OR \"renormalization group\" OR \"renormalisation group\" OR \"Ising model\" OR \"universality class\" OR \"spin glass\"",
+    "filter": null,
+    "replaced_because": "top-decile review 2026-10-12: renormalisation-group techniques used as numerical solvers in quantum chemistry, Kondo and nuclear physics (DMRG, NRG, SRG) and the RNG turbulence model are 10 of 35 off-topic top-decile works; the exclusion drops no core or application work in the samples (functional RG kept: it carries core KPZ work)"
+   },
+   {
+    "version": 2,
+    "query": "(\"critical phenomena\" OR \"critical exponent\" OR \"critical exponents\" OR \"renormalization group\" OR \"renormalisation group\" OR \"Ising model\" OR \"universality class\" OR \"spin glass\") NOT (\"density matrix renormalization group\" OR \"density-matrix renormalization group\" OR \"numerical renormalization group\" OR \"similarity renormalization group\" OR \"RNG k-epsilon\")",
+    "filter": null,
+    "replaced_because": "second noise pass 2026-10-13: the RNG k-epsilon turbulence models of CFD (k-ε, κ-ε, RNG turbulence model) still matched renormalization group in variants the v2 exclusion missed; about 1 280 matches, nearly all engineering CFD and heavily top-decile; 29 without any flow vocabulary, of which about four are relevant (a gel-point, a spin-glass, a directed-polymer and a long-range antiferromagnet study); nothing judged relevant lost in the samples, canon recall unchanged. The British-spelled density-matrix renormalisation group still matches: excluding it would drop DMRG studies of quantum criticality"
+   }
+  ],
+  "version": 3,
+  "status": "final"
+ },
+ "24": {
+  "name": "Catastrophe Theory",
+  "query": "(\"catastrophe theory\" OR \"cusp catastrophe\" OR \"elementary catastrophe\" OR \"elementary catastrophes\" OR \"butterfly catastrophe\" OR \"swallowtail catastrophe\") NOT (\"error catastrophe\" OR \"error catastrophes\")",
+  "filter": null,
+  "ngram": [
+   "catastrophe theory",
+   "cusp catastrophe"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"catastrophe theory\" OR \"cusp catastrophe\" OR \"elementary catastrophe\" OR \"elementary catastrophes\" OR \"butterfly catastrophe\" OR \"swallowtail catastrophe\"",
+    "filter": null,
+    "replaced_because": "early-tail pass 2026-10-13: Orgel's 'error catastrophe' theory of ageing matched 'catastrophe theory'; 50 matches, all off-topic, 6 of them top-decile in 1972-81; nothing judged relevant lost, canon recall unchanged"
+   }
+  ],
+  "version": 2,
+  "status": "final"
+ },
+ "26": {
+  "name": "Cellular Automata",
+  "query": "(\"cellular automata\" OR \"cellular automaton\" OR \"self-reproducing automata\" OR \"lattice gas automata\" OR (\"game of life\" AND (Conway OR cellular OR automaton))) NOT (\"quantum-dot cellular automata\" OR \"quantum-dot cellular automaton\" OR \"quantum dot cellular automata\")",
+  "filter": null,
+  "ngram": [
+   "cellular automata",
+   "cellular automaton"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"cellular automata\" OR \"cellular automaton\" OR \"self-reproducing automata\" OR \"lattice gas automata\" OR (\"game of life\" AND (Conway OR cellular OR automaton))",
+    "filter": null,
+    "replaced_because": "v1 precision 2000-26 0.68: quantum-dot cellular automata, a nanoelectronics namesake"
+   }
+  ],
+  "version": 2,
+  "status": "final"
+ },
+ "27": {
+  "name": "Artificial Life",
+  "query": "(\"artificial life\" NOT \"artificial life support\") OR \"open-ended evolution\" OR \"artificial chemistry\" OR \"evolutionary robotics\" OR (boids AND (flocking OR Reynolds OR swarm OR simulation)) OR (Avida AND (digital OR software OR Ofria))",
+  "filter": null,
+  "ngram": [
+   "artificial life"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"artificial life\" OR \"open-ended evolution\" OR \"artificial chemistry\" OR \"evolutionary robotics\" OR boids OR Avida",
+    "filter": null,
+    "replaced_because": "v1 precision to1979 0.04: boid snakes and author abbreviations, Avida spider and Spanish avida, artificial life support"
+   }
+  ],
+  "version": 2,
+  "status": "final",
+  "accepted_note": "to1979 0.00 on 20 hits (artificial life in legal, urban and Leduc-era senses), before the programme began in 1987"
+ },
+ "28": {
+  "name": "Self-Organised Criticality",
+  "query": "\"self-organized criticality\" OR \"self-organised criticality\" OR \"sandpile model\" OR \"Bak-Sneppen\" OR \"neuronal avalanches\" OR \"critical brain hypothesis\"",
+  "filter": null,
+  "ngram": [
+   "self-organized criticality",
+   "self-organised criticality"
+  ],
+  "history": [],
+  "version": 1,
+  "status": "final",
+  "accepted_note": "to1979 0.14 on 7 hits: misdated or mismatched records before the term existed (1987)"
+ },
+ "29": {
+  "name": "Autopoiesis & Enactivism",
+  "query": "autopoiesis OR autopoietic OR enactivism OR enactivist OR neurophenomenology OR \"participatory sense-making\" OR \"enactive approach\" OR \"enactive cognition\" OR \"enactive mind\" OR (enactive AND (Varela OR autopoiesis OR enactivism OR \"sense-making\")) OR (\"embodied mind\" AND (Varela OR enactive OR phenomenology OR Thompson))",
+  "filter": null,
+  "ngram": [
+   "autopoiesis",
+   "enactivism",
+   "autopoietic"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "autopoiesis OR autopoietic OR enactivism OR enactive OR neurophenomenology OR \"embodied mind\" OR \"participatory sense-making\"",
+    "filter": null,
+    "replaced_because": "v1 precision 0.00/0.04/0.08: bare enactive is stemmed and matched enacted legislation"
+   },
+   {
+    "version": 2,
+    "query": "autopoiesis OR autopoietic OR enactivism OR enactivist OR neurophenomenology OR \"embodied mind\" OR \"participatory sense-making\" OR (enactive AND (Varela OR cognition OR cognitive OR perception OR phenomenology OR autopoiesis))",
+    "filter": null,
+    "replaced_because": "v2 precision 0.12/0.35/0.41: enactive still stemmed to enact with generic qualifiers; Bruner's enactive stage; Vesey's embodied mind"
+   }
+  ],
+  "version": 3,
+  "status": "final",
+  "accepted_note": "to1979 0.68 on 22 judgeable works, mostly misdated later works and Bruner's enactive stage"
+ },
+ "31": {
+  "name": "Evolutionary Game Theory",
+  "query": "\"evolutionary game theory\" OR \"evolutionary game\" OR \"evolutionarily stable strategy\" OR \"evolutionarily stable strategies\" OR (\"replicator dynamics\" AND (game OR strategy OR payoff)) OR (\"evolution of cooperation\" AND (game OR dilemma OR strategy OR reciprocity OR altruism)) OR (\"hawk-dove\" AND (game OR strategy OR strategies))",
+  "filter": null,
+  "ngram": [
+   "evolutionary game theory",
+   "evolutionarily stable strategy",
+   "replicator dynamics"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"evolutionary game theory\" OR \"evolutionary game\" OR \"evolutionarily stable strategy\" OR \"evolutionarily stable strategies\" OR \"replicator dynamics\" OR \"evolution of cooperation\" OR \"hawk-dove\"",
+    "filter": null,
+    "replaced_because": "v1 precision to1979 0.59: hawks and doves in politics, generic evolution of cooperation"
+   }
+  ],
+  "version": 2,
+  "status": "final",
+  "accepted_note": "to1979 0.65: records with no visible term and no abstract; the query terms themselves are clean"
+ },
+ "32": {
+  "name": "Resilience Thinking",
+  "query": "(\"ecological resilience\" AND (Holling OR \"regime shift\" OR \"alternative stable states\" OR threshold OR thresholds OR disturbance OR \"adaptive capacity\" OR \"social-ecological\")) OR \"social-ecological resilience\" OR \"resilience thinking\" OR (panarchy AND (resilience OR ecological OR Holling OR \"adaptive cycle\")) OR (\"adaptive cycle\" AND (panarchy OR resilience OR Holling OR ecosystem OR ecological OR \"social-ecological\")) OR (\"regime shift\" AND (ecosystem OR ecological) AND (resilience OR \"alternative stable states\" OR \"alternate stable states\" OR hysteresis OR \"early warning\" OR \"critical transition\" OR \"critical transitions\" OR \"social-ecological\" OR Holling OR lake OR lakes OR \"tipping point\" OR \"tipping points\")) OR (\"social-ecological system\" AND resilience) OR (resilience AND stability AND (\"domains of attraction\" OR Holling))",
+  "filter": null,
+  "ngram": [
+   "ecological resilience",
+   "panarchy",
+   "adaptive cycle"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"ecological resilience\" OR \"social-ecological resilience\" OR \"resilience thinking\" OR panarchy OR \"adaptive cycle\" OR (\"regime shift\" AND (ecosystem OR ecological)) OR (\"social-ecological system\" AND resilience)",
+    "filter": null,
+    "replaced_because": "v1 precision 0.07/0.35/0.50: adaptive cycle in business, networks and estimation; political panarchy; ecological resilience as buzzword"
+   },
+   {
+    "version": 2,
+    "query": "(\"ecological resilience\" AND (Holling OR \"regime shift\" OR \"alternative stable states\" OR threshold OR thresholds OR disturbance OR \"adaptive capacity\" OR \"social-ecological\")) OR \"social-ecological resilience\" OR \"resilience thinking\" OR (panarchy AND (resilience OR ecological OR Holling OR \"adaptive cycle\")) OR (\"adaptive cycle\" AND (panarchy OR resilience OR Holling OR ecosystem OR ecological OR \"social-ecological\")) OR (\"regime shift\" AND (ecosystem OR ecological) AND (resilience OR \"alternative stable states\")) OR (\"social-ecological system\" AND resilience)",
+    "filter": null,
+    "replaced_because": "v2 lost genuine early regime-shift and Holling-style hits; precision 1980-99 0.18 on 21 hits mostly invisible-match records"
+   },
+   {
+    "version": 3,
+    "query": "(\"ecological resilience\" AND (Holling OR \"regime shift\" OR \"alternative stable states\" OR threshold OR thresholds OR disturbance OR \"adaptive capacity\" OR \"social-ecological\")) OR \"social-ecological resilience\" OR \"resilience thinking\" OR (panarchy AND (resilience OR ecological OR Holling OR \"adaptive cycle\")) OR (\"adaptive cycle\" AND (panarchy OR resilience OR Holling OR ecosystem OR ecological OR \"social-ecological\")) OR (\"regime shift\" AND (ecosystem OR ecological) AND (resilience OR \"alternative stable states\" OR fisheries OR marine OR lake OR lakes)) OR (\"social-ecological system\" AND resilience) OR (resilience AND stability AND (\"domains of attraction\" OR Holling))",
+    "filter": null,
+    "replaced_because": "top-decile review 2026-10-12: the regime-shift clause admitted the climate regime shifts of fisheries oceanography (decadal Pacific and North Sea regimes) through fisheries OR marine: 21 of 32 off-topic top-decile works, 14 of 16 in 1980-99; the clause now needs a resilience-theory term. Drops 1 core top-decile work and 4 precision y works, 3 of them climate-regime sense"
+   }
+  ],
+  "version": 4,
+  "status": "final",
+  "accepted_note": "1980-99 0.39: mostly records whose match is invisible (no abstract, no term), which no term change removes"
+ },
+ "33": {
+  "name": "Complexity Economics",
+  "query": "(\"complexity economics\" OR \"agent-based computational economics\" OR (\"El Farol\" AND bar) OR \"artificial stock market\" OR \"agent-based macroeconomic\" OR (\"increasing returns\" AND \"lock-in\")) NOT (econophysics OR econophysical OR econophysicists OR sociophysics OR sociophysical OR \"Sznajd model\" OR \"Galam model\" OR \"kinetic exchange model\" OR \"kinetic exchange models\" OR \"kinetic wealth exchange\" OR \"minority game\" OR \"minority games\" OR ((\"voter model\" OR \"voter models\") AND (opinion OR consensus OR social OR sociophysics OR \"statistical physics\" OR \"mean-field\" OR coarsening OR \"complex networks\")) OR ((\"opinion dynamics\" OR \"opinion formation\") AND (\"statistical physics\" OR \"statistical mechanics\" OR Ising OR \"phase transition\" OR \"mean-field\" OR \"bounded confidence\" OR Sznajd OR Deffuant OR Hegselmann)) OR ((\"statistical physics\" OR \"statistical mechanics\") AND (\"financial market\" OR \"financial markets\" OR \"stock market\" OR \"stock markets\" OR \"wealth distribution\" OR \"income distribution\" OR money OR \"social dynamics\")) OR (\"random matrix theory\" AND (stock OR stocks OR financial OR portfolio)) OR (multifractal AND (stock OR stocks OR \"stock market\" OR \"financial markets\" OR \"exchange rate\" OR \"exchange rates\" OR cryptocurrency OR Bitcoin)))",
+  "filter": null,
+  "ngram": [
+   "complexity economics",
+   "agent-based computational economics"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"complexity economics\" OR econophysics OR \"agent-based computational economics\" OR \"minority game\" OR (\"El Farol\" AND bar) OR \"artificial stock market\" OR \"agent-based macroeconomic\" OR (\"increasing returns\" AND \"lock-in\")",
+    "filter": null,
+    "replaced_because": "v1 held econophysics: 1 921 of its 3 905 matched works (49 %) matched the econophysics query of the second-tier screen, 53 % in 2020-24; v2 drops the econophysics term and the minority game (the statistical physics of the El Farol problem, Challet & Zhang 1997, now Econophysics & Sociophysics') and excludes every work the positive terms of Econophysics & Sociophysics' query (66) match, so the two are disjoint (phase 3, WORK/landscape/phase3.md)"
+   }
+  ],
+  "version": 2,
+  "status": "final",
+  "ngram_history": [
+   {
+    "phrases": [
+     "complexity economics",
+     "econophysics"
+    ],
+    "replaced": [
+     "econophysics"
+    ],
+    "by": [
+     "agent-based computational economics"
+    ],
+    "replaced_because": "econophysics is its own programme (66) from 2026-10-20 and carries the phrase; agent-based computational economics, a term of the query, takes its place",
+    "date": "2026-10-20"
+   }
+  ]
+ },
+ "37": {
+  "name": "Operations Research & Systems Analysis",
+  "query": "(\"operations research\" OR \"operational research\" OR \"planning-programming-budgeting\" OR (\"systems analysis\" AND (McKean OR Hitch OR PPBS))) NOT (\"Department of Operations Research\" OR \"Journal of Operational Research\" OR \"Operational Research Society\" OR \"Operations Research Society\" OR \"Operations Research Center\" OR \"Operations Research Letters\" OR \"Institute for Operations Research\" OR \"operations research program\" OR \"operational research study\" OR \"family planning\" OR \"child survival\" OR tuberculosis OR HIV OR malaria OR maternal OR hygiene OR nutrition OR \"Cross Ref\")",
+  "filter": null,
+  "ngram": [
+   "operations research",
+   "operational research"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "(\"operations research\" OR \"operational research\" OR \"planning-programming-budgeting\" OR (\"systems analysis\" AND (defense OR defence OR military OR RAND))) NOT (\"Department of Operations Research\" OR \"Journal of Operational Research\" OR \"Operational Research Society\" OR \"Operations Research Society\" OR \"Operations Research Center\" OR \"Operations Research Letters\")",
+    "filter": null,
+    "replaced_because": "v1 precision 1980-99 0.50, 2000-26 0.61: global-health operational research, affiliations, systems analysis in telecoms and imaging"
+   },
+   {
+    "version": 2,
+    "query": "(\"operations research\" OR \"operational research\" OR \"planning-programming-budgeting\" OR (\"systems analysis\" AND (RAND OR McNamara))) NOT (\"Department of Operations Research\" OR \"Journal of Operational Research\" OR \"Operational Research Society\" OR \"Operations Research Society\" OR \"Operations Research Center\" OR \"Operations Research Letters\" OR \"Institute for Operations Research\" OR tuberculosis OR HIV OR malaria OR maternal OR hygiene OR nutrition OR \"Cross Ref\")",
+    "filter": null,
+    "replaced_because": "v2 precision 1980-99 0.57: public-health operational research, project names, passing RAND citations"
+   }
+  ],
+  "version": 3,
+  "status": "final",
+  "accepted_note": "1980-99 0.60, 2000-26 0.67 after two refinements: operations research named in passing, in lists and in affiliations of a very large field"
+ },
+ "38": {
+  "name": "Systems Ecology",
+  "query": "(\"systems ecology\" OR \"emergy analysis\" OR \"emergy accounting\" OR \"emergy evaluation\" OR \"emergy synthesis\" OR (emergy AND Odum) OR \"maximum power principle\" OR (\"ecological network analysis\" NOT \"molecular ecological network\") OR \"energy systems language\" OR \"ecosystem energetics\" OR (\"energy flow\" AND (\"energy budget\" OR \"ecological efficiency\" OR \"ecosystem model\") AND (ecosystem OR community))) NOT (\"social-ecological\" OR resilience OR metabarcoding OR \"green infrastructure\" OR \"species interaction\" OR \"species interactions\")",
+  "filter": null,
+  "ngram": [
+   "systems ecology",
+   "ecosystem energetics",
+   "emergy analysis"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"systems ecology\" OR \"emergy analysis\" OR \"emergy accounting\" OR \"emergy evaluation\" OR \"emergy synthesis\" OR (emergy AND Odum) OR \"maximum power principle\" OR \"ecological network analysis\" OR \"energy systems language\" OR \"ecosystem energetics\" OR (\"energy flow\" AND (ecosystem OR trophic))",
+    "filter": null,
+    "replaced_because": "v1 precision 2000-26 0.62: 'energy flow' boilerplate in unrelated ecology"
+   },
+   {
+    "version": 2,
+    "query": "\"systems ecology\" OR \"emergy analysis\" OR \"emergy accounting\" OR \"emergy evaluation\" OR \"emergy synthesis\" OR (emergy AND Odum) OR \"maximum power principle\" OR \"ecological network analysis\" OR \"energy systems language\" OR \"ecosystem energetics\" OR (\"energy flow\" AND (\"energy budget\" OR \"trophic levels\" OR \"ecological efficiency\" OR \"ecosystem model\"))",
+    "filter": null,
+    "replaced_because": "v2 precision 1980-99 0.64: 'energy flow ... trophic levels' boilerplate; molecular ecological networks"
+   },
+   {
+    "version": 3,
+    "query": "\"systems ecology\" OR \"emergy analysis\" OR \"emergy accounting\" OR \"emergy evaluation\" OR \"emergy synthesis\" OR (emergy AND Odum) OR \"maximum power principle\" OR (\"ecological network analysis\" NOT \"molecular ecological network\") OR \"energy systems language\" OR \"ecosystem energetics\" OR (\"energy flow\" AND (\"energy budget\" OR \"ecological efficiency\" OR \"ecosystem model\") AND (ecosystem OR community))",
+    "filter": null,
+    "replaced_because": "top-decile review 2026-10-12: social-ecological resilience records (systems ecology named as the origin) and species-interaction or green-infrastructure ecological networks are 8 of 29 off-topic top-decile works; drops 1 application top-decile work and 2 of 51 precision y works (network analyses of coastal systems)"
+   }
+  ],
+  "version": 4,
+  "status": "final",
+  "accepted_note": "1980-99 0.67 after two refinements: diffuse passing uses of energy-flow vocabulary",
+  "ngram_history": [
+   {
+    "phrases": [
+     "systems ecology",
+     "ecosystem energetics",
+     "emergy"
+    ],
+    "replaced": [
+     "emergy"
+    ],
+    "by": [
+     "emergy analysis"
+    ],
+    "replaced_because": "'emergy' alone carries OCR noise for 'energy': 3e-09 to 1.4e-08 a year from 1920 to 1970, before the term was coined in the 1980s, as much as 'systems ecology' itself in the programme's 1960s peak; 'emergy analysis' is zero before 1980",
+    "date": "2026-10-12"
+   }
+  ]
+ },
+ "39": {
+  "name": "Basal Cognition & Diverse Intelligence",
+  "query": "(\"diverse intelligence\" AND (Levin OR minds OR biology OR agency)) OR (\"basal cognition\" AND (cell OR cells OR cellular OR organisms OR bacteria OR plants OR Levin OR \"non-neural\")) OR xenobot OR xenobots OR (anthrobots AND (cells OR tracheal OR biobots OR Levin)) OR (\"minimal cognition\" NOT (patients OR children)) OR \"cognitive light cone\" OR ((bioelectric AND morphogenesis) NOT \"bioelectrical impedance\")",
+  "filter": null,
+  "ngram": [
+   "basal cognition",
+   "xenobots"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"diverse intelligence\" OR \"basal cognition\" OR xenobot OR xenobots OR anthrobots OR \"minimal cognition\" OR \"cognitive light cone\" OR (bioelectric AND morphogenesis)",
+    "filter": null,
+    "replaced_because": "v1 precision 0.18/0.42: 'X-based cognition' stemmed onto basal cognition; Rosheim's Anthrobot; multiple intelligences; clinical minimal cognition"
+   }
+  ],
+  "version": 2,
+  "status": "final",
+  "accepted_note": "1980-99 0.50 on 14 hits (fewer than 25): 'based cognition' stemmed onto basal cognition, before the programme",
+  "ngram_history": [
+   {
+    "phrases": [
+     "basal cognition",
+     "diverse intelligence",
+     "xenobots"
+    ],
+    "replaced": [
+     "diverse intelligence"
+    ],
+    "by": [],
+    "replaced_because": "'diverse intelligence' is a generic phrase, flat at 1e-10 to 1e-09 since 1965 with no rise at the programme's start (2015); no clean book phrase exists for the programme besides 'basal cognition', which stays",
+    "date": "2026-10-12"
+   }
+  ]
+ },
+ "40": {
+  "name": "Symbiogenesis & Holobiont Biology",
+  "query": "symbiogenesis OR holobiont OR holobionts OR hologenome OR \"endosymbiotic theory\" OR \"serial endosymbiosis\" OR \"endosymbiotic origin\"",
+  "filter": null,
+  "ngram": [
+   "symbiogenesis",
+   "holobiont",
+   "endosymbiotic theory"
+  ],
+  "history": [],
+  "version": 1,
+  "status": "final",
+  "accepted_note": "to1979 0.64 from index pages and records with no visible match; no query term responsible"
+ },
+ "41": {
+  "name": "Gaia Theory",
+  "query": "\"Gaia hypothesis\" OR \"Gaia theory\" OR Daisyworld OR \"CLAW hypothesis\" OR (Gaia AND (Lovelock OR homeostasis OR biosphere OR biota))",
+  "filter": null,
+  "ngram": [
+   "Gaia hypothesis",
+   "Gaia theory",
+   "Daisyworld"
+  ],
+  "history": [],
+  "version": 1,
+  "status": "final"
+ },
+ "43": {
+  "name": "Planetary Boundaries & Tipping Points",
+  "query": "((\"planetary boundaries\" AND (Rockström OR \"safe operating space\" OR \"Earth system\" OR transgress OR transgressed OR transgression OR doughnut OR \"control variable\" OR \"control variables\" OR Anthropocene OR \"biophysical limits\")) OR \"positive tipping points\" OR (\"tipping cascade\" AND (climate OR \"Earth system\" OR \"tipping point\" OR \"tipping element\")) OR (\"tipping cascades\" AND (climate OR \"Earth system\" OR \"tipping point\" OR \"tipping element\")) OR (\"tipping element\" AND (climate OR \"Earth system\" OR ecosystem OR Lenton)) OR (\"tipping elements\" AND (climate OR \"Earth system\" OR ecosystem OR Lenton)) OR (\"safe operating space\" AND (planetary OR humanity OR Earth OR boundaries OR sustainability)) OR (Anthropocene AND (\"Earth system\" OR \"tipping point\" OR \"Great Acceleration\"))) NOT (\"boundary layer\" OR \"boundary condition\" OR atmospheric OR magnetopause OR magnetosphere OR ionosphere OR PBL OR crack OR fracture OR blade OR rotor OR compressor)",
+  "filter": null,
+  "ngram": [
+   "planetary boundaries",
+   "tipping elements",
+   "safe operating space"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"planetary boundaries\" OR \"planetary boundary\" OR \"tipping element\" OR \"tipping elements\" OR \"tipping cascade\" OR \"tipping cascades\" OR \"positive tipping points\" OR (\"safe operating space\" AND (planetary OR humanity OR Earth OR boundaries OR sustainability)) OR (Anthropocene AND (\"Earth system\" OR \"tipping point\" OR \"Great Acceleration\"))",
+    "filter": null,
+    "replaced_because": "v1 precision 0.00/0.00/0.32: planetary boundary layer in meteorology; crack-tip elements"
+   },
+   {
+    "version": 2,
+    "query": "(\"planetary boundaries\" OR \"planetary boundary\" OR \"tipping cascade\" OR \"tipping cascades\" OR \"positive tipping points\" OR (\"tipping element\" AND (climate OR \"Earth system\" OR ecosystem OR Lenton)) OR (\"tipping elements\" AND (climate OR \"Earth system\" OR ecosystem OR Lenton)) OR (\"safe operating space\" AND (planetary OR humanity OR Earth OR boundaries OR sustainability)) OR (Anthropocene AND (\"Earth system\" OR \"tipping point\" OR \"Great Acceleration\"))) NOT (\"boundary layer\" OR PBL OR crack OR fracture)",
+    "filter": null,
+    "replaced_because": "v2 precision 0.07/0.00/0.57: 'planetary boundary' alone for the atmospheric layer and magnetopause; tip cascades in turbomachinery"
+   },
+   {
+    "version": 3,
+    "query": "(\"planetary boundaries\" OR \"planetary boundary\" OR \"positive tipping points\" OR (\"tipping cascade\" AND (climate OR \"Earth system\" OR \"tipping point\" OR \"tipping element\")) OR (\"tipping cascades\" AND (climate OR \"Earth system\" OR \"tipping point\" OR \"tipping element\")) OR (\"tipping element\" AND (climate OR \"Earth system\" OR ecosystem OR Lenton)) OR (\"tipping elements\" AND (climate OR \"Earth system\" OR ecosystem OR Lenton)) OR (\"safe operating space\" AND (planetary OR humanity OR Earth OR boundaries OR sustainability)) OR (Anthropocene AND (\"Earth system\" OR \"tipping point\" OR \"Great Acceleration\"))) NOT (\"boundary layer\" OR \"boundary condition\" OR atmospheric OR magnetopause OR magnetosphere OR ionosphere OR PBL OR crack OR fracture OR blade OR rotor OR compressor)",
+    "filter": null,
+    "replaced_because": "v3 precision 2000-26 0.57: 'within planetary boundaries' as a one-sentence frame; singular stemmed onto the meteorological layer"
+   }
+  ],
+  "version": 4,
+  "status": "final",
+  "accepted_note": "before 2000 only 4 and 7 hits, misdated or mismatched records; 2000-26 0.70"
+ },
+ "44": {
+  "name": "Ecological Anthropology",
+  "query": "\"ecological anthropology\" OR ((\"cultural ecology\" AND (anthropology OR anthropological OR Steward OR subsistence OR archaeology OR archaeological OR pastoralists OR hunter-gatherers)) NOT (netnography OR \"intangible cultural heritage\")) OR ((\"ecosystem approach\" AND anthropology) NOT \"Ecosystem Approaches to Human Health\") OR (Rappaport AND ritual AND (ecology OR ecological OR cybernetics OR homeostasis OR pigs))",
+  "filter": null,
+  "ngram": [
+   "ecological anthropology",
+   "cultural ecology"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"ecological anthropology\" OR \"cultural ecology\" OR (\"ecosystem approach\" AND anthropology) OR (Rappaport AND ritual) OR (\"human ecology\" AND anthropology)",
+    "filter": null,
+    "replaced_because": "v1 precision 1980-99 0.65, 2000-26 0.35: cultural ecology in heritage, Soviet and metaphorical senses; liturgical Rappaport; discipline lists"
+   },
+   {
+    "version": 2,
+    "query": "\"ecological anthropology\" OR (\"cultural ecology\" AND (anthropology OR anthropological OR Steward OR subsistence OR archaeology OR archaeological OR ethnography OR pastoralists OR hunter-gatherers)) OR (\"ecosystem approach\" AND anthropology NOT \"Ecosystem Approaches to Human Health\") OR (Rappaport AND ritual AND (ecology OR ecological OR cybernetics OR homeostasis OR pigs))",
+    "filter": null,
+    "replaced_because": "v2 precision 0.67/0.65: heritage-sense cultural ecology, netnography"
+   }
+  ],
+  "version": 3,
+  "status": "final",
+  "accepted_note": "1980-99 0.62, 2000-26 0.70 after two refinements: passing mentions in lists and reviews; tightening further would cut genuine archaeology and cultural-ecology hits"
+ },
+ "45": {
+  "name": "Actor-Network Theory",
+  "query": "\"actor-network theory\" OR \"actor network theory\" OR \"obligatory passage point\" OR (\"sociology of translation\" AND (Callon OR Latour OR actor OR network)) OR ((actant OR actants) AND (Latour OR Callon OR nonhuman OR \"non-human\"))",
+  "filter": null,
+  "ngram": [
+   "actor-network theory",
+   "actor network theory"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"actor-network theory\" OR \"actor network theory\" OR \"sociology of translation\" OR \"obligatory passage point\" OR actant OR actants",
+    "filter": null,
+    "replaced_because": "v1 precision 0.16/0.33/0.68: actant in linguistics and narratology, French minutes, reactants and surfactants"
+   }
+  ],
+  "version": 2,
+  "status": "final",
+  "accepted_note": "to1979 0.47 on 18 hits: misdated modern ANT papers and junk records"
+ },
+ "46": {
+  "name": "More-than-Human Anthropology",
+  "query": "(\"more-than-human\" AND (multispecies OR ethnography OR ethnographic OR anthropology OR geography OR posthuman OR entanglement OR nonhuman OR ecology)) OR \"multispecies ethnography\" OR (multispecies AND (anthropology OR ethnography OR ethnographic)) OR \"anthropology beyond the human\" OR (\"ontological turn\" AND (anthropology OR ethnography OR ethnographic OR indigenous OR Viveiros OR Holbraad OR Descola)) OR sympoiesis OR Plantationocene OR Chthulucene",
+  "filter": null,
+  "ngram": [
+   "multispecies ethnography",
+   "more-than-human"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"more-than-human\" OR \"multispecies ethnography\" OR (multispecies AND (anthropology OR ethnography OR ethnographic)) OR \"anthropology beyond the human\" OR \"ontological turn\" OR sympoiesis OR Plantationocene OR Chthulucene",
+    "filter": null,
+    "replaced_because": "v1 precision 0.04/0.04: everyday 'more than human' and Sturgeon's novel; ontological turn in analytic philosophy"
+   }
+  ],
+  "version": 2,
+  "status": "final",
+  "accepted_note": "1980-99 0.13 on 10 hits, before the programme"
+ },
+ "47": {
+  "name": "Assemblage Theory & New Materialism",
+  "query": "(\"assemblage theory\" AND (DeLanda OR Deleuze OR Guattari OR social OR \"new materialism\")) OR ((\"new materialism\" OR \"new materialisms\" OR \"new materialist\") AND (Barad OR Bennett OR DeLanda OR Braidotti OR posthuman OR posthumanism OR Deleuze OR \"more-than-human\" OR agency OR agential)) OR \"agential realism\" OR \"vibrant matter\" OR \"feminist new materialism\"",
+  "filter": null,
+  "ngram": [
+   "new materialism",
+   "assemblage theory",
+   "agential realism"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"assemblage theory\" OR \"new materialism\" OR \"new materialisms\" OR \"new materialist\" OR \"agential realism\" OR \"vibrant matter\" OR \"material feminism\" OR \"feminist new materialism\"",
+    "filter": null,
+    "replaced_because": "v1 precision 0.21/0.00: Marxist, Victorian and consumerist 'new materialism'; Marxist material feminism; set-theory and geological assemblages"
+   }
+  ],
+  "version": 2,
+  "status": "final",
+  "accepted_note": "before 2000 only 5 hits"
+ },
+ "48": {
+  "name": "Complex Thought & Critical Complexity",
+  "query": "(\"Edgar Morin\" AND (complexity OR complexité OR complejidad OR complexidade)) OR (\"restricted complexity\" AND (Morin OR \"general complexity\" OR epistemology)) OR ((\"complexité restreinte\" OR \"complejidad restringida\" OR \"complexidade restrita\") AND (\"complexité générale\" OR \"complejidad general\" OR \"complexidade geral\" OR Morin)) OR ((\"pensée complexe\" OR \"pensamiento complejo\" OR \"pensamento complexo\" OR \"paradigma de la complejidad\" OR \"paradigma da complexidade\" OR \"paradigme de la complexité\" OR \"complex thought\") AND (Morin OR transdisciplinarity OR transdisciplinary OR transdisciplinarité OR transdisciplinariedad OR transdisciplinaridade OR paradigma OR paradigme)) OR ((\"critical complexity\" OR \"paradigm of complexity\" OR \"general complexity\" OR \"complexité générale\" OR \"complejidad general\" OR \"complexidade geral\") AND (Morin OR Cilliers OR epistemology OR épistémologie OR epistemología OR epistemologia OR transdisciplinary OR transdisciplinarity OR transdisciplinarité OR transdisciplinariedad OR postmodern)) OR (Cilliers AND complexity)",
+  "filter": null,
+  "ngram": [
+   "restricted complexity",
+   "paradigm of complexity"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"restricted complexity\" OR \"pensée complexe\" OR \"pensamiento complejo\" OR \"pensamento complexo\" OR \"paradigma de la complejidad\" OR \"paradigma da complexidade\" OR ((\"critical complexity\" OR \"paradigm of complexity\" OR \"general complexity\") AND (Morin OR Cilliers OR \"complex thought\" OR epistemology OR transdisciplinary OR transdisciplinarity OR postmodern)) OR (Morin AND complexity) OR (Cilliers AND complexity)",
+    "filter": null,
+    "replaced_because": "v1 precision 0.24/0.64: restricted-complexity models in control engineering; 'pensamiento complejo' as ordinary complex thinking; morin the flavonoid"
+   },
+   {
+    "version": 2,
+    "query": "(\"Edgar Morin\" AND complexity) OR (\"restricted complexity\" AND (Morin OR \"general complexity\" OR epistemology)) OR ((\"pensée complexe\" OR \"pensamiento complejo\" OR \"pensamento complexo\" OR \"paradigma de la complejidad\" OR \"paradigma da complexidade\" OR \"complex thought\") AND (Morin OR transdisciplinarity OR transdisciplinary OR paradigma OR paradigme)) OR ((\"critical complexity\" OR \"paradigm of complexity\" OR \"general complexity\") AND (Morin OR Cilliers OR epistemology OR transdisciplinary OR transdisciplinarity OR postmodern)) OR (Cilliers AND complexity)",
+    "filter": null,
+    "replaced_because": "v2 missed the French, Spanish and Portuguese reception (Wolfgang, 2026-10-15, blind spot 5): 'Edgar Morin' with complexité, complejidad or complexidade (OpenAlex stems only English); complexité/complejidad restreinte and générale; paradigme de la complexité; French, Spanish and Portuguese gates (transdisciplinarité, épistémologie and kin). Adds 1 078 works (+26 %); a 25-work sample of the additions held about 20 relevant, nearly all Morin's complex thought applied in Brazilian and Latin American education, health and management"
+   }
+  ],
+  "version": 3,
+  "status": "final",
+  "ngram_history": [
+   {
+    "phrases": [
+     "restricted complexity",
+     "critical complexity",
+     "paradigm of complexity"
+    ],
+    "replaced": [
+     "critical complexity"
+    ],
+    "by": [],
+    "replaced_because": "'critical complexity' in its generic sense stands at 2e-10 to 5e-10 from 1945 to 1980, before Morin (1977) and Cilliers (1998), a third of the later level; 'restricted complexity' and 'paradigm of complexity' are clean and stay",
+    "date": "2026-10-12"
+   }
+  ]
+ },
+ "49": {
+  "name": "Complexity Sociology",
+  "query": "(\"complexity turn\" AND (Urry OR sociology OR social)) OR (\"complex realism\" AND (Byrne OR \"critical realism\" OR Bhaskar)) OR \"case-based complexity\" OR \"complexity sociology\" OR \"sociology of complexity\" OR ((\"complexity theory\" AND sociology AND (Byrne OR Urry OR Walby OR Castellani OR \"critical realism\" OR \"social theory\" OR \"case-based\")) NOT (organizational OR organisational OR leadership)) OR ((\"complexity theory\" OR \"complex systems\" OR \"complexity turn\" OR \"complex realism\") AND (\"David Byrne\" OR \"John Urry\" OR Walby OR Castellani))",
+  "filter": null,
+  "ngram": [
+   "complexity turn",
+   "complex realism"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"complexity turn\" OR \"complex realism\" OR \"case-based complexity\" OR \"complexity sociology\" OR \"sociology of complexity\" OR (\"complexity theory\" AND (sociology OR \"social science\" OR \"social sciences\"))",
+    "filter": null,
+    "replaced_because": "v1 precision 0.38/0.25: 'complexity turns out' matched complexity turn; 'complex realism' as an ordinary phrase; organisation and ABM papers via generic complexity theory"
+   },
+   {
+    "version": 2,
+    "query": "(\"complexity turn\" AND (Urry OR sociology OR social)) OR (\"complex realism\" AND (Byrne OR \"critical realism\" OR Bhaskar)) OR \"case-based complexity\" OR \"complexity sociology\" OR \"sociology of complexity\" OR (\"complexity theory\" AND sociology) OR (complexity AND (\"David Byrne\" OR \"John Urry\" OR Walby OR Castellani) AND (social OR sociology))",
+    "filter": null,
+    "replaced_because": "v2 precision 0.40/0.41: generic complexity theory and sociology in organisation papers; Walby and Urry with ordinary 'complexity'"
+   }
+  ],
+  "version": 3,
+  "status": "final",
+  "accepted_note": "2000-26 0.64 after three refinements: cross-sentence phrase matches, case-based reasoning, mobilities citations of Urry; 1980-99 has 6 hits"
+ },
+ "50": {
+  "name": "Complexity & Organisation",
+  "query": "\"complex responsive processes\" OR \"complexity leadership\" OR \"Stacey matrix\" OR (((\"complexity theory\" OR \"complexity science\") AND (\"organizational change\" OR \"organisational change\" OR \"organization theory\" OR \"organisation theory\" OR \"organization science\" OR \"organizational behavior\" OR \"strategic management\" OR \"change management\" OR \"management science\" OR leadership OR \"health care\" OR healthcare)) NOT (\"computational complexity\" OR \"cognitive complexity\")) OR (\"complex adaptive system\" AND (\"health care\" OR healthcare OR leadership OR \"organizational change\" OR \"organisational change\" OR \"strategic management\"))",
+  "filter": null,
+  "ngram": [
+   "complex responsive processes",
+   "complexity leadership"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"complex responsive processes\" OR \"complexity leadership\" OR \"Stacey matrix\" OR (\"complexity theory\" AND (management OR organization OR organisation OR leadership OR \"health care\")) OR (\"complex adaptive system\" AND (organization OR organisation OR \"health care\" OR healthcare OR leadership))",
+    "filter": null,
+    "replaced_because": "v1 precision 0.48/0.58: organization matched self-organization, management matched risk and data management; computational and task complexity"
+   },
+   {
+    "version": 2,
+    "query": "\"complex responsive processes\" OR \"complexity leadership\" OR \"Stacey matrix\" OR (((\"complexity theory\" OR \"complexity science\") AND (organizational OR organisational OR leadership OR \"organizational change\" OR \"health care\")) NOT \"computational complexity\") OR (\"complex adaptive system\" AND (\"health care\" OR healthcare OR organizational OR organisational OR leadership))",
+    "filter": null,
+    "replaced_because": "v2 precision 0.52/0.60: stemmed organizational matched organization and self-organization; cognitive complexity theory"
+   }
+  ],
+  "version": 3,
+  "status": "final",
+  "accepted_note": "1980-99 0.65 after three refinements: edited handbooks with one complexity chapter, education works; 2000-26 0.88"
+ },
+ "51": {
+  "name": "Cynefin",
+  "query": "(Cynefin AND (framework OR complexity OR complex OR domain OR domains OR Snowden)) OR \"anthro-complexity\" OR anthrocomplexity OR \"distributed ethnography\" OR (\"safe-to-fail\" AND probe) OR ((\"Dave Snowden\" OR \"David Snowden\") AND complexity)",
+  "filter": null,
+  "ngram": [
+   "Cynefin"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "Cynefin OR \"anthro-complexity\" OR anthrocomplexity OR (SenseMaker AND narrative) OR (\"safe-to-fail\" AND probe) OR (Snowden AND complexity)",
+    "filter": null,
+    "replaced_because": "v1 precision 2000-26 0.60: Welsh word cynefin; SenseMaker stemmed onto sensemaking; Edward Snowden"
+   }
+  ],
+  "version": 2,
+  "status": "final",
+  "accepted_note": "before 2000 only 4 hits"
+ },
+ "52": {
+  "name": "Commons & Polycentric Governance",
+  "query": "\"polycentric governance\" OR (polycentricity AND Ostrom) OR \"common-pool resource\" OR \"common-pool resources\" OR \"common pool resources\" OR \"institutional analysis and development\" OR \"governing the commons\" OR \"commons governance\" OR (\"tragedy of the commons\" AND (Ostrom OR institution OR institutions OR institutional OR \"collective action\" OR \"common property\" OR \"community-based\" OR \"self-governance\"))",
+  "filter": null,
+  "ngram": [
+   "common-pool resources",
+   "polycentric governance",
+   "governing the commons"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"polycentric governance\" OR (polycentricity AND governance) OR \"common-pool resource\" OR \"common-pool resources\" OR \"common pool resources\" OR \"institutional analysis and development\" OR \"governing the commons\" OR \"commons governance\" OR \"tragedy of the commons\"",
+    "filter": null,
+    "replaced_because": "v1 precision 0.48/0.48/0.60: tragedy of the commons as metaphor and Hardin's population ethics; spatial polycentricity"
+   }
+  ],
+  "version": 2,
+  "status": "final"
+ },
+ "53": {
+  "name": "Dynamic Systems Approach to Development",
+  "query": "((\"dynamic systems approach\" OR \"dynamic systems theory\" OR \"dynamic systems perspective\" OR \"dynamical systems approach\") AND (development OR developmental OR infant OR infants OR child OR children OR Thelen OR cognition OR embodied OR enactive OR \"second language\" OR motor)) OR \"dynamic field theory\" OR \"dynamic neural field\"",
+  "filter": "primary_topic.field.id:32|28|33|12",
+  "ngram": [
+   "dynamic systems approach",
+   "dynamic field theory"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"dynamic systems approach\" OR \"dynamic systems theory\" OR \"dynamic systems perspective\" OR \"dynamical systems approach\" OR \"dynamic field theory\" OR \"dynamic neural field\"",
+    "filter": "primary_topic.field.id:32|28|33|12",
+    "replaced_because": "v1 precision 2000-26 0.68: generic dynamical systems theory in maths, computational neuroscience and engineering"
+   }
+  ],
+  "version": 2,
+  "status": "final",
+  "accepted_note": "to1979 only 2 hits"
+ },
+ "61": {
+  "name": "Extended Evolutionary Synthesis",
+  "query": "\"extended evolutionary synthesis\" OR (\"extended synthesis\" AND evolution) OR \"inclusive inheritance\" OR (\"developmental bias\" AND (evolution OR evolutionary OR evolvability OR \"phenotypic variation\")) OR \"plasticity-led evolution\" OR \"plasticity-first evolution\" OR (\"genetic accommodation\" AND plasticity) OR (\"biological relativity\" AND (Noble OR causation OR \"levels of organization\" OR \"levels of organisation\")) OR (\"reciprocal causation\" AND (evolutionary OR \"natural selection\" OR \"niche construction\")) OR (\"niche construction\" AND evolution)",
+  "filter": null,
+  "ngram": [
+   "extended evolutionary synthesis",
+   "niche construction"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"extended evolutionary synthesis\" OR (\"extended synthesis\" AND evolution) OR \"inclusive inheritance\" OR \"developmental bias\" OR \"plasticity-led evolution\" OR \"plasticity-first evolution\" OR (\"genetic accommodation\" AND plasticity) OR \"biological relativity\" OR (\"reciprocal causation\" AND evolution) OR (\"niche construction\" AND evolution)",
+    "filter": null,
+    "replaced_because": "v1 precision to1979 0.04 and 1980-99 0.20: Martin and Grigg's pharmacological \"biological relativity\" (1951-72), \"developmental bias\" in immunology, cell biology and psychology, \"reciprocal causation\" in econometrics and sociology; v2 gates the three terms to evolution or Noble"
+   }
+  ],
+  "version": 2,
+  "status": "final"
+ },
+ "62": {
+  "name": "Biosemiotics",
+  "query": "biosemiotics OR biosemiotic OR biosemiotician OR biosemioticians OR zoosemiotics OR zoosemiotic OR phytosemiotics OR ecosemiotics OR ecosemiotic OR \"code biology\" OR \"semantic biology\" OR (\"organic codes\" AND Barbieri) OR \"semiotic freedom\" OR \"semiotic scaffolding\" OR (Umwelt AND semiotic AND Uexküll)",
+  "filter": null,
+  "ngram": [
+   "biosemiotics"
+  ],
+  "history": [],
+  "version": 1,
+  "status": "final"
+ },
+ "63": {
+  "name": "Ecological Economics",
+  "query": "(\"ecological economics\" OR \"ecological economist\" OR \"ecological economists\" OR \"steady-state economy\" OR \"steady-state economics\" OR \"uneconomic growth\" OR \"biophysical economics\" OR (\"entropy law\" AND Georgescu-Roegen) OR (bioeconomics AND Georgescu-Roegen) OR (\"strong sustainability\" AND \"natural capital\") OR degrowth OR (\"post-growth\" AND (economy OR economic OR economics OR society OR degrowth)) OR \"postgrowth economy\" OR \"postgrowth society\" OR \"prosperity without growth\" OR \"ecological macroeconomics\") NOT (emergy OR \"internet web services\" OR \"comprehensive dictionary brings together\")",
+  "filter": null,
+  "ngram": [
+   "ecological economics",
+   "steady-state economy"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "(\"ecological economics\" OR \"ecological economist\" OR \"ecological economists\" OR \"steady-state economy\" OR \"steady-state economics\" OR \"uneconomic growth\" OR \"biophysical economics\" OR (\"entropy law\" AND Georgescu-Roegen) OR (bioeconomics AND Georgescu-Roegen) OR (\"strong sustainability\" AND \"natural capital\")) NOT (emergy OR \"internet web services\" OR \"comprehensive dictionary brings together\")",
+    "filter": null,
+    "replaced_because": "v1 missed the growth critique, the field's main new theoretical direction since about 2008 (probe of 2026-10-20, probes/63-degrowth.* and 63-postgrowth.*). \"degrowth\" matches 4 353 works in all years, 231 of them in v1; of 25 sampled among those v1 misses (1989-2024) 19 are relevant, 4 off-topic and 2 unclear, and of 25 missed top-decile works 10 are core, 11 applications and 4 off-topic (core 0.40, v1 0.38 in 2012-24). The post-growth terms (post-growth in an economic sense, postgrowth economy or society, prosperity without growth, ecological macroeconomics) match 1 399, 119 of them in v1 (21 of 25 relevant; 8 of 25 top-decile core, 14 applications, 3 off-topic). v2 adds 1 105 top-decile works in 1989-2024 (1 322 to 2 427), 1 046 of them in 2012-24. \"de-growth\" and \"décroissance\" stay out: the phrase matches Spanish \"de growth\" and the French word means any decrease (15 of 25 sampled off-topic with them)."
+   }
+  ],
+  "version": 2,
+  "status": "final",
+  "accepted_note": "to1979 0.70 (0.696, 37 hits): before the programme; Daly and Georgescu-Roegen count as relevant, the negatives are wrong records and other senses of the steady state; v2 (2026-10-20): the 2000-2026 precision is v1's era sample and the probes' samples of the added works, weighted by their counts (README, the degrowth probe)"
+ },
+ "64": {
+  "name": "Urban Complexity & Scaling",
+  "query": "((\"urban scaling\" AND (superlinear OR sublinear OR \"power law\" OR \"power-law\" OR Bettencourt OR allometry OR allometric OR \"scaling exponent\" OR \"scaling exponents\")) OR ((\"scaling law\" OR \"scaling laws\" OR \"scaling relation\" OR \"scaling relations\") AND (cities OR urban) AND (\"city size\" OR superlinear OR sublinear)) OR \"fractal cities\" OR \"fractal city\" OR (\"urban form\" AND fractal) OR (\"urban morphology\" AND fractal) OR (\"science of cities\" AND (scaling OR complexity OR Batty OR Bettencourt)) OR \"complexity theories of cities\" OR \"complexity theory of cities\" OR ((\"cities as complex systems\" OR \"city as a complex system\" OR \"urban complexity\") AND (Batty OR Portugali OR Bettencourt)) OR \"self-organizing cities\" OR \"self-organising cities\" OR \"self-organizing city\" OR \"self-organising city\") NOT (\"cellular automata\" OR \"cellular automaton\" OR \"smart city\" OR \"smart cities\")",
+  "filter": null,
+  "ngram": [
+   "fractal cities",
+   "science of cities",
+   "urban scaling"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "((\"urban scaling\" AND (superlinear OR sublinear OR \"power law\" OR \"power-law\" OR Bettencourt OR \"population size\" OR allometry OR allometric)) OR ((\"scaling law\" OR \"scaling laws\" OR \"scaling relation\" OR \"scaling relations\") AND (cities OR urban) AND (\"city size\" OR \"population size\" OR superlinear OR sublinear)) OR \"fractal cities\" OR \"fractal city\" OR (\"urban form\" AND fractal) OR (\"science of cities\" AND (scaling OR complexity OR Batty OR Bettencourt)) OR \"complexity theories of cities\" OR \"complexity theory of cities\" OR \"cities as complex systems\" OR \"city as a complex system\" OR \"self-organizing cities\" OR \"self-organising cities\" OR (\"urban complexity\" AND (Batty OR Portugali OR \"complexity theory\" OR \"complexity theories\" OR \"self-organization\" OR \"self-organisation\" OR fractal))) NOT (\"cellular automata\" OR \"cellular automaton\")",
+    "filter": null,
+    "replaced_because": "v1 precision 2000-26 0.42 and 1980-99 0.70: \"cities are complex systems\" as a framing sentence in planning, smart-city and economics papers, and \"urban scaling\" stemmed to \"urban scale\" with population size in regional economics; v2 gates the complex-system phrases to the programme's terms and drops population size from the scaling gate"
+   },
+   {
+    "version": 2,
+    "query": "((\"urban scaling\" AND (superlinear OR sublinear OR \"power law\" OR \"power-law\" OR Bettencourt OR allometry OR allometric OR \"scaling exponent\" OR \"scaling exponents\")) OR ((\"scaling law\" OR \"scaling laws\" OR \"scaling relation\" OR \"scaling relations\") AND (cities OR urban) AND (\"city size\" OR superlinear OR sublinear)) OR \"fractal cities\" OR \"fractal city\" OR (\"urban form\" AND fractal) OR (\"science of cities\" AND (scaling OR complexity OR Batty OR Bettencourt)) OR \"complexity theories of cities\" OR \"complexity theory of cities\" OR ((\"cities as complex systems\" OR \"city as a complex system\" OR \"urban complexity\") AND (Batty OR Portugali OR Bettencourt OR scaling OR fractal OR \"self-organization\" OR \"self-organisation\" OR \"complexity theory\" OR \"complexity theories\" OR emergence)) OR \"self-organizing cities\" OR \"self-organising cities\" OR \"self-organizing city\" OR \"self-organising city\") NOT (\"cellular automata\" OR \"cellular automaton\")",
+    "filter": null,
+    "replaced_because": "v2 precision 2000-26 0.54: \"cities as complex systems\" and \"urban complexity\" still framing sentences when gated by self-organisation or emergence (smart-city stakeholders, GIS practice, crisis management); v3 gates them to Batty, Portugali or Bettencourt, adds fractal urban morphology and excludes smart cities (checked on the judged works: three genuine works lost, Pumain 2018 among them, eight negatives)"
+   }
+  ],
+  "version": 3,
+  "status": "final"
+ },
+ "65": {
+  "name": "Collective Behaviour",
+  "query": "((\"collective motion\" AND (animal OR animals OR bird OR birds OR fish OR flock OR flocks OR flocking OR herd OR herds OR swarm OR swarms OR swarming OR locust OR locusts OR insects OR \"self-propelled\" OR Vicsek OR midges)) OR \"collective animal behavior\" OR \"collective animal behaviour\" OR ((\"collective behavior\" OR \"collective behaviour\") AND (\"fish schools\" OR \"animal groups\" OR \"bird flocks\")) OR \"Vicsek model\" OR \"Vicsek-type\" OR \"Toner-Tu\" OR (\"self-propelled particles\" AND (flocking OR Vicsek OR \"collective motion\")) OR (flocking AND (\"self-propelled\" OR Vicsek OR \"phase transition\" OR \"collective motion\" OR \"animal groups\"))) NOT (\"swarm robotics\" OR \"multi-agent\" OR multiagent OR \"multi-robot\" OR robots OR robot OR UAV OR UAVs OR drones OR nucleon OR nucleons OR \"particle swarm\" OR \"bee colony\" OR \"swarm intelligence\" OR \"swarm optimization\" OR \"autonomous agents\" OR \"mobile agents\" OR \"formation control\" OR nanorobots OR nanorobot OR microrobots OR microrobot OR microrobotic OR \"consensus-based optimization\")",
+  "filter": null,
+  "ngram": [
+   "collective animal behavior",
+   "collective animal behaviour",
+   "self-propelled particles"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "((\"collective motion\" AND (animal OR animals OR bird OR birds OR fish OR flock OR flocks OR flocking OR herd OR herds OR swarm OR swarms OR swarming OR locust OR locusts OR insects OR \"self-propelled\" OR Vicsek OR midges)) OR \"collective animal behavior\" OR \"collective animal behaviour\" OR ((\"collective behavior\" OR \"collective behaviour\") AND (flock OR flocks OR flocking OR \"fish schools\" OR \"animal groups\")) OR \"Vicsek model\" OR \"Vicsek-type\" OR \"Toner-Tu\" OR (\"self-propelled particles\" AND (flocking OR Vicsek OR \"collective motion\")) OR (flocking AND (\"self-propelled\" OR starlings OR \"phase transition\" OR \"animal groups\")) OR \"starling flocks\") NOT (\"swarm robotics\" OR \"multi-agent\" OR multiagent OR \"multi-robot\" OR robots OR robot OR UAV OR UAVs OR drones OR nucleon OR nucleons OR \"particle swarm\" OR \"bee colony\" OR \"swarm intelligence\" OR \"swarm optimization\" OR \"autonomous agents\" OR \"mobile agents\" OR \"formation control\")",
+    "filter": null,
+    "replaced_because": "v1 precision to1979 0.00 and 1980-99 0.22: \"starling flocks\" and \"flocking\" stemmed onto every ornithology record with starlings or flocks (roosts, bird control, foraging); v2 drops \"starling flocks\", gates flocking to the physics and collective-motion terms, and excludes micro- and nanorobots and consensus-based optimisation"
+   }
+  ],
+  "version": 2,
+  "status": "final",
+  "ngram_history": [
+   {
+    "phrases": [
+     "collective animal behavior",
+     "collective motion",
+     "self-propelled particles"
+    ],
+    "replaced": [
+     "collective motion"
+    ],
+    "by": [
+     "collective animal behaviour"
+    ],
+    "replaced_because": "'collective motion' in books is mostly nuclear physics (Bohr and Mottelson's collective motion of nucleons): 4.5e-08 in 1960 and 6.9e-08 in 1990, before the programme, against 3e-08 after it; the British spelling of the programme's own phrase replaces it",
+    "date": "2026-10-19"
+   }
+  ]
+ },
+ "66": {
+  "name": "Econophysics & Sociophysics",
+  "query": "(econophysics OR econophysical OR econophysicists OR (sociophysics AND (physics OR physicists OR \"statistical physics\" OR \"statistical mechanics\" OR opinion OR opinions OR Galam OR Ising OR voting OR \"mean-field\" OR \"phase transition\" OR agents OR econophysics)) OR \"Sznajd model\" OR \"Galam model\" OR \"kinetic exchange model\" OR \"kinetic exchange models\" OR \"kinetic wealth exchange\" OR \"minority game\" OR \"minority games\" OR ((\"voter model\" OR \"voter models\") AND (opinion OR consensus OR sociophysics OR \"statistical physics\" OR \"mean-field\" OR coarsening OR \"complex networks\")) OR ((\"opinion dynamics\" OR \"opinion formation\") AND (\"statistical physics\" OR \"statistical mechanics\" OR Ising OR \"phase transition\" OR \"mean-field\" OR \"bounded confidence\" OR Sznajd OR Deffuant OR Hegselmann)) OR ((\"statistical physics\" OR \"statistical mechanics\") AND (\"financial market\" OR \"financial markets\" OR \"stock market\" OR \"stock markets\" OR \"wealth distribution\" OR \"income distribution\" OR money OR \"social dynamics\")) OR (\"random matrix theory\" AND (stock OR stocks OR financial OR portfolio)) OR (multifractal AND (stock OR stocks OR \"stock market\" OR \"financial markets\" OR \"exchange rate\" OR \"exchange rates\" OR cryptocurrency OR Bitcoin))) NOT (\"Cross Ref\" OR \"median voter\" OR \"pivotal voter\" OR \"pivotal-voter\" OR \"probabilistic voting\")",
+  "filter": null,
+  "ngram": [
+   "econophysics",
+   "sociophysics"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "(econophysics OR econophysical OR econophysicists OR sociophysics OR sociophysical OR \"Sznajd model\" OR \"Galam model\" OR \"kinetic exchange model\" OR \"kinetic exchange models\" OR \"kinetic wealth exchange\" OR \"minority game\" OR \"minority games\" OR ((\"voter model\" OR \"voter models\") AND (opinion OR consensus OR social OR sociophysics OR \"statistical physics\" OR \"mean-field\" OR coarsening OR \"complex networks\")) OR ((\"opinion dynamics\" OR \"opinion formation\") AND (\"statistical physics\" OR \"statistical mechanics\" OR Ising OR \"phase transition\" OR \"mean-field\" OR \"bounded confidence\" OR Sznajd OR Deffuant OR Hegselmann)) OR ((\"statistical physics\" OR \"statistical mechanics\") AND (\"financial market\" OR \"financial markets\" OR \"stock market\" OR \"stock markets\" OR \"wealth distribution\" OR \"income distribution\" OR money OR \"social dynamics\")) OR (\"random matrix theory\" AND (stock OR stocks OR financial OR portfolio)) OR (multifractal AND (stock OR stocks OR \"stock market\" OR \"financial markets\" OR \"exchange rate\" OR \"exchange rates\" OR cryptocurrency OR Bitcoin))) NOT (\"median voter\" OR \"pivotal voter\" OR \"pivotal-voter\" OR \"probabilistic voting\")",
+    "filter": null,
+    "replaced_because": "v1 1980-99 precision 0.68: \"sociophysical\" is the psychology of the social-physical environment (place attachment, situated learning, building art), \"voter model\" with \"social\" let in political economy's rational voter model, and scraped cited-by lists (\"Cross Ref\") matched SIAM probability records; v2 drops \"sociophysical\", gates the voter model to opinion, consensus and physics terms, and excludes \"Cross Ref\""
+   },
+   {
+    "version": 2,
+    "query": "(econophysics OR econophysical OR econophysicists OR sociophysics OR \"Sznajd model\" OR \"Galam model\" OR \"kinetic exchange model\" OR \"kinetic exchange models\" OR \"kinetic wealth exchange\" OR \"minority game\" OR \"minority games\" OR ((\"voter model\" OR \"voter models\") AND (opinion OR consensus OR sociophysics OR \"statistical physics\" OR \"mean-field\" OR coarsening OR \"complex networks\")) OR ((\"opinion dynamics\" OR \"opinion formation\") AND (\"statistical physics\" OR \"statistical mechanics\" OR Ising OR \"phase transition\" OR \"mean-field\" OR \"bounded confidence\" OR Sznajd OR Deffuant OR Hegselmann)) OR ((\"statistical physics\" OR \"statistical mechanics\") AND (\"financial market\" OR \"financial markets\" OR \"stock market\" OR \"stock markets\" OR \"wealth distribution\" OR \"income distribution\" OR money OR \"social dynamics\")) OR (\"random matrix theory\" AND (stock OR stocks OR financial OR portfolio)) OR (multifractal AND (stock OR stocks OR \"stock market\" OR \"financial markets\" OR \"exchange rate\" OR \"exchange rates\" OR cryptocurrency OR Bitcoin))) NOT (\"Cross Ref\" OR \"median voter\" OR \"pivotal voter\" OR \"pivotal-voter\" OR \"probabilistic voting\")",
+    "filter": null,
+    "replaced_because": "v2 still matched the psychology sense through stemming (\"sociophysics\" matches \"sociophysical\": child abuse as a sociophysical phenomenon); v3 gates sociophysics to physics, opinion, voting and model terms of the physicists' field"
+   }
+  ],
+  "version": 3,
+  "status": "final"
+ },
+ "67": {
+  "name": "Embodied & Extended Cognition",
+  "query": "((\"4E cognition\" OR \"4EA cognition\" OR ((\"4E approach\" OR \"4E approaches\" OR \"4E framework\" OR \"4E perspective\") AND (cognition OR cognitive OR embodied OR enactive OR mind)) OR \"embodied cognition\" OR \"embedded cognition\" OR \"extended cognition\" OR \"extended mind\" OR \"situated cognition\" OR \"distributed cognition\" OR \"grounded cognition\" OR \"radical embodied cognitive science\" OR \"embodied cognitive science\" OR \"cognitive extension\") NOT (\"cognitive radio\" OR \"cognitive radios\" OR \"spectrum sensing\"))",
+  "filter": null,
+  "ngram": [
+   "embodied cognition",
+   "extended mind",
+   "distributed cognition",
+   "situated cognition"
+  ],
+  "history": [],
+  "version": 1,
+  "status": "final"
+ },
+ "68": {
+  "name": "Cultural Evolution",
+  "query": "(\"cultural evolution\" AND (Darwinian OR \"social learning\" OR \"cultural transmission\" OR \"transmission bias\" OR \"transmission biases\" OR conformist OR \"conformity bias\" OR \"prestige bias\" OR \"cumulative culture\" OR \"cultural inheritance\" OR \"dual inheritance\" OR phylogenetic OR phylogenetics OR \"cultural selection\" OR \"cultural drift\" OR \"population genetics\" OR \"gene-culture\" OR \"cultural variants\")) OR \"gene-culture coevolution\" OR \"dual inheritance theory\" OR \"dual-inheritance theory\" OR (\"cumulative culture\" AND (learning OR evolution OR transmission OR innovation OR primates OR chimpanzees OR humans OR ratchet)) OR \"cumulative cultural evolution\" OR (\"cultural transmission\" AND (evolution OR evolutionary) AND (\"social learning\" OR bias OR biases OR conformist OR \"population genetics\")) OR \"cultural group selection\" OR \"cultural phylogenetics\" OR \"cultural macroevolution\" OR \"cultural attraction theory\" OR cliodynamics OR cliodynamic OR \"structural-demographic theory\"",
+  "filter": null,
+  "ngram": [
+   "gene-culture coevolution",
+   "dual inheritance theory",
+   "cumulative culture",
+   "cultural group selection",
+   "cliodynamics"
+  ],
+  "history": [],
+  "version": 1,
+  "status": "final"
+ },
+ "70": {
+  "name": "Network Approach to Psychopathology",
+  "query": "((\"symptom network\" OR \"symptom networks\" OR \"network psychometrics\" OR \"psychological network\" OR \"psychological networks\" OR \"network approach to psychopathology\" OR \"network theory of mental disorders\" OR \"network perspective on psychopathology\" OR \"bridge symptom\" OR \"bridge symptoms\" OR ((\"network approach\" OR \"network perspective\" OR \"network model\" OR \"network models\" OR \"network theory\" OR \"causal network\" OR \"causal networks\" OR \"causal system\" OR \"causal systems\") AND (psychopathology OR comorbidity OR \"mental disorder\" OR \"mental disorders\" OR \"psychiatric disorder\" OR \"psychiatric disorders\") AND (symptom OR symptoms)) OR (\"network analysis\" AND (symptom OR symptoms) AND (psychopathology OR depression OR depressive OR anxiety OR PTSD OR posttraumatic OR \"post-traumatic\" OR psychosis OR psychotic OR schizophrenia OR \"mental disorder\" OR \"mental disorders\" OR \"mental health\")) OR (\"critical slowing down\" AND (depression OR depressive OR mood OR psychopathology OR \"mental disorder\" OR \"mental disorders\")) OR (\"Ising model\" AND (symptoms OR psychopathology OR psychological))) NOT (\"functional connectivity\" OR fMRI OR \"resting-state\" OR \"resting state\" OR connectome OR EEG OR \"brain network\" OR \"brain networks\" OR \"default mode\" OR \"co-expression\" OR coexpression OR WGCNA OR \"network pharmacology\" OR \"protein-protein\"))",
+  "filter": null,
+  "ngram": [
+   "symptom networks",
+   "network psychometrics",
+   "network approach to psychopathology"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "((\"symptom network\" OR \"symptom networks\" OR \"network psychometrics\" OR \"psychological network\" OR \"psychological networks\" OR \"network approach to psychopathology\" OR \"network theory of mental disorders\" OR \"network perspective on psychopathology\" OR \"bridge symptom\" OR \"bridge symptoms\" OR (\"network analysis\" AND (symptom OR symptoms) AND (psychopathology OR depression OR depressive OR anxiety OR PTSD OR posttraumatic OR \"post-traumatic\" OR psychosis OR psychotic OR schizophrenia OR \"mental disorder\" OR \"mental disorders\" OR \"mental health\")) OR (\"critical slowing down\" AND (depression OR depressive OR mood OR psychopathology OR \"mental disorder\" OR \"mental disorders\")) OR (\"Ising model\" AND (symptoms OR psychopathology OR psychological))) NOT (\"functional connectivity\" OR fMRI OR \"resting-state\" OR \"resting state\" OR connectome OR EEG OR \"brain network\" OR \"brain networks\" OR \"default mode\" OR \"co-expression\" OR coexpression OR WGCNA OR \"network pharmacology\" OR \"protein-protein\"))",
+    "filter": null,
+    "replaced_because": "v1 recall 0.50 (6 of 12): the founding papers speak of a network approach or perspective, comorbidity and causal systems of symptoms (Borsboom 2008, Cramer et al. 2010), which v1 lacked; v2 adds those phrasings, gated to psychopathology and symptoms"
+   }
+  ],
+  "version": 2,
+  "status": "final"
+ },
+ "71": {
+  "name": "Dynamical Disease & Physiological Complexity",
+  "query": "((\"dynamical disease\" OR \"dynamical diseases\") AND (nonlinear OR bifurcation OR bifurcations OR chaos OR chaotic OR oscillation OR oscillations OR \"control system\" OR \"control systems\" OR \"differential equation\" OR \"differential equations\" OR attractor OR attractors OR Glass OR Mackey)) OR ((\"physiological control system\" OR \"physiological control systems\") AND (chaos OR chaotic OR bifurcation OR bifurcations OR oscillation OR oscillations OR \"nonlinear dynamics\")) OR ((\"physiological complexity\" OR \"physiologic complexity\") AND (aging OR ageing OR entropy OR fractal OR multifractal OR multiscale OR \"heart rate\" OR gait OR frailty OR nonlinear OR \"loss of complexity\" OR variability OR \"time series\")) OR \"fractal physiology\" OR \"network physiology\" OR (\"loss of complexity\" AND (aging OR ageing OR frailty OR senescence) AND (physiological OR physiologic OR \"heart rate\" OR gait OR entropy OR fractal OR variability)) OR ((fractal OR fractals OR multifractal OR \"nonlinear dynamics\" OR \"chaos theory\" OR \"deterministic chaos\" OR \"chaotic dynamics\") AND (physiological OR physiologic) AND (aging OR ageing OR disease OR diseases OR health)) OR (\"heart rate variability\" AND (fractal OR multifractal OR \"detrended fluctuation\" OR \"approximate entropy\" OR \"sample entropy\" OR \"multiscale entropy\" OR \"nonlinear dynamics\" OR chaos OR chaotic)) OR (\"detrended fluctuation analysis\" AND (heartbeat OR \"heart rate\" OR gait OR \"stride interval\" OR physiological OR physiologic OR EEG OR \"postural sway\")) OR ((\"multiscale entropy\" OR \"approximate entropy\" OR \"sample entropy\") AND (physiological OR physiologic OR \"heart rate\" OR heartbeat OR gait OR \"postural sway\" OR \"blood pressure\" OR EEG)) OR (\"Mackey-Glass\" AND (physiological OR hematopoiesis OR haematopoiesis OR \"blood cell\" OR respiration OR disease))",
+  "filter": null,
+  "ngram": [
+   "dynamical diseases",
+   "fractal physiology",
+   "detrended fluctuation analysis",
+   "multiscale entropy"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"dynamical disease\" OR \"dynamical diseases\" OR \"physiological complexity\" OR \"physiologic complexity\" OR \"fractal physiology\" OR \"network physiology\" OR (\"loss of complexity\" AND (aging OR ageing OR disease OR frailty OR physiological OR physiologic OR \"heart rate\")) OR (\"heart rate variability\" AND (fractal OR multifractal OR \"detrended fluctuation\" OR \"approximate entropy\" OR \"sample entropy\" OR \"multiscale entropy\" OR \"nonlinear dynamics\" OR chaos OR chaotic)) OR (\"detrended fluctuation analysis\" AND (heartbeat OR \"heart rate\" OR gait OR \"stride interval\" OR physiological OR physiologic OR EEG OR \"postural sway\")) OR ((\"multiscale entropy\" OR \"approximate entropy\" OR \"sample entropy\") AND (physiological OR physiologic OR \"heart rate\" OR heartbeat OR gait OR \"postural sway\" OR \"blood pressure\" OR EEG)) OR (\"Mackey-Glass\" AND (physiological OR hematopoiesis OR haematopoiesis OR \"blood cell\" OR respiration OR disease))",
+    "filter": null,
+    "replaced_because": "v1 precision 0.07 / 0.75 / 0.73 by era: stemming makes \"dynamical disease\" match \"dynamic disease\" in its everyday clinical and epidemiological sense, and \"physiological complexity\" is a generic phrase in botany, microbiology and pharmacology; v2 gates both to the programmes dynamics, measures and ageing"
+   },
+   {
+    "version": 2,
+    "query": "((\"dynamical disease\" OR \"dynamical diseases\") AND (nonlinear OR bifurcation OR bifurcations OR chaos OR chaotic OR oscillation OR oscillations OR \"control system\" OR \"control systems\" OR \"differential equation\" OR \"differential equations\" OR attractor OR attractors OR Glass OR Mackey)) OR ((\"physiological complexity\" OR \"physiologic complexity\") AND (aging OR ageing OR entropy OR fractal OR multifractal OR multiscale OR \"heart rate\" OR gait OR frailty OR nonlinear OR \"loss of complexity\" OR variability OR \"time series\")) OR \"fractal physiology\" OR \"network physiology\" OR (\"loss of complexity\" AND (aging OR ageing OR frailty OR senescence) AND (physiological OR physiologic OR \"heart rate\" OR gait OR entropy OR fractal OR variability)) OR (\"heart rate variability\" AND (fractal OR multifractal OR \"detrended fluctuation\" OR \"approximate entropy\" OR \"sample entropy\" OR \"multiscale entropy\" OR \"nonlinear dynamics\" OR chaos OR chaotic)) OR (\"detrended fluctuation analysis\" AND (heartbeat OR \"heart rate\" OR gait OR \"stride interval\" OR physiological OR physiologic OR EEG OR \"postural sway\")) OR ((\"multiscale entropy\" OR \"approximate entropy\" OR \"sample entropy\") AND (physiological OR physiologic OR \"heart rate\" OR heartbeat OR gait OR \"postural sway\" OR \"blood pressure\" OR EEG)) OR (\"Mackey-Glass\" AND (physiological OR hematopoiesis OR haematopoiesis OR \"blood cell\" OR respiration OR disease))",
+    "filter": null,
+    "replaced_because": "v2 recall 0.29 (4 of 14): Mackey & Glass 1977, Goldberger et al. 2002 and other founding works describe chaotic or fractal physiological dynamics in health, disease and ageing without the phrases v2 asked for; v3 adds fractals, multifractals, nonlinear dynamics and chaos with physiology and disease, ageing or health"
+   },
+   {
+    "version": 3,
+    "query": "((\"dynamical disease\" OR \"dynamical diseases\") AND (nonlinear OR bifurcation OR bifurcations OR chaos OR chaotic OR oscillation OR oscillations OR \"control system\" OR \"control systems\" OR \"differential equation\" OR \"differential equations\" OR attractor OR attractors OR Glass OR Mackey)) OR ((\"physiological complexity\" OR \"physiologic complexity\") AND (aging OR ageing OR entropy OR fractal OR multifractal OR multiscale OR \"heart rate\" OR gait OR frailty OR nonlinear OR \"loss of complexity\" OR variability OR \"time series\")) OR \"fractal physiology\" OR \"network physiology\" OR (\"loss of complexity\" AND (aging OR ageing OR frailty OR senescence) AND (physiological OR physiologic OR \"heart rate\" OR gait OR entropy OR fractal OR variability)) OR ((fractal OR fractals OR multifractal OR \"nonlinear dynamics\" OR chaos OR chaotic) AND (physiological OR physiologic) AND (aging OR ageing OR disease OR diseases OR health)) OR (\"heart rate variability\" AND (fractal OR multifractal OR \"detrended fluctuation\" OR \"approximate entropy\" OR \"sample entropy\" OR \"multiscale entropy\" OR \"nonlinear dynamics\" OR chaos OR chaotic)) OR (\"detrended fluctuation analysis\" AND (heartbeat OR \"heart rate\" OR gait OR \"stride interval\" OR physiological OR physiologic OR EEG OR \"postural sway\")) OR ((\"multiscale entropy\" OR \"approximate entropy\" OR \"sample entropy\") AND (physiological OR physiologic OR \"heart rate\" OR heartbeat OR gait OR \"postural sway\" OR \"blood pressure\" OR EEG)) OR (\"Mackey-Glass\" AND (physiological OR hematopoiesis OR haematopoiesis OR \"blood cell\" OR respiration OR disease))",
+    "filter": null,
+    "replaced_because": "v3 precision 0.05 / 0.90 / 0.83: a bare chaos or chaotic with physiology and disease or health matched the everyday sense (“the chaotic state of the literature”, “therapeutic chaos”, the amoeba Chaos chaos); v4 keeps fractals and nonlinear dynamics but asks for chaos theory, deterministic chaos or chaotic dynamics, and takes chaos, bifurcations and oscillations only with physiological control systems"
+   }
+  ],
+  "version": 4,
+  "status": "final",
+  "ngram_history": [
+   {
+    "phrases": [
+     "dynamical diseases",
+     "physiological complexity",
+     "fractal physiology",
+     "detrended fluctuation analysis"
+    ],
+    "replaced": [
+     "physiological complexity"
+    ],
+    "by": [
+     "multiscale entropy"
+    ],
+    "replaced_because": "\"physiological complexity\" is a generic phrase in books long before the programme (about 1e-09 a year in every decade from the 1920s, against 4e-09 after 2000); multiscale entropy, the programme's own measure, is nil before 1990",
+    "date": "2026-10-21"
+   }
+  ]
+ },
+ "72": {
+  "name": "Sustainability Transitions",
+  "query": "((\"sustainability transition\" OR \"sustainability transitions\") AND (\"multi-level perspective\" OR \"transition management\" OR \"strategic niche management\" OR \"transitions research\" OR \"transition studies\" OR \"transitions literature\" OR \"innovation system\" OR \"innovation systems\" OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR \"socio-technical system\" OR \"socio-technical systems\" OR \"sociotechnical system\" OR \"sociotechnical systems\" OR niche OR niches OR \"grassroots innovation\" OR \"grassroots innovations\" OR Geels OR Loorbach OR Rotmans OR Schot OR STRN)) OR \"socio-technical transition\" OR \"socio-technical transitions\" OR \"sociotechnical transition\" OR \"sociotechnical transitions\" OR \"strategic niche management\" OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR (\"transition management\" AND (\"transition arena\" OR \"transition arenas\" OR Loorbach OR Rotmans OR \"socio-technical\" OR sociotechnical OR \"system innovation\" OR \"societal transition\" OR \"societal transitions\" OR \"sustainability transition\" OR \"sustainability transitions\" OR niche OR niches OR frontrunners OR \"transition experiments\")) OR (\"multi-level perspective\" AND (niche OR niches OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR \"sustainability transition\" OR \"sustainability transitions\" OR Geels OR \"landscape pressure\" OR \"landscape pressures\")) OR \"functions of innovation systems\" OR ((\"technological innovation system\" OR \"technological innovation systems\") AND (functions OR functional OR transition OR transitions OR sustainability OR renewable OR \"system functions\"))",
+  "filter": null,
+  "ngram": [
+   "sustainability transitions",
+   "socio-technical transitions",
+   "strategic niche management",
+   "multi-level perspective",
+   "socio-technical regime"
+  ],
+  "history": [
+   {
+    "version": 1,
+    "query": "\"sustainability transition\" OR \"sustainability transitions\" OR \"socio-technical transition\" OR \"socio-technical transitions\" OR \"sociotechnical transition\" OR \"sociotechnical transitions\" OR \"strategic niche management\" OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR (\"transition management\" AND (sustainability OR sustainable OR transitions OR \"transition arena\" OR Loorbach OR Rotmans OR \"system innovation\")) OR (\"multi-level perspective\" AND (transition OR transitions OR regime OR regimes OR niche OR niches)) OR ((\"technological innovation system\" OR \"technological innovation systems\") AND (transition OR transitions OR sustainability OR sustainable OR renewable OR \"system functions\"))",
+    "filter": null,
+    "replaced_because": "v1 precision 0.00 / 0.19 / 0.38 by era: stemming makes \"sustainability transition\" match \"sustainable transition\" in any sense (economies in transition, transition-metal chemistry, ESG reports), and \"transition management\" and \"multi-level perspective\" match organisational change, IT outsourcing and authoritarian regimes; v2 gates the field name, transition management and the multi-level perspective to the fields own concepts (socio-technical, regime, niche, innovation systems, its authors)"
+   },
+   {
+    "version": 2,
+    "query": "((\"sustainability transition\" OR \"sustainability transitions\") AND (socio-technical OR sociotechnical OR regime OR regimes OR niche OR niches OR \"multi-level perspective\" OR \"transition management\" OR \"transitions research\" OR \"transition studies\" OR \"innovation system\" OR \"innovation systems\" OR incumbent OR incumbents OR \"transition pathways\" OR \"system innovation\" OR \"grassroots innovation\" OR \"grassroots innovations\" OR Geels OR Loorbach)) OR \"socio-technical transition\" OR \"socio-technical transitions\" OR \"sociotechnical transition\" OR \"sociotechnical transitions\" OR \"strategic niche management\" OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR (\"transition management\" AND (\"transition arena\" OR \"transition arenas\" OR Loorbach OR Rotmans OR \"socio-technical\" OR sociotechnical OR \"system innovation\" OR \"societal transition\" OR \"societal transitions\" OR \"sustainability transition\" OR \"sustainability transitions\" OR niche OR niches OR frontrunners OR \"transition experiments\")) OR (\"multi-level perspective\" AND (socio-technical OR sociotechnical OR niche OR niches OR \"sustainability transition\" OR \"sustainability transitions\" OR Geels OR \"landscape pressure\" OR \"landscape pressures\" OR \"transition pathways\")) OR ((\"technological innovation system\" OR \"technological innovation systems\") AND (transition OR transitions OR sustainability OR renewable OR \"system functions\"))",
+    "filter": null,
+    "replaced_because": "v2 precision 1980-99 0.63 (5 of 8 judged) and 2000-26 0.57: \"sustainability transition\" (stemmed, so also “sustainable transition”) with a bare regime, pathway or socio-technical still matched low-carbon pathways, industrial greening and health records; v3 gates the field name to the fields frameworks, socio-technical systems and regimes, niches and its authors, and the multi-level perspective to niches, regimes and landscape"
+   },
+   {
+    "version": 3,
+    "query": "((\"sustainability transition\" OR \"sustainability transitions\") AND (\"multi-level perspective\" OR \"transition management\" OR \"strategic niche management\" OR \"transitions research\" OR \"transition studies\" OR \"transitions literature\" OR \"innovation system\" OR \"innovation systems\" OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR \"socio-technical system\" OR \"socio-technical systems\" OR \"sociotechnical system\" OR \"sociotechnical systems\" OR niche OR niches OR \"grassroots innovation\" OR \"grassroots innovations\" OR Geels OR Loorbach OR Rotmans OR Schot OR STRN)) OR \"socio-technical transition\" OR \"socio-technical transitions\" OR \"sociotechnical transition\" OR \"sociotechnical transitions\" OR \"strategic niche management\" OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR (\"transition management\" AND (\"transition arena\" OR \"transition arenas\" OR Loorbach OR Rotmans OR \"socio-technical\" OR sociotechnical OR \"system innovation\" OR \"societal transition\" OR \"societal transitions\" OR \"sustainability transition\" OR \"sustainability transitions\" OR niche OR niches OR frontrunners OR \"transition experiments\")) OR (\"multi-level perspective\" AND (niche OR niches OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR \"sustainability transition\" OR \"sustainability transitions\" OR Geels OR \"landscape pressure\" OR \"landscape pressures\")) OR ((\"technological innovation system\" OR \"technological innovation systems\") AND (transition OR transitions OR sustainability OR renewable OR \"system functions\"))",
+    "filter": null,
+    "replaced_because": "v3 recall 0.58 (7 of 12): the technological innovation system papers (Hekkert et al. 2007, Bergek et al. 2008) speak of the functions of innovation systems; v4 adds that phrase and lets the functions gate the technological innovation system"
+   }
+  ],
+  "version": 4,
+  "status": "final",
+  "ngram_history": [
+   {
+    "phrases": [
+     "sustainability transitions",
+     "socio-technical transitions",
+     "transition management",
+     "strategic niche management",
+     "multi-level perspective"
+    ],
+    "replaced": [
+     "transition management"
+    ],
+    "by": [
+     "socio-technical regime"
+    ],
+    "replaced_because": "\"transition management\" in books is mostly organisational and project management before the programme (2.2e-08 in the 1980s and 2.7e-08 in the 1990s, against 5e-08 in the 2000s); \"socio-technical regime\" is nil before 2000",
+    "date": "2026-10-21"
+   }
+  ]
+ }
+}

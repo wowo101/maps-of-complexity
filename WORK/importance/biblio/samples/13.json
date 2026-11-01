@@ -1,0 +1,3591 @@
+{
+ "\"second-order cybernetics\" OR \"second order cybernetics\" OR \"cybernetics of cybernetics\" OR \"radical constructivism\" OR \"conversation theory\" OR eigenform OR eigenforms OR \"Biological Computer Laboratory\"": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"Biological Computer Laboratory\" OR stemmed \"conversation theory\" OR stemmed \"cybernetics of cybernetics\" OR stemmed \"radical constructivism\" OR stemmed \"second order cybernetics\" OR stemmed \"second-order cybernetics\" OR eigenform OR eigenforms);\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2206045364",
+     "year": 1978,
+     "title": "Spectra and eigenforms of the Laplacian on $S\\spn$ and $P\\spn({\\bf C})$",
+     "topic": "Spectral Theory in Mathematical Physics",
+     "field": "Mathematics",
+     "keywords": [
+      "Laplacian eigenfunctions",
+      "eigenvalues",
+      "complex projective space",
+      "differential forms",
+      "spectral theory"
+     ]
+    },
+    {
+     "id": "W2965968314",
+     "year": 1975,
+     "title": "Conversation, Cognition and Learning",
+     "topic": "Visual and Cognitive Learning Processes",
+     "field": "Psychology",
+     "keywords": [
+      "conversation theory",
+      "cybernetics",
+      "natural language",
+      "object language",
+      "metalanguage"
+     ]
+    },
+    {
+     "id": "W1531188256",
+     "year": 1971,
+     "title": "Curvature and the eigenforms of the Laplace operator",
+     "topic": "Geometric Analysis and Curvature Flows",
+     "field": "Mathematics",
+     "keywords": [
+      "curvature",
+      "Laplacian",
+      "eigenforms",
+      "harmonic forms",
+      "Riemannian geometry"
+     ]
+    },
+    {
+     "id": "W4250076964",
+     "year": 1970,
+     "title": "The Cybersemiotic Model of Communication: An Evolutionary View on the Threshold between Semiosis and Informational Exchange",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybersemiotics",
+      "semiosis",
+      "biosemiotics",
+      "autopoiesis",
+      "second-order cybernetics"
+     ]
+    },
+    {
+     "id": "W2440287301",
+     "year": 1950,
+     "title": "Bemerkungen �ber die Endigungsweise des vegetativen Nervensystems und �ber den Aufbau des Organismus",
+     "topic": "Medical and Biological Sciences",
+     "field": "Medicine",
+     "keywords": [
+      "autonomic nervous system",
+      "organismal organization",
+      "cell theory",
+      "intercellular substance",
+      "connective tissue"
+     ]
+    },
+    {
+     "id": "W1989736263",
+     "year": 1926,
+     "title": "Die Eigenform der Tigerwirbelsäule",
+     "topic": "Comparative Animal Anatomy Studies",
+     "field": "Medicine",
+     "keywords": [
+      "cervical vertebrae",
+      "vertebral morphology",
+      "comparative vertebrate anatomy",
+      "Felidae"
+     ]
+    },
+    {
+     "id": "W1751570342",
+     "year": 1975,
+     "title": "Conversation, cognition and learning: A cybernetic theory and methodology",
+     "topic": "Visual and Cognitive Learning Processes",
+     "field": "Psychology",
+     "keywords": [
+      "conversation theory",
+      "cybernetics",
+      "learning",
+      "cognition",
+      "object language"
+     ]
+    },
+    {
+     "id": "W2170378181",
+     "year": 1961,
+     "title": "Soviet Cybernetics and Computer Sciencesߞ1960",
+     "topic": "History of Computing Technologies",
+     "field": "Computer Science",
+     "keywords": [
+      "Soviet cybernetics",
+      "artificial intelligence",
+      "machine translation",
+      "program synthesis",
+      "computing machines"
+     ]
+    },
+    {
+     "id": "W2038404071",
+     "year": 1973,
+     "title": "On Fourier coefficients of Siegel modular forms of degree two",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": [
+      "Fourier coefficients",
+      "Hecke eigenforms",
+      "Hecke algebras",
+      "multiplicative relations",
+      "asymptotic growth"
+     ]
+    },
+    {
+     "id": "W4240665099",
+     "year": 1962,
+     "title": "Lectures on modular forms",
+     "topic": "Analytic Number Theory Research",
+     "field": "Mathematics",
+     "keywords": [
+      "zero-density estimates",
+      "automorphic L-functions",
+      "general linear group",
+      "Riemann zeta function",
+      "SL2(Z)"
+     ]
+    },
+    {
+     "id": "W1957783705",
+     "year": 1970,
+     "title": "The Cybersemiotic Model of Communication: An Evolutionary View on the Threshold between Semiosis and Informational Exchange",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybersemiotics",
+      "semiosis",
+      "biosemiotics",
+      "autopoiesis",
+      "second-order cybernetics"
+     ]
+    },
+    {
+     "id": "W2146793111",
+     "year": 1978,
+     "title": "KNOWLEDGE STRUCTURES AND STYLES OF LEARNING: A SUMMARY OF PASK'S RECENT RESEARCH",
+     "topic": "Learning Styles and Cognitive Differences",
+     "field": "Psychology",
+     "keywords": [
+      "knowledge structure",
+      "conversation theory",
+      "learning styles",
+      "higher education",
+      "PASK"
+     ]
+    },
+    {
+     "id": "W1986964700",
+     "year": 1974,
+     "title": "Effects of Angle, Distance, and Illumination on Visual Reception of Speech by Profoundly Deaf Children",
+     "topic": "Hearing Impairment and Communication",
+     "field": "Psychology",
+     "keywords": [
+      "lip reading",
+      "visual speech perception",
+      "deaf children",
+      "viewing angle",
+      "illumination"
+     ]
+    },
+    {
+     "id": "W2100572116",
+     "year": 1953,
+     "title": "Die Spannungs- und Druckverhältnisse in der Lunge",
+     "topic": "Respiratory Support and Mechanisms",
+     "field": "Medicine",
+     "keywords": [
+      "lung mechanics",
+      "lung pressure",
+      "lung volume",
+      "trachea",
+      "bronchial tree"
+     ]
+    },
+    {
+     "id": "W2356963028",
+     "year": 1951,
+     "title": "Zur Frage der Halsmarksch�digung bei Hyperextensionsverletzungen der Wirbels�ule",
+     "topic": "Spinal Fractures and Fixation Techniques",
+     "field": "Medicine",
+     "keywords": [
+      "spinal cord compression",
+      "spinal stenosis",
+      "paraplegia",
+      "intervertebral disc injury",
+      "spinal cord edema"
+     ]
+    },
+    {
+     "id": "W4238703667",
+     "year": 1971,
+     "title": null,
+     "topic": "Language, Discourse, Communication Strategies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "face-to-face communication",
+      "interpersonal communication",
+      "conversation theory",
+      "nonverbal communication"
+     ]
+    },
+    {
+     "id": "W4254452620",
+     "year": 1957,
+     "title": "Romanische Architektur",
+     "topic": "Medieval European History and Architecture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Romanesque architecture",
+      "Byzantine art",
+      "mosaics",
+      "representation of the supernatural",
+      "religious art"
+     ]
+    },
+    {
+     "id": "W1585230304",
+     "year": 1962,
+     "title": "The wave mechanics of electrons in metals",
+     "topic": "Analytic Number Theory Research",
+     "field": "Mathematics",
+     "keywords": [
+      "automorphic forms",
+      "arithmetic functions",
+      "oscillations",
+      "L-functions",
+      "Dirichlet series"
+     ]
+    },
+    {
+     "id": "W262268053",
+     "year": 1969,
+     "title": "Accomplishment Summary 1968-1969. Biological Computer Laboratory.",
+     "topic": "History of Computing Technologies",
+     "field": "Computer Science",
+     "keywords": [
+      "biological computers",
+      "biological computation"
+     ]
+    },
+    {
+     "id": "W2321871038",
+     "year": 1932,
+     "title": "Über die Eigenform, die Bewegungsmöglichkeiten und einige Messungen an der Hundewirbelsäule",
+     "topic": "Veterinary Orthopedics and Neurology",
+     "field": "Veterinary",
+     "keywords": [
+      "spine",
+      "spinal curvature",
+      "spinal mobility",
+      "spinal anatomy"
+     ]
+    },
+    {
+     "id": "W4248171676",
+     "year": 1938,
+     "title": "Renal Emergencies",
+     "topic": "Geography Education and Pedagogy",
+     "field": "Social Sciences",
+     "keywords": [
+      "acute kidney injury",
+      "acute kidney injury management"
+     ]
+    },
+    {
+     "id": "W68690744",
+     "year": 1977,
+     "title": "Galois representations attached to eigenforms with nebentypus",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": [
+      "Galois representations",
+      "eigenforms",
+      "modular forms",
+      "Hecke eigenforms",
+      "congruence subgroups"
+     ]
+    },
+    {
+     "id": "W2079357963",
+     "year": 1976,
+     "title": "Hecke eigenforms of degree two: Dirichlet series and Euler products",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": [
+      "Hecke eigenforms",
+      "degree two",
+      "Dirichlet series",
+      "Euler product",
+      "modular forms"
+     ]
+    },
+    {
+     "id": "W2072982686",
+     "year": 1974,
+     "title": "Siegel modular forms of degree two: Hecke eigenforms",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": [
+      "Siegel modular forms",
+      "degree two",
+      "Hecke eigenforms",
+      "Hecke operators",
+      "automorphic forms"
+     ]
+    },
+    {
+     "id": "W2095510759",
+     "year": 1979,
+     "title": "Residual load method for modal analysis of piping systems subjected to seismic excitation",
+     "topic": "Seismic Performance and Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "modal analysis",
+      "piping systems",
+      "seismic excitation",
+      "eigenvectors",
+      "natural frequencies"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"Biological Computer Laboratory\" OR stemmed \"conversation theory\" OR stemmed \"cybernetics of cybernetics\" OR stemmed \"radical constructivism\" OR stemmed \"second order cybernetics\" OR stemmed \"second-order cybernetics\" OR eigenform OR eigenforms);\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7206755510",
+     "year": 1997,
+     "title": "Hilbert's programs : 1917-1922",
+     "topic": "History and Theory of Mathematics",
+     "field": "Mathematics",
+     "keywords": [
+      "Hilbert's program",
+      "finitism",
+      "logicism",
+      "constructivism",
+      "intuitionism"
+     ]
+    },
+    {
+     "id": "W2331241105",
+     "year": 1991,
+     "title": "An application of the epistemology of radical constructivism to the study of learning",
+     "topic": "Educational theories and practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "epistemology",
+      "learning"
+     ]
+    },
+    {
+     "id": "W1988474923",
+     "year": 1994,
+     "title": "Radical Constructivism and Mathematics Education",
+     "topic": "History and Theory of Mathematics",
+     "field": "Mathematics",
+     "keywords": [
+      "radical constructivism",
+      "Piaget",
+      "Cartesian epistemology",
+      "Ernst von Glasersfeld",
+      "history of mathematics education research"
+     ]
+    },
+    {
+     "id": "W2950855199",
+     "year": 1996,
+     "title": "The distribution of the eigenvalues of Hecke operators",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": [
+      "Hecke operators",
+      "Hecke eigenforms",
+      "Fourier coefficients",
+      "Sato-Tate distribution",
+      "modular forms"
+     ]
+    },
+    {
+     "id": "W92660965",
+     "year": 1986,
+     "title": "Second Order Cybernetics in the Soviet Union and the West",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "second-order cybernetics",
+      "self-objectification",
+      "Soviet cybernetics",
+      "cognitive research"
+     ]
+    },
+    {
+     "id": "W2042850019",
+     "year": 1982,
+     "title": "Some Dirichlet series with coefficients related to periods of automorphic eigenforms",
+     "topic": "Analytic Number Theory Research",
+     "field": "Mathematics",
+     "keywords": [
+      "Dirichlet series",
+      "modular forms",
+      "square-free integers"
+     ]
+    },
+    {
+     "id": "W4254818420",
+     "year": 1997,
+     "title": "1997 IEEE International Conference on Systems, Man, and Cybernetics. Computational Cybernetics and Simulation",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "simulation"
+     ]
+    },
+    {
+     "id": "W2994010564",
+     "year": 1995,
+     "title": "Geometry Education in the Midst of Theories.",
+     "topic": "Mathematics Education and Teaching Techniques",
+     "field": "Social Sciences",
+     "keywords": [
+      "geometry teaching",
+      "plane geometry",
+      "spherical geometry",
+      "non-Euclidean geometry",
+      "Van Hiele theory"
+     ]
+    },
+    {
+     "id": "W2139409322",
+     "year": 1993,
+     "title": "Systemic Approaches to Psychosis; Part II — Systemic Psychotherapy",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "systemic therapy",
+      "psychosis",
+      "second-order cybernetics",
+      "alienation",
+      "disconfirmation"
+     ]
+    },
+    {
+     "id": "W1081803235",
+     "year": 1985,
+     "title": "Organizations and Second Order Cybernetics",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "organizations",
+      "second-order cybernetics",
+      "radical constructivism",
+      "organizational autonomy",
+      "organizational members"
+     ]
+    },
+    {
+     "id": "W135122221",
+     "year": 1998,
+     "title": "An Untold Story: Gender, Constructivism & Science Education",
+     "topic": "Science Education and Pedagogy",
+     "field": "Social Sciences",
+     "keywords": [
+      "constructivism",
+      "gender",
+      "science education",
+      "nature of science",
+      "purposes of education"
+     ]
+    },
+    {
+     "id": "W2081095024",
+     "year": 1985,
+     "title": "TOWARD A THEORY OF FRAMES AND REFRAMING: THE SOCIAL NATURE OF FRAMES*",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "reframing",
+      "frames",
+      "strategic therapy",
+      "radical constructivism",
+      "therapeutic change"
+     ]
+    },
+    {
+     "id": "W2120142080",
+     "year": 1988,
+     "title": "A remark on the Shimura correspondence",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": [
+      "Shimura correspondence",
+      "Hecke eigenforms",
+      "half-integral weight modular forms",
+      "Fourier coefficients",
+      "central L-values"
+     ]
+    },
+    {
+     "id": "W2314932461",
+     "year": 1992,
+     "title": "Radical Constructivism and the Pragmatics of Instruction",
+     "topic": "Mathematics Education and Teaching Techniques",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "mathematics education",
+      "constructivist teaching"
+     ]
+    },
+    {
+     "id": "W7217999054",
+     "year": 1999,
+     "title": "Talking History: A micro-temporary history concerning cognition, language and history,",
+     "topic": "Philosophy, History, and Historiography",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cognition",
+      "language",
+      "history",
+      "radical constructivism",
+      "observer"
+     ]
+    },
+    {
+     "id": "W2411233716",
+     "year": 1989,
+     "title": "[Subjective aspects of psychiatric diagnosis].",
+     "topic": "Mental Health and Psychiatry",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "psychiatric diagnosis",
+      "subjectivity",
+      "radical constructivism",
+      "psychological testing"
+     ]
+    },
+    {
+     "id": "W2061484651",
+     "year": 1994,
+     "title": "The autopoietic state: Communication and democratic potential in the net",
+     "topic": "Social Media and Politics",
+     "field": "Social Sciences",
+     "keywords": [
+      "democracy",
+      "network society",
+      "communication policy",
+      "new information technologies",
+      "second-order cybernetics"
+     ]
+    },
+    {
+     "id": "W2726134319",
+     "year": 1992,
+     "title": "Didactic Transposition in Mathematics Textbooks.",
+     "topic": "Mathematics Education and Teaching Techniques",
+     "field": "Social Sciences",
+     "keywords": [
+      "didactic transposition",
+      "mathematics textbooks",
+      "radical constructivism",
+      "epistemology of mathematics education",
+      "Chevallard"
+     ]
+    },
+    {
+     "id": "W2235516337",
+     "year": 1997,
+     "title": "Narrative Therapy, Postmodernism, Social Constructionism, and Constructivism: Discussion and Distinctions",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "narrative therapy",
+      "postmodernism",
+      "social constructionism",
+      "radical constructivism",
+      "narrative metaphor"
+     ]
+    },
+    {
+     "id": "W1974465117",
+     "year": 1988,
+     "title": "A p -adic measure attached to the zeta functions associated with two elliptic modular forms. II",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": [
+      "p-adic measures",
+      "elliptic modular forms",
+      "Hecke eigenforms",
+      "L-functions",
+      "zeta functions"
+     ]
+    },
+    {
+     "id": "W2091350265",
+     "year": 1997,
+     "title": "On the coefficients of cusp forms",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": [
+      "Ramanujan conjecture",
+      "cusp forms",
+      "automorphic representations",
+      "general linear group",
+      "Dirichlet density"
+     ]
+    },
+    {
+     "id": "W2068885394",
+     "year": 1996,
+     "title": "Demons-magic-cybernetics: On the introduction to natural magic as told by Heinz von Foerster",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Heinz von Foerster",
+      "magic",
+      "demons",
+      "cybernetics",
+      "Maxwell's demon"
+     ]
+    },
+    {
+     "id": "W1993246556",
+     "year": 1992,
+     "title": "Construction, Representation, and the Embodiment of Knowledge, Meaning, and Symbols in Neural Structures: Towards an Alternative Understanding of Knowledge Representation and Philosophy of Science",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "knowledge representation",
+      "artificial neural networks",
+      "embodied knowledge",
+      "constructivism",
+      "second-order cybernetics"
+     ]
+    },
+    {
+     "id": "W2040342084",
+     "year": 1994,
+     "title": "Eigenform error estimates of computational material dynamics with shocks. 1.1. Hooke's law materials",
+     "topic": "Computational Fluid Dynamics and Aerodynamics",
+     "field": "Engineering",
+     "keywords": [
+      "shock capturing",
+      "a priori error bounds",
+      "hyperbolic conservation laws"
+     ]
+    },
+    {
+     "id": "W2103699791",
+     "year": 1999,
+     "title": "Companion Forms and Weight One Forms",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": [
+      "companion form",
+      "Artin representations",
+      "Galois representations",
+      "modular representations",
+      "Artin L-functions"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"Biological Computer Laboratory\" OR stemmed \"conversation theory\" OR stemmed \"cybernetics of cybernetics\" OR stemmed \"radical constructivism\" OR stemmed \"second order cybernetics\" OR stemmed \"second-order cybernetics\" OR eigenform OR eigenforms);\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2320268831",
+     "year": 2013,
+     "title": "On a congruence prime criterion for cusp forms on GL2 over number fields",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": [
+      "cusp forms",
+      "Hecke eigenforms",
+      "Fourier coefficients",
+      "Galois closure",
+      "number fields"
+     ]
+    },
+    {
+     "id": "W7110554812",
+     "year": 2015,
+     "title": "fast amplitude and phase control of a weakly damped oscillating system with time varying eigenfrequency and damping presented for a coriolis mass flow meter",
+     "topic": "Flow Measurement and Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "Coriolis mass flowmeter",
+      "amplitude control",
+      "phase control",
+      "time-varying damping",
+      "adaptive control"
+     ]
+    },
+    {
+     "id": "W7134908798",
+     "year": 2026,
+     "title": "Stabilizing Learned Quality-Diversity Descriptors for Mobile Eigenform Agents in 3D Lenia",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "developmental stability",
+      "Lean 4 formal verification",
+      "Heyting algebras",
+      "topos theory"
+     ]
+    },
+    {
+     "id": "W2026422541",
+     "year": 2011,
+     "title": "The Self-Organising Work of Music",
+     "topic": "Music Technology and Sound Studies",
+     "field": "Computer Science",
+     "keywords": [
+      "self-organization",
+      "open systems",
+      "systems thinking",
+      "second-order cybernetics",
+      "algorithmic composition"
+     ]
+    },
+    {
+     "id": "W2922278218",
+     "year": 2010,
+     "title": "The Relationship between Autopoiesis Theory and Biosemiotics: On Philosophical Suppositions as Bases for a New Information Theory",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "biosemiotics",
+      "information theory",
+      "cybersemiotics",
+      "systems theory",
+      "semiotics"
+     ]
+    },
+    {
+     "id": "W2950642128",
+     "year": 2005,
+     "title": "On Wronskians of weight one Eisenstein series",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": [
+      "Wronskian",
+      "Hecke eigenforms",
+      "central L-values",
+      "zeros of L-functions"
+     ]
+    },
+    {
+     "id": "W1980075158",
+     "year": 2005,
+     "title": "Eigenforms of the Laplacian for Riemannian V-submersions",
+     "topic": "Advanced Differential Geometry Research",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "eigenforms",
+      "Laplacian",
+      "eigenvalues",
+      "compact manifolds",
+      "submanifolds"
+     ]
+    },
+    {
+     "id": "W2913026405",
+     "year": 2022,
+     "title": "On Siegel eigenvarieties at Saito–Kurokawa points",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": [
+      "critical slope",
+      "GSp(4)",
+      "Saito-Kurokawa lifts",
+      "Selmer groups",
+      "Bloch-Kato conjecture"
+     ]
+    },
+    {
+     "id": "W4392761303",
+     "year": 2024,
+     "title": "Zeros of modular forms and Faber polynomials",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": [
+      "zeros of modular forms",
+      "cusp forms",
+      "Faber polynomials",
+      "modular group",
+      "fundamental domain"
+     ]
+    },
+    {
+     "id": "W7221306264",
+     "year": 2026,
+     "title": "From cyberspeak to algorithmic newspeak: soft derogation and the ethics of AI-generated language",
+     "topic": "Ethics and Social Impacts of AI",
+     "field": "Social Sciences",
+     "keywords": []
+    },
+    {
+     "id": "W2160111474",
+     "year": 2006,
+     "title": "The first moment of the symmetric-square L-function",
+     "topic": "Analytic Number Theory Research",
+     "field": "Mathematics",
+     "keywords": [
+      "symmetric square L-functions",
+      "first moment",
+      "twisted L-functions",
+      "Hecke eigenforms",
+      "full modular group"
+     ]
+    },
+    {
+     "id": "W3022387844",
+     "year": 2019,
+     "title": "The Generator project as a paradigm for systemic design",
+     "topic": "Architecture, Modernity, and Design",
+     "field": "Engineering",
+     "keywords": [
+      "systemic design",
+      "wicked problems",
+      "adaptability",
+      "Gordon Pask",
+      "conversation theory"
+     ]
+    },
+    {
+     "id": "W2790056482",
+     "year": 2018,
+     "title": "Constructivisms and Ivo Kohler’s Goggles",
+     "topic": "Education, Politics, and Culture Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "constructivist epistemology"
+     ]
+    },
+    {
+     "id": "W4416611714",
+     "year": 2025,
+     "title": "Hermitian modular forms and algebraic modular forms on $SO(6)$",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": [
+      "Hermitian modular forms",
+      "compact Lie groups",
+      "Hermitian symmetric spaces",
+      "dimension formula",
+      "eigenforms"
+     ]
+    },
+    {
+     "id": "W2200985995",
+     "year": 2016,
+     "title": "Gross–Stark units and p-adic iterated integrals attached to modular forms of weight one",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": [
+      "Eisenstein series",
+      "Stark conjectures",
+      "p-adic logarithms",
+      "modular abelian varieties",
+      "Artin representations"
+     ]
+    },
+    {
+     "id": "W2480378358",
+     "year": 2016,
+     "title": "Understanding Design from a Second-Order Cybernetics Perspective: Is There a Place for Material Agency?",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "design research",
+      "second-order cybernetics",
+      "material agency",
+      "design traditions",
+      "intellectual traditions"
+     ]
+    },
+    {
+     "id": "W2017919085",
+     "year": 2006,
+     "title": "On Hilbert and quaternionic cusp forms",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": [
+      "Hilbert modular forms",
+      "newforms",
+      "quaternion algebras",
+      "Hecke operators",
+      "Jacquet-Langlands correspondence"
+     ]
+    },
+    {
+     "id": "W2952212821",
+     "year": 2010,
+     "title": "Fourier expansions of GL(2) newforms at various cusps",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": [
+      "Fourier series",
+      "cusps",
+      "Fourier coefficients",
+      "multiplicative relations",
+      "supercuspidal representations"
+     ]
+    },
+    {
+     "id": "W7220108650",
+     "year": 2024,
+     "title": "La Rit-macchina e la Piattaforma: Studio su Netflix",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Netflix",
+      "machinism",
+      "Félix Guattari",
+      "second-order cybernetics",
+      "first-order cybernetics"
+     ]
+    },
+    {
+     "id": "W2891312343",
+     "year": 2012,
+     "title": "Questions and Answers about Radical Constructivism",
+     "topic": "Science Education and Pedagogy",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "constructivist learning",
+      "epistemology",
+      "social interaction",
+      "science education"
+     ]
+    },
+    {
+     "id": "W101866354",
+     "year": 2007,
+     "title": "Congruences between cusp forms",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": [
+      "congruences between modular forms",
+      "cusp forms",
+      "Hecke algebras",
+      "two-dimensional Galois representations",
+      "weight 2 modular forms"
+     ]
+    },
+    {
+     "id": "W2473915129",
+     "year": 2008,
+     "title": "Humanismo, sociedad y sociología. Una perspectiva sistémica Humanism, Society and Sociology. A Systemic Approach",
+     "topic": "Contemporary Sociological Theory and Practice",
+     "field": "Social Sciences",
+     "keywords": [
+      "humanism",
+      "sociology",
+      "systems approach",
+      "social systems theory",
+      "sociological observation"
+     ]
+    },
+    {
+     "id": "W1846079230",
+     "year": 2015,
+     "title": "A cybernetic view on learning curves and energy policy",
+     "topic": "Innovation Diffusion and Forecasting",
+     "field": "Decision Sciences",
+     "keywords": [
+      "learning curve",
+      "cybernetics",
+      "second-order cybernetics",
+      "non-equilibrium thermodynamics",
+      "minimum entropy production"
+     ]
+    },
+    {
+     "id": "W4413876578",
+     "year": 2025,
+     "title": "Asymptotic formula for shifted convolution sums involving the coefficients of an L -function",
+     "topic": "Analytic Number Theory Research",
+     "field": "Mathematics",
+     "keywords": [
+      "shifted convolution sums",
+      "asymptotic formula",
+      "Hecke eigenforms",
+      "modular forms",
+      "L-functions"
+     ]
+    },
+    {
+     "id": "W2071785856",
+     "year": 2010,
+     "title": "Determination of GL(3) Cusp Forms by Central Values of GL(3) x GL(2) L-functions",
+     "topic": "Advanced Algebra and Geometry",
+     "field": "Mathematics",
+     "keywords": []
+    }
+   ]
+  }
+ },
+ "\"second-order cybernetics\" OR \"second order cybernetics\" OR \"cybernetics of cybernetics\" OR \"radical constructivism\" OR \"Biological Computer Laboratory\" OR (\"conversation theory\" AND (Pask OR cybernetic OR cybernetics OR learning)) OR ((eigenform OR eigenforms) AND (Foerster OR cybernetics OR \"self-reference\"))": {
+  "to1979": {
+   "n": 13,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"Biological Computer Laboratory\" OR stemmed \"cybernetics of cybernetics\" OR stemmed \"radical constructivism\" OR stemmed \"second order cybernetics\" OR stemmed \"second-order cybernetics\" OR (stemmed \"conversation theory\" AND (Pask OR cybernetic OR cybernetics OR learning)) OR ((Foerster OR stemmed \"self-reference\" OR cybernetics) AND (eigenform OR eigenforms)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2965968314",
+     "year": 1975,
+     "title": "Conversation, Cognition and Learning",
+     "topic": "Visual and Cognitive Learning Processes",
+     "field": "Psychology",
+     "keywords": [
+      "conversation theory",
+      "cybernetics",
+      "natural language",
+      "object language",
+      "metalanguage"
+     ]
+    },
+    {
+     "id": "W4250076964",
+     "year": 1970,
+     "title": "The Cybersemiotic Model of Communication: An Evolutionary View on the Threshold between Semiosis and Informational Exchange",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybersemiotics",
+      "semiosis",
+      "biosemiotics",
+      "autopoiesis",
+      "second-order cybernetics"
+     ]
+    },
+    {
+     "id": "W1751570342",
+     "year": 1975,
+     "title": "Conversation, cognition and learning: A cybernetic theory and methodology",
+     "topic": "Visual and Cognitive Learning Processes",
+     "field": "Psychology",
+     "keywords": [
+      "conversation theory",
+      "cybernetics",
+      "learning",
+      "cognition",
+      "object language"
+     ]
+    },
+    {
+     "id": "W2170378181",
+     "year": 1961,
+     "title": "Soviet Cybernetics and Computer Sciencesߞ1960",
+     "topic": "History of Computing Technologies",
+     "field": "Computer Science",
+     "keywords": [
+      "Soviet cybernetics",
+      "artificial intelligence",
+      "machine translation",
+      "program synthesis",
+      "computing machines"
+     ]
+    },
+    {
+     "id": "W1957783705",
+     "year": 1970,
+     "title": "The Cybersemiotic Model of Communication: An Evolutionary View on the Threshold between Semiosis and Informational Exchange",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybersemiotics",
+      "semiosis",
+      "biosemiotics",
+      "autopoiesis",
+      "second-order cybernetics"
+     ]
+    },
+    {
+     "id": "W2146793111",
+     "year": 1978,
+     "title": "KNOWLEDGE STRUCTURES AND STYLES OF LEARNING: A SUMMARY OF PASK'S RECENT RESEARCH",
+     "topic": "Learning Styles and Cognitive Differences",
+     "field": "Psychology",
+     "keywords": [
+      "knowledge structure",
+      "conversation theory",
+      "learning styles",
+      "higher education",
+      "PASK"
+     ]
+    },
+    {
+     "id": "W1986964700",
+     "year": 1974,
+     "title": "Effects of Angle, Distance, and Illumination on Visual Reception of Speech by Profoundly Deaf Children",
+     "topic": "Hearing Impairment and Communication",
+     "field": "Psychology",
+     "keywords": [
+      "lip reading",
+      "visual speech perception",
+      "deaf children",
+      "viewing angle",
+      "illumination"
+     ]
+    },
+    {
+     "id": "W262268053",
+     "year": 1969,
+     "title": "Accomplishment Summary 1968-1969. Biological Computer Laboratory.",
+     "topic": "History of Computing Technologies",
+     "field": "Computer Science",
+     "keywords": [
+      "biological computers",
+      "biological computation"
+     ]
+    },
+    {
+     "id": "W4248171676",
+     "year": 1938,
+     "title": "Renal Emergencies",
+     "topic": "Geography Education and Pedagogy",
+     "field": "Social Sciences",
+     "keywords": [
+      "acute kidney injury",
+      "acute kidney injury management"
+     ]
+    },
+    {
+     "id": "W2506604066",
+     "year": 1978,
+     "title": "Methodology and Epistemology for Second-order Cybernetics",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "second-order cybernetics",
+      "observation",
+      "scientific method",
+      "consciousness",
+      "planning"
+     ]
+    },
+    {
+     "id": "W4247319832",
+     "year": 1979,
+     "title": "CONSCIOUSNESS",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "consciousness",
+      "general systems theory",
+      "cybernetics",
+      "category theory",
+      "concurrent processing"
+     ]
+    },
+    {
+     "id": "W2327000499",
+     "year": 1978,
+     "title": "Vico (1668–1744): An Early Anticipator of Radical Constructivism",
+     "topic": "Giambattista Vico and Joyce",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Giambattista Vico",
+      "Piaget",
+      "radical constructivism",
+      "constructivist epistemology",
+      "epistemology"
+     ]
+    },
+    {
+     "id": "W2352999480",
+     "year": 1979,
+     "title": "SOME PROBLEMS FOR LARGE SCALE SYSTEMS THEORY",
+     "topic": "Diverse Interdisciplinary Research Studies",
+     "field": "Computer Science",
+     "keywords": [
+      "control theory",
+      "systems engineering",
+      "cybernetics",
+      "system analysis and synthesis"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"Biological Computer Laboratory\" OR stemmed \"cybernetics of cybernetics\" OR stemmed \"radical constructivism\" OR stemmed \"second order cybernetics\" OR stemmed \"second-order cybernetics\" OR (stemmed \"conversation theory\" AND (Pask OR cybernetic OR cybernetics OR learning)) OR ((Foerster OR stemmed \"self-reference\" OR cybernetics) AND (eigenform OR eigenforms)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7206755510",
+     "year": 1997,
+     "title": "Hilbert's programs : 1917-1922",
+     "topic": "History and Theory of Mathematics",
+     "field": "Mathematics",
+     "keywords": [
+      "Hilbert's program",
+      "finitism",
+      "logicism",
+      "constructivism",
+      "intuitionism"
+     ]
+    },
+    {
+     "id": "W2331241105",
+     "year": 1991,
+     "title": "An application of the epistemology of radical constructivism to the study of learning",
+     "topic": "Educational theories and practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "epistemology",
+      "learning"
+     ]
+    },
+    {
+     "id": "W1988474923",
+     "year": 1994,
+     "title": "Radical Constructivism and Mathematics Education",
+     "topic": "History and Theory of Mathematics",
+     "field": "Mathematics",
+     "keywords": [
+      "radical constructivism",
+      "Piaget",
+      "Cartesian epistemology",
+      "Ernst von Glasersfeld",
+      "history of mathematics education research"
+     ]
+    },
+    {
+     "id": "W92660965",
+     "year": 1986,
+     "title": "Second Order Cybernetics in the Soviet Union and the West",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "second-order cybernetics",
+      "self-objectification",
+      "Soviet cybernetics",
+      "cognitive research"
+     ]
+    },
+    {
+     "id": "W4254818420",
+     "year": 1997,
+     "title": "1997 IEEE International Conference on Systems, Man, and Cybernetics. Computational Cybernetics and Simulation",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "simulation"
+     ]
+    },
+    {
+     "id": "W2994010564",
+     "year": 1995,
+     "title": "Geometry Education in the Midst of Theories.",
+     "topic": "Mathematics Education and Teaching Techniques",
+     "field": "Social Sciences",
+     "keywords": [
+      "geometry teaching",
+      "plane geometry",
+      "spherical geometry",
+      "non-Euclidean geometry",
+      "Van Hiele theory"
+     ]
+    },
+    {
+     "id": "W2139409322",
+     "year": 1993,
+     "title": "Systemic Approaches to Psychosis; Part II — Systemic Psychotherapy",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "systemic therapy",
+      "psychosis",
+      "second-order cybernetics",
+      "alienation",
+      "disconfirmation"
+     ]
+    },
+    {
+     "id": "W1081803235",
+     "year": 1985,
+     "title": "Organizations and Second Order Cybernetics",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "organizations",
+      "second-order cybernetics",
+      "radical constructivism",
+      "organizational autonomy",
+      "organizational members"
+     ]
+    },
+    {
+     "id": "W135122221",
+     "year": 1998,
+     "title": "An Untold Story: Gender, Constructivism & Science Education",
+     "topic": "Science Education and Pedagogy",
+     "field": "Social Sciences",
+     "keywords": [
+      "constructivism",
+      "gender",
+      "science education",
+      "nature of science",
+      "purposes of education"
+     ]
+    },
+    {
+     "id": "W2081095024",
+     "year": 1985,
+     "title": "TOWARD A THEORY OF FRAMES AND REFRAMING: THE SOCIAL NATURE OF FRAMES*",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "reframing",
+      "frames",
+      "strategic therapy",
+      "radical constructivism",
+      "therapeutic change"
+     ]
+    },
+    {
+     "id": "W2314932461",
+     "year": 1992,
+     "title": "Radical Constructivism and the Pragmatics of Instruction",
+     "topic": "Mathematics Education and Teaching Techniques",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "mathematics education",
+      "constructivist teaching"
+     ]
+    },
+    {
+     "id": "W7217999054",
+     "year": 1999,
+     "title": "Talking History: A micro-temporary history concerning cognition, language and history,",
+     "topic": "Philosophy, History, and Historiography",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cognition",
+      "language",
+      "history",
+      "radical constructivism",
+      "observer"
+     ]
+    },
+    {
+     "id": "W2411233716",
+     "year": 1989,
+     "title": "[Subjective aspects of psychiatric diagnosis].",
+     "topic": "Mental Health and Psychiatry",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "psychiatric diagnosis",
+      "subjectivity",
+      "radical constructivism",
+      "psychological testing"
+     ]
+    },
+    {
+     "id": "W2061484651",
+     "year": 1994,
+     "title": "The autopoietic state: Communication and democratic potential in the net",
+     "topic": "Social Media and Politics",
+     "field": "Social Sciences",
+     "keywords": [
+      "democracy",
+      "network society",
+      "communication policy",
+      "new information technologies",
+      "second-order cybernetics"
+     ]
+    },
+    {
+     "id": "W2726134319",
+     "year": 1992,
+     "title": "Didactic Transposition in Mathematics Textbooks.",
+     "topic": "Mathematics Education and Teaching Techniques",
+     "field": "Social Sciences",
+     "keywords": [
+      "didactic transposition",
+      "mathematics textbooks",
+      "radical constructivism",
+      "epistemology of mathematics education",
+      "Chevallard"
+     ]
+    },
+    {
+     "id": "W2235516337",
+     "year": 1997,
+     "title": "Narrative Therapy, Postmodernism, Social Constructionism, and Constructivism: Discussion and Distinctions",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "narrative therapy",
+      "postmodernism",
+      "social constructionism",
+      "radical constructivism",
+      "narrative metaphor"
+     ]
+    },
+    {
+     "id": "W2068885394",
+     "year": 1996,
+     "title": "Demons-magic-cybernetics: On the introduction to natural magic as told by Heinz von Foerster",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Heinz von Foerster",
+      "magic",
+      "demons",
+      "cybernetics",
+      "Maxwell's demon"
+     ]
+    },
+    {
+     "id": "W1993246556",
+     "year": 1992,
+     "title": "Construction, Representation, and the Embodiment of Knowledge, Meaning, and Symbols in Neural Structures: Towards an Alternative Understanding of Knowledge Representation and Philosophy of Science",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "knowledge representation",
+      "artificial neural networks",
+      "embodied knowledge",
+      "constructivism",
+      "second-order cybernetics"
+     ]
+    },
+    {
+     "id": "W1489006401",
+     "year": 1992,
+     "title": "[A brief psychotherapeutic synergistic approach in child and adolescent psychiatry].",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "brief psychotherapy",
+      "family therapy",
+      "systemic therapy",
+      "child and adolescent psychiatry",
+      "radical constructivism"
+     ]
+    },
+    {
+     "id": "W974661231",
+     "year": 1996,
+     "title": "A Cognitive architecture based on Piagetian and radical constructivism",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "cognitive architecture",
+      "Piagetian theory",
+      "radical constructivism",
+      "constructivist learning",
+      "cognitive models"
+     ]
+    },
+    {
+     "id": "W3022942088",
+     "year": 1999,
+     "title": "Conversational framework for the evaluation of web-based flexible learning in VET",
+     "topic": "Online and Blended Learning",
+     "field": "Social Sciences",
+     "keywords": [
+      "vocational education and training",
+      "evaluation framework",
+      "conversation theory",
+      "teacher-student relationship",
+      "online modules"
+     ]
+    },
+    {
+     "id": "W192197891",
+     "year": 1999,
+     "title": "Constructivist Principles of Learning and Teaching Methods",
+     "topic": "Innovative Teaching and Learning Methods",
+     "field": "Psychology",
+     "keywords": [
+      "constructivism",
+      "cognitive science",
+      "teacher professional development",
+      "pre-service teachers",
+      "radical constructivism"
+     ]
+    },
+    {
+     "id": "W201323158",
+     "year": 1993,
+     "title": "second-order cybernetics",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "second-order cybernetics",
+      "circularity",
+      "observer role",
+      "observation system"
+     ]
+    },
+    {
+     "id": "W3081058312",
+     "year": 1996,
+     "title": "What you get is what you see: A contribution to an epistemology of imagination",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "epistemology of imagination",
+      "imagination",
+      "understanding",
+      "interpretation",
+      "dialogic process"
+     ]
+    },
+    {
+     "id": "W2104875692",
+     "year": 1999,
+     "title": "Acts of Violence and their Reverberations",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "torture",
+      "confession",
+      "Uruguayan military dictatorship",
+      "couple therapy",
+      "second-order cybernetics"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"Biological Computer Laboratory\" OR stemmed \"cybernetics of cybernetics\" OR stemmed \"radical constructivism\" OR stemmed \"second order cybernetics\" OR stemmed \"second-order cybernetics\" OR (stemmed \"conversation theory\" AND (Pask OR cybernetic OR cybernetics OR learning)) OR ((Foerster OR stemmed \"self-reference\" OR cybernetics) AND (eigenform OR eigenforms)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2026422541",
+     "year": 2011,
+     "title": "The Self-Organising Work of Music",
+     "topic": "Music Technology and Sound Studies",
+     "field": "Computer Science",
+     "keywords": [
+      "self-organization",
+      "open systems",
+      "systems thinking",
+      "second-order cybernetics",
+      "algorithmic composition"
+     ]
+    },
+    {
+     "id": "W2922278218",
+     "year": 2010,
+     "title": "The Relationship between Autopoiesis Theory and Biosemiotics: On Philosophical Suppositions as Bases for a New Information Theory",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "biosemiotics",
+      "information theory",
+      "cybersemiotics",
+      "systems theory",
+      "semiotics"
+     ]
+    },
+    {
+     "id": "W7221306264",
+     "year": 2026,
+     "title": "From cyberspeak to algorithmic newspeak: soft derogation and the ethics of AI-generated language",
+     "topic": "Ethics and Social Impacts of AI",
+     "field": "Social Sciences",
+     "keywords": []
+    },
+    {
+     "id": "W3022387844",
+     "year": 2019,
+     "title": "The Generator project as a paradigm for systemic design",
+     "topic": "Architecture, Modernity, and Design",
+     "field": "Engineering",
+     "keywords": [
+      "systemic design",
+      "wicked problems",
+      "adaptability",
+      "Gordon Pask",
+      "conversation theory"
+     ]
+    },
+    {
+     "id": "W2790056482",
+     "year": 2018,
+     "title": "Constructivisms and Ivo Kohler’s Goggles",
+     "topic": "Education, Politics, and Culture Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "constructivist epistemology"
+     ]
+    },
+    {
+     "id": "W2480378358",
+     "year": 2016,
+     "title": "Understanding Design from a Second-Order Cybernetics Perspective: Is There a Place for Material Agency?",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "design research",
+      "second-order cybernetics",
+      "material agency",
+      "design traditions",
+      "intellectual traditions"
+     ]
+    },
+    {
+     "id": "W7220108650",
+     "year": 2024,
+     "title": "La Rit-macchina e la Piattaforma: Studio su Netflix",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Netflix",
+      "machinism",
+      "Félix Guattari",
+      "second-order cybernetics",
+      "first-order cybernetics"
+     ]
+    },
+    {
+     "id": "W2891312343",
+     "year": 2012,
+     "title": "Questions and Answers about Radical Constructivism",
+     "topic": "Science Education and Pedagogy",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "constructivist learning",
+      "epistemology",
+      "social interaction",
+      "science education"
+     ]
+    },
+    {
+     "id": "W2473915129",
+     "year": 2008,
+     "title": "Humanismo, sociedad y sociología. Una perspectiva sistémica Humanism, Society and Sociology. A Systemic Approach",
+     "topic": "Contemporary Sociological Theory and Practice",
+     "field": "Social Sciences",
+     "keywords": [
+      "humanism",
+      "sociology",
+      "systems approach",
+      "social systems theory",
+      "sociological observation"
+     ]
+    },
+    {
+     "id": "W1846079230",
+     "year": 2015,
+     "title": "A cybernetic view on learning curves and energy policy",
+     "topic": "Innovation Diffusion and Forecasting",
+     "field": "Decision Sciences",
+     "keywords": [
+      "learning curve",
+      "cybernetics",
+      "second-order cybernetics",
+      "non-equilibrium thermodynamics",
+      "minimum entropy production"
+     ]
+    },
+    {
+     "id": "W7115731357",
+     "year": 2025,
+     "title": "Possibility of Directedness : A Generative Ontology for Unifying Classical Logic and Hegelian Dialectics and Dissolving Problem of Other Minds",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "generative ontology",
+      "classical logic",
+      "Hegelian dialectic",
+      "other minds",
+      "structural realism"
+     ]
+    },
+    {
+     "id": "W4240030628",
+     "year": 2010,
+     "title": "Introduction",
+     "topic": "Mathematics Education and Teaching Techniques",
+     "field": "Social Sciences",
+     "keywords": [
+      "personal career history",
+      "mathematics education research",
+      "radical constructivism",
+      "Ernst von Glasersfeld",
+      "University of Georgia"
+     ]
+    },
+    {
+     "id": "W4389952059",
+     "year": 2023,
+     "title": "Social Character of Artificial Intelligence Technologies",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "artificial intelligence",
+      "artificial general intelligence",
+      "autopoiesis",
+      "second-order cybernetics",
+      "epistemological paradigms"
+     ]
+    },
+    {
+     "id": "W4240483766",
+     "year": 2012,
+     "title": "Meta-Environment",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "meta-environment",
+      "human-machine interaction",
+      "cybernetics",
+      "complex adaptive systems",
+      "information gathering"
+     ]
+    },
+    {
+     "id": "W7156831024",
+     "year": 2026,
+     "title": "Supplementary material from \"A “Good” Regulator May Provide a World Model for Intelligent Systems\"",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "world models",
+      "good regulation",
+      "second-order cybernetics",
+      "internal models",
+      "autonomous learning systems"
+     ]
+    },
+    {
+     "id": "W7204694690",
+     "year": 2026,
+     "title": "Primary Field Cybernetics",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "organizational field",
+      "control theory",
+      "reflexive control",
+      "meta-control",
+      "state control"
+     ]
+    },
+    {
+     "id": "W626124632",
+     "year": 2003,
+     "title": "Interpretation and construction: art, speech, and the law",
+     "topic": "Ethics, Aesthetics, and Art",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "art interpretation",
+      "radical constructivism",
+      "legal interpretation",
+      "relativism",
+      "pluralism"
+     ]
+    },
+    {
+     "id": "W2894863851",
+     "year": 2018,
+     "title": "An Introduction to Whitehead’s New View of Learning and Its Relation to Traditional Learning Theories",
+     "topic": "Whitehead's Philosophy and Applications",
+     "field": "Environmental Science",
+     "keywords": [
+      "Alfred North Whitehead",
+      "philosophy of organism",
+      "learning theory",
+      "behaviorism",
+      "cognitivism"
+     ]
+    },
+    {
+     "id": "W7112226062",
+     "year": 2026,
+     "title": "AI as philosophy machine",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "performativity",
+      "critical technical practice",
+      "posthumanities",
+      "embodiment",
+      "video analysis"
+     ]
+    },
+    {
+     "id": "W4254287698",
+     "year": 2012,
+     "title": "Social Constructivism and the Psychology of Mathematics Education: Paul Ernest",
+     "topic": "History and Theory of Mathematics",
+     "field": "Mathematics",
+     "keywords": [
+      "social constructivism",
+      "radical constructivism",
+      "cognitive schemas",
+      "equilibration",
+      "assimilation and accommodation"
+     ]
+    },
+    {
+     "id": "W7162551528",
+     "year": 2026,
+     "title": "Human Meaning Without Human Responsibility AI, Attention, and the Price of Existence A Constructivist Reading of Magnifica Humanitas and Chris Olah's Vatican Remarks",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Magnifica Humanitas",
+      "Pope Leo XIV",
+      "AI ethics",
+      "human attention",
+      "responsibility"
+     ]
+    },
+    {
+     "id": "W4384808085",
+     "year": 2023,
+     "title": "POST-SECONDARY STUDENTS’ MODE TO REPRESENT DEFINITE INTEGRAL",
+     "topic": "Mathematics Education and Pedagogy",
+     "field": "Mathematics",
+     "keywords": [
+      "definite integrals",
+      "student understanding",
+      "modes of representation",
+      "graphical representation",
+      "number representation"
+     ]
+    },
+    {
+     "id": "W3207144881",
+     "year": 2021,
+     "title": "METHODS IN SOLVING RATIO AND PROPORTION PROBLEMS AMONG YEAR FIVE PUPILS",
+     "topic": "Mathematics Education and Pedagogy",
+     "field": "Mathematics",
+     "keywords": [
+      "ratio and proportion",
+      "mathematical problem solving",
+      "elementary school students",
+      "radical constructivism",
+      "equivalence ratio"
+     ]
+    },
+    {
+     "id": "W2928232757",
+     "year": 2019,
+     "title": "Constructivism in epistemology and in human sciences",
+     "topic": "Epistemology, Ethics, and Metaphysics",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "constructivism",
+      "radical constructivism",
+      "epistemology",
+      "philosophy of science",
+      "constructive realism"
+     ]
+    },
+    {
+     "id": "W4254022399",
+     "year": 2014,
+     "title": "Constructivism",
+     "topic": "Educational theories and practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "constructivism",
+      "radical constructivism",
+      "social constructivism",
+      "critical constructivism",
+      "cognitive constructivism"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"second-order cybernetics\" OR \"second order cybernetics\" OR \"cybernetics of cybernetics\" OR \"radical constructivism\" OR \"Biological Computer Laboratory\" OR (\"conversation theory\" AND (Pask OR cybernetic OR cybernetics OR learning)) OR ((eigenform OR eigenforms) AND (Foerster OR cybernetics OR \"self-reference\"))) OR (\"radikaler Konstruktivismus\" OR \"radikale Konstruktivismus\" OR \"radikalen Konstruktivismus\" OR \"Kybernetik zweiter Ordnung\")": {
+  "to1979": {
+   "n": 13,
+   "works": [
+    {
+     "id": "W2965968314",
+     "year": 1975,
+     "title": "Conversation, Cognition and Learning",
+     "topic": "Visual and Cognitive Learning Processes",
+     "field": "Psychology",
+     "keywords": [
+      "conversation theory",
+      "cybernetics",
+      "natural language",
+      "object language",
+      "metalanguage"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W4250076964",
+     "year": 1970,
+     "title": "The Cybersemiotic Model of Communication: An Evolutionary View on the Threshold between Semiosis and Informational Exchange",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybersemiotics",
+      "semiosis",
+      "biosemiotics",
+      "autopoiesis",
+      "second-order cybernetics"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W1751570342",
+     "year": 1975,
+     "title": "Conversation, cognition and learning: A cybernetic theory and methodology",
+     "topic": "Visual and Cognitive Learning Processes",
+     "field": "Psychology",
+     "keywords": [
+      "conversation theory",
+      "cybernetics",
+      "learning",
+      "cognition",
+      "object language"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2170378181",
+     "year": 1961,
+     "title": "Soviet Cybernetics and Computer Sciencesߞ1960",
+     "topic": "History of Computing Technologies",
+     "field": "Computer Science",
+     "keywords": [
+      "Soviet cybernetics",
+      "artificial intelligence",
+      "machine translation",
+      "program synthesis",
+      "computing machines"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W1957783705",
+     "year": 1970,
+     "title": "The Cybersemiotic Model of Communication: An Evolutionary View on the Threshold between Semiosis and Informational Exchange",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybersemiotics",
+      "semiosis",
+      "biosemiotics",
+      "autopoiesis",
+      "second-order cybernetics"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2146793111",
+     "year": 1978,
+     "title": "KNOWLEDGE STRUCTURES AND STYLES OF LEARNING: A SUMMARY OF PASK'S RECENT RESEARCH",
+     "topic": "Learning Styles and Cognitive Differences",
+     "field": "Psychology",
+     "keywords": [
+      "knowledge structure",
+      "conversation theory",
+      "learning styles",
+      "higher education",
+      "PASK"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W1986964700",
+     "year": 1974,
+     "title": "Effects of Angle, Distance, and Illumination on Visual Reception of Speech by Profoundly Deaf Children",
+     "topic": "Hearing Impairment and Communication",
+     "field": "Psychology",
+     "keywords": [
+      "lip reading",
+      "visual speech perception",
+      "deaf children",
+      "viewing angle",
+      "illumination"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W262268053",
+     "year": 1969,
+     "title": "Accomplishment Summary 1968-1969. Biological Computer Laboratory.",
+     "topic": "History of Computing Technologies",
+     "field": "Computer Science",
+     "keywords": [
+      "biological computers",
+      "biological computation"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W4248171676",
+     "year": 1938,
+     "title": "Renal Emergencies",
+     "topic": "Geography Education and Pedagogy",
+     "field": "Social Sciences",
+     "keywords": [
+      "acute kidney injury",
+      "acute kidney injury management"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2506604066",
+     "year": 1978,
+     "title": "Methodology and Epistemology for Second-order Cybernetics",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "second-order cybernetics",
+      "observation",
+      "scientific method",
+      "consciousness",
+      "planning"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W4247319832",
+     "year": 1979,
+     "title": "CONSCIOUSNESS",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "consciousness",
+      "general systems theory",
+      "cybernetics",
+      "category theory",
+      "concurrent processing"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2327000499",
+     "year": 1978,
+     "title": "Vico (1668–1744): An Early Anticipator of Radical Constructivism",
+     "topic": "Giambattista Vico and Joyce",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Giambattista Vico",
+      "Piaget",
+      "radical constructivism",
+      "constructivist epistemology",
+      "epistemology"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2352999480",
+     "year": 1979,
+     "title": "SOME PROBLEMS FOR LARGE SCALE SYSTEMS THEORY",
+     "topic": "Diverse Interdisciplinary Research Studies",
+     "field": "Computer Science",
+     "keywords": [
+      "control theory",
+      "systems engineering",
+      "cybernetics",
+      "system analysis and synthesis"
+     ],
+     "stratum": "old"
+    }
+   ],
+   "strata": {
+    "old": 13,
+    "added": 0
+   }
+  },
+  "1980-1999": {
+   "n": 50,
+   "works": [
+    {
+     "id": "W7206755510",
+     "year": 1997,
+     "title": "Hilbert's programs : 1917-1922",
+     "topic": "History and Theory of Mathematics",
+     "field": "Mathematics",
+     "keywords": [
+      "Hilbert's program",
+      "finitism",
+      "logicism",
+      "constructivism",
+      "intuitionism"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2331241105",
+     "year": 1991,
+     "title": "An application of the epistemology of radical constructivism to the study of learning",
+     "topic": "Educational theories and practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "epistemology",
+      "learning"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W1988474923",
+     "year": 1994,
+     "title": "Radical Constructivism and Mathematics Education",
+     "topic": "History and Theory of Mathematics",
+     "field": "Mathematics",
+     "keywords": [
+      "radical constructivism",
+      "Piaget",
+      "Cartesian epistemology",
+      "Ernst von Glasersfeld",
+      "history of mathematics education research"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W92660965",
+     "year": 1986,
+     "title": "Second Order Cybernetics in the Soviet Union and the West",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "second-order cybernetics",
+      "self-objectification",
+      "Soviet cybernetics",
+      "cognitive research"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W4254818420",
+     "year": 1997,
+     "title": "1997 IEEE International Conference on Systems, Man, and Cybernetics. Computational Cybernetics and Simulation",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "simulation"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2994010564",
+     "year": 1995,
+     "title": "Geometry Education in the Midst of Theories.",
+     "topic": "Mathematics Education and Teaching Techniques",
+     "field": "Social Sciences",
+     "keywords": [
+      "geometry teaching",
+      "plane geometry",
+      "spherical geometry",
+      "non-Euclidean geometry",
+      "Van Hiele theory"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2139409322",
+     "year": 1993,
+     "title": "Systemic Approaches to Psychosis; Part II — Systemic Psychotherapy",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "systemic therapy",
+      "psychosis",
+      "second-order cybernetics",
+      "alienation",
+      "disconfirmation"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W1081803235",
+     "year": 1985,
+     "title": "Organizations and Second Order Cybernetics",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "organizations",
+      "second-order cybernetics",
+      "radical constructivism",
+      "organizational autonomy",
+      "organizational members"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W135122221",
+     "year": 1998,
+     "title": "An Untold Story: Gender, Constructivism & Science Education",
+     "topic": "Science Education and Pedagogy",
+     "field": "Social Sciences",
+     "keywords": [
+      "constructivism",
+      "gender",
+      "science education",
+      "nature of science",
+      "purposes of education"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2081095024",
+     "year": 1985,
+     "title": "TOWARD A THEORY OF FRAMES AND REFRAMING: THE SOCIAL NATURE OF FRAMES*",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "reframing",
+      "frames",
+      "strategic therapy",
+      "radical constructivism",
+      "therapeutic change"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2314932461",
+     "year": 1992,
+     "title": "Radical Constructivism and the Pragmatics of Instruction",
+     "topic": "Mathematics Education and Teaching Techniques",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "mathematics education",
+      "constructivist teaching"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W7217999054",
+     "year": 1999,
+     "title": "Talking History: A micro-temporary history concerning cognition, language and history,",
+     "topic": "Philosophy, History, and Historiography",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cognition",
+      "language",
+      "history",
+      "radical constructivism",
+      "observer"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2411233716",
+     "year": 1989,
+     "title": "[Subjective aspects of psychiatric diagnosis].",
+     "topic": "Mental Health and Psychiatry",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "psychiatric diagnosis",
+      "subjectivity",
+      "radical constructivism",
+      "psychological testing"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2061484651",
+     "year": 1994,
+     "title": "The autopoietic state: Communication and democratic potential in the net",
+     "topic": "Social Media and Politics",
+     "field": "Social Sciences",
+     "keywords": [
+      "democracy",
+      "network society",
+      "communication policy",
+      "new information technologies",
+      "second-order cybernetics"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2726134319",
+     "year": 1992,
+     "title": "Didactic Transposition in Mathematics Textbooks.",
+     "topic": "Mathematics Education and Teaching Techniques",
+     "field": "Social Sciences",
+     "keywords": [
+      "didactic transposition",
+      "mathematics textbooks",
+      "radical constructivism",
+      "epistemology of mathematics education",
+      "Chevallard"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2235516337",
+     "year": 1997,
+     "title": "Narrative Therapy, Postmodernism, Social Constructionism, and Constructivism: Discussion and Distinctions",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "narrative therapy",
+      "postmodernism",
+      "social constructionism",
+      "radical constructivism",
+      "narrative metaphor"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2068885394",
+     "year": 1996,
+     "title": "Demons-magic-cybernetics: On the introduction to natural magic as told by Heinz von Foerster",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Heinz von Foerster",
+      "magic",
+      "demons",
+      "cybernetics",
+      "Maxwell's demon"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W1993246556",
+     "year": 1992,
+     "title": "Construction, Representation, and the Embodiment of Knowledge, Meaning, and Symbols in Neural Structures: Towards an Alternative Understanding of Knowledge Representation and Philosophy of Science",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "knowledge representation",
+      "artificial neural networks",
+      "embodied knowledge",
+      "constructivism",
+      "second-order cybernetics"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W1489006401",
+     "year": 1992,
+     "title": "[A brief psychotherapeutic synergistic approach in child and adolescent psychiatry].",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "brief psychotherapy",
+      "family therapy",
+      "systemic therapy",
+      "child and adolescent psychiatry",
+      "radical constructivism"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W974661231",
+     "year": 1996,
+     "title": "A Cognitive architecture based on Piagetian and radical constructivism",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "cognitive architecture",
+      "Piagetian theory",
+      "radical constructivism",
+      "constructivist learning",
+      "cognitive models"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W3022942088",
+     "year": 1999,
+     "title": "Conversational framework for the evaluation of web-based flexible learning in VET",
+     "topic": "Online and Blended Learning",
+     "field": "Social Sciences",
+     "keywords": [
+      "vocational education and training",
+      "evaluation framework",
+      "conversation theory",
+      "teacher-student relationship",
+      "online modules"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W192197891",
+     "year": 1999,
+     "title": "Constructivist Principles of Learning and Teaching Methods",
+     "topic": "Innovative Teaching and Learning Methods",
+     "field": "Psychology",
+     "keywords": [
+      "constructivism",
+      "cognitive science",
+      "teacher professional development",
+      "pre-service teachers",
+      "radical constructivism"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W201323158",
+     "year": 1993,
+     "title": "second-order cybernetics",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "second-order cybernetics",
+      "circularity",
+      "observer role",
+      "observation system"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W3081058312",
+     "year": 1996,
+     "title": "What you get is what you see: A contribution to an epistemology of imagination",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "epistemology of imagination",
+      "imagination",
+      "understanding",
+      "interpretation",
+      "dialogic process"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2104875692",
+     "year": 1999,
+     "title": "Acts of Violence and their Reverberations",
+     "topic": "Counseling, Therapy, and Family Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "torture",
+      "confession",
+      "Uruguayan military dictatorship",
+      "couple therapy",
+      "second-order cybernetics"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2145263083",
+     "year": 1991,
+     "title": "Ableitung der Fragestellungen",
+     "topic": "Sensory Analysis and Statistical Methods",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "taste perception",
+      "vegetarian diet",
+      "radical constructivism",
+      "social constructivism",
+      "perception model"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W2900116403",
+     "year": 1989,
+     "title": "Die Imagination der Wirklichkeit. Experimente zum radikalen Konstruktivismus",
+     "topic": "Education, Politics, and Culture Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "constructivist epistemology",
+      "imagination",
+      "experimental philosophy",
+      "philosophy of science"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W4205307871",
+     "year": 1994,
+     "title": "Textverstehen",
+     "topic": "Literary Theory and Cultural Hermeneutics",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "understanding (Verstehen)",
+      "radical constructivism",
+      "reception theory",
+      "paradigm incommensurability",
+      "literary theory"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W78911751",
+     "year": 1993,
+     "title": "„Was ist der Fall?“ und „Was steckt dahinter?“ Die zwei Soziologien und die Gesellschaftstheorie",
+     "topic": "German Social Sciences and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "critical theory",
+      "social theory",
+      "latent structure",
+      "self-referential systems",
+      "autopoiesis"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W4382136683",
+     "year": 1990,
+     "title": "Gerhard Maletzke: Bausteine zur Kommunikationswissenschaft 1949–1984. Ausgewählte Aufsätze zu Problemen, Begriffen, Perspektiven. — Berlin: Wissenschaftsverlag Spiess 1984, 199 Seiten.",
+     "topic": "Communication Studies and Media",
+     "field": "Social Sciences",
+     "keywords": [
+      "NER",
+      "history of communication science",
+      "communication theory",
+      "social norms",
+      "objectivism"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W299758548",
+     "year": 1997,
+     "title": "Dirk Baecker — Ein Theoretiker der Differenz",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "difference theory",
+      "second-order cybernetics",
+      "George Spencer-Brown",
+      "sociology of organizations",
+      "systems theory"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W3943235",
+     "year": 1989,
+     "title": "Einige Zentrale Psychologische Problemkreise in Einer Radikal Konstruktivistischen Sicht",
+     "topic": "Academic and Historical Perspectives in Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "radical constructivism",
+      "constructivist psychology",
+      "epistemology of psychology"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W2490075697",
+     "year": 1999,
+     "title": "Strukturgenetischer und radikaler Konstruktivismus",
+     "topic": "Education, Politics, and Culture Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "structural genetics",
+      "radical constructivism",
+      "constructivism",
+      "structuralism",
+      "epistemology"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W284875218",
+     "year": 1996,
+     "title": "Medienforschung: Grundlagen und Orientierungen",
+     "topic": "Media Studies and Communication",
+     "field": "Social Sciences",
+     "keywords": [
+      "media studies",
+      "radical constructivism",
+      "media and communication",
+      "communication studies"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W120679736",
+     "year": 1997,
+     "title": "Rekonstruktion und doppelte Kontingenz",
+     "topic": "Education, Politics, and Culture Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "Reconstruction",
+      "double contingency",
+      "constructivism",
+      "realism",
+      "correspondence theory of truth"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W54701195",
+     "year": 1987,
+     "title": "Piaget und die Erkenntnistheorie des radikalen Konstruktivismus",
+     "topic": "Academic and Historical Perspectives in Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "Piaget",
+      "radical constructivism",
+      "epistemology",
+      "genetic epistemology",
+      "constructivist epistemology"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W103766101",
+     "year": 1990,
+     "title": "Wissensrepräsentation — natürliche vs. künstliche Konzepte",
+     "topic": "Cognitive Computing and Networks",
+     "field": "Computer Science",
+     "keywords": [
+      "knowledge representation",
+      "symbolic processing",
+      "parallel distributed processing",
+      "radical constructivism",
+      "cognitive models"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W642143916",
+     "year": 1998,
+     "title": "Kognition und Gesellschaft",
+     "topic": "Education, Politics, and Culture Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "epistemology",
+      "interdisciplinary paradigm",
+      "history of constructivism",
+      "neurophysiology"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W2949890753",
+     "year": 1999,
+     "title": "Replik auf Peter Faulstichs Kritik am Radikalen Konstruktivismus",
+     "topic": "Education, Politics, and Culture Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "critique of constructivism",
+      "constructivism"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W42297390",
+     "year": 1989,
+     "title": "Das Problem des Solipsismus",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "solipsism",
+      "radical constructivism",
+      "representationalism",
+      "individual cognition",
+      "Arthur Schopenhauer"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W17181759",
+     "year": 1990,
+     "title": "Das Erkenntnisprogramm des Konstruktivismus und die unbekannt bleibende Realität",
+     "topic": "Education, Politics, and Culture Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "epistemology",
+      "constructivism",
+      "autopoiesis",
+      "cognitive science"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W4211042594",
+     "year": 1996,
+     "title": "Grundlagen",
+     "topic": "Management Theory and Practice",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "business administration theory",
+      "management theory",
+      "theoretical pluralism",
+      "radical constructivism",
+      "interactionism"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W2531482663",
+     "year": 1996,
+     "title": "Was leistet ein Vertreter einer historisch-kritischen Hermeneutik für die Kritik am Radikalen Konstruktivismus und an der Empirischen Literaturwissenschaft?",
+     "topic": "Literary Theory and Cultural Hermeneutics",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "radical constructivism",
+      "empirical literary studies",
+      "critique of constructivism",
+      "philology"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W144559208",
+     "year": 1987,
+     "title": "Wissen in der Sicht des radikalen Konstruktivismus",
+     "topic": "Educational theories and practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "knowledge",
+      "learning",
+      "behaviorism",
+      "cognitive development"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W2497565716",
+     "year": 1995,
+     "title": "Erkenntnisorgan und Erkenntnis",
+     "topic": "Epistemology, Ethics, and Metaphysics",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "radical constructivism",
+      "evolutionary epistemology",
+      "epistemic realism",
+      "perception",
+      "knowledge and reality"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W2285923845",
+     "year": 1994,
+     "title": "Bericht der Ethik-Kommission für das Jahr 1994",
+     "topic": "Qualitative Research Methods and Ethics",
+     "field": "Social Sciences",
+     "keywords": [
+      "research ethics",
+      "informed consent",
+      "deception in research",
+      "children and adolescents",
+      "radical constructivism"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W952074836",
+     "year": 1989,
+     "title": "Der Radikale Konstruktivismus",
+     "topic": "Academic and Historical Perspectives in Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "radical constructivism",
+      "constructivist psychology",
+      "history of constructivism",
+      "epistemology of psychology"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W985992345",
+     "year": 1999,
+     "title": "Konstruktivismus und historische Rezeptionsforschung: Perspektiven eines 'konstruktiven' Dialogs",
+     "topic": "Philosophy, History, and Historiography",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "radical constructivism",
+      "epistemology of history",
+      "subjectivity of knowledge",
+      "evolutionary epistemology",
+      "historical method"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W132606533",
+     "year": 1987,
+     "title": "Einführung in den radikalen Konstruktivismus",
+     "topic": "Education, Politics, and Culture Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "constructivism",
+      "Giambattista Vico",
+      "Piaget",
+      "skepticism"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W562874909",
+     "year": 1996,
+     "title": "Protosoziologie im Kontext : \"Lebenswelt\" und \"System\" in Philosophie und Soziologie",
+     "topic": "German Social Sciences and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "lifeworld",
+      "systems",
+      "phenomenology",
+      "systems theory",
+      "philosophy of language"
+     ],
+     "stratum": "added"
+    }
+   ],
+   "strata": {
+    "old": 232,
+    "added": 101
+   }
+  },
+  "2000-2026": {
+   "n": 50,
+   "works": [
+    {
+     "id": "W2026422541",
+     "year": 2011,
+     "title": "The Self-Organising Work of Music",
+     "topic": "Music Technology and Sound Studies",
+     "field": "Computer Science",
+     "keywords": [
+      "self-organization",
+      "open systems",
+      "systems thinking",
+      "second-order cybernetics",
+      "algorithmic composition"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2922278218",
+     "year": 2010,
+     "title": "The Relationship between Autopoiesis Theory and Biosemiotics: On Philosophical Suppositions as Bases for a New Information Theory",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "biosemiotics",
+      "information theory",
+      "cybersemiotics",
+      "systems theory",
+      "semiotics"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W7221306264",
+     "year": 2026,
+     "title": "From cyberspeak to algorithmic newspeak: soft derogation and the ethics of AI-generated language",
+     "topic": "Ethics and Social Impacts of AI",
+     "field": "Social Sciences",
+     "keywords": [],
+     "stratum": "old"
+    },
+    {
+     "id": "W3022387844",
+     "year": 2019,
+     "title": "The Generator project as a paradigm for systemic design",
+     "topic": "Architecture, Modernity, and Design",
+     "field": "Engineering",
+     "keywords": [
+      "systemic design",
+      "wicked problems",
+      "adaptability",
+      "Gordon Pask",
+      "conversation theory"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2790056482",
+     "year": 2018,
+     "title": "Constructivisms and Ivo Kohler’s Goggles",
+     "topic": "Education, Politics, and Culture Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "constructivist epistemology"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2480378358",
+     "year": 2016,
+     "title": "Understanding Design from a Second-Order Cybernetics Perspective: Is There a Place for Material Agency?",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "design research",
+      "second-order cybernetics",
+      "material agency",
+      "design traditions",
+      "intellectual traditions"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W7220108650",
+     "year": 2024,
+     "title": "La Rit-macchina e la Piattaforma: Studio su Netflix",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Netflix",
+      "machinism",
+      "Félix Guattari",
+      "second-order cybernetics",
+      "first-order cybernetics"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2891312343",
+     "year": 2012,
+     "title": "Questions and Answers about Radical Constructivism",
+     "topic": "Science Education and Pedagogy",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "constructivist learning",
+      "epistemology",
+      "social interaction",
+      "science education"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2473915129",
+     "year": 2008,
+     "title": "Humanismo, sociedad y sociología. Una perspectiva sistémica Humanism, Society and Sociology. A Systemic Approach",
+     "topic": "Contemporary Sociological Theory and Practice",
+     "field": "Social Sciences",
+     "keywords": [
+      "humanism",
+      "sociology",
+      "systems approach",
+      "social systems theory",
+      "sociological observation"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W1846079230",
+     "year": 2015,
+     "title": "A cybernetic view on learning curves and energy policy",
+     "topic": "Innovation Diffusion and Forecasting",
+     "field": "Decision Sciences",
+     "keywords": [
+      "learning curve",
+      "cybernetics",
+      "second-order cybernetics",
+      "non-equilibrium thermodynamics",
+      "minimum entropy production"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W7115731357",
+     "year": 2025,
+     "title": "Possibility of Directedness : A Generative Ontology for Unifying Classical Logic and Hegelian Dialectics and Dissolving Problem of Other Minds",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "generative ontology",
+      "classical logic",
+      "Hegelian dialectic",
+      "other minds",
+      "structural realism"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W4240030628",
+     "year": 2010,
+     "title": "Introduction",
+     "topic": "Mathematics Education and Teaching Techniques",
+     "field": "Social Sciences",
+     "keywords": [
+      "personal career history",
+      "mathematics education research",
+      "radical constructivism",
+      "Ernst von Glasersfeld",
+      "University of Georgia"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W4389952059",
+     "year": 2023,
+     "title": "Social Character of Artificial Intelligence Technologies",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "artificial intelligence",
+      "artificial general intelligence",
+      "autopoiesis",
+      "second-order cybernetics",
+      "epistemological paradigms"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W4240483766",
+     "year": 2012,
+     "title": "Meta-Environment",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "meta-environment",
+      "human-machine interaction",
+      "cybernetics",
+      "complex adaptive systems",
+      "information gathering"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W7156831024",
+     "year": 2026,
+     "title": "Supplementary material from \"A “Good” Regulator May Provide a World Model for Intelligent Systems\"",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "world models",
+      "good regulation",
+      "second-order cybernetics",
+      "internal models",
+      "autonomous learning systems"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W7204694690",
+     "year": 2026,
+     "title": "Primary Field Cybernetics",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "organizational field",
+      "control theory",
+      "reflexive control",
+      "meta-control",
+      "state control"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W626124632",
+     "year": 2003,
+     "title": "Interpretation and construction: art, speech, and the law",
+     "topic": "Ethics, Aesthetics, and Art",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "art interpretation",
+      "radical constructivism",
+      "legal interpretation",
+      "relativism",
+      "pluralism"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2894863851",
+     "year": 2018,
+     "title": "An Introduction to Whitehead’s New View of Learning and Its Relation to Traditional Learning Theories",
+     "topic": "Whitehead's Philosophy and Applications",
+     "field": "Environmental Science",
+     "keywords": [
+      "Alfred North Whitehead",
+      "philosophy of organism",
+      "learning theory",
+      "behaviorism",
+      "cognitivism"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W7112226062",
+     "year": 2026,
+     "title": "AI as philosophy machine",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "performativity",
+      "critical technical practice",
+      "posthumanities",
+      "embodiment",
+      "video analysis"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W4254287698",
+     "year": 2012,
+     "title": "Social Constructivism and the Psychology of Mathematics Education: Paul Ernest",
+     "topic": "History and Theory of Mathematics",
+     "field": "Mathematics",
+     "keywords": [
+      "social constructivism",
+      "radical constructivism",
+      "cognitive schemas",
+      "equilibration",
+      "assimilation and accommodation"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W7162551528",
+     "year": 2026,
+     "title": "Human Meaning Without Human Responsibility AI, Attention, and the Price of Existence A Constructivist Reading of Magnifica Humanitas and Chris Olah's Vatican Remarks",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Magnifica Humanitas",
+      "Pope Leo XIV",
+      "AI ethics",
+      "human attention",
+      "responsibility"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W4384808085",
+     "year": 2023,
+     "title": "POST-SECONDARY STUDENTS’ MODE TO REPRESENT DEFINITE INTEGRAL",
+     "topic": "Mathematics Education and Pedagogy",
+     "field": "Mathematics",
+     "keywords": [
+      "definite integrals",
+      "student understanding",
+      "modes of representation",
+      "graphical representation",
+      "number representation"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W3207144881",
+     "year": 2021,
+     "title": "METHODS IN SOLVING RATIO AND PROPORTION PROBLEMS AMONG YEAR FIVE PUPILS",
+     "topic": "Mathematics Education and Pedagogy",
+     "field": "Mathematics",
+     "keywords": [
+      "ratio and proportion",
+      "mathematical problem solving",
+      "elementary school students",
+      "radical constructivism",
+      "equivalence ratio"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W2928232757",
+     "year": 2019,
+     "title": "Constructivism in epistemology and in human sciences",
+     "topic": "Epistemology, Ethics, and Metaphysics",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "constructivism",
+      "radical constructivism",
+      "epistemology",
+      "philosophy of science",
+      "constructive realism"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W4254022399",
+     "year": 2014,
+     "title": "Constructivism",
+     "topic": "Educational theories and practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "constructivism",
+      "radical constructivism",
+      "social constructivism",
+      "critical constructivism",
+      "cognitive constructivism"
+     ],
+     "stratum": "old"
+    },
+    {
+     "id": "W1589058103",
+     "year": 2011,
+     "title": "Politik - Kunst - Wirtschaft. Über die \"intimen\" Beziehungen selbstreferenzieller sozialer Systeme in Wien. Eine systemtheoretische Studie.",
+     "topic": "Cultural Industries and Urban Development",
+     "field": "Social Sciences",
+     "keywords": [
+      "creative industries",
+      "art and politics",
+      "art and economy",
+      "radical constructivism",
+      "systems theory"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W7154888934",
+     "year": 2026,
+     "title": "Bewusstsein und Realität. Warum wir einen Freien Willen haben",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "free will",
+      "consciousness",
+      "reality",
+      "self",
+      "emptiness"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W3092573090",
+     "year": 2008,
+     "title": "Die Empirische Literaturwissenschaft: ein neues Paradigma",
+     "topic": "Literary Theory and Cultural Hermeneutics",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "empirical literary studies",
+      "radical constructivism",
+      "epistemology of literary studies"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W2249872033",
+     "year": 2012,
+     "title": "Ethische Probleme der virtuellen Realitätserzeugung und des radikalen Konstruktivismus",
+     "topic": "Cultural Studies and Postmodernism",
+     "field": "Social Sciences",
+     "keywords": [
+      "virtual reality",
+      "ethics of virtual reality",
+      "radical constructivism",
+      "ethics of technology"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W637061503",
+     "year": 2000,
+     "title": "Understanding near Eastern literatures : a spectrum of interdisciplinary approaches",
+     "topic": "Comparative and World Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Near Eastern literature",
+      "Arabic literature",
+      "orality and literacy",
+      "Persian novel",
+      "intertextuality"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W340244527",
+     "year": 2005,
+     "title": "Konstruierte oder konstruierende Seele? Gedanken zum Seelebegriff aus kognitiv- konstruktivistischer Perspektive",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "radical constructivism",
+      "concept of the soul",
+      "cognitive constructivism",
+      "constructed reality",
+      "cognitive artifacts"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W4211191848",
+     "year": 2001,
+     "title": "Theoretischer Bezugsrahmen",
+     "topic": "Educational theories and practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "epistemology",
+      "Ernst von Glasersfeld",
+      "Heinz von Foerster",
+      "Humberto Maturana"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W988265910",
+     "year": 2007,
+     "title": "„Hol’s dir da hinten raus und halt die Klappe!“ Von Kooperation in aufgaben-basierten Lernumgebungen im Chemieunterricht, ihrem Scheitern und wie man beides erforschen kann",
+     "topic": "Innovative Teaching and Learning Methods",
+     "field": "Psychology",
+     "keywords": [
+      "cooperative learning",
+      "chemistry education",
+      "Piaget",
+      "radical constructivism",
+      "documentary method"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W3002459564",
+     "year": 2019,
+     "title": "Als ob dies wirklich wäre",
+     "topic": "Education, Politics, and Culture Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "Alfred Adler",
+      "epistemology",
+      "radical constructivism",
+      "Ernst von Glasersfeld",
+      "concept of fiction"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W127121757",
+     "year": 2014,
+     "title": "Auf den Spuren des Konstruktivismus – Varianten konstruktivistischen Forschens und Implikationen für die Politikwissenschaft",
+     "topic": "Political Science Research and Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "constructivism",
+      "constructivist research",
+      "epistemology",
+      "philosophy of science",
+      "social constructionism"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W2908356979",
+     "year": 2018,
+     "title": "Diskussion des radikal-konstruktivistischen Denkens",
+     "topic": "Education, Politics, and Culture Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "epistemology",
+      "critique of realism",
+      "René Descartes",
+      "Karl Popper"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W2970911655",
+     "year": 2009,
+     "title": "Radikaler Konstruktivismus light: Zur Kritik konstruktivistisch-systemtheoretischer Pädagogik",
+     "topic": "Educational theories and practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "critique of constructivism",
+      "systems theory in education",
+      "constructivist teaching"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W4281552376",
+     "year": 2022,
+     "title": "2.2 Ein unerhörtes Sprachproblem: Wie sprechen vom radikalen Konstruktivismus?",
+     "topic": "Study and Philosophy of Religion",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "radical constructivism",
+      "constructivism",
+      "language difficulties",
+      "epistemology",
+      "religious studies methodology"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W7214242125",
+     "year": 2025,
+     "title": "Informationswissenschaftliche Begriffe und Kernprozesse aus Sicht des Radikalen Konstruktivismus",
+     "topic": "Scientific Research and Philosophical Inquiry",
+     "field": "Computer Science",
+     "keywords": [
+      "information science concepts",
+      "core processes",
+      "radical constructivism",
+      "information science theory",
+      "knowledge construction"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W75119681",
+     "year": 2000,
+     "title": "Der Kopf im Sand — Lernen als Konstruktion von Lebenswelten",
+     "topic": "Educational theories and practices",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "autopoiesis",
+      "self-referential systems",
+      "perception",
+      "cognition"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W77147207",
+     "year": 2012,
+     "title": "Wie soll ich handeln?",
+     "topic": "Leadership, Behavior, and Decision-Making Studies",
+     "field": "Decision Sciences",
+     "keywords": [
+      "Immanuel Kant",
+      "critical rationalism",
+      "radical constructivism",
+      "leadership",
+      "ethics"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W4409732837",
+     "year": 2025,
+     "title": "Das Ende der Welt!",
+     "topic": "Philosophy, Science, and History",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "radical constructivism",
+      "postmodern theory",
+      "observer effect",
+      "perception",
+      "self-referential systems"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W3107947257",
+     "year": 2020,
+     "title": "Lernen ist Interaktion",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Gordon Pask",
+      "cybernetics",
+      "conversation analysis",
+      "second-order cybernetics",
+      "history of cybernetics"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W2521401522",
+     "year": 2015,
+     "title": "Das Denken über den Zufall und Dürrenmatt’s Verdikt : Überlegungen zu den erkenntnistheoretischen Grundlagen des Risikomanagements",
+     "topic": "Risk Perception and Management",
+     "field": "Social Sciences",
+     "keywords": [
+      "risk management",
+      "epistemology of risk",
+      "concept of chance",
+      "capital regulation",
+      "pragmatism"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W2276884207",
+     "year": 2010,
+     "title": "Kybernetik zweiter Ordnung — ein Denkmuster für die Madiatektur?",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybernetics",
+      "second-order cybernetics",
+      "Norbert Wiener",
+      "control and regulation",
+      "feedback systems"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W633212173",
+     "year": 2007,
+     "title": "Kunst als soziale Konstruktion",
+     "topic": "Art, Politics, and Modernism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "visual arts",
+      "systems theory",
+      "radical constructivism",
+      "philosophy of art"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W4243913372",
+     "year": 2009,
+     "title": "Strukturgenetischer und radikaler Konstruktivismus",
+     "topic": "Education, Politics, and Culture Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "radical constructivism",
+      "interactionism",
+      "socialization theory",
+      "constructivism",
+      "epistemology"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W2149080947",
+     "year": 2002,
+     "title": "Konstruktivismus als erkenntnistheoretische Position",
+     "topic": "Education, Politics, and Culture Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "constructivism",
+      "epistemology",
+      "radical constructivism",
+      "realism",
+      "metatheory"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W2969571528",
+     "year": 2007,
+     "title": "Klaus P. Hansen (Hrsg.), Kulturbegriff und Methode. Der stille Paradigmenwechsel in den Geisteswissenschaften [Rezension]",
+     "topic": "German Social Sciences and History",
+     "field": "Social Sciences",
+     "keywords": [
+      "concept of culture",
+      "cultural studies",
+      "paradigm shift",
+      "humanities methodology",
+      "constructivism"
+     ],
+     "stratum": "added"
+    },
+    {
+     "id": "W4210638341",
+     "year": 2021,
+     "title": "Lernen ist Interaktion",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Gordon Pask",
+      "cybernetics",
+      "conversation analysis",
+      "second-order cybernetics"
+     ],
+     "stratum": "added"
+    }
+   ],
+   "strata": {
+    "old": 1490,
+    "added": 151
+   }
+  }
+ }
+}

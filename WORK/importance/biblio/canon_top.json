@@ -1,0 +1,3474 @@
+{
+ "method": "A canon work enters G through the canon years (Gc, from its own year), and where its record is also one of the programme's matches that OpenAlex flags top-decile, a second time through T (Gt). This lists those records: the primary record or an edition alias of a canon work (canon.json), matched by the programme's final query and extra filter, flagged top-decile, and counted in the canon years (canon year at or after the programme's start; an older canon work is an ancestor, kept out of G, so it stays in T) and not already excluded by id (exclusions.json). The composite takes them out of the top-decile count T reads (P's top-decile term keeps them: uptake is not counted twice), noise.py and early.py flag them `canon`, and top_bar.py leaves them out of the core shares T reads (not out of the pass share P reads).",
+ "programmes": {
+  "1": {
+   "name": "Cybernetics",
+   "query": "(cybernetics OR cybernetic OR \"requisite variety\" OR \"circular causality\" OR \"viable system model\") NOT (\"Institute of Cybernetics\" OR \"Media Cybernetics\" OR \"Man and Cybernetics\" OR \"Department of Cybernetics\" OR \"Faculty of Cybernetics\" OR \"Cybernetics and Informatics\" OR \"Journal on Cybernetics\" OR \"Computer Science and Cybernetics\" OR \"Applied Mathematics and Cybernetics\" OR \"Robotics and Cybernetics\" OR \"mathematical cybernetics\" OR \"cybernetic risk\" OR \"cybernetic modeling\" OR \"cybernetic model\" OR \"cybernetic controls\" OR \"Cross Ref\")",
+   "works": [
+    {
+     "id": "W4246010700",
+     "year": 1948,
+     "title": "Cybernetics",
+     "canon_title": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+     "canon_year": 1948,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2796933306",
+     "year": 1949,
+     "title": "Cybernetics-or control and communication in the animal and the machine",
+     "canon_title": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+     "canon_year": 1948,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W3026354358",
+     "year": 1949,
+     "title": "Cybernetics. Or Control and Communication in the Animal and the Machine",
+     "canon_title": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+     "canon_year": 1948,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2111030512",
+     "year": 1956,
+     "title": "An introduction to cybernetics",
+     "canon_title": "An Introduction to Cybernetics",
+     "canon_year": 1956,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2540604645",
+     "year": 1957,
+     "title": "An Introduction to Cybernetics",
+     "canon_title": "An Introduction to Cybernetics",
+     "canon_year": 1956,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2489872516",
+     "year": 1961,
+     "title": "Cybernetics, or control and communication in the animal and the machine (2nd ed.).",
+     "canon_title": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+     "canon_year": 1948,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W4301828042",
+     "year": 1965,
+     "title": "An Introduction to Cybernetics",
+     "canon_title": "An Introduction to Cybernetics",
+     "canon_year": 1956,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W1527571715",
+     "year": 2019,
+     "title": "Cybernetics or Control and Communication in the Animal and the Machine",
+     "canon_title": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+     "canon_year": 1948,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1948": 1,
+    "1949": 2,
+    "1956": 1,
+    "1957": 1,
+    "1961": 1,
+    "1965": 1,
+    "2019": 1
+   }
+  },
+  "4": {
+   "name": "General Systems Theory",
+   "query": "\"general system theory\" OR \"general systems theory\" OR \"general systems research\" OR \"general theory of systems\" OR \"Society for General Systems Research\"",
+   "works": [
+    {
+     "id": "W2071900848",
+     "year": 1950,
+     "title": "AN OUTLINE OF GENERAL SYSTEM THEORY",
+     "canon_title": "An Outline of General System Theory",
+     "canon_year": 1950,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2036509677",
+     "year": 1972,
+     "title": "The History and Status of General Systems Theory",
+     "canon_title": "The History and Status of General Systems Theory",
+     "canon_year": 1972,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2099069868",
+     "year": 1977,
+     "title": "General System Theory: Foundations, Development, Applications",
+     "canon_title": "General System Theory: Foundations, Development, Applications",
+     "canon_year": 1968,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1950": 1,
+    "1972": 1,
+    "1977": 1
+   }
+  },
+  "5": {
+   "name": "Systems Thinking",
+   "query": "\"systems thinking\" OR \"soft systems methodology\" OR \"critical systems thinking\" OR \"critical systems heuristics\"",
+   "works": [
+    {
+     "id": "W1492856410",
+     "year": 1981,
+     "title": "Systems Thinking, Systems Practice",
+     "canon_title": "Systems Thinking, Systems Practice",
+     "canon_year": 1981,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2312190944",
+     "year": 1982,
+     "title": "Systems thinking, systems practice",
+     "canon_title": "Systems Thinking, Systems Practice",
+     "canon_year": 1981,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2026948646",
+     "year": 1991,
+     "title": "Soft Systems Methodology in Action",
+     "canon_title": "Soft Systems Methodology in Action",
+     "canon_year": 1990,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2208157809",
+     "year": 1991,
+     "title": "Critical Systems Thinking",
+     "canon_title": "Critical Systems Thinking: Directed Readings",
+     "canon_year": 1991,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2283125853",
+     "year": 1991,
+     "title": "Soft Systems Methodology in Action",
+     "canon_title": "Soft Systems Methodology in Action",
+     "canon_year": 1990,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W4244515384",
+     "year": 1991,
+     "title": "Creative Problem Solving: Total Systems Intervention",
+     "canon_title": "Creative Problem Solving: Total Systems Intervention",
+     "canon_year": 1991,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W1970428482",
+     "year": 1992,
+     "title": "Creative Problem Solving: Total Systems Intervention.",
+     "canon_title": "Creative Problem Solving: Total Systems Intervention",
+     "canon_year": 1991,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W375404513",
+     "year": 1992,
+     "title": "Critical Systems Thinking: Directed Readings",
+     "canon_title": "Critical Systems Thinking: Directed Readings",
+     "canon_year": 1991,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1227306373",
+     "year": 2000,
+     "title": "Systemic Intervention: Philosophy, Methodology, and Practice",
+     "canon_title": "Systemic Intervention: Philosophy, Methodology, and Practice",
+     "canon_year": 2000,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4396840584",
+     "year": 2024,
+     "title": "Critical Systems Thinking",
+     "canon_title": "Critical Systems Thinking: Directed Readings",
+     "canon_year": 1991,
+     "alias": true,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1981": 1,
+    "1982": 1,
+    "1991": 4,
+    "1992": 2,
+    "2000": 1,
+    "2024": 1
+   }
+  },
+  "6": {
+   "name": "System Dynamics",
+   "query": "\"system dynamics model\" OR \"system dynamics modeling\" OR \"system dynamics modelling\" OR \"system dynamics approach\" OR \"system dynamics simulation\" OR \"system dynamics methodology\" OR \"causal loop diagram\" OR \"causal loop diagrams\" OR \"group model building\" OR (World3 AND (Meadows OR model OR \"limits to growth\")) || primary_topic.field.id:!21,primary_topic.subfield.id:!2203,primary_topic.subfield.id:!2202",
+   "works": [
+    {
+     "id": "W2021169264",
+     "year": 1997,
+     "title": "Introduction to System Dynamics Modeling with DYNAMO",
+     "canon_title": "Introduction to System Dynamics Modeling with DYNAMO",
+     "canon_year": 1981,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2988934653",
+     "year": 2000,
+     "title": "Business Dynamics: Systems Thinking and Modeling for a Complex World",
+     "canon_title": "Business Dynamics: Systems Thinking and Modeling for a Complex World",
+     "canon_year": 2000,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1997": 1,
+    "2000": 1
+   }
+  },
+  "7": {
+   "name": "Complexity Science",
+   "query": "(\"complexity science\" OR \"complexity sciences\" OR \"organized complexity\" OR \"organised complexity\" OR \"complex systems science\" OR \"edge of chaos\" OR \"autocatalytic set\" OR \"autocatalytic sets\" OR \"Santa Fe Institute\" OR ((\"science of complexity\" OR \"sciences of complexity\") AND (emergence OR \"self-organization\" OR \"self-organisation\" OR chaos OR adaptive OR nonlinear))) NOT (\"Systems Science and Complexity\" OR \"Nonlinear Science and Complexity\" OR \"Cross Ref\")",
+   "works": [
+    {
+     "id": "W2108020239",
+     "year": 1994,
+     "title": "The origins of order; self organization and selection in evolution",
+     "canon_title": "The Origins of Order: Self-Organization and Selection in Evolution",
+     "canon_year": 1993,
+     "alias": true,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1994": 1
+   }
+  },
+  "8": {
+   "name": "Chaos Theory",
+   "query": "(\"chaos theory\" OR \"deterministic chaos\" OR \"chaotic dynamics\" OR \"strange attractor\" OR \"chaotic attractor\" OR \"Lyapunov exponent\" OR \"period-doubling bifurcation\" OR \"period-doubling route\") NOT \"Cross Ref\"",
+   "works": [
+    {
+     "id": "W1549386224",
+     "year": 1981,
+     "title": "Detecting strange attractors in turbulence",
+     "canon_title": "Detecting strange attractors in turbulence",
+     "canon_year": 1981,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2103463156",
+     "year": 1989,
+     "title": "Chaos: Making a new science",
+     "canon_title": "Chaos: Making a New Science",
+     "canon_year": 1987,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4239340087",
+     "year": 1991,
+     "title": "Embedology",
+     "canon_title": "Embedology",
+     "canon_year": 1991,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1981": 1,
+    "1989": 1,
+    "1991": 1
+   }
+  },
+  "9": {
+   "name": "Complex Adaptive Systems",
+   "query": "(\"complex adaptive system\" OR \"complex adaptive systems\") NOT (\"complex responsive processes\" OR \"complexity leadership\" OR \"Stacey matrix\" OR (((\"complexity theory\" OR \"complexity science\") AND (\"organizational change\" OR \"organisational change\" OR \"organization theory\" OR \"organisation theory\" OR \"organization science\" OR \"organizational behavior\" OR \"strategic management\" OR \"change management\" OR \"management science\" OR leadership OR \"health care\" OR healthcare)) NOT (\"computational complexity\" OR \"cognitive complexity\")) OR (\"complex adaptive system\" AND (\"health care\" OR healthcare OR leadership OR \"organizational change\" OR \"organisational change\" OR \"strategic management\")))",
+   "works": [
+    {
+     "id": "W1497256448",
+     "year": 1992,
+     "title": "Adaptation in Natural and Artificial Systems",
+     "canon_title": "Adaptation in Natural and Artificial Systems",
+     "canon_year": 1975,
+     "alias": false,
+     "counted": false,
+     "why_not": "ancestor (canon year before the start)"
+    },
+    {
+     "id": "W1980322582",
+     "year": 1993,
+     "title": "Emergent Properties of Balinese Water Temple Networks: Coadaptation on a Rugged Fitness Landscape",
+     "canon_title": "Emergent Properties of Balinese Water Temple Networks: Coadaptation on a Rugged Fitness Landscape",
+     "canon_year": 1993,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1544145404",
+     "year": 1998,
+     "title": "Emergence From Chaos to Order",
+     "canon_title": "Emergence: From Chaos to Order",
+     "canon_year": 1998,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2031277570",
+     "year": 1998,
+     "title": "Ecosystems and the Biosphere as Complex Adaptive Systems",
+     "canon_title": "Ecosystems and the Biosphere as Complex Adaptive Systems",
+     "canon_year": 1998,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4239343758",
+     "year": 2007,
+     "title": "Complex Adaptive Systems: An Introduction to Computational Models of Social Life",
+     "canon_title": "Complex Adaptive Systems: An Introduction to Computational Models of Social Life",
+     "canon_year": 2007,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W1535097211",
+     "year": 2008,
+     "title": "Complex Adaptive Systems: An Introduction to Computational Models of Social Life",
+     "canon_title": "Complex Adaptive Systems: An Introduction to Computational Models of Social Life",
+     "canon_year": 2007,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W1564370218",
+     "year": 2009,
+     "title": "Complex Adaptive Systems: An Introduction to Computational Models of Social Life",
+     "canon_title": "Complex Adaptive Systems: An Introduction to Computational Models of Social Life",
+     "canon_year": 2007,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1993": 1,
+    "1998": 2,
+    "2007": 1,
+    "2008": 1,
+    "2009": 1
+   }
+  },
+  "10": {
+   "name": "Network Science",
+   "query": "(\"network science\" AND (complex OR social OR \"small-world\" OR \"scale-free\" OR graph OR graphs)) OR \"complex network theory\" OR \"small-world network\" OR \"small-world networks\" OR \"scale-free network\" OR \"scale-free networks\" OR (\"community detection\" AND (network OR networks OR graph OR graphs OR modularity)) OR (\"preferential attachment\" AND (\"degree distribution\" OR \"scale-free\" OR \"power law\" OR \"random graph\")) NOT \"Cross Ref\"",
+   "works": [
+    {
+     "id": "W2112090702",
+     "year": 1998,
+     "title": "Collective dynamics of ‘small-world’ networks",
+     "canon_title": "Collective dynamics of ‘small-world’ networks",
+     "canon_year": 1998,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2124637492",
+     "year": 2002,
+     "title": "Statistical mechanics of complex networks",
+     "canon_title": "Statistical Mechanics of Complex Networks",
+     "canon_year": 2002,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2148606196",
+     "year": 2003,
+     "title": "The Structure and Function of Complex Networks",
+     "canon_title": "The Structure and Function of Complex Networks",
+     "canon_year": 2003,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4249130062",
+     "year": 2011,
+     "title": "Collective dynamics of 'small-world' networks",
+     "canon_title": "Collective dynamics of ‘small-world’ networks",
+     "canon_year": 1998,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W4235019172",
+     "year": 2018,
+     "title": "Networks",
+     "canon_title": "Networks: An Introduction",
+     "canon_year": 2010,
+     "alias": true,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1998": 1,
+    "2002": 1,
+    "2003": 1,
+    "2011": 1,
+    "2018": 1
+   }
+  },
+  "11": {
+   "name": "Agent-Based Modelling",
+   "query": "\"agent-based model\" OR \"agent-based modelling\" OR \"agent-based modeling\" OR \"agent-based simulation\" OR \"individual-based model\" OR \"multi-agent simulation\" OR \"artificial societies\" OR NetLogo",
+   "works": [
+    {
+     "id": "W2889011686",
+     "year": 1996,
+     "title": "Growing Artificial Societies",
+     "canon_title": "Growing Artificial Societies: Social Science from the Bottom Up",
+     "canon_year": 1996,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2169861177",
+     "year": 1997,
+     "title": "Growing Artificial Societies—Social Science from the Bottom Up.",
+     "canon_title": "Growing Artificial Societies: Social Science from the Bottom Up",
+     "canon_year": 1996,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2483014731",
+     "year": 1997,
+     "title": "The Complexity of Cooperation: Agent-Based Models of Competition and Collaboration",
+     "canon_title": "The Complexity of Cooperation: Agent-Based Models of Competition and Collaboration",
+     "canon_year": 1997,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2801710618",
+     "year": 1997,
+     "title": "Growing Artificial Societies: Social Science from the Bottom Up",
+     "canon_title": "Growing Artificial Societies: Social Science from the Bottom Up",
+     "canon_year": 1996,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W3123273839",
+     "year": 1997,
+     "title": "Growing artificial societies: Social science from the bottom up",
+     "canon_title": "Growing Artificial Societies: Social Science from the Bottom Up",
+     "canon_year": 1996,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W1501219137",
+     "year": 1998,
+     "title": "The Complexity of Cooperation: Agent-Based Models of Competition and Collaboration",
+     "canon_title": "The Complexity of Cooperation: Agent-Based Models of Competition and Collaboration",
+     "canon_year": 1997,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2106104958",
+     "year": 1998,
+     "title": "Growing Artificial Societies: Social Science from the Bottom Up",
+     "canon_title": "Growing Artificial Societies: Social Science from the Bottom Up",
+     "canon_year": 1996,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2150704630",
+     "year": 2002,
+     "title": "Agent-based modeling: Methods and techniques for simulating human systems",
+     "canon_title": "Agent-based modeling: Methods and techniques for simulating human systems",
+     "canon_year": 2002,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2145408484",
+     "year": 2006,
+     "title": "A standard protocol for describing individual-based and agent-based models",
+     "canon_title": "A standard protocol for describing individual-based and agent-based models",
+     "canon_year": 2006,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2050032417",
+     "year": 2009,
+     "title": "The economy needs agent-based modelling",
+     "canon_title": "The economy needs agent-based modelling",
+     "canon_year": 2009,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1996": 1,
+    "1997": 4,
+    "1998": 2,
+    "2002": 1,
+    "2006": 1,
+    "2009": 1
+   }
+  },
+  "12": {
+   "name": "Free Energy Principle & Active Inference",
+   "query": "(\"active inference\" OR ((\"free energy principle\" OR \"free-energy principle\" OR \"expected free energy\") AND (Friston OR brain OR inference OR perception OR cognition OR \"Markov blanket\" OR agent))) NOT (\"collective classification\" OR \"network tomography\" OR \"finite state machine\" OR \"finite state machines\" OR FSM OR FSMs OR \"state machines\" OR \"anomaly detection\" OR \"semantic web\" OR OLAP)",
+   "works": [
+    {
+     "id": "W2147008239",
+     "year": 2006,
+     "title": "A free energy principle for the brain",
+     "canon_title": "A free energy principle for the brain",
+     "canon_year": 2006,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2033613103",
+     "year": 2007,
+     "title": "Free-energy and the brain",
+     "canon_title": "Free-energy and the brain",
+     "canon_year": 2007,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2130195834",
+     "year": 2010,
+     "title": "Action and behavior: a free-energy formulation",
+     "canon_title": "Action and behavior: a free-energy formulation",
+     "canon_year": 2010,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2148764920",
+     "year": 2010,
+     "title": "The free-energy principle: a unified brain theory?",
+     "canon_title": "The free-energy principle: a unified brain theory?",
+     "canon_year": 2010,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1979732124",
+     "year": 2012,
+     "title": "Dopamine, Affordance and Active Inference",
+     "canon_title": "Dopamine, Affordance and Active Inference",
+     "canon_year": 2012,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2033422410",
+     "year": 2012,
+     "title": "Predictions not commands: active inference in the motor system",
+     "canon_title": "Predictions not commands: active inference in the motor system",
+     "canon_year": 2013,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2091405003",
+     "year": 2012,
+     "title": "Active inference and agency: optimal control without cost functions",
+     "canon_title": "Active inference and agency: optimal control without cost functions",
+     "canon_year": 2012,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4226400653",
+     "year": 2022,
+     "title": "Active Inference",
+     "canon_title": "Active Inference: The Free Energy Principle in Mind, Brain, and Behavior",
+     "canon_year": 2022,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "2006": 1,
+    "2007": 1,
+    "2010": 2,
+    "2012": 3,
+    "2022": 1
+   }
+  },
+  "13": {
+   "name": "Second-order Cybernetics",
+   "query": "(\"second-order cybernetics\" OR \"second order cybernetics\" OR \"cybernetics of cybernetics\" OR \"radical constructivism\" OR \"Biological Computer Laboratory\" OR (\"conversation theory\" AND (Pask OR cybernetic OR cybernetics OR learning)) OR ((eigenform OR eigenforms) AND (Foerster OR cybernetics OR \"self-reference\"))) OR (\"radikaler Konstruktivismus\" OR \"radikale Konstruktivismus\" OR \"radikalen Konstruktivismus\" OR \"Kybernetik zweiter Ordnung\")",
+   "works": [
+    {
+     "id": "W1751570342",
+     "year": 1975,
+     "title": "Conversation, cognition and learning: A cybernetic theory and methodology",
+     "canon_title": "Conversation, Cognition and Learning: A Cybernetic Theory and Methodology",
+     "canon_year": 1975,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2965968314",
+     "year": 1975,
+     "title": "Conversation, Cognition and Learning",
+     "canon_title": "Conversation, Cognition and Learning: A Cybernetic Theory and Methodology",
+     "canon_year": 1975,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4201387",
+     "year": 2003,
+     "title": "Cybernetics of Cybernetics",
+     "canon_title": "Cybernetics of Cybernetics",
+     "canon_year": 1979,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1975": 2,
+    "2003": 1
+   }
+  },
+  "14": {
+   "name": "Social Systems Theory",
+   "query": "(\"social systems theory\" OR \"theory of social systems\" OR \"social system theory\" OR Luhmann OR (\"social system\" AND Parsons)) OR ((\"soziale Systeme\" OR \"sozialer Systeme\" OR \"sozialen Systemen\" OR \"sozialen Systeme\" OR \"funktionale Differenzierung\" OR \"funktionaler Differenzierung\" OR \"funktional differenzierte\" OR \"funktional differenzierten\" OR \"funktional differenzierter\" OR \"Beobachtung zweiter Ordnung\" OR \"Beobachter zweiter Ordnung\" OR ((Funktionssystem OR Funktionssysteme OR Funktionssystems OR Funktionssystemen OR systemtheoretisch OR systemtheoretische OR systemtheoretischen OR systemtheoretischer OR systemtheoretisches OR Systemtheorie OR Weltgesellschaft) AND (Gesellschaft OR gesellschaftlichen OR Kommunikation OR Soziologie OR soziologische OR soziologischen OR Luhmann OR Autopoiesis OR autopoietisch OR autopoietische OR autopoietischen OR Funktionssysteme OR Differenzierung))) OR (\"autopoietic social\" OR \"social autopoiesis\" OR \"autopoiesis of social\" OR \"autopoietic law\" OR \"legal autopoiesis\" OR \"autopoiesis of law\" OR \"autopoietic theory of law\" OR \"autopoietic system of communication\" OR \"autopoietic communication\"))",
+   "works": [
+    {
+     "id": "W2151621121",
+     "year": 1951,
+     "title": "The Social System",
+     "canon_title": "The Social System",
+     "canon_year": 1951,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1608870584",
+     "year": 1984,
+     "title": "Soziale Systeme: Grundriß einer allgemeinen Theorie",
+     "canon_title": "Soziale Systeme: Grundriß einer allgemeinen Theorie",
+     "canon_year": 1984,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W3139115493",
+     "year": 2000,
+     "title": "Die Gesellschaft der Gesellschaft",
+     "canon_title": "Die Gesellschaft der Gesellschaft",
+     "canon_year": 1997,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W378177656",
+     "year": 2000,
+     "title": "Die Weltgesellschaft : soziologische Analysen",
+     "canon_title": "Die Weltgesellschaft: Soziologische Analysen",
+     "canon_year": 2000,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1951": 1,
+    "1984": 1,
+    "2000": 2
+   }
+  },
+  "16": {
+   "name": "Bayesian Brain",
+   "query": "\"Bayesian brain\" OR \"probabilistic population code\" OR \"probabilistic population codes\" OR \"Helmholtz machine\" OR (\"Bayesian observer\" AND (perception OR perceptual OR psychophysics)) OR ((\"cue integration\" OR \"cue combination\") AND (Bayesian OR optimal OR reliability OR \"maximum likelihood\" OR multisensory)) OR (Bayesian AND sensorimotor)",
+   "works": [
+    {
+     "id": "W2026799324",
+     "year": 1995,
+     "title": "The Helmholtz Machine",
+     "canon_title": "The Helmholtz machine",
+     "canon_year": 1995,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1994841627",
+     "year": 1996,
+     "title": "Varieties of Helmholtz Machine",
+     "canon_title": "Varieties of Helmholtz Machine",
+     "canon_year": 1996,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W3022628558",
+     "year": 1999,
+     "title": "The Helmholtz Machine",
+     "canon_title": "The Helmholtz machine",
+     "canon_year": 1995,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W1981578159",
+     "year": 2004,
+     "title": "Bayesian integration in sensorimotor learning",
+     "canon_title": "Bayesian integration in sensorimotor learning",
+     "canon_year": 2004,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2133877521",
+     "year": 2006,
+     "title": "Bayesian inference with probabilistic population codes",
+     "canon_title": "Bayesian inference with probabilistic population codes",
+     "canon_year": 2006,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1995": 1,
+    "1996": 1,
+    "1999": 1,
+    "2004": 1,
+    "2006": 1
+   }
+  },
+  "17": {
+   "name": "Dissipative Structures & Synergetics",
+   "query": "(\"dissipative structure\" OR \"dissipative structures\" OR \"slaving principle\" OR Brusselator OR (synergetics AND (Haken OR \"order parameter\" OR \"order parameters\" OR \"self-organization\" OR \"self-organisation\" OR nonequilibrium OR \"non-equilibrium\")) OR ((\"self-organization\" OR \"self-organisation\") AND (Prigogine OR Haken OR nonequilibrium OR \"non-equilibrium\" OR \"far from equilibrium\" OR dissipative)) OR \"non-equilibrium self-organization\" OR \"nonequilibrium self-organization\") NOT (\"energy dissipating structure\" OR \"energy dissipating structures\" OR \"heat dissipating structure\" OR \"heat dissipating structures\")",
+   "works": [
+    {
+     "id": "W1582771551",
+     "year": 1977,
+     "title": "Synergetics: An Introduction. Nonequilibrium Phase Transitions and Self- Organization in Physics, Chemistry and Biology",
+     "canon_title": "Synergetics: An Introduction. Nonequilibrium Phase Transitions and Self-Organization in Physics, Chemistry and Biology",
+     "canon_year": 1977,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W1584724822",
+     "year": 1977,
+     "title": "Self-Organization in Nonequilibrium Systems",
+     "canon_title": "Self-Organization in Nonequilibrium Systems: From Dissipative Structures to Order through Fluctuations",
+     "canon_year": 1977,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1995397995",
+     "year": 1977,
+     "title": "Self-Organization in Nonequilibrium Systems: From Dissipative Structures to Order through Fluctuations",
+     "canon_title": "Self-Organization in Nonequilibrium Systems: From Dissipative Structures to Order through Fluctuations",
+     "canon_year": 1977,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W4242005639",
+     "year": 2004,
+     "title": "Synergetics",
+     "canon_title": "Synergetics: An Introduction. Nonequilibrium Phase Transitions and Self-Organization in Physics, Chemistry and Biology",
+     "canon_year": 1977,
+     "alias": true,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1977": 3,
+    "2004": 1
+   }
+  },
+  "18": {
+   "name": "Predictive Processing",
+   "query": "((\"predictive processing\" AND (\"prediction error\" OR Friston OR Clark OR Hohwy OR \"generative model\" OR \"free energy\" OR \"active inference\" OR hierarchical OR \"Bayesian brain\")) NOT (kriging OR geostatistical OR geostatistics OR \"spatial data\" OR \"spatial datasets\" OR \"point processes\" OR \"spatial process\")) OR (\"prediction error minimization\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR (\"prediction error minimisation\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR \"interoceptive inference\" OR ((\"predictive coding\" AND (cortex OR cortical OR perception OR brain)) NOT (\"image compression\" OR \"image coding\" OR \"video coding\" OR codec OR \"speech coding\" OR cDNA OR \"coding sequence\" OR \"linear predictive\"))",
+   "works": [
+    {
+     "id": "W2119885245",
+     "year": 1999,
+     "title": "Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects",
+     "canon_title": "Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects",
+     "canon_year": 1999,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2096962395",
+     "year": 2010,
+     "title": "Attention, Uncertainty, and Free-Energy",
+     "canon_title": "Attention, Uncertainty, and Free-Energy",
+     "canon_year": 2010,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2120079537",
+     "year": 2012,
+     "title": "Canonical Microcircuits for Predictive Coding",
+     "canon_title": "Canonical Microcircuits for Predictive Coding",
+     "canon_year": 2012,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2052685640",
+     "year": 2013,
+     "title": "Interoceptive inference, emotion, and the embodied self",
+     "canon_title": "Interoceptive inference, emotion, and the embodied self",
+     "canon_year": 2013,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1999": 1,
+    "2010": 1,
+    "2012": 1,
+    "2013": 1
+   }
+  },
+  "22": {
+   "name": "Phase Transitions & Critical Phenomena",
+   "query": "((\"critical phenomena\" OR \"critical exponent\" OR \"critical exponents\" OR \"renormalization group\" OR \"renormalisation group\" OR \"Ising model\" OR \"universality class\" OR \"spin glass\") NOT (\"density matrix renormalization group\" OR \"density-matrix renormalization group\" OR \"numerical renormalization group\" OR \"similarity renormalization group\" OR \"RNG k-epsilon\")) NOT (\"k-epsilon\" OR \"k-ε\" OR \"κ-ε\" OR \"turbulence model\" OR \"turbulence models\" OR \"RNG turbulence\")",
+   "works": [
+    {
+     "id": "W2225144138",
+     "year": 1941,
+     "title": "Statistics of the Two-Dimensional Ferromagnet. Part I",
+     "canon_title": "Statistics of the Two-Dimensional Ferromagnet. Part I",
+     "canon_year": 1941,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2074670256",
+     "year": 1944,
+     "title": "Crystal Statistics. I. A Two-Dimensional Model with an Order-Disorder Transition",
+     "canon_title": "Crystal Statistics. I. A Two-Dimensional Model with an Order-Disorder Transition",
+     "canon_year": 1944,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2319680621",
+     "year": 1966,
+     "title": "Scaling laws for ising models near Tc",
+     "canon_title": "Scaling laws for Ising models near Tc",
+     "canon_year": 1966,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2246296081",
+     "year": 1971,
+     "title": "Renormalization Group and Critical Phenomena. I. Renormalization Group and the Kadanoff Scaling Picture",
+     "canon_title": "Renormalization Group and Critical Phenomena. I. Renormalization Group and the Kadanoff Scaling Picture",
+     "canon_year": 1971,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2006881137",
+     "year": 1972,
+     "title": "Critical Exponents in 3.99 Dimensions",
+     "canon_title": "Critical Exponents in 3.99 Dimensions",
+     "canon_year": 1972,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2138256018",
+     "year": 1972,
+     "title": "Introduction to Phase Transitions and Critical Phenomena",
+     "canon_title": "Introduction to Phase Transitions and Critical Phenomena",
+     "canon_year": 1971,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1998561593",
+     "year": 1974,
+     "title": "The renormalization group in the theory of critical behavior",
+     "canon_title": "The renormalization group in the theory of critical behavior",
+     "canon_year": 1974,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2066359652",
+     "year": 1977,
+     "title": "Theory of dynamic critical phenomena",
+     "canon_title": "Theory of dynamic critical phenomena",
+     "canon_year": 1977,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2016972073",
+     "year": 1979,
+     "title": "Scaling theory of percolation clusters",
+     "canon_title": "Scaling theory of percolation clusters",
+     "canon_year": 1979,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4249521919",
+     "year": 1993,
+     "title": "SCALING LAWS FOR ISING MODELS NEAR Tc",
+     "canon_title": "Scaling laws for Ising models near Tc",
+     "canon_year": 1966,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2890292748",
+     "year": 2018,
+     "title": "Introduction To Percolation Theory",
+     "canon_title": "Introduction to Percolation Theory",
+     "canon_year": 1985,
+     "alias": true,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1941": 1,
+    "1944": 1,
+    "1966": 1,
+    "1971": 1,
+    "1972": 2,
+    "1974": 1,
+    "1977": 1,
+    "1979": 1,
+    "1993": 1,
+    "2018": 1
+   }
+  },
+  "24": {
+   "name": "Catastrophe Theory",
+   "query": "(\"catastrophe theory\" OR \"cusp catastrophe\" OR \"elementary catastrophe\" OR \"elementary catastrophes\" OR \"butterfly catastrophe\" OR \"swallowtail catastrophe\") NOT (\"error catastrophe\" OR \"error catastrophes\")",
+   "works": [
+    {
+     "id": "W4241217300",
+     "year": 1976,
+     "title": "Catastrophe Theory",
+     "canon_title": "Catastrophe Theory",
+     "canon_year": 1976,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2064020970",
+     "year": 1977,
+     "title": "Claims and accomplishments of applied catastrophe theory",
+     "canon_title": "Claims and accomplishments of applied catastrophe theory",
+     "canon_year": 1977,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2562413399",
+     "year": 1978,
+     "title": "Catastrophe Theory and its Applications",
+     "canon_title": "Catastrophe Theory and Its Applications",
+     "canon_year": 1978,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2796786199",
+     "year": 1979,
+     "title": "Catastrophe Theory and Its Applications.",
+     "canon_title": "Catastrophe Theory and Its Applications",
+     "canon_year": 1978,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W4230202218",
+     "year": 1980,
+     "title": "An Introduction to Catastrophe Theory",
+     "canon_title": "An Introduction to Catastrophe Theory",
+     "canon_year": 1980,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1596149888",
+     "year": 1981,
+     "title": "Catastrophe Theory for Scientists and Engineers",
+     "canon_title": "Catastrophe Theory for Scientists and Engineers",
+     "canon_year": 1981,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2081476106",
+     "year": 1981,
+     "title": "An Introduction to Catastrophe Theory",
+     "canon_title": "An Introduction to Catastrophe Theory",
+     "canon_year": 1980,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W4210840567",
+     "year": 1984,
+     "title": "Catastrophe Theory",
+     "canon_title": "Catastrophe Theory",
+     "canon_year": 1984,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W4247098393",
+     "year": 1986,
+     "title": "Catastrophe Theory",
+     "canon_title": "Catastrophe Theory",
+     "canon_year": 1984,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2035576120",
+     "year": 2007,
+     "title": "The rise and fall of catastrophe theory applications in economics: Was the baby thrown out with the bathwater?",
+     "canon_title": "The rise and fall of catastrophe theory applications in economics: Was the baby thrown out with the bathwater?",
+     "canon_year": 2007,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2082397409",
+     "year": 2018,
+     "title": "Structural Stability And Morphogenesis",
+     "canon_title": "Structural Stability and Morphogenesis: An Outline of a General Theory of Models",
+     "canon_year": 1975,
+     "alias": true,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1976": 1,
+    "1977": 1,
+    "1978": 1,
+    "1979": 1,
+    "1980": 1,
+    "1981": 2,
+    "1984": 1,
+    "1986": 1,
+    "2007": 1,
+    "2018": 1
+   }
+  },
+  "26": {
+   "name": "Cellular Automata",
+   "query": "(\"cellular automata\" OR \"cellular automaton\" OR \"self-reproducing automata\" OR \"lattice gas automata\" OR (\"game of life\" AND (Conway OR cellular OR automaton))) NOT (\"quantum-dot cellular automata\" OR \"quantum-dot cellular automaton\" OR \"quantum dot cellular automata\")",
+   "works": [
+    {
+     "id": "W2108704847",
+     "year": 1967,
+     "title": "Theory of Self-Reproducing Automata",
+     "canon_title": "Theory of Self-Reproducing Automata",
+     "canon_year": 1966,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2036424138",
+     "year": 1983,
+     "title": "Statistical mechanics of cellular automata",
+     "canon_title": "Statistical mechanics of cellular automata",
+     "canon_year": 1983,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2001109406",
+     "year": 1984,
+     "title": "Universality and complexity in cellular automata",
+     "canon_title": "Universality and complexity in cellular automata",
+     "canon_year": 1984,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1503979119",
+     "year": 1987,
+     "title": "Cellular Automata Machines",
+     "canon_title": "Cellular Automata Machines: A New Environment for Modeling",
+     "canon_year": 1987,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4241080249",
+     "year": 2003,
+     "title": "A New Kind of Science",
+     "canon_title": "A New Kind of Science",
+     "canon_year": 2002,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2620826411",
+     "year": 2004,
+     "title": "Universality in Elementary Cellular Automata",
+     "canon_title": "Universality in Elementary Cellular Automata",
+     "canon_year": 2004,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1967": 1,
+    "1983": 1,
+    "1984": 1,
+    "1987": 1,
+    "2003": 1,
+    "2004": 1
+   }
+  },
+  "27": {
+   "name": "Artificial Life",
+   "query": "(\"artificial life\" NOT \"artificial life support\") OR \"open-ended evolution\" OR \"artificial chemistry\" OR \"evolutionary robotics\" OR (boids AND (flocking OR Reynolds OR swarm OR simulation)) OR (Avida AND (digital OR software OR Ofria))",
+   "works": [
+    {
+     "id": "W1576415916",
+     "year": 1993,
+     "title": "Artificial Life: A Report from the Frontier Where Computers Meet Biology",
+     "canon_title": "Artificial Life: A Report from the Frontier Where Computers Meet Biology",
+     "canon_year": 1992,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2142040995",
+     "year": 1993,
+     "title": "Explorations in Evolutionary Robotics",
+     "canon_title": "Explorations in evolutionary robotics",
+     "canon_year": 1993,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2125673923",
+     "year": 2000,
+     "title": "Open Problems in Artificial Life",
+     "canon_title": "Open Problems in Artificial Life",
+     "canon_year": 2000,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1993": 2,
+    "2000": 1
+   }
+  },
+  "28": {
+   "name": "Self-Organised Criticality",
+   "query": "\"self-organized criticality\" OR \"self-organised criticality\" OR \"sandpile model\" OR \"Bak-Sneppen\" OR \"neuronal avalanches\" OR \"critical brain hypothesis\"",
+   "works": [
+    {
+     "id": "W2075514521",
+     "year": 1987,
+     "title": "Self-organized criticality: An explanation of the 1/ f noise",
+     "canon_title": "Self-organized criticality: An explanation of the 1/f noise",
+     "canon_year": 1987,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2008879046",
+     "year": 1988,
+     "title": "Self-organized criticality",
+     "canon_title": "Self-organized criticality",
+     "canon_year": 1988,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2088696687",
+     "year": 1988,
+     "title": "Critical Exponents and Scaling Relations for Self-Organized Critical Phenomena",
+     "canon_title": "Critical exponents and scaling relations for self-organized critical phenomena",
+     "canon_year": 1988,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1972599231",
+     "year": 1995,
+     "title": "Complexity, contingency, and criticality.",
+     "canon_title": "Complexity, contingency, and criticality",
+     "canon_year": 1995,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2048032499",
+     "year": 1996,
+     "title": "Avalanche dynamics in a pile of rice",
+     "canon_title": "Avalanche dynamics in a pile of rice",
+     "canon_year": 1996,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2478227765",
+     "year": 1996,
+     "title": "How Nature Works",
+     "canon_title": "How Nature Works: The Science of Self-Organized Criticality",
+     "canon_year": 1996,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2035924094",
+     "year": 1997,
+     "title": "How nature works: The science of self-organized criticality",
+     "canon_title": "How Nature Works: The Science of Self-Organized Criticality",
+     "canon_year": 1996,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2020837601",
+     "year": 1998,
+     "title": "Forest Fires: An Example of Self-Organized Critical Behavior",
+     "canon_title": "Forest Fires: An Example of Self-Organized Critical Behavior",
+     "canon_year": 1998,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2046896400",
+     "year": 1998,
+     "title": "How self-organized criticality works: A unified mean-field picture",
+     "canon_title": "How self-organized criticality works: A unified mean-field picture",
+     "canon_year": 1998,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W985156132",
+     "year": 1998,
+     "title": "Self-Organized Criticality",
+     "canon_title": "Self-Organized Criticality: Emergent Complex Behavior in Physical and Biological Systems",
+     "canon_year": 1998,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2122803078",
+     "year": 2003,
+     "title": "Neuronal Avalanches in Neocortical Circuits",
+     "canon_title": "Neuronal avalanches in neocortical circuits",
+     "canon_year": 2003,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1987": 1,
+    "1988": 2,
+    "1995": 1,
+    "1996": 2,
+    "1997": 1,
+    "1998": 3,
+    "2003": 1
+   }
+  },
+  "29": {
+   "name": "Autopoiesis & Enactivism",
+   "query": "autopoiesis OR autopoietic OR enactivism OR enactivist OR neurophenomenology OR \"participatory sense-making\" OR \"enactive approach\" OR \"enactive cognition\" OR \"enactive mind\" OR (enactive AND (Varela OR autopoiesis OR enactivism OR \"sense-making\")) OR (\"embodied mind\" AND (Varela OR enactive OR phenomenology OR Thompson))",
+   "works": [
+    {
+     "id": "W2093020640",
+     "year": 1974,
+     "title": "Autopoiesis: The organization of living systems, its characterization and a model",
+     "canon_title": "Autopoiesis: the organization of living systems, its characterization and a model",
+     "canon_year": 1974,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2493894436",
+     "year": 1980,
+     "title": "Autopoiesis and Cognition",
+     "canon_title": "Autopoiesis and Cognition: The Realization of the Living",
+     "canon_year": 1980,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4231563569",
+     "year": 1991,
+     "title": "The Embodied Mind",
+     "canon_title": "The Embodied Mind: Cognitive Science and Human Experience",
+     "canon_year": 1991,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2270694459",
+     "year": 1995,
+     "title": "Self-Producing Systems",
+     "canon_title": "Self-Producing Systems: Implications and Applications of Autopoiesis",
+     "canon_year": 1995,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2333220736",
+     "year": 1996,
+     "title": "Self-Producing Systems: Implications and Applications of Autopoiesis",
+     "canon_title": "Self-Producing Systems: Implications and Applications of Autopoiesis",
+     "canon_year": 1995,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2021389546",
+     "year": 1997,
+     "title": "Self-Producing Systems—Implications and Applications of Autopoiesis",
+     "canon_title": "Self-Producing Systems: Implications and Applications of Autopoiesis",
+     "canon_year": 1995,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W1587314459",
+     "year": 2003,
+     "title": "Autopoiesis: a review and a reappraisal",
+     "canon_title": "Autopoiesis: a review and a reappraisal",
+     "canon_year": 2003,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1632686212",
+     "year": 2005,
+     "title": "Action in Perception",
+     "canon_title": "Action in Perception",
+     "canon_year": 2004,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1541753613",
+     "year": 2007,
+     "title": "Participatory sense-making",
+     "canon_title": "Participatory sense-making: An enactive approach to social cognition",
+     "canon_year": 2007,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2076311205",
+     "year": 2012,
+     "title": "Autopoiesis 40 years Later. A Review and a Reformulation",
+     "canon_title": "Autopoiesis 40 years Later. A Review and a Reformulation",
+     "canon_year": 2012,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4239649652",
+     "year": 2012,
+     "title": "Radicalizing Enactivism",
+     "canon_title": "Radicalizing Enactivism: Basic Minds without Content",
+     "canon_year": 2013,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2048701323",
+     "year": 2017,
+     "title": "The Embodied Mind: Cognitive Science and Human Experience",
+     "canon_title": "The Embodied Mind: Cognitive Science and Human Experience",
+     "canon_year": 1991,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2587573685",
+     "year": 2017,
+     "title": "The Embodied Mind",
+     "canon_title": "The Embodied Mind: Cognitive Science and Human Experience",
+     "canon_year": 1991,
+     "alias": true,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1974": 1,
+    "1980": 1,
+    "1991": 1,
+    "1995": 1,
+    "1996": 1,
+    "1997": 1,
+    "2003": 1,
+    "2005": 1,
+    "2007": 1,
+    "2012": 2,
+    "2017": 2
+   }
+  },
+  "31": {
+   "name": "Evolutionary Game Theory",
+   "query": "\"evolutionary game theory\" OR \"evolutionary game\" OR \"evolutionarily stable strategy\" OR \"evolutionarily stable strategies\" OR (\"replicator dynamics\" AND (game OR strategy OR payoff)) OR (\"evolution of cooperation\" AND (game OR dilemma OR strategy OR reciprocity OR altruism)) OR (\"hawk-dove\" AND (game OR strategy OR strategies))",
+   "works": [
+    {
+     "id": "W2105973197",
+     "year": 1974,
+     "title": "The theory of games and the evolution of animal conflicts",
+     "canon_title": "The Theory of Games and the Evolution of Animal Conflicts",
+     "canon_year": 1974,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2028798910",
+     "year": 1978,
+     "title": "Evolutionary stable strategies and game dynamics",
+     "canon_title": "Evolutionarily Stable Strategies and Game Dynamics",
+     "canon_year": 1978,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2062663664",
+     "year": 1981,
+     "title": "The Evolution of Cooperation",
+     "canon_title": "The Evolution of Cooperation",
+     "canon_year": 1981,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1415442047",
+     "year": 1982,
+     "title": "Evolution and the Theory of Games",
+     "canon_title": "Evolution and the Theory of Games",
+     "canon_year": 1982,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W4375906334",
+     "year": 1996,
+     "title": "Evolutionary Game Theory",
+     "canon_title": "Evolutionary Game Theory",
+     "canon_year": 1995,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W3122924345",
+     "year": 1997,
+     "title": "Evolutionary Game Theory",
+     "canon_title": "Evolutionary Game Theory",
+     "canon_year": 1995,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2085728653",
+     "year": 1998,
+     "title": "Evolutionary Games and Population Dynamics",
+     "canon_title": "Evolutionary Games and Population Dynamics",
+     "canon_year": 1998,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1974": 1,
+    "1978": 1,
+    "1981": 1,
+    "1982": 1,
+    "1996": 1,
+    "1997": 1,
+    "1998": 1
+   }
+  },
+  "32": {
+   "name": "Resilience Thinking",
+   "query": "(\"ecological resilience\" AND (Holling OR \"regime shift\" OR \"alternative stable states\" OR threshold OR thresholds OR disturbance OR \"adaptive capacity\" OR \"social-ecological\")) OR \"social-ecological resilience\" OR \"resilience thinking\" OR (panarchy AND (resilience OR ecological OR Holling OR \"adaptive cycle\")) OR (\"adaptive cycle\" AND (panarchy OR resilience OR Holling OR ecosystem OR ecological OR \"social-ecological\")) OR (\"regime shift\" AND (ecosystem OR ecological) AND (resilience OR \"alternative stable states\" OR \"alternate stable states\" OR hysteresis OR \"early warning\" OR \"critical transition\" OR \"critical transitions\" OR \"social-ecological\" OR Holling OR lake OR lakes OR \"tipping point\" OR \"tipping points\")) OR (\"social-ecological system\" AND resilience) OR (resilience AND stability AND (\"domains of attraction\" OR Holling))",
+   "works": [
+    {
+     "id": "W2121981479",
+     "year": 2000,
+     "title": "Ecological Resilience—In Theory and Application",
+     "canon_title": "Ecological resilience - in theory and application",
+     "canon_year": 2000,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1731457293",
+     "year": 2002,
+     "title": "Panarchy: Understanding Transformations in Human and Natural Systems",
+     "canon_title": "Panarchy: Understanding Transformations in Human and Natural Systems",
+     "canon_year": 2002,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2101645659",
+     "year": 2002,
+     "title": "Resilience Management in Social-ecological Systems: a Working Hypothesis for a Participatory Approach",
+     "canon_title": "Resilience management in social-ecological systems: a working hypothesis for a participatory approach",
+     "canon_year": 2002,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2175360117",
+     "year": 2002,
+     "title": "Resilience and Sustainable Development: Building Adaptive Capacity in a World of Transformations",
+     "canon_title": "Resilience and sustainable development: building adaptive capacity in a world of transformations",
+     "canon_year": 2002,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2142289369",
+     "year": 2004,
+     "title": "Regime Shifts, Resilience, and Biodiversity in Ecosystem Management",
+     "canon_title": "Regime shifts, resilience, and biodiversity in ecosystem management",
+     "canon_year": 2004,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2274815048",
+     "year": 2004,
+     "title": "Resilience, Adaptability and Transformability in Social-ecological Systems",
+     "canon_title": "Resilience, adaptability and transformability in social-ecological systems",
+     "canon_year": 2004,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2084530896",
+     "year": 2006,
+     "title": "Resilience: The emergence of a perspective for social–ecological systems analyses",
+     "canon_title": "Resilience: the emergence of a perspective for social-ecological systems analyses",
+     "canon_year": 2006,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "2000": 1,
+    "2002": 3,
+    "2004": 2,
+    "2006": 1
+   }
+  },
+  "33": {
+   "name": "Complexity Economics",
+   "query": "(\"complexity economics\" OR \"agent-based computational economics\" OR (\"El Farol\" AND bar) OR \"artificial stock market\" OR \"agent-based macroeconomic\" OR (\"increasing returns\" AND \"lock-in\")) NOT (econophysics OR econophysical OR econophysicists OR sociophysics OR sociophysical OR \"Sznajd model\" OR \"Galam model\" OR \"kinetic exchange model\" OR \"kinetic exchange models\" OR \"kinetic wealth exchange\" OR \"minority game\" OR \"minority games\" OR ((\"voter model\" OR \"voter models\") AND (opinion OR consensus OR social OR sociophysics OR \"statistical physics\" OR \"mean-field\" OR coarsening OR \"complex networks\")) OR ((\"opinion dynamics\" OR \"opinion formation\") AND (\"statistical physics\" OR \"statistical mechanics\" OR Ising OR \"phase transition\" OR \"mean-field\" OR \"bounded confidence\" OR Sznajd OR Deffuant OR Hegselmann)) OR ((\"statistical physics\" OR \"statistical mechanics\") AND (\"financial market\" OR \"financial markets\" OR \"stock market\" OR \"stock markets\" OR \"wealth distribution\" OR \"income distribution\" OR money OR \"social dynamics\")) OR (\"random matrix theory\" AND (stock OR stocks OR financial OR portfolio)) OR (multifractal AND (stock OR stocks OR \"stock market\" OR \"financial markets\" OR \"exchange rate\" OR \"exchange rates\" OR cryptocurrency OR Bitcoin)))",
+   "works": [
+    {
+     "id": "W2129261459",
+     "year": 1989,
+     "title": "Competing Technologies, Increasing Returns, and Lock-In by Historical Events",
+     "canon_title": "Competing Technologies, Increasing Returns, and Lock-In by Historical Events",
+     "canon_year": 1989,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2086202190",
+     "year": 1999,
+     "title": "On the Complexities of Complex Economic Dynamics",
+     "canon_title": "On the Complexities of Complex Economic Dynamics",
+     "canon_year": 1999,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1514770621",
+     "year": 2007,
+     "title": "The Origin Of Wealth: Evolution, Complexity, and the Radical Remaking of Economics",
+     "canon_title": "The Origin of Wealth: Evolution, Complexity, and the Radical Remaking of Economics",
+     "canon_year": 2006,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W3126994326",
+     "year": 2021,
+     "title": "Foundations of complexity economics",
+     "canon_title": "Foundations of Complexity Economics",
+     "canon_year": 2021,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1989": 1,
+    "1999": 1,
+    "2007": 1,
+    "2021": 1
+   }
+  },
+  "38": {
+   "name": "Systems Ecology",
+   "query": "(\"systems ecology\" OR \"emergy analysis\" OR \"emergy accounting\" OR \"emergy evaluation\" OR \"emergy synthesis\" OR (emergy AND Odum) OR \"maximum power principle\" OR (\"ecological network analysis\" NOT \"molecular ecological network\") OR \"energy systems language\" OR \"ecosystem energetics\" OR (\"energy flow\" AND (\"energy budget\" OR \"ecological efficiency\" OR \"ecosystem model\") AND (ecosystem OR community))) NOT (\"social-ecological\" OR resilience OR metabarcoding OR \"green infrastructure\" OR \"species interaction\" OR \"species interactions\")",
+   "works": [
+    {
+     "id": "W139770127",
+     "year": 1966,
+     "title": "Ecosystems, systems ecology, and systems ecologists",
+     "canon_title": "Ecosystems, Systems Ecology, and Systems Ecologists",
+     "canon_year": 1966,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1503525225",
+     "year": 1984,
+     "title": "Systems Ecology. An Introduction",
+     "canon_title": "Systems Ecology: An Introduction",
+     "canon_year": 1983,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2797545761",
+     "year": 1986,
+     "title": "Systems Ecology, An Introduction. 1983",
+     "canon_title": "Systems Ecology: An Introduction",
+     "canon_year": 1983,
+     "alias": true,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1966": 1,
+    "1984": 1,
+    "1986": 1
+   }
+  },
+  "39": {
+   "name": "Basal Cognition & Diverse Intelligence",
+   "query": "(\"diverse intelligence\" AND (Levin OR minds OR biology OR agency)) OR (\"basal cognition\" AND (cell OR cells OR cellular OR organisms OR bacteria OR plants OR Levin OR \"non-neural\")) OR xenobot OR xenobots OR (anthrobots AND (cells OR tracheal OR biobots OR Levin)) OR (\"minimal cognition\" NOT (patients OR children)) OR \"cognitive light cone\" OR ((bioelectric AND morphogenesis) NOT \"bioelectrical impedance\")",
+   "works": [
+    {
+     "id": "W2141442097",
+     "year": 2006,
+     "title": "Principles of Minimal Cognition: Casting Cognition as Sensorimotor Coordination",
+     "canon_title": "Principles of minimal cognition: Casting cognition as sensorimotor coordination",
+     "canon_year": 2006,
+     "alias": false,
+     "counted": false,
+     "why_not": "ancestor (canon year before the start)"
+    },
+    {
+     "id": "W2136602896",
+     "year": 2015,
+     "title": "Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs",
+     "canon_title": "Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs",
+     "canon_year": 2015,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2936386944",
+     "year": 2019,
+     "title": "The Cognitive Lens: a primer on conceptual tools for analysing information processing in developmental and regenerative morphogenesis",
+     "canon_title": "The cognitive lens: a primer on conceptual tools for analysing information processing in developmental and regenerative morphogenesis",
+     "canon_year": 2019,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W3123819033",
+     "year": 2021,
+     "title": "Reframing cognition: getting down to biological basics",
+     "canon_title": "Reframing cognition: getting down to biological basics",
+     "canon_year": 2021,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W3151434123",
+     "year": 2021,
+     "title": "A cellular platform for the development of synthetic living machines",
+     "canon_title": "A cellular platform for the development of synthetic living machines",
+     "canon_year": 2021,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4220997294",
+     "year": 2022,
+     "title": "Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds",
+     "canon_title": "Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds",
+     "canon_year": 2022,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "2015": 1,
+    "2019": 1,
+    "2021": 2,
+    "2022": 1
+   }
+  },
+  "40": {
+   "name": "Symbiogenesis & Holobiont Biology",
+   "query": "symbiogenesis OR holobiont OR holobionts OR hologenome OR \"endosymbiotic theory\" OR \"serial endosymbiosis\" OR \"endosymbiotic origin\"",
+   "works": [
+    {
+     "id": "W2170025869",
+     "year": 2008,
+     "title": "Role of microorganisms in the evolution of animals and plants: the hologenome theory of evolution",
+     "canon_title": "Role of microorganisms in the evolution of animals and plants: the hologenome theory of evolution",
+     "canon_year": 2008,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1951069276",
+     "year": 2015,
+     "title": "Host Biology in Light of the Microbiome: Ten Principles of Holobionts and Hologenomes",
+     "canon_title": "Host biology in light of the microbiome: ten principles of holobionts and hologenomes",
+     "canon_year": 2015,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2191298871",
+     "year": 2015,
+     "title": "The Hologenome Concept: Helpful or Hollow?",
+     "canon_title": "The hologenome concept: helpful or hollow?",
+     "canon_year": 2015,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2323772253",
+     "year": 2016,
+     "title": "Holes in the Hologenome: Why Host-Microbe Symbioses Are Not Holobionts",
+     "canon_title": "Holes in the hologenome: why host-microbe symbioses are not holobionts",
+     "canon_year": 2016,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2949512018",
+     "year": 2016,
+     "title": "Getting the Hologenome Concept Right: an Eco-Evolutionary Framework for Hosts and Their Microbiomes",
+     "canon_title": "Getting the hologenome concept right: an eco-evolutionary framework for hosts and their microbiomes",
+     "canon_year": 2016,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "2008": 1,
+    "2015": 2,
+    "2016": 2
+   }
+  },
+  "41": {
+   "name": "Gaia Theory",
+   "query": "\"Gaia hypothesis\" OR \"Gaia theory\" OR Daisyworld OR \"CLAW hypothesis\" OR (Gaia AND (Lovelock OR homeostasis OR biosphere OR biota))",
+   "works": [
+    {
+     "id": "W2079911719",
+     "year": 1974,
+     "title": "Atmospheric homeostasis by and for the biosphere: the gaia hypothesis",
+     "canon_title": "Atmospheric homeostasis by and for the biosphere: the Gaia hypothesis",
+     "canon_year": 1974,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1130236687",
+     "year": 2002,
+     "title": "The Gaia Hypothesis: Fact, Theory, and Wishful Thinking",
+     "canon_title": "The Gaia hypothesis: fact, theory, and wishful thinking",
+     "canon_year": 2002,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2156008090",
+     "year": 2003,
+     "title": "The Gaia Hypothesis: Conjectures and Refutations",
+     "canon_title": "The Gaia hypothesis: conjectures and refutations",
+     "canon_year": 2003,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4247578275",
+     "year": 2013,
+     "title": "On Gaia",
+     "canon_title": "On Gaia: A Critical Investigation of the Relationship between Life and Earth",
+     "canon_year": 2013,
+     "alias": true,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1974": 1,
+    "2002": 1,
+    "2003": 1,
+    "2013": 1
+   }
+  },
+  "43": {
+   "name": "Planetary Boundaries & Tipping Points",
+   "query": "((\"planetary boundaries\" AND (Rockström OR \"safe operating space\" OR \"Earth system\" OR transgress OR transgressed OR transgression OR doughnut OR \"control variable\" OR \"control variables\" OR Anthropocene OR \"biophysical limits\")) OR \"positive tipping points\" OR (\"tipping cascade\" AND (climate OR \"Earth system\" OR \"tipping point\" OR \"tipping element\")) OR (\"tipping cascades\" AND (climate OR \"Earth system\" OR \"tipping point\" OR \"tipping element\")) OR (\"tipping element\" AND (climate OR \"Earth system\" OR ecosystem OR Lenton)) OR (\"tipping elements\" AND (climate OR \"Earth system\" OR ecosystem OR Lenton)) OR (\"safe operating space\" AND (planetary OR humanity OR Earth OR boundaries OR sustainability)) OR (Anthropocene AND (\"Earth system\" OR \"tipping point\" OR \"Great Acceleration\"))) NOT (\"boundary layer\" OR \"boundary condition\" OR atmospheric OR magnetopause OR magnetosphere OR ionosphere OR PBL OR crack OR fracture OR blade OR rotor OR compressor)",
+   "works": [
+    {
+     "id": "W2073141004",
+     "year": 2008,
+     "title": "Tipping elements in the Earth's climate system",
+     "canon_title": "Tipping elements in the Earth’s climate system",
+     "canon_year": 2008,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2096885696",
+     "year": 2009,
+     "title": "A safe operating space for humanity",
+     "canon_title": "A safe operating space for humanity",
+     "canon_year": 2009,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2105414963",
+     "year": 2009,
+     "title": "Planetary Boundaries: Exploring the Safe Operating Space for Humanity",
+     "canon_title": "Planetary boundaries: exploring the safe operating space for humanity",
+     "canon_year": 2009,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2204625184",
+     "year": 2013,
+     "title": "“A Safe Operating Space for Humanity” (2009)",
+     "canon_title": "A safe operating space for humanity",
+     "canon_year": 2009,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W1999167944",
+     "year": 2015,
+     "title": "Planetary boundaries: Guiding human development on a changing planet",
+     "canon_title": "Planetary boundaries: guiding human development on a changing planet",
+     "canon_year": 2015,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2886281704",
+     "year": 2018,
+     "title": "Trajectories of the Earth System in the Anthropocene",
+     "canon_title": "Trajectories of the Earth System in the Anthropocene",
+     "canon_year": 2018,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4205596113",
+     "year": 2022,
+     "title": "Outside the Safe Operating Space of the Planetary Boundary for Novel Entities",
+     "canon_title": "Outside the safe operating space of the planetary boundary for novel entities",
+     "canon_year": 2022,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4224993495",
+     "year": 2022,
+     "title": "A planetary boundary for green water",
+     "canon_title": "A planetary boundary for green water",
+     "canon_year": 2022,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4295088938",
+     "year": 2022,
+     "title": "Exceeding 1.5°C global warming could trigger multiple climate tipping points",
+     "canon_title": "Exceeding 1.5°C global warming could trigger multiple climate tipping points",
+     "canon_year": 2022,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4386706488",
+     "year": 2023,
+     "title": "Earth beyond six of nine planetary boundaries",
+     "canon_title": "Earth beyond six of nine planetary boundaries",
+     "canon_year": 2023,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "2008": 1,
+    "2009": 2,
+    "2013": 1,
+    "2015": 1,
+    "2018": 1,
+    "2022": 3,
+    "2023": 1
+   }
+  },
+  "44": {
+   "name": "Ecological Anthropology",
+   "query": "\"ecological anthropology\" OR ((\"cultural ecology\" AND (anthropology OR anthropological OR Steward OR subsistence OR archaeology OR archaeological OR pastoralists OR hunter-gatherers)) NOT (netnography OR \"intangible cultural heritage\")) OR ((\"ecosystem approach\" AND anthropology) NOT \"Ecosystem Approaches to Human Health\") OR (Rappaport AND ritual AND (ecology OR ecological OR cybernetics OR homeostasis OR pigs))",
+   "works": [
+    {
+     "id": "W2019727043",
+     "year": 1975,
+     "title": "New Directions in Ecology and Ecological Anthropology",
+     "canon_title": "New directions in ecology and ecological anthropology",
+     "canon_year": 1975,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4240237702",
+     "year": 1980,
+     "title": "Ecological Anthropology",
+     "canon_title": "Ecological anthropology",
+     "canon_year": 1980,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1975": 1,
+    "1980": 1
+   }
+  },
+  "45": {
+   "name": "Actor-Network Theory",
+   "query": "\"actor-network theory\" OR \"actor network theory\" OR \"obligatory passage point\" OR (\"sociology of translation\" AND (Callon OR Latour OR actor OR network)) OR ((actant OR actants) AND (Latour OR Callon OR nonhuman OR \"non-human\"))",
+   "works": [
+    {
+     "id": "W2167757977",
+     "year": 1984,
+     "title": "Some Elements of a Sociology of Translation: Domestication of the Scallops and the Fishermen of St Brieuc Bay",
+     "canon_title": "Some elements of a sociology of translation: domestication of the scallops and the fishermen of St Brieuc Bay",
+     "canon_year": 1986,
+     "alias": false,
+     "counted": false,
+     "why_not": "excluded by id"
+    },
+    {
+     "id": "W2121688977",
+     "year": 2001,
+     "title": "Actor Network Theory and After",
+     "canon_title": "Actor Network Theory and After",
+     "canon_year": 1999,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1644932108",
+     "year": 2005,
+     "title": "Reassembling the social an introduction to actor-network-theory",
+     "canon_title": "Reassembling the Social: An Introduction to Actor-Network-Theory",
+     "canon_year": 2005,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W4388174267",
+     "year": 2005,
+     "title": "Reassembling the Social",
+     "canon_title": "Reassembling the Social: An Introduction to Actor-Network-Theory",
+     "canon_year": 2005,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1978612311",
+     "year": 2007,
+     "title": "Reassembling the Social—An Introduction to Actor Network Theory",
+     "canon_title": "Reassembling the Social: An Introduction to Actor-Network-Theory",
+     "canon_year": 2005,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W1508600805",
+     "year": 2008,
+     "title": "Reassembling the Social: An Introduction to Actor‐Network‐Theory",
+     "canon_title": "Reassembling the Social: An Introduction to Actor-Network-Theory",
+     "canon_year": 2005,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W1979983754",
+     "year": 2008,
+     "title": "Reassembling the Social – An Introduction to Actor Network Theory",
+     "canon_title": "Reassembling the Social: An Introduction to Actor-Network-Theory",
+     "canon_year": 2005,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2008671681",
+     "year": 2008,
+     "title": "Reassembling the social: An introduction to actor‐network‐theory",
+     "canon_title": "Reassembling the Social: An Introduction to Actor-Network-Theory",
+     "canon_year": 2005,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2606831904",
+     "year": 2017,
+     "title": "On Actor-Network Theory. A Few Clarifications, Plus More Than a Few Complications",
+     "canon_title": "On actor-network theory: a few clarifications",
+     "canon_year": 1996,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "2001": 1,
+    "2005": 2,
+    "2007": 1,
+    "2008": 3,
+    "2017": 1
+   }
+  },
+  "46": {
+   "name": "More-than-Human Anthropology",
+   "query": "(\"more-than-human\" AND (multispecies OR ethnography OR ethnographic OR anthropology OR geography OR posthuman OR entanglement OR nonhuman OR ecology)) OR \"multispecies ethnography\" OR (multispecies AND (anthropology OR ethnography OR ethnographic)) OR \"anthropology beyond the human\" OR (\"ontological turn\" AND (anthropology OR ethnography OR ethnographic OR indigenous OR Viveiros OR Holbraad OR Descola)) OR sympoiesis OR Plantationocene OR Chthulucene",
+   "works": [
+    {
+     "id": "W2157355984",
+     "year": 2007,
+     "title": "How dogs dream: Amazonian natures and the politics of transspecies engagement",
+     "canon_title": "How dogs dream: Amazonian natures and the politics of transspecies engagement",
+     "canon_year": 2007,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2139332287",
+     "year": 2010,
+     "title": "THE EMERGENCE OF MULTISPECIES ETHNOGRAPHY",
+     "canon_title": "The emergence of multispecies ethnography",
+     "canon_year": 2010,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2006178391",
+     "year": 2014,
+     "title": "How Forests Think: Toward an Anthropology Beyond the Human",
+     "canon_title": "How Forests Think: Toward an Anthropology Beyond the Human",
+     "canon_year": 2013,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2550981489",
+     "year": 2016,
+     "title": "Staying with the Trouble: Making Kin in the Chthulucene",
+     "canon_title": "Staying with the Trouble: Making Kin in the Chthulucene",
+     "canon_year": 2016,
+     "alias": true,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "2007": 1,
+    "2010": 1,
+    "2014": 1,
+    "2016": 1
+   }
+  },
+  "47": {
+   "name": "Assemblage Theory & New Materialism",
+   "query": "(\"assemblage theory\" AND (DeLanda OR Deleuze OR Guattari OR social OR \"new materialism\")) OR ((\"new materialism\" OR \"new materialisms\" OR \"new materialist\") AND (Barad OR Bennett OR DeLanda OR Braidotti OR posthuman OR posthumanism OR Deleuze OR \"more-than-human\" OR agency OR agential)) OR \"agential realism\" OR \"vibrant matter\" OR \"feminist new materialism\"",
+   "works": [
+    {
+     "id": "W1503216460",
+     "year": 2006,
+     "title": "A New Philosophy of Society : Assemblage Theory and Social Complexity",
+     "canon_title": "A New Philosophy of Society: Assemblage Theory and Social Complexity",
+     "canon_year": 2006,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2266294403",
+     "year": 2007,
+     "title": "Meeting the Universe Halfway: Quantum Physics and the Entanglement of Matter and Meaning",
+     "canon_title": "Meeting the Universe Halfway: Quantum Physics and the Entanglement of Matter and Meaning",
+     "canon_year": 2007,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2772011086",
+     "year": 2010,
+     "title": "Vibrant Matter: A Political Ecology of Things",
+     "canon_title": "Vibrant Matter: A Political Ecology of Things",
+     "canon_year": 2010,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W291231558",
+     "year": 2010,
+     "title": "Vibrant Matter: A Political Ecology of Things",
+     "canon_title": "Vibrant Matter: A Political Ecology of Things",
+     "canon_year": 2010,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W4207017369",
+     "year": 2010,
+     "title": "Vibrant Matter",
+     "canon_title": "Vibrant Matter: A Political Ecology of Things",
+     "canon_year": 2010,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4234047887",
+     "year": 2010,
+     "title": "Vibrant Matter",
+     "canon_title": "Vibrant Matter: A Political Ecology of Things",
+     "canon_year": 2010,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W4244415112",
+     "year": 2012,
+     "title": "New Materialism: Interviews & Cartographies",
+     "canon_title": "New Materialism: Interviews & Cartographies",
+     "canon_year": 2012,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4210756116",
+     "year": 2016,
+     "title": "Assemblage Theory",
+     "canon_title": "Assemblage Theory",
+     "canon_year": 2016,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4206021010",
+     "year": 2020,
+     "title": "Vibrant Matter",
+     "canon_title": "Vibrant Matter: A Political Ecology of Things",
+     "canon_year": 2010,
+     "alias": true,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "2006": 1,
+    "2007": 1,
+    "2010": 4,
+    "2012": 1,
+    "2016": 1,
+    "2020": 1
+   }
+  },
+  "48": {
+   "name": "Complex Thought & Critical Complexity",
+   "query": "(\"Edgar Morin\" AND (complexity OR complexité OR complejidad OR complexidade)) OR (\"restricted complexity\" AND (Morin OR \"general complexity\" OR epistemology)) OR ((\"complexité restreinte\" OR \"complejidad restringida\" OR \"complexidade restrita\") AND (\"complexité générale\" OR \"complejidad general\" OR \"complexidade geral\" OR Morin)) OR ((\"pensée complexe\" OR \"pensamiento complejo\" OR \"pensamento complexo\" OR \"paradigma de la complejidad\" OR \"paradigma da complexidade\" OR \"paradigme de la complexité\" OR \"complex thought\") AND (Morin OR transdisciplinarity OR transdisciplinary OR transdisciplinarité OR transdisciplinariedad OR transdisciplinaridade OR paradigma OR paradigme)) OR ((\"critical complexity\" OR \"paradigm of complexity\" OR \"general complexity\" OR \"complexité générale\" OR \"complejidad general\" OR \"complexidade geral\") AND (Morin OR Cilliers OR epistemology OR épistémologie OR epistemología OR epistemologia OR transdisciplinary OR transdisciplinarity OR transdisciplinarité OR transdisciplinariedad OR postmodern)) OR (Cilliers AND complexity)",
+   "works": [
+    {
+     "id": "W2953174998",
+     "year": 2007,
+     "title": "RESTRICTED COMPLEXITY, GENERAL COMPLEXITY",
+     "canon_title": "Restricted complexity, general complexity",
+     "canon_year": 2007,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "2007": 1
+   }
+  },
+  "49": {
+   "name": "Complexity Sociology",
+   "query": "(\"complexity turn\" AND (Urry OR sociology OR social)) OR (\"complex realism\" AND (Byrne OR \"critical realism\" OR Bhaskar)) OR \"case-based complexity\" OR \"complexity sociology\" OR \"sociology of complexity\" OR ((\"complexity theory\" AND sociology AND (Byrne OR Urry OR Walby OR Castellani OR \"critical realism\" OR \"social theory\" OR \"case-based\")) NOT (organizational OR organisational OR leadership)) OR ((\"complexity theory\" OR \"complex systems\" OR \"complexity turn\" OR \"complex realism\") AND (\"David Byrne\" OR \"John Urry\" OR Walby OR Castellani))",
+   "works": [
+    {
+     "id": "W396874672",
+     "year": 2002,
+     "title": "Complexity Theory and the Social Sciences",
+     "canon_title": "Complexity Theory and the Social Sciences: An Introduction",
+     "canon_year": 1998,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2071327053",
+     "year": 2005,
+     "title": "The Complexity Turn",
+     "canon_title": "The complexity turn",
+     "canon_year": 2005,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2100706243",
+     "year": 2006,
+     "title": "Complexity and Social Movements: Multitudes at the Edge of Chaos",
+     "canon_title": "Complexity and Social Movements: Multitudes at the Edge of Chaos",
+     "canon_year": 2006,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W4253065505",
+     "year": 2006,
+     "title": "Complexity and Social Movements",
+     "canon_title": "Complexity and Social Movements: Multitudes at the Edge of Chaos",
+     "canon_year": 2006,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W3021503085",
+     "year": 2009,
+     "title": "Sociology and Complexity Science",
+     "canon_title": "Sociology and Complexity Science: A New Field of Inquiry",
+     "canon_year": 2009,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "2002": 1,
+    "2005": 1,
+    "2006": 2,
+    "2009": 1
+   }
+  },
+  "50": {
+   "name": "Complexity & Organisation",
+   "query": "\"complex responsive processes\" OR \"complexity leadership\" OR \"Stacey matrix\" OR (((\"complexity theory\" OR \"complexity science\") AND (\"organizational change\" OR \"organisational change\" OR \"organization theory\" OR \"organisation theory\" OR \"organization science\" OR \"organizational behavior\" OR \"strategic management\" OR \"change management\" OR \"management science\" OR leadership OR \"health care\" OR healthcare)) NOT (\"computational complexity\" OR \"cognitive complexity\")) OR (\"complex adaptive system\" AND (\"health care\" OR healthcare OR leadership OR \"organizational change\" OR \"organisational change\" OR \"strategic management\"))",
+   "works": [
+    {
+     "id": "W1507696215",
+     "year": 2001,
+     "title": "Complex Responsive Processes in Organizations: Learning and Knowledge Creation",
+     "canon_title": "Complex Responsive Processes in Organizations: Learning and Knowledge Creation",
+     "canon_year": 2001,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1509837936",
+     "year": 2002,
+     "title": "Complexity and Management: Fad or Radical Challenge to Systems Thinking?",
+     "canon_title": "Complexity and Management: Fad or Radical Challenge to Systems Thinking?",
+     "canon_year": 2000,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4235042554",
+     "year": 2003,
+     "title": "Complex Responsive Processes in Organizations",
+     "canon_title": "Complex Responsive Processes in Organizations: Learning and Knowledge Creation",
+     "canon_year": 2001,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W1981810997",
+     "year": 2005,
+     "title": "Complexity theories and organizational change",
+     "canon_title": "Complexity theories and organizational change",
+     "canon_year": 2005,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "2001": 1,
+    "2002": 1,
+    "2003": 1,
+    "2005": 1
+   }
+  },
+  "51": {
+   "name": "Cynefin",
+   "query": "(Cynefin AND (framework OR complexity OR complex OR domain OR domains OR Snowden)) OR \"anthro-complexity\" OR anthrocomplexity OR \"distributed ethnography\" OR (\"safe-to-fail\" AND probe) OR ((\"Dave Snowden\" OR \"David Snowden\") AND complexity)",
+   "works": [
+    {
+     "id": "W2106422035",
+     "year": 2003,
+     "title": "The new dynamics of strategy: Sense-making in a complex and complicated world",
+     "canon_title": "The new dynamics of strategy: sense-making in a complex and complicated world",
+     "canon_year": 2003,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2160338793",
+     "year": 2015,
+     "title": "Cynefin: uncertainty, small worlds and scenarios",
+     "canon_title": "Cynefin: uncertainty, small worlds and scenarios",
+     "canon_year": 2015,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "2003": 1,
+    "2015": 1
+   }
+  },
+  "52": {
+   "name": "Commons & Polycentric Governance",
+   "query": "\"polycentric governance\" OR (polycentricity AND Ostrom) OR \"common-pool resource\" OR \"common-pool resources\" OR \"common pool resources\" OR \"institutional analysis and development\" OR \"governing the commons\" OR \"commons governance\" OR (\"tragedy of the commons\" AND (Ostrom OR institution OR institutions OR institutional OR \"collective action\" OR \"common property\" OR \"community-based\" OR \"self-governance\"))",
+   "works": [
+    {
+     "id": "W1503763123",
+     "year": 1992,
+     "title": "Governing the commons — the evolution of institutions for collective action",
+     "canon_title": "Governing the Commons: The Evolution of Institutions for Collective Action",
+     "canon_year": 1990,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2175723801",
+     "year": 1992,
+     "title": "Governing the Commons: The Evolution of Institutions for Collective Action",
+     "canon_title": "Governing the Commons: The Evolution of Institutions for Collective Action",
+     "canon_year": 1990,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1974491836",
+     "year": 1994,
+     "title": "Rules, Games, and Common-Pool Resources",
+     "canon_title": "Rules, Games, and Common-Pool Resources",
+     "canon_year": 1994,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4229878766",
+     "year": 1995,
+     "title": "Rules, Games, and Common-Pool Resources.",
+     "canon_title": "Rules, Games, and Common-Pool Resources",
+     "canon_year": 1994,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2031839214",
+     "year": 1999,
+     "title": "Revisiting the Commons: Local Lessons, Global Challenges",
+     "canon_title": "Revisiting the Commons: Local Lessons, Global Challenges",
+     "canon_year": 1999,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4299610040",
+     "year": 2006,
+     "title": "Understanding Institutional Diversity",
+     "canon_title": "Understanding Institutional Diversity",
+     "canon_year": 2005,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1968869144",
+     "year": 2010,
+     "title": "Beyond Markets and States: Polycentric Governance of Complex Economic Systems",
+     "canon_title": "Beyond Markets and States: Polycentric Governance of Complex Economic Systems",
+     "canon_year": 2010,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1992": 2,
+    "1994": 1,
+    "1995": 1,
+    "1999": 1,
+    "2006": 1,
+    "2010": 1
+   }
+  },
+  "53": {
+   "name": "Dynamic Systems Approach to Development",
+   "query": "((\"dynamic systems approach\" OR \"dynamic systems theory\" OR \"dynamic systems perspective\" OR \"dynamical systems approach\") AND (development OR developmental OR infant OR infants OR child OR children OR Thelen OR cognition OR embodied OR enactive OR \"second language\" OR motor)) OR \"dynamic field theory\" OR \"dynamic neural field\" || primary_topic.field.id:32|28|33|12",
+   "works": [
+    {
+     "id": "W2075349109",
+     "year": 1987,
+     "title": "Self-organizing systems and infant motor development",
+     "canon_title": "Self-organizing systems and infant motor development",
+     "canon_year": 1987,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2041534312",
+     "year": 1991,
+     "title": "Hidden Skills: A Dynamic Systems Analysis of Treadmill Stepping during the First Year",
+     "canon_title": "Hidden skills: A dynamic systems analysis of treadmill stepping during the first year",
+     "canon_year": 1991,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2905992132",
+     "year": 1993,
+     "title": "A dynamic systems approach to development: Applications.",
+     "canon_title": "A Dynamic Systems Approach to Development: Applications",
+     "canon_year": 1993,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1931411693",
+     "year": 1994,
+     "title": "A Dynamic Systems Approach to Development: Applications",
+     "canon_title": "A Dynamic Systems Approach to Development: Applications",
+     "canon_year": 1993,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W3163890354",
+     "year": 1994,
+     "title": "A Dynamic Systems Approach to the Development of Cognition and Action",
+     "canon_title": "A Dynamic Systems Approach to the Development of Cognition and Action",
+     "canon_year": 1994,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2034769246",
+     "year": 2006,
+     "title": "Using dynamic field theory to rethink infant habituation.",
+     "canon_title": "Using dynamic field theory to rethink infant habituation",
+     "canon_year": 2006,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1987": 1,
+    "1991": 1,
+    "1993": 1,
+    "1994": 2,
+    "2006": 1
+   }
+  },
+  "61": {
+   "name": "Extended Evolutionary Synthesis",
+   "query": "\"extended evolutionary synthesis\" OR (\"extended synthesis\" AND evolution) OR \"inclusive inheritance\" OR (\"developmental bias\" AND (evolution OR evolutionary OR evolvability OR \"phenotypic variation\")) OR \"plasticity-led evolution\" OR \"plasticity-first evolution\" OR (\"genetic accommodation\" AND plasticity) OR (\"biological relativity\" AND (Noble OR causation OR \"levels of organization\" OR \"levels of organisation\")) OR (\"reciprocal causation\" AND (evolutionary OR \"natural selection\" OR \"niche construction\")) OR (\"niche construction\" AND evolution)",
+   "works": [
+    {
+     "id": "W1533696952",
+     "year": 2003,
+     "title": "Niche Construction: The Neglected Process in Evolution",
+     "canon_title": "Niche Construction: The Neglected Process in Evolution",
+     "canon_year": 2003,
+     "alias": false,
+     "counted": false,
+     "why_not": "ancestor (canon year before the start)"
+    },
+    {
+     "id": "W2114930668",
+     "year": 2007,
+     "title": "DO WE NEED AN EXTENDED EVOLUTIONARY SYNTHESIS?",
+     "canon_title": "Do we need an extended evolutionary synthesis?",
+     "canon_year": 2007,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2152209670",
+     "year": 2010,
+     "title": "Evolution, the Extended Synthesis",
+     "canon_title": "Evolution – the Extended Synthesis",
+     "canon_year": 2010,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2151659911",
+     "year": 2011,
+     "title": "A theory of biological relativity: no privileged level of causation",
+     "canon_title": "A theory of biological relativity: no privileged level of causation",
+     "canon_year": 2012,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2162016759",
+     "year": 2011,
+     "title": "Beyond DNA: integrating inclusive inheritance into an extended theory of evolution",
+     "canon_title": "Beyond DNA: integrating inclusive inheritance into an extended theory of evolution",
+     "canon_year": 2011,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2504521553",
+     "year": 2013,
+     "title": "Niche Construction",
+     "canon_title": "Niche Construction: The Neglected Process in Evolution",
+     "canon_year": 2003,
+     "alias": true,
+     "counted": false,
+     "why_not": "ancestor (canon year before the start)"
+    },
+    {
+     "id": "W2103794982",
+     "year": 2015,
+     "title": "The extended evolutionary synthesis: its structure, assumptions and predictions",
+     "canon_title": "The extended evolutionary synthesis: its structure, assumptions and predictions",
+     "canon_year": 2015,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2746959276",
+     "year": 2017,
+     "title": "Why an extended evolutionary synthesis is necessary",
+     "canon_title": "Why an extended evolutionary synthesis is necessary",
+     "canon_year": 2017,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "2007": 1,
+    "2010": 1,
+    "2011": 2,
+    "2015": 1,
+    "2017": 1
+   }
+  },
+  "62": {
+   "name": "Biosemiotics",
+   "query": "biosemiotics OR biosemiotic OR biosemiotician OR biosemioticians OR zoosemiotics OR zoosemiotic OR phytosemiotics OR ecosemiotics OR ecosemiotic OR \"code biology\" OR \"semantic biology\" OR (\"organic codes\" AND Barbieri) OR \"semiotic freedom\" OR \"semiotic scaffolding\" OR (Umwelt AND semiotic AND Uexküll)",
+   "works": [
+    {
+     "id": "W2068295833",
+     "year": 1965,
+     "title": "Zoosemiotics: Juncture of Semiotics and the Biological Study of Behavior:Animal Communication. By Hubert Frings and Mable Frings. Blaisdell (Ginn), New York, 1964. 216 pp. $2.50.",
+     "canon_title": "Zoosemiotics: Juncture of Semiotics and the Biological Study of Behavior",
+     "canon_year": 1965,
+     "alias": false,
+     "counted": false,
+     "why_not": "ancestor (canon year before the start)"
+    },
+    {
+     "id": "W628399363",
+     "year": 1974,
+     "title": "Perspectives in Zoosemiotics",
+     "canon_title": "Perspectives in Zoosemiotics",
+     "canon_year": 1972,
+     "alias": false,
+     "counted": false,
+     "why_not": "ancestor (canon year before the start)"
+    },
+    {
+     "id": "W3034766250",
+     "year": 1992,
+     "title": "The Semiotic Web 1991: Biosemiotics",
+     "canon_title": "The Semiotic Web 1991: Biosemiotics",
+     "canon_year": 1992,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2011816797",
+     "year": 1999,
+     "title": "Biosemiotics in the twentieth century: A view from biology",
+     "canon_title": "Biosemiotics in the twentieth century: A view from biology",
+     "canon_year": 1999,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1981098381",
+     "year": 2003,
+     "title": "The Organic Codes: an introduction to semantic biology",
+     "canon_title": "The Organic Codes: An Introduction to Semantic Biology",
+     "canon_year": 2003,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W297218675",
+     "year": 2008,
+     "title": "A Legacy for Living Systems: Gregory Bateson as Precursor to Biosemiotics",
+     "canon_title": "A Legacy for Living Systems: Gregory Bateson as Precursor to Biosemiotics",
+     "canon_year": 2008,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W1481397867",
+     "year": 2009,
+     "title": "The Organic Codes: An Introduction to Semantic Biology",
+     "canon_title": "The Organic Codes: An Introduction to Semantic Biology",
+     "canon_year": 2003,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2097516516",
+     "year": 2009,
+     "title": "Theses on Biosemiotics: Prolegomena to a Theoretical Biology",
+     "canon_title": "Theses on Biosemiotics: Prolegomena to a Theoretical Biology",
+     "canon_year": 2009,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2497649742",
+     "year": 2009,
+     "title": "Essential Readings in Biosemiotics",
+     "canon_title": "Essential Readings in Biosemiotics: Anthology and Commentary",
+     "canon_year": 2010,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2518265117",
+     "year": 2010,
+     "title": "Essential Readings in Biosemiotics: Anthology and Commentary",
+     "canon_title": "Essential Readings in Biosemiotics: Anthology and Commentary",
+     "canon_year": 2010,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W4241001342",
+     "year": 2011,
+     "title": "Theses on Biosemiotics: Prolegomena to a Theoretical Biology",
+     "canon_title": "Theses on Biosemiotics: Prolegomena to a Theoretical Biology",
+     "canon_year": 2009,
+     "alias": true,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1992": 1,
+    "1999": 1,
+    "2003": 1,
+    "2008": 1,
+    "2009": 3,
+    "2010": 1,
+    "2011": 1
+   }
+  },
+  "63": {
+   "name": "Ecological Economics",
+   "query": "(\"ecological economics\" OR \"ecological economist\" OR \"ecological economists\" OR \"steady-state economy\" OR \"steady-state economics\" OR \"uneconomic growth\" OR \"biophysical economics\" OR (\"entropy law\" AND Georgescu-Roegen) OR (bioeconomics AND Georgescu-Roegen) OR (\"strong sustainability\" AND \"natural capital\") OR degrowth OR (\"post-growth\" AND (economy OR economic OR economics OR society OR degrowth)) OR \"postgrowth economy\" OR \"postgrowth society\" OR \"prosperity without growth\" OR \"ecological macroeconomics\") NOT (emergy OR \"internet web services\" OR \"comprehensive dictionary brings together\")",
+   "works": [
+    {
+     "id": "W2324550751",
+     "year": 1988,
+     "title": "Ecological economics: energy, environment and society",
+     "canon_title": "Ecological Economics: Energy, Environment and Society",
+     "canon_year": 1987,
+     "alias": true,
+     "counted": false,
+     "why_not": "ancestor (canon year before the start)"
+    },
+    {
+     "id": "W2170949745",
+     "year": 1989,
+     "title": "What is ecological economics?",
+     "canon_title": "What is ecological economics?",
+     "canon_year": 1989,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2033186995",
+     "year": 1990,
+     "title": "Ecological Economics: Energy, Environment, and Society",
+     "canon_title": "Ecological Economics: Energy, Environment and Society",
+     "canon_year": 1987,
+     "alias": false,
+     "counted": false,
+     "why_not": "ancestor (canon year before the start)"
+    },
+    {
+     "id": "W4371804028",
+     "year": 1997,
+     "title": "What Is Ecological Economics?",
+     "canon_title": "What is ecological economics?",
+     "canon_year": 1989,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W4387873658",
+     "year": 2012,
+     "title": "Steady-State Economics",
+     "canon_title": "Steady-State Economics",
+     "canon_year": 1977,
+     "alias": false,
+     "counted": false,
+     "why_not": "ancestor (canon year before the start)"
+    }
+   ],
+   "by_year": {
+    "1989": 1,
+    "1997": 1
+   }
+  },
+  "64": {
+   "name": "Urban Complexity & Scaling",
+   "query": "((\"urban scaling\" AND (superlinear OR sublinear OR \"power law\" OR \"power-law\" OR Bettencourt OR allometry OR allometric OR \"scaling exponent\" OR \"scaling exponents\")) OR ((\"scaling law\" OR \"scaling laws\" OR \"scaling relation\" OR \"scaling relations\") AND (cities OR urban) AND (\"city size\" OR superlinear OR sublinear)) OR \"fractal cities\" OR \"fractal city\" OR (\"urban form\" AND fractal) OR (\"urban morphology\" AND fractal) OR (\"science of cities\" AND (scaling OR complexity OR Batty OR Bettencourt)) OR \"complexity theories of cities\" OR \"complexity theory of cities\" OR ((\"cities as complex systems\" OR \"city as a complex system\" OR \"urban complexity\") AND (Batty OR Portugali OR Bettencourt)) OR \"self-organizing cities\" OR \"self-organising cities\" OR \"self-organizing city\" OR \"self-organising city\") NOT (\"cellular automata\" OR \"cellular automaton\" OR \"smart city\" OR \"smart cities\")",
+   "works": [
+    {
+     "id": "W1994658753",
+     "year": 1994,
+     "title": "Fractal Cities: A Geometry of Form and Function",
+     "canon_title": "Fractal Cities: A Geometry of Form and Function",
+     "canon_year": 1994,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2316608741",
+     "year": 1996,
+     "title": "Fractal Cities: A Geometry of Form and Function",
+     "canon_title": "Fractal Cities: A Geometry of Form and Function",
+     "canon_year": 1994,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W648922262",
+     "year": 2012,
+     "title": "Complexity theories of cities have come of age : an overview with implications to urban planning and design",
+     "canon_title": "Complexity Theories of Cities Have Come of Age: An Overview with Implications to Urban Planning and Design",
+     "canon_year": 2012,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1978393907",
+     "year": 2013,
+     "title": "The Origins of Scaling in Cities",
+     "canon_title": "The Origins of Scaling in Cities",
+     "canon_year": 2013,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W202805313",
+     "year": 2013,
+     "title": "The New Science of Cities",
+     "canon_title": "The New Science of Cities",
+     "canon_year": 2013,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2103785998",
+     "year": 2014,
+     "title": "Constructing cities, deconstructing scaling laws",
+     "canon_title": "Constructing cities, deconstructing scaling laws",
+     "canon_year": 2015,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1994": 1,
+    "1996": 1,
+    "2012": 1,
+    "2013": 2,
+    "2014": 1
+   }
+  },
+  "65": {
+   "name": "Collective Behaviour",
+   "query": "((\"collective motion\" AND (animal OR animals OR bird OR birds OR fish OR flock OR flocks OR flocking OR herd OR herds OR swarm OR swarms OR swarming OR locust OR locusts OR insects OR \"self-propelled\" OR Vicsek OR midges)) OR \"collective animal behavior\" OR \"collective animal behaviour\" OR ((\"collective behavior\" OR \"collective behaviour\") AND (\"fish schools\" OR \"animal groups\" OR \"bird flocks\")) OR \"Vicsek model\" OR \"Vicsek-type\" OR \"Toner-Tu\" OR (\"self-propelled particles\" AND (flocking OR Vicsek OR \"collective motion\")) OR (flocking AND (\"self-propelled\" OR Vicsek OR \"phase transition\" OR \"collective motion\" OR \"animal groups\"))) NOT (\"swarm robotics\" OR \"multi-agent\" OR multiagent OR \"multi-robot\" OR robots OR robot OR UAV OR UAVs OR drones OR nucleon OR nucleons OR \"particle swarm\" OR \"bee colony\" OR \"swarm intelligence\" OR \"swarm optimization\" OR \"autonomous agents\" OR \"mobile agents\" OR \"formation control\" OR nanorobots OR nanorobot OR microrobots OR microrobot OR microrobotic OR \"consensus-based optimization\")",
+   "works": [
+    {
+     "id": "W2063134919",
+     "year": 1995,
+     "title": "Long-Range Order in a Two-Dimensional Dynamical XY Model: How Birds Fly Together",
+     "canon_title": "Long-Range Order in a Two-Dimensional Dynamical XY Model: How Birds Fly Together",
+     "canon_year": 1995,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2143969246",
+     "year": 2002,
+     "title": "Collective Memory and Spatial Sorting in Animal Groups",
+     "canon_title": "Collective Memory and Spatial Sorting in Animal Groups",
+     "canon_year": 2002,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2002719769",
+     "year": 2004,
+     "title": "Onset of Collective and Cohesive Motion",
+     "canon_title": "Onset of Collective and Cohesive Motion",
+     "canon_year": 2004,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2147449010",
+     "year": 2005,
+     "title": "The principles of collective animal behaviour",
+     "canon_title": "The principles of collective animal behaviour",
+     "canon_year": 2006,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2086141571",
+     "year": 2006,
+     "title": "Boltzmann and hydrodynamic description for self-propelled particles",
+     "canon_title": "Boltzmann and hydrodynamic description for self-propelled particles",
+     "canon_year": 2006,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1987365226",
+     "year": 2008,
+     "title": "Modeling collective motion: variations on the Vicsek model",
+     "canon_title": "Modeling collective motion: variations on the Vicsek model",
+     "canon_year": 2008,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2112164016",
+     "year": 2008,
+     "title": "Interaction ruling animal collective behavior depends on topological rather than metric distance: Evidence from a field study",
+     "canon_title": "Interaction ruling animal collective behavior depends on topological rather than metric distance: Evidence from a field study",
+     "canon_year": 2008,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2044247492",
+     "year": 2010,
+     "title": "Scale-free correlations in starling flocks",
+     "canon_title": "Scale-free correlations in starling flocks",
+     "canon_year": 2010,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W589337778",
+     "year": 2010,
+     "title": "Collective Animal Behavior",
+     "canon_title": "Collective Animal Behavior",
+     "canon_year": 2010,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1995": 1,
+    "2002": 1,
+    "2004": 1,
+    "2005": 1,
+    "2006": 1,
+    "2008": 2,
+    "2010": 2
+   }
+  },
+  "66": {
+   "name": "Econophysics & Sociophysics",
+   "query": "(econophysics OR econophysical OR econophysicists OR (sociophysics AND (physics OR physicists OR \"statistical physics\" OR \"statistical mechanics\" OR opinion OR opinions OR Galam OR Ising OR voting OR \"mean-field\" OR \"phase transition\" OR agents OR econophysics)) OR \"Sznajd model\" OR \"Galam model\" OR \"kinetic exchange model\" OR \"kinetic exchange models\" OR \"kinetic wealth exchange\" OR \"minority game\" OR \"minority games\" OR ((\"voter model\" OR \"voter models\") AND (opinion OR consensus OR sociophysics OR \"statistical physics\" OR \"mean-field\" OR coarsening OR \"complex networks\")) OR ((\"opinion dynamics\" OR \"opinion formation\") AND (\"statistical physics\" OR \"statistical mechanics\" OR Ising OR \"phase transition\" OR \"mean-field\" OR \"bounded confidence\" OR Sznajd OR Deffuant OR Hegselmann)) OR ((\"statistical physics\" OR \"statistical mechanics\") AND (\"financial market\" OR \"financial markets\" OR \"stock market\" OR \"stock markets\" OR \"wealth distribution\" OR \"income distribution\" OR money OR \"social dynamics\")) OR (\"random matrix theory\" AND (stock OR stocks OR financial OR portfolio)) OR (multifractal AND (stock OR stocks OR \"stock market\" OR \"financial markets\" OR \"exchange rate\" OR \"exchange rates\" OR cryptocurrency OR Bitcoin))) NOT (\"Cross Ref\" OR \"median voter\" OR \"pivotal voter\" OR \"pivotal-voter\" OR \"probabilistic voting\")",
+   "works": [
+    {
+     "id": "W2043146257",
+     "year": 1996,
+     "title": "Anomalous fluctuations in the dynamics of complex systems: from DNA and physiology to econophysics",
+     "canon_title": "Anomalous fluctuations in the dynamics of complex systems: from DNA and physiology to econophysics",
+     "canon_year": 1996,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2035169993",
+     "year": 2000,
+     "title": "Statistical mechanics of money",
+     "canon_title": "Statistical mechanics of money",
+     "canon_year": 2000,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2136913207",
+     "year": 2000,
+     "title": "An Introduction to Econophysics: Correlations and Complexity in Finance",
+     "canon_title": "An Introduction to Econophysics: Correlations and Complexity in Finance",
+     "canon_year": 1999,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1989576509",
+     "year": 2002,
+     "title": "Random matrix approach to cross correlations in financial data",
+     "canon_title": "Random matrix approach to cross correlations in financial data",
+     "canon_year": 2002,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W187371506",
+     "year": 2003,
+     "title": "Theory of Financial Risk and Derivative Pricing",
+     "canon_title": "Theory of Financial Risk and Derivative Pricing",
+     "canon_year": 2003,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2118725644",
+     "year": 2006,
+     "title": "Worrying trends in econophysics",
+     "canon_title": "Worrying trends in econophysics",
+     "canon_year": 2006,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2058105398",
+     "year": 2009,
+     "title": "Statistical physics of social dynamics",
+     "canon_title": "Statistical physics of social dynamics",
+     "canon_year": 2009,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1613082393",
+     "year": 2013,
+     "title": "Econophysics of Income and Wealth Distributions",
+     "canon_title": "Econophysics of Income and Wealth Distributions",
+     "canon_year": 2012,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1996": 1,
+    "2000": 2,
+    "2002": 1,
+    "2003": 1,
+    "2006": 1,
+    "2009": 1,
+    "2013": 1
+   }
+  },
+  "67": {
+   "name": "Embodied & Extended Cognition",
+   "query": "((\"4E cognition\" OR \"4EA cognition\" OR ((\"4E approach\" OR \"4E approaches\" OR \"4E framework\" OR \"4E perspective\") AND (cognition OR cognitive OR embodied OR enactive OR mind)) OR \"embodied cognition\" OR \"embedded cognition\" OR \"extended cognition\" OR \"extended mind\" OR \"situated cognition\" OR \"distributed cognition\" OR \"grounded cognition\" OR \"radical embodied cognitive science\" OR \"embodied cognitive science\" OR \"cognitive extension\") NOT (\"cognitive radio\" OR \"cognitive radios\" OR \"spectrum sensing\"))",
+   "works": [
+    {
+     "id": "W393180982",
+     "year": 1998,
+     "title": "The Extended Mind",
+     "canon_title": "The Extended Mind",
+     "canon_year": 1998,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2101918102",
+     "year": 2007,
+     "title": "The Embodied Cognition Research Programme",
+     "canon_title": "The embodied cognition research programme",
+     "canon_year": 2007,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4212844288",
+     "year": 2007,
+     "title": "Grounded Cognition",
+     "canon_title": "Grounded Cognition",
+     "canon_year": 2008,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4232897512",
+     "year": 2008,
+     "title": "Supersizing the Mind",
+     "canon_title": "Supersizing the Mind: Embodiment, Action, and Cognitive Extension",
+     "canon_year": 2008,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W4232019260",
+     "year": 2010,
+     "title": "The New Science of the Mind",
+     "canon_title": "The New Science of the Mind: From Extended Mind to Embodied Phenomenology",
+     "canon_year": 2010,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4248762043",
+     "year": 2010,
+     "title": "The Extended Mind",
+     "canon_title": "The Extended Mind",
+     "canon_year": 1998,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2898063841",
+     "year": 2018,
+     "title": "The Oxford Handbook of 4E Cognition",
+     "canon_title": "The Oxford Handbook of 4E Cognition",
+     "canon_year": 2018,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1998": 1,
+    "2007": 2,
+    "2008": 1,
+    "2010": 2,
+    "2018": 1
+   }
+  },
+  "68": {
+   "name": "Cultural Evolution",
+   "query": "(\"cultural evolution\" AND (Darwinian OR \"social learning\" OR \"cultural transmission\" OR \"transmission bias\" OR \"transmission biases\" OR conformist OR \"conformity bias\" OR \"prestige bias\" OR \"cumulative culture\" OR \"cultural inheritance\" OR \"dual inheritance\" OR phylogenetic OR phylogenetics OR \"cultural selection\" OR \"cultural drift\" OR \"population genetics\" OR \"gene-culture\" OR \"cultural variants\")) OR \"gene-culture coevolution\" OR \"dual inheritance theory\" OR \"dual-inheritance theory\" OR (\"cumulative culture\" AND (learning OR evolution OR transmission OR innovation OR primates OR chimpanzees OR humans OR ratchet)) OR \"cumulative cultural evolution\" OR (\"cultural transmission\" AND (evolution OR evolutionary) AND (\"social learning\" OR bias OR biases OR conformist OR \"population genetics\")) OR \"cultural group selection\" OR \"cultural phylogenetics\" OR \"cultural macroevolution\" OR \"cultural attraction theory\" OR cliodynamics OR cliodynamic OR \"structural-demographic theory\"",
+   "works": [
+    {
+     "id": "W1575831079",
+     "year": 1982,
+     "title": "Genes, Mind, and Culture: The Coevolutionary Process.",
+     "canon_title": "Genes, Mind, and Culture: The Coevolutionary Process",
+     "canon_year": 1981,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W1484547183",
+     "year": 2004,
+     "title": "Not By Genes Alone",
+     "canon_title": "Not by Genes Alone: How Culture Transformed Human Evolution",
+     "canon_year": 2005,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2330349018",
+     "year": 2004,
+     "title": "Demography and Cultural Evolution: How Adaptive Cultural Processes Can Produce Maladaptive Losses—The Tasmanian Case",
+     "canon_title": "Demography and Cultural Evolution: How Adaptive Cultural Processes Can Produce Maladaptive Losses—The Tasmanian Case",
+     "canon_year": 2004,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2125524179",
+     "year": 2006,
+     "title": "Towards a unified science of cultural evolution",
+     "canon_title": "Towards a unified science of cultural evolution",
+     "canon_year": 2006,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4240092169",
+     "year": 2008,
+     "title": "Arise 'cliodynamics'",
+     "canon_title": "Arise 'cliodynamics'",
+     "canon_year": 2008,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1982": 1,
+    "2004": 2,
+    "2006": 1,
+    "2008": 1
+   }
+  },
+  "70": {
+   "name": "Network Approach to Psychopathology",
+   "query": "((\"symptom network\" OR \"symptom networks\" OR \"network psychometrics\" OR \"psychological network\" OR \"psychological networks\" OR \"network approach to psychopathology\" OR \"network theory of mental disorders\" OR \"network perspective on psychopathology\" OR \"bridge symptom\" OR \"bridge symptoms\" OR ((\"network approach\" OR \"network perspective\" OR \"network model\" OR \"network models\" OR \"network theory\" OR \"causal network\" OR \"causal networks\" OR \"causal system\" OR \"causal systems\") AND (psychopathology OR comorbidity OR \"mental disorder\" OR \"mental disorders\" OR \"psychiatric disorder\" OR \"psychiatric disorders\") AND (symptom OR symptoms)) OR (\"network analysis\" AND (symptom OR symptoms) AND (psychopathology OR depression OR depressive OR anxiety OR PTSD OR posttraumatic OR \"post-traumatic\" OR psychosis OR psychotic OR schizophrenia OR \"mental disorder\" OR \"mental disorders\" OR \"mental health\")) OR (\"critical slowing down\" AND (depression OR depressive OR mood OR psychopathology OR \"mental disorder\" OR \"mental disorders\")) OR (\"Ising model\" AND (symptoms OR psychopathology OR psychological))) NOT (\"functional connectivity\" OR fMRI OR \"resting-state\" OR \"resting state\" OR connectome OR EEG OR \"brain network\" OR \"brain networks\" OR \"default mode\" OR \"co-expression\" OR coexpression OR WGCNA OR \"network pharmacology\" OR \"protein-protein\"))",
+   "works": [
+    {
+     "id": "W2064794182",
+     "year": 2008,
+     "title": "Psychometric perspectives on diagnostic systems",
+     "canon_title": "Psychometric perspectives on diagnostic systems",
+     "canon_year": 2008,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2127514208",
+     "year": 2010,
+     "title": "Comorbidity: A network perspective",
+     "canon_title": "Comorbidity: A network perspective",
+     "canon_year": 2010,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2168157616",
+     "year": 2011,
+     "title": "The Small World of Psychopathology",
+     "canon_title": "The Small World of Psychopathology",
+     "canon_year": 2011,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2097771779",
+     "year": 2013,
+     "title": "A Network Approach to Psychopathology: New Insights into Clinical Longitudinal Data",
+     "canon_title": "A Network Approach to Psychopathology: New Insights into Clinical Longitudinal Data",
+     "canon_year": 2013,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2108514834",
+     "year": 2013,
+     "title": "Critical slowing down as early warning for the onset and termination of depression",
+     "canon_title": "Critical slowing down as early warning for the onset and termination of depression",
+     "canon_year": 2014,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2142897908",
+     "year": 2013,
+     "title": "Network Analysis: An Integrative Approach to the Structure of Psychopathology",
+     "canon_title": "Network Analysis: An Integrative Approach to the Structure of Psychopathology",
+     "canon_year": 2013,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2015530535",
+     "year": 2014,
+     "title": "A new method for constructing networks from binary data",
+     "canon_title": "A new method for constructing networks from binary data",
+     "canon_year": 2014,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2025930196",
+     "year": 2014,
+     "title": "Mental Disorders as Causal Systems",
+     "canon_title": "Mental Disorders as Causal Systems: A Network Approach to Posttraumatic Stress Disorder",
+     "canon_year": 2015,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2530237102",
+     "year": 2017,
+     "title": "Estimating psychological networks and their accuracy: A tutorial paper",
+     "canon_title": "Estimating psychological networks and their accuracy: A tutorial paper",
+     "canon_year": 2018,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2582550385",
+     "year": 2017,
+     "title": "A network theory of mental disorders",
+     "canon_title": "A network theory of mental disorders",
+     "canon_year": 2017,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "2008": 1,
+    "2010": 1,
+    "2011": 1,
+    "2013": 3,
+    "2014": 2,
+    "2017": 2
+   }
+  },
+  "71": {
+   "name": "Dynamical Disease & Physiological Complexity",
+   "query": "((\"dynamical disease\" OR \"dynamical diseases\") AND (nonlinear OR bifurcation OR bifurcations OR chaos OR chaotic OR oscillation OR oscillations OR \"control system\" OR \"control systems\" OR \"differential equation\" OR \"differential equations\" OR attractor OR attractors OR Glass OR Mackey)) OR ((\"physiological control system\" OR \"physiological control systems\") AND (chaos OR chaotic OR bifurcation OR bifurcations OR oscillation OR oscillations OR \"nonlinear dynamics\")) OR ((\"physiological complexity\" OR \"physiologic complexity\") AND (aging OR ageing OR entropy OR fractal OR multifractal OR multiscale OR \"heart rate\" OR gait OR frailty OR nonlinear OR \"loss of complexity\" OR variability OR \"time series\")) OR \"fractal physiology\" OR \"network physiology\" OR (\"loss of complexity\" AND (aging OR ageing OR frailty OR senescence) AND (physiological OR physiologic OR \"heart rate\" OR gait OR entropy OR fractal OR variability)) OR ((fractal OR fractals OR multifractal OR \"nonlinear dynamics\" OR \"chaos theory\" OR \"deterministic chaos\" OR \"chaotic dynamics\") AND (physiological OR physiologic) AND (aging OR ageing OR disease OR diseases OR health)) OR (\"heart rate variability\" AND (fractal OR multifractal OR \"detrended fluctuation\" OR \"approximate entropy\" OR \"sample entropy\" OR \"multiscale entropy\" OR \"nonlinear dynamics\" OR chaos OR chaotic)) OR (\"detrended fluctuation analysis\" AND (heartbeat OR \"heart rate\" OR gait OR \"stride interval\" OR physiological OR physiologic OR EEG OR \"postural sway\")) OR ((\"multiscale entropy\" OR \"approximate entropy\" OR \"sample entropy\") AND (physiological OR physiologic OR \"heart rate\" OR heartbeat OR gait OR \"postural sway\" OR \"blood pressure\" OR EEG)) OR (\"Mackey-Glass\" AND (physiological OR hematopoiesis OR haematopoiesis OR \"blood cell\" OR respiration OR disease))",
+   "works": [
+    {
+     "id": "W2094631910",
+     "year": 1977,
+     "title": "Oscillation and Chaos in Physiological Control Systems",
+     "canon_title": "Oscillation and Chaos in Physiological Control Systems",
+     "canon_year": 1977,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2097972359",
+     "year": 1992,
+     "title": "Loss of 'Complexity' and Aging",
+     "canon_title": "Loss of ‘complexity’ and aging: potential applications of fractals and chaos theory to senescence",
+     "canon_year": 1992,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W4234623303",
+     "year": 1992,
+     "title": "Loss of 'complexity' and aging. Potential applications of fractals and chaos theory to senescence",
+     "canon_title": "Loss of ‘complexity’ and aging: potential applications of fractals and chaos theory to senescence",
+     "canon_year": 1992,
+     "alias": true,
+     "counted": true
+    },
+    {
+     "id": "W2221831393",
+     "year": 1995,
+     "title": "Quantification of scaling exponents and crossover phenomena in nonstationary heartbeat time series",
+     "canon_title": "Quantification of scaling exponents and crossover phenomena in nonstationary heartbeat time series",
+     "canon_year": 1995,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2162800060",
+     "year": 2000,
+     "title": "PhysioBank, PhysioToolkit, and PhysioNet",
+     "canon_title": "PhysioBank, PhysioToolkit, and PhysioNet: Components of a New Research Resource for Complex Physiologic Signals",
+     "canon_year": 2000,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2093266575",
+     "year": 2002,
+     "title": "Multiscale Entropy Analysis of Complex Physiologic Time Series",
+     "canon_title": "Multiscale Entropy Analysis of Complex Physiologic Time Series",
+     "canon_year": 2002,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2102568183",
+     "year": 2002,
+     "title": "Fractal dynamics in physiology: Alterations with disease and aging",
+     "canon_title": "Fractal dynamics in physiology: Alterations with disease and aging",
+     "canon_year": 2002,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2115530814",
+     "year": 2012,
+     "title": "Network physiology reveals relations between network topology and physiological function",
+     "canon_title": "Network physiology reveals relations between network topology and physiological function",
+     "canon_year": 2012,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "1977": 1,
+    "1992": 2,
+    "1995": 1,
+    "2000": 1,
+    "2002": 2,
+    "2012": 1
+   }
+  },
+  "72": {
+   "name": "Sustainability Transitions",
+   "query": "((\"sustainability transition\" OR \"sustainability transitions\") AND (\"multi-level perspective\" OR \"transition management\" OR \"strategic niche management\" OR \"transitions research\" OR \"transition studies\" OR \"transitions literature\" OR \"innovation system\" OR \"innovation systems\" OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR \"socio-technical system\" OR \"socio-technical systems\" OR \"sociotechnical system\" OR \"sociotechnical systems\" OR niche OR niches OR \"grassroots innovation\" OR \"grassroots innovations\" OR Geels OR Loorbach OR Rotmans OR Schot OR STRN)) OR \"socio-technical transition\" OR \"socio-technical transitions\" OR \"sociotechnical transition\" OR \"sociotechnical transitions\" OR \"strategic niche management\" OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR (\"transition management\" AND (\"transition arena\" OR \"transition arenas\" OR Loorbach OR Rotmans OR \"socio-technical\" OR sociotechnical OR \"system innovation\" OR \"societal transition\" OR \"societal transitions\" OR \"sustainability transition\" OR \"sustainability transitions\" OR niche OR niches OR frontrunners OR \"transition experiments\")) OR (\"multi-level perspective\" AND (niche OR niches OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR \"sustainability transition\" OR \"sustainability transitions\" OR Geels OR \"landscape pressure\" OR \"landscape pressures\")) OR \"functions of innovation systems\" OR ((\"technological innovation system\" OR \"technological innovation systems\") AND (functions OR functional OR transition OR transitions OR sustainability OR renewable OR \"system functions\"))",
+   "works": [
+    {
+     "id": "W2058869237",
+     "year": 1998,
+     "title": "Regime shifts to sustainability through processes of niche formation: The approach of strategic niche management",
+     "canon_title": "Regime shifts to sustainability through processes of niche formation: The approach of strategic niche management",
+     "canon_year": 1998,
+     "alias": false,
+     "counted": false,
+     "why_not": "ancestor (canon year before the start)"
+    },
+    {
+     "id": "W2099330597",
+     "year": 2002,
+     "title": "Technological transitions as evolutionary reconfiguration processes: a multi-level perspective and a case-study",
+     "canon_title": "Technological transitions as evolutionary reconfiguration processes: a multi-level perspective and a case-study",
+     "canon_year": 2002,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W1999997471",
+     "year": 2006,
+     "title": "Functions of innovation systems: A new approach for analysing technological change",
+     "canon_title": "Functions of innovation systems: A new approach for analysing technological change",
+     "canon_year": 2007,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2156304718",
+     "year": 2007,
+     "title": "Typology of sociotechnical transition pathways",
+     "canon_title": "Typology of sociotechnical transition pathways",
+     "canon_year": 2007,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2082597100",
+     "year": 2008,
+     "title": "Analyzing the functional dynamics of technological innovation systems: A scheme of analysis",
+     "canon_title": "Analyzing the functional dynamics of technological innovation systems: A scheme of analysis",
+     "canon_year": 2008,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2117275101",
+     "year": 2008,
+     "title": "Strategic niche management and sustainable innovation journeys: theory, findings, research agenda, and policy",
+     "canon_title": "Strategic niche management and sustainable innovation journeys: theory, findings, research agenda, and policy",
+     "canon_year": 2008,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2070488366",
+     "year": 2009,
+     "title": "Transition Management for Sustainable Development: A Prescriptive, Complexity‐Based Governance Framework",
+     "canon_title": "Transition Management for Sustainable Development: A Prescriptive, Complexity-Based Governance Framework",
+     "canon_year": 2010,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2059527695",
+     "year": 2010,
+     "title": "Innovation studies and sustainability transitions: The allure of the multi-level perspective and its challenges",
+     "canon_title": "Innovation studies and sustainability transitions: The allure of the multi-level perspective and its challenges",
+     "canon_year": 2010,
+     "alias": false,
+     "counted": true
+    },
+    {
+     "id": "W2113991966",
+     "year": 2012,
+     "title": "Sustainability transitions: An emerging field of research and its prospects",
+     "canon_title": "Sustainability transitions: An emerging field of research and its prospects",
+     "canon_year": 2012,
+     "alias": false,
+     "counted": true
+    }
+   ],
+   "by_year": {
+    "2002": 1,
+    "2006": 1,
+    "2007": 1,
+    "2008": 2,
+    "2009": 1,
+    "2010": 1,
+    "2012": 1
+   }
+  }
+ }
+}

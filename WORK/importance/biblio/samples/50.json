@@ -1,0 +1,2392 @@
+{
+ "\"complex responsive processes\" OR \"complexity leadership\" OR \"Stacey matrix\" OR (\"complexity theory\" AND (management OR organization OR organisation OR leadership OR \"health care\")) OR (\"complex adaptive system\" AND (organization OR organisation OR \"health care\" OR healthcare OR leadership))": {
+  "to1979": {
+   "n": 7,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"Stacey matrix\" OR stemmed \"complex responsive processes\" OR stemmed \"complexity leadership\" OR (stemmed \"complex adaptive system\" AND (stemmed \"health care\" OR healthcare OR leadership OR organisation OR organization)) OR (stemmed \"complexity theory\" AND (stemmed \"health care\" OR leadership OR management OR organisation OR organization)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2333102621",
+     "year": 1974,
+     "title": "How to Play Two Roles and Survive.",
+     "topic": "Management and Organizational Studies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "role theory",
+      "role conflict",
+      "role overload",
+      "role shifting",
+      "consulting process"
+     ]
+    },
+    {
+     "id": "W2120514067",
+     "year": 1974,
+     "title": "Carcinoid heart disease from primary carcinoid tumour of the ovary. Haemodynamic and cine coronary angiocardiographic study after operation.",
+     "topic": "Cardiac tumors and thrombi",
+     "field": "Medicine",
+     "keywords": [
+      "carcinoid heart disease",
+      "carcinoid syndrome",
+      "postoperative hemodynamics",
+      "coronary angiography"
+     ]
+    },
+    {
+     "id": "W2320520796",
+     "year": 1942,
+     "title": "New genera of Pennsylvanian fusulinids",
+     "topic": "Paleontology and Stratigraphy of Fossils",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "new genus",
+      "fusulinids",
+      "taxonomy",
+      "complexity science",
+      "general practice"
+     ]
+    },
+    {
+     "id": "W2621295934",
+     "year": 1979,
+     "title": "Environmental change",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "environmental change",
+      "self-organization",
+      "complexity theory",
+      "equifinality",
+      "bifurcation"
+     ]
+    },
+    {
+     "id": "W636201195",
+     "year": 1970,
+     "title": "An experimental examination of a model for predicting small group effectiveness based on task complexity, leadership style and group member attitude",
+     "topic": "Team Dynamics and Performance",
+     "field": "Psychology",
+     "keywords": [
+      "task complexity",
+      "leadership styles",
+      "group dynamics"
+     ]
+    },
+    {
+     "id": "W1904515686",
+     "year": 1969,
+     "title": "A Post-Modern Perspective on Curriculum",
+     "topic": "Postmodernism in Literature and Education",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "postmodernism",
+      "curriculum theory",
+      "nursing education",
+      "complexity theory",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W1991574213",
+     "year": 1973,
+     "title": "Acute hepatobiliary disease",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "liver disease",
+      "biliary tract diseases",
+      "hepatobiliary imaging"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"Stacey matrix\" OR stemmed \"complex responsive processes\" OR stemmed \"complexity leadership\" OR (stemmed \"complex adaptive system\" AND (stemmed \"health care\" OR healthcare OR leadership OR organisation OR organization)) OR (stemmed \"complexity theory\" AND (stemmed \"health care\" OR leadership OR management OR organisation OR organization)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1994801595",
+     "year": 1998,
+     "title": "Complexity theory and the organization: beyond the metaphor",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "organizational behavior",
+      "complex adaptive systems",
+      "agent-based modeling",
+      "organizational change"
+     ]
+    },
+    {
+     "id": "W2152176695",
+     "year": 1993,
+     "title": "Applications of complexity theory to the management of human behaviour",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "organizational behavior",
+      "occupational stress"
+     ]
+    },
+    {
+     "id": "W2043448501",
+     "year": 1998,
+     "title": "Understanding Medical Systems",
+     "topic": "Healthcare Quality and Management",
+     "field": "Health Professions",
+     "keywords": [
+      "medical systems",
+      "complex adaptive systems",
+      "chaos theory",
+      "complexity theory",
+      "innovation"
+     ]
+    },
+    {
+     "id": "W644679856",
+     "year": 1999,
+     "title": "The Leader's change handbook: an essential guide to setting direction and taking action",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "change leadership",
+      "organizational change",
+      "business transformation",
+      "executive leadership",
+      "organizational culture change"
+     ]
+    },
+    {
+     "id": "W2109629425",
+     "year": 1997,
+     "title": "Complex Adaptive Systems in the Behavioral and Social Sciences",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex adaptive systems",
+      "complexity theory",
+      "attitude formation",
+      "majority-minority relations",
+      "social networks"
+     ]
+    },
+    {
+     "id": "W2994305278",
+     "year": 1999,
+     "title": "The Commentaries: A Summary / Reply",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "change management",
+      "organizational culture",
+      "organizational development",
+      "intangible assets",
+      "healthcare organizations"
+     ]
+    },
+    {
+     "id": "W2002837921",
+     "year": 1990,
+     "title": "An overview of the analytic hierarchy process and its applications",
+     "topic": "Multi-Criteria Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "business model development",
+      "business model innovation",
+      "barriers and facilitators",
+      "organizational forms",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W1978156590",
+     "year": 1998,
+     "title": "The Stumbling Stone method",
+     "topic": "Organizational Learning and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "learning organization",
+      "shadow system",
+      "complex adaptive systems",
+      "employee creativity",
+      "organizational change"
+     ]
+    },
+    {
+     "id": "W4245251822",
+     "year": 1986,
+     "title": "Editorial Board",
+     "topic": "Genetics, Aging, and Longevity in Model Organisms",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "cellular aging",
+      "senescence",
+      "biological aging",
+      "replicative senescence",
+      "phenotypic plasticity"
+     ]
+    },
+    {
+     "id": "W2082515726",
+     "year": 1998,
+     "title": "Self-organization of complex adaptive systems as a society of rational agents",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "complex adaptive systems",
+      "self-organization",
+      "rational agents",
+      "multi-agent systems",
+      "collective behavior"
+     ]
+    },
+    {
+     "id": "W349759884",
+     "year": 1999,
+     "title": "Revisiting Leadership, Organizing, Generating Change, Using Sensemaking, and Influencing External Perceptions",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "entrepreneurship",
+      "entrepreneurial behavior",
+      "self-organization",
+      "organizational learning"
+     ]
+    },
+    {
+     "id": "W235009212",
+     "year": 1990,
+     "title": "Practical Issues in the Complexity of Neural Networks",
+     "topic": "Neural Networks and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial neural networks",
+      "computational complexity",
+      "convergence of learning algorithms",
+      "simulated annealing",
+      "replicated databases"
+     ]
+    },
+    {
+     "id": "W1381347",
+     "year": 1995,
+     "title": "TQM, Chaos and Complexity",
+     "topic": "Quality and Supply Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "total quality management",
+      "chaos theory",
+      "complexity theory",
+      "scientific management",
+      "Newtonian paradigm"
+     ]
+    },
+    {
+     "id": "W2093205025",
+     "year": 1997,
+     "title": "Social-Cognitive Mechanisms and Personality Coherence: Self-Knowledge, Situational Beliefs, and Cross-Situational Coherence in Perceived Self-Efficacy",
+     "topic": "Personality Traits and Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "self-efficacy",
+      "self-knowledge",
+      "social cognitive theory",
+      "personality functioning",
+      "idiographic analysis"
+     ]
+    },
+    {
+     "id": "W4249109154",
+     "year": 1985,
+     "title": "Editorial Board",
+     "topic": "Genetics, Aging, and Longevity in Model Organisms",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "cellular aging",
+      "senescence",
+      "biological aging",
+      "replicative senescence",
+      "phenotypic plasticity"
+     ]
+    },
+    {
+     "id": "W1569540252",
+     "year": 1998,
+     "title": "Action Learning in Practice",
+     "topic": "Organizational Learning and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "action learning",
+      "leadership development",
+      "organizational development",
+      "critical action learning",
+      "reflective practice"
+     ]
+    },
+    {
+     "id": "W631539898",
+     "year": 1999,
+     "title": "Quality, Planning of Services, and Access Concerns: Impacts on Providers of Care, Health Care Institutions, and Patients",
+     "topic": "Healthcare Policy and Management",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "quality of care",
+      "health care access",
+      "health planning",
+      "complementary and alternative medicine",
+      "Medicare"
+     ]
+    },
+    {
+     "id": "W1963487250",
+     "year": 1996,
+     "title": "From Hackers to Projectors of Power",
+     "topic": "Cybersecurity and Cyber Warfare Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "information warfare",
+      "hackers",
+      "crackers",
+      "critical infrastructure",
+      "Gulf War"
+     ]
+    },
+    {
+     "id": "W2088566576",
+     "year": 1992,
+     "title": "Complex adaptive systems in music",
+     "topic": "Music Technology and Sound Studies",
+     "field": "Computer Science",
+     "keywords": [
+      "complex adaptive systems",
+      "musical complexity",
+      "self-similarity",
+      "fractal patterns",
+      "chaotic attractors"
+     ]
+    },
+    {
+     "id": "W382240347",
+     "year": 1999,
+     "title": "Social attractors : an examination of the applicability of complexity theory to social and organisational analysis",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "social dynamics",
+      "organizational analysis",
+      "social systems",
+      "attractor dynamics"
+     ]
+    },
+    {
+     "id": "W2066143101",
+     "year": 1980,
+     "title": "System objectives and budgetary control",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "steady state",
+      "open systems",
+      "business entities",
+      "financial control system",
+      "budget control"
+     ]
+    },
+    {
+     "id": "W2302464048",
+     "year": 1993,
+     "title": "Considerations in the Application of Complexity Theory - Based Measures of Individual Performance to Team and Organizational Tasks",
+     "topic": "Team Dynamics and Performance",
+     "field": "Psychology",
+     "keywords": [
+      "complexity theory",
+      "team performance measurement",
+      "individual performance measurement",
+      "complex task performance",
+      "strategic planning"
+     ]
+    },
+    {
+     "id": "W1523317449",
+     "year": 1997,
+     "title": "The Social Cellular Automata Process : Applying Complexity Theory to Improve the Movement Building Aspects of Management",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "business management",
+      "self-organization",
+      "movement building",
+      "business transformation"
+     ]
+    },
+    {
+     "id": "W233796260",
+     "year": 1998,
+     "title": "Transforming DoD into a Complex Adaptive System by Means of the Market.",
+     "topic": "Military Strategy and Technology",
+     "field": "Engineering",
+     "keywords": [
+      "Department of Defense",
+      "complex adaptive systems",
+      "knowledge economy",
+      "organizational change",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W243671934",
+     "year": 1995,
+     "title": "Third Wave Military Acquisition. Organizational and Management Considerations for a Complex System.",
+     "topic": "Technology Assessment and Management",
+     "field": "Engineering",
+     "keywords": [
+      "defense acquisition reform",
+      "organizational structure",
+      "complexity theory",
+      "self-organization",
+      "teaming"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"Stacey matrix\" OR stemmed \"complex responsive processes\" OR stemmed \"complexity leadership\" OR (stemmed \"complex adaptive system\" AND (stemmed \"health care\" OR healthcare OR leadership OR organisation OR organization)) OR (stemmed \"complexity theory\" AND (stemmed \"health care\" OR leadership OR management OR organisation OR organization)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2980222770",
+     "year": 2017,
+     "title": "Risk management in complex new product development projects: the automotive industry perspective",
+     "topic": "Product Development and Customization",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "risk management",
+      "new product development",
+      "automotive industry",
+      "risk identification and assessment",
+      "analytic hierarchy process"
+     ]
+    },
+    {
+     "id": "W3104590126",
+     "year": 2020,
+     "title": "Building a Case for Complexity Theory in the Construction of Art Education Curricula",
+     "topic": "Art Education and Development",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "complexity theory",
+      "art education",
+      "curriculum development",
+      "self-organization",
+      "bottom-up emergence"
+     ]
+    },
+    {
+     "id": "W3196656473",
+     "year": 2021,
+     "title": "The Neuman Systems Model for Integrated Care Design",
+     "topic": "Interprofessional Education and Collaboration",
+     "field": "Health Professions",
+     "keywords": [
+      "system model",
+      "systems theory",
+      "complex adaptive systems",
+      "wicked problems",
+      "stress and coping theory"
+     ]
+    },
+    {
+     "id": "W7138028527",
+     "year": 2026,
+     "title": "Living Information Theory: A Compression-Persistence Framework for Structure, Cognition, and Adaptive Systems",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "information compression",
+      "structural persistence",
+      "basins of attraction",
+      "complex adaptive systems",
+      "morphogenesis"
+     ]
+    },
+    {
+     "id": "W2126148355",
+     "year": 2003,
+     "title": "Evidence-Based Decision-Making in Healthcare: Exploring the Issues through the Lens of Complex, Adaptive Systems Theory",
+     "topic": "Health Policy Implementation Science",
+     "field": "Health Professions",
+     "keywords": [
+      "evidence-based decision making",
+      "complex adaptive systems theory",
+      "health management",
+      "knowledge translation",
+      "participatory decision-making"
+     ]
+    },
+    {
+     "id": "W4206145666",
+     "year": 2012,
+     "title": "Forecasting, When Power Law Distributions Apply",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "power-law distribution",
+      "nonlinear systems",
+      "strategic forecasting",
+      "strategic planning",
+      "strategic thinking"
+     ]
+    },
+    {
+     "id": "W2916656917",
+     "year": 2019,
+     "title": "Strategic Plan for a Regional Innovation Center and Business Accelerator of Southern Sonora Using Megaplanning and Balanced Scorecard",
+     "topic": "Strategic Planning and Analysis",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "strategic planning",
+      "regional innovation centers",
+      "business accelerators",
+      "economic complexity",
+      "balanced scorecard"
+     ]
+    },
+    {
+     "id": "W4235114058",
+     "year": 2016,
+     "title": "Conclusion: scaling down?",
+     "topic": "Healthcare innovation and challenges",
+     "field": "Social Sciences",
+     "keywords": [
+      "social care services",
+      "microenterprises",
+      "complex adaptive systems",
+      "local government",
+      "smallness"
+     ]
+    },
+    {
+     "id": "W4388083362",
+     "year": 2023,
+     "title": "Complexity in Action: Evaluating Teacher Leadership through the Lens of Complexity Theory",
+     "topic": "Teacher Education and Leadership Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "teacher leadership",
+      "complexity theory",
+      "teacher career pathways",
+      "New York City Department of Education",
+      "school quality"
+     ]
+    },
+    {
+     "id": "W7220174129",
+     "year": 2025,
+     "title": "APPLYING CYBERNETIC PRINCIPLES TO ENHANCE PRODUCTIVITY EFFICIENCY IN NIGERIAN DOMESTIC AIRLINES: A SYSTEMS APPROACH",
+     "topic": "Aviation Industry Analysis and Trends",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "cybernetics",
+      "complex adaptive systems",
+      "feedback loops",
+      "homeostasis",
+      "adaptive control"
+     ]
+    },
+    {
+     "id": "W151127369",
+     "year": 2014,
+     "title": "A theory of complex adaptive inquiring organizations: application to continuous assurance of corporate financial information",
+     "topic": "Auditing, Earnings Management, Governance",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "complex adaptive systems",
+      "continuous auditing",
+      "continuous assurance",
+      "corporate financial information",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W2795781756",
+     "year": 2018,
+     "title": "Policy makers’ rhetoric of educational change: A critical analysis",
+     "topic": "Global Educational Policies and Reforms",
+     "field": "Social Sciences",
+     "keywords": [
+      "educational reform",
+      "sensemaking",
+      "sensegiving",
+      "press releases",
+      "Ministry of Education"
+     ]
+    },
+    {
+     "id": "W2765736261",
+     "year": 2017,
+     "title": "Change in Software Business Models: A Theoretical Model of Progressive Change",
+     "topic": "Innovation and Knowledge Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "software business models",
+      "business model transformation",
+      "radical change",
+      "progressive change",
+      "organizational change"
+     ]
+    },
+    {
+     "id": "W4416178109",
+     "year": 2025,
+     "title": "Generative AI in Business Decision: An Exploratory Study",
+     "topic": "Artificial Intelligence Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "generative AI",
+      "management decision-making",
+      "organizational performance",
+      "technology acceptance model",
+      "information processing theory"
+     ]
+    },
+    {
+     "id": "W3197468278",
+     "year": 2021,
+     "title": "Structural and Contentual Complexity in Water Governance",
+     "topic": "Environmental Science and Water Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "water governance",
+      "structural complexity",
+      "social-ecological systems",
+      "complex systems",
+      "environmental analysis"
+     ]
+    },
+    {
+     "id": "W2809514289",
+     "year": 2018,
+     "title": "The Taming Wicked Problems Framework: A plausible biosocial contribution to ‘ending AIDS by 2030’",
+     "topic": "HIV/AIDS Research and Interventions",
+     "field": "Medicine",
+     "keywords": [
+      "biosocial approach",
+      "HIV/AIDS",
+      "university-community collaboration",
+      "transdisciplinary intervention",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W1986011443",
+     "year": 2003,
+     "title": "Preventing Problems, Medical Errors, and Biohazards in Point-of-Care Testing",
+     "topic": "Clinical Laboratory Practices and Quality Control",
+     "field": "Medicine",
+     "keywords": [
+      "point-of-care testing",
+      "medical errors",
+      "biological hazards",
+      "pre-analytical errors",
+      "analytical error"
+     ]
+    },
+    {
+     "id": "W2766292700",
+     "year": 2001,
+     "title": "Using a Complexity Theory of Change to Transform the Culture of a Resource and Environmental Management Organization",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "organizational change",
+      "organizational culture",
+      "statutory authority",
+      "planned intervention",
+      "organizational structure"
+     ]
+    },
+    {
+     "id": "W2884851990",
+     "year": 2018,
+     "title": "THE ASPECTS OF SHARED LEADERSHIP IN HEALTH CARE",
+     "topic": "Organizational Leadership and Management Strategies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "shared leadership",
+      "healthcare leadership",
+      "leadership education",
+      "nurses' perceptions",
+      "complex adaptive systems theory"
+     ]
+    },
+    {
+     "id": "W2149963250",
+     "year": 2011,
+     "title": "Part 2 – primary health care workforce policy intricacies: multidisciplinary team1 case analysis",
+     "topic": "Global Health Workforce Issues",
+     "field": "Health Professions",
+     "keywords": [
+      "primary health care workforce",
+      "health workforce policy",
+      "multidisciplinary team",
+      "complexity theory",
+      "political economy"
+     ]
+    },
+    {
+     "id": "W4406210817",
+     "year": 2025,
+     "title": "Toward a Conceptual Framework of Holacracy: Drawing on Institutional Theory and Complexity Theory",
+     "topic": "Management and Organizational Studies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "holacracy",
+      "constitutional governance",
+      "self-managing organizations",
+      "self-organization",
+      "institutional theory"
+     ]
+    },
+    {
+     "id": "W2137102361",
+     "year": 2004,
+     "title": "Bridging the Micro–Macro Divide: A New Basis for Social Science",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "micro-macro link",
+      "autopoiesis",
+      "complexity theory",
+      "social systems",
+      "sociality"
+     ]
+    },
+    {
+     "id": "W4408936071",
+     "year": 2025,
+     "title": "Enhancing women's representation in information technology through gender equality policies: A qualitative comparative analysis",
+     "topic": "Gender Diversity and Inequality",
+     "field": "Social Sciences",
+     "keywords": [
+      "representation of women",
+      "gender equality policy",
+      "IT industry",
+      "women in management",
+      "policy configuration"
+     ]
+    },
+    {
+     "id": "W2053995607",
+     "year": 2014,
+     "title": "Enhancing Learning, Innovation, Adaptation, and Sustainability in Health Care Organizations",
+     "topic": "Healthcare Quality and Management",
+     "field": "Health Professions",
+     "keywords": [
+      "performance management",
+      "learning organization",
+      "innovation",
+      "organizational adaptation",
+      "accountability"
+     ]
+    },
+    {
+     "id": "W2122602245",
+     "year": 2012,
+     "title": "Managing the outlander syndrome",
+     "topic": "Interprofessional Education and Collaboration",
+     "field": "Health Professions",
+     "keywords": [
+      "organizational culture",
+      "professional identity",
+      "interprofessional relations",
+      "clinical pharmacy",
+      "adaptive systems"
+     ]
+    }
+   ]
+  }
+ },
+ "\"complex responsive processes\" OR \"complexity leadership\" OR \"Stacey matrix\" OR (((\"complexity theory\" OR \"complexity science\") AND (organizational OR organisational OR leadership OR \"organizational change\" OR \"health care\")) NOT \"computational complexity\") OR (\"complex adaptive system\" AND (\"health care\" OR healthcare OR organizational OR organisational OR leadership))": {
+  "to1979": {
+   "n": 7,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"Stacey matrix\" OR stemmed \"complex responsive processes\" OR stemmed \"complexity leadership\" OR ((stemmed \"complexity science\" OR stemmed \"complexity theory\") AND (stemmed \"health care\" OR stemmed \"organizational change\" OR leadership OR organisational OR organizational) NOT stemmed \"computational complexity\") OR (stemmed \"complex adaptive system\" AND (stemmed \"health care\" OR healthcare OR leadership OR organisational OR organizational)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2333102621",
+     "year": 1974,
+     "title": "How to Play Two Roles and Survive.",
+     "topic": "Management and Organizational Studies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "role theory",
+      "role conflict",
+      "role overload",
+      "role shifting",
+      "consulting process"
+     ]
+    },
+    {
+     "id": "W2320520796",
+     "year": 1942,
+     "title": "New genera of Pennsylvanian fusulinids",
+     "topic": "Paleontology and Stratigraphy of Fossils",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "new genus",
+      "fusulinids",
+      "taxonomy",
+      "complexity science",
+      "general practice"
+     ]
+    },
+    {
+     "id": "W2621295934",
+     "year": 1979,
+     "title": "Environmental change",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "environmental change",
+      "self-organization",
+      "complexity theory",
+      "equifinality",
+      "bifurcation"
+     ]
+    },
+    {
+     "id": "W2012037339",
+     "year": 1938,
+     "title": "PAST PRESIDENTS OF THE AMERICAN PEDIATRIC SOCIETY 1888-1938",
+     "topic": "History of Science and Medicine",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "American Pediatric Society",
+      "past presidents",
+      "history of pediatrics",
+      "professional society leadership",
+      "child welfare"
+     ]
+    },
+    {
+     "id": "W636201195",
+     "year": 1970,
+     "title": "An experimental examination of a model for predicting small group effectiveness based on task complexity, leadership style and group member attitude",
+     "topic": "Team Dynamics and Performance",
+     "field": "Psychology",
+     "keywords": [
+      "task complexity",
+      "leadership styles",
+      "group dynamics"
+     ]
+    },
+    {
+     "id": "W1904515686",
+     "year": 1969,
+     "title": "A Post-Modern Perspective on Curriculum",
+     "topic": "Postmodernism in Literature and Education",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "postmodernism",
+      "curriculum theory",
+      "nursing education",
+      "complexity theory",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W1991574213",
+     "year": 1973,
+     "title": "Acute hepatobiliary disease",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "liver disease",
+      "biliary tract diseases",
+      "hepatobiliary imaging"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"Stacey matrix\" OR stemmed \"complex responsive processes\" OR stemmed \"complexity leadership\" OR ((stemmed \"complexity science\" OR stemmed \"complexity theory\") AND (stemmed \"health care\" OR stemmed \"organizational change\" OR leadership OR organisational OR organizational) NOT stemmed \"computational complexity\") OR (stemmed \"complex adaptive system\" AND (stemmed \"health care\" OR healthcare OR leadership OR organisational OR organizational)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1994801595",
+     "year": 1998,
+     "title": "Complexity theory and the organization: beyond the metaphor",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "organizational behavior",
+      "complex adaptive systems",
+      "agent-based modeling",
+      "organizational change"
+     ]
+    },
+    {
+     "id": "W2043448501",
+     "year": 1998,
+     "title": "Understanding Medical Systems",
+     "topic": "Healthcare Quality and Management",
+     "field": "Health Professions",
+     "keywords": [
+      "medical systems",
+      "complex adaptive systems",
+      "chaos theory",
+      "complexity theory",
+      "innovation"
+     ]
+    },
+    {
+     "id": "W644679856",
+     "year": 1999,
+     "title": "The Leader's change handbook: an essential guide to setting direction and taking action",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "change leadership",
+      "organizational change",
+      "business transformation",
+      "executive leadership",
+      "organizational culture change"
+     ]
+    },
+    {
+     "id": "W2109629425",
+     "year": 1997,
+     "title": "Complex Adaptive Systems in the Behavioral and Social Sciences",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex adaptive systems",
+      "complexity theory",
+      "attitude formation",
+      "majority-minority relations",
+      "social networks"
+     ]
+    },
+    {
+     "id": "W2994305278",
+     "year": 1999,
+     "title": "The Commentaries: A Summary / Reply",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "change management",
+      "organizational culture",
+      "organizational development",
+      "intangible assets",
+      "healthcare organizations"
+     ]
+    },
+    {
+     "id": "W2002837921",
+     "year": 1990,
+     "title": "An overview of the analytic hierarchy process and its applications",
+     "topic": "Multi-Criteria Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "business model development",
+      "business model innovation",
+      "barriers and facilitators",
+      "organizational forms",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W1978156590",
+     "year": 1998,
+     "title": "The Stumbling Stone method",
+     "topic": "Organizational Learning and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "learning organization",
+      "shadow system",
+      "complex adaptive systems",
+      "employee creativity",
+      "organizational change"
+     ]
+    },
+    {
+     "id": "W4245251822",
+     "year": 1986,
+     "title": "Editorial Board",
+     "topic": "Genetics, Aging, and Longevity in Model Organisms",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "cellular aging",
+      "senescence",
+      "biological aging",
+      "replicative senescence",
+      "phenotypic plasticity"
+     ]
+    },
+    {
+     "id": "W2082515726",
+     "year": 1998,
+     "title": "Self-organization of complex adaptive systems as a society of rational agents",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "complex adaptive systems",
+      "self-organization",
+      "rational agents",
+      "multi-agent systems",
+      "collective behavior"
+     ]
+    },
+    {
+     "id": "W349759884",
+     "year": 1999,
+     "title": "Revisiting Leadership, Organizing, Generating Change, Using Sensemaking, and Influencing External Perceptions",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "entrepreneurship",
+      "entrepreneurial behavior",
+      "self-organization",
+      "organizational learning"
+     ]
+    },
+    {
+     "id": "W2965212266",
+     "year": 1999,
+     "title": "Organizational dynamics: Issues and implications from the complexity sciences",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "organizational dynamics",
+      "complexity science",
+      "organizational complexity",
+      "nonlinear dynamics",
+      "organizational change"
+     ]
+    },
+    {
+     "id": "W1381347",
+     "year": 1995,
+     "title": "TQM, Chaos and Complexity",
+     "topic": "Quality and Supply Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "total quality management",
+      "chaos theory",
+      "complexity theory",
+      "scientific management",
+      "Newtonian paradigm"
+     ]
+    },
+    {
+     "id": "W2093205025",
+     "year": 1997,
+     "title": "Social-Cognitive Mechanisms and Personality Coherence: Self-Knowledge, Situational Beliefs, and Cross-Situational Coherence in Perceived Self-Efficacy",
+     "topic": "Personality Traits and Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "self-efficacy",
+      "self-knowledge",
+      "social cognitive theory",
+      "personality functioning",
+      "idiographic analysis"
+     ]
+    },
+    {
+     "id": "W4249109154",
+     "year": 1985,
+     "title": "Editorial Board",
+     "topic": "Genetics, Aging, and Longevity in Model Organisms",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "cellular aging",
+      "senescence",
+      "biological aging",
+      "replicative senescence",
+      "phenotypic plasticity"
+     ]
+    },
+    {
+     "id": "W1569540252",
+     "year": 1998,
+     "title": "Action Learning in Practice",
+     "topic": "Organizational Learning and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "action learning",
+      "leadership development",
+      "organizational development",
+      "critical action learning",
+      "reflective practice"
+     ]
+    },
+    {
+     "id": "W631539898",
+     "year": 1999,
+     "title": "Quality, Planning of Services, and Access Concerns: Impacts on Providers of Care, Health Care Institutions, and Patients",
+     "topic": "Healthcare Policy and Management",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "quality of care",
+      "health care access",
+      "health planning",
+      "complementary and alternative medicine",
+      "Medicare"
+     ]
+    },
+    {
+     "id": "W2017053442",
+     "year": 1999,
+     "title": "Reviews: Edgeware: Insights from complexity science for health care leaders",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity science",
+      "healthcare leadership",
+      "health care organization",
+      "organizational complexity"
+     ]
+    },
+    {
+     "id": "W1963487250",
+     "year": 1996,
+     "title": "From Hackers to Projectors of Power",
+     "topic": "Cybersecurity and Cyber Warfare Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "information warfare",
+      "hackers",
+      "crackers",
+      "critical infrastructure",
+      "Gulf War"
+     ]
+    },
+    {
+     "id": "W2088566576",
+     "year": 1992,
+     "title": "Complex adaptive systems in music",
+     "topic": "Music Technology and Sound Studies",
+     "field": "Computer Science",
+     "keywords": [
+      "complex adaptive systems",
+      "musical complexity",
+      "self-similarity",
+      "fractal patterns",
+      "chaotic attractors"
+     ]
+    },
+    {
+     "id": "W382240347",
+     "year": 1999,
+     "title": "Social attractors : an examination of the applicability of complexity theory to social and organisational analysis",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "social dynamics",
+      "organizational analysis",
+      "social systems",
+      "attractor dynamics"
+     ]
+    },
+    {
+     "id": "W2066143101",
+     "year": 1980,
+     "title": "System objectives and budgetary control",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "steady state",
+      "open systems",
+      "business entities",
+      "financial control system",
+      "budget control"
+     ]
+    },
+    {
+     "id": "W2302464048",
+     "year": 1993,
+     "title": "Considerations in the Application of Complexity Theory - Based Measures of Individual Performance to Team and Organizational Tasks",
+     "topic": "Team Dynamics and Performance",
+     "field": "Psychology",
+     "keywords": [
+      "complexity theory",
+      "team performance measurement",
+      "individual performance measurement",
+      "complex task performance",
+      "strategic planning"
+     ]
+    },
+    {
+     "id": "W233796260",
+     "year": 1998,
+     "title": "Transforming DoD into a Complex Adaptive System by Means of the Market.",
+     "topic": "Military Strategy and Technology",
+     "field": "Engineering",
+     "keywords": [
+      "Department of Defense",
+      "complex adaptive systems",
+      "knowledge economy",
+      "organizational change",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W243671934",
+     "year": 1995,
+     "title": "Third Wave Military Acquisition. Organizational and Management Considerations for a Complex System.",
+     "topic": "Technology Assessment and Management",
+     "field": "Engineering",
+     "keywords": [
+      "defense acquisition reform",
+      "organizational structure",
+      "complexity theory",
+      "self-organization",
+      "teaming"
+     ]
+    },
+    {
+     "id": "W4251163643",
+     "year": 1998,
+     "title": "Complexity theory and the organization: beyond the metaphor",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "organizational theory",
+      "metaphor",
+      "organizational complexity",
+      "systems thinking"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"Stacey matrix\" OR stemmed \"complex responsive processes\" OR stemmed \"complexity leadership\" OR ((stemmed \"complexity science\" OR stemmed \"complexity theory\") AND (stemmed \"health care\" OR stemmed \"organizational change\" OR leadership OR organisational OR organizational) NOT stemmed \"computational complexity\") OR (stemmed \"complex adaptive system\" AND (stemmed \"health care\" OR healthcare OR leadership OR organisational OR organizational)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2980222770",
+     "year": 2017,
+     "title": "Risk management in complex new product development projects: the automotive industry perspective",
+     "topic": "Product Development and Customization",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "risk management",
+      "new product development",
+      "automotive industry",
+      "risk identification and assessment",
+      "analytic hierarchy process"
+     ]
+    },
+    {
+     "id": "W3104590126",
+     "year": 2020,
+     "title": "Building a Case for Complexity Theory in the Construction of Art Education Curricula",
+     "topic": "Art Education and Development",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "complexity theory",
+      "art education",
+      "curriculum development",
+      "self-organization",
+      "bottom-up emergence"
+     ]
+    },
+    {
+     "id": "W7166310333",
+     "year": 2026,
+     "title": "The Pertubator 5000 — A Carlo Instrument for Chaos, Sensitivity, and the Propagation of Small Perturbations",
+     "topic": "Mathematical Dynamics and Fractals",
+     "field": "Mathematics",
+     "keywords": [
+      "attractors",
+      "logistic map",
+      "Lorenz attractor",
+      "Duffing oscillator",
+      "Runge-Kutta time integration"
+     ]
+    },
+    {
+     "id": "W3196656473",
+     "year": 2021,
+     "title": "The Neuman Systems Model for Integrated Care Design",
+     "topic": "Interprofessional Education and Collaboration",
+     "field": "Health Professions",
+     "keywords": [
+      "system model",
+      "systems theory",
+      "complex adaptive systems",
+      "wicked problems",
+      "stress and coping theory"
+     ]
+    },
+    {
+     "id": "W7138028527",
+     "year": 2026,
+     "title": "Living Information Theory: A Compression-Persistence Framework for Structure, Cognition, and Adaptive Systems",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "information compression",
+      "structural persistence",
+      "basins of attraction",
+      "complex adaptive systems",
+      "morphogenesis"
+     ]
+    },
+    {
+     "id": "W2126148355",
+     "year": 2003,
+     "title": "Evidence-Based Decision-Making in Healthcare: Exploring the Issues through the Lens of Complex, Adaptive Systems Theory",
+     "topic": "Health Policy Implementation Science",
+     "field": "Health Professions",
+     "keywords": [
+      "evidence-based decision making",
+      "complex adaptive systems theory",
+      "health management",
+      "knowledge translation",
+      "participatory decision-making"
+     ]
+    },
+    {
+     "id": "W4206145666",
+     "year": 2012,
+     "title": "Forecasting, When Power Law Distributions Apply",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "power-law distribution",
+      "nonlinear systems",
+      "strategic forecasting",
+      "strategic planning",
+      "strategic thinking"
+     ]
+    },
+    {
+     "id": "W2916656917",
+     "year": 2019,
+     "title": "Strategic Plan for a Regional Innovation Center and Business Accelerator of Southern Sonora Using Megaplanning and Balanced Scorecard",
+     "topic": "Strategic Planning and Analysis",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "strategic planning",
+      "regional innovation centers",
+      "business accelerators",
+      "economic complexity",
+      "balanced scorecard"
+     ]
+    },
+    {
+     "id": "W4235114058",
+     "year": 2016,
+     "title": "Conclusion: scaling down?",
+     "topic": "Healthcare innovation and challenges",
+     "field": "Social Sciences",
+     "keywords": [
+      "social care services",
+      "microenterprises",
+      "complex adaptive systems",
+      "local government",
+      "smallness"
+     ]
+    },
+    {
+     "id": "W4388083362",
+     "year": 2023,
+     "title": "Complexity in Action: Evaluating Teacher Leadership through the Lens of Complexity Theory",
+     "topic": "Teacher Education and Leadership Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "teacher leadership",
+      "complexity theory",
+      "teacher career pathways",
+      "New York City Department of Education",
+      "school quality"
+     ]
+    },
+    {
+     "id": "W7220174129",
+     "year": 2025,
+     "title": "APPLYING CYBERNETIC PRINCIPLES TO ENHANCE PRODUCTIVITY EFFICIENCY IN NIGERIAN DOMESTIC AIRLINES: A SYSTEMS APPROACH",
+     "topic": "Aviation Industry Analysis and Trends",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "cybernetics",
+      "complex adaptive systems",
+      "feedback loops",
+      "homeostasis",
+      "adaptive control"
+     ]
+    },
+    {
+     "id": "W151127369",
+     "year": 2014,
+     "title": "A theory of complex adaptive inquiring organizations: application to continuous assurance of corporate financial information",
+     "topic": "Auditing, Earnings Management, Governance",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "complex adaptive systems",
+      "continuous auditing",
+      "continuous assurance",
+      "corporate financial information",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W2766043810",
+     "year": 2017,
+     "title": "Creating the conditions for integrated systems of care: Learning from two large-scale approaches to changing thinking, practice and behaviour in Scotland and North West England",
+     "topic": "Health Services Management and Policy",
+     "field": "Health Professions",
+     "keywords": [
+      "integrated care systems",
+      "integrated care",
+      "systems leadership",
+      "change management",
+      "organizational development"
+     ]
+    },
+    {
+     "id": "W2795781756",
+     "year": 2018,
+     "title": "Policy makers’ rhetoric of educational change: A critical analysis",
+     "topic": "Global Educational Policies and Reforms",
+     "field": "Social Sciences",
+     "keywords": [
+      "educational reform",
+      "sensemaking",
+      "sensegiving",
+      "press releases",
+      "Ministry of Education"
+     ]
+    },
+    {
+     "id": "W2765736261",
+     "year": 2017,
+     "title": "Change in Software Business Models: A Theoretical Model of Progressive Change",
+     "topic": "Innovation and Knowledge Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "software business models",
+      "business model transformation",
+      "radical change",
+      "progressive change",
+      "organizational change"
+     ]
+    },
+    {
+     "id": "W4416178109",
+     "year": 2025,
+     "title": "Generative AI in Business Decision: An Exploratory Study",
+     "topic": "Artificial Intelligence Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "generative AI",
+      "management decision-making",
+      "organizational performance",
+      "technology acceptance model",
+      "information processing theory"
+     ]
+    },
+    {
+     "id": "W2481778835",
+     "year": 2011,
+     "title": "Aligning organizations for positive change: The role of leadership in matching strategy, culture, and social networks to vital organizational challenges",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "organizational change",
+      "leadership",
+      "organizational alignment",
+      "strategy",
+      "organizational culture"
+     ]
+    },
+    {
+     "id": "W4382457198",
+     "year": 2017,
+     "title": "Society as a complex system: how can we make the best decisions for our future?",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "complexity science",
+      "complex systems",
+      "social networks",
+      "adaptive networks",
+      "emergent properties"
+     ]
+    },
+    {
+     "id": "W3197468278",
+     "year": 2021,
+     "title": "Structural and Contentual Complexity in Water Governance",
+     "topic": "Environmental Science and Water Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "water governance",
+      "structural complexity",
+      "social-ecological systems",
+      "complex systems",
+      "environmental analysis"
+     ]
+    },
+    {
+     "id": "W1986011443",
+     "year": 2003,
+     "title": "Preventing Problems, Medical Errors, and Biohazards in Point-of-Care Testing",
+     "topic": "Clinical Laboratory Practices and Quality Control",
+     "field": "Medicine",
+     "keywords": [
+      "point-of-care testing",
+      "medical errors",
+      "biological hazards",
+      "pre-analytical errors",
+      "analytical error"
+     ]
+    },
+    {
+     "id": "W2766292700",
+     "year": 2001,
+     "title": "Using a Complexity Theory of Change to Transform the Culture of a Resource and Environmental Management Organization",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "organizational change",
+      "organizational culture",
+      "statutory authority",
+      "planned intervention",
+      "organizational structure"
+     ]
+    },
+    {
+     "id": "W2884851990",
+     "year": 2018,
+     "title": "THE ASPECTS OF SHARED LEADERSHIP IN HEALTH CARE",
+     "topic": "Organizational Leadership and Management Strategies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "shared leadership",
+      "healthcare leadership",
+      "leadership education",
+      "nurses' perceptions",
+      "complex adaptive systems theory"
+     ]
+    },
+    {
+     "id": "W2149963250",
+     "year": 2011,
+     "title": "Part 2 – primary health care workforce policy intricacies: multidisciplinary team1 case analysis",
+     "topic": "Global Health Workforce Issues",
+     "field": "Health Professions",
+     "keywords": [
+      "primary health care workforce",
+      "health workforce policy",
+      "multidisciplinary team",
+      "complexity theory",
+      "political economy"
+     ]
+    },
+    {
+     "id": "W4406210817",
+     "year": 2025,
+     "title": "Toward a Conceptual Framework of Holacracy: Drawing on Institutional Theory and Complexity Theory",
+     "topic": "Management and Organizational Studies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "holacracy",
+      "constitutional governance",
+      "self-managing organizations",
+      "self-organization",
+      "institutional theory"
+     ]
+    },
+    {
+     "id": "W2137102361",
+     "year": 2004,
+     "title": "Bridging the Micro–Macro Divide: A New Basis for Social Science",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "micro-macro link",
+      "autopoiesis",
+      "complexity theory",
+      "social systems",
+      "sociality"
+     ]
+    }
+   ]
+  }
+ },
+ "\"complex responsive processes\" OR \"complexity leadership\" OR \"Stacey matrix\" OR (((\"complexity theory\" OR \"complexity science\") AND (\"organizational change\" OR \"organisational change\" OR \"organization theory\" OR \"organisation theory\" OR \"organization science\" OR \"organizational behavior\" OR \"strategic management\" OR \"change management\" OR \"management science\" OR leadership OR \"health care\" OR healthcare)) NOT (\"computational complexity\" OR \"cognitive complexity\")) OR (\"complex adaptive system\" AND (\"health care\" OR healthcare OR leadership OR \"organizational change\" OR \"organisational change\" OR \"strategic management\"))": {
+  "to1979": {
+   "n": 4,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"Stacey matrix\" OR stemmed \"complex responsive processes\" OR stemmed \"complexity leadership\" OR ((stemmed \"change management\" OR stemmed \"health care\" OR stemmed \"management science\" OR stemmed \"organisation theory\" OR stemmed \"organisational change\" OR stemmed \"organization science\" OR stemmed \"organization theory\" OR stemmed \"organizational behavior\" OR stemmed \"organizational change\" OR stemmed \"strategic management\" OR healthcare OR leadership) AND (stemmed \"complexity science\" OR stemmed \"complexity theory\") NOT (stemmed \"cognitive complexity\" OR stemmed \"computational complexity\")) OR (stemmed \"complex adaptive system\" AND (stemmed \"health care\" OR stemmed \"organisational change\" OR stemmed \"organizational change\" OR stemmed \"strategic management\" OR healthcare OR leadership)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2320520796",
+     "year": 1942,
+     "title": "New genera of Pennsylvanian fusulinids",
+     "topic": "Paleontology and Stratigraphy of Fossils",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "new genus",
+      "fusulinids",
+      "taxonomy",
+      "complexity science",
+      "general practice"
+     ]
+    },
+    {
+     "id": "W2012037339",
+     "year": 1938,
+     "title": "PAST PRESIDENTS OF THE AMERICAN PEDIATRIC SOCIETY 1888-1938",
+     "topic": "History of Science and Medicine",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "American Pediatric Society",
+      "past presidents",
+      "history of pediatrics",
+      "professional society leadership",
+      "child welfare"
+     ]
+    },
+    {
+     "id": "W636201195",
+     "year": 1970,
+     "title": "An experimental examination of a model for predicting small group effectiveness based on task complexity, leadership style and group member attitude",
+     "topic": "Team Dynamics and Performance",
+     "field": "Psychology",
+     "keywords": [
+      "task complexity",
+      "leadership styles",
+      "group dynamics"
+     ]
+    },
+    {
+     "id": "W1998257439",
+     "year": 1973,
+     "title": "Letter: Adrenal failure in bronchial asthma.",
+     "topic": "Adrenal Hormones and Disorders",
+     "field": "Medicine",
+     "keywords": [
+      "adrenal insufficiency",
+      "asthma"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"Stacey matrix\" OR stemmed \"complex responsive processes\" OR stemmed \"complexity leadership\" OR ((stemmed \"change management\" OR stemmed \"health care\" OR stemmed \"management science\" OR stemmed \"organisation theory\" OR stemmed \"organisational change\" OR stemmed \"organization science\" OR stemmed \"organization theory\" OR stemmed \"organizational behavior\" OR stemmed \"organizational change\" OR stemmed \"strategic management\" OR healthcare OR leadership) AND (stemmed \"complexity science\" OR stemmed \"complexity theory\") NOT (stemmed \"cognitive complexity\" OR stemmed \"computational complexity\")) OR (stemmed \"complex adaptive system\" AND (stemmed \"health care\" OR stemmed \"organisational change\" OR stemmed \"organizational change\" OR stemmed \"strategic management\" OR healthcare OR leadership)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1994801595",
+     "year": 1998,
+     "title": "Complexity theory and the organization: beyond the metaphor",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "organizational behavior",
+      "complex adaptive systems",
+      "agent-based modeling",
+      "organizational change"
+     ]
+    },
+    {
+     "id": "W2043448501",
+     "year": 1998,
+     "title": "Understanding Medical Systems",
+     "topic": "Healthcare Quality and Management",
+     "field": "Health Professions",
+     "keywords": [
+      "medical systems",
+      "complex adaptive systems",
+      "chaos theory",
+      "complexity theory",
+      "innovation"
+     ]
+    },
+    {
+     "id": "W644679856",
+     "year": 1999,
+     "title": "The Leader's change handbook: an essential guide to setting direction and taking action",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "change leadership",
+      "organizational change",
+      "business transformation",
+      "executive leadership",
+      "organizational culture change"
+     ]
+    },
+    {
+     "id": "W2994305278",
+     "year": 1999,
+     "title": "The Commentaries: A Summary / Reply",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "change management",
+      "organizational culture",
+      "organizational development",
+      "intangible assets",
+      "healthcare organizations"
+     ]
+    },
+    {
+     "id": "W349759884",
+     "year": 1999,
+     "title": "Revisiting Leadership, Organizing, Generating Change, Using Sensemaking, and Influencing External Perceptions",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "entrepreneurship",
+      "entrepreneurial behavior",
+      "self-organization",
+      "organizational learning"
+     ]
+    },
+    {
+     "id": "W1569540252",
+     "year": 1998,
+     "title": "Action Learning in Practice",
+     "topic": "Organizational Learning and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "action learning",
+      "leadership development",
+      "organizational development",
+      "critical action learning",
+      "reflective practice"
+     ]
+    },
+    {
+     "id": "W631539898",
+     "year": 1999,
+     "title": "Quality, Planning of Services, and Access Concerns: Impacts on Providers of Care, Health Care Institutions, and Patients",
+     "topic": "Healthcare Policy and Management",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "quality of care",
+      "health care access",
+      "health planning",
+      "complementary and alternative medicine",
+      "Medicare"
+     ]
+    },
+    {
+     "id": "W2017053442",
+     "year": 1999,
+     "title": "Reviews: Edgeware: Insights from complexity science for health care leaders",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity science",
+      "healthcare leadership",
+      "health care organization",
+      "organizational complexity"
+     ]
+    },
+    {
+     "id": "W1963487250",
+     "year": 1996,
+     "title": "From Hackers to Projectors of Power",
+     "topic": "Cybersecurity and Cyber Warfare Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "information warfare",
+      "hackers",
+      "crackers",
+      "critical infrastructure",
+      "Gulf War"
+     ]
+    },
+    {
+     "id": "W2078617136",
+     "year": 1996,
+     "title": "Population health research: Linking theory and methods",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "scenario planning",
+      "complexity science",
+      "uncertainty",
+      "change management",
+      "strategic renewal"
+     ]
+    },
+    {
+     "id": "W1999502017",
+     "year": 1996,
+     "title": "The Implications of the Nonlinear Paradigm for Integrated Environmental Design and Planning",
+     "topic": "Urban Planning and Landscape Design",
+     "field": "Environmental Science",
+     "keywords": [
+      "chaos theory",
+      "self-organization",
+      "complexity science",
+      "environmental planning",
+      "sustainable development"
+     ]
+    },
+    {
+     "id": "W2021357173",
+     "year": 1999,
+     "title": "Edgeware: Insights from complexity science for health care leaders by Brenda Zimmerman, Curt Lindberg, and Paul Plsek",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "complexity science",
+      "healthcare leadership",
+      "organizational complexity",
+      "health care organization"
+     ]
+    },
+    {
+     "id": "W2113868975",
+     "year": 1999,
+     "title": "Application of Complexity Theory to Organization Science",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "organization studies",
+      "strategic management",
+      "complex systems",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W1573841449",
+     "year": 1999,
+     "title": "Leadership and Influence: The Manager as Coach, Nanny and Artificial DNA",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex adaptive systems",
+      "business organization",
+      "organizational control",
+      "intervention",
+      "leadership"
+     ]
+    },
+    {
+     "id": "W1979058254",
+     "year": 1999,
+     "title": "Perspective: Complexity Theory and Organization Science",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complex organizations",
+      "complex adaptive systems",
+      "agent-based modeling",
+      "self-organization",
+      "edge of chaos"
+     ]
+    },
+    {
+     "id": "W2011562142",
+     "year": 1997,
+     "title": "The feigenbaum scenario in a unified science of life and mind",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "Feigenbaum scenario",
+      "chaos theory",
+      "nonlinear dynamics",
+      "self-organization",
+      "adaptive complexity"
+     ]
+    },
+    {
+     "id": "W2043281332",
+     "year": 1994,
+     "title": "Chaos and Complexity",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "chaos theory",
+      "complexity theory",
+      "organization science",
+      "interdisciplinary integration",
+      "organizational theory"
+     ]
+    },
+    {
+     "id": "W2053632333",
+     "year": 1999,
+     "title": "Complexity Theory in Organization Science: Seizing the Promise or Becoming a Fad?",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "complexity theory",
+      "organization science",
+      "organizational theory"
+     ]
+    },
+    {
+     "id": "W2013725608",
+     "year": 1993,
+     "title": "Beginning reading instruction",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "early reading instruction",
+      "reading acquisition",
+      "literacy development",
+      "early literacy"
+     ]
+    },
+    {
+     "id": "W4236580181",
+     "year": 1981,
+     "title": "Foreword",
+     "topic": "Innovation and Knowledge Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "complexity theory",
+      "firm heterogeneity",
+      "asymmetric models",
+      "competitive advantage",
+      "return on equity"
+     ]
+    },
+    {
+     "id": "W2021252361",
+     "year": 1998,
+     "title": "Determining the indeterminacies of change leadership",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "change leadership",
+      "change management",
+      "indeterminacy",
+      "constructivism",
+      "complexity theory"
+     ]
+    },
+    {
+     "id": "W302583623",
+     "year": 1999,
+     "title": "Organisations as complex adaptive systems : implications for the design of information systems",
+     "topic": "Organizational Learning and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "complex adaptive systems",
+      "learning organization",
+      "information system design",
+      "information systems strategy",
+      "organizational theory"
+     ]
+    },
+    {
+     "id": "W2001789445",
+     "year": 1997,
+     "title": "QUALITY, COMPLEXITY AND ORGANIZATIONAL HEALTH",
+     "topic": "Healthcare Quality and Management",
+     "field": "Health Professions",
+     "keywords": [
+      "organizational health",
+      "total quality management",
+      "complex adaptive systems",
+      "complexity science",
+      "learning organization"
+     ]
+    },
+    {
+     "id": "W2951302666",
+     "year": 1999,
+     "title": "Gough, Noel, \"Understanding Curriculum Systems,\" pp. 47 -69 in James G. Henderson and Kathleen R. Kesson, eds., Understanding Democratic Curriculum Leadership. New York: Teachers College Press, 1999.*",
+     "topic": "Educational Theory and Curriculum Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "curriculum system",
+      "curriculum documents",
+      "chaos theory",
+      "complexity theory",
+      "curriculum leadership"
+     ]
+    },
+    {
+     "id": "W2108232869",
+     "year": 1997,
+     "title": "Perspective—Quasi-Natural Organization Science",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "paradigm wars",
+      "scientific realism",
+      "postmodernism",
+      "multilevel selection",
+      "coevolution"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"Stacey matrix\" OR stemmed \"complex responsive processes\" OR stemmed \"complexity leadership\" OR ((stemmed \"change management\" OR stemmed \"health care\" OR stemmed \"management science\" OR stemmed \"organisation theory\" OR stemmed \"organisational change\" OR stemmed \"organization science\" OR stemmed \"organization theory\" OR stemmed \"organizational behavior\" OR stemmed \"organizational change\" OR stemmed \"strategic management\" OR healthcare OR leadership) AND (stemmed \"complexity science\" OR stemmed \"complexity theory\") NOT (stemmed \"cognitive complexity\" OR stemmed \"computational complexity\")) OR (stemmed \"complex adaptive system\" AND (stemmed \"health care\" OR stemmed \"organisational change\" OR stemmed \"organizational change\" OR stemmed \"strategic management\" OR healthcare OR leadership)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3196656473",
+     "year": 2021,
+     "title": "The Neuman Systems Model for Integrated Care Design",
+     "topic": "Interprofessional Education and Collaboration",
+     "field": "Health Professions",
+     "keywords": [
+      "system model",
+      "systems theory",
+      "complex adaptive systems",
+      "wicked problems",
+      "stress and coping theory"
+     ]
+    },
+    {
+     "id": "W2126148355",
+     "year": 2003,
+     "title": "Evidence-Based Decision-Making in Healthcare: Exploring the Issues through the Lens of Complex, Adaptive Systems Theory",
+     "topic": "Health Policy Implementation Science",
+     "field": "Health Professions",
+     "keywords": [
+      "evidence-based decision making",
+      "complex adaptive systems theory",
+      "health management",
+      "knowledge translation",
+      "participatory decision-making"
+     ]
+    },
+    {
+     "id": "W4206145666",
+     "year": 2012,
+     "title": "Forecasting, When Power Law Distributions Apply",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "power-law distribution",
+      "nonlinear systems",
+      "strategic forecasting",
+      "strategic planning",
+      "strategic thinking"
+     ]
+    },
+    {
+     "id": "W2797127699",
+     "year": 2009,
+     "title": "Redefining Strategic Foresight: ‘Fast’ and ‘Far’ Sight via Complexity Science",
+     "topic": "Scientific Research and Philosophical Inquiry",
+     "field": "Computer Science",
+     "keywords": [
+      "strategic foresight",
+      "complexity science",
+      "strategy formulation",
+      "strategic innovation",
+      "strategic responses"
+     ]
+    },
+    {
+     "id": "W4388083362",
+     "year": 2023,
+     "title": "Complexity in Action: Evaluating Teacher Leadership through the Lens of Complexity Theory",
+     "topic": "Teacher Education and Leadership Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "teacher leadership",
+      "complexity theory",
+      "teacher career pathways",
+      "New York City Department of Education",
+      "school quality"
+     ]
+    },
+    {
+     "id": "W7220174129",
+     "year": 2025,
+     "title": "APPLYING CYBERNETIC PRINCIPLES TO ENHANCE PRODUCTIVITY EFFICIENCY IN NIGERIAN DOMESTIC AIRLINES: A SYSTEMS APPROACH",
+     "topic": "Aviation Industry Analysis and Trends",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "cybernetics",
+      "complex adaptive systems",
+      "feedback loops",
+      "homeostasis",
+      "adaptive control"
+     ]
+    },
+    {
+     "id": "W2766043810",
+     "year": 2017,
+     "title": "Creating the conditions for integrated systems of care: Learning from two large-scale approaches to changing thinking, practice and behaviour in Scotland and North West England",
+     "topic": "Health Services Management and Policy",
+     "field": "Health Professions",
+     "keywords": [
+      "integrated care systems",
+      "integrated care",
+      "systems leadership",
+      "change management",
+      "organizational development"
+     ]
+    },
+    {
+     "id": "W2765736261",
+     "year": 2017,
+     "title": "Change in Software Business Models: A Theoretical Model of Progressive Change",
+     "topic": "Innovation and Knowledge Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "software business models",
+      "business model transformation",
+      "radical change",
+      "progressive change",
+      "organizational change"
+     ]
+    },
+    {
+     "id": "W2481778835",
+     "year": 2011,
+     "title": "Aligning organizations for positive change: The role of leadership in matching strategy, culture, and social networks to vital organizational challenges",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "organizational change",
+      "leadership",
+      "organizational alignment",
+      "strategy",
+      "organizational culture"
+     ]
+    },
+    {
+     "id": "W1986011443",
+     "year": 2003,
+     "title": "Preventing Problems, Medical Errors, and Biohazards in Point-of-Care Testing",
+     "topic": "Clinical Laboratory Practices and Quality Control",
+     "field": "Medicine",
+     "keywords": [
+      "point-of-care testing",
+      "medical errors",
+      "biological hazards",
+      "pre-analytical errors",
+      "analytical error"
+     ]
+    },
+    {
+     "id": "W2766292700",
+     "year": 2001,
+     "title": "Using a Complexity Theory of Change to Transform the Culture of a Resource and Environmental Management Organization",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "organizational change",
+      "organizational culture",
+      "statutory authority",
+      "planned intervention",
+      "organizational structure"
+     ]
+    },
+    {
+     "id": "W2884851990",
+     "year": 2018,
+     "title": "THE ASPECTS OF SHARED LEADERSHIP IN HEALTH CARE",
+     "topic": "Organizational Leadership and Management Strategies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "shared leadership",
+      "healthcare leadership",
+      "leadership education",
+      "nurses' perceptions",
+      "complex adaptive systems theory"
+     ]
+    },
+    {
+     "id": "W2149963250",
+     "year": 2011,
+     "title": "Part 2 – primary health care workforce policy intricacies: multidisciplinary team1 case analysis",
+     "topic": "Global Health Workforce Issues",
+     "field": "Health Professions",
+     "keywords": [
+      "primary health care workforce",
+      "health workforce policy",
+      "multidisciplinary team",
+      "complexity theory",
+      "political economy"
+     ]
+    },
+    {
+     "id": "W4406210817",
+     "year": 2025,
+     "title": "Toward a Conceptual Framework of Holacracy: Drawing on Institutional Theory and Complexity Theory",
+     "topic": "Management and Organizational Studies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "holacracy",
+      "constitutional governance",
+      "self-managing organizations",
+      "self-organization",
+      "institutional theory"
+     ]
+    },
+    {
+     "id": "W2053995607",
+     "year": 2014,
+     "title": "Enhancing Learning, Innovation, Adaptation, and Sustainability in Health Care Organizations",
+     "topic": "Healthcare Quality and Management",
+     "field": "Health Professions",
+     "keywords": [
+      "performance management",
+      "learning organization",
+      "innovation",
+      "organizational adaptation",
+      "accountability"
+     ]
+    },
+    {
+     "id": "W2122602245",
+     "year": 2012,
+     "title": "Managing the outlander syndrome",
+     "topic": "Interprofessional Education and Collaboration",
+     "field": "Health Professions",
+     "keywords": [
+      "organizational culture",
+      "professional identity",
+      "interprofessional relations",
+      "clinical pharmacy",
+      "adaptive systems"
+     ]
+    },
+    {
+     "id": "W2101419643",
+     "year": 2013,
+     "title": "Recognising further concepts from complex systems research in SoSE",
+     "topic": "Systems Engineering Methodologies and Applications",
+     "field": "Engineering",
+     "keywords": [
+      "system of systems engineering",
+      "complex systems",
+      "self-organization",
+      "complexity leadership",
+      "edge of chaos"
+     ]
+    },
+    {
+     "id": "W7125567379",
+     "year": 2025,
+     "title": "Digitalization in healthcare: Innovation diffusion and maturity study in pediatric departments of six hospitals in the Pearl River Delta",
+     "topic": "Healthcare Systems and Practices",
+     "field": "Health Professions",
+     "keywords": [
+      "digitalization of healthcare",
+      "pediatric department",
+      "diffusion of innovations",
+      "digital maturity",
+      "technology adoption"
+     ]
+    },
+    {
+     "id": "W7137960785",
+     "year": 2026,
+     "title": "Emergent and Unseen: Complex Adaptive Systems, Algorithmic Governance, and the Structural Invisibility of Children in Children's Mental Health",
+     "topic": "Ethics and Social Impacts of AI",
+     "field": "Social Sciences",
+     "keywords": [
+      "child mental health",
+      "algorithmic governance",
+      "complex adaptive systems",
+      "data justice",
+      "children's rights"
+     ]
+    },
+    {
+     "id": "W2321930915",
+     "year": 2014,
+     "title": "Confluence and Convergence",
+     "topic": "Team Dynamics and Performance",
+     "field": "Psychology",
+     "keywords": [
+      "complex adaptive systems",
+      "nursing leadership",
+      "teamwork",
+      "team effectiveness",
+      "team dynamics"
+     ]
+    },
+    {
+     "id": "W7106828316",
+     "year": 2025,
+     "title": "From Estates to Empire: A Phase Transition Model of Revolutionary State Dynamics",
+     "topic": "Political Conflict and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "phase transition model",
+      "imperial formation",
+      "state consolidation",
+      "state collapse",
+      "centralization of power"
+     ]
+    },
+    {
+     "id": "W4399914523",
+     "year": 2024,
+     "title": "What is known about resilient healthcare systems in the context of natural disasters? A scoping review",
+     "topic": "Disaster Response and Management",
+     "field": "Health Professions",
+     "keywords": [
+      "natural disasters",
+      "disaster response",
+      "adaptive capacity",
+      "complex adaptive systems",
+      "ecosystem resilience"
+     ]
+    },
+    {
+     "id": "W2951839764",
+     "year": 2019,
+     "title": "Safety-I, Safety-II and burnout: how complexity science can help clinician wellness",
+     "topic": "Healthcare professionals’ stress and burnout",
+     "field": "Health Professions",
+     "keywords": [
+      "clinician burnout",
+      "Safety-I",
+      "Safety-II",
+      "complexity science",
+      "complex socio-technical systems"
+     ]
+    },
+    {
+     "id": "W7140326861",
+     "year": 2026,
+     "title": "Navigating Complexity: Insights from the Evaluation of an Integrated Care Model for Children with ADHD or Autism",
+     "topic": "Health Policy Implementation Science",
+     "field": "Health Professions",
+     "keywords": [
+      "integrated care",
+      "attention deficit hyperactivity disorder",
+      "autism spectrum disorder",
+      "child and adolescent mental health",
+      "intersectoral collaboration"
+     ]
+    },
+    {
+     "id": "W4243757945",
+     "year": 2009,
+     "title": "A Complex Adaptive Systems-Based Enterprise Knowledge Sharing Model",
+     "topic": "Knowledge Management and Sharing",
+     "field": "Social Sciences",
+     "keywords": [
+      "complex adaptive systems",
+      "knowledge management",
+      "multi-agent simulation",
+      "emergent behavior",
+      "knowledge workers"
+     ]
+    }
+   ]
+  }
+ }
+}

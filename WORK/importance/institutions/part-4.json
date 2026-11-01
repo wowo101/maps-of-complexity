@@ -1,0 +1,13 @@
+{
+ "note": "Institutions and events of the three programmes added on 2026-10-20 (phase 3, WORK/landscape/phase3.md), from the pages the data review cites for them. Embodied & Extended Cognition has none: the 4E meetings of 2006-07 are named without dates or places (Newen & Gallagher, OECS 2026), and it has no society or journal of its own.",
+ "institutions": [
+  {"name": "Cultural Evolution Society", "kind": "society", "programmes": [{"id": 68, "share": 1.0}], "founded": 2016, "closed": null, "country": null, "issn": null, "publisher": null, "sources": ["https://culturalevolutionsociety.org/about-cultural-evolution/history-of-cultural-evolution/"], "confidence": "high", "note": "Created in 2016 (the society's history page, read 2026-10-20)."},
+  {"name": "Cliodynamics: The Journal of Quantitative History and Cultural Evolution", "kind": "journal", "programmes": [{"id": 68, "share": 1.0}], "founded": 2010, "closed": null, "country": "US", "issn": "2373-7530", "publisher": null, "sources": ["WORK/landscape/second-tier.md (Crossref journal record)"], "confidence": "medium", "note": "Crossref DOIs from 2010 (second-tier.md); Turchin's journal of cliodynamics."}
+ ],
+ "events": [
+  {"name": "Statphys-Kolkata II, the conference at which Stanley coined the name econophysics", "kind": "conference", "year": 1995, "end_year": null, "constitutive": true, "constitutive_source": "https://en.wikipedia.org/wiki/Econophysics (History)", "programmes": [66], "sources": ["https://en.wikipedia.org/wiki/Econophysics", "https://arxiv.org/abs/1010.3401"], "confidence": "high", "note": "Kolkata 1995, organised by Bikas Chakrabarti; proceedings in Physica A 1996 (Wikipedia, read 2026-10-20)."},
+  {"name": "First meeting on econophysics, Budapest", "kind": "conference", "year": 1998, "end_year": null, "constitutive": false, "programmes": [66], "sources": ["https://en.wikipedia.org/wiki/Econophysics"], "confidence": "high", "note": "Organised by János Kertész and Imre Kondor (Wikipedia, read 2026-10-20)."},
+  {"name": "First conference of the Cultural Evolution Society, Jena", "kind": "conference", "year": 2017, "end_year": null, "constitutive": true, "constitutive_source": "the society's history page", "programmes": [68], "sources": ["https://culturalevolutionsociety.org/about-cultural-evolution/history-of-cultural-evolution/"], "confidence": "high", "note": "The society's first conference (read 2026-10-20)."}
+ ],
+ "discrepancies": []
+}

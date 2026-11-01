@@ -1,0 +1,19 @@
+/* Network view: the WebGL canvas fills its container and the label layer sits over it. The
+   three.js renderer positions each label under its programme or under a discipline's core;
+   the inner span drops it a little further. */
+
+.space canvas { display: block; width: 100%; height: 100%; }
+.space .p3d-labels { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.p3d-label { font-family: var(--sans); font-size: 11px; font-weight: 600; font-variation-settings: "wdth" 90; color: var(--fg); white-space: nowrap; text-shadow: 0 0 3px var(--bg), 0 0 3px var(--bg), 0 0 2px var(--bg); }
+.p3d-label span { display: block; transform: translateY(calc(55% - var(--above, 0px))); }
+.p3d-label.is-discipline { font-weight: 500; color: var(--fg-2); }
+/* a label, or a person's name, whose text meets a higher-ranked one on screen gives way (space.ts):
+   a paradigm's fades out over 0.15 s and is then hidden, and fades in at once on showing again */
+.p3d-label span { transition: opacity 0.15s ease; }
+.p3d-label.is-crowded span { opacity: 0; }
+.p3d-label.is-crowded { visibility: hidden; transition: visibility 0s linear 0.15s; }
+.p3d-person.is-crowded { visibility: hidden; }
+/* People: smaller, italic and in the softer ink, below the paradigms' names */
+.p3d-person { font-family: var(--sans); font-size: 10px; font-style: italic; color: var(--fg-2); white-space: nowrap; transform: translateY(8px); text-shadow: 0 0 3px var(--bg), 0 0 2px var(--bg); }
+/* A lit person gains weight but keeps the softer ink, so names never outrank the paradigms */
+.p3d-person.is-lit { font-weight: 500; }

@@ -1,0 +1,1565 @@
+{
+ "\"dynamic systems approach\" OR \"dynamic systems theory\" OR \"dynamic systems perspective\" OR \"dynamical systems approach\" OR \"dynamic field theory\" OR \"dynamic neural field\" || primary_topic.field.id:32|28|33|12": {
+  "to1979": {
+   "n": 8,
+   "oql": "get works where published before 1980\n  and field is ([Arts and Humanities](12) or [Neuroscience](28) or [Psychology](32) or [Social Sciences](33))\n  and title-abstract has (stemmed \"dynamic field theory\" OR stemmed \"dynamic neural field\" OR stemmed \"dynamic systems approach\" OR stemmed \"dynamic systems perspective\" OR stemmed \"dynamic systems theory\" OR stemmed \"dynamical systems approach\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2523892849",
+     "year": 1976,
+     "title": "Non-linear and dynamic models in geography: towards a research agenda, presented to the SSRC Symposium on dynamical systems theory",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "nonlinear models",
+      "dynamic model",
+      "dynamical systems theory",
+      "research agenda",
+      "spatial dynamics"
+     ]
+    },
+    {
+     "id": "W187190350",
+     "year": 1975,
+     "title": "Mathematical Model of the Peripheral Nervous Acoustical System : Applications to Diagnosis and Prostheses",
+     "topic": "Hearing, Cochlea, Tinnitus, Genetics",
+     "field": "Neuroscience",
+     "keywords": [
+      "peripheral nervous system",
+      "auditory system",
+      "mathematical modeling",
+      "variable structure control",
+      "hearing diagnosis"
+     ]
+    },
+    {
+     "id": "W2059327357",
+     "year": 1974,
+     "title": "SOME TEMPORAL ASPECTS OF POLITICAL CHANGE",
+     "topic": "Public Administration and Political Analysis",
+     "field": "Social Sciences",
+     "keywords": [
+      "political transition",
+      "temporal dynamics",
+      "dynamical systems theory",
+      "control theory",
+      "political system"
+     ]
+    },
+    {
+     "id": "W2759471789",
+     "year": 1979,
+     "title": "Verständigungsdynamik: Bausteine für ein dynamisches Sprachmodell",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "dynamical systems theory",
+      "catastrophe theory",
+      "topological semantics",
+      "René Thom",
+      "linguistic theory"
+     ]
+    },
+    {
+     "id": "W2142276014",
+     "year": 1967,
+     "title": "An Experimental Study of Human Operator Models and Closed-Loop Analysis Methods for High-Speed Automobile Driving",
+     "topic": "Human-Automation Interaction and Safety",
+     "field": "Psychology",
+     "keywords": [
+      "human operator modeling",
+      "high-speed driving",
+      "closed-loop analysis",
+      "vehicle control",
+      "dynamic systems approach"
+     ]
+    },
+    {
+     "id": "W4235822282",
+     "year": 1892,
+     "title": "\"Ulcus Penis.\"",
+     "topic": "Functional Brain Connectivity Studies",
+     "field": "Neuroscience",
+     "keywords": [
+      "penile ulcer",
+      "penile skin lesions",
+      "sexually transmitted infections",
+      "urethral discharge"
+     ]
+    },
+    {
+     "id": "W3101531582",
+     "year": 1971,
+     "title": "Mathematics as Metaphor: Dynamical System Theory in Biology . Vol. 1, Stability Theory and Its Applications. Robert Rosen. Wiley-Interscience, New York, 1970. xiv, 302 pp., illus. $17.95. Series on Biomedical Engineering.",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "dynamical systems theory",
+      "stability theory",
+      "mathematical modeling in biology",
+      "nonlinear dynamics",
+      "biological systems"
+     ]
+    },
+    {
+     "id": "W314487945",
+     "year": 1979,
+     "title": "Mathematical Approaches to Culture Change",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural change",
+      "cultural dynamics",
+      "dynamical systems theory",
+      "game theory",
+      "optimization theory"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and field is ([Arts and Humanities](12) or [Neuroscience](28) or [Psychology](32) or [Social Sciences](33))\n  and title-abstract has (stemmed \"dynamic field theory\" OR stemmed \"dynamic neural field\" OR stemmed \"dynamic systems approach\" OR stemmed \"dynamic systems perspective\" OR stemmed \"dynamic systems theory\" OR stemmed \"dynamical systems approach\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W204688924",
+     "year": 1998,
+     "title": "Varieties of Emergence in Artificial and Natural Systems",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "emergence",
+      "qualia",
+      "philosophy of mind",
+      "connectionism",
+      "dynamical systems theory"
+     ]
+    },
+    {
+     "id": "W2109358121",
+     "year": 1998,
+     "title": "RETHINKING INNATENESS: A CONNECTIONIST PERSPECTIVE ON DEVELOPMENT.Jeffrey L. Elman, Elizabeth A. Bates, Mark H. Johnson, Annette Karmiloff-Smith, Domenico Parisi, & Kim Plunkett. Cambridge, MA: MIT Press, 1996. Pp. xviii + 447. $45.00 cloth.",
+     "topic": "Language Development and Disorders",
+     "field": "Psychology",
+     "keywords": [
+      "innateness",
+      "language acquisition",
+      "cognitive development",
+      "connectionism",
+      "emergentism"
+     ]
+    },
+    {
+     "id": "W1543519457",
+     "year": 1995,
+     "title": "Escaping from the Cartesian mind-set: Heidegger and artificial life",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "Martin Heidegger",
+      "artificial life",
+      "animals",
+      "behavioral ecology",
+      "evolutionarily stable strategy"
+     ]
+    },
+    {
+     "id": "W2147677349",
+     "year": 1996,
+     "title": "Model-based learning for mobile robot navigation from the dynamical systems perspective",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "mobile robot navigation",
+      "model-based learning",
+      "dynamic systems approach",
+      "behavior-based robots",
+      "symbol grounding"
+     ]
+    },
+    {
+     "id": "W27085847",
+     "year": 1991,
+     "title": "Coordinative structures and the development of relative timing in a pointing task",
+     "topic": "Motor Control and Adaptation",
+     "field": "Neuroscience",
+     "keywords": [
+      "interlimb coordination",
+      "coordinative structures",
+      "relative timing",
+      "pointing task",
+      "dynamical systems theory"
+     ]
+    },
+    {
+     "id": "W2333665144",
+     "year": 1998,
+     "title": "Clinical Implications of a Dynamic Systems Theory",
+     "topic": "Motor Control and Adaptation",
+     "field": "Neuroscience",
+     "keywords": [
+      "dynamical systems theory",
+      "clinical implications",
+      "motor control",
+      "neurorehabilitation"
+     ]
+    },
+    {
+     "id": "W2037168982",
+     "year": 1994,
+     "title": "Methods in the Virtual Wetlab I: Rule-based reasoning driven by nearest-neighbor lattice dynamics",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "rule-based reasoning",
+      "discrete dynamical systems",
+      "genetically engineered mouse models",
+      "SCID mice",
+      "HIV infection"
+     ]
+    },
+    {
+     "id": "W4231468415",
+     "year": 1998,
+     "title": "Face Off!",
+     "topic": "Face Recognition and Perception",
+     "field": "Neuroscience",
+     "keywords": [
+      "facial expressions",
+      "emotions",
+      "display rules",
+      "history of emotion theory",
+      "social interaction"
+     ]
+    },
+    {
+     "id": "W2121675434",
+     "year": 1997,
+     "title": "Distinctions without differences: Commentary on Horgan and Tienson'sconnectionism and the philosophy of psychology",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "connectionism",
+      "dynamical systems",
+      "philosophy of psychology",
+      "artificial intelligence",
+      "attractor dynamics"
+     ]
+    },
+    {
+     "id": "W58148895",
+     "year": 1998,
+     "title": "Measuring and Modeling Speech Production",
+     "topic": "Phonetics and Phonology Research",
+     "field": "Psychology",
+     "keywords": [
+      "speech production",
+      "articulatory phonetics",
+      "vocal tract",
+      "speech perception",
+      "dynamic systems approach"
+     ]
+    },
+    {
+     "id": "W2604762732",
+     "year": 1988,
+     "title": "Dynamic system approach to natural hazards",
+     "topic": "Disaster Management and Resilience",
+     "field": "Social Sciences",
+     "keywords": [
+      "natural hazards",
+      "dynamical systems",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W2067556145",
+     "year": 1987,
+     "title": "Prophets and Profits—A Macromarketing Perspective on \"Economic Justice for all: Catholic Social Teaching and the U.S. Economy\"",
+     "topic": "Historical Economic and Legal Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "Catholic social teaching",
+      "National Conference of Catholic Bishops",
+      "economic justice",
+      "macromarketing",
+      "consumerism"
+     ]
+    },
+    {
+     "id": "W1990775934",
+     "year": 1997,
+     "title": "THE EPISTEMOLOGY OF AUTISM: MAKING A CASE FOR AN EMBODIED, DYNAMIC, AND HISTORICAL EXPLANATION",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "autism spectrum disorder",
+      "embodied cognition",
+      "ethology",
+      "dynamical systems theory"
+     ]
+    },
+    {
+     "id": "W39378715",
+     "year": 1999,
+     "title": "Dynamic neural field model for motion perception",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "dynamic neural field model",
+      "motion perception",
+      "visual motion",
+      "dynamic neural networks",
+      "visual motion processing"
+     ]
+    },
+    {
+     "id": "W4250010584",
+     "year": 1997,
+     "title": "On the nature of communication and language impairment in autism",
+     "topic": "Autism Spectrum Disorder Research",
+     "field": "Neuroscience",
+     "keywords": [
+      "autism spectrum disorder",
+      "social communication deficits",
+      "pragmatic language impairment",
+      "joint attention",
+      "prelinguistic communication"
+     ]
+    },
+    {
+     "id": "W2022802424",
+     "year": 1982,
+     "title": "The role of premotor and parietal cortex in the direction of action",
+     "topic": "Motor Control and Adaptation",
+     "field": "Neuroscience",
+     "keywords": [
+      "dorsal premotor cortex",
+      "parietal cortex",
+      "primary motor cortex",
+      "motor preparation",
+      "transcranial magnetic stimulation"
+     ]
+    },
+    {
+     "id": "W2046206578",
+     "year": 1992,
+     "title": "Dynamical systems approach to low-level integration of motion and binocular stereopsis",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "motion integration",
+      "binocular stereo vision",
+      "binocular disparity",
+      "nonlinear dynamical systems",
+      "nearest-neighbor coupling"
+     ]
+    },
+    {
+     "id": "W1586385167",
+     "year": 1995,
+     "title": "Chapter 7 Temporal coordination of human gait",
+     "topic": "Motor Control and Adaptation",
+     "field": "Neuroscience",
+     "keywords": [
+      "human walking",
+      "temporal coordination",
+      "walking",
+      "running",
+      "relative timing"
+     ]
+    },
+    {
+     "id": "W2041382894",
+     "year": 1998,
+     "title": "Dynamic systems theory as a paradigm for the study of change in psychotherapy: An application to cognitive therapy for depression.",
+     "topic": "Psychotherapy Techniques and Applications",
+     "field": "Psychology",
+     "keywords": [
+      "dynamical systems theory",
+      "psychotherapeutic change",
+      "cognitive therapy",
+      "depression",
+      "consumer protection"
+     ]
+    },
+    {
+     "id": "W2018586414",
+     "year": 1999,
+     "title": "The Edge of Chaos: Structural Conspiracy and Epistemology inThe X-Files",
+     "topic": "Paranormal Experiences and Beliefs",
+     "field": "Psychology",
+     "keywords": [
+      "The X-Files",
+      "chaos theory",
+      "complex systems dynamics",
+      "epistemology of science",
+      "paranormal phenomena"
+     ]
+    },
+    {
+     "id": "W1640105409",
+     "year": 1999,
+     "title": "Parametric Population Representation of Retinal Location: Neuronal Interaction Dynamics in Cat Primary Visual Cortex",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "primary visual cortex",
+      "population representation",
+      "repulsion effect",
+      "dynamic neural fields",
+      "optimal linear estimator"
+     ]
+    },
+    {
+     "id": "W4242146094",
+     "year": 1984,
+     "title": "Semiconductor manufacturing in Central Europe",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "semiconductor manufacturing",
+      "Central Europe",
+      "neural oscillations",
+      "interneurons",
+      "phase response curve"
+     ]
+    },
+    {
+     "id": "W1606592567",
+     "year": 1997,
+     "title": "Contemporary Human Behavior Theory : A Critical Perspective for Social Work",
+     "topic": "Social Work Education and Practice",
+     "field": "Social Sciences",
+     "keywords": [
+      "human behavior",
+      "social work practice",
+      "systems theory",
+      "structural functionalism",
+      "ecological perspective"
+     ]
+    },
+    {
+     "id": "W2909015380",
+     "year": 1999,
+     "title": "Book Reviews: Thinking Styles, a Dynamic Systems Approach to the Development of Cognition and Action",
+     "topic": "Learning Styles and Cognitive Differences",
+     "field": "Psychology",
+     "keywords": [
+      "thinking styles",
+      "dynamical systems theory",
+      "cognitive development"
+     ]
+    },
+    {
+     "id": "W2061059559",
+     "year": 1994,
+     "title": "Body segment growth during infancy",
+     "topic": "Children's Physical and Motor Development",
+     "field": "Psychology",
+     "keywords": [
+      "infancy",
+      "moment of inertia",
+      "motor development",
+      "growth rate",
+      "lower trunk"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and field is ([Arts and Humanities](12) or [Neuroscience](28) or [Psychology](32) or [Social Sciences](33))\n  and title-abstract has (stemmed \"dynamic field theory\" OR stemmed \"dynamic neural field\" OR stemmed \"dynamic systems approach\" OR stemmed \"dynamic systems perspective\" OR stemmed \"dynamic systems theory\" OR stemmed \"dynamical systems approach\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2941685497",
+     "year": 2019,
+     "title": "Using State Space Grids for Modeling Temporal Team Dynamics",
+     "topic": "Team Dynamics and Performance",
+     "field": "Psychology",
+     "keywords": [
+      "state space grids",
+      "dynamical systems theory",
+      "team processes",
+      "team interaction",
+      "team science"
+     ]
+    },
+    {
+     "id": "W3042237446",
+     "year": 2020,
+     "title": "Towards an ecological-dynamics design framework for embodied-interaction conceptual learning: the case of dynamic mathematics environments",
+     "topic": "Mathematics Education and Teaching Techniques",
+     "field": "Social Sciences",
+     "keywords": [
+      "embodied interaction",
+      "conceptual learning",
+      "design framework",
+      "complex dynamic systems theory",
+      "constraint-based modeling"
+     ]
+    },
+    {
+     "id": "W4205631724",
+     "year": 2022,
+     "title": "Entropy, free energy, symmetry and dynamics in the brain",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "Shannon entropy",
+      "free energy principle",
+      "brain networks",
+      "internal models",
+      "symmetry breaking"
+     ]
+    },
+    {
+     "id": "W7134172113",
+     "year": 2026,
+     "title": "The Nonlinear Emergence of Cognitive Clarity: Variance Collapse, Neurophysiological Coherence, and Remembrance Fidelity",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "mental clarity",
+      "nonlinear dynamical systems",
+      "sustained attention",
+      "cognitive stability",
+      "rumination"
+     ]
+    },
+    {
+     "id": "W209724965",
+     "year": 2015,
+     "title": "The Sustainability of an Ecovillage from a Dynamic Systems Approach",
+     "topic": "Collaborative and Sustainable Housing Initiatives",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecovillages",
+      "sustainability",
+      "dynamic systems approach",
+      "sustainability assessment",
+      "community development"
+     ]
+    },
+    {
+     "id": "W2359150603",
+     "year": 2014,
+     "title": "Study on Listening and Speaking Class of College English from the Perspective of Dynamic Systems Theory",
+     "topic": "EFL/ESL Teaching and Learning",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "dynamical systems theory",
+      "college English",
+      "English as a foreign language",
+      "nonlinearity",
+      "openness"
+     ]
+    },
+    {
+     "id": "W7165801247",
+     "year": 2026,
+     "title": "Author response: Feedback control of recurrent circuits imposes dynamical constraints on learning",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "recurrent neural circuits",
+      "feedback control",
+      "primary motor cortex",
+      "neural dynamics",
+      "controllability"
+     ]
+    },
+    {
+     "id": "W2131745597",
+     "year": 2007,
+     "title": "On the development of intention understanding for joint action tasks",
+     "topic": "Action Observation and Synchronization",
+     "field": "Psychology",
+     "keywords": [
+      "intention understanding",
+      "joint action",
+      "mirror neurons",
+      "Hebbian learning",
+      "goal inference"
+     ]
+    },
+    {
+     "id": "W2133303554",
+     "year": 2012,
+     "title": "Parental sensitivity to infant distress: what do discrete negative emotions have to do with it?",
+     "topic": "Attachment and Relationship Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "parental sensitivity",
+      "infant distress",
+      "infant emotional expression",
+      "negative emotions",
+      "attachment theory"
+     ]
+    },
+    {
+     "id": "W41808307",
+     "year": 2006,
+     "title": "A Biologically-Inspired Model of Reaching Movements",
+     "topic": "Motor Control and Adaptation",
+     "field": "Neuroscience",
+     "keywords": [
+      "reaching movements",
+      "robotic arm control",
+      "bio-inspired control",
+      "dynamical systems",
+      "joint limit avoidance"
+     ]
+    },
+    {
+     "id": "W4402421989",
+     "year": 2024,
+     "title": "Intergroup Relations as Dynamical Systems: Advancements and Recommendations for Research on Intergroup Friendship and Prejudice Confrontations",
+     "topic": "Social and Intergroup Psychology",
+     "field": "Social Sciences",
+     "keywords": [
+      "intergroup relations",
+      "dynamic systems approach",
+      "cross-group friendship",
+      "exchange relationships",
+      "communal relationships"
+     ]
+    },
+    {
+     "id": "W4388380951",
+     "year": 2002,
+     "title": "Change in the Rules: Computers, Dynamical Systems, and Searle",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "Chinese Room argument",
+      "John Searle",
+      "artificial general intelligence",
+      "computational theory of mind",
+      "cognitive science"
+     ]
+    },
+    {
+     "id": "W4415185244",
+     "year": 2025,
+     "title": "Reconstructing the College English Reading Teaching Model Based on Dynamic Systems Theory",
+     "topic": "EFL/ESL Teaching and Learning",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "college English reading",
+      "reading instruction",
+      "dynamical systems theory",
+      "teaching model",
+      "reading proficiency"
+     ]
+    },
+    {
+     "id": "W2587323562",
+     "year": 2006,
+     "title": "Dynamic Systems Theory and Early Childhood Education.",
+     "topic": "Early Childhood Education and Development",
+     "field": "Social Sciences",
+     "keywords": [
+      "dynamical systems theory",
+      "early childhood education",
+      "child development",
+      "cognitive development"
+     ]
+    },
+    {
+     "id": "W4206706722",
+     "year": 2021,
+     "title": "Complexity, Schools and Bullying",
+     "topic": "Bullying, Victimization, and Aggression",
+     "field": "Psychology",
+     "keywords": [
+      "school bullying",
+      "complexity",
+      "nonlinearity",
+      "systems theory",
+      "dynamical systems theory"
+     ]
+    },
+    {
+     "id": "W2260361087",
+     "year": 2014,
+     "title": "Dynamical systems and embedded cognition",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "situated action",
+      "embodiment",
+      "dynamical systems theory",
+      "embedded cognition",
+      "interactionism"
+     ]
+    },
+    {
+     "id": "W2995920409",
+     "year": 2019,
+     "title": "Second Language Development in Its Time: Expanding Our Scope of Inquiry",
+     "topic": "EFL/ESL Teaching and Learning",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "second language acquisition",
+      "second language development",
+      "psycholinguistics",
+      "sociolinguistics",
+      "anthropology of language"
+     ]
+    },
+    {
+     "id": "W4404620291",
+     "year": 2024,
+     "title": "Transformando la enseñanza defensiva en balonmano: Un análisis de constreñimientos aplicados",
+     "topic": "Sport Psychology and Performance",
+     "field": "Psychology",
+     "keywords": [
+      "handball",
+      "defensive play",
+      "complex dynamic systems theory",
+      "self-organization",
+      "adaptability"
+     ]
+    },
+    {
+     "id": "W7163118770",
+     "year": 2026,
+     "title": "The Environmental Placement Theory (EPT) A Control-Parameter Model of Behavioural regulation across Time, Space and Stimulus.",
+     "topic": "Behavioral and Psychological Studies",
+     "field": "Psychology",
+     "keywords": [
+      "behavioral regulation",
+      "control parameters",
+      "stimulus control",
+      "stimulus-response relationship"
+     ]
+    },
+    {
+     "id": "W4206296132",
+     "year": 2014,
+     "title": "The Feeling Body",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "enactivism",
+      "affective science",
+      "emotions",
+      "embodied cognition",
+      "basic emotions"
+     ]
+    },
+    {
+     "id": "W4392436863",
+     "year": 2024,
+     "title": "Neural Field Dynamics: The Interplay of Local and Global Activity in Brain Function",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "neural field theory",
+      "neuronal excitability",
+      "network state",
+      "criticality",
+      "neural fluctuations"
+     ]
+    },
+    {
+     "id": "W2971687531",
+     "year": 2006,
+     "title": "Analysis of oscillatory stability in cortical interneurons from the viewpoint of random dynamical system theory -- An Approach on the Basis of Random Dynamical System Theory",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "oscillation stability",
+      "cortical interneurons",
+      "random dynamical systems",
+      "neural oscillations"
+     ]
+    },
+    {
+     "id": "W4385191957",
+     "year": 2023,
+     "title": "The development of EFL students’ speech fluency",
+     "topic": "EFL/ESL Teaching and Learning",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "speech fluency",
+      "EFL speaking",
+      "phase transitions",
+      "complex dynamical systems",
+      "attractors"
+     ]
+    },
+    {
+     "id": "W1987023182",
+     "year": 2014,
+     "title": "Local and long-range phase-amplitude coupling in a cortical spiking network model",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "phase-amplitude coupling",
+      "theta-gamma coupling",
+      "gamma oscillations",
+      "theta oscillations",
+      "burst firing"
+     ]
+    },
+    {
+     "id": "W2107633202",
+     "year": 2013,
+     "title": "From synthetic modeling of social interaction to dynamic theories of brain–body–environment–body–brain systems",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "synthetic modeling",
+      "social interaction",
+      "agent-based modeling",
+      "dynamical systems theory",
+      "nonlinear dynamics"
+     ]
+    }
+   ]
+  }
+ },
+ "((\"dynamic systems approach\" OR \"dynamic systems theory\" OR \"dynamic systems perspective\" OR \"dynamical systems approach\") AND (development OR developmental OR infant OR infants OR child OR children OR Thelen OR cognition OR embodied OR enactive OR \"second language\" OR motor)) OR \"dynamic field theory\" OR \"dynamic neural field\" || primary_topic.field.id:32|28|33|12": {
+  "to1979": {
+   "n": 2,
+   "oql": "get works where published before 1980\n  and field is ([Arts and Humanities](12) or [Neuroscience](28) or [Psychology](32) or [Social Sciences](33))\n  and title-abstract has (stemmed \"dynamic field theory\" OR stemmed \"dynamic neural field\" OR ((Thelen OR stemmed \"second language\" OR child OR children OR cognition OR development OR developmental OR embodied OR enactive OR infant OR infants OR motor) AND (stemmed \"dynamic systems approach\" OR stemmed \"dynamic systems perspective\" OR stemmed \"dynamic systems theory\" OR stemmed \"dynamical systems approach\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2759471789",
+     "year": 1979,
+     "title": "Verständigungsdynamik: Bausteine für ein dynamisches Sprachmodell",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "dynamical systems theory",
+      "catastrophe theory",
+      "topological semantics",
+      "René Thom",
+      "linguistic theory"
+     ]
+    },
+    {
+     "id": "W4235822282",
+     "year": 1892,
+     "title": "\"Ulcus Penis.\"",
+     "topic": "Functional Brain Connectivity Studies",
+     "field": "Neuroscience",
+     "keywords": [
+      "penile ulcer",
+      "penile skin lesions",
+      "sexually transmitted infections",
+      "urethral discharge"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and field is ([Arts and Humanities](12) or [Neuroscience](28) or [Psychology](32) or [Social Sciences](33))\n  and title-abstract has (stemmed \"dynamic field theory\" OR stemmed \"dynamic neural field\" OR ((Thelen OR stemmed \"second language\" OR child OR children OR cognition OR development OR developmental OR embodied OR enactive OR infant OR infants OR motor) AND (stemmed \"dynamic systems approach\" OR stemmed \"dynamic systems perspective\" OR stemmed \"dynamic systems theory\" OR stemmed \"dynamical systems approach\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2109358121",
+     "year": 1998,
+     "title": "RETHINKING INNATENESS: A CONNECTIONIST PERSPECTIVE ON DEVELOPMENT.Jeffrey L. Elman, Elizabeth A. Bates, Mark H. Johnson, Annette Karmiloff-Smith, Domenico Parisi, & Kim Plunkett. Cambridge, MA: MIT Press, 1996. Pp. xviii + 447. $45.00 cloth.",
+     "topic": "Language Development and Disorders",
+     "field": "Psychology",
+     "keywords": [
+      "innateness",
+      "language acquisition",
+      "cognitive development",
+      "connectionism",
+      "emergentism"
+     ]
+    },
+    {
+     "id": "W27085847",
+     "year": 1991,
+     "title": "Coordinative structures and the development of relative timing in a pointing task",
+     "topic": "Motor Control and Adaptation",
+     "field": "Neuroscience",
+     "keywords": [
+      "interlimb coordination",
+      "coordinative structures",
+      "relative timing",
+      "pointing task",
+      "dynamical systems theory"
+     ]
+    },
+    {
+     "id": "W4231468415",
+     "year": 1998,
+     "title": "Face Off!",
+     "topic": "Face Recognition and Perception",
+     "field": "Neuroscience",
+     "keywords": [
+      "facial expressions",
+      "emotions",
+      "display rules",
+      "history of emotion theory",
+      "social interaction"
+     ]
+    },
+    {
+     "id": "W2067556145",
+     "year": 1987,
+     "title": "Prophets and Profits—A Macromarketing Perspective on \"Economic Justice for all: Catholic Social Teaching and the U.S. Economy\"",
+     "topic": "Historical Economic and Legal Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "Catholic social teaching",
+      "National Conference of Catholic Bishops",
+      "economic justice",
+      "macromarketing",
+      "consumerism"
+     ]
+    },
+    {
+     "id": "W1990775934",
+     "year": 1997,
+     "title": "THE EPISTEMOLOGY OF AUTISM: MAKING A CASE FOR AN EMBODIED, DYNAMIC, AND HISTORICAL EXPLANATION",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "autism spectrum disorder",
+      "embodied cognition",
+      "ethology",
+      "dynamical systems theory"
+     ]
+    },
+    {
+     "id": "W39378715",
+     "year": 1999,
+     "title": "Dynamic neural field model for motion perception",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "dynamic neural field model",
+      "motion perception",
+      "visual motion",
+      "dynamic neural networks",
+      "visual motion processing"
+     ]
+    },
+    {
+     "id": "W4250010584",
+     "year": 1997,
+     "title": "On the nature of communication and language impairment in autism",
+     "topic": "Autism Spectrum Disorder Research",
+     "field": "Neuroscience",
+     "keywords": [
+      "autism spectrum disorder",
+      "social communication deficits",
+      "pragmatic language impairment",
+      "joint attention",
+      "prelinguistic communication"
+     ]
+    },
+    {
+     "id": "W2022802424",
+     "year": 1982,
+     "title": "The role of premotor and parietal cortex in the direction of action",
+     "topic": "Motor Control and Adaptation",
+     "field": "Neuroscience",
+     "keywords": [
+      "dorsal premotor cortex",
+      "parietal cortex",
+      "primary motor cortex",
+      "motor preparation",
+      "transcranial magnetic stimulation"
+     ]
+    },
+    {
+     "id": "W1586385167",
+     "year": 1995,
+     "title": "Chapter 7 Temporal coordination of human gait",
+     "topic": "Motor Control and Adaptation",
+     "field": "Neuroscience",
+     "keywords": [
+      "human walking",
+      "temporal coordination",
+      "walking",
+      "running",
+      "relative timing"
+     ]
+    },
+    {
+     "id": "W1640105409",
+     "year": 1999,
+     "title": "Parametric Population Representation of Retinal Location: Neuronal Interaction Dynamics in Cat Primary Visual Cortex",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "primary visual cortex",
+      "population representation",
+      "repulsion effect",
+      "dynamic neural fields",
+      "optimal linear estimator"
+     ]
+    },
+    {
+     "id": "W1606592567",
+     "year": 1997,
+     "title": "Contemporary Human Behavior Theory : A Critical Perspective for Social Work",
+     "topic": "Social Work Education and Practice",
+     "field": "Social Sciences",
+     "keywords": [
+      "human behavior",
+      "social work practice",
+      "systems theory",
+      "structural functionalism",
+      "ecological perspective"
+     ]
+    },
+    {
+     "id": "W2909015380",
+     "year": 1999,
+     "title": "Book Reviews: Thinking Styles, a Dynamic Systems Approach to the Development of Cognition and Action",
+     "topic": "Learning Styles and Cognitive Differences",
+     "field": "Psychology",
+     "keywords": [
+      "thinking styles",
+      "dynamical systems theory",
+      "cognitive development"
+     ]
+    },
+    {
+     "id": "W2061059559",
+     "year": 1994,
+     "title": "Body segment growth during infancy",
+     "topic": "Children's Physical and Motor Development",
+     "field": "Psychology",
+     "keywords": [
+      "infancy",
+      "moment of inertia",
+      "motor development",
+      "growth rate",
+      "lower trunk"
+     ]
+    },
+    {
+     "id": "W2012063559",
+     "year": 1996,
+     "title": "A Simple Dynamic Model of Social Factors in Group Brainstorming",
+     "topic": "Team Dynamics and Performance",
+     "field": "Psychology",
+     "keywords": [
+      "group brainstorming",
+      "dynamic system modeling",
+      "idea generation",
+      "production blocking",
+      "performance matching"
+     ]
+    },
+    {
+     "id": "W2319741723",
+     "year": 1999,
+     "title": "On the Use and Abuse of Dasein in Cognitive Science",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "Dasein",
+      "situated cognition",
+      "dynamical systems theory",
+      "cognitivism",
+      "cognitive modeling"
+     ]
+    },
+    {
+     "id": "W2038878460",
+     "year": 1995,
+     "title": "A dynamic systems approach to development: Applications",
+     "topic": "Child and Animal Learning Development",
+     "field": "Psychology",
+     "keywords": [
+      "theory of mind",
+      "false belief",
+      "aspectuality",
+      "toddlers",
+      "helping behavior"
+     ]
+    },
+    {
+     "id": "W594853968",
+     "year": 1997,
+     "title": "Neurophysiology & neuropsychology of motor development",
+     "topic": "Motor Control and Adaptation",
+     "field": "Neuroscience",
+     "keywords": [
+      "motor development",
+      "brain development",
+      "fetal movement",
+      "postural control",
+      "cerebral palsy"
+     ]
+    },
+    {
+     "id": "W1569711212",
+     "year": 1997,
+     "title": "Applications of Nonlinear Dynamical Systems Theory in Developmental Psychology: Motor and Cognitive Development",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "motor development",
+      "cognitive development",
+      "self-organization",
+      "adaptive cognition",
+      "neuromotor development"
+     ]
+    },
+    {
+     "id": "W2905992132",
+     "year": 1993,
+     "title": "A dynamic systems approach to development: Applications.",
+     "topic": "Child and Animal Learning Development",
+     "field": "Psychology",
+     "keywords": [
+      "dynamical systems theory",
+      "motor development",
+      "walking",
+      "infant perception",
+      "infant emotional development"
+     ]
+    },
+    {
+     "id": "W1573805030",
+     "year": 1989,
+     "title": "Constraints on multi-joint movements: From the spontaneity of infancy to the skill of adults",
+     "topic": "Children's Physical and Motor Development",
+     "field": "Psychology",
+     "keywords": [
+      "motor development",
+      "motor coordination",
+      "coordinative structures",
+      "dynamic systems approach",
+      "co-contraction"
+     ]
+    },
+    {
+     "id": "W2163727761",
+     "year": 1999,
+     "title": "Integrative Levels, the Brain, and the Emergence of Complex Behavior",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "complex behavior",
+      "evolutionary complexity",
+      "neural complexity",
+      "language evolution",
+      "culture"
+     ]
+    },
+    {
+     "id": "W1971748760",
+     "year": 1996,
+     "title": "Dynamic systems theory and infant behavior: Promise and reality",
+     "topic": "Child and Animal Learning Development",
+     "field": "Psychology",
+     "keywords": [
+      "infant temperament",
+      "gaze following",
+      "experimenter effects",
+      "effortful control",
+      "surgency"
+     ]
+    },
+    {
+     "id": "W2579525007",
+     "year": 1999,
+     "title": "The effectiveness of regional co-operation: Managing regional transport networks",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "regional transport network",
+      "regional cooperation",
+      "collective action",
+      "common-pool resources",
+      "dynamic system model"
+     ]
+    },
+    {
+     "id": "W2206873391",
+     "year": 1991,
+     "title": "Timing in Motor Development as Emergent Process and Product",
+     "topic": "Motor Control and Adaptation",
+     "field": "Neuroscience",
+     "keywords": [
+      "motor development",
+      "motor timing",
+      "dynamical systems theory",
+      "infant motor development",
+      "mass-spring system"
+     ]
+    },
+    {
+     "id": "W1575228712",
+     "year": 1996,
+     "title": "Neural field dynamics for motion perception",
+     "topic": "Visual perception and processing mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "apparent motion",
+      "dynamic neural fields",
+      "perceptual organization",
+      "perceptual dynamics",
+      "hysteresis"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and field is ([Arts and Humanities](12) or [Neuroscience](28) or [Psychology](32) or [Social Sciences](33))\n  and title-abstract has (stemmed \"dynamic field theory\" OR stemmed \"dynamic neural field\" OR ((Thelen OR stemmed \"second language\" OR child OR children OR cognition OR development OR developmental OR embodied OR enactive OR infant OR infants OR motor) AND (stemmed \"dynamic systems approach\" OR stemmed \"dynamic systems perspective\" OR stemmed \"dynamic systems theory\" OR stemmed \"dynamical systems approach\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2941685497",
+     "year": 2019,
+     "title": "Using State Space Grids for Modeling Temporal Team Dynamics",
+     "topic": "Team Dynamics and Performance",
+     "field": "Psychology",
+     "keywords": [
+      "state space grids",
+      "dynamical systems theory",
+      "team processes",
+      "team interaction",
+      "team science"
+     ]
+    },
+    {
+     "id": "W3042237446",
+     "year": 2020,
+     "title": "Towards an ecological-dynamics design framework for embodied-interaction conceptual learning: the case of dynamic mathematics environments",
+     "topic": "Mathematics Education and Teaching Techniques",
+     "field": "Social Sciences",
+     "keywords": [
+      "embodied interaction",
+      "conceptual learning",
+      "design framework",
+      "complex dynamic systems theory",
+      "constraint-based modeling"
+     ]
+    },
+    {
+     "id": "W2359150603",
+     "year": 2014,
+     "title": "Study on Listening and Speaking Class of College English from the Perspective of Dynamic Systems Theory",
+     "topic": "EFL/ESL Teaching and Learning",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "dynamical systems theory",
+      "college English",
+      "English as a foreign language",
+      "nonlinearity",
+      "openness"
+     ]
+    },
+    {
+     "id": "W7165801247",
+     "year": 2026,
+     "title": "Author response: Feedback control of recurrent circuits imposes dynamical constraints on learning",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "recurrent neural circuits",
+      "feedback control",
+      "primary motor cortex",
+      "neural dynamics",
+      "controllability"
+     ]
+    },
+    {
+     "id": "W2131745597",
+     "year": 2007,
+     "title": "On the development of intention understanding for joint action tasks",
+     "topic": "Action Observation and Synchronization",
+     "field": "Psychology",
+     "keywords": [
+      "intention understanding",
+      "joint action",
+      "mirror neurons",
+      "Hebbian learning",
+      "goal inference"
+     ]
+    },
+    {
+     "id": "W2133303554",
+     "year": 2012,
+     "title": "Parental sensitivity to infant distress: what do discrete negative emotions have to do with it?",
+     "topic": "Attachment and Relationship Dynamics",
+     "field": "Psychology",
+     "keywords": [
+      "parental sensitivity",
+      "infant distress",
+      "infant emotional expression",
+      "negative emotions",
+      "attachment theory"
+     ]
+    },
+    {
+     "id": "W4402421989",
+     "year": 2024,
+     "title": "Intergroup Relations as Dynamical Systems: Advancements and Recommendations for Research on Intergroup Friendship and Prejudice Confrontations",
+     "topic": "Social and Intergroup Psychology",
+     "field": "Social Sciences",
+     "keywords": [
+      "intergroup relations",
+      "dynamic systems approach",
+      "cross-group friendship",
+      "exchange relationships",
+      "communal relationships"
+     ]
+    },
+    {
+     "id": "W2260361087",
+     "year": 2014,
+     "title": "Dynamical systems and embedded cognition",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "situated action",
+      "embodiment",
+      "dynamical systems theory",
+      "embedded cognition",
+      "interactionism"
+     ]
+    },
+    {
+     "id": "W2995920409",
+     "year": 2019,
+     "title": "Second Language Development in Its Time: Expanding Our Scope of Inquiry",
+     "topic": "EFL/ESL Teaching and Learning",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "second language acquisition",
+      "second language development",
+      "psycholinguistics",
+      "sociolinguistics",
+      "anthropology of language"
+     ]
+    },
+    {
+     "id": "W7163118770",
+     "year": 2026,
+     "title": "The Environmental Placement Theory (EPT) A Control-Parameter Model of Behavioural regulation across Time, Space and Stimulus.",
+     "topic": "Behavioral and Psychological Studies",
+     "field": "Psychology",
+     "keywords": [
+      "behavioral regulation",
+      "control parameters",
+      "stimulus control",
+      "stimulus-response relationship"
+     ]
+    },
+    {
+     "id": "W4206296132",
+     "year": 2014,
+     "title": "The Feeling Body",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "enactivism",
+      "affective science",
+      "emotions",
+      "embodied cognition",
+      "basic emotions"
+     ]
+    },
+    {
+     "id": "W4385191957",
+     "year": 2023,
+     "title": "The development of EFL students’ speech fluency",
+     "topic": "EFL/ESL Teaching and Learning",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "speech fluency",
+      "EFL speaking",
+      "phase transitions",
+      "complex dynamical systems",
+      "attractors"
+     ]
+    },
+    {
+     "id": "W2107633202",
+     "year": 2013,
+     "title": "From synthetic modeling of social interaction to dynamic theories of brain–body–environment–body–brain systems",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "synthetic modeling",
+      "social interaction",
+      "agent-based modeling",
+      "dynamical systems theory",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W1523816903",
+     "year": 2014,
+     "title": "Embodied Cognition, Dynamic Field Theory of",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "embodied cognition",
+      "dynamic field theory",
+      "neural population models"
+     ]
+    },
+    {
+     "id": "W4322184533",
+     "year": 2023,
+     "title": "Development of brain state dynamics involved in working memory",
+     "topic": "Functional Brain Connectivity Studies",
+     "field": "Neuroscience",
+     "keywords": [
+      "working memory",
+      "brain state dynamics",
+      "frontoparietal network",
+      "default mode network",
+      "developmental differences"
+     ]
+    },
+    {
+     "id": "W181622302",
+     "year": 2009,
+     "title": "Development as Change of System Dynamics: Stability, Instability, and Emergence",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "dynamical systems theory",
+      "stability",
+      "instability",
+      "emergence",
+      "attractor states"
+     ]
+    },
+    {
+     "id": "W81218306",
+     "year": 2008,
+     "title": "The Reorganization of Communicative Behaviors around the Onset of the Vocabulary Spurt: A Dynamic Systems Approach",
+     "topic": "Language Development and Disorders",
+     "field": "Psychology",
+     "keywords": [
+      "vocabulary spurt",
+      "infant language development",
+      "communication behavior",
+      "dynamical systems theory",
+      "system instability"
+     ]
+    },
+    {
+     "id": "W7217254383",
+     "year": 2024,
+     "title": "A Psycho-Socio-Cultural Approach towards Technology-Assisted Language Teaching: Nonlinear Dynamic L2 Motivation Theory",
+     "topic": "EFL/ESL Teaching and Learning",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "second language motivation",
+      "dynamical systems theory",
+      "L2 Motivational Self System",
+      "computer-assisted language learning",
+      "educational technology"
+     ]
+    },
+    {
+     "id": "W2189788838",
+     "year": 2015,
+     "title": "Patterns in the Emergence of Hand Actions in Typically Developing Infants",
+     "topic": "Hearing Impairment and Communication",
+     "field": "Psychology",
+     "keywords": [
+      "dynamical systems theory",
+      "typically developing infants",
+      "growth trajectories",
+      "object manipulation",
+      "first year of life"
+     ]
+    },
+    {
+     "id": "W1580532355",
+     "year": 2008,
+     "title": "Neural modeling of the cortical processes underlying imitative behaviors : a dynamic neural field approach",
+     "topic": "Action Observation and Synchronization",
+     "field": "Psychology",
+     "keywords": [
+      "imitation",
+      "mirror neuron system",
+      "dynamic neural fields",
+      "cortical networks",
+      "self-other distinction"
+     ]
+    },
+    {
+     "id": "W4285386537",
+     "year": 2022,
+     "title": "The System Dynamic of Mangrove Ecotourism of “Kampung Blekok” Situbondo East Java Indonesia: Economic and Ecological Dimension",
+     "topic": "Community-based Tourism Development and Sustainability",
+     "field": "Social Sciences",
+     "keywords": [
+      "mangrove ecotourism",
+      "Situbondo",
+      "dynamic system modeling",
+      "causal loop diagrams",
+      "stock and flow diagrams"
+     ]
+    },
+    {
+     "id": "W4412336744",
+     "year": 2016,
+     "title": "How To Naturalize Sensory Consciousness and Intentionality Within A Process Monism With Normativity Gradient:A Reading of Sellars",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "Wilfrid Sellars",
+      "sensory consciousness",
+      "intentionality",
+      "normativity",
+      "reduction principle"
+     ]
+    },
+    {
+     "id": "W4400171921",
+     "year": 2024,
+     "title": "A dynamic neural field model of vowel diphthongisation",
+     "topic": "Phonetics and Phonology Research",
+     "field": "Psychology",
+     "keywords": [
+      "dynamic neural fields",
+      "long vowels",
+      "coupled oscillators",
+      "gestural coordination",
+      "phonological representation"
+     ]
+    },
+    {
+     "id": "W7216276959",
+     "year": 2026,
+     "title": "Internal and External Factors Influencing English Club Students’ Speaking Skills",
+     "topic": "EFL/ESL Teaching and Learning",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "English speaking skills",
+      "English club",
+      "willingness to communicate",
+      "complex dynamic systems theory",
+      "socio-cognitive approach"
+     ]
+    },
+    {
+     "id": "W7204849088",
+     "year": 2026,
+     "title": "Reframing Acculturation: When (and Why) Acculturation Science Warrants a Systems Explanation",
+     "topic": "Racial and Ethnic Identity Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "acculturation",
+      "complex dynamic systems theory",
+      "metatheory",
+      "intergroup relations",
+      "power differences"
+     ]
+    }
+   ]
+  }
+ }
+}

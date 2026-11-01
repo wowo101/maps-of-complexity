@@ -1,0 +1,1656 @@
+{
+ "stats": {
+  "lag I-G (argmax)": {
+   "median": 5.0,
+   "ci": [
+    2.5,
+    7.0
+   ],
+   "n": 40,
+   "median_uncensored": 5.0,
+   "ci_uncensored": [
+    2.0,
+    7.0
+   ],
+   "n_uncensored": 33,
+   "g_first": 31,
+   "i_first": 6,
+   "sign_p": 4.12575900554657e-05
+  },
+  "lag I-G (centroid above 50 %)": {
+   "median": 5.551477178579489,
+   "ci": [
+    4.489583063914665,
+    7.355773203440776
+   ],
+   "n": 40,
+   "median_uncensored": 6.140143241482974,
+   "ci_uncensored": [
+    4.6339087260269025,
+    7.729109237906641
+   ],
+   "n_uncensored": 33,
+   "g_first": 38,
+   "i_first": 2,
+   "sign_p": 1.4933903003111482e-09
+  },
+  "lag U-T (all matched vs core top-decile works, argmax)": {
+   "median": 3.0,
+   "ci": [
+    2.0,
+    5.0
+   ],
+   "n": 40,
+   "median_uncensored": 3.0,
+   "ci_uncensored": [
+    2.0,
+    5.0
+   ],
+   "n_uncensored": 27,
+   "g_first": 33,
+   "i_first": 5,
+   "sign_p": 4.255962267052382e-06
+  },
+  "lag U-T (centroid above 50 %)": {
+   "median": 3.692348026604236,
+   "ci": [
+    2.944300268117445,
+    5.389674208638439
+   ],
+   "n": 40,
+   "median_uncensored": 4.4780177556388026,
+   "ci_uncensored": [
+    3.4121760860205086,
+    6.423327979865462
+   ],
+   "n_uncensored": 27,
+   "g_first": 36,
+   "i_first": 4,
+   "sign_p": 1.8570244719740003e-07
+  },
+  "lag P-Gt (publication parts only, argmax)": {
+   "median": 1.0,
+   "ci": [
+    0.5,
+    4.0
+   ],
+   "n": 40,
+   "median_uncensored": 1.0,
+   "ci_uncensored": [
+    0.0,
+    3.5
+   ],
+   "n_uncensored": 28,
+   "g_first": 26,
+   "i_first": 3,
+   "sign_p": 1.5236437320709229e-05
+  },
+  "lag C-Gc (canon citations vs canon years, argmax)": {
+   "median": 6.0,
+   "ci": [
+    2.5,
+    8.0
+   ],
+   "n": 40,
+   "median_uncensored": 4.5,
+   "ci_uncensored": [
+    2.0,
+    7.0
+   ],
+   "n_uncensored": 32,
+   "g_first": 33,
+   "i_first": 5,
+   "sign_p": 4.255962267052382e-06
+  },
+  "lag (argmax) ~ start year, uncensored": {
+   "rho": 0.23,
+   "ci": [
+    -0.15,
+    0.57
+   ],
+   "drop_one": [
+    0.18,
+    0.33
+   ],
+   "p": 0.2003,
+   "n": 33
+  },
+  "lag (centroid) ~ start year, all": {
+   "rho": -0.19,
+   "ci": [
+    -0.48,
+    0.14
+   ],
+   "drop_one": [
+    -0.27,
+    -0.13
+   ],
+   "p": 0.2447,
+   "n": 40
+  },
+  "lag (centroid) ~ generative peak year, all": {
+   "rho": -0.34,
+   "ci": [
+    -0.6,
+    -0.02
+   ],
+   "drop_one": [
+    -0.4,
+    -0.29
+   ],
+   "p": 0.0344,
+   "n": 40
+  },
+  "lag (argmax) ~ start year, G peak <= 1994": {
+   "rho": 0.17,
+   "ci": [
+    -0.44,
+    0.7
+   ],
+   "drop_one": [
+    -0.01,
+    0.31
+   ],
+   "p": 0.5397,
+   "n": 16
+  },
+  "lag (centroid) ~ start year, G peak <= 1994": {
+   "rho": -0.07,
+   "ci": [
+    -0.59,
+    0.47
+   ],
+   "drop_one": [
+    -0.23,
+    0.06
+   ],
+   "p": 0.7865,
+   "n": 16
+  },
+  "lag by category": {
+   "medians": {
+    "Cybernetics & Systems": 8.908313841257495,
+    "Dynamics & Self-Organisation": 3.1718717154099068,
+    "Complex Systems": 5.638377920217295,
+    "Computational Modelling": 4.345257401802428,
+    "Mind & Cognition": 3.767306896049149,
+    "Living & Earth Systems": 5.660431500762115,
+    "Social & Relational Complexity": 7.276600152227729
+   },
+   "H": 9.444181184668992,
+   "p": 0.15009529075414135
+  },
+  "persistence I-G": {
+   "median": 0.18069577933157724,
+   "ci": [
+    0.10451138750580655,
+    0.3047679958312832
+   ],
+   "n": 30,
+   "higher": 30,
+   "p": 1.862645149230957e-09,
+   "median_a": 0.27219407237853,
+   "median_b": 0.04722449605366762
+  },
+  "persistence U-T": {
+   "median": 0.2656696697485962,
+   "ci": [
+    0.18174335580792184,
+    0.3238236576588332
+   ],
+   "n": 28,
+   "higher": 28,
+   "p": 7.450580596923828e-09,
+   "median_a": 0.4558189874200309,
+   "median_b": 0.14263929923940777
+  },
+  "persistence P-Gt": {
+   "median": 0.18376979264909615,
+   "ci": [
+    0.09422225503285495,
+    0.24460784815141823
+   ],
+   "n": 28,
+   "higher": 28,
+   "p": 7.450580596923828e-09,
+   "median_a": 0.3386565059503149,
+   "median_b": 0.11239537041450572
+  },
+  "uptake kept ~ years since generative peak": {
+   "rho": -0.86,
+   "ci": [
+    -0.92,
+    -0.72
+   ],
+   "drop_one": [
+    -0.89,
+    -0.85
+   ],
+   "p": 0.0,
+   "n": 40
+  },
+  "generativity kept ~ years since generative peak": {
+   "rho": -0.74,
+   "ci": [
+    -0.87,
+    -0.52
+   ],
+   "drop_one": [
+    -0.79,
+    -0.72
+   ],
+   "p": 0.0,
+   "n": 40
+  },
+  "uptake kept ~ years since uptake peak": {
+   "rho": -0.9,
+   "ci": [
+    -0.96,
+    -0.77
+   ],
+   "drop_one": [
+    -0.93,
+    -0.89
+   ],
+   "p": 0.0,
+   "n": 40
+  },
+  "uptake decay per decade": {
+   "median": -0.428653567675761,
+   "ci": [
+    -0.5158056877926285,
+    -0.3644956259541515
+   ],
+   "n": 26
+  },
+  "generativity decay per decade": {
+   "median": -0.8027148794252548,
+   "ci": [
+    -0.9569075069500476,
+    -0.6122648208254825
+   ],
+   "n": 30
+  },
+  "uptake decay per decade ~ uptake peak year": {
+   "rho": 0.1,
+   "ci": [
+    -0.37,
+    0.51
+   ],
+   "drop_one": [
+    0.01,
+    0.18
+   ],
+   "p": 0.6342,
+   "n": 26
+  },
+  "generative rise (emergence at 10 % to peak) ~ start year": {
+   "rho": -0.33,
+   "ci": [
+    -0.59,
+    -0.03
+   ],
+   "drop_one": [
+    -0.41,
+    -0.29
+   ],
+   "p": 0.0368,
+   "n": 40
+  },
+  "generative rise ~ start year, start <= 1990": {
+   "rho": -0.27,
+   "ci": [
+    -0.6,
+    0.11
+   ],
+   "drop_one": [
+    -0.38,
+    -0.21
+   ],
+   "p": 0.1582,
+   "n": 29
+  },
+  "uptake rise ~ start year, uncensored": {
+   "rho": -0.29,
+   "ci": [
+    -0.55,
+    0.02
+   ],
+   "drop_one": [
+    -0.38,
+    -0.25
+   ],
+   "p": 0.098,
+   "n": 33
+  },
+  "uptake growth, seed+3 to seed+13 (log) ~ start year": {
+   "rho": 0.26,
+   "ci": [
+    -0.09,
+    0.55
+   ],
+   "drop_one": [
+    0.2,
+    0.32
+   ],
+   "p": 0.1145,
+   "n": 39
+  },
+  "effective_number": {
+   "1960": {
+    "alive": 8,
+    "I": 1.9195111017939444,
+    "G": 2.006712679406504
+   },
+   "1961": {
+    "alive": 9,
+    "I": 2.0065565247257684,
+    "G": 2.0721502897203847
+   },
+   "1962": {
+    "alive": 9,
+    "I": 2.0961866052390334,
+    "G": 2.1338576043873783
+   },
+   "1963": {
+    "alive": 10,
+    "I": 2.2006965299721775,
+    "G": 2.3047170040748193
+   },
+   "1964": {
+    "alive": 10,
+    "I": 2.2860696601934434,
+    "G": 2.4826771663105944
+   },
+   "1965": {
+    "alive": 10,
+    "I": 2.3713559909484707,
+    "G": 2.737125556507299
+   },
+   "1966": {
+    "alive": 10,
+    "I": 2.462423082611061,
+    "G": 3.0515088028683177
+   },
+   "1967": {
+    "alive": 12,
+    "I": 2.5995403647872095,
+    "G": 3.6154721233100227
+   },
+   "1968": {
+    "alive": 14,
+    "I": 2.809757057319833,
+    "G": 4.1949070144148095
+   },
+   "1969": {
+    "alive": 14,
+    "I": 3.003493560355116,
+    "G": 4.541285239365527
+   },
+   "1970": {
+    "alive": 15,
+    "I": 3.248681778295022,
+    "G": 4.751588498263071
+   },
+   "1971": {
+    "alive": 15,
+    "I": 3.5155384899373354,
+    "G": 4.715163007074858
+   },
+   "1972": {
+    "alive": 18,
+    "I": 3.8554014171150444,
+    "G": 4.763643789104003
+   },
+   "1973": {
+    "alive": 20,
+    "I": 4.122911351434061,
+    "G": 4.610160468787781
+   },
+   "1974": {
+    "alive": 20,
+    "I": 4.321643079993709,
+    "G": 4.342239395229585
+   },
+   "1975": {
+    "alive": 21,
+    "I": 4.568029243053373,
+    "G": 4.176306854724141
+   },
+   "1976": {
+    "alive": 21,
+    "I": 4.707674352874351,
+    "G": 4.012553765126352
+   },
+   "1977": {
+    "alive": 22,
+    "I": 4.838138687791307,
+    "G": 3.9466533283015113
+   },
+   "1978": {
+    "alive": 22,
+    "I": 4.977319711782066,
+    "G": 3.9270388436527197
+   },
+   "1979": {
+    "alive": 22,
+    "I": 5.142978708792485,
+    "G": 3.9458380462524674
+   },
+   "1980": {
+    "alive": 22,
+    "I": 5.340937218884947,
+    "G": 4.0064710248568955
+   },
+   "1981": {
+    "alive": 22,
+    "I": 5.5633708084549,
+    "G": 4.082299696231336
+   },
+   "1982": {
+    "alive": 22,
+    "I": 5.800364820028764,
+    "G": 4.171605615953512
+   },
+   "1983": {
+    "alive": 22,
+    "I": 6.040684314266034,
+    "G": 4.3037619560125355
+   },
+   "1984": {
+    "alive": 22,
+    "I": 6.280561996047923,
+    "G": 4.499188674797742
+   },
+   "1985": {
+    "alive": 22,
+    "I": 6.51580493827384,
+    "G": 4.739318815577404
+   },
+   "1986": {
+    "alive": 24,
+    "I": 6.796629584890732,
+    "G": 5.18767823130115
+   },
+   "1987": {
+    "alive": 28,
+    "I": 7.175696505267578,
+    "G": 6.1328422308105095
+   },
+   "1988": {
+    "alive": 28,
+    "I": 7.439569395474131,
+    "G": 6.800161386493886
+   },
+   "1989": {
+    "alive": 28,
+    "I": 7.672247771389439,
+    "G": 7.422784067977667
+   },
+   "1990": {
+    "alive": 29,
+    "I": 7.901610590635654,
+    "G": 8.085348629204745
+   },
+   "1991": {
+    "alive": 30,
+    "I": 8.104535347624662,
+    "G": 8.79292050009357
+   },
+   "1992": {
+    "alive": 31,
+    "I": 8.328503512522152,
+    "G": 9.403780330738709
+   },
+   "1993": {
+    "alive": 31,
+    "I": 8.612971991974891,
+    "G": 9.940197570333655
+   },
+   "1994": {
+    "alive": 31,
+    "I": 8.985370860038904,
+    "G": 10.462725237095489
+   },
+   "1995": {
+    "alive": 32,
+    "I": 9.4975534647483,
+    "G": 11.243851094544626
+   },
+   "1996": {
+    "alive": 32,
+    "I": 10.106332248842083,
+    "G": 11.789101467570894
+   },
+   "1997": {
+    "alive": 33,
+    "I": 10.89933071735633,
+    "G": 12.379669128509265
+   },
+   "1998": {
+    "alive": 34,
+    "I": 11.931106516436135,
+    "G": 13.440875715839457
+   },
+   "1999": {
+    "alive": 36,
+    "I": 13.035178605949945,
+    "G": 14.463459417122332
+   },
+   "2000": {
+    "alive": 38,
+    "I": 14.276475244155263,
+    "G": 15.393022479730812
+   },
+   "2001": {
+    "alive": 38,
+    "I": 15.541067344607761,
+    "G": 15.91686183198916
+   },
+   "2002": {
+    "alive": 38,
+    "I": 16.739241203003257,
+    "G": 16.21940290458417
+   },
+   "2003": {
+    "alive": 38,
+    "I": 17.72699929085103,
+    "G": 16.354407346837267
+   },
+   "2004": {
+    "alive": 38,
+    "I": 18.414636674933217,
+    "G": 16.371464693097437
+   },
+   "2005": {
+    "alive": 39,
+    "I": 18.84822586492419,
+    "G": 16.68795077245827
+   },
+   "2006": {
+    "alive": 39,
+    "I": 19.084770269942297,
+    "G": 16.899780325895218
+   },
+   "2007": {
+    "alive": 39,
+    "I": 19.20905973462851,
+    "G": 17.154266303035083
+   },
+   "2008": {
+    "alive": 39,
+    "I": 19.249079138904158,
+    "G": 17.34962004563337
+   },
+   "2009": {
+    "alive": 39,
+    "I": 19.22050120022581,
+    "G": 17.528836299768592
+   },
+   "2010": {
+    "alive": 39,
+    "I": 19.13104091950506,
+    "G": 17.59277198050195
+   },
+   "2011": {
+    "alive": 39,
+    "I": 19.027462307910273,
+    "G": 17.502899077321377
+   },
+   "2012": {
+    "alive": 39,
+    "I": 18.9646860722123,
+    "G": 17.305397855623987
+   },
+   "2013": {
+    "alive": 39,
+    "I": 19.00391895464868,
+    "G": 17.04654646397428
+   },
+   "2014": {
+    "alive": 39,
+    "I": 19.185149648387586,
+    "G": 16.723812443715797
+   },
+   "2015": {
+    "alive": 40,
+    "I": 19.544487971922074,
+    "G": 16.997051743276216
+   },
+   "2016": {
+    "alive": 40,
+    "I": 20.024128211928126,
+    "G": 16.82316377987843
+   },
+   "2017": {
+    "alive": 40,
+    "I": 20.57698155298593,
+    "G": 16.694660791031392
+   },
+   "2018": {
+    "alive": 40,
+    "I": 21.12126204929238,
+    "G": 16.619030788088697
+   },
+   "2019": {
+    "alive": 40,
+    "I": 21.563769559867012,
+    "G": 16.543745144225113
+   },
+   "2020": {
+    "alive": 40,
+    "I": 21.864897580582166,
+    "G": 16.360529241927996
+   },
+   "2021": {
+    "alive": 40,
+    "I": 21.998451758881345,
+    "G": 16.056764433503137
+   },
+   "2022": {
+    "alive": 40,
+    "I": 21.977300509547867,
+    "G": 15.68287956538025
+   },
+   "2023": {
+    "alive": 40,
+    "I": 21.799289259005253,
+    "G": 15.338183004221023
+   },
+   "2024": {
+    "alive": 40,
+    "I": 21.592262572337688,
+    "G": 15.0786469137033
+   }
+  },
+  "leader by decade": {
+   "1960": [
+    "Operations Research & Systems Analysis",
+    0.5985771084947664
+   ],
+   "1970": [
+    "Operations Research & Systems Analysis",
+    0.39112119262974293
+   ],
+   "1980": [
+    "Phase Transitions & Critical Phenomena",
+    0.25518110997394877
+   ],
+   "1990": [
+    "Chaos Theory",
+    0.19581378158833757
+   ],
+   "2000": [
+    "Phase Transitions & Critical Phenomena",
+    0.11685313551973313
+   ],
+   "2010": [
+    "Network Science",
+    0.11188440067270256
+   ],
+   "2020": [
+    "Network Science",
+    0.08990073130810003
+   ]
+  },
+  "strong influences in (>= 7) ~ start year": {
+   "rho": 0.19,
+   "ci": [
+    -0.15,
+    0.49
+   ],
+   "drop_one": [
+    0.13,
+    0.25
+   ],
+   "p": 0.2294,
+   "n": 40
+  },
+  "strong influences in ~ uptake growth in first decade": {
+   "rho": 0.07,
+   "ci": [
+    -0.31,
+    0.42
+   ],
+   "drop_one": [
+    0.0,
+    0.15
+   ],
+   "p": 0.6659,
+   "n": 39
+  },
+  "founding strong influences ~ uptake growth in first decade": {
+   "rho": 0.16,
+   "ci": [
+    -0.21,
+    0.48
+   ],
+   "drop_one": [
+    0.1,
+    0.23
+   ],
+   "p": 0.3248,
+   "n": 39
+  },
+  "strong influences in ~ generative rise": {
+   "rho": -0.06,
+   "ci": [
+    -0.37,
+    0.26
+   ],
+   "drop_one": [
+    -0.13,
+    -0.01
+   ],
+   "p": 0.6905,
+   "n": 40
+  },
+  "strong influences in ~ log max I": {
+   "rho": -0.16,
+   "ci": [
+    -0.49,
+    0.16
+   ],
+   "drop_one": [
+    -0.24,
+    -0.11
+   ],
+   "p": 0.3114,
+   "n": 40
+  },
+  "strong influences out ~ log max I": {
+   "rho": 0.27,
+   "ci": [
+    -0.04,
+    0.54
+   ],
+   "drop_one": [
+    0.21,
+    0.33
+   ],
+   "p": 0.0976,
+   "n": 40
+  },
+  "strong influences out ~ log max G": {
+   "rho": 0.01,
+   "ci": [
+    -0.34,
+    0.33
+   ],
+   "drop_one": [
+    -0.05,
+    0.08
+   ],
+   "p": 0.9732,
+   "n": 40
+  },
+  "strong influences out ~ start year": {
+   "rho": -0.35,
+   "ci": [
+    -0.6,
+    -0.05
+   ],
+   "drop_one": [
+    -0.41,
+    -0.3
+   ],
+   "p": 0.0261,
+   "n": 40
+  },
+  "out-degree ~ log max I, both rank-residualised on start year": {
+   "rho": 0.12,
+   "ci": [
+    -0.19,
+    0.41
+   ],
+   "drop_one": [
+    0.06,
+    0.16
+   ],
+   "p": 0.4788,
+   "n": 40
+  }
+ },
+ "programmes": {
+  "1": {
+   "name": "Cybernetics",
+   "cat": "Cybernetics & Systems",
+   "start": 1943,
+   "lag": 17.0,
+   "lag_centroid": 8.908313841257495,
+   "censored": false,
+   "g_peak": 1950,
+   "i_peak": 1967,
+   "g_centroid": 1960.5458238008762,
+   "i_centroid": 1969.4541376421337,
+   "i_kept": 0.12522726556612307,
+   "g_kept": 0.038002608659827845,
+   "rise_g": 7.0,
+   "rise_i": 21.0,
+   "emerge_g": 1943.0,
+   "growth_i_first_decade": 0.958490104140776,
+   "i_share_peak": 0.26805507586362326,
+   "n_strong_in": 2,
+   "n_strong_out": 5
+  },
+  "4": {
+   "name": "General Systems Theory",
+   "cat": "Cybernetics & Systems",
+   "start": 1949,
+   "lag": 0.0,
+   "lag_centroid": 7.729109237906641,
+   "censored": false,
+   "g_peak": 1974,
+   "i_peak": 1974,
+   "g_centroid": 1966.605911502367,
+   "i_centroid": 1974.3350207402736,
+   "i_kept": 0.07584765886705541,
+   "g_kept": 0.00962913219100118,
+   "rise_g": 25.0,
+   "rise_i": 25.0,
+   "emerge_g": 1949.0,
+   "growth_i_first_decade": 0.24720756155499346,
+   "i_share_peak": 0.05209263353915121,
+   "n_strong_in": 0,
+   "n_strong_out": 1
+  },
+  "5": {
+   "name": "Systems Thinking",
+   "cat": "Cybernetics & Systems",
+   "start": 1968,
+   "lag": 4.0,
+   "lag_centroid": 11.217502552535052,
+   "censored": false,
+   "g_peak": 1992,
+   "i_peak": 1996,
+   "g_centroid": 1992.8768423208892,
+   "i_centroid": 2004.0943448734242,
+   "i_kept": 0.4699210003718906,
+   "g_kept": 0.2317606466407773,
+   "rise_g": 24.0,
+   "rise_i": 31.0,
+   "emerge_g": 1968.0,
+   "growth_i_first_decade": 0.16217850818480162,
+   "i_share_peak": 0.05090340849203392,
+   "n_strong_in": 3,
+   "n_strong_out": 0
+  },
+  "6": {
+   "name": "System Dynamics",
+   "cat": "Cybernetics & Systems",
+   "start": 1956,
+   "lag": 2.0,
+   "lag_centroid": 18.266649140751724,
+   "censored": false,
+   "g_peak": 1974,
+   "i_peak": 1976,
+   "g_centroid": 1979.4165244200497,
+   "i_centroid": 1997.6831735608014,
+   "i_kept": 0.6035288120075942,
+   "g_kept": 0.10665567775192755,
+   "rise_g": 13.0,
+   "rise_i": 7.0,
+   "emerge_g": 1961.0,
+   "growth_i_first_decade": 6.131776337182003,
+   "i_share_peak": 0.03044108530103431,
+   "n_strong_in": 1,
+   "n_strong_out": 1
+  },
+  "7": {
+   "name": "Complexity Science",
+   "cat": "Complex Systems",
+   "start": 1972,
+   "lag": 4.0,
+   "lag_centroid": 9.456952189646472,
+   "censored": false,
+   "g_peak": 1996,
+   "i_peak": 2000,
+   "g_centroid": 1994.9977714309575,
+   "i_centroid": 2004.454723620604,
+   "i_kept": 0.411239507877971,
+   "g_kept": 0.11313807907159519,
+   "rise_g": 24.0,
+   "rise_i": 30.0,
+   "emerge_g": 1972.0,
+   "growth_i_first_decade": 0.353292512487191,
+   "i_share_peak": 0.05186502026299293,
+   "n_strong_in": 1,
+   "n_strong_out": 3
+  },
+  "8": {
+   "name": "Chaos Theory",
+   "cat": "Dynamics & Self-Organisation",
+   "start": 1975,
+   "lag": 2.0,
+   "lag_centroid": 2.155985143925591,
+   "censored": false,
+   "g_peak": 1990,
+   "i_peak": 1992,
+   "g_centroid": 1989.347665723935,
+   "i_centroid": 1991.5036508678606,
+   "i_kept": 0.21757690318775044,
+   "g_kept": 0.13162721389345178,
+   "rise_g": 13.0,
+   "rise_i": 15.0,
+   "emerge_g": 1977.0,
+   "growth_i_first_decade": 1.6606489483889662,
+   "i_share_peak": 0.2167720397875168,
+   "n_strong_in": 1,
+   "n_strong_out": 2
+  },
+  "9": {
+   "name": "Complex Adaptive Systems",
+   "cat": "Complex Systems",
+   "start": 1986,
+   "lag": 14.0,
+   "lag_centroid": 9.305816418760742,
+   "censored": false,
+   "g_peak": 1998,
+   "i_peak": 2012,
+   "g_centroid": 1999.9376495690103,
+   "i_centroid": 2009.243465987771,
+   "i_kept": 0.42769190160559534,
+   "g_kept": 0.04310624038483707,
+   "rise_g": 11.0,
+   "rise_i": 41.0,
+   "emerge_g": 1987.0,
+   "growth_i_first_decade": 1.7480965413361114,
+   "i_share_peak": 0.03250103832681366,
+   "n_strong_in": 1,
+   "n_strong_out": 3
+  },
+  "10": {
+   "name": "Network Science",
+   "cat": "Complex Systems",
+   "start": 1998,
+   "lag": 10.0,
+   "lag_centroid": 4.7193988904864455,
+   "censored": false,
+   "g_peak": 2004,
+   "i_peak": 2014,
+   "g_centroid": 2008.7323567176265,
+   "i_centroid": 2013.451755608113,
+   "i_kept": 0.5583143320173851,
+   "g_kept": 0.35008048148040527,
+   "rise_g": 6.0,
+   "rise_i": 15.0,
+   "emerge_g": 1998.0,
+   "growth_i_first_decade": 1.1809690975816673,
+   "i_share_peak": 0.1192121284910733,
+   "n_strong_in": 0,
+   "n_strong_out": 0
+  },
+  "11": {
+   "name": "Agent-Based Modelling",
+   "cat": "Computational Modelling",
+   "start": 1990,
+   "lag": 12.0,
+   "lag_centroid": 4.345257401802428,
+   "censored": false,
+   "g_peak": 2000,
+   "i_peak": 2012,
+   "g_centroid": 2008.1783373904673,
+   "i_centroid": 2012.5235947922697,
+   "i_kept": 0.6471984076813374,
+   "g_kept": 0.5055202399894052,
+   "rise_g": 10.0,
+   "rise_i": 18.0,
+   "emerge_g": 1990.0,
+   "growth_i_first_decade": 2.160557850109015,
+   "i_share_peak": 0.06946922149357732,
+   "n_strong_in": 1,
+   "n_strong_out": 1
+  },
+  "12": {
+   "name": "Active Inference",
+   "cat": "Mind & Cognition",
+   "start": 2005,
+   "lag": 11.0,
+   "lag_centroid": 5.617887330220128,
+   "censored": true,
+   "g_peak": 2013,
+   "i_peak": 2024,
+   "g_centroid": 2015.6752803949569,
+   "i_centroid": 2021.293167725177,
+   "i_kept": 1.0,
+   "g_kept": 0.6797690794029358,
+   "rise_g": 8.0,
+   "rise_i": 14.0,
+   "emerge_g": 2005.0,
+   "growth_i_first_decade": 2.372823973606318,
+   "i_share_peak": 0.02721268856756089,
+   "n_strong_in": 4,
+   "n_strong_out": 1
+  },
+  "13": {
+   "name": "Second-order Cybernetics",
+   "cat": "Cybernetics & Systems",
+   "start": 1968,
+   "lag": 29.0,
+   "lag_centroid": 28.399031008409338,
+   "censored": false,
+   "g_peak": 1976,
+   "i_peak": 2005,
+   "g_centroid": 1975.096216936697,
+   "i_centroid": 2003.4952479451063,
+   "i_kept": 0.2401824204997507,
+   "g_kept": 0.019645444971533792,
+   "rise_g": 8.0,
+   "rise_i": 32.0,
+   "emerge_g": 1968.0,
+   "growth_i_first_decade": 1.9132539625112077,
+   "i_share_peak": 0.0042772707957254566,
+   "n_strong_in": 1,
+   "n_strong_out": 1
+  },
+  "14": {
+   "name": "Social Systems Theory",
+   "cat": "Cybernetics & Systems",
+   "start": 1951,
+   "lag": -23.0,
+   "lag_centroid": -6.608444718793862,
+   "censored": false,
+   "g_peak": 1995,
+   "i_peak": 1972,
+   "g_centroid": 1985.8689558528745,
+   "i_centroid": 1979.2605111340806,
+   "i_kept": 0.15365007588517515,
+   "g_kept": 0.06847383824914229,
+   "rise_g": 44.0,
+   "rise_i": 23.0,
+   "emerge_g": 1951.0,
+   "growth_i_first_decade": -0.31017130718894315,
+   "i_share_peak": 0.025594565387954623,
+   "n_strong_in": 2,
+   "n_strong_out": 0
+  },
+  "16": {
+   "name": "Bayesian Brain",
+   "cat": "Mind & Cognition",
+   "start": 1995,
+   "lag": 14.0,
+   "lag_centroid": 7.376044841087605,
+   "censored": true,
+   "g_peak": 2006,
+   "i_peak": 2020,
+   "g_centroid": 2005.535802918566,
+   "i_centroid": 2012.9118477596537,
+   "i_kept": 0.9114597008951982,
+   "g_kept": 0.24266887964478676,
+   "rise_g": 11.0,
+   "rise_i": 29.0,
+   "emerge_g": 1995.0,
+   "growth_i_first_decade": 0.7219972387091901,
+   "i_share_peak": 0.00775979680740468,
+   "n_strong_in": 0,
+   "n_strong_out": 2
+  },
+  "17": {
+   "name": "Self-Organisation Theory",
+   "cat": "Dynamics & Self-Organisation",
+   "start": 1967,
+   "lag": 7.0,
+   "lag_centroid": 5.48506702693885,
+   "censored": false,
+   "g_peak": 1977,
+   "i_peak": 1984,
+   "g_centroid": 1978.4863689972003,
+   "i_centroid": 1983.9714360241392,
+   "i_kept": 0.10593857346321917,
+   "g_kept": 0.009205554923216942,
+   "rise_g": 10.0,
+   "rise_i": 15.0,
+   "emerge_g": 1967.0,
+   "growth_i_first_decade": 1.468777371011548,
+   "i_share_peak": 0.0625905548134008,
+   "n_strong_in": 2,
+   "n_strong_out": 1
+  },
+  "18": {
+   "name": "Predictive Processing",
+   "cat": "Mind & Cognition",
+   "start": 1999,
+   "lag": 4.0,
+   "lag_centroid": 1.3458294857798592,
+   "censored": true,
+   "g_peak": 2016,
+   "i_peak": 2020,
+   "g_centroid": 2017.6773268067768,
+   "i_centroid": 2019.0231562925567,
+   "i_kept": 0.9508458616478497,
+   "g_kept": 0.5955352828314905,
+   "rise_g": 15.0,
+   "rise_i": 16.0,
+   "emerge_g": 2001.0,
+   "growth_i_first_decade": 1.6404833414637818,
+   "i_share_peak": 0.021108629891604044,
+   "n_strong_in": 1,
+   "n_strong_out": 1
+  },
+  "22": {
+   "name": "Phase Transitions & Critical Phenomena",
+   "cat": "Dynamics & Self-Organisation",
+   "start": 1935,
+   "lag": 0.0,
+   "lag_centroid": 4.6339087260269025,
+   "censored": false,
+   "g_peak": 1979,
+   "i_peak": 1979,
+   "g_centroid": 1978.9983285971114,
+   "i_centroid": 1983.6322373231383,
+   "i_kept": 0.17362334514847919,
+   "g_kept": 0.09307687655082979,
+   "rise_g": 44.0,
+   "rise_i": 18.0,
+   "emerge_g": 1935.0,
+   "growth_i_first_decade": 0.07917897868804138,
+   "i_share_peak": 0.2856739246774205,
+   "n_strong_in": 1,
+   "n_strong_out": 1
+  },
+  "24": {
+   "name": "Catastrophe Theory",
+   "cat": "Dynamics & Self-Organisation",
+   "start": 1970,
+   "lag": 1.0,
+   "lag_centroid": 2.497442201386093,
+   "censored": false,
+   "g_peak": 1978,
+   "i_peak": 1979,
+   "g_centroid": 1978.4357984403011,
+   "i_centroid": 1980.9332406416872,
+   "i_kept": 0.06115456030693803,
+   "g_kept": 0.0052178893202222965,
+   "rise_g": 7.0,
+   "rise_i": 7.0,
+   "emerge_g": 1971.0,
+   "growth_i_first_decade": 0.8939989599047828,
+   "i_share_peak": 0.03731348293825737,
+   "n_strong_in": 1,
+   "n_strong_out": 0
+  },
+  "26": {
+   "name": "Cellular Automata",
+   "cat": "Computational Modelling",
+   "start": 1960,
+   "lag": 5.0,
+   "lag_centroid": 8.772646639739833,
+   "censored": false,
+   "g_peak": 1989,
+   "i_peak": 1994,
+   "g_centroid": 1992.270386101412,
+   "i_centroid": 2001.0430327411518,
+   "i_kept": 0.30420572425730935,
+   "g_kept": 0.10656256909169694,
+   "rise_g": 27.0,
+   "rise_i": 26.0,
+   "emerge_g": 1962.0,
+   "growth_i_first_decade": 1.756977427155116,
+   "i_share_peak": 0.05807129444715693,
+   "n_strong_in": 0,
+   "n_strong_out": 1
+  },
+  "27": {
+   "name": "Artificial Life",
+   "cat": "Computational Modelling",
+   "start": 1987,
+   "lag": 3.0,
+   "lag_centroid": 4.265719259420393,
+   "censored": false,
+   "g_peak": 1994,
+   "i_peak": 1997,
+   "g_centroid": 1996.4701805257857,
+   "i_centroid": 2000.7358997852061,
+   "i_kept": 0.16363250819410902,
+   "g_kept": 0.05134275172249816,
+   "rise_g": 7.0,
+   "rise_i": 11.0,
+   "emerge_g": 1987.0,
+   "growth_i_first_decade": 0.8760130503486384,
+   "i_share_peak": 0.03147513337167922,
+   "n_strong_in": 1,
+   "n_strong_out": 0
+  },
+  "28": {
+   "name": "Self-Organised Criticality",
+   "cat": "Dynamics & Self-Organisation",
+   "start": 1987,
+   "lag": 1.0,
+   "lag_centroid": 3.1718717154099068,
+   "censored": false,
+   "g_peak": 1997,
+   "i_peak": 1998,
+   "g_centroid": 1995.5255864149037,
+   "i_centroid": 1998.6974581303136,
+   "i_kept": 0.18102391232516904,
+   "g_kept": 0.02597377242681283,
+   "rise_g": 10.0,
+   "rise_i": 11.0,
+   "emerge_g": 1987.0,
+   "growth_i_first_decade": 0.7149124725563148,
+   "i_share_peak": 0.028315849244851424,
+   "n_strong_in": 1,
+   "n_strong_out": 0
+  },
+  "29": {
+   "name": "Autopoiesis & Enactivism",
+   "cat": "Mind & Cognition",
+   "start": 1972,
+   "lag": -5.0,
+   "lag_centroid": 2.289754071893185,
+   "censored": false,
+   "g_peak": 2011,
+   "i_peak": 2006,
+   "g_centroid": 2004.944343534608,
+   "i_centroid": 2007.234097606501,
+   "i_kept": 0.5656061777718568,
+   "g_kept": 0.2523998626566634,
+   "rise_g": 39.0,
+   "rise_i": 25.0,
+   "emerge_g": 1972.0,
+   "growth_i_first_decade": 1.930627625616159,
+   "i_share_peak": 0.028394850294489248,
+   "n_strong_in": 0,
+   "n_strong_out": 2
+  },
+  "31": {
+   "name": "Evolutionary Game Theory",
+   "cat": "Complex Systems",
+   "start": 1973,
+   "lag": -21.0,
+   "lag_centroid": 3.1789678832558366,
+   "censored": false,
+   "g_peak": 2024,
+   "i_peak": 2003,
+   "g_centroid": 2000.002605468664,
+   "i_centroid": 2003.1815733519197,
+   "i_kept": 0.7997343399847472,
+   "g_kept": 1.0,
+   "rise_g": 51.0,
+   "rise_i": 27.0,
+   "emerge_g": 1973.0,
+   "growth_i_first_decade": 1.7575286072492309,
+   "i_share_peak": 0.044849495488760854,
+   "n_strong_in": 1,
+   "n_strong_out": 0
+  },
+  "32": {
+   "name": "Resilience Thinking",
+   "cat": "Living & Earth Systems",
+   "start": 1973,
+   "lag": 11.0,
+   "lag_centroid": 9.122822985747462,
+   "censored": false,
+   "g_peak": 2005,
+   "i_peak": 2016,
+   "g_centroid": 2005.7741426049113,
+   "i_centroid": 2014.8969655906587,
+   "i_kept": 0.7793143577428983,
+   "g_kept": 0.1563743297072607,
+   "rise_g": 32.0,
+   "rise_i": 41.0,
+   "emerge_g": 1973.0,
+   "growth_i_first_decade": -0.5952105190761603,
+   "i_share_peak": 0.028940352229122227,
+   "n_strong_in": 3,
+   "n_strong_out": 1
+  },
+  "33": {
+   "name": "Complexity Economics",
+   "cat": "Complex Systems",
+   "start": 1987,
+   "lag": 3.0,
+   "lag_centroid": 2.921543485565053,
+   "censored": false,
+   "g_peak": 2001,
+   "i_peak": 2004,
+   "g_centroid": 2002.2453921538736,
+   "i_centroid": 2005.1669356394386,
+   "i_kept": 0.22361292743568384,
+   "g_kept": 0.22180224676544075,
+   "rise_g": 13.0,
+   "rise_i": 13.0,
+   "emerge_g": 1988.0,
+   "growth_i_first_decade": 2.20845617895883,
+   "i_share_peak": 0.0251546231825477,
+   "n_strong_in": 2,
+   "n_strong_out": 0
+  },
+  "37": {
+   "name": "Operations Research & Systems Analysis",
+   "cat": "Cybernetics & Systems",
+   "start": 1950,
+   "lag": 8.0,
+   "lag_centroid": 2.076201262165796,
+   "censored": false,
+   "g_peak": 1960,
+   "i_peak": 1968,
+   "g_centroid": 1966.6011003992533,
+   "i_centroid": 1968.677301661419,
+   "i_kept": 0.06490686247007932,
+   "g_kept": 0.019870980988933962,
+   "rise_g": 10.0,
+   "rise_i": 21.0,
+   "emerge_g": 1950.0,
+   "growth_i_first_decade": 0.760912477215221,
+   "i_share_peak": 0.6906774471777105,
+   "n_strong_in": 0,
+   "n_strong_out": 1
+  },
+  "38": {
+   "name": "Systems Ecology",
+   "cat": "Living & Earth Systems",
+   "start": 1953,
+   "lag": 5.0,
+   "lag_centroid": 9.200285270376298,
+   "censored": false,
+   "g_peak": 1971,
+   "i_peak": 1976,
+   "g_centroid": 1969.2974335533625,
+   "i_centroid": 1978.4977188237388,
+   "i_kept": 0.11341720672789513,
+   "g_kept": 0.04179060442038235,
+   "rise_g": 18.0,
+   "rise_i": 19.0,
+   "emerge_g": 1953.0,
+   "growth_i_first_decade": 1.1868557540667546,
+   "i_share_peak": 0.030435566890511866,
+   "n_strong_in": 0,
+   "n_strong_out": 1
+  },
+  "39": {
+   "name": "Diverse Intelligence",
+   "cat": "Mind & Cognition",
+   "start": 2015,
+   "lag": 0.0,
+   "lag_centroid": 0.42847265251589306,
+   "censored": true,
+   "g_peak": 2024,
+   "i_peak": 2024,
+   "g_centroid": 2021.375006247214,
+   "i_centroid": 2021.80347889973,
+   "i_kept": 1.0,
+   "g_kept": 1.0,
+   "rise_g": 9.0,
+   "rise_i": 12.0,
+   "emerge_g": 2015.0,
+   "growth_i_first_decade": NaN,
+   "i_share_peak": 0.002861586385343325,
+   "n_strong_in": 2,
+   "n_strong_out": 0
+  },
+  "40": {
+   "name": "Symbiogenesis & Holobiont Biology",
+   "cat": "Living & Earth Systems",
+   "start": 1967,
+   "lag": 2.0,
+   "lag_centroid": 1.9875346889439243,
+   "censored": false,
+   "g_peak": 2017,
+   "i_peak": 2019,
+   "g_centroid": 2016.9209225587633,
+   "i_centroid": 2018.9084572477072,
+   "i_kept": 0.8633976951509515,
+   "g_kept": 0.2822769691798937,
+   "rise_g": 50.0,
+   "rise_i": 94.0,
+   "emerge_g": 1967.0,
+   "growth_i_first_decade": -0.2141071936393072,
+   "i_share_peak": 0.01926013352892386,
+   "n_strong_in": 0,
+   "n_strong_out": 1
+  },
+  "41": {
+   "name": "Gaia Theory",
+   "cat": "Living & Earth Systems",
+   "start": 1972,
+   "lag": 9.0,
+   "lag_centroid": 6.140143241482974,
+   "censored": false,
+   "g_peak": 1983,
+   "i_peak": 1992,
+   "g_centroid": 1988.478968333415,
+   "i_centroid": 1994.619111574898,
+   "i_kept": 0.19075527851594232,
+   "g_kept": 0.02700687501840026,
+   "rise_g": 11.0,
+   "rise_i": 12.0,
+   "emerge_g": 1972.0,
+   "growth_i_first_decade": 2.2227937672077522,
+   "i_share_peak": 0.017602893289962732,
+   "n_strong_in": 2,
+   "n_strong_out": 0
+  },
+  "43": {
+   "name": "Planetary Boundaries & Tipping Points",
+   "cat": "Living & Earth Systems",
+   "start": 2000,
+   "lag": -1.0,
+   "lag_centroid": -0.923695838219146,
+   "censored": true,
+   "g_peak": 2024,
+   "i_peak": 2023,
+   "g_centroid": 2021.377582710044,
+   "i_centroid": 2020.4538868718248,
+   "i_kept": 0.9948042256691757,
+   "g_kept": 1.0,
+   "rise_g": 24.0,
+   "rise_i": 14.0,
+   "emerge_g": 2000.0,
+   "growth_i_first_decade": 3.507735312286038,
+   "i_share_peak": 0.05733302445711664,
+   "n_strong_in": 3,
+   "n_strong_out": 0
+  },
+  "44": {
+   "name": "Ecological Anthropology",
+   "cat": "Living & Earth Systems",
+   "start": 1963,
+   "lag": 5.0,
+   "lag_centroid": 5.1807197600412564,
+   "censored": false,
+   "g_peak": 1970,
+   "i_peak": 1975,
+   "g_centroid": 1974.9723202374119,
+   "i_centroid": 1980.153039997453,
+   "i_kept": 0.12510021254631337,
+   "g_kept": 0.006338790007354333,
+   "rise_g": 7.0,
+   "rise_i": 14.0,
+   "emerge_g": 1963.0,
+   "growth_i_first_decade": 1.2052649652660499,
+   "i_share_peak": 0.015482121767273182,
+   "n_strong_in": 1,
+   "n_strong_out": 0
+  },
+  "45": {
+   "name": "Actor-Network Theory",
+   "cat": "Social & Relational Complexity",
+   "start": 1986,
+   "lag": 17.0,
+   "lag_centroid": 10.867400436618937,
+   "censored": false,
+   "g_peak": 1993,
+   "i_peak": 2010,
+   "g_centroid": 2000.0515210581575,
+   "i_centroid": 2010.9189214947764,
+   "i_kept": 0.6352098859234362,
+   "g_kept": 0.2648833560268806,
+   "rise_g": 7.0,
+   "rise_i": 21.0,
+   "emerge_g": 1986.0,
+   "growth_i_first_decade": 1.6961402051328696,
+   "i_share_peak": 0.04082956737904843,
+   "n_strong_in": 0,
+   "n_strong_out": 2
+  },
+  "46": {
+   "name": "More-than-Human Anthropology",
+   "cat": "Social & Relational Complexity",
+   "start": 2000,
+   "lag": 6.0,
+   "lag_centroid": 4.973934467987419,
+   "censored": true,
+   "g_peak": 2015,
+   "i_peak": 2021,
+   "g_centroid": 2014.9873180969892,
+   "i_centroid": 2019.9612525649766,
+   "i_kept": 0.9163176155429972,
+   "g_kept": 0.2679980456432078,
+   "rise_g": 15.0,
+   "rise_i": 16.0,
+   "emerge_g": 2000.0,
+   "growth_i_first_decade": 1.5363606824756644,
+   "i_share_peak": 0.039434508912975,
+   "n_strong_in": 1,
+   "n_strong_out": 0
+  },
+  "47": {
+   "name": "Assemblage Theory & New Materialism",
+   "cat": "Social & Relational Complexity",
+   "start": 1997,
+   "lag": 10.0,
+   "lag_centroid": 9.289127708587785,
+   "censored": true,
+   "g_peak": 2010,
+   "i_peak": 2020,
+   "g_centroid": 2009.765899970715,
+   "i_centroid": 2019.0550276793028,
+   "i_kept": 0.876493803048951,
+   "g_kept": 0.22926227295017695,
+   "rise_g": 13.0,
+   "rise_i": 20.0,
+   "emerge_g": 1997.0,
+   "growth_i_first_decade": 1.1302249650502065,
+   "i_share_peak": 0.0497666719437722,
+   "n_strong_in": 1,
+   "n_strong_out": 0
+  },
+  "48": {
+   "name": "General & Critical Complexity",
+   "cat": "Social & Relational Complexity",
+   "start": 1977,
+   "lag": 6.0,
+   "lag_centroid": 10.749560221035608,
+   "censored": false,
+   "g_peak": 2002,
+   "i_peak": 2008,
+   "g_centroid": 2000.1437614689848,
+   "i_centroid": 2010.8933216900205,
+   "i_kept": 0.8321146881949142,
+   "g_kept": 0.010457294840582847,
+   "rise_g": 25.0,
+   "rise_i": 23.0,
+   "emerge_g": 1977.0,
+   "growth_i_first_decade": 1.231997558291345,
+   "i_share_peak": 0.0037766439514981915,
+   "n_strong_in": 2,
+   "n_strong_out": 1
+  },
+  "49": {
+   "name": "Complexity Sociology",
+   "cat": "Social & Relational Complexity",
+   "start": 1992,
+   "lag": -1.0,
+   "lag_centroid": 7.276600152227729,
+   "censored": false,
+   "g_peak": 2007,
+   "i_peak": 2006,
+   "g_centroid": 2004.1051122410522,
+   "i_centroid": 2011.38171239328,
+   "i_kept": 0.5321432285965468,
+   "g_kept": 0.013697572708605549,
+   "rise_g": 15.0,
+   "rise_i": 11.0,
+   "emerge_g": 1992.0,
+   "growth_i_first_decade": 2.047158707562779,
+   "i_share_peak": 0.001678164729564979,
+   "n_strong_in": 0,
+   "n_strong_out": 0
+  },
+  "50": {
+   "name": "Complexity & Organisation",
+   "cat": "Social & Relational Complexity",
+   "start": 1991,
+   "lag": 5.0,
+   "lag_centroid": 6.982437168974911,
+   "censored": false,
+   "g_peak": 1999,
+   "i_peak": 2004,
+   "g_centroid": 1999.8004225299396,
+   "i_centroid": 2006.7828596989145,
+   "i_kept": 0.35276067416304335,
+   "g_kept": 0.04132611130685263,
+   "rise_g": 8.0,
+   "rise_i": 11.0,
+   "emerge_g": 1991.0,
+   "growth_i_first_decade": 1.7223078649682664,
+   "i_share_peak": 0.01255543607172887,
+   "n_strong_in": 2,
+   "n_strong_out": 0
+  },
+  "51": {
+   "name": "Cynefin & Anthro-complexity",
+   "cat": "Social & Relational Complexity",
+   "start": 1999,
+   "lag": 15.0,
+   "lag_centroid": 6.7033617351810335,
+   "censored": false,
+   "g_peak": 2004,
+   "i_peak": 2019,
+   "g_centroid": 2006.6115077557163,
+   "i_centroid": 2013.3148694908973,
+   "i_kept": 0.7286994679849541,
+   "g_kept": 0.2667790623452133,
+   "rise_g": 5.0,
+   "rise_i": 20.0,
+   "emerge_g": 1999.0,
+   "growth_i_first_decade": 0.5064305427209179,
+   "i_share_peak": 0.0018940243859373294,
+   "n_strong_in": 1,
+   "n_strong_out": 0
+  },
+  "52": {
+   "name": "Commons & Polycentric Governance",
+   "cat": "Complex Systems",
+   "start": 1961,
+   "lag": -5.0,
+   "lag_centroid": 6.557356949948144,
+   "censored": false,
+   "g_peak": 2011,
+   "i_peak": 2006,
+   "g_centroid": 2003.2186917999893,
+   "i_centroid": 2009.7760487499374,
+   "i_kept": 0.683606490747502,
+   "g_kept": 0.24879633010378163,
+   "rise_g": 50.0,
+   "rise_i": 37.0,
+   "emerge_g": 1961.0,
+   "growth_i_first_decade": 3.877674254874852,
+   "i_share_peak": 0.03249870984936718,
+   "n_strong_in": 1,
+   "n_strong_out": 1
+  },
+  "53": {
+   "name": "Dynamic Systems Approach to Development",
+   "cat": "Mind & Cognition",
+   "start": 1987,
+   "lag": 7.0,
+   "lag_centroid": 5.244859720205113,
+   "censored": false,
+   "g_peak": 1995,
+   "i_peak": 2002,
+   "g_centroid": 1997.451840525463,
+   "i_centroid": 2002.6967002456681,
+   "i_kept": 0.38565631335937944,
+   "g_kept": 0.028960713173170543,
+   "rise_g": 8.0,
+   "rise_i": 17.0,
+   "emerge_g": 1987.0,
+   "growth_i_first_decade": 0.8236842944725941,
+   "i_share_peak": 0.009189442886618033,
+   "n_strong_in": 2,
+   "n_strong_out": 0
+  }
+ }
+}

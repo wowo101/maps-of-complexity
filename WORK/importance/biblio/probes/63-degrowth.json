@@ -1,0 +1,712 @@
+{
+ "programme": "63",
+ "query_version": 1,
+ "query": "(\"ecological economics\" OR \"ecological economist\" OR \"ecological economists\" OR \"steady-state economy\" OR \"steady-state economics\" OR \"uneconomic growth\" OR \"biophysical economics\" OR (\"entropy law\" AND Georgescu-Roegen) OR (bioeconomics AND Georgescu-Roegen) OR (\"strong sustainability\" AND \"natural capital\")) NOT (emergy OR \"internet web services\" OR \"comprehensive dictionary brings together\")",
+ "terms": "degrowth",
+ "missed_query": "(degrowth) NOT ((\"ecological economics\" OR \"ecological economist\" OR \"ecological economists\" OR \"steady-state economy\" OR \"steady-state economics\" OR \"uneconomic growth\" OR \"biophysical economics\" OR (\"entropy law\" AND Georgescu-Roegen) OR (bioeconomics AND Georgescu-Roegen) OR (\"strong sustainability\" AND \"natural capital\")) OR (emergy OR \"internet web services\" OR \"comprehensive dictionary brings together\"))",
+ "counts": {
+  "terms": 4353,
+  "overlap": 231
+ },
+ "samples": {
+  "missed_all": [
+   {
+    "id": "W4321180794",
+    "year": 2023,
+    "title": "Degrowth-oriented organisational value creation: A systematic literature review of case studies",
+    "topic": "Sustainability and Innovation in Business",
+    "field": "Business, Management and Accounting",
+    "keywords": [
+     "degrowth",
+     "stakeholder value",
+     "organizational change",
+     "socio-economic change",
+     "theoretical propositions"
+    ]
+   },
+   {
+    "id": "W4413616663",
+    "year": 2016,
+    "title": "Time for degrowth: to save the planet, we must shrink the economy",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "degrowth",
+     "planetary sustainability",
+     "ecological limits",
+     "economic growth critique",
+     "climate change"
+    ]
+   },
+   {
+    "id": "W3215350556",
+    "year": 2020,
+    "title": "Degrowth Dilemmas: Analysing the discourse of movement advocates in the debate on growth",
+    "topic": "Social Sciences and Humanities",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "degrowth movement",
+     "movement discourse",
+     "framing",
+     "collective identity"
+    ]
+   },
+   {
+    "id": "W2982285045",
+    "year": 2019,
+    "title": "Incomplete Ecological Futures",
+    "topic": "Sustainable Development and Environmental Management",
+    "field": "Environmental Science",
+    "keywords": [
+     "scenario planning",
+     "environmental politics",
+     "environmental Kuznets curve",
+     "degrowth",
+     "ecomodernism"
+    ]
+   },
+   {
+    "id": "W4396499108",
+    "year": 2021,
+    "title": "Living the Good Life in a Non-Growth World — The Talk Version",
+    "topic": "Economic and Social Issues",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "hierarchy",
+     "good life",
+     "social hierarchy",
+     "equitable society"
+    ]
+   },
+   {
+    "id": "W4386255732",
+    "year": 2023,
+    "title": "Fair vs. fake touristic degrowth",
+    "topic": "Diverse Aspects of Tourism Research",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "overtourism",
+     "mass tourism",
+     "quality tourism",
+     "socio-environmental justice"
+    ]
+   },
+   {
+    "id": "W4390728913",
+    "year": 2023,
+    "title": "La ciudad participativa. Formas de trabajo colaborativo aplicadas a la planificación urbana : los casos de las ciudades menguantes americanas: Baltimore, Detroit y Filadelfia",
+    "topic": "Urbanization and City Planning",
+    "field": "Social Sciences",
+    "keywords": [
+     "collaborative planning",
+     "participatory planning",
+     "urban depopulation",
+     "urban decline",
+     "citizen participation"
+    ]
+   },
+   {
+    "id": "W4404329139",
+    "year": 2024,
+    "title": "The cost of heating",
+    "topic": "Climate Change Policy and Economics",
+    "field": "Economics, Econometrics and Finance",
+    "keywords": [
+     "climate change",
+     "economic development",
+     "democracy",
+     "democratic backsliding",
+     "economic recession"
+    ]
+   },
+   {
+    "id": "W2126156702",
+    "year": 2013,
+    "title": "Towards Degrowth: Alternate Logics in Fostering Sustainability",
+    "topic": "Environmental Sustainability in Business",
+    "field": "Business, Management and Accounting",
+    "keywords": [
+     "degrowth",
+     "sustainable business management",
+     "growth imperative",
+     "capitalism",
+     "resource consumption"
+    ]
+   },
+   {
+    "id": "W4213337712",
+    "year": 2022,
+    "title": "Toward Degrowth: Worker Power, Surveillance Abolition, and Climate Justice at Amazon",
+    "topic": "Digital Economy and Work Transformation",
+    "field": "Social Sciences",
+    "keywords": [
+     "Amazon",
+     "degrowth",
+     "workers' power",
+     "climate justice",
+     "diesel exhaust"
+    ]
+   },
+   {
+    "id": "W4232645339",
+    "year": 2018,
+    "title": "4. Literaturverzeichnis",
+    "topic": "Social Policy and Reform Studies",
+    "field": "Social Sciences",
+    "keywords": [
+     "Hartz IV",
+     "structural violence",
+     "recognition",
+     "love of neighbor",
+     "justice"
+    ]
+   },
+   {
+    "id": "W3200266400",
+    "year": 2021,
+    "title": "DECOUPLING AS RHETORICAL STRATEGY IN GOOGLE’S GREEN DISCOURSE",
+    "topic": "Rhetoric and Communication Studies",
+    "field": "Arts and Humanities",
+    "keywords": [
+     "decoupling",
+     "Google",
+     "environmental discourse",
+     "ecomodernism",
+     "climate crisis"
+    ]
+   },
+   {
+    "id": "W4200494665",
+    "year": 2021,
+    "title": "The emancipatory project of degrowth",
+    "topic": "Economic and Social Issues",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "emancipation",
+     "social-ecological transformation",
+     "sustainable living",
+     "transformation design"
+    ]
+   },
+   {
+    "id": "W4398184287",
+    "year": 2024,
+    "title": "Green everywhere? Institutional greenwashing and injustice in the green economy",
+    "topic": "Sustainable Development and Policies",
+    "field": "Environmental Science",
+    "keywords": [
+     "green economy",
+     "greenwashing",
+     "environmental injustice",
+     "capitalism",
+     "business as usual"
+    ]
+   },
+   {
+    "id": "W4206698259",
+    "year": 2022,
+    "title": "The social construction of disaster: Economic anthropological perspectives on the COVID ‐19 pandemic",
+    "topic": "Disaster Management and Resilience",
+    "field": "Social Sciences",
+    "keywords": [
+     "COVID-19 pandemic",
+     "neoliberalism",
+     "development ideology",
+     "risk construction",
+     "vulnerability"
+    ]
+   },
+   {
+    "id": "W4309316852",
+    "year": 2022,
+    "title": "METHODOLOGICAL ASPECTS IN THE EVALUATION OF ROMANIAN RURAL DEVELOPMENT",
+    "topic": "Rural development and sustainability",
+    "field": "Agricultural and Biological Sciences",
+    "keywords": [
+     "rural development",
+     "rural economy",
+     "local economy",
+     "sustainable development",
+     "degrowth"
+    ]
+   },
+   {
+    "id": "W3135764330",
+    "year": 2020,
+    "title": "The politics of overtourism in troubled times",
+    "topic": "Diverse Aspects of Tourism Research",
+    "field": "Social Sciences",
+    "keywords": [
+     "overtourism",
+     "tourism politics",
+     "technocracy",
+     "political will",
+     "seasonal adjustment"
+    ]
+   },
+   {
+    "id": "W2984634257",
+    "year": 2016,
+    "title": "Contemporary Art and Degrowth",
+    "topic": "Art, Politics, and Modernism",
+    "field": "Arts and Humanities",
+    "keywords": [
+     "contemporary art",
+     "degrowth",
+     "sustainable art",
+     "ecological art",
+     "post-growth"
+    ]
+   },
+   {
+    "id": "W2794154333",
+    "year": 2017,
+    "title": "Self-constraint: a Challenge for the Contemporary Ethics",
+    "topic": "Sustainable Development and Environmental Management",
+    "field": "Environmental Science",
+    "keywords": [
+     "self-restraint",
+     "sustainable consumption",
+     "simple living",
+     "degrowth",
+     "sustainable development"
+    ]
+   },
+   {
+    "id": "W2106875999",
+    "year": 2013,
+    "title": "‘Weak’ or ‘Strong’ Sustainable Consumption? Efficiency, Degrowth, and the 10 Year Framework of Programmes",
+    "topic": "Sustainable Development and Environmental Management",
+    "field": "Environmental Science",
+    "keywords": [
+     "sustainable consumption",
+     "degrowth",
+     "production and consumption",
+     "efficiency",
+     "technological innovation"
+    ]
+   },
+   {
+    "id": "W1975352979",
+    "year": 2014,
+    "title": "Green growth, degrowth, and the commons",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "green growth",
+     "degrowth",
+     "commons",
+     "common-pool resources",
+     "public goods"
+    ]
+   },
+   {
+    "id": "W3044767581",
+    "year": 2020,
+    "title": "Commons-based peer production for degrowth? - The case for eco-sufficiency in economic organisations",
+    "topic": "Sustainability and Climate Change Governance",
+    "field": "Environmental Science",
+    "keywords": [
+     "degrowth",
+     "commons-based peer production",
+     "eco-efficiency",
+     "rebound effect",
+     "sustainability indicators"
+    ]
+   },
+   {
+    "id": "W3013949039",
+    "year": 2019,
+    "title": "The Role of Collaborative Fashion Consumption and Human Rights in Transitioning Towards a Degrowth Society Lived Experiences of Dutch Female Consumers",
+    "topic": "Fashion and Cultural Textiles",
+    "field": "Arts and Humanities",
+    "keywords": [
+     "degrowth",
+     "human rights",
+     "fashion consumption",
+     "apparel industry",
+     "counter-hegemony"
+    ]
+   },
+   {
+    "id": "W2905858934",
+    "year": 2018,
+    "title": "Housing and climate change resilience",
+    "topic": "Earthquake and Disaster Impact Studies",
+    "field": "Social Sciences",
+    "keywords": [
+     "housing",
+     "climate resilience",
+     "degrowth",
+     "post-disaster reconstruction",
+     "vernacular architecture"
+    ]
+   },
+   {
+    "id": "W4414744520",
+    "year": 2024,
+    "title": "Non-animals in Queertopia: Non-philosophy and the Queer Ecological Thought",
+    "topic": "Posthumanist Ethics and Activism",
+    "field": "Social Sciences",
+    "keywords": [
+     "non-philosophy",
+     "François Laruelle",
+     "animality",
+     "degrowth",
+     "One"
+    ]
+   }
+  ],
+  "missed_top10": [
+   {
+    "id": "W4321180794",
+    "year": 2023,
+    "title": "Degrowth-oriented organisational value creation: A systematic literature review of case studies",
+    "topic": "Sustainability and Innovation in Business",
+    "field": "Business, Management and Accounting",
+    "keywords": [
+     "degrowth",
+     "stakeholder value",
+     "organizational change",
+     "socio-economic change",
+     "theoretical propositions"
+    ]
+   },
+   {
+    "id": "W4386255732",
+    "year": 2023,
+    "title": "Fair vs. fake touristic degrowth",
+    "topic": "Diverse Aspects of Tourism Research",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "overtourism",
+     "mass tourism",
+     "quality tourism",
+     "socio-environmental justice"
+    ]
+   },
+   {
+    "id": "W4213337712",
+    "year": 2022,
+    "title": "Toward Degrowth: Worker Power, Surveillance Abolition, and Climate Justice at Amazon",
+    "topic": "Digital Economy and Work Transformation",
+    "field": "Social Sciences",
+    "keywords": [
+     "Amazon",
+     "degrowth",
+     "workers' power",
+     "climate justice",
+     "diesel exhaust"
+    ]
+   },
+   {
+    "id": "W4206698259",
+    "year": 2022,
+    "title": "The social construction of disaster: Economic anthropological perspectives on the COVID ‐19 pandemic",
+    "topic": "Disaster Management and Resilience",
+    "field": "Social Sciences",
+    "keywords": [
+     "COVID-19 pandemic",
+     "neoliberalism",
+     "development ideology",
+     "risk construction",
+     "vulnerability"
+    ]
+   },
+   {
+    "id": "W2106875999",
+    "year": 2013,
+    "title": "‘Weak’ or ‘Strong’ Sustainable Consumption? Efficiency, Degrowth, and the 10 Year Framework of Programmes",
+    "topic": "Sustainable Development and Environmental Management",
+    "field": "Environmental Science",
+    "keywords": [
+     "sustainable consumption",
+     "degrowth",
+     "production and consumption",
+     "efficiency",
+     "technological innovation"
+    ]
+   },
+   {
+    "id": "W1975352979",
+    "year": 2014,
+    "title": "Green growth, degrowth, and the commons",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "green growth",
+     "degrowth",
+     "commons",
+     "common-pool resources",
+     "public goods"
+    ]
+   },
+   {
+    "id": "W2906434832",
+    "year": 2018,
+    "title": "Housing for degrowth narratives",
+    "topic": "Collaborative and Sustainable Housing Initiatives",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "housing",
+     "shrinking cities",
+     "housing renovation",
+     "shared housing"
+    ]
+   },
+   {
+    "id": "W4399971924",
+    "year": 2024,
+    "title": "Towards a General Theory of Sustainable Development: Using a Sustainability Window Approach to Explore All Possible Scenario Paths of Economic Growth and Degrowth",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "sustainable development",
+     "economic growth",
+     "degrowth",
+     "environmental sustainability",
+     "social sustainability"
+    ]
+   },
+   {
+    "id": "W2494320020",
+    "year": 2016,
+    "title": "Socially sustainable economic degrowth",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "degrowth",
+     "social sustainability",
+     "sustainable development"
+    ]
+   },
+   {
+    "id": "W4234373658",
+    "year": 2020,
+    "title": "Green economy",
+    "topic": "Sustainable Development and Environmental Management",
+    "field": "Environmental Science",
+    "keywords": [
+     "green economy",
+     "degrowth",
+     "economic growth",
+     "renewable energy",
+     "energy efficiency"
+    ]
+   },
+   {
+    "id": "W4393378562",
+    "year": 2024,
+    "title": "Degrowth Implementation in Fashion Brands: A Multi-case Study",
+    "topic": "Environmental Sustainability in Business",
+    "field": "Business, Management and Accounting",
+    "keywords": [
+     "degrowth",
+     "fashion brands",
+     "sustainable fashion",
+     "organizational values",
+     "corporate sustainability"
+    ]
+   },
+   {
+    "id": "W2115418775",
+    "year": 2009,
+    "title": "Why are we growth-addicted? The hard way towards degrowth in the involutionary western development path",
+    "topic": "Political Economy and Marxism",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "capitalism",
+     "economic rationality",
+     "economic crisis"
+    ]
+   },
+   {
+    "id": "W2950057185",
+    "year": 2019,
+    "title": "Capitalism, Socialism and the Challenge of Degrowth: Introduction to the Symposium",
+    "topic": "Political Economy and Marxism",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "throughput",
+     "limits to growth",
+     "ecosocialism",
+     "ecofeminism"
+    ]
+   },
+   {
+    "id": "W4412469700",
+    "year": 2023,
+    "title": "Exploring the Ecologies of Music and Sound",
+    "topic": "Diverse Musicological Studies",
+    "field": "Arts and Humanities",
+    "keywords": [
+     "acoustic ecology",
+     "Félix Guattari",
+     "ecosophy",
+     "artivism",
+     "contemporary music"
+    ]
+   },
+   {
+    "id": "W4297004960",
+    "year": 2022,
+    "title": "What about the City? Towards an Urban Post-Growth Research Agenda",
+    "topic": "Urban Planning and Governance",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "cities",
+     "urban systems",
+     "urban space",
+     "urban scale"
+    ]
+   },
+   {
+    "id": "W4211085733",
+    "year": 2019,
+    "title": "Anticipating Degrowth",
+    "topic": "Political Economy and Marxism",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "Marxist critique of capitalism",
+     "technological progress",
+     "unequal exchange",
+     "surplus production"
+    ]
+   },
+   {
+    "id": "W3214115391",
+    "year": 2021,
+    "title": "Scientists' warning against the society of waste",
+    "topic": "Sustainability and Ecological Systems Analysis",
+    "field": "Environmental Science",
+    "keywords": [
+     "waste",
+     "natural resource consumption",
+     "industrial metabolism",
+     "overconsumption",
+     "non-renewable resources"
+    ]
+   },
+   {
+    "id": "W4313527780",
+    "year": 2023,
+    "title": "Digital degrowth: toward radically sustainable education technology",
+    "topic": "Digital Education and Society",
+    "field": "Computer Science",
+    "keywords": [
+     "degrowth",
+     "educational technology",
+     "green computing",
+     "conviviality",
+     "commoning"
+    ]
+   },
+   {
+    "id": "W4405414258",
+    "year": 2024,
+    "title": "Is climate change the problem? A feminist analysis of climate change discourses in Spain and Catalonia",
+    "topic": "Social Sciences and Humanities",
+    "field": "Social Sciences",
+    "keywords": [
+     "climate change discourse",
+     "climate policy",
+     "feminist political ecology",
+     "degrowth",
+     "ecofeminism"
+    ]
+   },
+   {
+    "id": "W3124712016",
+    "year": 2021,
+    "title": "Paradigms and the political economy of ecopolitical projects: Green growth and degrowth compared",
+    "topic": "Sustainability and Climate Change Governance",
+    "field": "Environmental Science",
+    "keywords": [
+     "environmental politics",
+     "green growth",
+     "degrowth",
+     "political economy of sustainability",
+     "paradigm theory"
+    ]
+   },
+   {
+    "id": "W4319838392",
+    "year": 2023,
+    "title": "Failing Forward",
+    "topic": "Conservation, Biodiversity, and Resource Management",
+    "field": "Environmental Science",
+    "keywords": [
+     "neoliberal conservation",
+     "biodiversity loss",
+     "conservation funding",
+     "capital accumulation",
+     "Lacanian psychoanalysis"
+    ]
+   },
+   {
+    "id": "W3120293922",
+    "year": 2020,
+    "title": "Degrowth and Tourism",
+    "topic": "Diverse Aspects of Tourism Research",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "tourism",
+     "sustainable tourism"
+    ]
+   },
+   {
+    "id": "W2758612366",
+    "year": 2017,
+    "title": "Finding common ground: exploring synergies between degrowth and environmental justice in Chiapas, Mexico",
+    "topic": "Extractivism and Socioeconomic Issues",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "environmental justice",
+     "Chiapas",
+     "growth-oriented development",
+     "market-oriented development"
+    ]
+   },
+   {
+    "id": "W4211219583",
+    "year": 2021,
+    "title": "Start for Sustainable Development: Ecological Footprint",
+    "topic": "Environmental and sustainability education",
+    "field": "Environmental Science",
+    "keywords": [
+     "sustainability education",
+     "Sustainable Development Goals",
+     "ecological footprint",
+     "anthropocentrism",
+     "non-human species"
+    ]
+   },
+   {
+    "id": "W3164438314",
+    "year": 2021,
+    "title": "Barcelona’s housing policy under austerity urbanism: a contribution to the debate on degrowth and urban planning",
+    "topic": "Urban Planning and Governance",
+    "field": "Social Sciences",
+    "keywords": [
+     "housing policy",
+     "austerity urbanism",
+     "degrowth",
+     "Barcelona en Comú",
+     "public housing"
+    ]
+   }
+  ]
+ }
+}

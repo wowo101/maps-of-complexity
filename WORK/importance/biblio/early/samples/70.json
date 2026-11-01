@@ -1,0 +1,1525 @@
+{
+ "((\"symptom network\" OR \"symptom networks\" OR \"network psychometrics\" OR \"psychological network\" OR \"psychological networks\" OR \"network approach to psychopathology\" OR \"network theory of mental disorders\" OR \"network perspective on psychopathology\" OR \"bridge symptom\" OR \"bridge symptoms\" OR ((\"network approach\" OR \"network perspective\" OR \"network model\" OR \"network models\" OR \"network theory\" OR \"causal network\" OR \"causal networks\" OR \"causal system\" OR \"causal systems\") AND (psychopathology OR comorbidity OR \"mental disorder\" OR \"mental disorders\" OR \"psychiatric disorder\" OR \"psychiatric disorders\") AND (symptom OR symptoms)) OR (\"network analysis\" AND (symptom OR symptoms) AND (psychopathology OR depression OR depressive OR anxiety OR PTSD OR posttraumatic OR \"post-traumatic\" OR psychosis OR psychotic OR schizophrenia OR \"mental disorder\" OR \"mental disorders\" OR \"mental health\")) OR (\"critical slowing down\" AND (depression OR depressive OR mood OR psychopathology OR \"mental disorder\" OR \"mental disorders\")) OR (\"Ising model\" AND (symptoms OR psychopathology OR psychological))) NOT (\"functional connectivity\" OR fMRI OR \"resting-state\" OR \"resting state\" OR connectome OR EEG OR \"brain network\" OR \"brain networks\" OR \"default mode\" OR \"co-expression\" OR coexpression OR WGCNA OR \"network pharmacology\" OR \"protein-protein\"))": {
+  "start": 2008,
+  "window_end": 2017,
+  "matched": 351,
+  "decades": {
+   "1940": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W1488048127",
+      "year": 1943,
+      "title": "RELATION OF EMOTIONS TO INJURY AND DISEASE: A CALL FOR FORENSIC PSYCHOSOMATIC MEDICINE",
+      "topic": "Psychosomatic Disorders and Their Treatments",
+      "subfield": "Psychiatry and Mental health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "nervous shock",
+       "psychosomatic medicine",
+       "psychological trauma",
+       "tort law",
+       "expert testimony"
+      ]
+     }
+    ]
+   },
+   "1950": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W2414464156",
+      "year": 1954,
+      "title": "[The bridge symptom; critical observations on the conditions for recognition of neoplasia as the result of trauma].",
+      "topic": "Trauma Management and Diagnosis",
+      "subfield": "Surgery",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "cancer",
+       "trauma (physical injury)",
+       "tumor recognition",
+       "differential diagnosis"
+      ]
+     }
+    ]
+   },
+   "1970": {
+    "count": 3,
+    "mode": "all",
+    "n": 3,
+    "works": [
+     {
+      "id": "W2308215143",
+      "year": 1975,
+      "title": "Sexualization and Premarital Sexual Behavior",
+      "topic": "Adolescent Sexual and Reproductive Health",
+      "subfield": "General Health Professions",
+      "field": "Health Professions",
+      "top10": true,
+      "keywords": [
+       "sexual socialization",
+       "sexualization",
+       "premarital sex",
+       "sex education",
+       "erotic material"
+      ]
+     },
+     {
+      "id": "W2026029143",
+      "year": 1976,
+      "title": "Perceived Sex Knowledge, Exposure to Eroticism, and Premarital Sexual Behavior: the Impact of Dating",
+      "topic": "Adolescent Sexual and Reproductive Health",
+      "subfield": "General Health Professions",
+      "field": "Health Professions",
+      "top10": true,
+      "keywords": [
+       "premarital sex",
+       "dating",
+       "university students",
+       "sexual development",
+       "intimacy"
+      ]
+     },
+     {
+      "id": "W2416474638",
+      "year": 1970,
+      "title": "[Abortion with cerebral air embolism after 4 years].",
+      "topic": "Cardiovascular and Diving-Related Complications",
+      "subfield": "Pulmonary and Respiratory Medicine",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "cerebral air embolism",
+       "abortion complications",
+       "delayed mortality",
+       "renal sclerosis",
+       "kidney stones"
+      ]
+     }
+    ]
+   },
+   "1980": {
+    "count": 4,
+    "mode": "all",
+    "n": 4,
+    "works": [
+     {
+      "id": "W243242462",
+      "year": 1986,
+      "title": "Mental health and the environment",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "network analysis",
+       "psychopathology",
+       "mental illness",
+       "symptom structure",
+       "Bayesian networks"
+      ]
+     },
+     {
+      "id": "W342799432",
+      "year": 1986,
+      "title": "Alcohol policies",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "network analysis",
+       "psychopathology",
+       "symptom structure",
+       "Bayesian networks",
+       "computational psychiatry"
+      ]
+     },
+     {
+      "id": "W3023351656",
+      "year": 1986,
+      "title": "Psychology survey",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "network analysis",
+       "psychopathology",
+       "symptom structure",
+       "Bayesian networks",
+       "computational psychiatry"
+      ]
+     },
+     {
+      "id": "W2061023249",
+      "year": 1989,
+      "title": "Theoretical and Methodological Issues in the Identification of the Social Networks of Spouses",
+      "topic": "Attachment and Relationship Dynamics",
+      "subfield": "Social Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "social networks",
+       "spouses",
+       "psychological networks",
+       "interactive networks",
+       "network identification"
+      ]
+     }
+    ]
+   },
+   "1990": {
+    "count": 9,
+    "mode": "all",
+    "n": 9,
+    "works": [
+     {
+      "id": "W2015028386",
+      "year": 1993,
+      "title": "Neural networks in pharmacology: Models of mental disorders and the effects of drug treatments",
+      "topic": "Neuroscience and Neuropharmacology Research",
+      "subfield": "Cellular and Molecular Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "neural network model",
+       "mental illness",
+       "psychopharmacology",
+       "drug treatment effects",
+       "neurotransmitter systems"
+      ]
+     },
+     {
+      "id": "W1531982539",
+      "year": 1998,
+      "title": "Neural network modelling of cognitive disinhibition and neurotransmitter dysfunction in obsessive–compulsive disorder",
+      "topic": "Obsessive-Compulsive Spectrum Disorders",
+      "subfield": "Clinical Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "obsessive-compulsive disorder",
+       "neurotransmitter dysfunction",
+       "neural network modeling",
+       "obsession",
+       "compulsive behavior"
+      ]
+     },
+     {
+      "id": "W2419281945",
+      "year": 1996,
+      "title": "Depression among aging persons with schizophrenia who live in the community",
+      "topic": "Schizophrenia research and treatment",
+      "subfield": "Psychiatry and Mental health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "depression",
+       "schizophrenia",
+       "older adults",
+       "social networks",
+       "social support"
+      ]
+     },
+     {
+      "id": "W2039741389",
+      "year": 1995,
+      "title": "66A Randomized and non-randomized patients in clinical trials: Experiences with comprehensive cohort studies",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "depression",
+       "anxiety",
+       "comorbidities",
+       "bridge symptoms",
+       "fatigue"
+      ]
+     },
+     {
+      "id": "W1964046250",
+      "year": 1996,
+      "title": "Comme il Faut",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "lurasidone",
+       "symptom network structure",
+       "manic symptoms",
+       "sleep disorders",
+       "antidepressant effects"
+      ]
+     },
+     {
+      "id": "W2048323988",
+      "year": 1998,
+      "title": "A Neural Network Explanation of Posttraumatic Stress Disorder",
+      "topic": "Posttraumatic Stress Disorder Research",
+      "subfield": "Clinical Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "post-traumatic stress disorder",
+       "bidirectional associative memory neural networks",
+       "re-experiencing",
+       "memory formation",
+       "comorbid depression"
+      ]
+     },
+     {
+      "id": "W2076819411",
+      "year": 1996,
+      "title": "Social Support and Depression among Elderly Korean Immigrants in the United States",
+      "topic": "Migration, Health and Trauma",
+      "subfield": "Clinical Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "social support",
+       "depression",
+       "depressive symptoms",
+       "acculturation",
+       "life events"
+      ]
+     },
+     {
+      "id": "W1977009706",
+      "year": 1999,
+      "title": "Timeliness and Quality of Care for Elderly Patients With Acute Myocardial Infarction Under Health Maintenance Organization vs Fee-for-Service Insurance",
+      "topic": "Acute Myocardial Infarction Research",
+      "subfield": "Cardiology and Cardiovascular Medicine",
+      "field": "Medicine",
+      "top10": true,
+      "keywords": [
+       "acute myocardial infarction",
+       "health maintenance organizations",
+       "fee-for-service insurance",
+       "Medicare",
+       "elderly patients"
+      ]
+     },
+     {
+      "id": "W1976465566",
+      "year": 1990,
+      "title": "Behavior therapy with chronic schizophrenic patients: Special effects of a ‘cognitive’ and ‘social skills’ training program",
+      "topic": "Schizophrenia research and treatment",
+      "subfield": "Psychiatry and Mental health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "paranoia"
+      ]
+     }
+    ]
+   },
+   "2000": {
+    "count": 36,
+    "mode": "all",
+    "n": 36,
+    "works": [
+     {
+      "id": "W2398557426",
+      "year": 2001,
+      "title": "[Myocardial bridging--symptoms of coronary disease that sometimes is not].",
+      "topic": "Coronary Artery Anomalies",
+      "subfield": "Pulmonary and Respiratory Medicine",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "myocardial bridge",
+       "coronary artery disease",
+       "chest pain",
+       "stress testing",
+       "normal coronary arteries"
+      ]
+     },
+     {
+      "id": "W398919859",
+      "year": 2002,
+      "title": "To the Lighthouse:A Psychological Network of Symbols",
+      "topic": "Modernist Literature and Criticism",
+      "subfield": "Literature and Literary Theory",
+      "field": "Arts and Humanities",
+      "top10": false,
+      "keywords": [
+       "To the Lighthouse",
+       "Virginia Woolf",
+       "symbolism",
+       "psychological networks",
+       "literary analysis"
+      ]
+     },
+     {
+      "id": "W2022784197",
+      "year": 2002,
+      "title": "The Evolution of Strategic Political Lobbying in the UK and the Psychological Network Underpinning Machiavellian Marketing",
+      "topic": "Political Influence and Corporate Strategies",
+      "subfield": "Strategy and Management",
+      "field": "Business, Management and Accounting",
+      "top10": false,
+      "keywords": [
+       "political marketing",
+       "psychological networks",
+       "British politics"
+      ]
+     },
+     {
+      "id": "W1993907390",
+      "year": 2006,
+      "title": "Network financial support and conflict as predictors of depressive symptoms among a highly disadvantaged population",
+      "topic": "Health disparities and outcomes",
+      "subfield": "Health",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "depressive symptoms",
+       "social support",
+       "financial support",
+       "people who inject drugs",
+       "poverty"
+      ]
+     },
+     {
+      "id": "W2425014107",
+      "year": 2006,
+      "title": "Individuals with diabetes mellitus with and without depressive symptoms: could social network explain the comorbidity?",
+      "topic": "Diabetes Management and Education",
+      "subfield": "Endocrinology, Diabetes and Metabolism",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "diabetes mellitus",
+       "depressive symptoms",
+       "depression",
+       "diabetes comorbidity",
+       "social networks"
+      ]
+     },
+     {
+      "id": "W2334124467",
+      "year": 2002,
+      "title": "STRATEGIC CORPORATE LOBBYING The Evolution of Strategic Political Lobbying in the UK and the Psychological Network Underpinning Machiavellian Marketing",
+      "topic": "Political Influence and Corporate Strategies",
+      "subfield": "Strategy and Management",
+      "field": "Business, Management and Accounting",
+      "top10": false,
+      "keywords": [
+       "lobbying",
+       "psychological networks",
+       "corporate political strategy"
+      ]
+     },
+     {
+      "id": "W2121198201",
+      "year": 2009,
+      "title": "The role of the peer group in adolescence: Effects on internalizing and externalizing symptoms",
+      "topic": "Child and Adolescent Psychosocial and Emotional Development",
+      "subfield": "Clinical Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "peer groups",
+       "adolescent psychopathology",
+       "internalizing problems",
+       "externalizing problems",
+       "anxiety"
+      ]
+     },
+     {
+      "id": "W1524347136",
+      "year": 2002,
+      "title": "Memory Functioning in Psychopathology",
+      "topic": "Psychoanalysis and Psychopathology Research",
+      "subfield": "Clinical Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "memory function",
+       "neurosis",
+       "psychopathology",
+       "neural network model",
+       "associative memory"
+      ]
+     },
+     {
+      "id": "W2029489430",
+      "year": 2000,
+      "title": "Extrapyramidal side effects and negative symptoms after subchronic use of modern and classical antipsychotic drugs with healthy volunteers",
+      "topic": "Schizophrenia research and treatment",
+      "subfield": "Psychiatry and Mental health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "extrapyramidal symptoms",
+       "typical antipsychotics"
+      ]
+     },
+     {
+      "id": "W2064794182",
+      "year": 2008,
+      "title": "Psychometric perspectives on diagnostic systems",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "diagnostic systems",
+       "DSM-IV",
+       "constructivist approach",
+       "latent class models",
+       "dimensional models"
+      ]
+     },
+     {
+      "id": "W2522281285",
+      "year": 2004,
+      "title": "A temporal investigation into the dimensions of competitive anxiety : Theory into practice.",
+      "topic": "Sport Psychology and Performance",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "competitive anxiety",
+       "pre-competition anxiety",
+       "psychological preparation",
+       "facilitative anxiety",
+       "anxiety levels"
+      ]
+     },
+     {
+      "id": "W4245989199",
+      "year": 2008,
+      "title": "Reasons Count",
+      "topic": "Psychopathy, Forensic Psychiatry, Sexual Offending",
+      "subfield": "Clinical Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "mental illness",
+       "causes of violence",
+       "paranoid schizophrenia",
+       "legal advice"
+      ]
+     },
+     {
+      "id": "W4230757242",
+      "year": 2005,
+      "title": "S.13.04 Maintenance treatment in bipolar disorder: evidence base and reality in clinical practice",
+      "topic": "Bipolar Disorder and Treatment",
+      "subfield": "Psychiatry and Mental health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "bipolar disorder",
+       "maintenance therapy",
+       "major depressive disorder",
+       "depression heterogeneity",
+       "symptom networks"
+      ]
+     },
+     {
+      "id": "W2017095719",
+      "year": 2001,
+      "title": "Medical Mimics",
+      "topic": "Attention Deficit Hyperactivity Disorder",
+      "subfield": "Psychiatry and Mental health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "attention deficit hyperactivity disorder",
+       "differential diagnosis",
+       "neurological disorders",
+       "comorbidities",
+       "frontal lobe"
+      ]
+     },
+     {
+      "id": "W4237059839",
+      "year": 2005,
+      "title": "Editorial Board",
+      "topic": null,
+      "subfield": null,
+      "field": null,
+      "top10": false,
+      "keywords": [
+       "social networks",
+       "social support",
+       "illness",
+       "disease",
+       "healing"
+      ]
+     },
+     {
+      "id": "W4291942537",
+      "year": 2004,
+      "title": "Special report: the aging AIDS epidemic. Older HIV patients have different counseling needs. Prevention messages often lacking for older people.",
+      "topic": "HIV/AIDS Research and Interventions",
+      "subfield": "Infectious Diseases",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "support groups",
+       "housing assistance",
+       "psychotherapy",
+       "HIV prevention messaging",
+       "older adults"
+      ]
+     },
+     {
+      "id": "W2038311036",
+      "year": 2008,
+      "title": "Ocular allergies: a psychodynamic approach",
+      "topic": "Psychosomatic Disorders and Their Treatments",
+      "subfield": "Psychiatry and Mental health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "ocular allergy",
+       "psychodynamic approach",
+       "psychosomatic medicine",
+       "envy",
+       "defense mechanisms"
+      ]
+     },
+     {
+      "id": "W2080698210",
+      "year": 2006,
+      "title": "Treatment strategies in myocardial bridging: a case report",
+      "topic": "Coronary Artery Anomalies",
+      "subfield": "Pulmonary and Respiratory Medicine",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "myocardial bridge",
+       "coronary artery disease",
+       "left anterior descending artery occlusion",
+       "bradycardia",
+       "left ventricular hypertrophy"
+      ]
+     },
+     {
+      "id": "W2171849573",
+      "year": 2008,
+      "title": "Presymptomatic Prediction of Sepsis in Intensive Care Unit Patients",
+      "topic": "Sepsis Diagnosis and Treatment",
+      "subfield": "Epidemiology",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "sepsis prediction",
+       "presymptomatic diagnosis",
+       "intensive care unit patients",
+       "cytokines",
+       "chemokines"
+      ]
+     },
+     {
+      "id": "W2057332692",
+      "year": 2003,
+      "title": "Psychosomatic aspects in liver disease II",
+      "topic": "Alcoholism and Thiamine Deficiency",
+      "subfield": "Neurology",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "alcoholism",
+       "memory impairment",
+       "Korsakoff syndrome",
+       "episodic memory",
+       "working memory"
+      ]
+     },
+     {
+      "id": "W262250112",
+      "year": 2008,
+      "title": "Computational modelling of the neural systems involved in schizophrenia",
+      "topic": "Schizophrenia research and treatment",
+      "subfield": "Psychiatry and Mental health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "schizophrenia",
+       "computational modelling",
+       "dopaminergic dysfunction",
+       "incentive salience",
+       "temporal difference learning"
+      ]
+     },
+     {
+      "id": "W2583705944",
+      "year": 2004,
+      "title": null,
+      "topic": "Functional Brain Connectivity Studies",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "network science",
+       "network neuroscience",
+       "psychological networks",
+       "autism spectrum disorder",
+       "multimodal networks"
+      ]
+     },
+     {
+      "id": "W2133420387",
+      "year": 2009,
+      "title": "Power and the Subversion of Stories",
+      "topic": "Linguistics and Education Research",
+      "subfield": "Literature and Literary Theory",
+      "field": "Arts and Humanities",
+      "top10": false,
+      "keywords": [
+       "power",
+       "European folktales",
+       "adolescent girls",
+       "feminist interpretation",
+       "second language writing"
+      ]
+     },
+     {
+      "id": "W1987193171",
+      "year": 2003,
+      "title": "Nasal glial heterotopia: a clinicopathologic and immunophenotypic analysis of 10 cases with a review of the literature",
+      "topic": "Head and Neck Surgical Oncology",
+      "subfield": "Surgery",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "nasal glioma",
+       "nasal cavity tumor",
+       "astrocytes",
+       "glial fibrillary acidic protein",
+       "S-100 protein"
+      ]
+     },
+     {
+      "id": "W4231410445",
+      "year": 2008,
+      "title": "AUTHOR",
+      "topic": null,
+      "subfield": null,
+      "field": null,
+      "top10": false,
+      "keywords": []
+     },
+     {
+      "id": "W2911721991",
+      "year": 2004,
+      "title": "Reply",
+      "topic": "Cardiomyopathy and Myosin Studies",
+      "subfield": "Cardiology and Cardiovascular Medicine",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "myocardial bridge",
+       "hypertrophic cardiomyopathy",
+       "sudden cardiac death",
+       "left ventricular hypertrophy",
+       "pediatric patients"
+      ]
+     },
+     {
+      "id": "W2127641025",
+      "year": 2006,
+      "title": "Dose–effect relationships between manganese exposure and neurological, neuropsychological and pulmonary function in confined space bridge welders",
+      "topic": "Heavy Metal Exposure and Toxicity",
+      "subfield": "Health, Toxicology and Mutagenesis",
+      "field": "Environmental Science",
+      "top10": true,
+      "keywords": [
+       "manganese exposure",
+       "welders",
+       "welding fumes",
+       "dose-response relationship",
+       "cumulative exposure index"
+      ]
+     },
+     {
+      "id": "W2062039341",
+      "year": 2003,
+      "title": "Nasal glial heterotopia: a clinicopathologic study of 10 patients",
+      "topic": "Head and Neck Surgical Oncology",
+      "subfield": "Surgery",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "nasal glioma",
+       "astrocytes",
+       "glial fibrillary acidic protein",
+       "S-100 protein",
+       "immunohistochemistry"
+      ]
+     },
+     {
+      "id": "W2091801614",
+      "year": 2009,
+      "title": "d-Serine exposure resulted in gene expression changes implicated in neurodegenerative disorders and neuronal dysfunction in male Fischer 344 rats",
+      "topic": "Amino Acid Enzymes and Metabolism",
+      "subfield": "Biochemistry",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "top10": false,
+      "keywords": [
+       "D-serine",
+       "NMDA receptor",
+       "gene expression profiling",
+       "neurodegeneration",
+       "neuronal dysfunction"
+      ]
+     },
+     {
+      "id": "W1977599003",
+      "year": 2009,
+      "title": "Die Diagnose Abhängigkeit im DSM V und ICD-11 zum jetzigen Stand der Forschung",
+      "topic": "Substance Abuse Treatment and Outcomes",
+      "subfield": "Epidemiology",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "substance use disorders",
+       "diagnostic criteria",
+       "DSM-5",
+       "ICD-11",
+       "acamprosate"
+      ]
+     },
+     {
+      "id": "W2601853498",
+      "year": 2007,
+      "title": "Stock markets as evolving complex systems",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "stock market",
+       "complex systems",
+       "econophysics",
+       "efficient market hypothesis",
+       "behavioral finance"
+      ]
+     },
+     {
+      "id": "W2912272167",
+      "year": 2007,
+      "title": "Stock markets as evolving complex systems: Simulations and statistical inferences",
+      "topic": "Complex Systems and Time Series Analysis",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": false,
+      "keywords": [
+       "stock market",
+       "complex systems",
+       "econophysics",
+       "efficient market hypothesis",
+       "behavioral finance"
+      ]
+     },
+     {
+      "id": "W2082176644",
+      "year": 2008,
+      "title": "QS264-A. Bayesian Analysis Predicts Resolution of Dyspnea After Laparoscopic Adjustable Gastric Banding in Morbidly Obese Adolescents",
+      "topic": "Bariatric Surgery and Outcomes",
+      "subfield": "Surgery",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "laparoscopic adjustable gastric banding",
+       "morbid obesity",
+       "adolescents",
+       "excess weight loss",
+       "dynamic Bayesian networks"
+      ]
+     },
+     {
+      "id": "W4241025723",
+      "year": 2002,
+      "title": "Foreword",
+      "topic": "Psychological and Educational Research Studies",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "trait curiosity",
+       "openness to experience",
+       "intellectual curiosity",
+       "intellectual interests",
+       "variety seeking"
+      ]
+     },
+     {
+      "id": "W2164517887",
+      "year": 2008,
+      "title": "Schizophrenia: A Computational Reinforcement Learning Perspective",
+      "topic": "Schizophrenia research and treatment",
+      "subfield": "Psychiatry and Mental health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "schizophrenia",
+       "reinforcement learning"
+      ]
+     },
+     {
+      "id": "W2143875801",
+      "year": 2009,
+      "title": "La création d’un réseau pluridisciplinaire de prévention de la violence conjugale",
+      "topic": "Intimate Partner and Family Violence",
+      "subfield": "Health",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "domestic violence",
+       "intimate partner violence",
+       "victim support networks",
+       "psychological debriefing",
+       "children exposed to domestic violence"
+      ]
+     }
+    ]
+   },
+   "2010": {
+    "count": 297,
+    "mode": "sample",
+    "seed": 20261012,
+    "n": 40,
+    "works": [
+     {
+      "id": "W2027846595",
+      "year": 2014,
+      "title": "Reply to Bos and De Jonge: Between-subject data do provide first empirical support for critical slowing down in depression",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "critical slowing down",
+       "depression",
+       "dynamical systems",
+       "nonlinear dynamics"
+      ]
+     },
+     {
+      "id": "W2744450355",
+      "year": 2017,
+      "title": "A network analysis investigation of the cognitive-behavioral theory of eating disorders",
+      "topic": "Eating Disorders and Behaviors",
+      "subfield": "Clinical Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "eating disorders",
+       "transdiagnostic model",
+       "cognitive-behavioral theory",
+       "symptom networks",
+       "network connectivity"
+      ]
+     },
+     {
+      "id": "W2318519311",
+      "year": 2016,
+      "title": "Mapping the manuals of madness: Comparing the ICD-10 and DSM-IV-TR using a network approach",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "ICD-10",
+       "DSM-IV-TR",
+       "psychiatric classification",
+       "diagnostic criteria",
+       "symptom networks"
+      ]
+     },
+     {
+      "id": "W2524307458",
+      "year": 2016,
+      "title": "Estimating Regularized Psychological Networks Using qgraph",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "partial correlation networks",
+       "psychological networks",
+       "post-traumatic stress disorder",
+       "hyperparameter optimization",
+       "non-normal data"
+      ]
+     },
+     {
+      "id": "W2603961816",
+      "year": 2017,
+      "title": "6. What do Psychotic Symptoms in Childhood Mean for Neurodevelopment and Adult Mental Health Outcomes?",
+      "topic": "Schizophrenia research and treatment",
+      "subfield": "Psychiatry and Mental health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "psychotic experiences"
+      ]
+     },
+     {
+      "id": "W2521552644",
+      "year": 2016,
+      "title": "An n=1 Clinical Network Analysis of Symptoms and Treatment in Psychosis",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "psychosis",
+       "symptom networks",
+       "ecological momentary assessment",
+       "paranoia",
+       "auditory verbal hallucinations"
+      ]
+     },
+     {
+      "id": "W4238494611",
+      "year": 2017,
+      "title": "Personalized Network Modeling in Psychopathology: The Importance of Contemporaneous and Temporal Connections",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "dynamic networks",
+       "partial correlation networks",
+       "symptom dynamics",
+       "time series",
+       "hypothesis generation"
+      ]
+     },
+     {
+      "id": "W2119257145",
+      "year": 2015,
+      "title": "Psychiatric disorders: natural kinds made by the world or practical kinds made by us?",
+      "topic": "Mental Health and Psychiatry",
+      "subfield": "Philosophy",
+      "field": "Arts and Humanities",
+      "top10": true,
+      "keywords": [
+       "natural kinds",
+       "psychiatric diagnosis",
+       "essentialism",
+       "empiricism",
+       "John Locke"
+      ]
+     },
+     {
+      "id": "W2795721514",
+      "year": 2017,
+      "title": "Social anxiety disorder as a densely interconnected symptom network",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "social anxiety disorder",
+       "symptom networks",
+       "symptom structure",
+       "psychiatric symptoms"
+      ]
+     },
+     {
+      "id": "W2332273048",
+      "year": 2014,
+      "title": "The fibre network contributing to hemiballism",
+      "topic": "Neurological and metabolic disorders",
+      "subfield": "Endocrinology, Diabetes and Metabolism",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "hemiballismus",
+       "hyperkinetic movement disorders",
+       "white matter tracts",
+       "probabilistic tractography",
+       "globus pallidus internus"
+      ]
+     },
+     {
+      "id": "W2066450997",
+      "year": 2013,
+      "title": "Views and Experiences of Suicidal Ideation During Pregnancy and the Postpartum: Findings from Interviews with Maternal Care Clinic Patients",
+      "topic": "Maternal Mental Health During Pregnancy and Postpartum",
+      "subfield": "Public Health, Environmental and Occupational Health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "suicidal ideation",
+       "pregnancy",
+       "postpartum period",
+       "maternal mental health",
+       "patient experience"
+      ]
+     },
+     {
+      "id": "W2888799688",
+      "year": 2017,
+      "title": "Perinatal arterial ischaemic stroke – A multi-level collaborative retrospective study in the East of England",
+      "topic": "Neonatal and fetal brain pathology",
+      "subfield": "Pediatrics, Perinatology and Child Health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "neonatal stroke",
+       "spastic hemiplegia",
+       "epilepsy",
+       "seizures",
+       "clinical features"
+      ]
+     },
+     {
+      "id": "W2557067828",
+      "year": 2016,
+      "title": "A Primer on Estimating Regularized Psychological Networks",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "psychological networks",
+       "partial correlation networks",
+       "regularization",
+       "network structure estimation",
+       "post-traumatic stress disorder"
+      ]
+     },
+     {
+      "id": "W2097771779",
+      "year": 2013,
+      "title": "A Network Approach to Psychopathology: New Insights into Clinical Longitudinal Data",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "symptom networks",
+       "transdiagnostic factors",
+       "rumination",
+       "worry",
+       "ecological momentary assessment"
+      ]
+     },
+     {
+      "id": "W2318551198",
+      "year": 2016,
+      "title": "The network structure of psychopathology in a community sample of preadolescents.",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "psychopathology",
+       "symptom networks",
+       "preadolescents",
+       "emotional and behavioral problems",
+       "Youth Self-Report"
+      ]
+     },
+     {
+      "id": "W2770243687",
+      "year": 2017,
+      "title": "Exploring the idiographic dynamics of mood and anxiety via network analysis.",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "generalized anxiety disorder",
+       "major depressive disorder",
+       "anger",
+       "worry",
+       "positive and negative mood"
+      ]
+     },
+     {
+      "id": "W2074008881",
+      "year": 2010,
+      "title": "Symptom networks and psychiatric categories",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "symptom networks",
+       "psychiatric diagnosis",
+       "psychiatric classification",
+       "anti-essentialism",
+       "comorbidities"
+      ]
+     },
+     {
+      "id": "W2602140463",
+      "year": 2010,
+      "title": "العدول في السياق القرآني",
+      "topic": "Qur’anic Interpretation Studies",
+      "subfield": "Education",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "Quranic discourse",
+       "topic shift",
+       "Quranic rhetoric",
+       "Quranic semantics",
+       "discourse coherence"
+      ]
+     },
+     {
+      "id": "W2741732950",
+      "year": 2017,
+      "title": "Commentary: A network theory of mental disorders",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "mental illness",
+       "symptom networks",
+       "external fields"
+      ]
+     },
+     {
+      "id": "W2774835136",
+      "year": 2017,
+      "title": "The Stylometric Impacts of Ageing and Life Events on Identity",
+      "topic": "Authorship Attribution and Profiling",
+      "subfield": "Artificial Intelligence",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "stylometry",
+       "aging",
+       "life events",
+       "identity",
+       "Iris Murdoch"
+      ]
+     },
+     {
+      "id": "W4247383554",
+      "year": 2015,
+      "title": "\"The Ising Decision Maker: A binary stochastic network for choice response time\": Correction to Verdonck and Tuerlinckx (2014).",
+      "topic": "Decision-Making and Behavioral Economics",
+      "subfield": "General Decision Sciences",
+      "field": "Decision Sciences",
+      "top10": false,
+      "keywords": [
+       "reaction time (psychology)",
+       "diffusion approximation",
+       "diffusion coefficient",
+       "Hopfield neural network",
+       "information accumulation"
+      ]
+     },
+     {
+      "id": "W4243879932",
+      "year": 2011,
+      "title": "Anxiety",
+      "topic": "Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "anxiety disorders",
+       "panic disorder",
+       "generalized anxiety disorder",
+       "obsessive-compulsive disorder",
+       "exposure and response prevention"
+      ]
+     },
+     {
+      "id": "W2620129381",
+      "year": 2017,
+      "title": "Reduction Without Elimination: Mental Disorders as Causally Efficacious Properties",
+      "topic": "Mental Health and Psychiatry",
+      "subfield": "Philosophy",
+      "field": "Arts and Humanities",
+      "top10": true,
+      "keywords": [
+       "mental illness",
+       "multiple realizability",
+       "dispositional properties",
+       "causal efficacy",
+       "sociocultural factors"
+      ]
+     },
+     {
+      "id": "W4237146453",
+      "year": 2016,
+      "title": "Supplemental Material for The Network Structure of Psychopathology in a Community Sample of Preadolescents",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "psychopathology",
+       "network structure",
+       "preadolescents",
+       "community sample",
+       "mental illness"
+      ]
+     },
+     {
+      "id": "W4245611896",
+      "year": 2017,
+      "title": "Network analysis: A new way of understanding psychopathology?",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "network analysis",
+       "psychopathology",
+       "symptom networks",
+       "network centrality",
+       "categorical classification"
+      ]
+     },
+     {
+      "id": "W2422261048",
+      "year": 2016,
+      "title": "Epigenetic differences in monozygotic twins discordant for major depressive disorder",
+      "topic": "Epigenetics and DNA Methylation",
+      "subfield": "Molecular Biology",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "top10": true,
+      "keywords": [
+       "major depressive disorder",
+       "monozygotic twins",
+       "DNA methylation",
+       "epigenetics",
+       "phenotypic discordance"
+      ]
+     },
+     {
+      "id": "W2772281117",
+      "year": 2017,
+      "title": "PTSD symptomics: network analyses in the field of psychotraumatology",
+      "topic": "Posttraumatic Stress Disorder Research",
+      "subfield": "Clinical Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "post-traumatic stress disorder",
+       "posttraumatic stress symptoms",
+       "symptom networks",
+       "network analysis",
+       "psychotraumatology"
+      ]
+     },
+     {
+      "id": "W2466801243",
+      "year": 2016,
+      "title": "Application of network analysis to identify interactive systems of eating disorder psychopathology",
+      "topic": "Eating Disorders and Behaviors",
+      "subfield": "Clinical Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "eating disorders",
+       "symptom networks",
+       "body checking",
+       "dietary restraint",
+       "physical activity"
+      ]
+     },
+     {
+      "id": "W2773297340",
+      "year": 2017,
+      "title": "CSnet: Constructing symptom network based on disease-symptom relationships",
+      "topic": "Biomedical Text Mining and Ontologies",
+      "subfield": "Molecular Biology",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "top10": true,
+      "keywords": [
+       "symptom networks",
+       "symptom-disease relationships",
+       "symptom analysis",
+       "disease diagnosis",
+       "Medical Subject Headings"
+      ]
+     },
+     {
+      "id": "W2582485776",
+      "year": 2014,
+      "title": "Correction: A Network Approach to Psychopathology: New Insights into Clinical Longitudinal Data",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "psychopathology",
+       "network approach",
+       "longitudinal clinical data",
+       "multilevel models",
+       "time dependence"
+      ]
+     },
+     {
+      "id": "W2470079314",
+      "year": 2015,
+      "title": "P2‐004: Network statistics to identify profiles of disease expression",
+      "topic": "Dementia and Cognitive Impairment Research",
+      "subfield": "Psychiatry and Mental health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "dementia",
+       "dementia staging"
+      ]
+     },
+     {
+      "id": "W1975188495",
+      "year": 2010,
+      "title": "Comorbidity in the context of neural network properties",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "psychiatric comorbidity",
+       "neural network properties",
+       "neurogenetics"
+      ]
+     },
+     {
+      "id": "W2359529288",
+      "year": 2012,
+      "title": "Analysis for clinical and angiographic features of 211 cases with myocardial bridge",
+      "topic": "Coronary Artery Anomalies",
+      "subfield": "Pulmonary and Respiratory Medicine",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "myocardial bridge",
+       "coronary angiography",
+       "left anterior descending artery",
+       "angina pectoris",
+       "myocardial infarction"
+      ]
+     },
+     {
+      "id": "W2269331520",
+      "year": 2016,
+      "title": "Critical Slowing Down as a Personalized Early Warning Signal for Depression",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "critical slowing down",
+       "depression",
+       "early warning indicators",
+       "tipping points",
+       "temporal autocorrelation"
+      ]
+     },
+     {
+      "id": "W7120291921",
+      "year": 2015,
+      "title": "Escala de Salud Mental Positiva : Validación de la Mental Health Continuum – Short Form",
+      "topic": "Psychological Well-being and Life Satisfaction",
+      "subfield": "Social Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "Mental Health Continuum-Short Form",
+       "positive mental health",
+       "psychometric validation",
+       "Brazilian Portuguese adaptation",
+       "self-report measures"
+      ]
+     },
+     {
+      "id": "W2003880706",
+      "year": 2014,
+      "title": "Network analysis of persistent complex bereavement disorder in conjugally bereaved adults.",
+      "topic": "Grief, Bereavement, and Mental Health",
+      "subfield": "Clinical Psychology",
+      "field": "Psychology",
+      "top10": true,
+      "keywords": [
+       "prolonged grief disorder",
+       "network analysis",
+       "bereavement",
+       "depressive symptoms",
+       "symptom networks"
+      ]
+     },
+     {
+      "id": "W4249598793",
+      "year": 2017,
+      "title": "Network Analysis",
+      "topic": "Mental Health Research Topics",
+      "subfield": "Experimental and Cognitive Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "network analysis",
+       "attitudes",
+       "graph theory",
+       "psychological networks"
+      ]
+     },
+     {
+      "id": "W2544998939",
+      "year": 2016,
+      "title": "Investigating Trauma as a Risk Factor for Psychosis",
+      "topic": "Schizophrenia research and treatment",
+      "subfield": "Psychiatry and Mental health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "trauma",
+       "psychosis"
+      ]
+     },
+     {
+      "id": "W2568293615",
+      "year": 2017,
+      "title": "Critical slowing down as an early warning of transitions in episodes of bipolar disorder: A simulation study based on a computational model of circadian activity rhythms",
+      "topic": "Bipolar Disorder and Treatment",
+      "subfield": "Psychiatry and Mental health",
+      "field": "Medicine",
+      "top10": true,
+      "keywords": [
+       "bipolar disorder",
+       "critical slowing down",
+       "early warning indicators",
+       "recurrence prediction",
+       "circadian activity rhythm"
+      ]
+     },
+     {
+      "id": "W4251266107",
+      "year": 2011,
+      "title": "Éditorial",
+      "topic": "Schizophrenia research and treatment",
+      "subfield": "Psychiatry and Mental health",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "schizophrenia",
+       "social skills training",
+       "cognitive behavioral therapy",
+       "social anxiety",
+       "social withdrawal"
+      ]
+     }
+    ]
+   }
+  },
+  "complete": true
+ }
+}

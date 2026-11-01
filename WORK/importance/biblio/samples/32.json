@@ -1,0 +1,3380 @@
+{
+ "\"ecological resilience\" OR \"social-ecological resilience\" OR \"resilience thinking\" OR panarchy OR \"adaptive cycle\" OR (\"regime shift\" AND (ecosystem OR ecological)) OR (\"social-ecological system\" AND resilience)": {
+  "to1979": {
+   "n": 15,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"adaptive cycle\" OR stemmed \"ecological resilience\" OR stemmed \"resilience thinking\" OR stemmed \"social-ecological resilience\" OR panarchy OR (stemmed \"regime shift\" AND (ecological OR ecosystem)) OR (stemmed \"social-ecological system\" AND resilience));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1968602223",
+     "year": 1925,
+     "title": "Thermal derivations of energy functions",
+     "topic": "Ecology and Vegetation Dynamics Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "species diversity",
+      "species richness",
+      "species evenness",
+      "Planck constant",
+      "Maxwell-Boltzmann distribution"
+     ]
+    },
+    {
+     "id": "W2108568959",
+     "year": 1979,
+     "title": "The concept of required helpfulness",
+     "topic": "Disaster Management and Resilience",
+     "field": "Social Sciences",
+     "keywords": [
+      "citizen participation",
+      "resilience thinking",
+      "co-creation",
+      "multi-stakeholder cooperation",
+      "social innovation"
+     ]
+    },
+    {
+     "id": "W2068347647",
+     "year": 1967,
+     "title": "Adaptive cycles: Their significance for defining environmental hazards",
+     "topic": "Circadian rhythm and melatonin",
+     "field": "Neuroscience",
+     "keywords": [
+      "biological rhythms",
+      "circadian rhythm",
+      "tidal rhythms",
+      "lunar rhythms",
+      "seasonal rhythms"
+     ]
+    },
+    {
+     "id": "W4231556344",
+     "year": 1969,
+     "title": "Thermodynamics of electrocaloric phenomena in KCl : OH — Paraelectric cooling",
+     "topic": "Ferroelectric and Piezoelectric Materials",
+     "field": "Materials Science",
+     "keywords": [
+      "electrocaloric effect",
+      "KCl",
+      "thermodynamics",
+      "solid electrolytes",
+      "solid-state cooling"
+     ]
+    },
+    {
+     "id": "W4247098333",
+     "year": 1963,
+     "title": "Apparatus for collecting macroplankton in the spawning surveys of Iwashi (Sardine, anchovy and round herring) and others. (In English, Japanese summary).",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "spawning surveys",
+      "sardine",
+      "anchovy",
+      "round herring",
+      "small pelagic fish"
+     ]
+    },
+    {
+     "id": "W2024200884",
+     "year": 1840,
+     "title": "Civil engineering Description of an improvement on the Bridge patented by Itheil Towne, Esq., the term of which patent has expired",
+     "topic": "Civil and Structural Engineering Research",
+     "field": "Engineering",
+     "keywords": [
+      "bridge improvement",
+      "civil engineering design",
+      "bridge construction"
+     ]
+    },
+    {
+     "id": "W4250047696",
+     "year": 1961,
+     "title": "The fourth Japan conference on radioisotopes",
+     "topic": "Indigenous Studies and Ecology",
+     "field": "Health Professions",
+     "keywords": [
+      "traditional knowledge",
+      "scientific knowledge",
+      "knowledge co-production",
+      "Bayesian networks",
+      "ecosystem health"
+     ]
+    },
+    {
+     "id": "W1613318833",
+     "year": 1979,
+     "title": "International management of highly migratory species",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "highly migratory species",
+      "international fisheries management",
+      "centralized vs decentralized management",
+      "Jiangsu coast",
+      "hybrid management model"
+     ]
+    },
+    {
+     "id": "W4238667201",
+     "year": 1976,
+     "title": "Superstar technology monitored…or throttled?",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological change",
+      "evolution"
+     ]
+    },
+    {
+     "id": "W4246424936",
+     "year": 1970,
+     "title": "How assessment and reflection relate to more effective learning in adaptive management",
+     "topic": "Conservation, Ecology, Wildlife Education",
+     "field": "Environmental Science",
+     "keywords": [
+      "adaptive management",
+      "assessment",
+      "reflection",
+      "learning",
+      "adaptive cycle"
+     ]
+    },
+    {
+     "id": "W240118505",
+     "year": 1954,
+     "title": "Progress in biophysics and biophysical chemistry. Vol. 3",
+     "topic": "Antibiotic Use and Resistance",
+     "field": "Immunology and Microbiology",
+     "keywords": [
+      "antimicrobial resistance",
+      "antibiotic stewardship",
+      "antibiotic pollution",
+      "drug-resistant bacteria",
+      "sustainability science"
+     ]
+    },
+    {
+     "id": "W2044414489",
+     "year": 1964,
+     "title": "Ultrasonic observation of De Haas-Van Alphen type oscillations in cadmium",
+     "topic": "Thermodynamic and Structural Properties of Metals and Alloys",
+     "field": "Engineering",
+     "keywords": [
+      "de Haas-van Alphen effect",
+      "cadmium",
+      "quantum oscillations",
+      "magnetic properties of metals"
+     ]
+    },
+    {
+     "id": "W2312363032",
+     "year": 1952,
+     "title": "Physiology of the fungi",
+     "topic": "Mycorrhizal Fungi and Plant Interactions",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "LOICZ",
+      "coastal areas",
+      "coastal sustainability",
+      "coastal resilience",
+      "coastal vulnerability"
+     ]
+    },
+    {
+     "id": "W2248398851",
+     "year": 1976,
+     "title": "DUAL-MODE TRANSIT SYSTEM HAVING DEMAND SERVICE, SCHEDULED SERVICE, AND A DYNAMICALLY ADAPTIVE CYCLE ROUTE POLICY",
+     "topic": "Transportation Planning and Optimization",
+     "field": "Social Sciences",
+     "keywords": [
+      "scheduled service",
+      "vehicle routing",
+      "vehicle allocation",
+      "origin-destination trips",
+      "vehicle management system"
+     ]
+    },
+    {
+     "id": "W2025259833",
+     "year": 1951,
+     "title": "Dedication to public service",
+     "topic": "Environmental Quality and Pollution",
+     "field": "Environmental Science",
+     "keywords": [
+      "environmental carrying capacity",
+      "sustainable regional development",
+      "ecosystem resilience",
+      "environmental pressure",
+      "obstacle degree model"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"adaptive cycle\" OR stemmed \"ecological resilience\" OR stemmed \"resilience thinking\" OR stemmed \"social-ecological resilience\" OR panarchy OR (stemmed \"regime shift\" AND (ecological OR ecosystem)) OR (stemmed \"social-ecological system\" AND resilience));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2107956188",
+     "year": 1999,
+     "title": "The Role of Adaptive Management as an Operational Approach for Resource Management Agencies",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "adaptive management",
+      "decision procedures",
+      "complex ecological systems",
+      "Everglades",
+      "Colorado River"
+     ]
+    },
+    {
+     "id": "W4252188695",
+     "year": 1985,
+     "title": "Lung biopsy",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "lung biopsy",
+      "lung disease diagnosis",
+      "respiratory pathology"
+     ]
+    },
+    {
+     "id": "W4411641433",
+     "year": 1996,
+     "title": "Ecological Resilience in the Sustainability of Economic Development",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecosystem resilience",
+      "sustainable economic development",
+      "sustainability",
+      "economic development"
+     ]
+    },
+    {
+     "id": "W4253039552",
+     "year": 1999,
+     "title": "The regime concept and natural trends in the production of Pacific salmon",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "Pacific salmon",
+      "tipping points",
+      "climate variability",
+      "recruitment patterns",
+      "Sardinops melanostictus"
+     ]
+    },
+    {
+     "id": "W2043834794",
+     "year": 1986,
+     "title": "Truffle hunting in Italy",
+     "topic": "Mycorrhizal Fungi and Plant Interactions",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "truffle hunting",
+      "truffles",
+      "ecosystem services",
+      "water cycle",
+      "payments for environmental services"
+     ]
+    },
+    {
+     "id": "W2168208734",
+     "year": 1999,
+     "title": "Community reorganization in the Gulf of Alaska following ocean climate regime shift",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "community reorganization",
+      "Gulf of Alaska",
+      "Pandalidae",
+      "capelin",
+      "catch composition"
+     ]
+    },
+    {
+     "id": "W2316747692",
+     "year": 1988,
+     "title": "The Greenland caribou—zoogeography, taxonomy and population dynamics",
+     "topic": "Wildlife Ecology and Conservation",
+     "field": "Environmental Science",
+     "keywords": [
+      "Rangifer tarandus groenlandicus",
+      "zoogeography",
+      "taxonomy",
+      "population dynamics",
+      "forest degradation"
+     ]
+    },
+    {
+     "id": "W2611547623",
+     "year": 1998,
+     "title": "Adaptive Cycle of Strategy.Retrospect and Prospect of the Miles and Snow Typology",
+     "topic": "Business Strategies and Innovation",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "Miles and Snow typology",
+      "adaptation strategies",
+      "organizational strategy",
+      "strategy types",
+      "organizational change"
+     ]
+    },
+    {
+     "id": "W2057495643",
+     "year": 1991,
+     "title": "The population ecology of house mice (Mus domesticus) on the Isle of May, Scotland",
+     "topic": "Animal Ecology and Behavior Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "house mouse",
+      "Mus domesticus",
+      "population ecology",
+      "Isle of May",
+      "home range"
+     ]
+    },
+    {
+     "id": "W1985836068",
+     "year": 1992,
+     "title": "Research and Environmental Policy",
+     "topic": "Disaster Management and Resilience",
+     "field": "Social Sciences",
+     "keywords": [
+      "resilience",
+      "resilience definitions",
+      "coastal hazards",
+      "natural resource management",
+      "stakeholder perspectives"
+     ]
+    },
+    {
+     "id": "W1975989164",
+     "year": 1999,
+     "title": "Mourir en bonne santé ou les mythes de l'extrême: syndrome « d'intoxication physiologiquepar l'exercice musculaire",
+     "topic": "Rangeland and Wildlife Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "exercise-associated muscle cramps",
+      "exercise-associated hyponatremia",
+      "exercise intolerance",
+      "exercise physiology",
+      "ecohydrology"
+     ]
+    },
+    {
+     "id": "W1967991128",
+     "year": 1998,
+     "title": "On some aspects of ecological resilience and the conservation of species",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecosystem resilience",
+      "species conservation",
+      "ecological-economic systems",
+      "stationary distribution",
+      "intertemporal dynamics"
+     ]
+    },
+    {
+     "id": "W1997884904",
+     "year": 1998,
+     "title": "Management of Bristol Bay Red King Crab: A Critical Intersections Approach to Fisheries Management",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "red king crab",
+      "Paralithodes camtschaticus",
+      "Bristol Bay",
+      "Bering Sea",
+      "Gulf of Alaska"
+     ]
+    },
+    {
+     "id": "W1989664266",
+     "year": 1984,
+     "title": "Momentum in Strategic Transitions: An Analysis of Regulatory Change.",
+     "topic": "Management and Organizational Studies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "strategic transition",
+      "regulatory agencies",
+      "organizational change",
+      "adaptive cycle",
+      "strategy making"
+     ]
+    },
+    {
+     "id": "W4299654116",
+     "year": 1992,
+     "title": "Saving the mediterranean: The politics of international environmental cooperation",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "Mediterranean Sea",
+      "international environmental agreements",
+      "ocean governance",
+      "adaptive management",
+      "transition management"
+     ]
+    },
+    {
+     "id": "W116438149",
+     "year": 1988,
+     "title": "Monitoring and managing environmental impact: American and Soviet perspectives",
+     "topic": "Environmental Quality and Pollution",
+     "field": "Environmental Science",
+     "keywords": [
+      "environmental monitoring",
+      "environmental impact management",
+      "environmental quality",
+      "health effects of pollution",
+      "ecosystem resilience"
+     ]
+    },
+    {
+     "id": "W4233293209",
+     "year": 1994,
+     "title": "Endangered ecosystems: a review of the conservation status of tropical Asian rivers",
+     "topic": "Freshwater macroinvertebrate diversity and ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "wading birds",
+      "estuarine ecosystems",
+      "Poole Harbour",
+      "curlew",
+      "oystercatchers"
+     ]
+    },
+    {
+     "id": "W2421521057",
+     "year": 1995,
+     "title": "Panarchy and Other Norms for Global Governance: Boutros-Ghali, Rosenau, and Beyond",
+     "topic": "International Relations and Foreign Policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "panarchy",
+      "global governance",
+      "normative governance",
+      "Boutros-Ghali",
+      "international organizations"
+     ]
+    },
+    {
+     "id": "W1999815352",
+     "year": 1989,
+     "title": "Design aspects of an advanced model-oriented DSS for scheduling problems in civil engineering",
+     "topic": "Decision Support System Applications",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "scheduling problems",
+      "civil engineering",
+      "stochastic modeling",
+      "self-adaptive systems",
+      "expert systems"
+     ]
+    },
+    {
+     "id": "W2736723148",
+     "year": 1998,
+     "title": "Recent trends in the spatial structure of wind forcing and SST in the California current system",
+     "topic": "Oceanographic and Atmospheric Processes",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "California Current System",
+      "wind stress",
+      "sea surface temperature",
+      "decadal variability",
+      "ENSO"
+     ]
+    },
+    {
+     "id": "W2086212774",
+     "year": 1996,
+     "title": "The mill creek: An unnatural history of an urban stream",
+     "topic": "Urban Stormwater Management Solutions",
+     "field": "Environmental Science",
+     "keywords": [
+      "green infrastructure",
+      "urban resilience",
+      "planning support systems",
+      "scenario planning",
+      "stormwater management"
+     ]
+    },
+    {
+     "id": "W2891957953",
+     "year": 1999,
+     "title": "Natural resources and institutional performance : linking social and ecological systems in fisheries",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "common-pool resources",
+      "institutional resilience",
+      "ecosystem resilience",
+      "vendace",
+      "Coregonus albula"
+     ]
+    },
+    {
+     "id": "W2333294211",
+     "year": 1993,
+     "title": "Adaptive-cycle tunable-access (ACTA) protocol for multichannel bus/ring networks",
+     "topic": "Wireless Networks and Protocols",
+     "field": "Computer Science",
+     "keywords": [
+      "ring networks",
+      "network capacity",
+      "access control protocol"
+     ]
+    },
+    {
+     "id": "W2126566632",
+     "year": 1994,
+     "title": "Kalman-based estimator for DOA estimations",
+     "topic": "Direction-of-Arrival Estimation Techniques",
+     "field": "Computer Science",
+     "keywords": [
+      "direction of arrival estimation",
+      "noise subspace estimation",
+      "root-MUSIC",
+      "sensor arrays",
+      "adaptive beamforming"
+     ]
+    },
+    {
+     "id": "W2135291431",
+     "year": 1997,
+     "title": "CHANGES IN AN ASSEMBLAGE OF TEMPERATE REEF FISHES ASSOCIATED WITH A CLIMATE SHIFT",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "reef fish",
+      "climate regime shift",
+      "species richness decline",
+      "species composition change",
+      "fish recruitment"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"adaptive cycle\" OR stemmed \"ecological resilience\" OR stemmed \"resilience thinking\" OR stemmed \"social-ecological resilience\" OR panarchy OR (stemmed \"regime shift\" AND (ecological OR ecosystem)) OR (stemmed \"social-ecological system\" AND resilience));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4415072332",
+     "year": 2025,
+     "title": "Urban extreme climate impact on tourism development: evidence from China",
+     "topic": "Diverse Aspects of Tourism Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "tourism development",
+      "tourist arrivals",
+      "tourism revenue",
+      "tourism investment",
+      "disaster recovery"
+     ]
+    },
+    {
+     "id": "W7153177753",
+     "year": 2026,
+     "title": "Resilience of Traditional Ecological Knowledge in New and Emerging Protected Area Systems in Western Zambia",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "traditional ecological knowledge",
+      "protected areas",
+      "community-based conservation",
+      "conservation governance",
+      "intergenerational knowledge transmission"
+     ]
+    },
+    {
+     "id": "W7160336633",
+     "year": 2026,
+     "title": "Gene-in-gene coding generates a dual-isoform condensate that promotes the ecological resilience of Vibrio cholerae",
+     "topic": "Vibrio bacteria research studies",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "Vibrio cholerae",
+      "type VI secretion system",
+      "liquid-liquid phase separation",
+      "protein condensates",
+      "internal translation"
+     ]
+    },
+    {
+     "id": "W2141451140",
+     "year": 2011,
+     "title": "Matching skin conductance data to a computational model of reappraisal",
+     "topic": "Emotion and Mood Recognition",
+     "field": "Psychology",
+     "keywords": [
+      "cognitive reappraisal",
+      "emotion regulation",
+      "skin conductance",
+      "model fitting",
+      "parameter tuning"
+     ]
+    },
+    {
+     "id": "W4413923083",
+     "year": 2025,
+     "title": "Evolution of academic roles, the emergence of education focused roles, and the policy solutions needed for building resilience in education focused academic roles in higher education",
+     "topic": "Higher Education Governance and Development",
+     "field": "Social Sciences",
+     "keywords": [
+      "academic roles",
+      "higher education policy",
+      "social-ecological resilience",
+      "complex adaptive systems",
+      "academic promotion"
+     ]
+    },
+    {
+     "id": "W7161796505",
+     "year": 2026,
+     "title": "Environmental conservation of Baduy indigenous society in disaster mitigation and food self-sufficiency based on local wisdom",
+     "topic": "Cultural and Religious Practices in Indonesia",
+     "field": "Social Sciences",
+     "keywords": [
+      "Baduy people",
+      "disaster mitigation",
+      "food self-sufficiency",
+      "local wisdom",
+      "customary knowledge"
+     ]
+    },
+    {
+     "id": "W7133920873",
+     "year": 2026,
+     "title": "Sample inventories of reference (unbrowsed) and browsed Alnus alnobetula and Salix spp. collected from the Inuvialuit Settlement region, Northwest Territories, Canada, 2022-2024 - VERSION 2.0",
+     "topic": "Tree-ring climate responses",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "Alnus alnobetula",
+      "willow",
+      "dendrochronology",
+      "cross-dating",
+      "Inuvialuit Settlement Region"
+     ]
+    },
+    {
+     "id": "W2082873895",
+     "year": 2008,
+     "title": "Community shifts, alternative stable states, biogeochemical controls and feedbacks in eutrophic coastal lagoons: a brief overview",
+     "topic": "Marine and coastal plant biology",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "coastal lagoons",
+      "eutrophication",
+      "tipping points",
+      "alternative stable states",
+      "seagrass meadows"
+     ]
+    },
+    {
+     "id": "W2991312746",
+     "year": 2019,
+     "title": "A foliar Epichloë endophyte and soil moisture modified belowground arbuscular mycorrhizal fungal biodiversity associated with Achnatherum inebrians",
+     "topic": "Plant and fungal interactions",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "arbuscular mycorrhizal fungi",
+      "Achnatherum inebrians",
+      "soil moisture",
+      "drought stress",
+      "endophytic fungi"
+     ]
+    },
+    {
+     "id": "W2097078033",
+     "year": 2013,
+     "title": "Climate forcing and the Kuroshio/Oyashio ecosystem",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "radiative forcing",
+      "western boundary currents",
+      "North Pacific",
+      "climate change projections",
+      "tipping points"
+     ]
+    },
+    {
+     "id": "W2039351826",
+     "year": 2013,
+     "title": "Threshold‐driven shifts in two copepod species: Testing ecological theory with observational data",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "tipping points",
+      "threshold dynamics",
+      "intraguild predation",
+      "Cyclops vicinus",
+      "copepods"
+     ]
+    },
+    {
+     "id": "W2890704436",
+     "year": 2018,
+     "title": "The distribution and role of functional abundance in cross‐scale resilience",
+     "topic": "Ecology and Vegetation Dynamics Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecosystem resilience",
+      "species abundance",
+      "spatial and temporal scales",
+      "global change"
+     ]
+    },
+    {
+     "id": "W2041471962",
+     "year": 2015,
+     "title": "Eluding catastrophic shifts",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "tipping points",
+      "catastrophic transitions",
+      "demographic stochasticity",
+      "spatially explicit model",
+      "limited mobility"
+     ]
+    },
+    {
+     "id": "W7204466619",
+     "year": 2026,
+     "title": "Regime shift in high arctic fjord signals the vulnerability of the Arctic’s Last Ice Area",
+     "topic": "Arctic and Antarctic ice dynamics",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "tipping points",
+      "ice shelf calving",
+      "global warming"
+     ]
+    },
+    {
+     "id": "W2955603944",
+     "year": 2019,
+     "title": "How to Apply “The Precautionary Principle” in Socio-Ecological Practice?",
+     "topic": "Risk Perception and Management",
+     "field": "Social Sciences",
+     "keywords": [
+      "precautionary principle",
+      "social-ecological systems",
+      "ecological wisdom",
+      "resilience thinking",
+      "wicked problems"
+     ]
+    },
+    {
+     "id": "W4391281544",
+     "year": 2024,
+     "title": "Religion and Environment in Bhutan",
+     "topic": "Religion, Ecology, and Ethics",
+     "field": "Social Sciences",
+     "keywords": [
+      "religion and environment",
+      "Bhutan",
+      "Buddhism",
+      "spiritual ecology",
+      "animism"
+     ]
+    },
+    {
+     "id": "W4416808430",
+     "year": 2025,
+     "title": "Five centuries of lake deoxygenation and microbial shifts revealed by sedimentary DNA",
+     "topic": "Microbial Community Ecology and Physiology",
+     "field": "Environmental Science",
+     "keywords": [
+      "anoxia",
+      "meromictic lakes",
+      "sedimentary DNA",
+      "microbial community shifts",
+      "sulfate-reducing bacteria"
+     ]
+    },
+    {
+     "id": "W7118372163",
+     "year": 2026,
+     "title": "Groundwater‐Surface Water Interactions in Intermittently Closed and Open Lake and Lagoon (ICOLL) Wetlands: Implications for Salinity and Ecological Functioning",
+     "topic": "Groundwater flow and contamination studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "groundwater-surface water interaction",
+      "coastal wetlands",
+      "saltwater intrusion",
+      "groundwater discharge",
+      "wetland salinity"
+     ]
+    },
+    {
+     "id": "W4296365656",
+     "year": 2022,
+     "title": "Change process and interaction mechanism of ecosystem services from the perspective of regime shift",
+     "topic": "Land Use and Ecosystem Services",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecosystem services",
+      "tipping points",
+      "disturbance response",
+      "ecological sensitivity",
+      "ecosystem resilience"
+     ]
+    },
+    {
+     "id": "W7140600358",
+     "year": 2026,
+     "title": "Partisipasi Masyarakat dalam Pengembangan Agroforestri Malapari dan Ekonomi Hijau di Kabupaten Lembata",
+     "topic": "Forest Ecology and Conservation",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "community participation",
+      "agroforestry",
+      "Pongamia pinnata",
+      "green economy",
+      "extension support"
+     ]
+    },
+    {
+     "id": "W2965221365",
+     "year": 2019,
+     "title": "Urban Rivers and Resilience Thinking in the Face of Flood Disturbance, The Resilience Planning of the Kan River",
+     "topic": "Hydrology and Sediment Transport Processes",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban rivers",
+      "resilience thinking",
+      "flood disturbance",
+      "resilience planning",
+      "flood risk management"
+     ]
+    },
+    {
+     "id": "W4234932825",
+     "year": 2005,
+     "title": "Editorial",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "climate change",
+      "carrying capacity",
+      "North Pacific",
+      "PICES",
+      "tipping points"
+     ]
+    },
+    {
+     "id": "W2012418468",
+     "year": 2009,
+     "title": "Noise-triggered regime shifts in a simple aquatic model",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "tipping points",
+      "bistability",
+      "reaction-diffusion systems",
+      "stochastic fluctuations",
+      "diffusion"
+     ]
+    },
+    {
+     "id": "W3086177894",
+     "year": 2022,
+     "title": "Project resilience: a conceptual framework",
+     "topic": "Construction Project Management and Performance",
+     "field": "Decision Sciences",
+     "keywords": [
+      "project resilience",
+      "resilience thinking",
+      "project risk management",
+      "disruptive events",
+      "adaptive capacity"
+     ]
+    },
+    {
+     "id": "W7167271198",
+     "year": 2026,
+     "title": "INTEGRATED HIERARCHOLOGICAL REPORT OF PART OF THE BOOK",
+     "topic": "Whitehead's Philosophy and Applications",
+     "field": "Environmental Science",
+     "keywords": [
+      "process ontology",
+      "potential",
+      "process",
+      "compensators",
+      "measures"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"ecological resilience\" AND (Holling OR \"regime shift\" OR \"alternative stable states\" OR threshold OR thresholds OR disturbance OR \"adaptive capacity\" OR \"social-ecological\")) OR \"social-ecological resilience\" OR \"resilience thinking\" OR (panarchy AND (resilience OR ecological OR Holling OR \"adaptive cycle\")) OR (\"adaptive cycle\" AND (panarchy OR resilience OR Holling OR ecosystem OR ecological OR \"social-ecological\")) OR (\"regime shift\" AND (ecosystem OR ecological) AND (resilience OR \"alternative stable states\")) OR (\"social-ecological system\" AND resilience)": {
+  "to1979": {
+   "n": 7,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"resilience thinking\" OR stemmed \"social-ecological resilience\" OR (stemmed \"adaptive cycle\" AND (Holling OR stemmed \"social-ecological\" OR ecological OR ecosystem OR panarchy OR resilience)) OR (stemmed \"ecological resilience\" AND (Holling OR stemmed \"adaptive capacity\" OR stemmed \"alternative stable states\" OR stemmed \"regime shift\" OR stemmed \"social-ecological\" OR disturbance OR threshold OR thresholds)) OR (stemmed \"regime shift\" AND (stemmed \"alternative stable states\" OR resilience) AND (ecological OR ecosystem)) OR (stemmed \"social-ecological system\" AND resilience) OR (panarchy AND (Holling OR stemmed \"adaptive cycle\" OR ecological OR resilience)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2108568959",
+     "year": 1979,
+     "title": "The concept of required helpfulness",
+     "topic": "Disaster Management and Resilience",
+     "field": "Social Sciences",
+     "keywords": [
+      "citizen participation",
+      "resilience thinking",
+      "co-creation",
+      "multi-stakeholder cooperation",
+      "social innovation"
+     ]
+    },
+    {
+     "id": "W4231556344",
+     "year": 1969,
+     "title": "Thermodynamics of electrocaloric phenomena in KCl : OH — Paraelectric cooling",
+     "topic": "Ferroelectric and Piezoelectric Materials",
+     "field": "Materials Science",
+     "keywords": [
+      "electrocaloric effect",
+      "KCl",
+      "thermodynamics",
+      "solid electrolytes",
+      "solid-state cooling"
+     ]
+    },
+    {
+     "id": "W2024200884",
+     "year": 1840,
+     "title": "Civil engineering Description of an improvement on the Bridge patented by Itheil Towne, Esq., the term of which patent has expired",
+     "topic": "Civil and Structural Engineering Research",
+     "field": "Engineering",
+     "keywords": [
+      "bridge improvement",
+      "civil engineering design",
+      "bridge construction"
+     ]
+    },
+    {
+     "id": "W4250047696",
+     "year": 1961,
+     "title": "The fourth Japan conference on radioisotopes",
+     "topic": "Indigenous Studies and Ecology",
+     "field": "Health Professions",
+     "keywords": [
+      "traditional knowledge",
+      "scientific knowledge",
+      "knowledge co-production",
+      "Bayesian networks",
+      "ecosystem health"
+     ]
+    },
+    {
+     "id": "W240118505",
+     "year": 1954,
+     "title": "Progress in biophysics and biophysical chemistry. Vol. 3",
+     "topic": "Antibiotic Use and Resistance",
+     "field": "Immunology and Microbiology",
+     "keywords": [
+      "antimicrobial resistance",
+      "antibiotic stewardship",
+      "antibiotic pollution",
+      "drug-resistant bacteria",
+      "sustainability science"
+     ]
+    },
+    {
+     "id": "W2044414489",
+     "year": 1964,
+     "title": "Ultrasonic observation of De Haas-Van Alphen type oscillations in cadmium",
+     "topic": "Thermodynamic and Structural Properties of Metals and Alloys",
+     "field": "Engineering",
+     "keywords": [
+      "de Haas-van Alphen effect",
+      "cadmium",
+      "quantum oscillations",
+      "magnetic properties of metals"
+     ]
+    },
+    {
+     "id": "W2312363032",
+     "year": 1952,
+     "title": "Physiology of the fungi",
+     "topic": "Mycorrhizal Fungi and Plant Interactions",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "LOICZ",
+      "coastal areas",
+      "coastal sustainability",
+      "coastal resilience",
+      "coastal vulnerability"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 21,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"resilience thinking\" OR stemmed \"social-ecological resilience\" OR (stemmed \"adaptive cycle\" AND (Holling OR stemmed \"social-ecological\" OR ecological OR ecosystem OR panarchy OR resilience)) OR (stemmed \"ecological resilience\" AND (Holling OR stemmed \"adaptive capacity\" OR stemmed \"alternative stable states\" OR stemmed \"regime shift\" OR stemmed \"social-ecological\" OR disturbance OR threshold OR thresholds)) OR (stemmed \"regime shift\" AND (stemmed \"alternative stable states\" OR resilience) AND (ecological OR ecosystem)) OR (stemmed \"social-ecological system\" AND resilience) OR (panarchy AND (Holling OR stemmed \"adaptive cycle\" OR ecological OR resilience)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2043834794",
+     "year": 1986,
+     "title": "Truffle hunting in Italy",
+     "topic": "Mycorrhizal Fungi and Plant Interactions",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "truffle hunting",
+      "truffles",
+      "ecosystem services",
+      "water cycle",
+      "payments for environmental services"
+     ]
+    },
+    {
+     "id": "W2316747692",
+     "year": 1988,
+     "title": "The Greenland caribou—zoogeography, taxonomy and population dynamics",
+     "topic": "Wildlife Ecology and Conservation",
+     "field": "Environmental Science",
+     "keywords": [
+      "Rangifer tarandus groenlandicus",
+      "zoogeography",
+      "taxonomy",
+      "population dynamics",
+      "forest degradation"
+     ]
+    },
+    {
+     "id": "W1985836068",
+     "year": 1992,
+     "title": "Research and Environmental Policy",
+     "topic": "Disaster Management and Resilience",
+     "field": "Social Sciences",
+     "keywords": [
+      "resilience",
+      "resilience definitions",
+      "coastal hazards",
+      "natural resource management",
+      "stakeholder perspectives"
+     ]
+    },
+    {
+     "id": "W1975989164",
+     "year": 1999,
+     "title": "Mourir en bonne santé ou les mythes de l'extrême: syndrome « d'intoxication physiologiquepar l'exercice musculaire",
+     "topic": "Rangeland and Wildlife Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "exercise-associated muscle cramps",
+      "exercise-associated hyponatremia",
+      "exercise intolerance",
+      "exercise physiology",
+      "ecohydrology"
+     ]
+    },
+    {
+     "id": "W4299654116",
+     "year": 1992,
+     "title": "Saving the mediterranean: The politics of international environmental cooperation",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "Mediterranean Sea",
+      "international environmental agreements",
+      "ocean governance",
+      "adaptive management",
+      "transition management"
+     ]
+    },
+    {
+     "id": "W2086212774",
+     "year": 1996,
+     "title": "The mill creek: An unnatural history of an urban stream",
+     "topic": "Urban Stormwater Management Solutions",
+     "field": "Environmental Science",
+     "keywords": [
+      "green infrastructure",
+      "urban resilience",
+      "planning support systems",
+      "scenario planning",
+      "stormwater management"
+     ]
+    },
+    {
+     "id": "W2891957953",
+     "year": 1999,
+     "title": "Natural resources and institutional performance : linking social and ecological systems in fisheries",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "common-pool resources",
+      "institutional resilience",
+      "ecosystem resilience",
+      "vendace",
+      "Coregonus albula"
+     ]
+    },
+    {
+     "id": "W2319371086",
+     "year": 1981,
+     "title": "Comparative aspects of Scottish and Irish economic and social history 1600–1900",
+     "topic": "Historical Economic and Social Studies",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "comparative history",
+      "forest disturbance regimes",
+      "Norway spruce forest",
+      "Western Carpathians",
+      "forest structure"
+     ]
+    },
+    {
+     "id": "W2606726050",
+     "year": 1990,
+     "title": "Eloquence and power. The rise of language standards and standard languages",
+     "topic": "Linguistic and Sociocultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "language norms",
+      "standard language",
+      "language policy",
+      "language planning",
+      "language ideology"
+     ]
+    },
+    {
+     "id": "W4379415482",
+     "year": 1996,
+     "title": "Urban restoration policies in the process of creating a resistant city",
+     "topic": "Urban Planning and Landscape Design",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban restoration",
+      "urban resilience",
+      "urban degradation",
+      "urban sustainability",
+      "urban governance"
+     ]
+    },
+    {
+     "id": "W4252875749",
+     "year": 1998,
+     "title": "Editorial",
+     "topic": "Urban Stormwater Management Solutions",
+     "field": "Environmental Science",
+     "keywords": [
+      "disaster resilience",
+      "floods",
+      "typhoons",
+      "social-ecological systems",
+      "green infrastructure"
+     ]
+    },
+    {
+     "id": "W4205360299",
+     "year": 1990,
+     "title": "Three-dimensional analysis of the surface crack–Hertzian stress field interaction. (Report)Ballarini, R. and Hsu, Y.NASA Contract. Rep. NASA CR-4254 1989, 157 pp",
+     "topic": "Fatigue and fracture mechanics",
+     "field": "Engineering",
+     "keywords": [
+      "surface cracks",
+      "three-dimensional stress analysis",
+      "crack tip stress field",
+      "fracture mechanics",
+      "stress intensity factor"
+     ]
+    },
+    {
+     "id": "W2547386957",
+     "year": 1999,
+     "title": "Ecological and Social Dynamics in Simple Models of Ecosystem Management",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "social-ecological systems",
+      "phosphorus pollution",
+      "lake ecosystems",
+      "multistability",
+      "alternative stable states"
+     ]
+    },
+    {
+     "id": "W2065733241",
+     "year": 1985,
+     "title": "An introduction to coastal geomorphology",
+     "topic": "Coastal and Marine Dynamics",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "coastal geomorphology",
+      "ecosystem resilience",
+      "barrier islands",
+      "stability landscape",
+      "panarchy"
+     ]
+    },
+    {
+     "id": "W563869954",
+     "year": 1998,
+     "title": "Environmental valuation, economic policy and sustainability: recent advances in environmental economics.",
+     "topic": "Economic and Environmental Valuation",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "environmental valuation",
+      "contingent valuation",
+      "willingness to pay",
+      "non-market goods",
+      "production function approach"
+     ]
+    },
+    {
+     "id": "W1986327284",
+     "year": 1998,
+     "title": "Single-cell analysis of cytokines in human PBMC activated by Leishmania antigens",
+     "topic": "Research on Leishmaniasis Studies",
+     "field": "Medicine",
+     "keywords": [
+      "adaptive co-management",
+      "social-ecological systems",
+      "rice cultivation",
+      "multi-level governance",
+      "power sharing"
+     ]
+    },
+    {
+     "id": "W1980575828",
+     "year": 1999,
+     "title": "The Search for the Key: Aid, Investment, and Policies in Africa",
+     "topic": "International Development and Aid",
+     "field": "Social Sciences",
+     "keywords": [
+      "foreign aid",
+      "aid effectiveness",
+      "economic growth",
+      "private investment",
+      "economic policy reform"
+     ]
+    },
+    {
+     "id": "W4255859328",
+     "year": 1998,
+     "title": "Sobering Reality",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "coupled human-environment systems",
+      "social-ecological systems",
+      "resilience",
+      "collapse",
+      "interdisciplinary research"
+     ]
+    },
+    {
+     "id": "W3022813423",
+     "year": 1985,
+     "title": "",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "social resilience",
+      "social-ecological systems",
+      "social assets",
+      "flexibility",
+      "social organization"
+     ]
+    },
+    {
+     "id": "W4247269706",
+     "year": 1998,
+     "title": "Index",
+     "topic": "Agricultural risk and resilience",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "social-ecological resilience",
+      "agricultural resilience",
+      "rural communities",
+      "farmer strategies",
+      "spatial and temporal scales"
+     ]
+    },
+    {
+     "id": "W1488679353",
+     "year": 1998,
+     "title": "Linking social and ecological systems: management practices and social mechanisms for building resilience",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "social-ecological systems",
+      "resilience",
+      "sustainability",
+      "resource management",
+      "indigenous knowledge"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"resilience thinking\" OR stemmed \"social-ecological resilience\" OR (stemmed \"adaptive cycle\" AND (Holling OR stemmed \"social-ecological\" OR ecological OR ecosystem OR panarchy OR resilience)) OR (stemmed \"ecological resilience\" AND (Holling OR stemmed \"adaptive capacity\" OR stemmed \"alternative stable states\" OR stemmed \"regime shift\" OR stemmed \"social-ecological\" OR disturbance OR threshold OR thresholds)) OR (stemmed \"regime shift\" AND (stemmed \"alternative stable states\" OR resilience) AND (ecological OR ecosystem)) OR (stemmed \"social-ecological system\" AND resilience) OR (panarchy AND (Holling OR stemmed \"adaptive cycle\" OR ecological OR resilience)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7153177753",
+     "year": 2026,
+     "title": "Resilience of Traditional Ecological Knowledge in New and Emerging Protected Area Systems in Western Zambia",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "traditional ecological knowledge",
+      "protected areas",
+      "community-based conservation",
+      "conservation governance",
+      "intergenerational knowledge transmission"
+     ]
+    },
+    {
+     "id": "W4413923083",
+     "year": 2025,
+     "title": "Evolution of academic roles, the emergence of education focused roles, and the policy solutions needed for building resilience in education focused academic roles in higher education",
+     "topic": "Higher Education Governance and Development",
+     "field": "Social Sciences",
+     "keywords": [
+      "academic roles",
+      "higher education policy",
+      "social-ecological resilience",
+      "complex adaptive systems",
+      "academic promotion"
+     ]
+    },
+    {
+     "id": "W2082873895",
+     "year": 2008,
+     "title": "Community shifts, alternative stable states, biogeochemical controls and feedbacks in eutrophic coastal lagoons: a brief overview",
+     "topic": "Marine and coastal plant biology",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "coastal lagoons",
+      "eutrophication",
+      "tipping points",
+      "alternative stable states",
+      "seagrass meadows"
+     ]
+    },
+    {
+     "id": "W2955603944",
+     "year": 2019,
+     "title": "How to Apply “The Precautionary Principle” in Socio-Ecological Practice?",
+     "topic": "Risk Perception and Management",
+     "field": "Social Sciences",
+     "keywords": [
+      "precautionary principle",
+      "social-ecological systems",
+      "ecological wisdom",
+      "resilience thinking",
+      "wicked problems"
+     ]
+    },
+    {
+     "id": "W4416808430",
+     "year": 2025,
+     "title": "Five centuries of lake deoxygenation and microbial shifts revealed by sedimentary DNA",
+     "topic": "Microbial Community Ecology and Physiology",
+     "field": "Environmental Science",
+     "keywords": [
+      "anoxia",
+      "meromictic lakes",
+      "sedimentary DNA",
+      "microbial community shifts",
+      "sulfate-reducing bacteria"
+     ]
+    },
+    {
+     "id": "W2965221365",
+     "year": 2019,
+     "title": "Urban Rivers and Resilience Thinking in the Face of Flood Disturbance, The Resilience Planning of the Kan River",
+     "topic": "Hydrology and Sediment Transport Processes",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban rivers",
+      "resilience thinking",
+      "flood disturbance",
+      "resilience planning",
+      "flood risk management"
+     ]
+    },
+    {
+     "id": "W3086177894",
+     "year": 2022,
+     "title": "Project resilience: a conceptual framework",
+     "topic": "Construction Project Management and Performance",
+     "field": "Decision Sciences",
+     "keywords": [
+      "project resilience",
+      "resilience thinking",
+      "project risk management",
+      "disruptive events",
+      "adaptive capacity"
+     ]
+    },
+    {
+     "id": "W7167271198",
+     "year": 2026,
+     "title": "INTEGRATED HIERARCHOLOGICAL REPORT OF PART OF THE BOOK",
+     "topic": "Whitehead's Philosophy and Applications",
+     "field": "Environmental Science",
+     "keywords": [
+      "process ontology",
+      "potential",
+      "process",
+      "compensators",
+      "measures"
+     ]
+    },
+    {
+     "id": "W2123559127",
+     "year": 2011,
+     "title": "Stability, Sustainability, and Catastrophe: Applying Resilience Thinking to U.S. Agriculture",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "resilience thinking",
+      "sustainable agriculture",
+      "adaptive capacity",
+      "agricultural policy",
+      "agricultural diversification"
+     ]
+    },
+    {
+     "id": "W2105392176",
+     "year": 2008,
+     "title": "For want of the social, was the biodiversity battle lost? On the need to approach social‐ecological resilience through transdisciplinary research",
+     "topic": "Interdisciplinary Research and Collaboration",
+     "field": "Decision Sciences",
+     "keywords": [
+      "biodiversity conservation",
+      "social-ecological resilience",
+      "transdisciplinary research"
+     ]
+    },
+    {
+     "id": "W7144169815",
+     "year": 2026,
+     "title": "Collaborative and Social Ecological Governance for Attaining Shared Capacity and Coastal Community Resilience in West Sumatra, Indonesia",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "collaborative governance",
+      "social-ecological systems",
+      "coastal community resilience",
+      "climate change adaptation",
+      "joint action"
+     ]
+    },
+    {
+     "id": "W766225284",
+     "year": 2015,
+     "title": "Refuges of local resilience: Community gardens in post-Sandy New York City",
+     "topic": "Urban Agriculture and Sustainability",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "community gardens",
+      "Hurricane Sandy",
+      "social-ecological resilience",
+      "disaster recovery",
+      "New York City"
+     ]
+    },
+    {
+     "id": "W3099379838",
+     "year": 2020,
+     "title": "Water Sensitive Urban Design (WSUD) as a climate adaptation strategy",
+     "topic": "Urban Stormwater Management Solutions",
+     "field": "Environmental Science",
+     "keywords": [
+      "water sensitive urban design",
+      "climate change adaptation",
+      "urban stormwater management",
+      "urban flooding",
+      "heavy rainfall"
+     ]
+    },
+    {
+     "id": "W2996981492",
+     "year": 2019,
+     "title": "Institutional Diversity in the Planning Process Yields Similar Outcomes for Vegetation in Ecological Restoration",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological restoration",
+      "restoration planning",
+      "institutional diversity",
+      "social-ecological systems",
+      "conservation organizations"
+     ]
+    },
+    {
+     "id": "W4226329767",
+     "year": 2022,
+     "title": "Tropical peatlands in the anthropocene: Lessons from the past",
+     "topic": "Peatlands and Wetlands Ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "tropical peatlands",
+      "paleoecology",
+      "peatland carbon storage",
+      "peatland drainage",
+      "deforestation"
+     ]
+    },
+    {
+     "id": "W4409348850",
+     "year": 2025,
+     "title": "“Locality – Adaptation” Research of Hydropower Resettlement Communities in the Jinsha River Basin: A Case Study of Ludila Hydropower Station",
+     "topic": "Hydropower, Displacement, Environmental Impact",
+     "field": "Social Sciences",
+     "keywords": [
+      "resettled communities",
+      "Jinsha River Basin",
+      "human-water relationship",
+      "adaptation strategies",
+      "land use change"
+     ]
+    },
+    {
+     "id": "W1858825657",
+     "year": 2015,
+     "title": "Convirtiéndose en virtual…. Viviendo entre ruinas. Hacia una crítica del humanitarismo digital | Becoming Remote... Living in the Ruins. Toward a Critique of Digital Humanitarianism",
+     "topic": "Disaster Management and Resilience",
+     "field": "Social Sciences",
+     "keywords": [
+      "digital humanism",
+      "digital humanitarianism",
+      "disaster management",
+      "remote sensing",
+      "resilience thinking"
+     ]
+    },
+    {
+     "id": "W2948266320",
+     "year": 2019,
+     "title": "Navigating Coexistence: Ecological Drivers and Social Implications of Predator-induced Regime Shifts in the Northeast Pacific",
+     "topic": "Marine and coastal plant biology",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "sea otter",
+      "tipping points",
+      "trophic cascades",
+      "sea urchin herbivory",
+      "kelp forest restoration"
+     ]
+    },
+    {
+     "id": "W7216496006",
+     "year": 2024,
+     "title": "Agricultural Practices and Climate Change Adaptation in Arid Regions in Kenya",
+     "topic": "Climate change impacts on agriculture",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "climate change adaptation",
+      "arid regions",
+      "agricultural practices",
+      "rainwater harvesting",
+      "drought-resistant crops"
+     ]
+    },
+    {
+     "id": "W7122410589",
+     "year": 2026,
+     "title": "Ecological adaptability assessment for adaptive management of island social–ecological systems: a potential–constraint framework applied to Dongtou District, China",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological adaptability",
+      "adaptive management",
+      "artificial islands",
+      "social-ecological systems",
+      "policy feedback"
+     ]
+    },
+    {
+     "id": "W3110266399",
+     "year": 2020,
+     "title": "Are freshwater systems in lower Mekong basin (southeast Asia) resilient? A synthesis of social-ecological system",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "social-ecological resilience",
+      "freshwater ecosystems",
+      "Lower Mekong Basin",
+      "tipping points",
+      "response diversity"
+     ]
+    },
+    {
+     "id": "W4391064715",
+     "year": 2024,
+     "title": "The Anthropocene: Rivers and resilience",
+     "topic": "Hydrology and Sediment Transport Processes",
+     "field": "Environmental Science",
+     "keywords": [
+      "Anthropocene",
+      "river ecosystems",
+      "resilience thinking",
+      "disturbance regimes",
+      "anthropogenic impacts on rivers"
+     ]
+    },
+    {
+     "id": "W7140074523",
+     "year": 2026,
+     "title": "Toward convergence in social-ecological systems resilience assessment: A systematic review and conceptual framework",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "social-ecological systems",
+      "resilience assessment",
+      "resilience indicators",
+      "cross-scale dynamics",
+      "conceptual framework"
+     ]
+    },
+    {
+     "id": "W7117448533",
+     "year": 2025,
+     "title": "Enhancing Urban Resilience through Nature-based Solutions and Integrated Assessment Frameworks: Insights from NBSINFRA Project",
+     "topic": "Infrastructure Resilience and Vulnerability Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban resilience",
+      "nature-based solutions",
+      "critical infrastructure",
+      "resilience indicators",
+      "sustainability indicators"
+     ]
+    },
+    {
+     "id": "W7136776178",
+     "year": 2026,
+     "title": "Singularization Framework: Overview of the Research Program — Structure, Core Concepts, and Publication Series",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "structural stability",
+      "collapse dynamics",
+      "complex adaptive systems",
+      "structural compression",
+      "adaptive resonance"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"ecological resilience\" AND (Holling OR \"regime shift\" OR \"alternative stable states\" OR threshold OR thresholds OR disturbance OR \"adaptive capacity\" OR \"social-ecological\")) OR \"social-ecological resilience\" OR \"resilience thinking\" OR (panarchy AND (resilience OR ecological OR Holling OR \"adaptive cycle\")) OR (\"adaptive cycle\" AND (panarchy OR resilience OR Holling OR ecosystem OR ecological OR \"social-ecological\")) OR (\"regime shift\" AND (ecosystem OR ecological) AND (resilience OR \"alternative stable states\" OR fisheries OR marine OR lake OR lakes)) OR (\"social-ecological system\" AND resilience) OR (resilience AND stability AND (\"domains of attraction\" OR Holling))": {
+  "to1979": {
+   "n": 12,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"resilience thinking\" OR stemmed \"social-ecological resilience\" OR (stemmed \"adaptive cycle\" AND (Holling OR stemmed \"social-ecological\" OR ecological OR ecosystem OR panarchy OR resilience)) OR (stemmed \"ecological resilience\" AND (Holling OR stemmed \"adaptive capacity\" OR stemmed \"alternative stable states\" OR stemmed \"regime shift\" OR stemmed \"social-ecological\" OR disturbance OR threshold OR thresholds)) OR (stemmed \"regime shift\" AND (stemmed \"alternative stable states\" OR fisheries OR lake OR lakes OR marine OR resilience) AND (ecological OR ecosystem)) OR (stemmed \"social-ecological system\" AND resilience) OR (panarchy AND (Holling OR stemmed \"adaptive cycle\" OR ecological OR resilience)) OR (resilience AND stability AND (Holling OR stemmed \"domains of attraction\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2108568959",
+     "year": 1979,
+     "title": "The concept of required helpfulness",
+     "topic": "Disaster Management and Resilience",
+     "field": "Social Sciences",
+     "keywords": [
+      "citizen participation",
+      "resilience thinking",
+      "co-creation",
+      "multi-stakeholder cooperation",
+      "social innovation"
+     ]
+    },
+    {
+     "id": "W4231556344",
+     "year": 1969,
+     "title": "Thermodynamics of electrocaloric phenomena in KCl : OH — Paraelectric cooling",
+     "topic": "Ferroelectric and Piezoelectric Materials",
+     "field": "Materials Science",
+     "keywords": [
+      "electrocaloric effect",
+      "KCl",
+      "thermodynamics",
+      "solid electrolytes",
+      "solid-state cooling"
+     ]
+    },
+    {
+     "id": "W4247098333",
+     "year": 1963,
+     "title": "Apparatus for collecting macroplankton in the spawning surveys of Iwashi (Sardine, anchovy and round herring) and others. (In English, Japanese summary).",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "spawning surveys",
+      "sardine",
+      "anchovy",
+      "round herring",
+      "small pelagic fish"
+     ]
+    },
+    {
+     "id": "W2024200884",
+     "year": 1840,
+     "title": "Civil engineering Description of an improvement on the Bridge patented by Itheil Towne, Esq., the term of which patent has expired",
+     "topic": "Civil and Structural Engineering Research",
+     "field": "Engineering",
+     "keywords": [
+      "bridge improvement",
+      "civil engineering design",
+      "bridge construction"
+     ]
+    },
+    {
+     "id": "W4250047696",
+     "year": 1961,
+     "title": "The fourth Japan conference on radioisotopes",
+     "topic": "Indigenous Studies and Ecology",
+     "field": "Health Professions",
+     "keywords": [
+      "traditional knowledge",
+      "scientific knowledge",
+      "knowledge co-production",
+      "Bayesian networks",
+      "ecosystem health"
+     ]
+    },
+    {
+     "id": "W240118505",
+     "year": 1954,
+     "title": "Progress in biophysics and biophysical chemistry. Vol. 3",
+     "topic": "Antibiotic Use and Resistance",
+     "field": "Immunology and Microbiology",
+     "keywords": [
+      "antimicrobial resistance",
+      "antibiotic stewardship",
+      "antibiotic pollution",
+      "drug-resistant bacteria",
+      "sustainability science"
+     ]
+    },
+    {
+     "id": "W2423762359",
+     "year": 1975,
+     "title": "Again On Holling's Puzzle",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "resilience",
+      "stability theory",
+      "complex ecological systems",
+      "population persistence",
+      "extinction probability"
+     ]
+    },
+    {
+     "id": "W2044414489",
+     "year": 1964,
+     "title": "Ultrasonic observation of De Haas-Van Alphen type oscillations in cadmium",
+     "topic": "Thermodynamic and Structural Properties of Metals and Alloys",
+     "field": "Engineering",
+     "keywords": [
+      "de Haas-van Alphen effect",
+      "cadmium",
+      "quantum oscillations",
+      "magnetic properties of metals"
+     ]
+    },
+    {
+     "id": "W2312363032",
+     "year": 1952,
+     "title": "Physiology of the fungi",
+     "topic": "Mycorrhizal Fungi and Plant Interactions",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "LOICZ",
+      "coastal areas",
+      "coastal sustainability",
+      "coastal resilience",
+      "coastal vulnerability"
+     ]
+    },
+    {
+     "id": "W2056222308",
+     "year": 1977,
+     "title": "A Simple Mechanism that Causes Collapsing Stability Regions in Exploited Salmonid Populations",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "salmonid populations",
+      "multiple equilibria",
+      "stability region",
+      "maximum sustainable yield",
+      "exploitation rate"
+     ]
+    },
+    {
+     "id": "W2047129428",
+     "year": 1974,
+     "title": "Management and standards for perturbed ecosystems",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "environmental standards",
+      "ecosystem management",
+      "recovery time",
+      "environmental costs",
+      "ecosystem stability"
+     ]
+    },
+    {
+     "id": "W122336864",
+     "year": 1979,
+     "title": "Comparitive Studies on Species Diversity of Plant Associations in the U.S.A. and Northern Germany",
+     "topic": "Ecology and Vegetation Dynamics Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "plant diversity",
+      "plant communities",
+      "ecosystem stability",
+      "ecosystem resilience",
+      "persistence"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"resilience thinking\" OR stemmed \"social-ecological resilience\" OR (stemmed \"adaptive cycle\" AND (Holling OR stemmed \"social-ecological\" OR ecological OR ecosystem OR panarchy OR resilience)) OR (stemmed \"ecological resilience\" AND (Holling OR stemmed \"adaptive capacity\" OR stemmed \"alternative stable states\" OR stemmed \"regime shift\" OR stemmed \"social-ecological\" OR disturbance OR threshold OR thresholds)) OR (stemmed \"regime shift\" AND (stemmed \"alternative stable states\" OR fisheries OR lake OR lakes OR marine OR resilience) AND (ecological OR ecosystem)) OR (stemmed \"social-ecological system\" AND resilience) OR (panarchy AND (Holling OR stemmed \"adaptive cycle\" OR ecological OR resilience)) OR (resilience AND stability AND (Holling OR stemmed \"domains of attraction\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4253039552",
+     "year": 1999,
+     "title": "The regime concept and natural trends in the production of Pacific salmon",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "Pacific salmon",
+      "tipping points",
+      "climate variability",
+      "recruitment patterns",
+      "Sardinops melanostictus"
+     ]
+    },
+    {
+     "id": "W2043834794",
+     "year": 1986,
+     "title": "Truffle hunting in Italy",
+     "topic": "Mycorrhizal Fungi and Plant Interactions",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "truffle hunting",
+      "truffles",
+      "ecosystem services",
+      "water cycle",
+      "payments for environmental services"
+     ]
+    },
+    {
+     "id": "W2168208734",
+     "year": 1999,
+     "title": "Community reorganization in the Gulf of Alaska following ocean climate regime shift",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "community reorganization",
+      "Gulf of Alaska",
+      "Pandalidae",
+      "capelin",
+      "catch composition"
+     ]
+    },
+    {
+     "id": "W2316747692",
+     "year": 1988,
+     "title": "The Greenland caribou—zoogeography, taxonomy and population dynamics",
+     "topic": "Wildlife Ecology and Conservation",
+     "field": "Environmental Science",
+     "keywords": [
+      "Rangifer tarandus groenlandicus",
+      "zoogeography",
+      "taxonomy",
+      "population dynamics",
+      "forest degradation"
+     ]
+    },
+    {
+     "id": "W1985836068",
+     "year": 1992,
+     "title": "Research and Environmental Policy",
+     "topic": "Disaster Management and Resilience",
+     "field": "Social Sciences",
+     "keywords": [
+      "resilience",
+      "resilience definitions",
+      "coastal hazards",
+      "natural resource management",
+      "stakeholder perspectives"
+     ]
+    },
+    {
+     "id": "W1975989164",
+     "year": 1999,
+     "title": "Mourir en bonne santé ou les mythes de l'extrême: syndrome « d'intoxication physiologiquepar l'exercice musculaire",
+     "topic": "Rangeland and Wildlife Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "exercise-associated muscle cramps",
+      "exercise-associated hyponatremia",
+      "exercise intolerance",
+      "exercise physiology",
+      "ecohydrology"
+     ]
+    },
+    {
+     "id": "W1997884904",
+     "year": 1998,
+     "title": "Management of Bristol Bay Red King Crab: A Critical Intersections Approach to Fisheries Management",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "red king crab",
+      "Paralithodes camtschaticus",
+      "Bristol Bay",
+      "Bering Sea",
+      "Gulf of Alaska"
+     ]
+    },
+    {
+     "id": "W2071814067",
+     "year": 1987,
+     "title": "Dynamics and stability in coevolutionary ecological systems I. Community stability and coevolutionarily stable states",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "coevolution",
+      "community stability",
+      "community structure",
+      "asymptotic stability",
+      "domain of attraction"
+     ]
+    },
+    {
+     "id": "W4299654116",
+     "year": 1992,
+     "title": "Saving the mediterranean: The politics of international environmental cooperation",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "Mediterranean Sea",
+      "international environmental agreements",
+      "ocean governance",
+      "adaptive management",
+      "transition management"
+     ]
+    },
+    {
+     "id": "W4233293209",
+     "year": 1994,
+     "title": "Endangered ecosystems: a review of the conservation status of tropical Asian rivers",
+     "topic": "Freshwater macroinvertebrate diversity and ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "wading birds",
+      "estuarine ecosystems",
+      "Poole Harbour",
+      "curlew",
+      "oystercatchers"
+     ]
+    },
+    {
+     "id": "W2736723148",
+     "year": 1998,
+     "title": "Recent trends in the spatial structure of wind forcing and SST in the California current system",
+     "topic": "Oceanographic and Atmospheric Processes",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "California Current System",
+      "wind stress",
+      "sea surface temperature",
+      "decadal variability",
+      "ENSO"
+     ]
+    },
+    {
+     "id": "W2086212774",
+     "year": 1996,
+     "title": "The mill creek: An unnatural history of an urban stream",
+     "topic": "Urban Stormwater Management Solutions",
+     "field": "Environmental Science",
+     "keywords": [
+      "green infrastructure",
+      "urban resilience",
+      "planning support systems",
+      "scenario planning",
+      "stormwater management"
+     ]
+    },
+    {
+     "id": "W2891957953",
+     "year": 1999,
+     "title": "Natural resources and institutional performance : linking social and ecological systems in fisheries",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "common-pool resources",
+      "institutional resilience",
+      "ecosystem resilience",
+      "vendace",
+      "Coregonus albula"
+     ]
+    },
+    {
+     "id": "W2135291431",
+     "year": 1997,
+     "title": "CHANGES IN AN ASSEMBLAGE OF TEMPERATE REEF FISHES ASSOCIATED WITH A CLIMATE SHIFT",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "reef fish",
+      "climate regime shift",
+      "species richness decline",
+      "species composition change",
+      "fish recruitment"
+     ]
+    },
+    {
+     "id": "W2319371086",
+     "year": 1981,
+     "title": "Comparative aspects of Scottish and Irish economic and social history 1600–1900",
+     "topic": "Historical Economic and Social Studies",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "comparative history",
+      "forest disturbance regimes",
+      "Norway spruce forest",
+      "Western Carpathians",
+      "forest structure"
+     ]
+    },
+    {
+     "id": "W2606726050",
+     "year": 1990,
+     "title": "Eloquence and power. The rise of language standards and standard languages",
+     "topic": "Linguistic and Sociocultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "language norms",
+      "standard language",
+      "language policy",
+      "language planning",
+      "language ideology"
+     ]
+    },
+    {
+     "id": "W2016653230",
+     "year": 1998,
+     "title": "REGIME SHIFTS IN MARINE ECOSYSTEMS",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "tipping points",
+      "marine ecosystems",
+      "fish assemblages",
+      "decadal variability",
+      "ecosystem resilience"
+     ]
+    },
+    {
+     "id": "W4379415482",
+     "year": 1996,
+     "title": "Urban restoration policies in the process of creating a resistant city",
+     "topic": "Urban Planning and Landscape Design",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban restoration",
+      "urban resilience",
+      "urban degradation",
+      "urban sustainability",
+      "urban governance"
+     ]
+    },
+    {
+     "id": "W4241095006",
+     "year": 1998,
+     "title": "Subsidies in world fisheries",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "fisheries subsidies",
+      "fisheries management",
+      "overfishing",
+      "fishing effort",
+      "WTO Agreement on Subsidies and Countervailing Measures"
+     ]
+    },
+    {
+     "id": "W4252875749",
+     "year": 1998,
+     "title": "Editorial",
+     "topic": "Urban Stormwater Management Solutions",
+     "field": "Environmental Science",
+     "keywords": [
+      "disaster resilience",
+      "floods",
+      "typhoons",
+      "social-ecological systems",
+      "green infrastructure"
+     ]
+    },
+    {
+     "id": "W48298130",
+     "year": 1996,
+     "title": "Climate change and fish production in the Northeast Pacific: The missing links",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "climate change",
+      "fish production",
+      "Northeast Pacific",
+      "food chain length",
+      "tipping points"
+     ]
+    },
+    {
+     "id": "W4246873489",
+     "year": 1997,
+     "title": "Changes in an Assemblage of Temperate Reef Fishes Associated with a Climate Shift",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "reef fish",
+      "climate regime shift",
+      "species richness decline",
+      "species composition change",
+      "fish recruitment"
+     ]
+    },
+    {
+     "id": "W4205360299",
+     "year": 1990,
+     "title": "Three-dimensional analysis of the surface crack–Hertzian stress field interaction. (Report)Ballarini, R. and Hsu, Y.NASA Contract. Rep. NASA CR-4254 1989, 157 pp",
+     "topic": "Fatigue and fracture mechanics",
+     "field": "Engineering",
+     "keywords": [
+      "surface cracks",
+      "three-dimensional stress analysis",
+      "crack tip stress field",
+      "fracture mechanics",
+      "stress intensity factor"
+     ]
+    },
+    {
+     "id": "W2547386957",
+     "year": 1999,
+     "title": "Ecological and Social Dynamics in Simple Models of Ecosystem Management",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "social-ecological systems",
+      "phosphorus pollution",
+      "lake ecosystems",
+      "multistability",
+      "alternative stable states"
+     ]
+    },
+    {
+     "id": "W1994842225",
+     "year": 1982,
+     "title": "Grazing by copepods in the Peru upwelling",
+     "topic": "Marine and coastal ecosystems",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "zooplankton",
+      "copepods",
+      "Peru upwelling",
+      "continental shelf",
+      "continental slope"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"resilience thinking\" OR stemmed \"social-ecological resilience\" OR (stemmed \"adaptive cycle\" AND (Holling OR stemmed \"social-ecological\" OR ecological OR ecosystem OR panarchy OR resilience)) OR (stemmed \"ecological resilience\" AND (Holling OR stemmed \"adaptive capacity\" OR stemmed \"alternative stable states\" OR stemmed \"regime shift\" OR stemmed \"social-ecological\" OR disturbance OR threshold OR thresholds)) OR (stemmed \"regime shift\" AND (stemmed \"alternative stable states\" OR fisheries OR lake OR lakes OR marine OR resilience) AND (ecological OR ecosystem)) OR (stemmed \"social-ecological system\" AND resilience) OR (panarchy AND (Holling OR stemmed \"adaptive cycle\" OR ecological OR resilience)) OR (resilience AND stability AND (Holling OR stemmed \"domains of attraction\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7153177753",
+     "year": 2026,
+     "title": "Resilience of Traditional Ecological Knowledge in New and Emerging Protected Area Systems in Western Zambia",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "traditional ecological knowledge",
+      "protected areas",
+      "community-based conservation",
+      "conservation governance",
+      "intergenerational knowledge transmission"
+     ]
+    },
+    {
+     "id": "W4413923083",
+     "year": 2025,
+     "title": "Evolution of academic roles, the emergence of education focused roles, and the policy solutions needed for building resilience in education focused academic roles in higher education",
+     "topic": "Higher Education Governance and Development",
+     "field": "Social Sciences",
+     "keywords": [
+      "academic roles",
+      "higher education policy",
+      "social-ecological resilience",
+      "complex adaptive systems",
+      "academic promotion"
+     ]
+    },
+    {
+     "id": "W2082873895",
+     "year": 2008,
+     "title": "Community shifts, alternative stable states, biogeochemical controls and feedbacks in eutrophic coastal lagoons: a brief overview",
+     "topic": "Marine and coastal plant biology",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "coastal lagoons",
+      "eutrophication",
+      "tipping points",
+      "alternative stable states",
+      "seagrass meadows"
+     ]
+    },
+    {
+     "id": "W2097078033",
+     "year": 2013,
+     "title": "Climate forcing and the Kuroshio/Oyashio ecosystem",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "radiative forcing",
+      "western boundary currents",
+      "North Pacific",
+      "climate change projections",
+      "tipping points"
+     ]
+    },
+    {
+     "id": "W2039351826",
+     "year": 2013,
+     "title": "Threshold‐driven shifts in two copepod species: Testing ecological theory with observational data",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "tipping points",
+      "threshold dynamics",
+      "intraguild predation",
+      "Cyclops vicinus",
+      "copepods"
+     ]
+    },
+    {
+     "id": "W7204466619",
+     "year": 2026,
+     "title": "Regime shift in high arctic fjord signals the vulnerability of the Arctic’s Last Ice Area",
+     "topic": "Arctic and Antarctic ice dynamics",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "tipping points",
+      "ice shelf calving",
+      "global warming"
+     ]
+    },
+    {
+     "id": "W2955603944",
+     "year": 2019,
+     "title": "How to Apply “The Precautionary Principle” in Socio-Ecological Practice?",
+     "topic": "Risk Perception and Management",
+     "field": "Social Sciences",
+     "keywords": [
+      "precautionary principle",
+      "social-ecological systems",
+      "ecological wisdom",
+      "resilience thinking",
+      "wicked problems"
+     ]
+    },
+    {
+     "id": "W4416808430",
+     "year": 2025,
+     "title": "Five centuries of lake deoxygenation and microbial shifts revealed by sedimentary DNA",
+     "topic": "Microbial Community Ecology and Physiology",
+     "field": "Environmental Science",
+     "keywords": [
+      "anoxia",
+      "meromictic lakes",
+      "sedimentary DNA",
+      "microbial community shifts",
+      "sulfate-reducing bacteria"
+     ]
+    },
+    {
+     "id": "W2965221365",
+     "year": 2019,
+     "title": "Urban Rivers and Resilience Thinking in the Face of Flood Disturbance, The Resilience Planning of the Kan River",
+     "topic": "Hydrology and Sediment Transport Processes",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban rivers",
+      "resilience thinking",
+      "flood disturbance",
+      "resilience planning",
+      "flood risk management"
+     ]
+    },
+    {
+     "id": "W2012418468",
+     "year": 2009,
+     "title": "Noise-triggered regime shifts in a simple aquatic model",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "tipping points",
+      "bistability",
+      "reaction-diffusion systems",
+      "stochastic fluctuations",
+      "diffusion"
+     ]
+    },
+    {
+     "id": "W3086177894",
+     "year": 2022,
+     "title": "Project resilience: a conceptual framework",
+     "topic": "Construction Project Management and Performance",
+     "field": "Decision Sciences",
+     "keywords": [
+      "project resilience",
+      "resilience thinking",
+      "project risk management",
+      "disruptive events",
+      "adaptive capacity"
+     ]
+    },
+    {
+     "id": "W7167271198",
+     "year": 2026,
+     "title": "INTEGRATED HIERARCHOLOGICAL REPORT OF PART OF THE BOOK",
+     "topic": "Whitehead's Philosophy and Applications",
+     "field": "Environmental Science",
+     "keywords": [
+      "process ontology",
+      "potential",
+      "process",
+      "compensators",
+      "measures"
+     ]
+    },
+    {
+     "id": "W2123559127",
+     "year": 2011,
+     "title": "Stability, Sustainability, and Catastrophe: Applying Resilience Thinking to U.S. Agriculture",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "resilience thinking",
+      "sustainable agriculture",
+      "adaptive capacity",
+      "agricultural policy",
+      "agricultural diversification"
+     ]
+    },
+    {
+     "id": "W7134136603",
+     "year": 2026,
+     "title": "GENESIS Framework R22 Series: Structural Analysis of Chronic Disease Topology — Cusp Bifurcation Classification, Existence Conditions, and Early Warning Signals for Chronic Disease Transitions",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "chronic disease",
+      "cusp bifurcation",
+      "saddle-node bifurcation",
+      "early warning indicators",
+      "disease transition"
+     ]
+    },
+    {
+     "id": "W2105392176",
+     "year": 2008,
+     "title": "For want of the social, was the biodiversity battle lost? On the need to approach social‐ecological resilience through transdisciplinary research",
+     "topic": "Interdisciplinary Research and Collaboration",
+     "field": "Decision Sciences",
+     "keywords": [
+      "biodiversity conservation",
+      "social-ecological resilience",
+      "transdisciplinary research"
+     ]
+    },
+    {
+     "id": "W7144169815",
+     "year": 2026,
+     "title": "Collaborative and Social Ecological Governance for Attaining Shared Capacity and Coastal Community Resilience in West Sumatra, Indonesia",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "collaborative governance",
+      "social-ecological systems",
+      "coastal community resilience",
+      "climate change adaptation",
+      "joint action"
+     ]
+    },
+    {
+     "id": "W91055719",
+     "year": 2011,
+     "title": "Ecosystèmes marins (Chapitre 5). In : Connaissance des impacts du changement climatique sur la biodiversité en France métropolitaine – synthèse de la bibliographie",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "climate change impacts",
+      "marine biodiversity",
+      "marine ecosystems",
+      "ocean warming",
+      "ocean acidification"
+     ]
+    },
+    {
+     "id": "W766225284",
+     "year": 2015,
+     "title": "Refuges of local resilience: Community gardens in post-Sandy New York City",
+     "topic": "Urban Agriculture and Sustainability",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "community gardens",
+      "Hurricane Sandy",
+      "social-ecological resilience",
+      "disaster recovery",
+      "New York City"
+     ]
+    },
+    {
+     "id": "W3099379838",
+     "year": 2020,
+     "title": "Water Sensitive Urban Design (WSUD) as a climate adaptation strategy",
+     "topic": "Urban Stormwater Management Solutions",
+     "field": "Environmental Science",
+     "keywords": [
+      "water sensitive urban design",
+      "climate change adaptation",
+      "urban stormwater management",
+      "urban flooding",
+      "heavy rainfall"
+     ]
+    },
+    {
+     "id": "W2996981492",
+     "year": 2019,
+     "title": "Institutional Diversity in the Planning Process Yields Similar Outcomes for Vegetation in Ecological Restoration",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological restoration",
+      "restoration planning",
+      "institutional diversity",
+      "social-ecological systems",
+      "conservation organizations"
+     ]
+    },
+    {
+     "id": "W4226329767",
+     "year": 2022,
+     "title": "Tropical peatlands in the anthropocene: Lessons from the past",
+     "topic": "Peatlands and Wetlands Ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "tropical peatlands",
+      "paleoecology",
+      "peatland carbon storage",
+      "peatland drainage",
+      "deforestation"
+     ]
+    },
+    {
+     "id": "W4409348850",
+     "year": 2025,
+     "title": "“Locality – Adaptation” Research of Hydropower Resettlement Communities in the Jinsha River Basin: A Case Study of Ludila Hydropower Station",
+     "topic": "Hydropower, Displacement, Environmental Impact",
+     "field": "Social Sciences",
+     "keywords": [
+      "resettled communities",
+      "Jinsha River Basin",
+      "human-water relationship",
+      "adaptation strategies",
+      "land use change"
+     ]
+    },
+    {
+     "id": "W4296899520",
+     "year": 2022,
+     "title": "Using unoccupied aerial vehicles to map and monitor changes in emergent kelp canopy after an ecological regime shift",
+     "topic": "Marine and coastal plant biology",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "kelp forests",
+      "ecological regime shifts",
+      "kelp restoration",
+      "unmanned aerial vehicles",
+      "UAV remote sensing"
+     ]
+    },
+    {
+     "id": "W1978938324",
+     "year": 2013,
+     "title": "An ecosystem modelling framework for incorporating climate regime shifts into fisheries management",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "climate regime shift",
+      "ecosystem-based fisheries management",
+      "multispecies fisheries",
+      "fishery closure",
+      "Pacific herring"
+     ]
+    },
+    {
+     "id": "W1858825657",
+     "year": 2015,
+     "title": "Convirtiéndose en virtual…. Viviendo entre ruinas. Hacia una crítica del humanitarismo digital | Becoming Remote... Living in the Ruins. Toward a Critique of Digital Humanitarianism",
+     "topic": "Disaster Management and Resilience",
+     "field": "Social Sciences",
+     "keywords": [
+      "digital humanism",
+      "digital humanitarianism",
+      "disaster management",
+      "remote sensing",
+      "resilience thinking"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"ecological resilience\" AND (Holling OR \"regime shift\" OR \"alternative stable states\" OR threshold OR thresholds OR disturbance OR \"adaptive capacity\" OR \"social-ecological\")) OR \"social-ecological resilience\" OR \"resilience thinking\" OR (panarchy AND (resilience OR ecological OR Holling OR \"adaptive cycle\")) OR (\"adaptive cycle\" AND (panarchy OR resilience OR Holling OR ecosystem OR ecological OR \"social-ecological\")) OR (\"regime shift\" AND (ecosystem OR ecological) AND (resilience OR \"alternative stable states\" OR \"alternate stable states\" OR hysteresis OR \"early warning\" OR \"critical transition\" OR \"critical transitions\" OR \"social-ecological\" OR Holling OR lake OR lakes OR \"tipping point\" OR \"tipping points\")) OR (\"social-ecological system\" AND resilience) OR (resilience AND stability AND (\"domains of attraction\" OR Holling))": {
+  "to1979": {
+   "n": 11,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"resilience thinking\" OR stemmed \"social-ecological resilience\" OR (stemmed \"adaptive cycle\" AND (Holling OR stemmed \"social-ecological\" OR ecological OR ecosystem OR panarchy OR resilience)) OR (stemmed \"ecological resilience\" AND (Holling OR stemmed \"adaptive capacity\" OR stemmed \"alternative stable states\" OR stemmed \"regime shift\" OR stemmed \"social-ecological\" OR disturbance OR threshold OR thresholds)) OR (stemmed \"regime shift\" AND (Holling OR stemmed \"alternate stable states\" OR stemmed \"alternative stable states\" OR stemmed \"critical transition\" OR stemmed \"critical transitions\" OR stemmed \"early warning\" OR stemmed \"social-ecological\" OR stemmed \"tipping point\" OR stemmed \"tipping points\" OR hysteresis OR lake OR lakes OR resilience) AND (ecological OR ecosystem)) OR (stemmed \"social-ecological system\" AND resilience) OR (panarchy AND (Holling OR stemmed \"adaptive cycle\" OR ecological OR resilience)) OR (resilience AND stability AND (Holling OR stemmed \"domains of attraction\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2108568959",
+     "year": 1979,
+     "title": "The concept of required helpfulness",
+     "topic": "Disaster Management and Resilience",
+     "field": "Social Sciences",
+     "keywords": [
+      "citizen participation",
+      "resilience thinking",
+      "co-creation",
+      "multi-stakeholder cooperation",
+      "social innovation"
+     ]
+    },
+    {
+     "id": "W4231556344",
+     "year": 1969,
+     "title": "Thermodynamics of electrocaloric phenomena in KCl : OH — Paraelectric cooling",
+     "topic": "Ferroelectric and Piezoelectric Materials",
+     "field": "Materials Science",
+     "keywords": [
+      "electrocaloric effect",
+      "KCl",
+      "thermodynamics",
+      "solid electrolytes",
+      "solid-state cooling"
+     ]
+    },
+    {
+     "id": "W2024200884",
+     "year": 1840,
+     "title": "Civil engineering Description of an improvement on the Bridge patented by Itheil Towne, Esq., the term of which patent has expired",
+     "topic": "Civil and Structural Engineering Research",
+     "field": "Engineering",
+     "keywords": [
+      "bridge improvement",
+      "civil engineering design",
+      "bridge construction"
+     ]
+    },
+    {
+     "id": "W4250047696",
+     "year": 1961,
+     "title": "The fourth Japan conference on radioisotopes",
+     "topic": "Indigenous Studies and Ecology",
+     "field": "Health Professions",
+     "keywords": [
+      "traditional knowledge",
+      "scientific knowledge",
+      "knowledge co-production",
+      "Bayesian networks",
+      "ecosystem health"
+     ]
+    },
+    {
+     "id": "W240118505",
+     "year": 1954,
+     "title": "Progress in biophysics and biophysical chemistry. Vol. 3",
+     "topic": "Antibiotic Use and Resistance",
+     "field": "Immunology and Microbiology",
+     "keywords": [
+      "antimicrobial resistance",
+      "antibiotic stewardship",
+      "antibiotic pollution",
+      "drug-resistant bacteria",
+      "sustainability science"
+     ]
+    },
+    {
+     "id": "W2423762359",
+     "year": 1975,
+     "title": "Again On Holling's Puzzle",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "resilience",
+      "stability theory",
+      "complex ecological systems",
+      "population persistence",
+      "extinction probability"
+     ]
+    },
+    {
+     "id": "W2044414489",
+     "year": 1964,
+     "title": "Ultrasonic observation of De Haas-Van Alphen type oscillations in cadmium",
+     "topic": "Thermodynamic and Structural Properties of Metals and Alloys",
+     "field": "Engineering",
+     "keywords": [
+      "de Haas-van Alphen effect",
+      "cadmium",
+      "quantum oscillations",
+      "magnetic properties of metals"
+     ]
+    },
+    {
+     "id": "W2312363032",
+     "year": 1952,
+     "title": "Physiology of the fungi",
+     "topic": "Mycorrhizal Fungi and Plant Interactions",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "LOICZ",
+      "coastal areas",
+      "coastal sustainability",
+      "coastal resilience",
+      "coastal vulnerability"
+     ]
+    },
+    {
+     "id": "W122336864",
+     "year": 1979,
+     "title": "Comparitive Studies on Species Diversity of Plant Associations in the U.S.A. and Northern Germany",
+     "topic": "Ecology and Vegetation Dynamics Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "plant diversity",
+      "plant communities",
+      "ecosystem stability",
+      "ecosystem resilience",
+      "persistence"
+     ]
+    },
+    {
+     "id": "W2056222308",
+     "year": 1977,
+     "title": "A Simple Mechanism that Causes Collapsing Stability Regions in Exploited Salmonid Populations",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "salmonid populations",
+      "multiple equilibria",
+      "stability region",
+      "maximum sustainable yield",
+      "exploitation rate"
+     ]
+    },
+    {
+     "id": "W2047129428",
+     "year": 1974,
+     "title": "Management and standards for perturbed ecosystems",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "environmental standards",
+      "ecosystem management",
+      "recovery time",
+      "environmental costs",
+      "ecosystem stability"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 22,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"resilience thinking\" OR stemmed \"social-ecological resilience\" OR (stemmed \"adaptive cycle\" AND (Holling OR stemmed \"social-ecological\" OR ecological OR ecosystem OR panarchy OR resilience)) OR (stemmed \"ecological resilience\" AND (Holling OR stemmed \"adaptive capacity\" OR stemmed \"alternative stable states\" OR stemmed \"regime shift\" OR stemmed \"social-ecological\" OR disturbance OR threshold OR thresholds)) OR (stemmed \"regime shift\" AND (Holling OR stemmed \"alternate stable states\" OR stemmed \"alternative stable states\" OR stemmed \"critical transition\" OR stemmed \"critical transitions\" OR stemmed \"early warning\" OR stemmed \"social-ecological\" OR stemmed \"tipping point\" OR stemmed \"tipping points\" OR hysteresis OR lake OR lakes OR resilience) AND (ecological OR ecosystem)) OR (stemmed \"social-ecological system\" AND resilience) OR (panarchy AND (Holling OR stemmed \"adaptive cycle\" OR ecological OR resilience)) OR (resilience AND stability AND (Holling OR stemmed \"domains of attraction\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2071814067",
+     "year": 1987,
+     "title": "Dynamics and stability in coevolutionary ecological systems I. Community stability and coevolutionarily stable states",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "coevolution",
+      "community stability",
+      "community structure",
+      "asymptotic stability",
+      "domain of attraction"
+     ]
+    },
+    {
+     "id": "W2043834794",
+     "year": 1986,
+     "title": "Truffle hunting in Italy",
+     "topic": "Mycorrhizal Fungi and Plant Interactions",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "truffle hunting",
+      "truffles",
+      "ecosystem services",
+      "water cycle",
+      "payments for environmental services"
+     ]
+    },
+    {
+     "id": "W1986327284",
+     "year": 1998,
+     "title": "Single-cell analysis of cytokines in human PBMC activated by Leishmania antigens",
+     "topic": "Research on Leishmaniasis Studies",
+     "field": "Medicine",
+     "keywords": [
+      "adaptive co-management",
+      "social-ecological systems",
+      "rice cultivation",
+      "multi-level governance",
+      "power sharing"
+     ]
+    },
+    {
+     "id": "W2316747692",
+     "year": 1988,
+     "title": "The Greenland caribou—zoogeography, taxonomy and population dynamics",
+     "topic": "Wildlife Ecology and Conservation",
+     "field": "Environmental Science",
+     "keywords": [
+      "Rangifer tarandus groenlandicus",
+      "zoogeography",
+      "taxonomy",
+      "population dynamics",
+      "forest degradation"
+     ]
+    },
+    {
+     "id": "W1985836068",
+     "year": 1992,
+     "title": "Research and Environmental Policy",
+     "topic": "Disaster Management and Resilience",
+     "field": "Social Sciences",
+     "keywords": [
+      "resilience",
+      "resilience definitions",
+      "coastal hazards",
+      "natural resource management",
+      "stakeholder perspectives"
+     ]
+    },
+    {
+     "id": "W1975989164",
+     "year": 1999,
+     "title": "Mourir en bonne santé ou les mythes de l'extrême: syndrome « d'intoxication physiologiquepar l'exercice musculaire",
+     "topic": "Rangeland and Wildlife Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "exercise-associated muscle cramps",
+      "exercise-associated hyponatremia",
+      "exercise intolerance",
+      "exercise physiology",
+      "ecohydrology"
+     ]
+    },
+    {
+     "id": "W4299654116",
+     "year": 1992,
+     "title": "Saving the mediterranean: The politics of international environmental cooperation",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "Mediterranean Sea",
+      "international environmental agreements",
+      "ocean governance",
+      "adaptive management",
+      "transition management"
+     ]
+    },
+    {
+     "id": "W2086212774",
+     "year": 1996,
+     "title": "The mill creek: An unnatural history of an urban stream",
+     "topic": "Urban Stormwater Management Solutions",
+     "field": "Environmental Science",
+     "keywords": [
+      "green infrastructure",
+      "urban resilience",
+      "planning support systems",
+      "scenario planning",
+      "stormwater management"
+     ]
+    },
+    {
+     "id": "W2891957953",
+     "year": 1999,
+     "title": "Natural resources and institutional performance : linking social and ecological systems in fisheries",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "common-pool resources",
+      "institutional resilience",
+      "ecosystem resilience",
+      "vendace",
+      "Coregonus albula"
+     ]
+    },
+    {
+     "id": "W2319371086",
+     "year": 1981,
+     "title": "Comparative aspects of Scottish and Irish economic and social history 1600–1900",
+     "topic": "Historical Economic and Social Studies",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "comparative history",
+      "forest disturbance regimes",
+      "Norway spruce forest",
+      "Western Carpathians",
+      "forest structure"
+     ]
+    },
+    {
+     "id": "W4379415482",
+     "year": 1996,
+     "title": "Urban restoration policies in the process of creating a resistant city",
+     "topic": "Urban Planning and Landscape Design",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban restoration",
+      "urban resilience",
+      "urban degradation",
+      "urban sustainability",
+      "urban governance"
+     ]
+    },
+    {
+     "id": "W4252875749",
+     "year": 1998,
+     "title": "Editorial",
+     "topic": "Urban Stormwater Management Solutions",
+     "field": "Environmental Science",
+     "keywords": [
+      "disaster resilience",
+      "floods",
+      "typhoons",
+      "social-ecological systems",
+      "green infrastructure"
+     ]
+    },
+    {
+     "id": "W4205360299",
+     "year": 1990,
+     "title": "Three-dimensional analysis of the surface crack–Hertzian stress field interaction. (Report)Ballarini, R. and Hsu, Y.NASA Contract. Rep. NASA CR-4254 1989, 157 pp",
+     "topic": "Fatigue and fracture mechanics",
+     "field": "Engineering",
+     "keywords": [
+      "surface cracks",
+      "three-dimensional stress analysis",
+      "crack tip stress field",
+      "fracture mechanics",
+      "stress intensity factor"
+     ]
+    },
+    {
+     "id": "W1980575828",
+     "year": 1999,
+     "title": "The Search for the Key: Aid, Investment, and Policies in Africa",
+     "topic": "International Development and Aid",
+     "field": "Social Sciences",
+     "keywords": [
+      "foreign aid",
+      "aid effectiveness",
+      "economic growth",
+      "private investment",
+      "economic policy reform"
+     ]
+    },
+    {
+     "id": "W2547386957",
+     "year": 1999,
+     "title": "Ecological and Social Dynamics in Simple Models of Ecosystem Management",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "social-ecological systems",
+      "phosphorus pollution",
+      "lake ecosystems",
+      "multistability",
+      "alternative stable states"
+     ]
+    },
+    {
+     "id": "W563869954",
+     "year": 1998,
+     "title": "Environmental valuation, economic policy and sustainability: recent advances in environmental economics.",
+     "topic": "Economic and Environmental Valuation",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "environmental valuation",
+      "contingent valuation",
+      "willingness to pay",
+      "non-market goods",
+      "production function approach"
+     ]
+    },
+    {
+     "id": "W2065733241",
+     "year": 1985,
+     "title": "An introduction to coastal geomorphology",
+     "topic": "Coastal and Marine Dynamics",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "coastal geomorphology",
+      "ecosystem resilience",
+      "barrier islands",
+      "stability landscape",
+      "panarchy"
+     ]
+    },
+    {
+     "id": "W1488679353",
+     "year": 1998,
+     "title": "Linking social and ecological systems: management practices and social mechanisms for building resilience",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "social-ecological systems",
+      "resilience",
+      "sustainability",
+      "resource management",
+      "indigenous knowledge"
+     ]
+    },
+    {
+     "id": "W2606726050",
+     "year": 1990,
+     "title": "Eloquence and power. The rise of language standards and standard languages",
+     "topic": "Linguistic and Sociocultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "language norms",
+      "standard language",
+      "language policy",
+      "language planning",
+      "language ideology"
+     ]
+    },
+    {
+     "id": "W4255859328",
+     "year": 1998,
+     "title": "Sobering Reality",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "coupled human-environment systems",
+      "social-ecological systems",
+      "resilience",
+      "collapse",
+      "interdisciplinary research"
+     ]
+    },
+    {
+     "id": "W3022813423",
+     "year": 1985,
+     "title": "",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "social resilience",
+      "social-ecological systems",
+      "social assets",
+      "flexibility",
+      "social organization"
+     ]
+    },
+    {
+     "id": "W4247269706",
+     "year": 1998,
+     "title": "Index",
+     "topic": "Agricultural risk and resilience",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "social-ecological resilience",
+      "agricultural resilience",
+      "rural communities",
+      "farmer strategies",
+      "spatial and temporal scales"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"resilience thinking\" OR stemmed \"social-ecological resilience\" OR (stemmed \"adaptive cycle\" AND (Holling OR stemmed \"social-ecological\" OR ecological OR ecosystem OR panarchy OR resilience)) OR (stemmed \"ecological resilience\" AND (Holling OR stemmed \"adaptive capacity\" OR stemmed \"alternative stable states\" OR stemmed \"regime shift\" OR stemmed \"social-ecological\" OR disturbance OR threshold OR thresholds)) OR (stemmed \"regime shift\" AND (Holling OR stemmed \"alternate stable states\" OR stemmed \"alternative stable states\" OR stemmed \"critical transition\" OR stemmed \"critical transitions\" OR stemmed \"early warning\" OR stemmed \"social-ecological\" OR stemmed \"tipping point\" OR stemmed \"tipping points\" OR hysteresis OR lake OR lakes OR resilience) AND (ecological OR ecosystem)) OR (stemmed \"social-ecological system\" AND resilience) OR (panarchy AND (Holling OR stemmed \"adaptive cycle\" OR ecological OR resilience)) OR (resilience AND stability AND (Holling OR stemmed \"domains of attraction\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4285089319",
+     "year": 2022,
+     "title": "Resilience of Avian Communities to Urbanization and Climate Change: an Integrative Review",
+     "topic": "Avian ecology and behavior",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecosystem resilience",
+      "bird communities",
+      "urbanization",
+      "climate change",
+      "adaptive capacity"
+     ]
+    },
+    {
+     "id": "W7153177753",
+     "year": 2026,
+     "title": "Resilience of Traditional Ecological Knowledge in New and Emerging Protected Area Systems in Western Zambia",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "traditional ecological knowledge",
+      "protected areas",
+      "community-based conservation",
+      "conservation governance",
+      "intergenerational knowledge transmission"
+     ]
+    },
+    {
+     "id": "W4413923083",
+     "year": 2025,
+     "title": "Evolution of academic roles, the emergence of education focused roles, and the policy solutions needed for building resilience in education focused academic roles in higher education",
+     "topic": "Higher Education Governance and Development",
+     "field": "Social Sciences",
+     "keywords": [
+      "academic roles",
+      "higher education policy",
+      "social-ecological resilience",
+      "complex adaptive systems",
+      "academic promotion"
+     ]
+    },
+    {
+     "id": "W3080238893",
+     "year": 2020,
+     "title": "Resilience Theory and Wicked Problems",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "resilience theory",
+      "wicked problems",
+      "social-ecological systems",
+      "complex adaptive systems",
+      "social problem solving"
+     ]
+    },
+    {
+     "id": "W1566791385",
+     "year": 2015,
+     "title": "Mapping the Socio-Economic and Ecological Resilience of Japanese Coral Reefscapes across a Decade",
+     "topic": "Coastal and Marine Dynamics",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "coral reef resilience",
+      "socio-economic resilience",
+      "ecosystem resilience",
+      "shallow coral reefs",
+      "climate change impacts"
+     ]
+    },
+    {
+     "id": "W2039351826",
+     "year": 2013,
+     "title": "Threshold‐driven shifts in two copepod species: Testing ecological theory with observational data",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "tipping points",
+      "threshold dynamics",
+      "intraguild predation",
+      "Cyclops vicinus",
+      "copepods"
+     ]
+    },
+    {
+     "id": "W3136971976",
+     "year": 2021,
+     "title": "Resilience Meets the Water–Energy–Food Nexus: Mapping the Research Landscape",
+     "topic": "Water-Energy-Food Nexus Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "resilience thinking",
+      "water-energy-food nexus",
+      "research landscape mapping",
+      "resilience indicators",
+      "governance complexity"
+     ]
+    },
+    {
+     "id": "W7204808334",
+     "year": 2026,
+     "title": "ASEAN Resilient Living Lab: Mainstreaming Resilient Culture in Transboundary Disaster Recovery",
+     "topic": "Disaster Management and Resilience",
+     "field": "Social Sciences",
+     "keywords": [
+      "systemic resilience",
+      "humanitarian-development nexus",
+      "flood risk",
+      "cascading risks",
+      "disaster preparedness"
+     ]
+    },
+    {
+     "id": "W2012418468",
+     "year": 2009,
+     "title": "Noise-triggered regime shifts in a simple aquatic model",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "tipping points",
+      "bistability",
+      "reaction-diffusion systems",
+      "stochastic fluctuations",
+      "diffusion"
+     ]
+    },
+    {
+     "id": "W3086177894",
+     "year": 2022,
+     "title": "Project resilience: a conceptual framework",
+     "topic": "Construction Project Management and Performance",
+     "field": "Decision Sciences",
+     "keywords": [
+      "project resilience",
+      "resilience thinking",
+      "project risk management",
+      "disruptive events",
+      "adaptive capacity"
+     ]
+    },
+    {
+     "id": "W7167271198",
+     "year": 2026,
+     "title": "INTEGRATED HIERARCHOLOGICAL REPORT OF PART OF THE BOOK",
+     "topic": "Whitehead's Philosophy and Applications",
+     "field": "Environmental Science",
+     "keywords": [
+      "process ontology",
+      "potential",
+      "process",
+      "compensators",
+      "measures"
+     ]
+    },
+    {
+     "id": "W2123559127",
+     "year": 2011,
+     "title": "Stability, Sustainability, and Catastrophe: Applying Resilience Thinking to U.S. Agriculture",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "resilience thinking",
+      "sustainable agriculture",
+      "adaptive capacity",
+      "agricultural policy",
+      "agricultural diversification"
+     ]
+    },
+    {
+     "id": "W7134136603",
+     "year": 2026,
+     "title": "GENESIS Framework R22 Series: Structural Analysis of Chronic Disease Topology — Cusp Bifurcation Classification, Existence Conditions, and Early Warning Signals for Chronic Disease Transitions",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "chronic disease",
+      "cusp bifurcation",
+      "saddle-node bifurcation",
+      "early warning indicators",
+      "disease transition"
+     ]
+    },
+    {
+     "id": "W2105392176",
+     "year": 2008,
+     "title": "For want of the social, was the biodiversity battle lost? On the need to approach social‐ecological resilience through transdisciplinary research",
+     "topic": "Interdisciplinary Research and Collaboration",
+     "field": "Decision Sciences",
+     "keywords": [
+      "biodiversity conservation",
+      "social-ecological resilience",
+      "transdisciplinary research"
+     ]
+    },
+    {
+     "id": "W7144169815",
+     "year": 2026,
+     "title": "Collaborative and Social Ecological Governance for Attaining Shared Capacity and Coastal Community Resilience in West Sumatra, Indonesia",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "collaborative governance",
+      "social-ecological systems",
+      "coastal community resilience",
+      "climate change adaptation",
+      "joint action"
+     ]
+    },
+    {
+     "id": "W3205925768",
+     "year": 2021,
+     "title": "Re-Valuing the Ocean in Law: Exploiting the Panarchy Paradox of a Complex System Approach",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "complex adaptive systems",
+      "panarchy",
+      "ocean law",
+      "ocean governance",
+      "ecosystem services valuation"
+     ]
+    },
+    {
+     "id": "W2022993789",
+     "year": 2012,
+     "title": "Early‐warning signals (potentially) reduce uncertainty in forecasted timing of critical shifts",
+     "topic": "Ecosystem dynamics and resilience",
+     "field": "Environmental Science",
+     "keywords": [
+      "early warning indicators",
+      "tipping points",
+      "forecast uncertainty",
+      "Bayesian forecasting",
+      "ecosystem dynamics"
+     ]
+    },
+    {
+     "id": "W2149463344",
+     "year": 2015,
+     "title": "An empirical model of the Baltic Sea reveals the importance of social dynamics for ecological regime shifts",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological regime shifts",
+      "social-ecological systems",
+      "Baltic Sea cod",
+      "fisher decision-making",
+      "social dynamics"
+     ]
+    },
+    {
+     "id": "W766225284",
+     "year": 2015,
+     "title": "Refuges of local resilience: Community gardens in post-Sandy New York City",
+     "topic": "Urban Agriculture and Sustainability",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "community gardens",
+      "Hurricane Sandy",
+      "social-ecological resilience",
+      "disaster recovery",
+      "New York City"
+     ]
+    },
+    {
+     "id": "W3099379838",
+     "year": 2020,
+     "title": "Water Sensitive Urban Design (WSUD) as a climate adaptation strategy",
+     "topic": "Urban Stormwater Management Solutions",
+     "field": "Environmental Science",
+     "keywords": [
+      "water sensitive urban design",
+      "climate change adaptation",
+      "urban stormwater management",
+      "urban flooding",
+      "heavy rainfall"
+     ]
+    },
+    {
+     "id": "W2308739908",
+     "year": 2006,
+     "title": "Insight, part of a Special Feature on Exploring Resilience in Social-Ecological Systems Fifteen Weddings and a Funeral: Case Studies and Resilience- based Management",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "resilience theory",
+      "social-ecological systems"
+     ]
+    },
+    {
+     "id": "W4226329767",
+     "year": 2022,
+     "title": "Tropical peatlands in the anthropocene: Lessons from the past",
+     "topic": "Peatlands and Wetlands Ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "tropical peatlands",
+      "paleoecology",
+      "peatland carbon storage",
+      "peatland drainage",
+      "deforestation"
+     ]
+    },
+    {
+     "id": "W4409348850",
+     "year": 2025,
+     "title": "“Locality – Adaptation” Research of Hydropower Resettlement Communities in the Jinsha River Basin: A Case Study of Ludila Hydropower Station",
+     "topic": "Hydropower, Displacement, Environmental Impact",
+     "field": "Social Sciences",
+     "keywords": [
+      "resettled communities",
+      "Jinsha River Basin",
+      "human-water relationship",
+      "adaptation strategies",
+      "land use change"
+     ]
+    },
+    {
+     "id": "W1858825657",
+     "year": 2015,
+     "title": "Convirtiéndose en virtual…. Viviendo entre ruinas. Hacia una crítica del humanitarismo digital | Becoming Remote... Living in the Ruins. Toward a Critique of Digital Humanitarianism",
+     "topic": "Disaster Management and Resilience",
+     "field": "Social Sciences",
+     "keywords": [
+      "digital humanism",
+      "digital humanitarianism",
+      "disaster management",
+      "remote sensing",
+      "resilience thinking"
+     ]
+    },
+    {
+     "id": "W4408396228",
+     "year": 2025,
+     "title": "Framing social systems for ecosystem-based management: The Guadalquivir estuary-Gulf of Cadiz coupled SES as case study",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecosystem-based management",
+      "social-ecological systems",
+      "Guadalquivir estuary",
+      "Gulf of Cadiz",
+      "stakeholder networks"
+     ]
+    }
+   ]
+  }
+ }
+}

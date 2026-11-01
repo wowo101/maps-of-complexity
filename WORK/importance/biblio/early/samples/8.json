@@ -1,0 +1,807 @@
+{
+ "\"chaos theory\" OR \"deterministic chaos\" OR \"chaotic dynamics\" OR \"strange attractor\" OR \"chaotic attractor\" OR \"Lyapunov exponent\" OR \"period-doubling bifurcation\" OR \"period-doubling route\"": {
+  "start": 1963,
+  "window_end": 1972,
+  "matched": 26,
+  "decades": {
+   "1400": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W2497282239",
+      "year": 1400,
+      "title": "Mathematics of the Heart",
+      "topic": "Contemporary Literature and Criticism",
+      "subfield": "Literature and Literary Theory",
+      "field": "Arts and Humanities",
+      "top10": false,
+      "keywords": [
+       "chaos theory",
+       "grief",
+       "bereavement",
+       "father-son relationship",
+       "brothers"
+      ]
+     }
+    ]
+   },
+   "1870": {
+    "count": 2,
+    "mode": "all",
+    "n": 2,
+    "works": [
+     {
+      "id": "W2017462242",
+      "year": 1873,
+      "title": "On the theory of steam governors",
+      "topic": "Vibration and Dynamic Analysis",
+      "subfield": "Control and Systems Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "centrifugal governor",
+       "dynamic stability",
+       "Lyapunov stability",
+       "Hopf bifurcation",
+       "codimension one bifurcation"
+      ]
+     },
+     {
+      "id": "W2166064658",
+      "year": 1871,
+      "title": "On the flow of water in canals and rivers",
+      "topic": "Hydrology and Sediment Transport Processes",
+      "subfield": "Ecology",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "river discharge",
+       "riparian forest",
+       "floodplain",
+       "habitat patches",
+       "patch dynamics"
+      ]
+     }
+    ]
+   },
+   "1950": {
+    "count": 2,
+    "mode": "all",
+    "n": 2,
+    "works": [
+     {
+      "id": "W2041126042",
+      "year": 1959,
+      "title": "Galvanomagnetic effects in n-InSb at low temperatures in strong magnetic fields",
+      "topic": "Chaos control and synchronization",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": true,
+      "keywords": [
+       "galvanomagnetic effects",
+       "n-InSb",
+       "indium antimonide",
+       "chaos",
+       "period-doubling route to chaos"
+      ]
+     },
+     {
+      "id": "W2040178681",
+      "year": 1954,
+      "title": "Beauty, the ideal—Of the arts, and the sciences",
+      "topic": "Aesthetic Perception and Analysis",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "aesthetic theory",
+       "perception of beauty",
+       "nonlinear feedback",
+       "chaos theory",
+       "self-organizing systems"
+      ]
+     }
+    ]
+   },
+   "1960": {
+    "count": 16,
+    "mode": "all",
+    "n": 16,
+    "works": [
+     {
+      "id": "W2010300479",
+      "year": 1960,
+      "title": "On certain questions related to the problem of the stability of unsteady motion",
+      "topic": "Vibration and Dynamic Analysis",
+      "subfield": "Control and Systems Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "dynamic buckling",
+       "viscoelastic plates",
+       "large deflection",
+       "chaotic dynamics",
+       "fractal dimension"
+      ]
+     },
+     {
+      "id": "W578710617",
+      "year": 1967,
+      "title": "Dynamic Stability of Structures",
+      "topic": "Vibration and Dynamic Analysis",
+      "subfield": "Control and Systems Engineering",
+      "field": "Engineering",
+      "top10": true,
+      "keywords": [
+       "dynamic stability",
+       "structural dynamics",
+       "periodic forcing",
+       "nonlinear systems",
+       "random excitation"
+      ]
+     },
+     {
+      "id": "W2347169390",
+      "year": 1963,
+      "title": "ELECTROCARDIOGRAM OF THE MONTH",
+      "topic": "Cardiac electrophysiology and arrhythmias",
+      "subfield": "Cardiology and Cardiovascular Medicine",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "fractional-order systems",
+       "discretization methods",
+       "existence and uniqueness of solutions",
+       "local stability",
+       "Hopf bifurcation"
+      ]
+     },
+     {
+      "id": "W1986211347",
+      "year": 1968,
+      "title": "Topics in singular perturbations",
+      "topic": "Differential Equations and Numerical Methods",
+      "subfield": "Numerical Analysis",
+      "field": "Mathematics",
+      "top10": true,
+      "keywords": [
+       "Taylor series method",
+       "Padé approximants",
+       "singular perturbation",
+       "ordinary differential equations",
+       "variable step size"
+      ]
+     },
+     {
+      "id": "W2325955345",
+      "year": 1962,
+      "title": "Inverse elastic-plastic problem for antiplane strain",
+      "topic": "Elasticity and Wave Propagation",
+      "subfield": "Mechanics of Materials",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "antiplane strain",
+       "eigenvalue spectrum",
+       "bifurcation boundaries",
+       "periodic modes",
+       "chaotic attractors"
+      ]
+     },
+     {
+      "id": "W4239171601",
+      "year": 1965,
+      "title": "Editorial Board",
+      "topic": "Ecology and Vegetation Dynamics Studies",
+      "subfield": "Nature and Landscape Conservation",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "biological invasions",
+       "invasive species",
+       "Prunus serotina",
+       "matrix population models",
+       "environmental stochasticity"
+      ]
+     },
+     {
+      "id": "W2024352831",
+      "year": 1963,
+      "title": "Invariance hypothesis and Hamiltonian matrix elements correlations",
+      "topic": "Quantum chaos and dynamical systems",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": true,
+      "keywords": [
+       "invariance hypothesis",
+       "Hamiltonian matrix elements",
+       "shell model",
+       "quantum chaos",
+       "spectral statistics"
+      ]
+     },
+     {
+      "id": "W2320559161",
+      "year": 1966,
+      "title": "Analysis and control of linear systems",
+      "topic": "Control and Stability of Dynamical Systems",
+      "subfield": "Control and Systems Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "linear feedback control",
+       "stability analysis",
+       "chaotic dynamics",
+       "center manifold",
+       "normal forms"
+      ]
+     },
+     {
+      "id": "W2081499989",
+      "year": 1962,
+      "title": "A note on the superselection rules for spin- bosons",
+      "topic": "Spectroscopy and Quantum Chemical Studies",
+      "subfield": "Atomic and Molecular Physics, and Optics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "superselection rules",
+       "spin-boson model",
+       "level ordering",
+       "formaldehyde",
+       "acetylene"
+      ]
+     },
+     {
+      "id": "W2009965841",
+      "year": 1968,
+      "title": "Approximation of Probability Measures in Variation and Products of Random Matrices",
+      "topic": "Mathematical Dynamics and Fractals",
+      "subfield": "Mathematical Physics",
+      "field": "Mathematics",
+      "top10": false,
+      "keywords": [
+       "random matrix products",
+       "limit theorems",
+       "stationary Markov chains",
+       "random walks on groups",
+       "random walks on Lie groups"
+      ]
+     },
+     {
+      "id": "W1904515686",
+      "year": 1969,
+      "title": "A Post-Modern Perspective on Curriculum",
+      "topic": "Postmodernism in Literature and Education",
+      "subfield": "Literature and Literary Theory",
+      "field": "Arts and Humanities",
+      "top10": false,
+      "keywords": [
+       "postmodernism",
+       "curriculum theory",
+       "nursing education",
+       "complexity theory",
+       "self-organization"
+      ]
+     },
+     {
+      "id": "W2002388239",
+      "year": 1969,
+      "title": "Some Theorems of the Type of the Strong Law of Large Numbers",
+      "topic": "Probability and Statistical Research",
+      "subfield": "Statistics and Probability",
+      "field": "Mathematics",
+      "top10": false,
+      "keywords": [
+       "strong law of large numbers",
+       "sums of random variables",
+       "almost sure convergence",
+       "random matrices",
+       "symmetric spaces"
+      ]
+     },
+     {
+      "id": "W2001375278",
+      "year": 1966,
+      "title": "On the Theory of Quasiperiodic Motions",
+      "topic": "Mathematical Dynamics and Fractals",
+      "subfield": "Mathematical Physics",
+      "field": "Mathematics",
+      "top10": false,
+      "keywords": [
+       "quasi-periodic solutions",
+       "small denominators",
+       "KAM theory",
+       "Hamiltonian systems",
+       "motion stability"
+      ]
+     },
+     {
+      "id": "W2048983163",
+      "year": 1966,
+      "title": "A Limit Theorem for the Solutions of Differential Equations with Random Right-Hand Sides",
+      "topic": "Nonlinear Differential Equations Analysis",
+      "subfield": "Applied Mathematics",
+      "field": "Mathematics",
+      "top10": false,
+      "keywords": [
+       "limit theorems",
+       "stochastic differential equations",
+       "random right-hand side",
+       "central limit theorem",
+       "stationary processes"
+      ]
+     },
+     {
+      "id": "W2001553466",
+      "year": 1966,
+      "title": "On Stochastic Processes Defined by Differential Equations with a Small Parameter",
+      "topic": "Differential Equations and Numerical Methods",
+      "subfield": "Numerical Analysis",
+      "field": "Mathematics",
+      "top10": true,
+      "keywords": [
+       "stochastic differential equations",
+       "small parameter",
+       "asymptotic methods",
+       "averaging principle",
+       "random functions"
+      ]
+     },
+     {
+      "id": "W2049918078",
+      "year": 1964,
+      "title": "On the Parametrization of the Three-Dimensional Rotation Group",
+      "topic": "Mathematics and Applications",
+      "subfield": "Geometry and Topology",
+      "field": "Mathematics",
+      "top10": false,
+      "keywords": [
+       "quaternions",
+       "Euler angles",
+       "rotation matrices",
+       "rigid body motion"
+      ]
+     }
+    ]
+   },
+   "1970": {
+    "count": 5,
+    "mode": "all",
+    "n": 5,
+    "works": [
+     {
+      "id": "W1667871771",
+      "year": 1972,
+      "title": "Strange attractors as a mathematical explanation of turbulence",
+      "topic": "Fluid Dynamics and Turbulent Flows",
+      "subfield": "Computational Mechanics",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "chaotic attractors",
+       "turbulent flow",
+       "viscous fluid",
+       "asymptotic behavior of solutions",
+       "Navier-Stokes equations"
+      ]
+     },
+     {
+      "id": "W2200139621",
+      "year": 1971,
+      "title": "Quantum Scattering Using Piecewise Analytic Solutions",
+      "topic": "Quantum chaos and dynamical systems",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": true,
+      "keywords": [
+       "quantum scattering",
+       "diatomic molecules",
+       "ZrO",
+       "model potential method",
+       "Lyapunov exponents"
+      ]
+     },
+     {
+      "id": "W309756622",
+      "year": 1970,
+      "title": "The action-angle variables in the Euler-Poinsot problem",
+      "topic": "Spacecraft Dynamics and Control",
+      "subfield": "Aerospace Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "action-angle variables",
+       "dual-spin spacecraft",
+       "gyrostat satellite",
+       "chaotic dynamics",
+       "internal perturbations"
+      ]
+     },
+     {
+      "id": "W2230088989",
+      "year": 1970,
+      "title": "A Novel Systematic Approach To Modeling Precision-machined SurfacesBased On Mathematical Transforms",
+      "topic": "Advanced machining processes and optimization",
+      "subfield": "Mechanical Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "precision machining",
+       "surface modeling",
+       "wavelet transform",
+       "fractal theory",
+       "chaos theory"
+      ]
+     },
+     {
+      "id": "W1983720691",
+      "year": 1970,
+      "title": "Central Limit Theorem for Semisimple Lie Groups",
+      "topic": "Probability and Statistical Research",
+      "subfield": "Statistics and Probability",
+      "field": "Mathematics",
+      "top10": false,
+      "keywords": [
+       "central limit theorem",
+       "semisimple Lie groups",
+       "random walks on Lie groups",
+       "homogeneous Markov chains",
+       "random matrix products"
+      ]
+     }
+    ]
+   }
+  },
+  "complete": true
+ },
+ "(\"chaos theory\" OR \"deterministic chaos\" OR \"chaotic dynamics\" OR \"strange attractor\" OR \"chaotic attractor\" OR \"Lyapunov exponent\" OR \"period-doubling bifurcation\" OR \"period-doubling route\") NOT \"Cross Ref\"": {
+  "start": 1963,
+  "window_end": 1972,
+  "matched": 19,
+  "decades": {
+   "1400": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W2497282239",
+      "year": 1400,
+      "title": "Mathematics of the Heart",
+      "topic": "Contemporary Literature and Criticism",
+      "subfield": "Literature and Literary Theory",
+      "field": "Arts and Humanities",
+      "top10": false,
+      "keywords": [
+       "chaos theory",
+       "grief",
+       "bereavement",
+       "father-son relationship",
+       "brothers"
+      ]
+     }
+    ]
+   },
+   "1870": {
+    "count": 2,
+    "mode": "all",
+    "n": 2,
+    "works": [
+     {
+      "id": "W2017462242",
+      "year": 1873,
+      "title": "On the theory of steam governors",
+      "topic": "Vibration and Dynamic Analysis",
+      "subfield": "Control and Systems Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "centrifugal governor",
+       "dynamic stability",
+       "Lyapunov stability",
+       "Hopf bifurcation",
+       "codimension one bifurcation"
+      ]
+     },
+     {
+      "id": "W2166064658",
+      "year": 1871,
+      "title": "On the flow of water in canals and rivers",
+      "topic": "Hydrology and Sediment Transport Processes",
+      "subfield": "Ecology",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "river discharge",
+       "riparian forest",
+       "floodplain",
+       "habitat patches",
+       "patch dynamics"
+      ]
+     }
+    ]
+   },
+   "1950": {
+    "count": 2,
+    "mode": "all",
+    "n": 2,
+    "works": [
+     {
+      "id": "W2041126042",
+      "year": 1959,
+      "title": "Galvanomagnetic effects in n-InSb at low temperatures in strong magnetic fields",
+      "topic": "Chaos control and synchronization",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": true,
+      "keywords": [
+       "galvanomagnetic effects",
+       "n-InSb",
+       "indium antimonide",
+       "chaos",
+       "period-doubling route to chaos"
+      ]
+     },
+     {
+      "id": "W2040178681",
+      "year": 1954,
+      "title": "Beauty, the ideal—Of the arts, and the sciences",
+      "topic": "Aesthetic Perception and Analysis",
+      "subfield": "Cognitive Neuroscience",
+      "field": "Neuroscience",
+      "top10": false,
+      "keywords": [
+       "aesthetic theory",
+       "perception of beauty",
+       "nonlinear feedback",
+       "chaos theory",
+       "self-organizing systems"
+      ]
+     }
+    ]
+   },
+   "1960": {
+    "count": 10,
+    "mode": "all",
+    "n": 10,
+    "works": [
+     {
+      "id": "W2010300479",
+      "year": 1960,
+      "title": "On certain questions related to the problem of the stability of unsteady motion",
+      "topic": "Vibration and Dynamic Analysis",
+      "subfield": "Control and Systems Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "dynamic buckling",
+       "viscoelastic plates",
+       "large deflection",
+       "chaotic dynamics",
+       "fractal dimension"
+      ]
+     },
+     {
+      "id": "W578710617",
+      "year": 1967,
+      "title": "Dynamic Stability of Structures",
+      "topic": "Vibration and Dynamic Analysis",
+      "subfield": "Control and Systems Engineering",
+      "field": "Engineering",
+      "top10": true,
+      "keywords": [
+       "dynamic stability",
+       "structural dynamics",
+       "periodic forcing",
+       "nonlinear systems",
+       "random excitation"
+      ]
+     },
+     {
+      "id": "W2347169390",
+      "year": 1963,
+      "title": "ELECTROCARDIOGRAM OF THE MONTH",
+      "topic": "Cardiac electrophysiology and arrhythmias",
+      "subfield": "Cardiology and Cardiovascular Medicine",
+      "field": "Medicine",
+      "top10": false,
+      "keywords": [
+       "fractional-order systems",
+       "discretization methods",
+       "existence and uniqueness of solutions",
+       "local stability",
+       "Hopf bifurcation"
+      ]
+     },
+     {
+      "id": "W1986211347",
+      "year": 1968,
+      "title": "Topics in singular perturbations",
+      "topic": "Differential Equations and Numerical Methods",
+      "subfield": "Numerical Analysis",
+      "field": "Mathematics",
+      "top10": true,
+      "keywords": [
+       "Taylor series method",
+       "Padé approximants",
+       "singular perturbation",
+       "ordinary differential equations",
+       "variable step size"
+      ]
+     },
+     {
+      "id": "W2325955345",
+      "year": 1962,
+      "title": "Inverse elastic-plastic problem for antiplane strain",
+      "topic": "Elasticity and Wave Propagation",
+      "subfield": "Mechanics of Materials",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "antiplane strain",
+       "eigenvalue spectrum",
+       "bifurcation boundaries",
+       "periodic modes",
+       "chaotic attractors"
+      ]
+     },
+     {
+      "id": "W4239171601",
+      "year": 1965,
+      "title": "Editorial Board",
+      "topic": "Ecology and Vegetation Dynamics Studies",
+      "subfield": "Nature and Landscape Conservation",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "biological invasions",
+       "invasive species",
+       "Prunus serotina",
+       "matrix population models",
+       "environmental stochasticity"
+      ]
+     },
+     {
+      "id": "W2024352831",
+      "year": 1963,
+      "title": "Invariance hypothesis and Hamiltonian matrix elements correlations",
+      "topic": "Quantum chaos and dynamical systems",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": true,
+      "keywords": [
+       "invariance hypothesis",
+       "Hamiltonian matrix elements",
+       "shell model",
+       "quantum chaos",
+       "spectral statistics"
+      ]
+     },
+     {
+      "id": "W2081499989",
+      "year": 1962,
+      "title": "A note on the superselection rules for spin- bosons",
+      "topic": "Spectroscopy and Quantum Chemical Studies",
+      "subfield": "Atomic and Molecular Physics, and Optics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "superselection rules",
+       "spin-boson model",
+       "level ordering",
+       "formaldehyde",
+       "acetylene"
+      ]
+     },
+     {
+      "id": "W2320559161",
+      "year": 1966,
+      "title": "Analysis and control of linear systems",
+      "topic": "Control and Stability of Dynamical Systems",
+      "subfield": "Control and Systems Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "linear feedback control",
+       "stability analysis",
+       "chaotic dynamics",
+       "center manifold",
+       "normal forms"
+      ]
+     },
+     {
+      "id": "W1904515686",
+      "year": 1969,
+      "title": "A Post-Modern Perspective on Curriculum",
+      "topic": "Postmodernism in Literature and Education",
+      "subfield": "Literature and Literary Theory",
+      "field": "Arts and Humanities",
+      "top10": false,
+      "keywords": [
+       "postmodernism",
+       "curriculum theory",
+       "nursing education",
+       "complexity theory",
+       "self-organization"
+      ]
+     }
+    ]
+   },
+   "1970": {
+    "count": 4,
+    "mode": "all",
+    "n": 4,
+    "works": [
+     {
+      "id": "W1667871771",
+      "year": 1972,
+      "title": "Strange attractors as a mathematical explanation of turbulence",
+      "topic": "Fluid Dynamics and Turbulent Flows",
+      "subfield": "Computational Mechanics",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "chaotic attractors",
+       "turbulent flow",
+       "viscous fluid",
+       "asymptotic behavior of solutions",
+       "Navier-Stokes equations"
+      ]
+     },
+     {
+      "id": "W2200139621",
+      "year": 1971,
+      "title": "Quantum Scattering Using Piecewise Analytic Solutions",
+      "topic": "Quantum chaos and dynamical systems",
+      "subfield": "Statistical and Nonlinear Physics",
+      "field": "Physics and Astronomy",
+      "top10": true,
+      "keywords": [
+       "quantum scattering",
+       "diatomic molecules",
+       "ZrO",
+       "model potential method",
+       "Lyapunov exponents"
+      ]
+     },
+     {
+      "id": "W309756622",
+      "year": 1970,
+      "title": "The action-angle variables in the Euler-Poinsot problem",
+      "topic": "Spacecraft Dynamics and Control",
+      "subfield": "Aerospace Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "action-angle variables",
+       "dual-spin spacecraft",
+       "gyrostat satellite",
+       "chaotic dynamics",
+       "internal perturbations"
+      ]
+     },
+     {
+      "id": "W2230088989",
+      "year": 1970,
+      "title": "A Novel Systematic Approach To Modeling Precision-machined SurfacesBased On Mathematical Transforms",
+      "topic": "Advanced machining processes and optimization",
+      "subfield": "Mechanical Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "precision machining",
+       "surface modeling",
+       "wavelet transform",
+       "fractal theory",
+       "chaos theory"
+      ]
+     }
+    ]
+   }
+  },
+  "complete": true
+ }
+}

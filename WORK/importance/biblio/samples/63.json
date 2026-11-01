@@ -1,0 +1,2106 @@
+{
+ "(\"ecological economics\" OR \"ecological economist\" OR \"ecological economists\" OR \"steady-state economy\" OR \"steady-state economics\" OR \"uneconomic growth\" OR \"biophysical economics\" OR (\"entropy law\" AND Georgescu-Roegen) OR (bioeconomics AND Georgescu-Roegen) OR (\"strong sustainability\" AND \"natural capital\")) NOT (emergy OR \"internet web services\" OR \"comprehensive dictionary brings together\")": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"biophysical economics\" OR stemmed \"ecological economics\" OR stemmed \"ecological economist\" OR stemmed \"ecological economists\" OR stemmed \"steady-state economics\" OR stemmed \"steady-state economy\" OR stemmed \"uneconomic growth\" OR (Georgescu-Roegen AND stemmed \"entropy law\") OR (Georgescu-Roegen AND bioeconomics) OR (stemmed \"natural capital\" AND stemmed \"strong sustainability\")) NOT (stemmed \"comprehensive dictionary brings together\" OR stemmed \"internet web services\" OR emergy));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2000766462",
+     "year": 1972,
+     "title": "In Defense of a Steady‐State Economy",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "steady-state economy",
+      "economic growth",
+      "sustainability"
+     ]
+    },
+    {
+     "id": "W3158897064",
+     "year": 1979,
+     "title": "The Steady State: A Combined Review & Commentary, Managine the Commons, by G. Hardin and J. Baden, Eds., Beyond Growth: Essays on Alternative Futures, by W. Burch and F. H. Bormann, Eds., Toward a Steady State Economy, by H. Daly, Ed., Exploring New Ethic",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "steady-state economy",
+      "economic growth",
+      "alternative futures",
+      "commons management",
+      "environmental ethics"
+     ]
+    },
+    {
+     "id": "W4255923490",
+     "year": 1974,
+     "title": "BESPRECHUNGEN COMPTES RENDUS-REVIEWS",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "beta coefficient",
+      "security returns",
+      "post-industrial society",
+      "direct democracy",
+      "input-output analysis"
+     ]
+    },
+    {
+     "id": "W2550126086",
+     "year": 1979,
+     "title": "Nicholas Georgescu-Roegen and the Methodology of Economic Science",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "Nicholas Georgescu-Roegen",
+      "economic methodology",
+      "philosophy of economics",
+      "entropy",
+      "social science methodology"
+     ]
+    },
+    {
+     "id": "W2057511842",
+     "year": 1970,
+     "title": "A direction for social welfare history: A book review",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "social welfare history",
+      "Darwinism",
+      "evolutionary theory",
+      "ecological economics",
+      "metatheory"
+     ]
+    },
+    {
+     "id": "W4206134949",
+     "year": 1858,
+     "title": "White brass, or unoxidizable cast iron",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "institutional work",
+      "institutional formation",
+      "payments for ecosystem services",
+      "REDD+",
+      "critical institutionalism"
+     ]
+    },
+    {
+     "id": "W2320041491",
+     "year": 1977,
+     "title": "An Applied Geographer in Latin America",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "net energy analysis",
+      "entropy",
+      "development alternatives",
+      "Third World development",
+      "hydropower impacts"
+     ]
+    },
+    {
+     "id": "W3011454931",
+     "year": 1970,
+     "title": "Integral Ecology: An unexpected support for Ecological Economics by Pope Francis",
+     "topic": "Religion, Ecology, and Ethics",
+     "field": "Social Sciences",
+     "keywords": [
+      "integral ecology",
+      "Pope Francis",
+      "Laudato Si'",
+      "ecological economics",
+      "environmental economics"
+     ]
+    },
+    {
+     "id": "W1964799058",
+     "year": 1974,
+     "title": "Steady-state economics versus growthmania: A critique of the orthodox conceptions of growth, wants, scarcity, and efficiency",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "steady-state economy",
+      "limits to growth",
+      "relative scarcity",
+      "economic efficiency",
+      "technological progress"
+     ]
+    },
+    {
+     "id": "W1583633152",
+     "year": 1976,
+     "title": "Anthropology and contemporary human problems",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "environmental crisis",
+      "cultural evolution",
+      "cultural transmission",
+      "tribal society",
+      "2008 financial crisis"
+     ]
+    },
+    {
+     "id": "W2032759114",
+     "year": 1975,
+     "title": "A Review of: “The Entropy Law and the Economic Process”. By Nicholas Georgescu-Roegen. Harvard University Press, 1971",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "entropy principle",
+      "economic processes",
+      "Nicholas Georgescu-Roegen",
+      "economic growth",
+      "energy and economy"
+     ]
+    },
+    {
+     "id": "W257507163",
+     "year": 1979,
+     "title": "Applying the systems approach to urban development",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "transdisciplinarity",
+      "urban development",
+      "sustainability planning",
+      "stakeholder engagement",
+      "learning process"
+     ]
+    },
+    {
+     "id": "W2312363032",
+     "year": 1952,
+     "title": "Physiology of the fungi",
+     "topic": "Mycorrhizal Fungi and Plant Interactions",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "LOICZ",
+      "coastal areas",
+      "coastal sustainability",
+      "coastal resilience",
+      "coastal vulnerability"
+     ]
+    },
+    {
+     "id": "W2275826035",
+     "year": 1962,
+     "title": "Land Values and Parks in Urban Fringe Areas",
+     "topic": "Urban Planning and Valuation",
+     "field": "Environmental Science",
+     "keywords": [
+      "land value",
+      "urban periphery",
+      "urban sprawl",
+      "urban land markets",
+      "land use"
+     ]
+    },
+    {
+     "id": "W1976996517",
+     "year": 1973,
+     "title": "New Models for Managing a ‘Steady State Economy’",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "steady-state economy",
+      "economic growth",
+      "gross national product",
+      "environmental indicators",
+      "human welfare"
+     ]
+    },
+    {
+     "id": "W1510162544",
+     "year": 1974,
+     "title": "Resource and Amenity Implications of Population Changes",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "population growth",
+      "natural resource scarcity",
+      "environmental carrying capacity",
+      "resource depletion",
+      "per capita output"
+     ]
+    },
+    {
+     "id": "W578084117",
+     "year": 1977,
+     "title": "Steady-state economics: The economics of biophysical equilibrium and moral growth",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "steady-state economics",
+      "moral development",
+      "economic growth",
+      "sustainability"
+     ]
+    },
+    {
+     "id": "W1496255153",
+     "year": 1974,
+     "title": "Arithmomorphism and EntropyThe Entropy Law and the Economic Process. Nicholas Georgescu-Roegen",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "entropy",
+      "entropy principle",
+      "economic processes",
+      "Nicholas Georgescu-Roegen",
+      "economic growth"
+     ]
+    },
+    {
+     "id": "W2259559234",
+     "year": 1977,
+     "title": "Steady-state economics",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "steady-state economy",
+      "global sustainability",
+      "ecological economics",
+      "environmental economics",
+      "economic growth"
+     ]
+    },
+    {
+     "id": "W2413023904",
+     "year": 1970,
+     "title": "Planning Pelvic Exenteration",
+     "topic": "Environmental Impact and Sustainability",
+     "field": "Environmental Science",
+     "keywords": [
+      "pelvic exenteration",
+      "surgical planning",
+      "multi-regional input-output model",
+      "ecological footprint",
+      "embodied environmental impacts"
+     ]
+    },
+    {
+     "id": "W1523337119",
+     "year": 1978,
+     "title": "Foreign trade regimes and economic development: Turkey",
+     "topic": "Global trade and economics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "foreign trade regimes",
+      "economic development",
+      "Turkey",
+      "capability approach",
+      "wage theory"
+     ]
+    },
+    {
+     "id": "W3011162771",
+     "year": 1970,
+     "title": "A Report on the Fifteenth Conference of International Society for Ecological Economics",
+     "topic": "Social Sciences and Humanities",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecological economics",
+      "social movements",
+      "ecosystems",
+      "science-policy dialogue",
+      "global processes"
+     ]
+    },
+    {
+     "id": "W2072372981",
+     "year": 1979,
+     "title": "Space communications in tomorrow's society",
+     "topic": "Space exploration and regulation",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "space communications",
+      "socio-economic development",
+      "steady-state economy",
+      "technological innovation",
+      "future of humanity"
+     ]
+    },
+    {
+     "id": "W1500463977",
+     "year": 1976,
+     "title": "The Neoclassical Production Function: Reply",
+     "topic": "Economic Theory and Policy",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "neoclassical production function",
+      "reswitching",
+      "capital intensity",
+      "Cambridge capital controversy",
+      "rate of profit"
+     ]
+    },
+    {
+     "id": "W1977027396",
+     "year": 1974,
+     "title": "Structure, entropy and a steady state economy",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "steady-state economy",
+      "ecological economics",
+      "economic growth",
+      "entropy",
+      "environmental sustainability"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"biophysical economics\" OR stemmed \"ecological economics\" OR stemmed \"ecological economist\" OR stemmed \"ecological economists\" OR stemmed \"steady-state economics\" OR stemmed \"steady-state economy\" OR stemmed \"uneconomic growth\" OR (Georgescu-Roegen AND stemmed \"entropy law\") OR (Georgescu-Roegen AND bioeconomics) OR (stemmed \"natural capital\" AND stemmed \"strong sustainability\")) NOT (stemmed \"comprehensive dictionary brings together\" OR stemmed \"internet web services\" OR emergy));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2896327569",
+     "year": 1997,
+     "title": "The ecological economics of prawn aquaculture in the South of Thailand (with supplement)",
+     "topic": "Fisheries and Aquaculture Studies",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "prawn aquaculture",
+      "ecological economics",
+      "shrimp aquaculture",
+      "aquaculture impacts"
+     ]
+    },
+    {
+     "id": "W3215523087",
+     "year": 1995,
+     "title": "Environmental resources and substainable development countermeasures of ecological economics in the central hilly land of Hubei Province",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "environmental resources",
+      "sustainable development",
+      "ecological economics",
+      "countermeasures",
+      "Hubei Province"
+     ]
+    },
+    {
+     "id": "W2033186995",
+     "year": 1990,
+     "title": "Ecological Economics: Energy, Environment, and Society",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "methodological individualism",
+      "chrematistics",
+      "history of economic thought",
+      "energy and environment"
+     ]
+    },
+    {
+     "id": "W4246751959",
+     "year": 1994,
+     "title": "ECONOMICS, TECHNOLOGY TRANSFER, RISK ASSESSMENT, WORK Ecological Economics, Sara Parkin. 1992. Zed Books, London. 96 pages. ISBN: 1-85649-095-5 (hc); 1-85649-096-3 (pb). $49.95 (hc); $15.00 (pb",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "technology transfer",
+      "risk assessment",
+      "work",
+      "environmental economics"
+     ]
+    },
+    {
+     "id": "W2122461672",
+     "year": 1987,
+     "title": "Classical roots for a modern materials-energy analysis",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "classical economics",
+      "material flow analysis",
+      "neoclassical economics",
+      "marginal productivity",
+      "ecological economics"
+     ]
+    },
+    {
+     "id": "W4252743486",
+     "year": 1994,
+     "title": "Ecological economics — guide for authors",
+     "topic": "Wind and Air Flow Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "natural ventilation",
+      "single-sided ventilation",
+      "stack effect",
+      "wind-driven ventilation",
+      "turbulence intensity"
+     ]
+    },
+    {
+     "id": "W2006925663",
+     "year": 1997,
+     "title": "From the ground up: ecofeminism and ecological economics",
+     "topic": "Social Sciences and Humanities",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecofeminism",
+      "neoclassical economics",
+      "sustainability",
+      "social justice",
+      "women's oppression"
+     ]
+    },
+    {
+     "id": "W4245640186",
+     "year": 1997,
+     "title": "Contents of ecological economics, vol. 21",
+     "topic": null,
+     "field": null,
+     "keywords": []
+    },
+    {
+     "id": "W4386202320",
+     "year": 1995,
+     "title": "Sustainable development and good governance: The transition to a steady-state economy",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable development",
+      "good governance",
+      "steady-state economy",
+      "economic transition",
+      "degrowth"
+     ]
+    },
+    {
+     "id": "W2066698015",
+     "year": 1994,
+     "title": "Selection of process control structure based on economics",
+     "topic": "Advanced Control Systems Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "multi-loop control",
+      "PI controller",
+      "controller performance evaluation",
+      "controllability indices",
+      "mixed-integer nonlinear programming"
+     ]
+    },
+    {
+     "id": "W784481356",
+     "year": 1993,
+     "title": "Values, Markets, and Environmental Policy: An Actor-Network Approach",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "values in economics",
+      "ideology",
+      "political economy",
+      "actor-network theory",
+      "environmental policy"
+     ]
+    },
+    {
+     "id": "W2026276467",
+     "year": 1997,
+     "title": "Feminism, ecology and the philosophy of economics",
+     "topic": "Feminist Epistemology and Gender Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "feminism",
+      "philosophy of economics",
+      "women's employment",
+      "human-nature dualism",
+      "gender and nature"
+     ]
+    },
+    {
+     "id": "W1532119555",
+     "year": 1995,
+     "title": "Nitrate pollution due to agriculture: project report No.1: policy in the United Kingdom",
+     "topic": "Agricultural Economics and Policy",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "nitrate contamination",
+      "agricultural pollution",
+      "water quality regulation",
+      "EU environmental policy",
+      "United Kingdom"
+     ]
+    },
+    {
+     "id": "W2054979236",
+     "year": 1991,
+     "title": "Economics of sustainability or the sustainability of economics: Different paradigms",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability of economic growth",
+      "neoclassical economics",
+      "non-renewable resources",
+      "renewable resources",
+      "pollution"
+     ]
+    },
+    {
+     "id": "W2016857498",
+     "year": 1995,
+     "title": "Introduction: The Social Economics of Environmental Issue",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "social economics",
+      "environmental problems",
+      "ecological economics",
+      "environmental economics"
+     ]
+    },
+    {
+     "id": "W2313794156",
+     "year": 1998,
+     "title": "« Toward a « science of sustainability: Improving the way ecological economics understands human well-being »",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability science",
+      "ecological economics",
+      "human well-being",
+      "well-being measurement",
+      "sustainability assessment"
+     ]
+    },
+    {
+     "id": "W576160897",
+     "year": 1998,
+     "title": "Theory and Implementation of Economic Models for Sustainable Development",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable development",
+      "economic modeling",
+      "ecological economics",
+      "resource economics",
+      "growth theory"
+     ]
+    },
+    {
+     "id": "W83221742",
+     "year": 1995,
+     "title": "From Environmental Economics to Ecological Economics",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "environmental economics",
+      "neoclassical economics",
+      "limits to growth",
+      "open economy"
+     ]
+    },
+    {
+     "id": "W2514610549",
+     "year": 1990,
+     "title": "Ecological Economics: Energy, Environment, and Society. Juan Martinez-Alier , Klaus Schlupmann",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "energy",
+      "environment",
+      "society",
+      "energy and environment"
+     ]
+    },
+    {
+     "id": "W2790567941",
+     "year": 1995,
+     "title": "Ecological Economics: The Study of Interdependent Economic and Ecological Systems",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "environmental economics",
+      "environmental policy"
+     ]
+    },
+    {
+     "id": "W1831601182",
+     "year": 1997,
+     "title": "Getting down to earth: practical applications of ecological economics",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "sustainability",
+      "multidisciplinary team",
+      "practical solutions",
+      "sustainability implementation"
+     ]
+    },
+    {
+     "id": "W2092660894",
+     "year": 1998,
+     "title": "Scientific methodology for ecological economics",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "research methodology",
+      "positivism",
+      "constructivism",
+      "post-normal science",
+      "economic methodology"
+     ]
+    },
+    {
+     "id": "W72382986",
+     "year": 1992,
+     "title": "The Emergence of an Ecological Economics Paradigm: Examples from Fisheries and Aquaculture",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "fisheries",
+      "aquaculture",
+      "sustainability",
+      "community-based natural resource management"
+     ]
+    },
+    {
+     "id": "W4233476806",
+     "year": 1999,
+     "title": "Book reviews",
+     "topic": "Environmental Philosophy and Ethics",
+     "field": "Environmental Science",
+     "keywords": [
+      "environmental ethics",
+      "ecological footprint",
+      "ecological economics",
+      "public understanding of science",
+      "science and technology"
+     ]
+    },
+    {
+     "id": "W3144498020",
+     "year": 1995,
+     "title": "The future of the environment: ecological economics and technological change",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "sustainable development",
+      "technological change",
+      "environmental degradation",
+      "Brundtland Report"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"biophysical economics\" OR stemmed \"ecological economics\" OR stemmed \"ecological economist\" OR stemmed \"ecological economists\" OR stemmed \"steady-state economics\" OR stemmed \"steady-state economy\" OR stemmed \"uneconomic growth\" OR (Georgescu-Roegen AND stemmed \"entropy law\") OR (Georgescu-Roegen AND bioeconomics) OR (stemmed \"natural capital\" AND stemmed \"strong sustainability\")) NOT (stemmed \"comprehensive dictionary brings together\" OR stemmed \"internet web services\" OR emergy));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4399504284",
+     "year": 2024,
+     "title": "Exploring consumption profiles, consumer experience and quality claims of Canary Islands' cider (Spain): A multidimensional analysis",
+     "topic": "Wine Industry and Tourism",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "cider",
+      "consumer preferences",
+      "quality attributes",
+      "organic certification",
+      "protected designation of origin"
+     ]
+    },
+    {
+     "id": "W2740893393",
+     "year": 2016,
+     "title": "On the sensitivity of ecological economics models of lake water resource management to the welfare function parameters",
+     "topic": "Water resources management and optimization",
+     "field": "Engineering",
+     "keywords": [
+      "ecological economics",
+      "social welfare function",
+      "model sensitivity",
+      "parameter sensitivity",
+      "water allocation"
+     ]
+    },
+    {
+     "id": "W2754945331",
+     "year": 2004,
+     "title": "Екологічна економіка - від доктрини до політики",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "natural capital",
+      "economic policy",
+      "environmental economics"
+     ]
+    },
+    {
+     "id": "W2558451361",
+     "year": 2014,
+     "title": "Towards more sustainable agri-food chains: a new conceptual framework.",
+     "topic": "Sustainable Agricultural Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "social capital",
+      "decision support"
+     ]
+    },
+    {
+     "id": "W4226147127",
+     "year": 2021,
+     "title": "IMPLICATION OF SLOW FOOD MOVEMENT ON CIRCULAR ECONOMY AND ECONOMIC SUSTAINABILITY",
+     "topic": "Culinary Culture and Tourism",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "slow food",
+      "circular economy",
+      "economic sustainability",
+      "food waste management",
+      "biofuels"
+     ]
+    },
+    {
+     "id": "W4312915353",
+     "year": 2020,
+     "title": "Index",
+     "topic": "Innovation, Technology, and Society",
+     "field": "Social Sciences",
+     "keywords": [
+      "responsible innovation",
+      "economic stagnation",
+      "innovation policy",
+      "GDP growth",
+      "growth paradigm"
+     ]
+    },
+    {
+     "id": "W1024641588",
+     "year": 2003,
+     "title": "Eléments pour une approche bioéconomique du paysage",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "joint production",
+      "agricultural production processes",
+      "waste streams",
+      "environmental pollution",
+      "irreversibility"
+     ]
+    },
+    {
+     "id": "W7116348450",
+     "year": 2025,
+     "title": "Natural Capital as Economics Imperialism: History, Political Economy, and Ecological Critique",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "natural capital",
+      "economics imperialism",
+      "natural capital accounting",
+      "neoclassical economics",
+      "ecological economics"
+     ]
+    },
+    {
+     "id": "W7127225501",
+     "year": 2025,
+     "title": "Negotiating Conservation in Conflict Zones: Socio-Cultural, Governance, and Economic Dimensions of Payments for Ecosystem Services in the Northwestern Colombian Amazon",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "payments for ecosystem services",
+      "REDD+",
+      "forest conservation",
+      "armed conflict",
+      "La Macarena"
+     ]
+    },
+    {
+     "id": "W4220734903",
+     "year": 2022,
+     "title": "A one-off wealth tax for Belgium: Revenue potential, distributional impact, and environmental effects",
+     "topic": "Income, Poverty, and Inequality",
+     "field": "Social Sciences",
+     "keywords": [
+      "wealth tax",
+      "wealth inequality",
+      "wealth distribution",
+      "Pareto distribution",
+      "tax capacity"
+     ]
+    },
+    {
+     "id": "W2888803249",
+     "year": 2010,
+     "title": "Stoffwechsel, Energie und Entropie in Marx’ Kritik der Politischen Ökonomie:",
+     "topic": "Political Economy and Marxism",
+     "field": "Social Sciences",
+     "keywords": [
+      "Karl Marx",
+      "Friedrich Engels",
+      "critique of political economy",
+      "ecological Marxism",
+      "historical materialism"
+     ]
+    },
+    {
+     "id": "W2767972237",
+     "year": 2017,
+     "title": "Human health and social-ecological systems change: Rethinking health in the Anthropocene",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "human health",
+      "social-ecological systems",
+      "Anthropocene",
+      "health transition",
+      "ecological thresholds"
+     ]
+    },
+    {
+     "id": "W1983025103",
+     "year": 2006,
+     "title": "Book Review: \"The Ecological Economics of Consumption\", Lucia A. Reisch and Inge Røpke (Eds.)",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "consumption",
+      "sustainable consumption",
+      "environmental impact of consumption"
+     ]
+    },
+    {
+     "id": "W4391179066",
+     "year": 2024,
+     "title": "Herman Daly’s Great Debates",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "Herman Daly",
+      "steady-state economy",
+      "economic growth critique",
+      "limits to growth",
+      "Nicholas Georgescu-Roegen"
+     ]
+    },
+    {
+     "id": "W2030670968",
+     "year": 2010,
+     "title": "The Employment Effects of Sustainable Development Policies",
+     "topic": "Sustainable Development and Policies",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable development",
+      "employment effects",
+      "environmental policy",
+      "natural resource conservation",
+      "groundwater access"
+     ]
+    },
+    {
+     "id": "W3198057372",
+     "year": 2021,
+     "title": "Scientometric analysis of Ecotourism in the Pantanal wetlands",
+     "topic": "Finance, Taxation, and Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecotourism",
+      "Pantanal",
+      "research trends",
+      "conservation",
+      "biodiversity"
+     ]
+    },
+    {
+     "id": "W2973061449",
+     "year": 2018,
+     "title": "ANALYSIS OF THE EFFECT OF ENERGY CONSUMPTION, CO2 EMISSION ON ECONOMIC GROWTH IN NIGERIA",
+     "topic": "Energy, Environment, Economic Growth",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "energy consumption",
+      "CO2 emissions",
+      "economic growth",
+      "Nigeria",
+      "capital"
+     ]
+    },
+    {
+     "id": "W3014831859",
+     "year": 2019,
+     "title": "Guides: ECON 326: Ecological Economics: Home",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "environmental economics",
+      "sustainability",
+      "resource economics"
+     ]
+    },
+    {
+     "id": "W2181395573",
+     "year": 2013,
+     "title": "Influence on ecosystem service caused by soil and water conservation in Yanhe River Basin of the Loess Plateau, China",
+     "topic": "Land Use and Ecosystem Services",
+     "field": "Environmental Science",
+     "keywords": [
+      "soil and water conservation",
+      "ecosystem service value",
+      "soil erosion",
+      "land degradation",
+      "Yanhe River Basin"
+     ]
+    },
+    {
+     "id": "W7206574550",
+     "year": 2021,
+     "title": "Ecological economics",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics"
+     ]
+    },
+    {
+     "id": "W7126354662",
+     "year": 2009,
+     "title": "Economic analysis of the regulation impacts on the protection endangered species of animals",
+     "topic": "Environmental law and policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "threatened species",
+      "wildlife conservation",
+      "environmental regulation",
+      "environmental economics",
+      "ecological economics"
+     ]
+    },
+    {
+     "id": "W2895789683",
+     "year": 2018,
+     "title": "A critical review of ecosystem accounting and services frameworks",
+     "topic": "Land Use and Ecosystem Services",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecosystem accounting",
+      "ecosystem services",
+      "IPBES",
+      "SEEA Ecosystem Accounting",
+      "Sustainable Development Goals"
+     ]
+    },
+    {
+     "id": "W2126212614",
+     "year": 2001,
+     "title": "Trade and the environment: from a ‘Southern’ perspective",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "trade and environment",
+      "free trade",
+      "environmental economics",
+      "environmental externalities",
+      "race to the bottom"
+     ]
+    },
+    {
+     "id": "W3003078974",
+     "year": 2018,
+     "title": "The economics of sustainability",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable development",
+      "sustainability economics",
+      "weak sustainability",
+      "strong sustainability",
+      "safe minimum standard"
+     ]
+    },
+    {
+     "id": "W4245147359",
+     "year": 2018,
+     "title": "Conclusion",
+     "topic": "Environmental Sustainability in Business",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "green innovation",
+      "eco-design",
+      "evolutionary economics",
+      "ecological economy",
+      "green transition"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"ecological economics\" OR \"ecological economist\" OR \"ecological economists\" OR \"steady-state economy\" OR \"steady-state economics\" OR \"uneconomic growth\" OR \"biophysical economics\" OR (\"entropy law\" AND Georgescu-Roegen) OR (bioeconomics AND Georgescu-Roegen) OR (\"strong sustainability\" AND \"natural capital\") OR degrowth OR (\"post-growth\" AND (economy OR economic OR economics OR society OR degrowth)) OR \"postgrowth economy\" OR \"postgrowth society\" OR \"prosperity without growth\" OR \"ecological macroeconomics\") NOT (emergy OR \"internet web services\" OR \"comprehensive dictionary brings together\")": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"biophysical economics\" OR stemmed \"ecological economics\" OR stemmed \"ecological economist\" OR stemmed \"ecological economists\" OR stemmed \"steady-state economics\" OR stemmed \"steady-state economy\" OR stemmed \"uneconomic growth\" OR (Georgescu-Roegen AND stemmed \"entropy law\") OR (Georgescu-Roegen AND bioeconomics) OR (stemmed \"natural capital\" AND stemmed \"strong sustainability\")) NOT (stemmed \"comprehensive dictionary brings together\" OR stemmed \"internet web services\" OR emergy));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2000766462",
+     "year": 1972,
+     "title": "In Defense of a Steady‐State Economy",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "steady-state economy",
+      "economic growth",
+      "sustainability"
+     ]
+    },
+    {
+     "id": "W3158897064",
+     "year": 1979,
+     "title": "The Steady State: A Combined Review & Commentary, Managine the Commons, by G. Hardin and J. Baden, Eds., Beyond Growth: Essays on Alternative Futures, by W. Burch and F. H. Bormann, Eds., Toward a Steady State Economy, by H. Daly, Ed., Exploring New Ethic",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "steady-state economy",
+      "economic growth",
+      "alternative futures",
+      "commons management",
+      "environmental ethics"
+     ]
+    },
+    {
+     "id": "W4255923490",
+     "year": 1974,
+     "title": "BESPRECHUNGEN COMPTES RENDUS-REVIEWS",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "beta coefficient",
+      "security returns",
+      "post-industrial society",
+      "direct democracy",
+      "input-output analysis"
+     ]
+    },
+    {
+     "id": "W2550126086",
+     "year": 1979,
+     "title": "Nicholas Georgescu-Roegen and the Methodology of Economic Science",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "Nicholas Georgescu-Roegen",
+      "economic methodology",
+      "philosophy of economics",
+      "entropy",
+      "social science methodology"
+     ]
+    },
+    {
+     "id": "W2057511842",
+     "year": 1970,
+     "title": "A direction for social welfare history: A book review",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "social welfare history",
+      "Darwinism",
+      "evolutionary theory",
+      "ecological economics",
+      "metatheory"
+     ]
+    },
+    {
+     "id": "W4206134949",
+     "year": 1858,
+     "title": "White brass, or unoxidizable cast iron",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "institutional work",
+      "institutional formation",
+      "payments for ecosystem services",
+      "REDD+",
+      "critical institutionalism"
+     ]
+    },
+    {
+     "id": "W2320041491",
+     "year": 1977,
+     "title": "An Applied Geographer in Latin America",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "net energy analysis",
+      "entropy",
+      "development alternatives",
+      "Third World development",
+      "hydropower impacts"
+     ]
+    },
+    {
+     "id": "W3011454931",
+     "year": 1970,
+     "title": "Integral Ecology: An unexpected support for Ecological Economics by Pope Francis",
+     "topic": "Religion, Ecology, and Ethics",
+     "field": "Social Sciences",
+     "keywords": [
+      "integral ecology",
+      "Pope Francis",
+      "Laudato Si'",
+      "ecological economics",
+      "environmental economics"
+     ]
+    },
+    {
+     "id": "W1964799058",
+     "year": 1974,
+     "title": "Steady-state economics versus growthmania: A critique of the orthodox conceptions of growth, wants, scarcity, and efficiency",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "steady-state economy",
+      "limits to growth",
+      "relative scarcity",
+      "economic efficiency",
+      "technological progress"
+     ]
+    },
+    {
+     "id": "W1583633152",
+     "year": 1976,
+     "title": "Anthropology and contemporary human problems",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "environmental crisis",
+      "cultural evolution",
+      "cultural transmission",
+      "tribal society",
+      "2008 financial crisis"
+     ]
+    },
+    {
+     "id": "W2032759114",
+     "year": 1975,
+     "title": "A Review of: “The Entropy Law and the Economic Process”. By Nicholas Georgescu-Roegen. Harvard University Press, 1971",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "entropy principle",
+      "economic processes",
+      "Nicholas Georgescu-Roegen",
+      "economic growth",
+      "energy and economy"
+     ]
+    },
+    {
+     "id": "W257507163",
+     "year": 1979,
+     "title": "Applying the systems approach to urban development",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "transdisciplinarity",
+      "urban development",
+      "sustainability planning",
+      "stakeholder engagement",
+      "learning process"
+     ]
+    },
+    {
+     "id": "W2312363032",
+     "year": 1952,
+     "title": "Physiology of the fungi",
+     "topic": "Mycorrhizal Fungi and Plant Interactions",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "LOICZ",
+      "coastal areas",
+      "coastal sustainability",
+      "coastal resilience",
+      "coastal vulnerability"
+     ]
+    },
+    {
+     "id": "W2275826035",
+     "year": 1962,
+     "title": "Land Values and Parks in Urban Fringe Areas",
+     "topic": "Urban Planning and Valuation",
+     "field": "Environmental Science",
+     "keywords": [
+      "land value",
+      "urban periphery",
+      "urban sprawl",
+      "urban land markets",
+      "land use"
+     ]
+    },
+    {
+     "id": "W1976996517",
+     "year": 1973,
+     "title": "New Models for Managing a ‘Steady State Economy’",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "steady-state economy",
+      "economic growth",
+      "gross national product",
+      "environmental indicators",
+      "human welfare"
+     ]
+    },
+    {
+     "id": "W1510162544",
+     "year": 1974,
+     "title": "Resource and Amenity Implications of Population Changes",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "population growth",
+      "natural resource scarcity",
+      "environmental carrying capacity",
+      "resource depletion",
+      "per capita output"
+     ]
+    },
+    {
+     "id": "W578084117",
+     "year": 1977,
+     "title": "Steady-state economics: The economics of biophysical equilibrium and moral growth",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "steady-state economics",
+      "moral development",
+      "economic growth",
+      "sustainability"
+     ]
+    },
+    {
+     "id": "W1496255153",
+     "year": 1974,
+     "title": "Arithmomorphism and EntropyThe Entropy Law and the Economic Process. Nicholas Georgescu-Roegen",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "entropy",
+      "entropy principle",
+      "economic processes",
+      "Nicholas Georgescu-Roegen",
+      "economic growth"
+     ]
+    },
+    {
+     "id": "W2259559234",
+     "year": 1977,
+     "title": "Steady-state economics",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "steady-state economy",
+      "global sustainability",
+      "ecological economics",
+      "environmental economics",
+      "economic growth"
+     ]
+    },
+    {
+     "id": "W2413023904",
+     "year": 1970,
+     "title": "Planning Pelvic Exenteration",
+     "topic": "Environmental Impact and Sustainability",
+     "field": "Environmental Science",
+     "keywords": [
+      "pelvic exenteration",
+      "surgical planning",
+      "multi-regional input-output model",
+      "ecological footprint",
+      "embodied environmental impacts"
+     ]
+    },
+    {
+     "id": "W1523337119",
+     "year": 1978,
+     "title": "Foreign trade regimes and economic development: Turkey",
+     "topic": "Global trade and economics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "foreign trade regimes",
+      "economic development",
+      "Turkey",
+      "capability approach",
+      "wage theory"
+     ]
+    },
+    {
+     "id": "W3011162771",
+     "year": 1970,
+     "title": "A Report on the Fifteenth Conference of International Society for Ecological Economics",
+     "topic": "Social Sciences and Humanities",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecological economics",
+      "social movements",
+      "ecosystems",
+      "science-policy dialogue",
+      "global processes"
+     ]
+    },
+    {
+     "id": "W2072372981",
+     "year": 1979,
+     "title": "Space communications in tomorrow's society",
+     "topic": "Space exploration and regulation",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "space communications",
+      "socio-economic development",
+      "steady-state economy",
+      "technological innovation",
+      "future of humanity"
+     ]
+    },
+    {
+     "id": "W1500463977",
+     "year": 1976,
+     "title": "The Neoclassical Production Function: Reply",
+     "topic": "Economic Theory and Policy",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "neoclassical production function",
+      "reswitching",
+      "capital intensity",
+      "Cambridge capital controversy",
+      "rate of profit"
+     ]
+    },
+    {
+     "id": "W1977027396",
+     "year": 1974,
+     "title": "Structure, entropy and a steady state economy",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "steady-state economy",
+      "ecological economics",
+      "economic growth",
+      "entropy",
+      "environmental sustainability"
+     ]
+    }
+   ],
+   "carried_from_version": 1
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"biophysical economics\" OR stemmed \"ecological economics\" OR stemmed \"ecological economist\" OR stemmed \"ecological economists\" OR stemmed \"steady-state economics\" OR stemmed \"steady-state economy\" OR stemmed \"uneconomic growth\" OR (Georgescu-Roegen AND stemmed \"entropy law\") OR (Georgescu-Roegen AND bioeconomics) OR (stemmed \"natural capital\" AND stemmed \"strong sustainability\")) NOT (stemmed \"comprehensive dictionary brings together\" OR stemmed \"internet web services\" OR emergy));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2896327569",
+     "year": 1997,
+     "title": "The ecological economics of prawn aquaculture in the South of Thailand (with supplement)",
+     "topic": "Fisheries and Aquaculture Studies",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "prawn aquaculture",
+      "ecological economics",
+      "shrimp aquaculture",
+      "aquaculture impacts"
+     ]
+    },
+    {
+     "id": "W3215523087",
+     "year": 1995,
+     "title": "Environmental resources and substainable development countermeasures of ecological economics in the central hilly land of Hubei Province",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "environmental resources",
+      "sustainable development",
+      "ecological economics",
+      "countermeasures",
+      "Hubei Province"
+     ]
+    },
+    {
+     "id": "W2033186995",
+     "year": 1990,
+     "title": "Ecological Economics: Energy, Environment, and Society",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "methodological individualism",
+      "chrematistics",
+      "history of economic thought",
+      "energy and environment"
+     ]
+    },
+    {
+     "id": "W4246751959",
+     "year": 1994,
+     "title": "ECONOMICS, TECHNOLOGY TRANSFER, RISK ASSESSMENT, WORK Ecological Economics, Sara Parkin. 1992. Zed Books, London. 96 pages. ISBN: 1-85649-095-5 (hc); 1-85649-096-3 (pb). $49.95 (hc); $15.00 (pb",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "technology transfer",
+      "risk assessment",
+      "work",
+      "environmental economics"
+     ]
+    },
+    {
+     "id": "W2122461672",
+     "year": 1987,
+     "title": "Classical roots for a modern materials-energy analysis",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "classical economics",
+      "material flow analysis",
+      "neoclassical economics",
+      "marginal productivity",
+      "ecological economics"
+     ]
+    },
+    {
+     "id": "W4252743486",
+     "year": 1994,
+     "title": "Ecological economics — guide for authors",
+     "topic": "Wind and Air Flow Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "natural ventilation",
+      "single-sided ventilation",
+      "stack effect",
+      "wind-driven ventilation",
+      "turbulence intensity"
+     ]
+    },
+    {
+     "id": "W2006925663",
+     "year": 1997,
+     "title": "From the ground up: ecofeminism and ecological economics",
+     "topic": "Social Sciences and Humanities",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecofeminism",
+      "neoclassical economics",
+      "sustainability",
+      "social justice",
+      "women's oppression"
+     ]
+    },
+    {
+     "id": "W4245640186",
+     "year": 1997,
+     "title": "Contents of ecological economics, vol. 21",
+     "topic": null,
+     "field": null,
+     "keywords": []
+    },
+    {
+     "id": "W4386202320",
+     "year": 1995,
+     "title": "Sustainable development and good governance: The transition to a steady-state economy",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable development",
+      "good governance",
+      "steady-state economy",
+      "economic transition",
+      "degrowth"
+     ]
+    },
+    {
+     "id": "W2066698015",
+     "year": 1994,
+     "title": "Selection of process control structure based on economics",
+     "topic": "Advanced Control Systems Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "multi-loop control",
+      "PI controller",
+      "controller performance evaluation",
+      "controllability indices",
+      "mixed-integer nonlinear programming"
+     ]
+    },
+    {
+     "id": "W784481356",
+     "year": 1993,
+     "title": "Values, Markets, and Environmental Policy: An Actor-Network Approach",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "values in economics",
+      "ideology",
+      "political economy",
+      "actor-network theory",
+      "environmental policy"
+     ]
+    },
+    {
+     "id": "W2026276467",
+     "year": 1997,
+     "title": "Feminism, ecology and the philosophy of economics",
+     "topic": "Feminist Epistemology and Gender Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "feminism",
+      "philosophy of economics",
+      "women's employment",
+      "human-nature dualism",
+      "gender and nature"
+     ]
+    },
+    {
+     "id": "W1532119555",
+     "year": 1995,
+     "title": "Nitrate pollution due to agriculture: project report No.1: policy in the United Kingdom",
+     "topic": "Agricultural Economics and Policy",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "nitrate contamination",
+      "agricultural pollution",
+      "water quality regulation",
+      "EU environmental policy",
+      "United Kingdom"
+     ]
+    },
+    {
+     "id": "W2054979236",
+     "year": 1991,
+     "title": "Economics of sustainability or the sustainability of economics: Different paradigms",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability of economic growth",
+      "neoclassical economics",
+      "non-renewable resources",
+      "renewable resources",
+      "pollution"
+     ]
+    },
+    {
+     "id": "W2016857498",
+     "year": 1995,
+     "title": "Introduction: The Social Economics of Environmental Issue",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "social economics",
+      "environmental problems",
+      "ecological economics",
+      "environmental economics"
+     ]
+    },
+    {
+     "id": "W2313794156",
+     "year": 1998,
+     "title": "« Toward a « science of sustainability: Improving the way ecological economics understands human well-being »",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability science",
+      "ecological economics",
+      "human well-being",
+      "well-being measurement",
+      "sustainability assessment"
+     ]
+    },
+    {
+     "id": "W576160897",
+     "year": 1998,
+     "title": "Theory and Implementation of Economic Models for Sustainable Development",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable development",
+      "economic modeling",
+      "ecological economics",
+      "resource economics",
+      "growth theory"
+     ]
+    },
+    {
+     "id": "W83221742",
+     "year": 1995,
+     "title": "From Environmental Economics to Ecological Economics",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "environmental economics",
+      "neoclassical economics",
+      "limits to growth",
+      "open economy"
+     ]
+    },
+    {
+     "id": "W2514610549",
+     "year": 1990,
+     "title": "Ecological Economics: Energy, Environment, and Society. Juan Martinez-Alier , Klaus Schlupmann",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "energy",
+      "environment",
+      "society",
+      "energy and environment"
+     ]
+    },
+    {
+     "id": "W2790567941",
+     "year": 1995,
+     "title": "Ecological Economics: The Study of Interdependent Economic and Ecological Systems",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "environmental economics",
+      "environmental policy"
+     ]
+    },
+    {
+     "id": "W1831601182",
+     "year": 1997,
+     "title": "Getting down to earth: practical applications of ecological economics",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "sustainability",
+      "multidisciplinary team",
+      "practical solutions",
+      "sustainability implementation"
+     ]
+    },
+    {
+     "id": "W2092660894",
+     "year": 1998,
+     "title": "Scientific methodology for ecological economics",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "research methodology",
+      "positivism",
+      "constructivism",
+      "post-normal science",
+      "economic methodology"
+     ]
+    },
+    {
+     "id": "W72382986",
+     "year": 1992,
+     "title": "The Emergence of an Ecological Economics Paradigm: Examples from Fisheries and Aquaculture",
+     "topic": "Coastal and Marine Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "fisheries",
+      "aquaculture",
+      "sustainability",
+      "community-based natural resource management"
+     ]
+    },
+    {
+     "id": "W4233476806",
+     "year": 1999,
+     "title": "Book reviews",
+     "topic": "Environmental Philosophy and Ethics",
+     "field": "Environmental Science",
+     "keywords": [
+      "environmental ethics",
+      "ecological footprint",
+      "ecological economics",
+      "public understanding of science",
+      "science and technology"
+     ]
+    },
+    {
+     "id": "W3144498020",
+     "year": 1995,
+     "title": "The future of the environment: ecological economics and technological change",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "sustainable development",
+      "technological change",
+      "environmental degradation",
+      "Brundtland Report"
+     ]
+    }
+   ],
+   "carried_from_version": 1
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"biophysical economics\" OR stemmed \"ecological economics\" OR stemmed \"ecological economist\" OR stemmed \"ecological economists\" OR stemmed \"ecological macroeconomics\" OR stemmed \"postgrowth economy\" OR stemmed \"postgrowth society\" OR stemmed \"prosperity without growth\" OR stemmed \"steady-state economics\" OR stemmed \"steady-state economy\" OR stemmed \"uneconomic growth\" OR degrowth OR (Georgescu-Roegen AND stemmed \"entropy law\") OR (Georgescu-Roegen AND bioeconomics) OR (stemmed \"natural capital\" AND stemmed \"strong sustainability\") OR (stemmed \"post-growth\" AND (degrowth OR economic OR economics OR economy OR society))) NOT (stemmed \"comprehensive dictionary brings together\" OR stemmed \"internet web services\" OR emergy));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4399504284",
+     "year": 2024,
+     "title": "Exploring consumption profiles, consumer experience and quality claims of Canary Islands' cider (Spain): A multidimensional analysis",
+     "topic": "Wine Industry and Tourism",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "cider",
+      "consumer preferences",
+      "quality attributes",
+      "organic certification",
+      "protected designation of origin"
+     ]
+    },
+    {
+     "id": "W2740893393",
+     "year": 2016,
+     "title": "On the sensitivity of ecological economics models of lake water resource management to the welfare function parameters",
+     "topic": "Water resources management and optimization",
+     "field": "Engineering",
+     "keywords": [
+      "ecological economics",
+      "social welfare function",
+      "model sensitivity",
+      "parameter sensitivity",
+      "water allocation"
+     ]
+    },
+    {
+     "id": "W2754945331",
+     "year": 2004,
+     "title": "Екологічна економіка - від доктрини до політики",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "natural capital",
+      "economic policy",
+      "environmental economics"
+     ]
+    },
+    {
+     "id": "W4415991124",
+     "year": 2025,
+     "title": "Systems Thinking for Degrowth: Archetypes, Equity, and Strategic Pathways for Global Sustainability",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "degrowth",
+      "systems thinking",
+      "leverage points",
+      "limits to growth",
+      "tragedy of the commons"
+     ]
+    },
+    {
+     "id": "W2558451361",
+     "year": 2014,
+     "title": "Towards more sustainable agri-food chains: a new conceptual framework.",
+     "topic": "Sustainable Agricultural Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological economics",
+      "social capital",
+      "decision support"
+     ]
+    },
+    {
+     "id": "W4226147127",
+     "year": 2021,
+     "title": "IMPLICATION OF SLOW FOOD MOVEMENT ON CIRCULAR ECONOMY AND ECONOMIC SUSTAINABILITY",
+     "topic": "Culinary Culture and Tourism",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "slow food",
+      "circular economy",
+      "economic sustainability",
+      "food waste management",
+      "biofuels"
+     ]
+    },
+    {
+     "id": "W4312915353",
+     "year": 2020,
+     "title": "Index",
+     "topic": "Innovation, Technology, and Society",
+     "field": "Social Sciences",
+     "keywords": [
+      "responsible innovation",
+      "economic stagnation",
+      "innovation policy",
+      "GDP growth",
+      "growth paradigm"
+     ]
+    },
+    {
+     "id": "W4321180794",
+     "year": 2023,
+     "title": "Degrowth-oriented organisational value creation: A systematic literature review of case studies",
+     "topic": "Sustainability and Innovation in Business",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "degrowth",
+      "stakeholder value",
+      "organizational change",
+      "socio-economic change",
+      "theoretical propositions"
+     ]
+    },
+    {
+     "id": "W4413616663",
+     "year": 2016,
+     "title": "Time for degrowth: to save the planet, we must shrink the economy",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "degrowth",
+      "planetary sustainability",
+      "ecological limits",
+      "economic growth critique",
+      "climate change"
+     ]
+    },
+    {
+     "id": "W3215350556",
+     "year": 2020,
+     "title": "Degrowth Dilemmas: Analysing the discourse of movement advocates in the debate on growth",
+     "topic": "Social Sciences and Humanities",
+     "field": "Social Sciences",
+     "keywords": [
+      "degrowth",
+      "degrowth movement",
+      "movement discourse",
+      "framing",
+      "collective identity"
+     ]
+    },
+    {
+     "id": "W1024641588",
+     "year": 2003,
+     "title": "Eléments pour une approche bioéconomique du paysage",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "joint production",
+      "agricultural production processes",
+      "waste streams",
+      "environmental pollution",
+      "irreversibility"
+     ]
+    },
+    {
+     "id": "W7116348450",
+     "year": 2025,
+     "title": "Natural Capital as Economics Imperialism: History, Political Economy, and Ecological Critique",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "natural capital",
+      "economics imperialism",
+      "natural capital accounting",
+      "neoclassical economics",
+      "ecological economics"
+     ]
+    },
+    {
+     "id": "W3174928332",
+     "year": 2020,
+     "title": "Who is afraid of post-growth",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "post-growth",
+      "good life",
+      "common good",
+      "economic growth",
+      "economic power"
+     ]
+    },
+    {
+     "id": "W2982285045",
+     "year": 2019,
+     "title": "Incomplete Ecological Futures",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "scenario planning",
+      "environmental politics",
+      "environmental Kuznets curve",
+      "degrowth",
+      "ecomodernism"
+     ]
+    },
+    {
+     "id": "W7127225501",
+     "year": 2025,
+     "title": "Negotiating Conservation in Conflict Zones: Socio-Cultural, Governance, and Economic Dimensions of Payments for Ecosystem Services in the Northwestern Colombian Amazon",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "payments for ecosystem services",
+      "REDD+",
+      "forest conservation",
+      "armed conflict",
+      "La Macarena"
+     ]
+    },
+    {
+     "id": "W3155744708",
+     "year": 2021,
+     "title": "Open Access: The state in the transformation to a sustainable postgrowth economy",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "open access",
+      "sustainable economy",
+      "role of the state",
+      "economic transformation",
+      "degrowth"
+     ]
+    },
+    {
+     "id": "W7212287806",
+     "year": 2026,
+     "title": "A clinical case report: a four-year follow-up of a patient with traumatic root degeneration of a maxillary deciduous incisor",
+     "topic": "Dental Trauma and Treatments",
+     "field": "Health Professions",
+     "keywords": [
+      "deciduous incisors",
+      "maxillary central incisor",
+      "tooth dislocation",
+      "primary teeth",
+      "pulp vitality"
+     ]
+    },
+    {
+     "id": "W4396499108",
+     "year": 2021,
+     "title": "Living the Good Life in a Non-Growth World — The Talk Version",
+     "topic": "Economic and Social Issues",
+     "field": "Social Sciences",
+     "keywords": [
+      "degrowth",
+      "hierarchy",
+      "good life",
+      "social hierarchy",
+      "equitable society"
+     ]
+    },
+    {
+     "id": "W4386255732",
+     "year": 2023,
+     "title": "Fair vs. fake touristic degrowth",
+     "topic": "Diverse Aspects of Tourism Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "degrowth",
+      "overtourism",
+      "mass tourism",
+      "quality tourism",
+      "socio-environmental justice"
+     ]
+    },
+    {
+     "id": "W4220734903",
+     "year": 2022,
+     "title": "A one-off wealth tax for Belgium: Revenue potential, distributional impact, and environmental effects",
+     "topic": "Income, Poverty, and Inequality",
+     "field": "Social Sciences",
+     "keywords": [
+      "wealth tax",
+      "wealth inequality",
+      "wealth distribution",
+      "Pareto distribution",
+      "tax capacity"
+     ]
+    },
+    {
+     "id": "W4390728913",
+     "year": 2023,
+     "title": "La ciudad participativa. Formas de trabajo colaborativo aplicadas a la planificación urbana : los casos de las ciudades menguantes americanas: Baltimore, Detroit y Filadelfia",
+     "topic": "Urbanization and City Planning",
+     "field": "Social Sciences",
+     "keywords": [
+      "collaborative planning",
+      "participatory planning",
+      "urban depopulation",
+      "urban decline",
+      "citizen participation"
+     ]
+    },
+    {
+     "id": "W2888803249",
+     "year": 2010,
+     "title": "Stoffwechsel, Energie und Entropie in Marx’ Kritik der Politischen Ökonomie:",
+     "topic": "Political Economy and Marxism",
+     "field": "Social Sciences",
+     "keywords": [
+      "Karl Marx",
+      "Friedrich Engels",
+      "critique of political economy",
+      "ecological Marxism",
+      "historical materialism"
+     ]
+    },
+    {
+     "id": "W4404329139",
+     "year": 2024,
+     "title": "The cost of heating",
+     "topic": "Climate Change Policy and Economics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "climate change",
+      "economic development",
+      "democracy",
+      "democratic backsliding",
+      "economic recession"
+     ]
+    },
+    {
+     "id": "W4396682150",
+     "year": 2024,
+     "title": "Teaching Entrepreneurship for Sustainability – a Review of Educational Tools",
+     "topic": "Sustainability in Higher Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "sustainable entrepreneurship",
+      "entrepreneurship education",
+      "sustainability education",
+      "teaching aids",
+      "entrepreneurial competence"
+     ]
+    },
+    {
+     "id": "W2767972237",
+     "year": 2017,
+     "title": "Human health and social-ecological systems change: Rethinking health in the Anthropocene",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "human health",
+      "social-ecological systems",
+      "Anthropocene",
+      "health transition",
+      "ecological thresholds"
+     ]
+    }
+   ]
+  }
+ }
+}

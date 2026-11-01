@@ -1,0 +1,3230 @@
+{
+ "\"planetary boundaries\" OR \"planetary boundary\" OR \"tipping element\" OR \"tipping elements\" OR \"tipping cascade\" OR \"tipping cascades\" OR \"positive tipping points\" OR (\"safe operating space\" AND (planetary OR humanity OR Earth OR boundaries OR sustainability)) OR (Anthropocene AND (\"Earth system\" OR \"tipping point\" OR \"Great Acceleration\"))": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"planetary boundaries\" OR stemmed \"planetary boundary\" OR stemmed \"positive tipping points\" OR stemmed \"tipping cascade\" OR stemmed \"tipping cascades\" OR stemmed \"tipping element\" OR stemmed \"tipping elements\" OR (Anthropocene AND (stemmed \"Earth system\" OR stemmed \"Great Acceleration\" OR stemmed \"tipping point\")) OR (stemmed \"safe operating space\" AND (Earth OR boundaries OR humanity OR planetary OR sustainability)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2944009924",
+     "year": 1975,
+     "title": "PBL structure: the Sangamon Experiment of 1975. [Physical mechanisms for regional air pollution in Illinois]",
+     "topic": "Wind and Air Flow Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "atmospheric boundary layer",
+      "regional air pollution",
+      "urban plume",
+      "St. Louis",
+      "capping inversion"
+     ]
+    },
+    {
+     "id": "W1674393503",
+     "year": 1975,
+     "title": "Eddy Diffusion Coefficients in the Planetary Boundary Layer",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "eddy diffusivity",
+      "atmospheric boundary layer",
+      "turbulent diffusion",
+      "Prandtl mixing length",
+      "mixing length theory"
+     ]
+    },
+    {
+     "id": "W2061080431",
+     "year": 1978,
+     "title": "An analysis of the crack tip stress field in DCB adhesive fracture specimens",
+     "topic": "Mechanical Behavior of Composites",
+     "field": "Engineering",
+     "keywords": [
+      "crack tip stress field",
+      "double cantilever beam",
+      "adhesive joints",
+      "crack tip elements",
+      "stress intensity factor"
+     ]
+    },
+    {
+     "id": "W3007467030",
+     "year": 1978,
+     "title": "Investigation of the planetary boundary layer with an acoustic Doppler sounder",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric boundary layer",
+      "atmospheric turbulence",
+      "wind speed measurement",
+      "acoustic remote sensing"
+     ]
+    },
+    {
+     "id": "W1985573247",
+     "year": 1964,
+     "title": "USE OF TETROONS TO INVESTIGATE THE KINEMATICS AND DYNAMICS OF THE PLANETARY BOUNDARY LAYER",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric boundary layer",
+      "Reynolds stress",
+      "eddy viscosity",
+      "viscous dissipation",
+      "lapse rate"
+     ]
+    },
+    {
+     "id": "W1985250937",
+     "year": 1972,
+     "title": "A Numerical Study of the Influence of Advective Accelerations in an Idealized, Low-Latitude, Planetary Boundary Layer",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric boundary layer",
+      "low-latitude boundary layer",
+      "Coriolis parameter variation",
+      "equator crossing",
+      "boundary layer depth"
+     ]
+    },
+    {
+     "id": "W142949812",
+     "year": 1976,
+     "title": "Influence of dry deposition on the residence time of particulate pollutants in the troposphere",
+     "topic": "Atmospheric chemistry and aerosols",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "dry deposition",
+      "aerosol residence time",
+      "troposphere",
+      "atmospheric boundary layer",
+      "particulate matter pollution"
+     ]
+    },
+    {
+     "id": "W3161005220",
+     "year": 1972,
+     "title": "Slant-path scintillation in the planetary boundary layer.",
+     "topic": "Adaptive optics and wavefront sensing",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "atmospheric boundary layer",
+      "atmospheric turbulence",
+      "refractive index structure function",
+      "slant path propagation",
+      "temperature inversion"
+     ]
+    },
+    {
+     "id": "W1966099708",
+     "year": 1976,
+     "title": "A laboratory model of diffusion into the convective planetary boundary layer",
+     "topic": "Wind and Air Flow Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "atmospheric dispersion",
+      "Gaussian plume model",
+      "continuous point source",
+      "concentration distribution",
+      "mixed layer depth"
+     ]
+    },
+    {
+     "id": "W2031076053",
+     "year": 1974,
+     "title": "Mean stresses and velocities in the neutral, barotropic planetary boundary layer",
+     "topic": "Fluid Dynamics and Turbulent Flows",
+     "field": "Engineering",
+     "keywords": [
+      "atmospheric boundary layer",
+      "neutral boundary layer",
+      "mean velocity profiles",
+      "correction function",
+      "turbulent boundary layer"
+     ]
+    },
+    {
+     "id": "W2995280518",
+     "year": 1977,
+     "title": "Effects of Pollutants on Radiative Transfer in an Urban Planetary Boundary Layer",
+     "topic": "Atmospheric aerosols and clouds",
+     "field": "Environmental Science",
+     "keywords": [
+      "radiative transfer",
+      "pollutants",
+      "aerosols",
+      "urban climate",
+      "surface radiation budget"
+     ]
+    },
+    {
+     "id": "W2003722651",
+     "year": 1968,
+     "title": "A Method of Estimating Vertical Eddy Transport in the Planetary Boundary Layer Using Characteristics of the Vertical Velocity Spectrum",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric boundary layer",
+      "vertical eddy diffusivity",
+      "vertical eddy viscosity",
+      "Richardson number",
+      "empirical formula"
+     ]
+    },
+    {
+     "id": "W2062143471",
+     "year": 1976,
+     "title": "A simple procedure for the accurate determination of stress intensity factors by finite element method",
+     "topic": "Numerical methods in engineering",
+     "field": "Engineering",
+     "keywords": [
+      "stress intensity factor",
+      "finite element analysis",
+      "crack tip stress",
+      "crack tip elements",
+      "mode I and mode II"
+     ]
+    },
+    {
+     "id": "W2036601109",
+     "year": 1973,
+     "title": "Two Examples of Planetary Boundary Layer Modification Over the Great Lakes",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric boundary layer",
+      "Great Lakes",
+      "sensible heat flux",
+      "latent heat flux",
+      "mixed layer"
+     ]
+    },
+    {
+     "id": "W4244634807",
+     "year": 1964,
+     "title": "Fouling in the southwestern part of the Baltic Sea. (In Russian)",
+     "topic": "Ocean Waves and Remote Sensing",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "Atlantic Ocean",
+      "wind field reconstruction",
+      "synoptic weather charts",
+      "directional wave spectra",
+      "wave-wave interaction"
+     ]
+    },
+    {
+     "id": "W1535818532",
+     "year": 1968,
+     "title": "A NUMERICAL STUDY OF THE DIURNAL VARIATION OF METEOROLOGICAL PARAMETERS IN THE PLANETARY BOUNDARY LAYER",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric boundary layer",
+      "diurnal variation",
+      "wind speed",
+      "low-level jet",
+      "latitude dependence"
+     ]
+    },
+    {
+     "id": "W283556827",
+     "year": 1976,
+     "title": "Studies of Structure in the Planetary Boundary Layer with a High Resolution Lidar.",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric boundary layer",
+      "high-resolution lidar",
+      "wind profiles",
+      "horizontal wind components",
+      "boundary layer structure"
+     ]
+    },
+    {
+     "id": "W3091617024",
+     "year": 1978,
+     "title": "Parameterization of the Convective Planetary Boundary Layer with a Simple Ground Model.",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "convective boundary layer",
+      "boundary layer parameterization",
+      "surface heat flux",
+      "atmospheric convection"
+     ]
+    },
+    {
+     "id": "W2038542990",
+     "year": 1979,
+     "title": "Numerical modeling of land and sea breeze circulation along a complex coastline",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "land breeze",
+      "sea breeze",
+      "coastal boundary layer",
+      "primitive equations",
+      "similarity theory"
+     ]
+    },
+    {
+     "id": "W2071789129",
+     "year": 1979,
+     "title": "Atmospheric Lapse Rate Regimes and Their Parameterization",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric lapse rate",
+      "moist adiabatic lapse rate",
+      "baroclinic adjustment",
+      "seasonal variation",
+      "latitudinal distribution"
+     ]
+    },
+    {
+     "id": "W1618888540",
+     "year": 1978,
+     "title": "Matching in the Convective Planetary Boundary Layer",
+     "topic": "Fluid Dynamics and Turbulent Flows",
+     "field": "Engineering",
+     "keywords": [
+      "convective boundary layer",
+      "Monin-Obukhov length",
+      "turbulence statistics",
+      "heat flux",
+      "vertical velocity spectra"
+     ]
+    },
+    {
+     "id": "W2010390847",
+     "year": 1975,
+     "title": "Progress in research on boundary layers and atmospheric turbulences",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric turbulence",
+      "boundary layer",
+      "acoustic radar",
+      "atmospheric remote sensing",
+      "low-level inversion"
+     ]
+    },
+    {
+     "id": "W2025166214",
+     "year": 1979,
+     "title": "Fair weather electric charge transfer by convection in an unstable planetary boundary layer",
+     "topic": "Lightning and Electromagnetic Phenomena",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "atmospheric electricity",
+      "charge transfer",
+      "turbulent convection",
+      "electrode effects",
+      "surface heat flux"
+     ]
+    },
+    {
+     "id": "W1978736916",
+     "year": 1978,
+     "title": "A numerical simulation of dispersion from an elevated point source in the convective planetary boundary layer",
+     "topic": "Wind and Air Flow Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "atmospheric dispersion",
+      "elevated point source",
+      "plume rise",
+      "convective velocity scale",
+      "mixed layer depth"
+     ]
+    },
+    {
+     "id": "W2139023337",
+     "year": 1948,
+     "title": "A Cytochemical Study of the Feulgen Nucleal Reaction",
+     "topic": "Biological Stains and Phytochemicals",
+     "field": "Medicine",
+     "keywords": [
+      "Feulgen reaction",
+      "DNA staining",
+      "nucleic acid quantification"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"planetary boundaries\" OR stemmed \"planetary boundary\" OR stemmed \"positive tipping points\" OR stemmed \"tipping cascade\" OR stemmed \"tipping cascades\" OR stemmed \"tipping element\" OR stemmed \"tipping elements\" OR (Anthropocene AND (stemmed \"Earth system\" OR stemmed \"Great Acceleration\" OR stemmed \"tipping point\")) OR (stemmed \"safe operating space\" AND (Earth OR boundaries OR humanity OR planetary OR sustainability)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1988522260",
+     "year": 1992,
+     "title": "Wave Exchange between the Ground Surface and a Boundary-Layer Critical Level",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "gravity waves",
+      "atmospheric boundary layer",
+      "critical level",
+      "wave resistance",
+      "buoyancy frequency"
+     ]
+    },
+    {
+     "id": "W1033962386",
+     "year": 1987,
+     "title": "Numerical Methods in Fracture Mechanics",
+     "topic": "Numerical methods in engineering",
+     "field": "Engineering",
+     "keywords": [
+      "fracture mechanics",
+      "finite element analysis",
+      "crack tip elements",
+      "energy release rate",
+      "path-independent integrals"
+     ]
+    },
+    {
+     "id": "W2096036964",
+     "year": 1988,
+     "title": "A numerical experiment of the PBL with geostrophic momentum approximation",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric boundary layer",
+      "boundary layer winds"
+     ]
+    },
+    {
+     "id": "W103965655",
+     "year": 1985,
+     "title": "Turbulence Measurement of the Planetery Boundary Layer from a 213m Meteorological Tower",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric boundary layer",
+      "turbulence measurement",
+      "sonic anemometer",
+      "thermocouple psychrometer",
+      "soil heat flux"
+     ]
+    },
+    {
+     "id": "W2000342891",
+     "year": 1994,
+     "title": "Turbulent Mixing with Chemical Reaction in the Planetary Boundary Layer",
+     "topic": "Fluid Dynamics and Turbulent Flows",
+     "field": "Engineering",
+     "keywords": [
+      "turbulent mixing",
+      "chemical reactions",
+      "atmospheric boundary layer",
+      "segregation coefficient",
+      "effective reaction rate"
+     ]
+    },
+    {
+     "id": "W294581686",
+     "year": 1986,
+     "title": "The Calculation and Analysis of the Vertical Distribution of Turbulent Parameters in the Neutral PBL (Planetary Boundary Layer),",
+     "topic": "Fluid Dynamics and Turbulent Flows",
+     "field": "Engineering",
+     "keywords": [
+      "vertical distribution",
+      "momentum transfer coefficient",
+      "friction velocity",
+      "turbulent shear stress",
+      "mixing length"
+     ]
+    },
+    {
+     "id": "W99584997",
+     "year": 1994,
+     "title": "Multiple Master Length Scales Derived from a Statistical Diffusion Theory",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "second-order closure",
+      "Monin-Obukhov length",
+      "Obukhov length",
+      "turbulence parameterization",
+      "convective boundary layer"
+     ]
+    },
+    {
+     "id": "W2062652557",
+     "year": 1981,
+     "title": "A laboratory study of dispersion from a source in the middle of the convectively mixed layer",
+     "topic": "Wind and Air Flow Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "plume dispersion",
+      "convective velocity scale",
+      "plume height"
+     ]
+    },
+    {
+     "id": "W3196217448",
+     "year": 1984,
+     "title": "Study of the functions of similarity of the planetary boundary layer. Part 2: Results",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric boundary layer",
+      "similarity measures",
+      "scaling laws"
+     ]
+    },
+    {
+     "id": "W271993170",
+     "year": 1984,
+     "title": "Meteorological Research and Support for the MIZEX (Marginal Ice Zone Experiment) Program.",
+     "topic": "Arctic and Antarctic ice dynamics",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "marginal ice zone",
+      "Arctic sea ice",
+      "atmospheric boundary layer",
+      "atmospheric turbulence",
+      "surface fluxes"
+     ]
+    },
+    {
+     "id": "W2117290872",
+     "year": 1996,
+     "title": "Crack growth in non-homogeneous transformable ceramics. Part II: Crack deflection",
+     "topic": "Fatigue and fracture mechanics",
+     "field": "Engineering",
+     "keywords": [
+      "crack deflection",
+      "transformation-toughened ceramics",
+      "crack propagation",
+      "zirconia toughened alumina",
+      "transformation strain"
+     ]
+    },
+    {
+     "id": "W1010482700",
+     "year": 1998,
+     "title": "Modeling and Parameterizing the Ocean Planetary Boundary Layer",
+     "topic": "Oceanographic and Atmospheric Processes",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "ocean surface boundary layer",
+      "parameterization",
+      "atmospheric boundary layer",
+      "bottom boundary layer",
+      "ocean mixing"
+     ]
+    },
+    {
+     "id": "W1988643970",
+     "year": 1988,
+     "title": "Tropospheric ozone and aerosol distributions across the Amazon Basin",
+     "topic": "Atmospheric chemistry and aerosols",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "tropospheric ozone",
+      "aerosols",
+      "Amazon basin",
+      "atmospheric boundary layer",
+      "biomass burning"
+     ]
+    },
+    {
+     "id": "W2017015981",
+     "year": 1998,
+     "title": "Stellar Turbulent Convection. I. Theory",
+     "topic": "Stellar, planetary, and galactic studies",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "turbulence modeling",
+      "turbulent kinetic energy",
+      "turbulent pressure",
+      "convective flux",
+      "energy dissipation"
+     ]
+    },
+    {
+     "id": "W2057660643",
+     "year": 1995,
+     "title": "Boundary element analysis of thermally stressed interface cracks",
+     "topic": "Numerical methods in engineering",
+     "field": "Engineering",
+     "keywords": [
+      "bimaterials",
+      "thermal stress intensity factor",
+      "crack tip singularity",
+      "crack tip elements",
+      "complex stress intensity factor"
+     ]
+    },
+    {
+     "id": "W2032806296",
+     "year": 1996,
+     "title": "The Use of Surface Observations in Four-Dimensional Data Assimilation Using a Mesoscale Model",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "four-dimensional data assimilation",
+      "surface observations",
+      "mesoscale model",
+      "objective analysis",
+      "eddy diffusivity"
+     ]
+    },
+    {
+     "id": "W2659884952",
+     "year": 1997,
+     "title": "Flow and turbulence in a tidal channel",
+     "topic": "Oceanographic and Atmospheric Processes",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "tidal channel flow",
+      "turbulent kinetic energy budget",
+      "Reynolds stress",
+      "log layer",
+      "velocity shear"
+     ]
+    },
+    {
+     "id": "W1575101446",
+     "year": 1991,
+     "title": "A Comparison of the Monte Carlo and the Flux Gradient Method for Atmospheric Diffusion",
+     "topic": "Wind and Air Flow Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "atmospheric dispersion",
+      "pollutant dispersion",
+      "atmospheric boundary layer",
+      "Monte Carlo methods",
+      "flux-gradient method"
+     ]
+    },
+    {
+     "id": "W2586488237",
+     "year": 1988,
+     "title": "DURING ARCTIC COLD AIR OUTBREAKS OVER OPEN WATER",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "cold air outbreaks",
+      "roll vortices",
+      "sensible heat flux",
+      "ice edge",
+      "coherent structures"
+     ]
+    },
+    {
+     "id": "W2024312221",
+     "year": 1981,
+     "title": "Diurnal And Seasonal Variations In The Atmospheric Structure Parameter (C n 2 ) That Affect The Atmospheric Modulation Transfer Function (MTF)",
+     "topic": "Adaptive optics and wavefront sensing",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "CN2",
+      "modulation transfer function",
+      "atmospheric turbulence",
+      "atmospheric boundary layer",
+      "diurnal variation"
+     ]
+    },
+    {
+     "id": "W2905990562",
+     "year": 1989,
+     "title": "ANALYSES OF THE DEPTH OF PLANETARY BOUNDARY LAYER AND ITS CHARACTERISTICS OVER TIBETAN PLATEAU UNDER NEAR-NEUTRAL CONDITIONS",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "boundary layer height",
+      "Tibetan Plateau",
+      "boundary layer characteristics",
+      "atmospheric boundary layer"
+     ]
+    },
+    {
+     "id": "W2059308672",
+     "year": 1990,
+     "title": "Three-dimensional stress intensity factor analysis of a surface crack in a high-speed bearing",
+     "topic": "Fatigue and fracture mechanics",
+     "field": "Engineering",
+     "keywords": [
+      "stress intensity factor",
+      "surface cracks",
+      "moving contact",
+      "crack propagation",
+      "fatigue life prediction"
+     ]
+    },
+    {
+     "id": "W1970316923",
+     "year": 1997,
+     "title": "The role of convective processes over the Zaire‐Congo Basin to the southern hemispheric ozone maximum",
+     "topic": "Atmospheric chemistry and aerosols",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "tropospheric ozone",
+      "deep convection",
+      "biomass burning",
+      "lightning NOx",
+      "mesoscale convective systems"
+     ]
+    },
+    {
+     "id": "W2071327918",
+     "year": 1994,
+     "title": "Reduced position effect in mature transgenic plants conferred by the chicken lysosyme matrix-associated region",
+     "topic": "Genetically Modified Organisms Research",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "position effect",
+      "transgenic plants",
+      "chicken lysozyme",
+      "gene expression",
+      "transgene silencing"
+     ]
+    },
+    {
+     "id": "W1610023106",
+     "year": 1980,
+     "title": "Stratospheric ozone in the planetary boundary layer",
+     "topic": "Atmospheric Ozone and Climate",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "stratospheric ozone",
+      "atmospheric boundary layer",
+      "tropopause folding",
+      "stratospheric transport",
+      "photochemical ozone formation"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"planetary boundaries\" OR stemmed \"planetary boundary\" OR stemmed \"positive tipping points\" OR stemmed \"tipping cascade\" OR stemmed \"tipping cascades\" OR stemmed \"tipping element\" OR stemmed \"tipping elements\" OR (Anthropocene AND (stemmed \"Earth system\" OR stemmed \"Great Acceleration\" OR stemmed \"tipping point\")) OR (stemmed \"safe operating space\" AND (Earth OR boundaries OR humanity OR planetary OR sustainability)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4392603663",
+     "year": 2024,
+     "title": "Turbulence statistics of terrestrial Mars-analog and Martian dust devils",
+     "topic": "Planetary Science and Exploration",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "layers",
+      "dust devils",
+      "Martian dust devils",
+      "turbulence statistics",
+      "turbulent spectra"
+     ]
+    },
+    {
+     "id": "W4405774966",
+     "year": 2024,
+     "title": "A longitudinal analysis of the strong social and ecological sustainability of Icelandic mobility provisioning",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "transport poverty",
+      "social externalities",
+      "social foundations",
+      "ecological overshoot",
+      "stakeholder engagement"
+     ]
+    },
+    {
+     "id": "W4309940704",
+     "year": 2022,
+     "title": "Démonstrateurs pour l'analyse d'alternatives socio-techniques",
+     "topic": "Educational Games and Gamification",
+     "field": "Psychology",
+     "keywords": [
+      "socio-technical systems",
+      "serious games",
+      "board games",
+      "knowledge transfer",
+      "stakeholder engagement"
+     ]
+    },
+    {
+     "id": "W4232803455",
+     "year": 2021,
+     "title": "Introduction",
+     "topic": "Twentieth Century Scientific Developments",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Soviet science",
+      "society-nature interaction",
+      "Anthropocene",
+      "Great Acceleration",
+      "global change"
+     ]
+    },
+    {
+     "id": "W7171687138",
+     "year": 2026,
+     "title": "The Crisis of Planetary Narratives",
+     "topic": "Environmental and Cultural Studies in Latin America and Beyond",
+     "field": "Environmental Science",
+     "keywords": [
+      "planetary boundaries",
+      "anthropogenic biomes",
+      "anthromes",
+      "crisis narratives",
+      "novel entities"
+     ]
+    },
+    {
+     "id": "W3043426756",
+     "year": 2020,
+     "title": "Laser concept of the mobile ATMONSYS-lidar and its application during CHEESEHEAD",
+     "topic": "Solid State Laser Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "differential absorption lidar",
+      "tropospheric water vapor",
+      "mobile laser scanning",
+      "Ti:sapphire laser",
+      "transverse pumping"
+     ]
+    },
+    {
+     "id": "W7212026442",
+     "year": 2026,
+     "title": "Coupling WRF with HEC-HMS for streamflow forecasting in typical mountainous catchments of northwestern Iran",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "WRF model",
+      "HEC-HMS",
+      "streamflow forecasting",
+      "heavy rainfall forecasting",
+      "runoff prediction"
+     ]
+    },
+    {
+     "id": "W2291071590",
+     "year": 2016,
+     "title": "Size-resolved aerosol composition at an urban and a rural site in the Po Valley in summertime: implications for secondary aerosol formation",
+     "topic": "Atmospheric chemistry and aerosols",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "secondary aerosol formation",
+      "size-resolved aerosol composition",
+      "urban-rural comparison",
+      "Po Valley",
+      "photooxidation"
+     ]
+    },
+    {
+     "id": "W7152044648",
+     "year": 2026,
+     "title": "Reply on CEC3",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "physical parameterization sensitivity",
+      "arid and semi-arid regions",
+      "Xinjiang",
+      "cumulus parameterization",
+      "microphysics schemes"
+     ]
+    },
+    {
+     "id": "W4361187668",
+     "year": 2023,
+     "title": "Unpacking Corporate Due Diligence in Transnational Climate Litigation: A Planetary Perspective",
+     "topic": "Environmental law and policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "corporate due diligence",
+      "corporate accountability",
+      "planetary boundaries",
+      "UN Guiding Principles on Business and Human Rights",
+      "IPCC reports"
+     ]
+    },
+    {
+     "id": "W4307164514",
+     "year": 2022,
+     "title": "The sensitivity of the Fitch wind farm parameterization to a three-dimensional planetary boundary layer scheme",
+     "topic": "Wind Energy Research and Development",
+     "field": "Engineering",
+     "keywords": [
+      "planetary boundary layer schemes",
+      "hub height wind speed",
+      "capacity factor",
+      "wind forecasting",
+      "atmospheric stability"
+     ]
+    },
+    {
+     "id": "W2318718947",
+     "year": 2012,
+     "title": "On the Usage of Ellam to Solve Advection-Diffusion Equation Describing the Pollutant Transport in Planetary Boundary Layer",
+     "topic": "Differential Equations and Numerical Methods",
+     "field": "Mathematics",
+     "keywords": [
+      "advection-diffusion equation",
+      "contaminant transport",
+      "atmospheric boundary layer",
+      "atmospheric dispersion",
+      "advection schemes"
+     ]
+    },
+    {
+     "id": "W4409606586",
+     "year": 2025,
+     "title": "Post-Growth for the Global South: Reframing Agricultural Policies in Brazil",
+     "topic": "Agriculture, Land Use, Rural Development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "post-growth",
+      "agricultural policy",
+      "green growth",
+      "planetary boundaries",
+      "ecological overshoot"
+     ]
+    },
+    {
+     "id": "W942716268",
+     "year": 2015,
+     "title": "Energy and climatescenarios within the doughnut? : Treatment of planetary boundaries, social foundations for human prosperity and economic growth in energy and climate scenarios",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "planetary boundaries",
+      "doughnut model",
+      "energy scenarios",
+      "climate change scenarios",
+      "economic growth"
+     ]
+    },
+    {
+     "id": "W4293865517",
+     "year": 2015,
+     "title": "Impacts of different cumulus physics over south Asia region with case study tropical cyclone Viyaru",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "cumulus parameterization",
+      "tropical cyclone track forecasting",
+      "tropical cyclone intensity",
+      "Bay of Bengal",
+      "WRF-ARW"
+     ]
+    },
+    {
+     "id": "W4405854445",
+     "year": 2024,
+     "title": "Boundary layer and mixing layer height: Models vs. Ground-based measurements intercomparison",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric boundary layer",
+      "boundary layer height",
+      "model intercomparison",
+      "ERA5 reanalysis",
+      "Global Data Assimilation System"
+     ]
+    },
+    {
+     "id": "W2062459834",
+     "year": 2010,
+     "title": "Regional simulations to quantify land use change and irrigation impacts on hydroclimate in the California Central Valley",
+     "topic": "Climate variability and models",
+     "field": "Environmental Science",
+     "keywords": [
+      "land use change",
+      "hydroclimate",
+      "Central Valley",
+      "surface air temperature",
+      "atmospheric boundary layer"
+     ]
+    },
+    {
+     "id": "W7120693258",
+     "year": 2013,
+     "title": "Methods to obtain heigth of Planetary Boundary Layer by LIDAR data",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "boundary layer height",
+      "LiDAR",
+      "variance method",
+      "method of images",
+      "gradient-based optimization"
+     ]
+    },
+    {
+     "id": "W583922595",
+     "year": 2014,
+     "title": "Quantifying a safe operating space for human use of coastal groundwater under multiple change pressures",
+     "topic": "Groundwater flow and contamination studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "saltwater intrusion",
+      "coastal aquifers",
+      "safe operating space",
+      "groundwater vulnerability assessment",
+      "interface flow"
+     ]
+    },
+    {
+     "id": "W4381510994",
+     "year": 2023,
+     "title": "Observation‐Driven Characterization of Soil Moisture‐Precipitation Interactions in the Central United States",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "soil moisture feedback",
+      "convective initiation",
+      "sensible heat flux",
+      "boundary layer height",
+      "central United States"
+     ]
+    },
+    {
+     "id": "W4385829278",
+     "year": 2023,
+     "title": "Comment on gmd-2023-59",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric boundary layer",
+      "turbulence parameterization",
+      "global numerical weather prediction",
+      "ERA5 reanalysis",
+      "global precipitation"
+     ]
+    },
+    {
+     "id": "W2470990807",
+     "year": 2016,
+     "title": "Simulation of tropical tropospheric ozone variation from 1982 to 2010: The meteorological impact of two types of ENSO event",
+     "topic": "Atmospheric Ozone and Climate",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "tropical tropospheric ozone",
+      "ENSO",
+      "El Niño Modoki",
+      "La Niña",
+      "stratospheric ozone"
+     ]
+    },
+    {
+     "id": "W2474012846",
+     "year": 2015,
+     "title": "Biodiversity and the climate, energy and water nexus",
+     "topic": "Water-Energy-Food Nexus Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "biodiversity conservation",
+      "planetary boundaries",
+      "drivers of biodiversity loss",
+      "ecosystem services",
+      "climate change"
+     ]
+    },
+    {
+     "id": "W7160515713",
+     "year": 2026,
+     "title": "Towards net zero: sectoral ambitions and global trends in building decarbonisation",
+     "topic": "Environmental Impact and Sustainability",
+     "field": "Environmental Science",
+     "keywords": [
+      "low-carbon construction",
+      "real estate industry",
+      "net-zero emissions",
+      "Paris Agreement alignment",
+      "climate targets"
+     ]
+    },
+    {
+     "id": "W2009707322",
+     "year": 2014,
+     "title": "Tipping elements in the human intestinal ecosystem",
+     "topic": "Gut microbiota and health",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "tipping elements",
+      "gut microbiota",
+      "bistability",
+      "tipping points",
+      "temporal stability"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"planetary boundaries\" OR \"planetary boundary\" OR \"tipping cascade\" OR \"tipping cascades\" OR \"positive tipping points\" OR (\"tipping element\" AND (climate OR \"Earth system\" OR ecosystem OR Lenton)) OR (\"tipping elements\" AND (climate OR \"Earth system\" OR ecosystem OR Lenton)) OR (\"safe operating space\" AND (planetary OR humanity OR Earth OR boundaries OR sustainability)) OR (Anthropocene AND (\"Earth system\" OR \"tipping point\" OR \"Great Acceleration\"))) NOT (\"boundary layer\" OR PBL OR crack OR fracture)": {
+  "to1979": {
+   "n": 15,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"planetary boundaries\" OR stemmed \"planetary boundary\" OR stemmed \"positive tipping points\" OR stemmed \"tipping cascade\" OR stemmed \"tipping cascades\" OR (Anthropocene AND (stemmed \"Earth system\" OR stemmed \"Great Acceleration\" OR stemmed \"tipping point\")) OR (stemmed \"safe operating space\" AND (Earth OR boundaries OR humanity OR planetary OR sustainability)) OR (stemmed \"tipping element\" AND (Lenton OR stemmed \"Earth system\" OR climate OR ecosystem)) OR (stemmed \"tipping elements\" AND (Lenton OR stemmed \"Earth system\" OR climate OR ecosystem))) NOT (PBL OR stemmed \"boundary layer\" OR crack OR fracture));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2139023337",
+     "year": 1948,
+     "title": "A Cytochemical Study of the Feulgen Nucleal Reaction",
+     "topic": "Biological Stains and Phytochemicals",
+     "field": "Medicine",
+     "keywords": [
+      "Feulgen reaction",
+      "DNA staining",
+      "nucleic acid quantification"
+     ]
+    },
+    {
+     "id": "W4238294788",
+     "year": 1918,
+     "title": "Salute the Flag",
+     "topic": "Environmental law and policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "international environmental law",
+      "Anthropocene",
+      "socio-environmental problems",
+      "legal reform"
+     ]
+    },
+    {
+     "id": "W2225973053",
+     "year": 1970,
+     "title": "Predicting The Planetary Boundary LayerHeight From Wind And TemperatureMeasurements",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric boundary layer",
+      "boundary layer height",
+      "wind measurement",
+      "temperature measurement",
+      "height prediction"
+     ]
+    },
+    {
+     "id": "W2996682342",
+     "year": 1973,
+     "title": "The Structure of Convection in the Planetary Boundary",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric boundary layer",
+      "atmospheric convection",
+      "boundary layer turbulence"
+     ]
+    },
+    {
+     "id": "W3017362804",
+     "year": 1970,
+     "title": "Annual variations of the wind velocity profile in the atmospheric planetary boundary at Mizusawa (I).",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "wind velocity profiles",
+      "annual variation",
+      "seasonal variation"
+     ]
+    },
+    {
+     "id": "W3011337413",
+     "year": 1970,
+     "title": "On Practising Sustainability Science: Challenges in Teaching and Research: Editorial Note",
+     "topic": "Sustainability in Higher Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "sustainability science",
+      "sustainability education",
+      "planetary boundaries",
+      "biodiversity loss",
+      "Global South"
+     ]
+    },
+    {
+     "id": "W3129261797",
+     "year": 1973,
+     "title": "Numerical Simulation of the Planetary Boundary - Over Barbados, West Indies.",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric boundary layer",
+      "Barbados",
+      "numerical simulation",
+      "atmospheric modeling"
+     ]
+    },
+    {
+     "id": "W4242344086",
+     "year": 1942,
+     "title": "Sedimentation Rate",
+     "topic": "Public Health Policies and Education",
+     "field": "Health Professions",
+     "keywords": [
+      "inclusive economy",
+      "economic inequality",
+      "health disparities",
+      "COVID-19 economic recovery",
+      "public health practice"
+     ]
+    },
+    {
+     "id": "W102433658",
+     "year": 1976,
+     "title": "Comprehensive atomospheric transport and diffusion model",
+     "topic": "Wind and Air Flow Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "atmospheric dispersion modeling",
+      "atmospheric transport models",
+      "aerodynamic roughness",
+      "dispersion constants",
+      "terminal velocity"
+     ]
+    },
+    {
+     "id": "W3683814",
+     "year": 1979,
+     "title": "July simulation by the UCLA general circulation model",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "model evaluation",
+      "cyclogenesis",
+      "Southern Hemisphere",
+      "precipitation",
+      "vertical resolution"
+     ]
+    },
+    {
+     "id": "W1987732235",
+     "year": 1976,
+     "title": "Depletion of solar wind plasma near a planetary boundary",
+     "topic": "Ionosphere and magnetosphere dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "magnetopause",
+      "bow shock",
+      "magnetohydrodynamic simulations",
+      "Alfvén Mach number",
+      "magnetopause standoff distance"
+     ]
+    },
+    {
+     "id": "W94029083",
+     "year": 1978,
+     "title": "Variational wind field adjustment over complex terrain using finite element techniques",
+     "topic": "Wind and Air Flow Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "complex terrain",
+      "finite element analysis",
+      "advection-diffusion",
+      "particle-in-cell simulation",
+      "contaminant transport"
+     ]
+    },
+    {
+     "id": "W1583633152",
+     "year": 1976,
+     "title": "Anthropology and contemporary human problems",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "environmental crisis",
+      "cultural evolution",
+      "cultural transmission",
+      "tribal society",
+      "2008 financial crisis"
+     ]
+    },
+    {
+     "id": "W209031528",
+     "year": 1963,
+     "title": "HOT CYCLE ROTOR DUCT CLOSURE VALVE SYSTEM",
+     "topic": "Turbomachinery Performance and Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "stress analysis",
+      "turboshaft engine"
+     ]
+    },
+    {
+     "id": "W7160309762",
+     "year": 1976,
+     "title": "Comprehensive atomospheric transport and diffusion model",
+     "topic": "Wind and Air Flow Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "atmospheric dispersion modeling",
+      "atmospheric transport models",
+      "aerodynamic roughness",
+      "dispersion constants",
+      "terminal velocity"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"planetary boundaries\" OR stemmed \"planetary boundary\" OR stemmed \"positive tipping points\" OR stemmed \"tipping cascade\" OR stemmed \"tipping cascades\" OR (Anthropocene AND (stemmed \"Earth system\" OR stemmed \"Great Acceleration\" OR stemmed \"tipping point\")) OR (stemmed \"safe operating space\" AND (Earth OR boundaries OR humanity OR planetary OR sustainability)) OR (stemmed \"tipping element\" AND (Lenton OR stemmed \"Earth system\" OR climate OR ecosystem)) OR (stemmed \"tipping elements\" AND (Lenton OR stemmed \"Earth system\" OR climate OR ecosystem))) NOT (PBL OR stemmed \"boundary layer\" OR crack OR fracture));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2048166987",
+     "year": 1986,
+     "title": "On the Application of a Linearized Unsteady Potential-Flow Analysis to Fan-Tip Cascades",
+     "topic": "Turbomachinery Performance and Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "blade vibration",
+      "unsteady aerodynamics",
+      "biconvex airfoil",
+      "flat plate cascade",
+      "blade loading"
+     ]
+    },
+    {
+     "id": "W242864881",
+     "year": 1980,
+     "title": "Progress in water technology, vol. 4. Marine, municipal and industrial wastewater disposal",
+     "topic": "Environmental and Analytical Chemistry Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "Anthropocene",
+      "neobiota",
+      "anthropogenic deposits",
+      "pollutants",
+      "emission trends"
+     ]
+    },
+    {
+     "id": "W2152328228",
+     "year": 1991,
+     "title": "Insight from large-scale observational studies of land/atmosphere interactions",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "land-atmosphere interactions",
+      "surface energy fluxes",
+      "atmospheric boundary layer",
+      "field systems",
+      "observational studies"
+     ]
+    },
+    {
+     "id": "W4245310357",
+     "year": 1989,
+     "title": "Editorial: Software survey section",
+     "topic": "Environmental law and policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "Anthropocene",
+      "rights of nature",
+      "legal personality",
+      "socio-environmental justice",
+      "legal recognition of nature"
+     ]
+    },
+    {
+     "id": "W4252346992",
+     "year": 1991,
+     "title": "Insight from Large-Scale Observational Studies of Land/Atmosphere Interactions",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "land-atmosphere interactions",
+      "surface energy fluxes",
+      "atmospheric boundary layer",
+      "field systems"
+     ]
+    },
+    {
+     "id": "W1995128882",
+     "year": 1998,
+     "title": "Lower tropospheric ozone trend observed in 1989–1997 at Okinawa, Japan",
+     "topic": "Atmospheric chemistry and aerosols",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "tropospheric ozone trends",
+      "lower troposphere",
+      "Okinawa",
+      "Naha",
+      "backward trajectory analysis"
+     ]
+    },
+    {
+     "id": "W1611668298",
+     "year": 1989,
+     "title": "Implementing the Simple Biosphere Model (SiB) in a general circulation model: Methodologies and results",
+     "topic": "Climate variability and models",
+     "field": "Environmental Science",
+     "keywords": [
+      "Simple Biosphere Model",
+      "land-atmosphere interactions",
+      "vegetation modeling",
+      "biophysical effects",
+      "sensible heat flux"
+     ]
+    },
+    {
+     "id": "W4254738226",
+     "year": 1985,
+     "title": "Iron oxide steam reforming catalyst",
+     "topic": "Catalysts for Methane Reforming",
+     "field": "Chemical Engineering",
+     "keywords": [
+      "iron oxide catalysts",
+      "steam reforming",
+      "CO2 hydrogenation",
+      "methanol synthesis",
+      "planetary boundaries"
+     ]
+    },
+    {
+     "id": "W3155045391",
+     "year": 1993,
+     "title": "Physiological and anatomical evidence for a magnocellular defect in developmental dyslexia",
+     "topic": "Reading and Literacy Development",
+     "field": "Psychology",
+     "keywords": [
+      "developmental dyslexia",
+      "magnocellular pathway",
+      "visual processing",
+      "reading disorders",
+      "visual evoked potentials"
+     ]
+    },
+    {
+     "id": "W1978325088",
+     "year": 1988,
+     "title": "Calculation of lift-curve slope using a wing tip biased vortex distribution",
+     "topic": "Computational Fluid Dynamics and Aerodynamics",
+     "field": "Engineering",
+     "keywords": [
+      "lift curve slope",
+      "wingtip vortices",
+      "horseshoe vortex",
+      "vortex model"
+     ]
+    },
+    {
+     "id": "W1992141407",
+     "year": 1994,
+     "title": "Global warming: Failed forecasts and politicized science",
+     "topic": "Environmental Impact and Sustainability",
+     "field": "Environmental Science",
+     "keywords": [
+      "science-based targets",
+      "greenhouse gas emissions reduction",
+      "environmental impact assessment",
+      "scenario analysis",
+      "product families"
+     ]
+    },
+    {
+     "id": "W2013019414",
+     "year": 1996,
+     "title": "An Examination of Residual Wind Fluctuations Observed at 10 m over Flat Terrain",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric turbulence",
+      "non-stationary turbulence",
+      "gravity waves",
+      "mountain lee waves",
+      "atmospheric boundary layer"
+     ]
+    },
+    {
+     "id": "W4244458781",
+     "year": 1994,
+     "title": "The case of a broken cohesive chain",
+     "topic": "Geology and Paleoclimatology Research",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "Anthropocene",
+      "Holocene",
+      "GSSP",
+      "Quaternary stratigraphy",
+      "anthropogenic environmental change"
+     ]
+    },
+    {
+     "id": "W3024346839",
+     "year": 1991,
+     "title": "TOPAZ2D planetary boundary condition",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric modeling"
+     ]
+    },
+    {
+     "id": "W2016992455",
+     "year": 1995,
+     "title": "Fabrication of a large-aperture beryllium telescope for space application",
+     "topic": "Advanced optical system design",
+     "field": "Engineering",
+     "keywords": [
+      "space telescope",
+      "GLAS",
+      "electroless nickel plating",
+      "lightweight optics",
+      "ice sheet topography"
+     ]
+    },
+    {
+     "id": "W1969545609",
+     "year": 1997,
+     "title": "Flow Field Unsteadiness in the Tip Region of a Transonic Compressor Rotor",
+     "topic": "Turbomachinery Performance and Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "transonic compressor rotor",
+      "tip leakage vortex",
+      "attached shock",
+      "detached shock",
+      "unsteadiness parameter"
+     ]
+    },
+    {
+     "id": "W1988796715",
+     "year": 1996,
+     "title": "Biodeterioration of stone: a comparison between (sub-)tropical and moderate climate zones",
+     "topic": "Building materials and conservation",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "stone biodeterioration",
+      "rock weathering",
+      "tropical and subtropical climates",
+      "critical zone",
+      "soil structure"
+     ]
+    },
+    {
+     "id": "W4250957580",
+     "year": 1998,
+     "title": "Discussion",
+     "topic": "Environmental Impact and Sustainability",
+     "field": "Environmental Science",
+     "keywords": [
+      "life cycle assessment",
+      "biodiesel",
+      "sustainability indicators",
+      "operationalization of sustainability",
+      "planetary boundaries"
+     ]
+    },
+    {
+     "id": "W773921244",
+     "year": 1986,
+     "title": "Application of a linearized unsteady aerodynamic analysis to standard cascade configurations",
+     "topic": "Turbomachinery Performance and Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "potential flow",
+      "cascade flutter",
+      "turbomachinery aeroelasticity",
+      "compressor cascade",
+      "biconvex airfoil"
+     ]
+    },
+    {
+     "id": "W2057044579",
+     "year": 1992,
+     "title": "Using Comparative Planetology to Enhance the Teaching of Physical Geography",
+     "topic": "Geography Education and Pedagogy",
+     "field": "Social Sciences",
+     "keywords": [
+      "comparative planetology",
+      "physical geography education",
+      "tectonism",
+      "volcanic activity",
+      "gradation"
+     ]
+    },
+    {
+     "id": "W2170949745",
+     "year": 1989,
+     "title": "What is ecological economics?",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "Sustainable Development Goals",
+      "SDG progress assessment",
+      "environmental sustainability",
+      "socio-economic development",
+      "Human Development Index"
+     ]
+    },
+    {
+     "id": "W4301872549",
+     "year": 1988,
+     "title": "Long-Range Forecast Experiments for the Summer of 1984 with the MRI•GCM",
+     "topic": "Climate variability and models",
+     "field": "Environmental Science",
+     "keywords": [
+      "long-range weather forecasting",
+      "sea surface temperature anomalies",
+      "cumulus parameterization",
+      "Arakawa-Schubert scheme",
+      "boundary layer height"
+     ]
+    },
+    {
+     "id": "W4236973005",
+     "year": 1987,
+     "title": "Experimental Investigation of Atmospheric Dispersion over the Swiss Plain—Experiment “Siesta”",
+     "topic": "Wind and Air Flow Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "atmospheric dispersion",
+      "mesoscale transport",
+      "complex terrain",
+      "Jura Mountains",
+      "vertical diffusion"
+     ]
+    },
+    {
+     "id": "W2050292176",
+     "year": 1985,
+     "title": "The influence of fine particle tropospheric aerosol on local air and soil temperature in the central U.S.A.",
+     "topic": "Atmospheric aerosols and clouds",
+     "field": "Environmental Science",
+     "keywords": [
+      "surface air temperature",
+      "soil temperature",
+      "soil moisture",
+      "radiative transfer",
+      "aerosol optical properties"
+     ]
+    },
+    {
+     "id": "W4255329267",
+     "year": 1994,
+     "title": "Preface",
+     "topic": "Atmospheric chemistry and aerosols",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric chemistry",
+      "atmospheric composition",
+      "air quality",
+      "climate change",
+      "ecosystem impacts"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"planetary boundaries\" OR stemmed \"planetary boundary\" OR stemmed \"positive tipping points\" OR stemmed \"tipping cascade\" OR stemmed \"tipping cascades\" OR (Anthropocene AND (stemmed \"Earth system\" OR stemmed \"Great Acceleration\" OR stemmed \"tipping point\")) OR (stemmed \"safe operating space\" AND (Earth OR boundaries OR humanity OR planetary OR sustainability)) OR (stemmed \"tipping element\" AND (Lenton OR stemmed \"Earth system\" OR climate OR ecosystem)) OR (stemmed \"tipping elements\" AND (Lenton OR stemmed \"Earth system\" OR climate OR ecosystem))) NOT (PBL OR stemmed \"boundary layer\" OR crack OR fracture));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4405774966",
+     "year": 2024,
+     "title": "A longitudinal analysis of the strong social and ecological sustainability of Icelandic mobility provisioning",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "transport poverty",
+      "social externalities",
+      "social foundations",
+      "ecological overshoot",
+      "stakeholder engagement"
+     ]
+    },
+    {
+     "id": "W4309940704",
+     "year": 2022,
+     "title": "Démonstrateurs pour l'analyse d'alternatives socio-techniques",
+     "topic": "Educational Games and Gamification",
+     "field": "Psychology",
+     "keywords": [
+      "socio-technical systems",
+      "serious games",
+      "board games",
+      "knowledge transfer",
+      "stakeholder engagement"
+     ]
+    },
+    {
+     "id": "W4232803455",
+     "year": 2021,
+     "title": "Introduction",
+     "topic": "Twentieth Century Scientific Developments",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Soviet science",
+      "society-nature interaction",
+      "Anthropocene",
+      "Great Acceleration",
+      "global change"
+     ]
+    },
+    {
+     "id": "W7171687138",
+     "year": 2026,
+     "title": "The Crisis of Planetary Narratives",
+     "topic": "Environmental and Cultural Studies in Latin America and Beyond",
+     "field": "Environmental Science",
+     "keywords": [
+      "planetary boundaries",
+      "anthropogenic biomes",
+      "anthromes",
+      "crisis narratives",
+      "novel entities"
+     ]
+    },
+    {
+     "id": "W4361187668",
+     "year": 2023,
+     "title": "Unpacking Corporate Due Diligence in Transnational Climate Litigation: A Planetary Perspective",
+     "topic": "Environmental law and policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "corporate due diligence",
+      "corporate accountability",
+      "planetary boundaries",
+      "UN Guiding Principles on Business and Human Rights",
+      "IPCC reports"
+     ]
+    },
+    {
+     "id": "W4409606586",
+     "year": 2025,
+     "title": "Post-Growth for the Global South: Reframing Agricultural Policies in Brazil",
+     "topic": "Agriculture, Land Use, Rural Development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "post-growth",
+      "agricultural policy",
+      "green growth",
+      "planetary boundaries",
+      "ecological overshoot"
+     ]
+    },
+    {
+     "id": "W942716268",
+     "year": 2015,
+     "title": "Energy and climatescenarios within the doughnut? : Treatment of planetary boundaries, social foundations for human prosperity and economic growth in energy and climate scenarios",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "planetary boundaries",
+      "doughnut model",
+      "energy scenarios",
+      "climate change scenarios",
+      "economic growth"
+     ]
+    },
+    {
+     "id": "W583922595",
+     "year": 2014,
+     "title": "Quantifying a safe operating space for human use of coastal groundwater under multiple change pressures",
+     "topic": "Groundwater flow and contamination studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "saltwater intrusion",
+      "coastal aquifers",
+      "safe operating space",
+      "groundwater vulnerability assessment",
+      "interface flow"
+     ]
+    },
+    {
+     "id": "W2474012846",
+     "year": 2015,
+     "title": "Biodiversity and the climate, energy and water nexus",
+     "topic": "Water-Energy-Food Nexus Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "biodiversity conservation",
+      "planetary boundaries",
+      "drivers of biodiversity loss",
+      "ecosystem services",
+      "climate change"
+     ]
+    },
+    {
+     "id": "W7160515713",
+     "year": 2026,
+     "title": "Towards net zero: sectoral ambitions and global trends in building decarbonisation",
+     "topic": "Environmental Impact and Sustainability",
+     "field": "Environmental Science",
+     "keywords": [
+      "low-carbon construction",
+      "real estate industry",
+      "net-zero emissions",
+      "Paris Agreement alignment",
+      "climate targets"
+     ]
+    },
+    {
+     "id": "W2009707322",
+     "year": 2014,
+     "title": "Tipping elements in the human intestinal ecosystem",
+     "topic": "Gut microbiota and health",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "tipping elements",
+      "gut microbiota",
+      "bistability",
+      "tipping points",
+      "temporal stability"
+     ]
+    },
+    {
+     "id": "W7131796460",
+     "year": 2026,
+     "title": "Centrality of nature-based attractions in ecotourism",
+     "topic": "Diverse Aspects of Tourism Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecotourism",
+      "Anthropocene",
+      "Great Acceleration",
+      "wildlife attraction",
+      "native fauna"
+     ]
+    },
+    {
+     "id": "W7135390431",
+     "year": 2026,
+     "title": "Remote Sensing Indicators of Green Water in Mediterranean Croplands, Forests, and Agroforestry Systems: A Multi-Year Study from Tunisia",
+     "topic": "Remote Sensing in Agriculture",
+     "field": "Environmental Science",
+     "keywords": [
+      "green water",
+      "root-zone soil moisture",
+      "Mediterranean forests",
+      "agroforestry systems",
+      "Sentinel-2"
+     ]
+    },
+    {
+     "id": "W7164746684",
+     "year": 2026,
+     "title": "Perspectives on the production and role of animal-sourced foods with emphasis on dairy in the Nordic food system",
+     "topic": "Agriculture Sustainability and Environmental Impact",
+     "field": "Environmental Science",
+     "keywords": [
+      "animal products",
+      "dairy production",
+      "dietary recommendations",
+      "planetary boundaries",
+      "food and nutrition security"
+     ]
+    },
+    {
+     "id": "W7131914529",
+     "year": 2024,
+     "title": "Welfare systems within planetary boundaries : Essays on ecological work and social policy",
+     "topic": "Social Policy and Reform Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "welfare system",
+      "planetary boundaries",
+      "social policy",
+      "sustainability",
+      "environmental constraints"
+     ]
+    },
+    {
+     "id": "W7212063341",
+     "year": 2026,
+     "title": "Food social security as a new proposal to reshape the food system",
+     "topic": "Agriculture, Land Use, Rural Development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "right to food",
+      "food system reform",
+      "planetary boundaries",
+      "social security",
+      "grassroots initiatives"
+     ]
+    },
+    {
+     "id": "W4242942207",
+     "year": 2017,
+     "title": "Epilogue",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Anthropocene",
+      "Paul Crutzen",
+      "anthropogenic impacts",
+      "environmental warnings"
+     ]
+    },
+    {
+     "id": "W2982410164",
+     "year": 2019,
+     "title": "Rainforests Are in Peril, and So Are We",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "deforestation",
+      "Amazon rainforest",
+      "biodiversity loss",
+      "agricultural expansion",
+      "planetary boundaries"
+     ]
+    },
+    {
+     "id": "W7166474791",
+     "year": 2026,
+     "title": "Comment on egusphere-2026-79",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "climate change adaptation",
+      "planetary boundaries",
+      "greenhouse gas emissions",
+      "unintended consequences",
+      "Holocene climate"
+     ]
+    },
+    {
+     "id": "W2468419702",
+     "year": 2016,
+     "title": "Diffusion centrality: A paradigm to maximize spread in social networks",
+     "topic": "Complex Network Analysis Techniques",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "influential nodes",
+      "diffusion models",
+      "social networks",
+      "cascade model",
+      "network centrality"
+     ]
+    },
+    {
+     "id": "W2105990986",
+     "year": 2012,
+     "title": "Exploratory system dynamics: a directed search for limits to global water use",
+     "topic": "Water resources management and optimization",
+     "field": "Engineering",
+     "keywords": [
+      "safe operating space",
+      "planetary boundaries",
+      "water stress",
+      "system dynamics modeling",
+      "uncertainty"
+     ]
+    },
+    {
+     "id": "W7135226028",
+     "year": 2026,
+     "title": "Integrating Ecosystem Services into Organizational Life Cycle Assessment: Evaluating the Impact of Agroecological Practices on Grapevine Soil Health",
+     "topic": "Sustainable Agricultural Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecosystem services",
+      "agroecological practices",
+      "wine industry",
+      "carbon sequestration",
+      "phosphorus loss"
+     ]
+    },
+    {
+     "id": "W4391064316",
+     "year": 2024,
+     "title": "Our boundaries for sustainability",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "planetary boundaries",
+      "Earth system science",
+      "Sustainable Development Goals",
+      "critique of social science",
+      "sustainability transformation"
+     ]
+    },
+    {
+     "id": "W4412178181",
+     "year": 2025,
+     "title": "Towards net zero land biotechnology: an assessment of biogenic feedstock potential for selected bioprocesses in Germany",
+     "topic": "Bioeconomy and Sustainability Development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "biogenic residues",
+      "circular bioeconomy",
+      "lignin valorization",
+      "non-fiber carbohydrates",
+      "material flow analysis"
+     ]
+    },
+    {
+     "id": "W7221082039",
+     "year": 2026,
+     "title": "The challenges and opportunities faced by biodiversity globally and the role of Brazil: priorities for CBD COP17",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "biodiversity loss",
+      "Convention on Biological Diversity",
+      "COP17",
+      "Kunming-Montreal Global Biodiversity Framework",
+      "planetary boundaries"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"planetary boundaries\" OR \"planetary boundary\" OR \"positive tipping points\" OR (\"tipping cascade\" AND (climate OR \"Earth system\" OR \"tipping point\" OR \"tipping element\")) OR (\"tipping cascades\" AND (climate OR \"Earth system\" OR \"tipping point\" OR \"tipping element\")) OR (\"tipping element\" AND (climate OR \"Earth system\" OR ecosystem OR Lenton)) OR (\"tipping elements\" AND (climate OR \"Earth system\" OR ecosystem OR Lenton)) OR (\"safe operating space\" AND (planetary OR humanity OR Earth OR boundaries OR sustainability)) OR (Anthropocene AND (\"Earth system\" OR \"tipping point\" OR \"Great Acceleration\"))) NOT (\"boundary layer\" OR \"boundary condition\" OR atmospheric OR magnetopause OR magnetosphere OR ionosphere OR PBL OR crack OR fracture OR blade OR rotor OR compressor)": {
+  "to1979": {
+   "n": 10,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"planetary boundaries\" OR stemmed \"planetary boundary\" OR stemmed \"positive tipping points\" OR (Anthropocene AND (stemmed \"Earth system\" OR stemmed \"Great Acceleration\" OR stemmed \"tipping point\")) OR (stemmed \"safe operating space\" AND (Earth OR boundaries OR humanity OR planetary OR sustainability)) OR (stemmed \"tipping cascade\" AND (stemmed \"Earth system\" OR stemmed \"tipping element\" OR stemmed \"tipping point\" OR climate)) OR (stemmed \"tipping cascades\" AND (stemmed \"Earth system\" OR stemmed \"tipping element\" OR stemmed \"tipping point\" OR climate)) OR (stemmed \"tipping element\" AND (Lenton OR stemmed \"Earth system\" OR climate OR ecosystem)) OR (stemmed \"tipping elements\" AND (Lenton OR stemmed \"Earth system\" OR climate OR ecosystem))) NOT (PBL OR stemmed \"boundary condition\" OR stemmed \"boundary layer\" OR atmospheric OR blade OR compressor OR crack OR fracture OR ionosphere OR magnetopause OR magnetosphere OR rotor));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2139023337",
+     "year": 1948,
+     "title": "A Cytochemical Study of the Feulgen Nucleal Reaction",
+     "topic": "Biological Stains and Phytochemicals",
+     "field": "Medicine",
+     "keywords": [
+      "Feulgen reaction",
+      "DNA staining",
+      "nucleic acid quantification"
+     ]
+    },
+    {
+     "id": "W4238294788",
+     "year": 1918,
+     "title": "Salute the Flag",
+     "topic": "Environmental law and policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "international environmental law",
+      "Anthropocene",
+      "socio-environmental problems",
+      "legal reform"
+     ]
+    },
+    {
+     "id": "W2225973053",
+     "year": 1970,
+     "title": "Predicting The Planetary Boundary LayerHeight From Wind And TemperatureMeasurements",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric boundary layer",
+      "boundary layer height",
+      "wind measurement",
+      "temperature measurement",
+      "height prediction"
+     ]
+    },
+    {
+     "id": "W2996682342",
+     "year": 1973,
+     "title": "The Structure of Convection in the Planetary Boundary",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric boundary layer",
+      "atmospheric convection",
+      "boundary layer turbulence"
+     ]
+    },
+    {
+     "id": "W3011337413",
+     "year": 1970,
+     "title": "On Practising Sustainability Science: Challenges in Teaching and Research: Editorial Note",
+     "topic": "Sustainability in Higher Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "sustainability science",
+      "sustainability education",
+      "planetary boundaries",
+      "biodiversity loss",
+      "Global South"
+     ]
+    },
+    {
+     "id": "W3129261797",
+     "year": 1973,
+     "title": "Numerical Simulation of the Planetary Boundary - Over Barbados, West Indies.",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "atmospheric boundary layer",
+      "Barbados",
+      "numerical simulation",
+      "atmospheric modeling"
+     ]
+    },
+    {
+     "id": "W4242344086",
+     "year": 1942,
+     "title": "Sedimentation Rate",
+     "topic": "Public Health Policies and Education",
+     "field": "Health Professions",
+     "keywords": [
+      "inclusive economy",
+      "economic inequality",
+      "health disparities",
+      "COVID-19 economic recovery",
+      "public health practice"
+     ]
+    },
+    {
+     "id": "W3683814",
+     "year": 1979,
+     "title": "July simulation by the UCLA general circulation model",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "model evaluation",
+      "cyclogenesis",
+      "Southern Hemisphere",
+      "precipitation",
+      "vertical resolution"
+     ]
+    },
+    {
+     "id": "W94029083",
+     "year": 1978,
+     "title": "Variational wind field adjustment over complex terrain using finite element techniques",
+     "topic": "Wind and Air Flow Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "complex terrain",
+      "finite element analysis",
+      "advection-diffusion",
+      "particle-in-cell simulation",
+      "contaminant transport"
+     ]
+    },
+    {
+     "id": "W1583633152",
+     "year": 1976,
+     "title": "Anthropology and contemporary human problems",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "environmental crisis",
+      "cultural evolution",
+      "cultural transmission",
+      "tribal society",
+      "2008 financial crisis"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 17,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"planetary boundaries\" OR stemmed \"planetary boundary\" OR stemmed \"positive tipping points\" OR (Anthropocene AND (stemmed \"Earth system\" OR stemmed \"Great Acceleration\" OR stemmed \"tipping point\")) OR (stemmed \"safe operating space\" AND (Earth OR boundaries OR humanity OR planetary OR sustainability)) OR (stemmed \"tipping cascade\" AND (stemmed \"Earth system\" OR stemmed \"tipping element\" OR stemmed \"tipping point\" OR climate)) OR (stemmed \"tipping cascades\" AND (stemmed \"Earth system\" OR stemmed \"tipping element\" OR stemmed \"tipping point\" OR climate)) OR (stemmed \"tipping element\" AND (Lenton OR stemmed \"Earth system\" OR climate OR ecosystem)) OR (stemmed \"tipping elements\" AND (Lenton OR stemmed \"Earth system\" OR climate OR ecosystem))) NOT (PBL OR stemmed \"boundary condition\" OR stemmed \"boundary layer\" OR atmospheric OR blade OR compressor OR crack OR fracture OR ionosphere OR magnetopause OR magnetosphere OR rotor));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W242864881",
+     "year": 1980,
+     "title": "Progress in water technology, vol. 4. Marine, municipal and industrial wastewater disposal",
+     "topic": "Environmental and Analytical Chemistry Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "Anthropocene",
+      "neobiota",
+      "anthropogenic deposits",
+      "pollutants",
+      "emission trends"
+     ]
+    },
+    {
+     "id": "W2152328228",
+     "year": 1991,
+     "title": "Insight from large-scale observational studies of land/atmosphere interactions",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "land-atmosphere interactions",
+      "surface energy fluxes",
+      "atmospheric boundary layer",
+      "field systems",
+      "observational studies"
+     ]
+    },
+    {
+     "id": "W4245310357",
+     "year": 1989,
+     "title": "Editorial: Software survey section",
+     "topic": "Environmental law and policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "Anthropocene",
+      "rights of nature",
+      "legal personality",
+      "socio-environmental justice",
+      "legal recognition of nature"
+     ]
+    },
+    {
+     "id": "W4252346992",
+     "year": 1991,
+     "title": "Insight from Large-Scale Observational Studies of Land/Atmosphere Interactions",
+     "topic": "Meteorological Phenomena and Simulations",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "land-atmosphere interactions",
+      "surface energy fluxes",
+      "atmospheric boundary layer",
+      "field systems"
+     ]
+    },
+    {
+     "id": "W1995128882",
+     "year": 1998,
+     "title": "Lower tropospheric ozone trend observed in 1989–1997 at Okinawa, Japan",
+     "topic": "Atmospheric chemistry and aerosols",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "tropospheric ozone trends",
+      "lower troposphere",
+      "Okinawa",
+      "Naha",
+      "backward trajectory analysis"
+     ]
+    },
+    {
+     "id": "W1611668298",
+     "year": 1989,
+     "title": "Implementing the Simple Biosphere Model (SiB) in a general circulation model: Methodologies and results",
+     "topic": "Climate variability and models",
+     "field": "Environmental Science",
+     "keywords": [
+      "Simple Biosphere Model",
+      "land-atmosphere interactions",
+      "vegetation modeling",
+      "biophysical effects",
+      "sensible heat flux"
+     ]
+    },
+    {
+     "id": "W4254738226",
+     "year": 1985,
+     "title": "Iron oxide steam reforming catalyst",
+     "topic": "Catalysts for Methane Reforming",
+     "field": "Chemical Engineering",
+     "keywords": [
+      "iron oxide catalysts",
+      "steam reforming",
+      "CO2 hydrogenation",
+      "methanol synthesis",
+      "planetary boundaries"
+     ]
+    },
+    {
+     "id": "W3155045391",
+     "year": 1993,
+     "title": "Physiological and anatomical evidence for a magnocellular defect in developmental dyslexia",
+     "topic": "Reading and Literacy Development",
+     "field": "Psychology",
+     "keywords": [
+      "developmental dyslexia",
+      "magnocellular pathway",
+      "visual processing",
+      "reading disorders",
+      "visual evoked potentials"
+     ]
+    },
+    {
+     "id": "W1992141407",
+     "year": 1994,
+     "title": "Global warming: Failed forecasts and politicized science",
+     "topic": "Environmental Impact and Sustainability",
+     "field": "Environmental Science",
+     "keywords": [
+      "science-based targets",
+      "greenhouse gas emissions reduction",
+      "environmental impact assessment",
+      "scenario analysis",
+      "product families"
+     ]
+    },
+    {
+     "id": "W4244458781",
+     "year": 1994,
+     "title": "The case of a broken cohesive chain",
+     "topic": "Geology and Paleoclimatology Research",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "Anthropocene",
+      "Holocene",
+      "GSSP",
+      "Quaternary stratigraphy",
+      "anthropogenic environmental change"
+     ]
+    },
+    {
+     "id": "W2016992455",
+     "year": 1995,
+     "title": "Fabrication of a large-aperture beryllium telescope for space application",
+     "topic": "Advanced optical system design",
+     "field": "Engineering",
+     "keywords": [
+      "space telescope",
+      "GLAS",
+      "electroless nickel plating",
+      "lightweight optics",
+      "ice sheet topography"
+     ]
+    },
+    {
+     "id": "W1988796715",
+     "year": 1996,
+     "title": "Biodeterioration of stone: a comparison between (sub-)tropical and moderate climate zones",
+     "topic": "Building materials and conservation",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "stone biodeterioration",
+      "rock weathering",
+      "tropical and subtropical climates",
+      "critical zone",
+      "soil structure"
+     ]
+    },
+    {
+     "id": "W4250957580",
+     "year": 1998,
+     "title": "Discussion",
+     "topic": "Environmental Impact and Sustainability",
+     "field": "Environmental Science",
+     "keywords": [
+      "life cycle assessment",
+      "biodiesel",
+      "sustainability indicators",
+      "operationalization of sustainability",
+      "planetary boundaries"
+     ]
+    },
+    {
+     "id": "W2057044579",
+     "year": 1992,
+     "title": "Using Comparative Planetology to Enhance the Teaching of Physical Geography",
+     "topic": "Geography Education and Pedagogy",
+     "field": "Social Sciences",
+     "keywords": [
+      "comparative planetology",
+      "physical geography education",
+      "tectonism",
+      "volcanic activity",
+      "gradation"
+     ]
+    },
+    {
+     "id": "W2170949745",
+     "year": 1989,
+     "title": "What is ecological economics?",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "Sustainable Development Goals",
+      "SDG progress assessment",
+      "environmental sustainability",
+      "socio-economic development",
+      "Human Development Index"
+     ]
+    },
+    {
+     "id": "W4301872549",
+     "year": 1988,
+     "title": "Long-Range Forecast Experiments for the Summer of 1984 with the MRI•GCM",
+     "topic": "Climate variability and models",
+     "field": "Environmental Science",
+     "keywords": [
+      "long-range weather forecasting",
+      "sea surface temperature anomalies",
+      "cumulus parameterization",
+      "Arakawa-Schubert scheme",
+      "boundary layer height"
+     ]
+    },
+    {
+     "id": "W2314491280",
+     "year": 1990,
+     "title": "Women in cities: Gender and the urban environment",
+     "topic": "Corporate Social Responsibility Reporting",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "ecological limits",
+      "planetary boundaries",
+      "corporate environmental disclosure",
+      "corporate responsibility reports",
+      "stakeholder communication"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"planetary boundaries\" OR stemmed \"planetary boundary\" OR stemmed \"positive tipping points\" OR (Anthropocene AND (stemmed \"Earth system\" OR stemmed \"Great Acceleration\" OR stemmed \"tipping point\")) OR (stemmed \"safe operating space\" AND (Earth OR boundaries OR humanity OR planetary OR sustainability)) OR (stemmed \"tipping cascade\" AND (stemmed \"Earth system\" OR stemmed \"tipping element\" OR stemmed \"tipping point\" OR climate)) OR (stemmed \"tipping cascades\" AND (stemmed \"Earth system\" OR stemmed \"tipping element\" OR stemmed \"tipping point\" OR climate)) OR (stemmed \"tipping element\" AND (Lenton OR stemmed \"Earth system\" OR climate OR ecosystem)) OR (stemmed \"tipping elements\" AND (Lenton OR stemmed \"Earth system\" OR climate OR ecosystem))) NOT (PBL OR stemmed \"boundary condition\" OR stemmed \"boundary layer\" OR atmospheric OR blade OR compressor OR crack OR fracture OR ionosphere OR magnetopause OR magnetosphere OR rotor));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4405774966",
+     "year": 2024,
+     "title": "A longitudinal analysis of the strong social and ecological sustainability of Icelandic mobility provisioning",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "transport poverty",
+      "social externalities",
+      "social foundations",
+      "ecological overshoot",
+      "stakeholder engagement"
+     ]
+    },
+    {
+     "id": "W4309940704",
+     "year": 2022,
+     "title": "Démonstrateurs pour l'analyse d'alternatives socio-techniques",
+     "topic": "Educational Games and Gamification",
+     "field": "Psychology",
+     "keywords": [
+      "socio-technical systems",
+      "serious games",
+      "board games",
+      "knowledge transfer",
+      "stakeholder engagement"
+     ]
+    },
+    {
+     "id": "W4232803455",
+     "year": 2021,
+     "title": "Introduction",
+     "topic": "Twentieth Century Scientific Developments",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Soviet science",
+      "society-nature interaction",
+      "Anthropocene",
+      "Great Acceleration",
+      "global change"
+     ]
+    },
+    {
+     "id": "W7171687138",
+     "year": 2026,
+     "title": "The Crisis of Planetary Narratives",
+     "topic": "Environmental and Cultural Studies in Latin America and Beyond",
+     "field": "Environmental Science",
+     "keywords": [
+      "planetary boundaries",
+      "anthropogenic biomes",
+      "anthromes",
+      "crisis narratives",
+      "novel entities"
+     ]
+    },
+    {
+     "id": "W4361187668",
+     "year": 2023,
+     "title": "Unpacking Corporate Due Diligence in Transnational Climate Litigation: A Planetary Perspective",
+     "topic": "Environmental law and policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "corporate due diligence",
+      "corporate accountability",
+      "planetary boundaries",
+      "UN Guiding Principles on Business and Human Rights",
+      "IPCC reports"
+     ]
+    },
+    {
+     "id": "W4409606586",
+     "year": 2025,
+     "title": "Post-Growth for the Global South: Reframing Agricultural Policies in Brazil",
+     "topic": "Agriculture, Land Use, Rural Development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "post-growth",
+      "agricultural policy",
+      "green growth",
+      "planetary boundaries",
+      "ecological overshoot"
+     ]
+    },
+    {
+     "id": "W942716268",
+     "year": 2015,
+     "title": "Energy and climatescenarios within the doughnut? : Treatment of planetary boundaries, social foundations for human prosperity and economic growth in energy and climate scenarios",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "planetary boundaries",
+      "doughnut model",
+      "energy scenarios",
+      "climate change scenarios",
+      "economic growth"
+     ]
+    },
+    {
+     "id": "W583922595",
+     "year": 2014,
+     "title": "Quantifying a safe operating space for human use of coastal groundwater under multiple change pressures",
+     "topic": "Groundwater flow and contamination studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "saltwater intrusion",
+      "coastal aquifers",
+      "safe operating space",
+      "groundwater vulnerability assessment",
+      "interface flow"
+     ]
+    },
+    {
+     "id": "W2474012846",
+     "year": 2015,
+     "title": "Biodiversity and the climate, energy and water nexus",
+     "topic": "Water-Energy-Food Nexus Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "biodiversity conservation",
+      "planetary boundaries",
+      "drivers of biodiversity loss",
+      "ecosystem services",
+      "climate change"
+     ]
+    },
+    {
+     "id": "W7160515713",
+     "year": 2026,
+     "title": "Towards net zero: sectoral ambitions and global trends in building decarbonisation",
+     "topic": "Environmental Impact and Sustainability",
+     "field": "Environmental Science",
+     "keywords": [
+      "low-carbon construction",
+      "real estate industry",
+      "net-zero emissions",
+      "Paris Agreement alignment",
+      "climate targets"
+     ]
+    },
+    {
+     "id": "W2009707322",
+     "year": 2014,
+     "title": "Tipping elements in the human intestinal ecosystem",
+     "topic": "Gut microbiota and health",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "tipping elements",
+      "gut microbiota",
+      "bistability",
+      "tipping points",
+      "temporal stability"
+     ]
+    },
+    {
+     "id": "W7131796460",
+     "year": 2026,
+     "title": "Centrality of nature-based attractions in ecotourism",
+     "topic": "Diverse Aspects of Tourism Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecotourism",
+      "Anthropocene",
+      "Great Acceleration",
+      "wildlife attraction",
+      "native fauna"
+     ]
+    },
+    {
+     "id": "W7135390431",
+     "year": 2026,
+     "title": "Remote Sensing Indicators of Green Water in Mediterranean Croplands, Forests, and Agroforestry Systems: A Multi-Year Study from Tunisia",
+     "topic": "Remote Sensing in Agriculture",
+     "field": "Environmental Science",
+     "keywords": [
+      "green water",
+      "root-zone soil moisture",
+      "Mediterranean forests",
+      "agroforestry systems",
+      "Sentinel-2"
+     ]
+    },
+    {
+     "id": "W7164746684",
+     "year": 2026,
+     "title": "Perspectives on the production and role of animal-sourced foods with emphasis on dairy in the Nordic food system",
+     "topic": "Agriculture Sustainability and Environmental Impact",
+     "field": "Environmental Science",
+     "keywords": [
+      "animal products",
+      "dairy production",
+      "dietary recommendations",
+      "planetary boundaries",
+      "food and nutrition security"
+     ]
+    },
+    {
+     "id": "W7131914529",
+     "year": 2024,
+     "title": "Welfare systems within planetary boundaries : Essays on ecological work and social policy",
+     "topic": "Social Policy and Reform Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "welfare system",
+      "planetary boundaries",
+      "social policy",
+      "sustainability",
+      "environmental constraints"
+     ]
+    },
+    {
+     "id": "W7212063341",
+     "year": 2026,
+     "title": "Food social security as a new proposal to reshape the food system",
+     "topic": "Agriculture, Land Use, Rural Development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "right to food",
+      "food system reform",
+      "planetary boundaries",
+      "social security",
+      "grassroots initiatives"
+     ]
+    },
+    {
+     "id": "W4242942207",
+     "year": 2017,
+     "title": "Epilogue",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Anthropocene",
+      "Paul Crutzen",
+      "anthropogenic impacts",
+      "environmental warnings"
+     ]
+    },
+    {
+     "id": "W2982410164",
+     "year": 2019,
+     "title": "Rainforests Are in Peril, and So Are We",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "deforestation",
+      "Amazon rainforest",
+      "biodiversity loss",
+      "agricultural expansion",
+      "planetary boundaries"
+     ]
+    },
+    {
+     "id": "W7166474791",
+     "year": 2026,
+     "title": "Comment on egusphere-2026-79",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "climate change adaptation",
+      "planetary boundaries",
+      "greenhouse gas emissions",
+      "unintended consequences",
+      "Holocene climate"
+     ]
+    },
+    {
+     "id": "W2105990986",
+     "year": 2012,
+     "title": "Exploratory system dynamics: a directed search for limits to global water use",
+     "topic": "Water resources management and optimization",
+     "field": "Engineering",
+     "keywords": [
+      "safe operating space",
+      "planetary boundaries",
+      "water stress",
+      "system dynamics modeling",
+      "uncertainty"
+     ]
+    },
+    {
+     "id": "W7135226028",
+     "year": 2026,
+     "title": "Integrating Ecosystem Services into Organizational Life Cycle Assessment: Evaluating the Impact of Agroecological Practices on Grapevine Soil Health",
+     "topic": "Sustainable Agricultural Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecosystem services",
+      "agroecological practices",
+      "wine industry",
+      "carbon sequestration",
+      "phosphorus loss"
+     ]
+    },
+    {
+     "id": "W4391064316",
+     "year": 2024,
+     "title": "Our boundaries for sustainability",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "planetary boundaries",
+      "Earth system science",
+      "Sustainable Development Goals",
+      "critique of social science",
+      "sustainability transformation"
+     ]
+    },
+    {
+     "id": "W4412178181",
+     "year": 2025,
+     "title": "Towards net zero land biotechnology: an assessment of biogenic feedstock potential for selected bioprocesses in Germany",
+     "topic": "Bioeconomy and Sustainability Development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "biogenic residues",
+      "circular bioeconomy",
+      "lignin valorization",
+      "non-fiber carbohydrates",
+      "material flow analysis"
+     ]
+    },
+    {
+     "id": "W7221082039",
+     "year": 2026,
+     "title": "The challenges and opportunities faced by biodiversity globally and the role of Brazil: priorities for CBD COP17",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "biodiversity loss",
+      "Convention on Biological Diversity",
+      "COP17",
+      "Kunming-Montreal Global Biodiversity Framework",
+      "planetary boundaries"
+     ]
+    },
+    {
+     "id": "W4385989828",
+     "year": 2023,
+     "title": "Decision: Water-Energy-Food-Environment (WEFE) Nexus in Action: Global Review of Precepts and Practice — R1/PR9",
+     "topic": "Water-Energy-Food Nexus Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "water-energy-food-environment nexus",
+      "groundwater governance",
+      "groundwater irrigation",
+      "electricity subsidies",
+      "energy subsidies"
+     ]
+    }
+   ]
+  }
+ },
+ "((\"planetary boundaries\" AND (Rockström OR \"safe operating space\" OR \"Earth system\" OR transgress OR transgressed OR transgression OR doughnut OR \"control variable\" OR \"control variables\" OR Anthropocene OR \"biophysical limits\")) OR \"positive tipping points\" OR (\"tipping cascade\" AND (climate OR \"Earth system\" OR \"tipping point\" OR \"tipping element\")) OR (\"tipping cascades\" AND (climate OR \"Earth system\" OR \"tipping point\" OR \"tipping element\")) OR (\"tipping element\" AND (climate OR \"Earth system\" OR ecosystem OR Lenton)) OR (\"tipping elements\" AND (climate OR \"Earth system\" OR ecosystem OR Lenton)) OR (\"safe operating space\" AND (planetary OR humanity OR Earth OR boundaries OR sustainability)) OR (Anthropocene AND (\"Earth system\" OR \"tipping point\" OR \"Great Acceleration\"))) NOT (\"boundary layer\" OR \"boundary condition\" OR atmospheric OR magnetopause OR magnetosphere OR ionosphere OR PBL OR crack OR fracture OR blade OR rotor OR compressor)": {
+  "to1979": {
+   "n": 4,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"positive tipping points\" OR (Anthropocene AND (stemmed \"Earth system\" OR stemmed \"Great Acceleration\" OR stemmed \"tipping point\")) OR (stemmed \"planetary boundaries\" AND (Anthropocene OR Rockström OR stemmed \"Earth system\" OR stemmed \"biophysical limits\" OR stemmed \"control variable\" OR stemmed \"control variables\" OR stemmed \"safe operating space\" OR doughnut OR transgress OR transgressed OR transgression)) OR (stemmed \"safe operating space\" AND (Earth OR boundaries OR humanity OR planetary OR sustainability)) OR (stemmed \"tipping cascade\" AND (stemmed \"Earth system\" OR stemmed \"tipping element\" OR stemmed \"tipping point\" OR climate)) OR (stemmed \"tipping cascades\" AND (stemmed \"Earth system\" OR stemmed \"tipping element\" OR stemmed \"tipping point\" OR climate)) OR (stemmed \"tipping element\" AND (Lenton OR stemmed \"Earth system\" OR climate OR ecosystem)) OR (stemmed \"tipping elements\" AND (Lenton OR stemmed \"Earth system\" OR climate OR ecosystem))) NOT (PBL OR stemmed \"boundary condition\" OR stemmed \"boundary layer\" OR atmospheric OR blade OR compressor OR crack OR fracture OR ionosphere OR magnetopause OR magnetosphere OR rotor));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2139023337",
+     "year": 1948,
+     "title": "A Cytochemical Study of the Feulgen Nucleal Reaction",
+     "topic": "Biological Stains and Phytochemicals",
+     "field": "Medicine",
+     "keywords": [
+      "Feulgen reaction",
+      "DNA staining",
+      "nucleic acid quantification"
+     ]
+    },
+    {
+     "id": "W4238294788",
+     "year": 1918,
+     "title": "Salute the Flag",
+     "topic": "Environmental law and policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "international environmental law",
+      "Anthropocene",
+      "socio-environmental problems",
+      "legal reform"
+     ]
+    },
+    {
+     "id": "W3011337413",
+     "year": 1970,
+     "title": "On Practising Sustainability Science: Challenges in Teaching and Research: Editorial Note",
+     "topic": "Sustainability in Higher Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "sustainability science",
+      "sustainability education",
+      "planetary boundaries",
+      "biodiversity loss",
+      "Global South"
+     ]
+    },
+    {
+     "id": "W1583633152",
+     "year": 1976,
+     "title": "Anthropology and contemporary human problems",
+     "topic": "Environmental, Ecological, and Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "environmental crisis",
+      "cultural evolution",
+      "cultural transmission",
+      "tribal society",
+      "2008 financial crisis"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 7,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"positive tipping points\" OR (Anthropocene AND (stemmed \"Earth system\" OR stemmed \"Great Acceleration\" OR stemmed \"tipping point\")) OR (stemmed \"planetary boundaries\" AND (Anthropocene OR Rockström OR stemmed \"Earth system\" OR stemmed \"biophysical limits\" OR stemmed \"control variable\" OR stemmed \"control variables\" OR stemmed \"safe operating space\" OR doughnut OR transgress OR transgressed OR transgression)) OR (stemmed \"safe operating space\" AND (Earth OR boundaries OR humanity OR planetary OR sustainability)) OR (stemmed \"tipping cascade\" AND (stemmed \"Earth system\" OR stemmed \"tipping element\" OR stemmed \"tipping point\" OR climate)) OR (stemmed \"tipping cascades\" AND (stemmed \"Earth system\" OR stemmed \"tipping element\" OR stemmed \"tipping point\" OR climate)) OR (stemmed \"tipping element\" AND (Lenton OR stemmed \"Earth system\" OR climate OR ecosystem)) OR (stemmed \"tipping elements\" AND (Lenton OR stemmed \"Earth system\" OR climate OR ecosystem))) NOT (PBL OR stemmed \"boundary condition\" OR stemmed \"boundary layer\" OR atmospheric OR blade OR compressor OR crack OR fracture OR ionosphere OR magnetopause OR magnetosphere OR rotor));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W242864881",
+     "year": 1980,
+     "title": "Progress in water technology, vol. 4. Marine, municipal and industrial wastewater disposal",
+     "topic": "Environmental and Analytical Chemistry Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "Anthropocene",
+      "neobiota",
+      "anthropogenic deposits",
+      "pollutants",
+      "emission trends"
+     ]
+    },
+    {
+     "id": "W4245310357",
+     "year": 1989,
+     "title": "Editorial: Software survey section",
+     "topic": "Environmental law and policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "Anthropocene",
+      "rights of nature",
+      "legal personality",
+      "socio-environmental justice",
+      "legal recognition of nature"
+     ]
+    },
+    {
+     "id": "W4254738226",
+     "year": 1985,
+     "title": "Iron oxide steam reforming catalyst",
+     "topic": "Catalysts for Methane Reforming",
+     "field": "Chemical Engineering",
+     "keywords": [
+      "iron oxide catalysts",
+      "steam reforming",
+      "CO2 hydrogenation",
+      "methanol synthesis",
+      "planetary boundaries"
+     ]
+    },
+    {
+     "id": "W3155045391",
+     "year": 1993,
+     "title": "Physiological and anatomical evidence for a magnocellular defect in developmental dyslexia",
+     "topic": "Reading and Literacy Development",
+     "field": "Psychology",
+     "keywords": [
+      "developmental dyslexia",
+      "magnocellular pathway",
+      "visual processing",
+      "reading disorders",
+      "visual evoked potentials"
+     ]
+    },
+    {
+     "id": "W1992141407",
+     "year": 1994,
+     "title": "Global warming: Failed forecasts and politicized science",
+     "topic": "Environmental Impact and Sustainability",
+     "field": "Environmental Science",
+     "keywords": [
+      "science-based targets",
+      "greenhouse gas emissions reduction",
+      "environmental impact assessment",
+      "scenario analysis",
+      "product families"
+     ]
+    },
+    {
+     "id": "W4244458781",
+     "year": 1994,
+     "title": "The case of a broken cohesive chain",
+     "topic": "Geology and Paleoclimatology Research",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "Anthropocene",
+      "Holocene",
+      "GSSP",
+      "Quaternary stratigraphy",
+      "anthropogenic environmental change"
+     ]
+    },
+    {
+     "id": "W1988796715",
+     "year": 1996,
+     "title": "Biodeterioration of stone: a comparison between (sub-)tropical and moderate climate zones",
+     "topic": "Building materials and conservation",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "stone biodeterioration",
+      "rock weathering",
+      "tropical and subtropical climates",
+      "critical zone",
+      "soil structure"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"positive tipping points\" OR (Anthropocene AND (stemmed \"Earth system\" OR stemmed \"Great Acceleration\" OR stemmed \"tipping point\")) OR (stemmed \"planetary boundaries\" AND (Anthropocene OR Rockström OR stemmed \"Earth system\" OR stemmed \"biophysical limits\" OR stemmed \"control variable\" OR stemmed \"control variables\" OR stemmed \"safe operating space\" OR doughnut OR transgress OR transgressed OR transgression)) OR (stemmed \"safe operating space\" AND (Earth OR boundaries OR humanity OR planetary OR sustainability)) OR (stemmed \"tipping cascade\" AND (stemmed \"Earth system\" OR stemmed \"tipping element\" OR stemmed \"tipping point\" OR climate)) OR (stemmed \"tipping cascades\" AND (stemmed \"Earth system\" OR stemmed \"tipping element\" OR stemmed \"tipping point\" OR climate)) OR (stemmed \"tipping element\" AND (Lenton OR stemmed \"Earth system\" OR climate OR ecosystem)) OR (stemmed \"tipping elements\" AND (Lenton OR stemmed \"Earth system\" OR climate OR ecosystem))) NOT (PBL OR stemmed \"boundary condition\" OR stemmed \"boundary layer\" OR atmospheric OR blade OR compressor OR crack OR fracture OR ionosphere OR magnetopause OR magnetosphere OR rotor));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4232803455",
+     "year": 2021,
+     "title": "Introduction",
+     "topic": "Twentieth Century Scientific Developments",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Soviet science",
+      "society-nature interaction",
+      "Anthropocene",
+      "Great Acceleration",
+      "global change"
+     ]
+    },
+    {
+     "id": "W942716268",
+     "year": 2015,
+     "title": "Energy and climatescenarios within the doughnut? : Treatment of planetary boundaries, social foundations for human prosperity and economic growth in energy and climate scenarios",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "planetary boundaries",
+      "doughnut model",
+      "energy scenarios",
+      "climate change scenarios",
+      "economic growth"
+     ]
+    },
+    {
+     "id": "W583922595",
+     "year": 2014,
+     "title": "Quantifying a safe operating space for human use of coastal groundwater under multiple change pressures",
+     "topic": "Groundwater flow and contamination studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "saltwater intrusion",
+      "coastal aquifers",
+      "safe operating space",
+      "groundwater vulnerability assessment",
+      "interface flow"
+     ]
+    },
+    {
+     "id": "W2474012846",
+     "year": 2015,
+     "title": "Biodiversity and the climate, energy and water nexus",
+     "topic": "Water-Energy-Food Nexus Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "biodiversity conservation",
+      "planetary boundaries",
+      "drivers of biodiversity loss",
+      "ecosystem services",
+      "climate change"
+     ]
+    },
+    {
+     "id": "W2009707322",
+     "year": 2014,
+     "title": "Tipping elements in the human intestinal ecosystem",
+     "topic": "Gut microbiota and health",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "tipping elements",
+      "gut microbiota",
+      "bistability",
+      "tipping points",
+      "temporal stability"
+     ]
+    },
+    {
+     "id": "W7131796460",
+     "year": 2026,
+     "title": "Centrality of nature-based attractions in ecotourism",
+     "topic": "Diverse Aspects of Tourism Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "ecotourism",
+      "Anthropocene",
+      "Great Acceleration",
+      "wildlife attraction",
+      "native fauna"
+     ]
+    },
+    {
+     "id": "W4242942207",
+     "year": 2017,
+     "title": "Epilogue",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Anthropocene",
+      "Paul Crutzen",
+      "anthropogenic impacts",
+      "environmental warnings"
+     ]
+    },
+    {
+     "id": "W7166474791",
+     "year": 2026,
+     "title": "Comment on egusphere-2026-79",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "climate change adaptation",
+      "planetary boundaries",
+      "greenhouse gas emissions",
+      "unintended consequences",
+      "Holocene climate"
+     ]
+    },
+    {
+     "id": "W2105990986",
+     "year": 2012,
+     "title": "Exploratory system dynamics: a directed search for limits to global water use",
+     "topic": "Water resources management and optimization",
+     "field": "Engineering",
+     "keywords": [
+      "safe operating space",
+      "planetary boundaries",
+      "water stress",
+      "system dynamics modeling",
+      "uncertainty"
+     ]
+    },
+    {
+     "id": "W4391064316",
+     "year": 2024,
+     "title": "Our boundaries for sustainability",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "planetary boundaries",
+      "Earth system science",
+      "Sustainable Development Goals",
+      "critique of social science",
+      "sustainability transformation"
+     ]
+    },
+    {
+     "id": "W7221082039",
+     "year": 2026,
+     "title": "The challenges and opportunities faced by biodiversity globally and the role of Brazil: priorities for CBD COP17",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "biodiversity loss",
+      "Convention on Biological Diversity",
+      "COP17",
+      "Kunming-Montreal Global Biodiversity Framework",
+      "planetary boundaries"
+     ]
+    },
+    {
+     "id": "W2565070821",
+     "year": 2012,
+     "title": "La interfaz entre la Biosfera y la Noosfera: pensar las esferas de la sostenibilidad en la era del antropoceno",
+     "topic": "Earth Systems and Cosmic Evolution",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "Anthropocene",
+      "biosphere",
+      "noosphere",
+      "sustainability",
+      "anthropogenic impacts"
+     ]
+    },
+    {
+     "id": "W7135183531",
+     "year": 2026,
+     "title": "Beyond Extractivism: Humanity Entering the Post-Anthropocene",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Anthropocene",
+      "post-Anthropocene",
+      "extractivism",
+      "planetary boundaries",
+      "telecoupling"
+     ]
+    },
+    {
+     "id": "W2170124711",
+     "year": 2015,
+     "title": "Transformational change: creating a safe operating space for humanity",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "transformative change",
+      "safe operating space",
+      "planetary boundaries",
+      "sustainability",
+      "human well-being"
+     ]
+    },
+    {
+     "id": "W4417240356",
+     "year": 2025,
+     "title": "Commentary – Earth Credits: a science based framework for sustainable planetary policy beyond carbon",
+     "topic": "Sustainable Development and Environmental Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "planetary boundaries",
+      "carbon credits",
+      "sustainable development accounting",
+      "ecological thresholds",
+      "biodiversity loss"
+     ]
+    },
+    {
+     "id": "W7162460949",
+     "year": 2026,
+     "title": "Eco-Social Welfare and Energy Citizenship: Integrating Environmental Governance and Social Policy to Tackle the Socio-Ecological Crisis",
+     "topic": "Climate Change and Sustainable Development",
+     "field": "Environmental Science",
+     "keywords": [
+      "energy citizenship",
+      "environmental governance",
+      "social policy",
+      "sustainable welfare",
+      "socio-ecological crisis"
+     ]
+    },
+    {
+     "id": "W7203906957",
+     "year": 2026,
+     "title": "HIOF·Earth Information Dynamic Model — Paper II: Coherence-Collapse Threshold and Boundary Calibration Mechanisms",
+     "topic": "Earth Systems and Cosmic Evolution",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "complex systems",
+      "geological time scale",
+      "human agency",
+      "ecological restoration",
+      "energy transition"
+     ]
+    },
+    {
+     "id": "W4388902503",
+     "year": 2023,
+     "title": "Ecosystem Goods and Services",
+     "topic": "Land Use and Ecosystem Services",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecosystem services",
+      "ecosystem goods",
+      "provisioning services",
+      "supporting services",
+      "regulating services"
+     ]
+    },
+    {
+     "id": "W2917249144",
+     "year": 2019,
+     "title": "A Grande Aceleração: O Impacto da Ação Humana sobre o Planeta e a Proposição de uma Nova Época",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "environmental history",
+      "Anthropocene",
+      "anthropogenic impacts"
+     ]
+    },
+    {
+     "id": "W2232182278",
+     "year": 2015,
+     "title": "Challenges for Planetary Stewardship at the Entry of the Period of the Anthropocene",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "planetary stewardship",
+      "Anthropocene",
+      "planetary boundaries",
+      "global environmental impact",
+      "scale levels"
+     ]
+    },
+    {
+     "id": "W4386245545",
+     "year": 2023,
+     "title": "Inverse problems for climate policy mixes including geoengineering",
+     "topic": "Climate Change and Geoengineering",
+     "field": "Environmental Science",
+     "keywords": [
+      "geoengineering",
+      "climate policy",
+      "inverse problems",
+      "climate emulator",
+      "nonlinear response theory"
+     ]
+    },
+    {
+     "id": "W2757312358",
+     "year": 2017,
+     "title": "Stewardship in an urban world : Civic engagement and human–nature relations in the Anthropocene",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "stewardship",
+      "citizen participation",
+      "human-nature relationship",
+      "Anthropocene",
+      "water governance"
+     ]
+    },
+    {
+     "id": "W2970922496",
+     "year": 2019,
+     "title": "Food that matters : sustainability and the material-discursive boundaries of carnist and vegan food practices",
+     "topic": "Agriculture Sustainability and Environmental Impact",
+     "field": "Environmental Science",
+     "keywords": [
+      "carnism",
+      "meat consumption",
+      "animal agriculture",
+      "sustainable food practices",
+      "organic farming"
+     ]
+    },
+    {
+     "id": "W7171667853",
+     "year": 2026,
+     "title": "The Imperative Need for a New Relational Ethic to Underpin Earth System Law for the Anthropocene",
+     "topic": "Environmental law and policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "relational ethics",
+      "Anthropocene",
+      "environmental law",
+      "human-nature relationship",
+      "legal theory"
+     ]
+    },
+    {
+     "id": "W7169855436",
+     "year": 2026,
+     "title": "Planetary constitutionalism: Can (German) constitutional law save the planet?",
+     "topic": "Environmental law and policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "planetary boundaries",
+      "environmental constitutionalism",
+      "climate change litigation",
+      "constitutional rights",
+      "biosphere integrity"
+     ]
+    }
+   ]
+  }
+ }
+}

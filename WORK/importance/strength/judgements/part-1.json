@@ -1,0 +1,1477 @@
+[
+ {
+  "id": 149,
+  "source": "Game Theory",
+  "target": "Commons & Polycentric Governance",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "No M (the source is a discipline). *Governing the Commons* (1990) starts from the prisoner’s dilemma and the logic of collective action, and Ostrom, Gardner & Walker 1994 build the IAD framework’s action situations as games and test them in experiments. A major, documented input, but not a pillar: polycentricity (V. Ostrom, Tiebout & Warren 1961) and the field studies of common-pool institutions come from political economy, not game theory. N alone.",
+  "references": [
+   {
+    "cite": "Data record, relationship 149 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Canon lists per programme",
+    "doi_or_url": "WORK/importance/biblio/canon.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 150,
+  "source": "Agent-Based Modelling",
+  "target": "Commons & Polycentric Governance",
+  "type": "Application",
+  "current_strength": 5,
+  "measured": 3.2,
+  "reverse_measured": 3.8,
+  "narrative": 5,
+  "decision": {
+   "strength": 4,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "M reliable (founding window 2006–15, 2 905 works, top work 8 %) and inside the background: 0.8 % of the programme’s works cite the agent-based canon at its founding, 0.7 % in 2010–24; reverse 3.8. Janssen & Ostrom 2006 and *Working Together* (2010) take agent-based models in as one method beside case studies, experiments and large-N comparison, carried mainly by Janssen. Blend (5 + 3.2) / 2 = 4.1. Minor; keep it in the data as the programme’s only link to computational modelling, and drawing it in the network view only would be defensible.",
+  "references": [
+   {
+    "cite": "Data record, relationship 150 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Janssen & Ostrom 2006, “Empirically based, agent-based models”, Ecology and Society 11(2):37",
+    "doi_or_url": "https://doi.org/10.5751/ES-01861-110237"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "strength 4: a candidate for timeline: false"
+  ]
+ },
+ {
+  "id": 5,
+  "source": "Chaos Theory",
+  "target": "Complexity Science",
+  "type": "Foundation",
+  "current_strength": 8,
+  "measured": 5.8,
+  "reverse_measured": 3.2,
+  "narrative": 8,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M reliable (founding window 1986–95, 188 works, 6.4 %; 4.8 % in 2010–24; top work 14 %); reverse 3.2. The Santa Cruz chaos group (Farmer, Packard) brought nonlinear dynamics to SFI, and the edge of chaos frames the early programme (Waldrop 1992, as the record cites it). N 8, blend 6.9.",
+  "references": [
+   {
+    "cite": "Data record, relationship 5 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Farmer, Kauffman & Packard 1986, “Autocatalytic replication of polymers”, Physica D 22:50",
+    "doi_or_url": "https://doi.org/10.1016/0167-2789(86)90233-2"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 17,
+  "source": "Self-Organisation Theory",
+  "target": "Complexity Science",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": 5.4,
+  "reverse_measured": 4.6,
+  "narrative": 6.5,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M partly reliable (founding window from 1979, before 1980: 7 citing works in 121); 3.7 % in 2010–24; reverse 4.6. Dissipative structures and synergetics give complexity science its vocabulary of self-organisation. Blend 0.75 × 6.5 + 0.25 × 5.4 = 6.2. The year note documents Arthur’s reading of Prigogine, the same act that dates 160 (Self-Organisation → Complexity Economics); a transmission specific to complexity science would document this edge better (not researched here).",
+  "references": [
+   {
+    "cite": "Data record, relationship 17 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "year_note shares its transmitting act with 160"
+  ]
+ },
+ {
+  "id": 44,
+  "source": "Phase Transitions & Critical Phenomena",
+  "target": "Complexity Science",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": 4.5,
+  "reverse_measured": 3.8,
+  "narrative": 7,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M partly reliable and inside the background: the founding window lies before 1980 with no citing work, 0.4 % in 2010–24; reverse 3.8. The measure cannot see the transmitting work: Anderson’s “More Is Different” sits in complexity science’s own canon, and the source canon is Ising, Onsager and renormalisation-group physics. Narratively a major input (broken symmetry as the argument for levels; Anderson at SFI’s founding workshops and on its steering committee; the edge of chaos read as a phase transition in Langton 1990). Blend 0.75 × 7 + 0.25 × 2.6 = 5.9. Re-measured 2026-10-15: with Anderson’s “More Is Different” counted for the source as well and percolation theory in the source canon, 2.0 % of the target’s 2010–24 works (0.6 % without Anderson): measured 2.6 → 4.5, reverse 3.8; the founding window before 1980 still holds no citing work. M partly reliable: ¾ × 7 + ¼ × 4.5 ≈ 6.4; kept at 6.",
+  "references": [
+   {
+    "cite": "Data record, relationship 44 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Anderson 1972, “More Is Different”, Science 177:393",
+    "doi_or_url": "https://doi.org/10.1126/science.177.4047.393"
+   },
+   {
+    "cite": "Langton 1990, “Computation at the edge of chaos: phase transitions and emergent computation”, Physica D 42:12",
+    "doi_or_url": "https://doi.org/10.1016/0167-2789(90)90064-V"
+   },
+   {
+    "cite": "Canon lists per programme",
+    "doi_or_url": "WORK/importance/biblio/canon.json"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "measured with a bridging work from the target’s canon",
+   "founding window before 1980"
+  ],
+  "remeasured": {
+   "date": "2026-10-15",
+   "blind_spots": [
+    1,
+    2
+   ],
+   "measured_before": 2.6,
+   "reverse_measured_before": 3.8,
+   "strength_before": 6
+  }
+ },
+ {
+  "id": 55,
+  "source": "Artificial Life",
+  "target": "Complexity Science",
+  "type": "Synthesis",
+  "current_strength": 6,
+  "measured": 6.0,
+  "reverse_measured": 5.6,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Synthesis"
+  },
+  "reasoning": "M reliable (founding window 1991–2000, 534 works, 6.0 %; top work 19 %); reverse 5.6, nearly equal: both are SFI literatures and cite each other. Kauffman & Johnsen 1991 take the edge of chaos from Langton 1990. N 6, blend 6.",
+  "references": [
+   {
+    "cite": "Data record, relationship 55 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Kauffman & Johnsen 1991, “Coevolution to the edge of chaos”, J. Theor. Biol. 149:467",
+    "doi_or_url": "https://doi.org/10.1016/S0022-5193(05)80094-3"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "reverse nearly equal (5.6); not reversed"
+  ]
+ },
+ {
+  "id": 56,
+  "source": "Self-Organised Criticality",
+  "target": "Complexity Science",
+  "type": "Synthesis",
+  "current_strength": 6,
+  "measured": 4.7,
+  "reverse_measured": 4.8,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Synthesis"
+  },
+  "reasoning": "M partly reliable (54 % of citing works cite only *How Nature Works*); 2.8 % founding, 2.6 % in 2010–24; reverse 4.8. SOC is one of the strands complexity science names (Kauffman & Johnsen 1991; Bak at SFI). Blend 0.75 × 6 + 0.25 × 4.7 = 5.7.",
+  "references": [
+   {
+    "cite": "Data record, relationship 56 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 157,
+  "source": "Cellular Automata",
+  "target": "Complexity Science",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": 5.9,
+  "reverse_measured": 4.5,
+  "narrative": 6.5,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M reliable (founding window 1984–93, 110 works, 7.3 %; 1.3 % in 2010–24; top work 26 %); reverse 4.5. Wolfram’s talk at the founding workshop, and cellular automata as the model system of the edge-of-chaos work (Langton 1990; the evolving-CA study in the target’s canon). Blend (6.5 + 5.9) / 2 = 6.2. Wolfram 1984 sits in both canons, so part of the reach is invisible.",
+  "references": [
+   {
+    "cite": "Data record, relationship 157 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Canon lists per programme",
+    "doi_or_url": "WORK/importance/biblio/canon.json"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 61,
+  "source": "Game Theory",
+  "target": "Evolutionary Game Theory",
+  "type": "Foundation",
+  "current_strength": 9,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 9,
+  "decision": {
+   "strength": 9,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "No M (the source is a discipline). Maynard Smith & Price 1973 define the evolutionarily stable strategy as a Nash equilibrium for populations; the programme is game theory with selection in place of rationality, named by its founders and central to its literature. N alone.",
+  "references": [
+   {
+    "cite": "Data record, relationship 61 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Maynard Smith & Price 1973, “The Logic of Animal Conflict”, Nature 246:15",
+    "doi_or_url": "https://doi.org/10.1038/246015a0"
+   }
+  ],
+  "confidence": "high",
+  "flags": []
+ },
+ {
+  "id": 6,
+  "source": "Complexity Science",
+  "target": "Complex Adaptive Systems",
+  "type": "Evolution",
+  "current_strength": 9,
+  "measured": 6.1,
+  "reverse_measured": 6.2,
+  "narrative": 9,
+  "decision": {
+   "strength": 8,
+   "direction": "keep",
+   "type": "Evolution"
+  },
+  "reasoning": "M reliable (founding window 1986–95, 137 works, 5.1 %; 5.4 % of 7 803 in 2010–24; top work 4 %); reverse 6.2, equal: the two literatures are entangled rather than one feeding the other. SFI is CAS’s institution (the 1986 workshop), but CAS’s machinery – genetic algorithms, classifier systems – comes from Holland’s Michigan years before SFI, so SFI is not its only pillar. Blend (9 + 6.1) / 2 = 7.6.",
+  "references": [
+   {
+    "cite": "Data record, relationship 6 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   },
+   {
+    "cite": "Citation reach per window, without the top work, reverse",
+    "doi_or_url": "WORK/importance/strength/results_full.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "reverse equal (6.2); not reversed"
+  ]
+ },
+ {
+  "id": 161,
+  "source": "Cellular Automata",
+  "target": "Complex Adaptive Systems",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": 3.1,
+  "reverse_measured": 3.5,
+  "narrative": 5,
+  "decision": {
+   "strength": 4,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M reliable (founding window 1986–95: 1 citing work in 137; 0.6 % in 2010–24) and inside the background; reverse 3.5. Holland 1962 cites von Neumann’s automata and Burks; after 1986 cellular automata illustrate CAS (Holland 1998) without supplying its machinery, as the record itself argues. Blend (5 + 3.1) / 2 = 4.1. Minor, but it is the only edge carrying CAS’s Michigan roots (Burks’s group), so keep it in the data.",
+  "references": [
+   {
+    "cite": "Data record, relationship 161 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Holland 1962, “Outline for a Logical Theory of Adaptive Systems”, J. ACM 9:297",
+    "doi_or_url": "https://doi.org/10.1145/321127.321128"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "strength 4: a candidate for timeline: false"
+  ]
+ },
+ {
+  "id": 66,
+  "source": "Complexity Science",
+  "target": "Complexity Economics",
+  "type": "Evolution",
+  "current_strength": 8,
+  "measured": 5.5,
+  "reverse_measured": 4.7,
+  "narrative": 8,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Evolution"
+  },
+  "reasoning": "M reliable (founding window 1987–2000, 178 works, 3.4 %; 4.3 % of 2 411 in 2010–24; top work 1 %); reverse 4.7. SFI’s 1987 workshop and economics programme gave the field its institution and name, but Arthur’s increasing-returns programme predates SFI (1979, see 160), and the workshop was convened with Arrow and Anderson from economics and physics. Blend (8 + 5.5) / 2 = 6.8.",
+  "references": [
+   {
+    "cite": "Data record, relationship 66 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 67,
+  "source": "Agent-Based Modelling",
+  "target": "Complexity Economics",
+  "type": "Application",
+  "current_strength": 7,
+  "measured": 7.1,
+  "reverse_measured": 3.8,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "M reliable (founding window 1994–2003, 446 works, 8.1 %; 9.4 % in 2010–24; top work 6 %); reverse 3.8. The SFI artificial stock market (Palmer et al. 1994) and agent-based computational economics. The measure is inflated by overlapping canons: the agent-based canon holds the 1997 artificial-stock-market paper by Arthur, Holland, LeBaron, Palmer and Tayler, a complexity-economics work, and vocabulary overlap is 13 %. N 7, M 7.1: keep, not higher.",
+  "references": [
+   {
+    "cite": "Data record, relationship 67 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Palmer, Arthur, Holland, LeBaron & Tayler 1994, “Artificial economic life: a simple model of a stockmarket”, Physica D 75:264",
+    "doi_or_url": "https://doi.org/10.1016/0167-2789(94)90287-9"
+   },
+   {
+    "cite": "Canon lists per programme",
+    "doi_or_url": "WORK/importance/biblio/canon.json"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 68,
+  "source": "Network Science",
+  "target": "Complexity Economics",
+  "type": "Application",
+  "current_strength": 6,
+  "measured": 5.5,
+  "reverse_measured": 2.6,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "M reliable (founding window 2009–18, 1 783 works, 4.4 %; top work 21 %); reverse 2.6. Network models of financial contagion after 2008 (Schweitzer et al. 2009; Haldane & May 2011). Blend 5.8.",
+  "references": [
+   {
+    "cite": "Data record, relationship 68 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Schweitzer et al. 2009, “Economic Networks: The New Challenges”, Science 325:422",
+    "doi_or_url": "https://doi.org/10.1126/science.1173644"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "high",
+  "flags": []
+ },
+ {
+  "id": 160,
+  "source": "Self-Organisation Theory",
+  "target": "Complexity Economics",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": 4.0,
+  "reverse_measured": 2.2,
+  "narrative": 6,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M partly reliable (founding window 1987–2000 rests on 4 citing works in 178; 1.3 % in 2010–24); reverse 2.2. The founder’s own account (Waldrop 1992; Arthur’s 1994 preface, as the record cites them) dates the increasing-returns approach to his reading of Prigogine in 1979, but the field’s literature seldom cites the self-organisation canon: an inspiration a founder names more than a theory the programme builds on. Blend 0.75 × 6 + 0.25 × 4 = 5.5, rounded down on that reading.",
+  "references": [
+   {
+    "cite": "Data record, relationship 160 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   },
+   {
+    "cite": "Citation reach per window, without the top work, reverse",
+    "doi_or_url": "WORK/importance/strength/results_full.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 8,
+  "source": "Complexity Science",
+  "target": "Network Science",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": 5.3,
+  "reverse_measured": 5.7,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M reliable (founding window 1998–2007, 2 738 works, 3.7 %; 1.0 % in 2010–24; top work 3 %); reverse 5.7, flagged as cited more in 2010–24 (4.6 % against 1.0 %), but only 0.4 points above forward and nil at network science’s founding: it records network science’s later uptake inside complexity science. The founding papers (Watts & Strogatz 1998; Barabási & Albert 1999) came from applied mathematics and statistical physics; SFI gave Watts and Newman a home and *Small Worlds* a series. Blend (6 + 5.3) / 2 = 5.7.",
+  "references": [
+   {
+    "cite": "Data record, relationship 8 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Watts & Strogatz 1998, “Collective dynamics of ‘small-world’ networks”, Nature 393:440",
+    "doi_or_url": "https://doi.org/10.1038/30918"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   },
+   {
+    "cite": "Citation reach per window, without the top work, reverse",
+    "doi_or_url": "WORK/importance/strength/results_full.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "reverse cited more in 2010–24 but under the 2-point rule; kept"
+  ]
+ },
+ {
+  "id": 43,
+  "source": "Phase Transitions & Critical Phenomena",
+  "target": "Network Science",
+  "type": "Application",
+  "current_strength": 7,
+  "measured": 4.3,
+  "reverse_measured": 4.2,
+  "narrative": 7,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "M inside the background (0.6 % founding, 0.3 % in 2010–24; reverse 4.2), but partly reliable because the source canon is unresolved for what was transmitted: it holds Ising, Onsager and renormalisation-group works and no percolation theory, which is what network science took (Newman & Watts 1999; Albert & Barabási’s “Statistical mechanics of complex networks”, in the target’s canon; Dorogovtsev, Goltsev & Mendes 2008 review the critical phenomena). Blend 0.75 × 7 + 0.25 × 2.8 = 6.0. Re-measured 2026-10-15: with percolation theory in the source canon (Broadbent & Hammersley 1957, Stauffer 1979, Stauffer & Aharony’s *Introduction to Percolation Theory*, Kesten 1982), 1.8 % of network science’s founding-window works (63 of 3 576, 1999–2008) and 0.5 % in 2010–24: measured 2.8 → 4.3, reverse 4.2. M reliable now: ½ × 7 + ½ × 4.3 ≈ 5.7; kept at 6.",
+  "references": [
+   {
+    "cite": "Data record, relationship 43 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Newman & Watts 1999, “Scaling and percolation in the small-world network model”, Phys. Rev. E 60:7332",
+    "doi_or_url": "https://doi.org/10.1103/PhysRevE.60.7332"
+   },
+   {
+    "cite": "Dorogovtsev, Goltsev & Mendes 2008, “Critical phenomena in complex networks”, Rev. Mod. Phys. 80:1275",
+    "doi_or_url": "https://doi.org/10.1103/RevModPhys.80.1275"
+   },
+   {
+    "cite": "Canon lists per programme",
+    "doi_or_url": "WORK/importance/biblio/canon.json"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [],
+  "remeasured": {
+   "date": "2026-10-15",
+   "blind_spots": [
+    2
+   ],
+   "measured_before": 2.8,
+   "reverse_measured_before": 4.2,
+   "strength_before": 6
+  }
+ },
+ {
+  "id": 41,
+  "source": "Statistical Mechanics",
+  "target": "Connectionism & Deep Learning",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "No M (both ends are disciplines). Little 1974 and Hopfield 1982 make network memory a spin system; Boltzmann machines (Ackley, Hinton & Sejnowski 1985) and later diffusion models (Sohl-Dickstein et al. 2015) carry statistical mechanics into learning; the 2024 physics Nobel names the debt. Not higher: backpropagation, the field’s training method since 1986, does not come from physics. N alone.",
+  "references": [
+   {
+    "cite": "Data record, relationship 41 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Hopfield 1982, PNAS 79:2554",
+    "doi_or_url": "https://doi.org/10.1073/pnas.79.8.2554"
+   },
+   {
+    "cite": "Ackley, Hinton & Sejnowski 1985, “A learning algorithm for Boltzmann machines”, Cognitive Science 9:147",
+    "doi_or_url": "https://doi.org/10.1207/s15516709cog0901_7"
+   },
+   {
+    "cite": "Sohl-Dickstein, Weiss, Maheswaranathan & Ganguli 2015, “Deep Unsupervised Learning using Nonequilibrium Thermodynamics”",
+    "doi_or_url": "https://arxiv.org/abs/1503.03585"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 71,
+  "source": "Cybernetics",
+  "target": "Connectionism & Deep Learning",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "No M (the target is a discipline). The McCulloch–Pitts neuron (1943) is the unit Rosenblatt’s perceptron learns with, and Rosenblatt 1958 cites McCulloch & Pitts and Ashby (record). It gives the field its unit, not its learning machinery, which comes from Hebb and later backpropagation: a major input, not a pillar. N alone.",
+  "references": [
+   {
+    "cite": "Data record, relationship 71 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "McCulloch & Pitts 1943, “A logical calculus of the ideas immanent in nervous activity”, Bull. Math. Biophys. 5:115",
+    "doi_or_url": "https://doi.org/10.1007/BF02478259"
+   },
+   {
+    "cite": "Rosenblatt 1958, “The perceptron”, Psychol. Rev. 65:386",
+    "doi_or_url": "https://doi.org/10.1037/h0042519"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 50,
+  "source": "Cybernetics",
+  "target": "Cellular Automata",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": 4.9,
+  "reverse_measured": 2.2,
+  "narrative": 5.5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M partly reliable (founding window 1948–75, before 1980: 5 citing works in 106; 48 % cite only McCulloch & Pitts); 0.25 % in 2010–24; reverse 2.2. Von Neumann’s Hixon lecture builds automata theory from McCulloch–Pitts neurons, but the cellular setting came from Ulam. Blend 0.75 × 5.5 + 0.25 × 4.9 = 5.3.",
+  "references": [
+   {
+    "cite": "Data record, relationship 50 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   },
+   {
+    "cite": "Citation reach per window, without the top work, reverse",
+    "doi_or_url": "WORK/importance/strength/results_full.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 51,
+  "source": "Cellular Automata",
+  "target": "Artificial Life",
+  "type": "Evolution",
+  "current_strength": 9,
+  "measured": 6.1,
+  "reverse_measured": 4.3,
+  "narrative": 9,
+  "decision": {
+   "strength": 8,
+   "direction": "keep",
+   "type": "Evolution"
+  },
+  "reasoning": "M partly reliable (50 % of citing works cite only von Neumann’s *Theory of Self-Reproducing Automata*; without it 4.1 % founding, 2.0 % in 2010–24); 6.5 % founding; reverse 4.3. Self-reproduction is the field’s founding problem and Langton came to it through cellular automata, but the field soon widened to boids, Tierra, evolved creatures and robotics, where cellular automata play no part, and the citation is homage more than use. Blend 0.75 × 9 + 0.25 × 6.1 = 8.3.",
+  "references": [
+   {
+    "cite": "Data record, relationship 51 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Langton 1984, “Self-reproduction in cellular automata”, Physica D 10:135",
+    "doi_or_url": "https://doi.org/10.1016/0167-2789(84)90256-2"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   },
+   {
+    "cite": "Citation reach per window, without the top work, reverse",
+    "doi_or_url": "WORK/importance/strength/results_full.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 60,
+  "source": "Autopoiesis & Enactivism",
+  "target": "Artificial Life",
+  "type": "Foundation",
+  "current_strength": 5,
+  "measured": 5.1,
+  "reverse_measured": 2.8,
+  "narrative": 5.5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M reliable (founding window 1987–96, 491 works, 4.1 %; 3.4 % in 2010–24; top work 12 %); reverse 2.8. The 1974 tessellation model, Varela at the first European ALife conference, computational autopoiesis. Blend 5.3.",
+  "references": [
+   {
+    "cite": "Data record, relationship 60 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Varela, Maturana & Uribe 1974, BioSystems 5:187",
+    "doi_or_url": "https://doi.org/10.1016/0303-2647(74)90031-8"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "high",
+  "flags": []
+ },
+ {
+  "id": 7,
+  "source": "Complex Adaptive Systems",
+  "target": "Agent-Based Modelling",
+  "type": "Application",
+  "current_strength": 8,
+  "measured": 4.8,
+  "reverse_measured": 5.4,
+  "narrative": 7.5,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "M reliable (founding window 1991–2000, 773 works, 2.5 %; top work 22 %); reverse 5.4, 0.6 above forward, under the 2-point rule. Holland & Miller 1991 propose artificial adaptive agents; Axelrod came from Holland’s Michigan group; Miller & Page 2007 teach CAS through agent-based models. Blend 6.2; Agent-based modelling’s corpus (41 593 works in 2010–24, individual-based ecology and engineering multi-agent systems among them) dilutes every source; its four sources measure CAS 4.8, EGT 4.7, ALife 4.4, CA 3.7, and are read against one another. CAS is the strongest of them, so 7.",
+  "references": [
+   {
+    "cite": "Data record, relationship 7 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Canon lists per programme",
+    "doi_or_url": "WORK/importance/biblio/canon.json"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "reverse slightly larger (5.4); not reversed"
+  ]
+ },
+ {
+  "id": 52,
+  "source": "Cellular Automata",
+  "target": "Agent-Based Modelling",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": 3.7,
+  "reverse_measured": 3.5,
+  "narrative": 6,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M reliable (founding window 1996–2005, 3 346 works, 1.1 %; 0.75 % in 2010–24; top work 30 %); reverse 3.5. Epstein & Axtell cite Conway’s Life and Schelling’s checkerboard, and a cellular-automata strand runs through social simulation (Hegselmann 1996), but agent-based models move, differ and adapt where cells do not, and Schelling’s model sits in the target’s own canon. Agent-based modelling’s corpus (41 593 works in 2010–24, individual-based ecology and engineering multi-agent systems among them) dilutes every source; its four sources measure CAS 4.8, EGT 4.7, ALife 4.4, CA 3.7, and are read against one another. CA is the weakest. Blend (6 + 3.7) / 2 = 4.9.",
+  "references": [
+   {
+    "cite": "Data record, relationship 52 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Hegselmann 1996, “Understanding Social Dynamics: The Cellular Automata Approach”, in Social Science Microsimulation, pp. 282–306",
+    "doi_or_url": "https://doi.org/10.1007/978-3-662-03261-9_14"
+   },
+   {
+    "cite": "Canon lists per programme",
+    "doi_or_url": "WORK/importance/biblio/canon.json"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 54,
+  "source": "Artificial Life",
+  "target": "Agent-Based Modelling",
+  "type": "Application",
+  "current_strength": 7,
+  "measured": 4.4,
+  "reverse_measured": 3.7,
+  "narrative": 6.5,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "M partly reliable (80 % of citing works cite only Reynolds’s boids; without it 1.0 % founding, 0.2 % in 2010–24); 2.0 % founding; reverse 3.7. Swarm came out of Langton’s SFI group (Minar et al. 1996) and boids are a standard agent model. Blend 0.75 × 6.5 + 0.25 × 4.4 = 6.0.",
+  "references": [
+   {
+    "cite": "Data record, relationship 54 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   },
+   {
+    "cite": "Citation reach per window, without the top work, reverse",
+    "doi_or_url": "WORK/importance/strength/results_full.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 62,
+  "source": "Evolutionary Game Theory",
+  "target": "Agent-Based Modelling",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": 4.7,
+  "reverse_measured": 3.8,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M reliable (founding window 1990–99, 563 works, 3.0 %; 1.7 % in 2010–24; top work 40 %); reverse 3.8. Axelrod 1984 and *The Complexity of Cooperation: Agent-Based Models of Competition and Collaboration* (1997, in the target’s canon), Nowak & May 1992. Blend 5.4; Agent-based modelling’s corpus (41 593 works in 2010–24, individual-based ecology and engineering multi-agent systems among them) dilutes every source; its four sources measure CAS 4.8, EGT 4.7, ALife 4.4, CA 3.7, and are read against one another. EGT is second only to CAS, so 6.",
+  "references": [
+   {
+    "cite": "Data record, relationship 62 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Nowak & May 1992, “Evolutionary games and spatial chaos”, Nature 359:826",
+    "doi_or_url": "https://doi.org/10.1038/359826a0"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 35,
+  "source": "Dynamical Systems",
+  "target": "Control Theory",
+  "type": "Application",
+  "current_strength": 6,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Application"
+  },
+  "reasoning": "No M (both ends are disciplines). Lyapunov’s second method entered control with Lur’e & Postnikov 1944 and became general with Kalman & Bertram 1960; Kalman’s state-space theory treats the controlled plant as a dynamical system, and Lyapunov stability remains the stability tool of nonlinear control. A major input that is plainly visible in the lasting literature, so 7, not 6. Classical frequency-domain control (Nyquist, Bode) came from circuit theory, which keeps it below 8. Type Application kept: the method was taken largely as it stood.",
+  "references": [
+   {
+    "cite": "Data record, relationship 35 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Kalman & Bertram 1960, J. Basic Eng. 82:371",
+    "doi_or_url": "https://doi.org/10.1115/1.3662604"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 2,
+  "source": "Control Theory",
+  "target": "Cybernetics",
+  "type": "Synthesis",
+  "current_strength": 9,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 9,
+  "decision": {
+   "strength": 9,
+   "direction": "keep",
+   "type": "Synthesis"
+  },
+  "reasoning": "No M (the source is a discipline). Rosenblueth, Wiener & Bigelow 1943 generalise feedback control to purposeful behaviour; Wiener’s anti-aircraft work and Ashby’s regulator are control theory. A founding pillar named by the founders. N alone.",
+  "references": [
+   {
+    "cite": "Data record, relationship 2 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Rosenblueth, Wiener & Bigelow 1943, “Behavior, Purpose and Teleology”, Philos. Sci. 10:18",
+    "doi_or_url": "https://doi.org/10.1086/286788"
+   }
+  ],
+  "confidence": "high",
+  "flags": []
+ },
+ {
+  "id": 33,
+  "source": "Information Theory",
+  "target": "Cybernetics",
+  "type": "Synthesis",
+  "current_strength": 7,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Synthesis"
+  },
+  "reasoning": "No M (the source is a discipline). Shannon at the Macy conferences; Ashby’s requisite variety (1956) is stated in information-theoretic terms. A major input beside control theory, not its equal. N alone.",
+  "references": [
+   {
+    "cite": "Data record, relationship 33 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 84,
+  "source": "Game Theory",
+  "target": "Operations Research & Systems Analysis",
+  "type": "Foundation",
+  "current_strength": 6,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "No M (the source is a discipline). Dantzig’s 1947 meeting with von Neumann linked linear programming to the minimax theorem through duality, and RAND housed both game theory and systems analysis. A real, secondary input: OR’s core – linear and dynamic programming, queueing, simulation – is not game theory. N alone.",
+  "references": [
+   {
+    "cite": "Data record, relationship 84 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 1,
+  "source": "General Systems Theory",
+  "target": "Social Systems Theory",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": 3.4,
+  "reverse_measured": 4.0,
+  "narrative": 7,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M partly reliable (founding window 1967–76, before 1980, with no citing work; 58 % of 2010–24 citers cite only Bertalanffy 1968; the target canon is half German); 0.8 % in 2010–24, inside the background; reverse 4.0. Buckley 1967 is general systems theory applied to sociology, and *Soziale Systeme* opens by placing Luhmann’s theory against Bertalanffy’s open systems (record): a stage the theory passes through and reworks. Blend 0.75 × 7 + 0.25 × 3.4 = 6.1.",
+  "references": [
+   {
+    "cite": "Data record, relationship 1 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   },
+   {
+    "cite": "Citation reach per window, without the top work, reverse",
+    "doi_or_url": "WORK/importance/strength/results_full.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 12,
+  "source": "Second-order Cybernetics",
+  "target": "Social Systems Theory",
+  "type": "Foundation",
+  "current_strength": 7,
+  "measured": 2.0,
+  "reverse_measured": 3.9,
+  "narrative": 8,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M partly reliable (70 % of citing works cite only Maturana & Varela’s *Autopoiesis and Cognition*, which the canons also count for autopoiesis, 58; Spencer-Brown’s *Laws of Form*, Luhmann’s calculus of distinction, sits in the target’s canon and is stripped). The measure therefore cannot separate this edge from 58. Narratively Luhmann’s second-order observation, eigenvalues and re-entry rest on von Foerster and Spencer-Brown. Blend 0.75 × 8 + 0.25 × 4.7 = 7.2. Re-measured 2026-10-15: with *Autopoiesis and Cognition* in Autopoiesis & Enactivism’s canon only, 0.7 % of the target’s 2010–24 works (2.5 % before): measured 4.7 → 3.2, inside the background; 53 % of the citing works cite only Varela, Maturana & Uribe 1974, which both source canons still hold, and Spencer-Brown’s *Laws of Form* sits in the target’s canon. M partly reliable: ¾ × 8 + ¼ × 3.2 ≈ 6.8; kept at 7, below autopoiesis (58), as the measure now shows too. Re-measured again 2026-10-15: with Varela, Maturana & Uribe 1974 in Autopoiesis & Enactivism’s canon only, 22 of the target’s 7 894 works in 2010–24 cite the source canon (0.3 %) and none of 485 in the founding window (1984–93): measured 3.2 → 2.0, the background’s median. M partly reliable: the source canon is partly unresolved (Mead 1968 and von Glasersfeld 1974), *Laws of Form*, the calculus of distinction Luhmann took up, sits in the target’s canon and is stripped, and the half-German target literature is thinly referenced in OpenAlex. ¾ × 8 + ¼ × 2.0 = 6.5; kept at 7, because each of these blind spots bends the measure down, and below autopoiesis (58), as the measure shows too.",
+  "references": [
+   {
+    "cite": "Data record, relationship 12 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Canon lists per programme",
+    "doi_or_url": "WORK/importance/biblio/canon.json"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "measured reach partly reliable: source canon partly unresolved",
+   "Laws of Form in the target’s canon",
+   "kept above the blend (6.5): half-German target literature"
+  ],
+  "remeasured": {
+   "date": "2026-10-15",
+   "blind_spots": [
+    4
+   ],
+   "measured_before": 4.7,
+   "reverse_measured_before": 3.9,
+   "strength_before": 7
+  },
+  "remeasured_again": {
+   "date": "2026-10-15",
+   "change": "Varela, Maturana & Uribe 1974 out of the second-order cybernetics canon",
+   "measured_before": 3.2,
+   "reverse_measured_before": 3.9,
+   "strength_before": 7
+  }
+ },
+ {
+  "id": 58,
+  "source": "Autopoiesis & Enactivism",
+  "target": "Social Systems Theory",
+  "type": "Foundation",
+  "current_strength": 8,
+  "measured": 5.0,
+  "reverse_measured": 5.4,
+  "narrative": 8.5,
+  "decision": {
+   "strength": 8,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "M 5.0 (founding window 1982–91, 370 works, 1.9 %; 3.0 % in 2010–24; top work 2 %); reverse 5.4, slightly larger, under the 2-point rule. Treated as partly reliable because the founding text, *Autopoiesis and Cognition*, is counted in both the autopoiesis and second-order cybernetics canons. Autopoiesis is the concept Luhmann’s mature theory is named by (1982, *Soziale Systeme* 1984). Blend 0.75 × 8.5 + 0.25 × 5.0 = 7.6. Re-measured 2026-10-15: with *Autopoiesis and Cognition* in this source’s canon only, measured 5.0, unchanged (1.9 % founding, 1982–91; 3.0 % in 2010–24), reverse 5.4, now told apart from 12 (3.2). M reliable on its own terms: ½ × 8.5 + ½ × 5.0 ≈ 6.8. Kept at 8, above the blend: narrative and measurement now agree in putting it above 12 (7), and the target’s literature is half German, which OpenAlex’s reference lists cover thinly.",
+  "references": [
+   {
+    "cite": "Data record, relationship 58 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Luhmann 1982, “Autopoiesis, Handlung und kommunikative Verständigung”, Z. Soziol. 11:366",
+    "doi_or_url": "https://doi.org/10.1515/zfsoz-1982-0403"
+   },
+   {
+    "cite": "Canon lists per programme",
+    "doi_or_url": "WORK/importance/biblio/canon.json"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "kept above the blend: half-German target literature",
+   "reverse slightly larger (5.4); not reversed"
+  ],
+  "remeasured": {
+   "date": "2026-10-15",
+   "blind_spots": [
+    4
+   ],
+   "measured_before": 5.0,
+   "reverse_measured_before": 5.4,
+   "strength_before": 8
+  }
+ },
+ {
+  "id": 34,
+  "source": "Control Theory",
+  "target": "System Dynamics",
+  "type": "Foundation",
+  "current_strength": 8,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 8,
+  "decision": {
+   "strength": 8,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "No M (the source is a discipline). Forrester came from MIT’s Servomechanisms Laboratory and founded industrial dynamics as information-feedback control applied to firms (1956 memorandum); feedback loops and delays are the method’s core. Not 9: the method rests equally on digital simulation, which control theory did not supply. N alone.",
+  "references": [
+   {
+    "cite": "Data record, relationship 34 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Forrester 1956 memorandum, printed as “Dynamic models of economic systems and industrial organizations”, Syst. Dyn. Rev. 19:329 (2003)",
+    "doi_or_url": "https://doi.org/10.1002/sdr.284"
+   }
+  ],
+  "confidence": "high",
+  "flags": []
+ },
+ {
+  "id": 86,
+  "source": "Operations Research & Systems Analysis",
+  "target": "System Dynamics",
+  "type": "Critique",
+  "current_strength": 5,
+  "measured": 1.1,
+  "reverse_measured": 2.9,
+  "narrative": 5,
+  "decision": {
+   "strength": 5,
+   "direction": "keep",
+   "type": "Critique"
+  },
+  "reasoning": "Critique, so N alone (M 1.1 is not interpretable). *Industrial Dynamics* (1961) opens with a critique of the management science of its day and Forrester stepped away from MS/OR (Lane 2022); the critique shaped the method’s self-image but not its content. Keep 5 and timeline: false.",
+  "references": [
+   {
+    "cite": "Data record, relationship 86 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Lane 2022, “Fons et origo: reflections on the 60th anniversary of Industrial Dynamics”, Syst. Dyn. Rev. 38:292",
+    "doi_or_url": "https://doi.org/10.1002/sdr.1717"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 3,
+  "source": "General Systems Theory",
+  "target": "Systems Thinking",
+  "type": "Evolution",
+  "current_strength": 7,
+  "measured": 4.8,
+  "reverse_measured": 5.0,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Evolution"
+  },
+  "reasoning": "M partly reliable (founding window 1969–81, before 1980: 4 citing works in 101; 2.6 % of 19 258 in 2010–24, at the background’s 90th percentile; 41 % cite only Bertalanffy 1968); reverse 5.0. Emery’s 1969 reader opens with Bertalanffy, and Checkland and Jackson trace the field from the systems movement. Blend 6.5; kept at 7 because the founding window cannot be read and the large 2010–24 corpus mixes in system-dynamics and Senge material that dilutes it. Evolution is borderline (Foundation would also fit); kept.",
+  "references": [
+   {
+    "cite": "Data record, relationship 3 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   },
+   {
+    "cite": "Citation reach per window, without the top work, reverse",
+    "doi_or_url": "WORK/importance/strength/results_full.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 4,
+  "source": "System Dynamics",
+  "target": "Systems Thinking",
+  "type": "Evolution",
+  "current_strength": 9,
+  "measured": 7.4,
+  "reverse_measured": 6.1,
+  "narrative": 8.5,
+  "decision": {
+   "strength": 8,
+   "direction": "keep",
+   "type": "Evolution"
+  },
+  "reasoning": "M partly reliable (60 % of citing works cite only Sterman’s *Business Dynamics*, whose subtitle carries the target’s name; without it 1.6 % in 2010–24; founding 1980–89, 3 citing works); 4.4 % in 2010–24; reverse 6.1, under the 2-point rule. The transmitting works (*The Fifth Discipline*, *Thinking in Systems*) sit in the target’s own canon, so the measure misses the act. System dynamics is the parent of the Meadows–Senge lineage, the programme’s most read, but not of the Churchman–Checkland–Ackoff lineage, which has other parents (3, 85, 159): a major input, not a pillar of the whole. Blend 0.75 × 8.5 + 0.25 × 5.7 = 7.8. Re-measured 2026-10-15: with *The Fifth Discipline* and *Thinking in Systems*, the transmitting works, counted for the source as well, 10.4 % of the target’s 2010–24 works cite them or the system-dynamics canon (4.4 % without them, 7.3 % without *The Fifth Discipline*): measured 5.7 → 7.4, reverse 6.1. M reliable now (top work 36 %) and an upper bound, since the two books are as much the target’s own founding works. Blend ½ × 8.5 + ½ × 7.4 ≈ 8; kept at 8.",
+  "references": [
+   {
+    "cite": "Data record, relationship 4 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Canon lists per programme",
+    "doi_or_url": "WORK/importance/biblio/canon.json"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   },
+   {
+    "cite": "Citation reach per window, without the top work, reverse",
+    "doi_or_url": "WORK/importance/strength/results_full.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "measured with bridging works from the target’s canon: an upper bound"
+  ],
+  "remeasured": {
+   "date": "2026-10-15",
+   "blind_spots": [
+    1
+   ],
+   "measured_before": 5.7,
+   "reverse_measured_before": 6.1,
+   "strength_before": 8
+  }
+ },
+ {
+  "id": 85,
+  "source": "Operations Research & Systems Analysis",
+  "target": "Systems Thinking",
+  "type": "Critique",
+  "current_strength": 8,
+  "measured": 1.6,
+  "reverse_measured": 3.9,
+  "narrative": 8,
+  "decision": {
+   "strength": 8,
+   "direction": "keep",
+   "type": "Critique"
+  },
+  "reasoning": "Critique, so N alone (M 1.6 is not interpretable: a critique cites few of OR’s technical works). Churchman’s *The Systems Approach* (1968), Ackoff’s “The Future of Operational Research Is Past” (1979) and Checkland’s soft systems, set against hard systems analysis and engineering, define the field against OR and systems analysis, by authors who came from them.",
+  "references": [
+   {
+    "cite": "Data record, relationship 85 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Ackoff 1979, “The Future of Operational Research is Past”, J. Oper. Res. Soc. 30:93",
+    "doi_or_url": "https://doi.org/10.1057/jors.1979.22"
+   }
+  ],
+  "confidence": "medium",
+  "flags": []
+ },
+ {
+  "id": 159,
+  "source": "Cybernetics",
+  "target": "Systems Thinking",
+  "type": "Synthesis",
+  "current_strength": 7,
+  "measured": 5.0,
+  "reverse_measured": 4.4,
+  "narrative": 7,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Synthesis"
+  },
+  "reasoning": "M partly reliable (founding window 1968–81 rests on 4 citing works; 1.5 % in 2010–24); reverse 4.4. Churchman & Ackoff 1950 on purposive behaviour, Ackoff & Emery 1972, Ashby in Emery’s 1969 reader, Beer’s viable system model in Flood & Jackson 1991. A documented, real input, but secondary beside general systems theory and system dynamics, which carry the field’s systems and feedback ideas. Blend 0.75 × 7 + 0.25 × 4.7 = 6.4. The record’s open question (whether Churchman & Ackoff 1950 argue against cybernetics) is unresolved. Re-measured 2026-10-15: with *Steps to an Ecology of Mind* in the source canon, the founding window (1968–81) rests on 5 citing works and 1.7 % of 2010–24 works cite the canon: measured 4.7 → 5.0. ¾ × 7 + ¼ × 5.0 = 6.5; kept at 6, the record’s open question on Churchman & Ackoff 1950 still unresolved.",
+  "references": [
+   {
+    "cite": "Data record, relationship 159 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Churchman & Ackoff 1950, “Purposive Behavior and Cybernetics”, Social Forces 29:32",
+    "doi_or_url": "https://doi.org/10.2307/2572754"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "record's open question on the 1950 paper (possibly a Critique) unresolved"
+  ],
+  "remeasured": {
+   "date": "2026-10-15",
+   "blind_spots": [
+    3
+   ],
+   "measured_before": 4.7,
+   "reverse_measured_before": 4.4,
+   "strength_before": 6
+  }
+ },
+ {
+  "id": 11,
+  "source": "Cybernetics",
+  "target": "Second-order Cybernetics",
+  "type": "Evolution",
+  "current_strength": 9,
+  "measured": 7.5,
+  "reverse_measured": 4.0,
+  "narrative": 9,
+  "decision": {
+   "strength": 9,
+   "direction": "keep",
+   "type": "Evolution"
+  },
+  "reasoning": "M partly reliable (founding window 1968–94, before 1980; vocabulary overlap 50 %, the names nest); 10.7 % in 2010–24; reverse 4.9. Second-order cybernetics is cybernetics applied to itself, grown in von Foerster’s BCL and named at the ASC in 1967. Blend 0.75 × 9 + 0.25 × 7.3 = 8.6. Re-measured 2026-10-15: with *Steps to an Ecology of Mind* in the source canon and *Autopoiesis and Cognition* out of the target’s, measured 7.3 → 7.5 (reverse 4.9 → 4.3). ¾ × 9 + ¼ × 7.5 ≈ 8.6; kept at 9. Re-measured again 2026-10-15: with Varela, Maturana & Uribe 1974 out of the target’s canon, measured 7.5 unchanged (reverse 4.3 → 4.0); kept at 9.",
+  "references": [
+   {
+    "cite": "Data record, relationship 11 (justification and sources)",
+    "doi_or_url": "docs/data-review.md"
+   },
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "high",
+  "flags": [],
+  "remeasured": {
+   "date": "2026-10-15",
+   "blind_spots": [
+    3,
+    4
+   ],
+   "measured_before": 7.3,
+   "reverse_measured_before": 4.9,
+   "strength_before": 9
+  },
+  "remeasured_again": {
+   "date": "2026-10-15",
+   "change": "Varela, Maturana & Uribe 1974 out of the second-order cybernetics canon",
+   "measured_before": 7.5,
+   "reverse_measured_before": 4.3,
+   "strength_before": 9
+  }
+ },
+ {
+  "id": null,
+  "source": "Complexity Economics",
+  "target": "Complex Adaptive Systems",
+  "type": null,
+  "current_strength": null,
+  "measured": 5.0,
+  "reverse_measured": null,
+  "narrative": null,
+  "decision": {
+   "strength": null,
+   "direction": null,
+   "type": null,
+   "add": false
+  },
+  "year": null,
+  "transmitting_work": null,
+  "reasoning": "Reach 2.8 % (measured 5.0, at the background’s 90th percentile). Not added. The documented traffic between SFI’s economics programme and Holland’s CAS runs from CAS to economics (Holland & Miller 1991; classifier-system agents in the artificial stock market, Palmer et al. 1994), which the map carries through 7 and 67; no account found of CAS theory built on complexity economics. The reach plausibly reflects CAS’s management and social-science literature citing Arthur on increasing returns and path dependence. With shared people only it would be plausible grade, strength 5 at most.",
+  "references": [
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   },
+   {
+    "cite": "People record: John Holland, John Miller",
+    "doi_or_url": "src/data/people.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "would close the cycle Complex Adaptive Systems → Agent-Based Modelling → Complexity Economics → Complex Adaptive Systems"
+  ]
+ },
+ {
+  "id": null,
+  "source": "Agent-Based Modelling",
+  "target": "Complexity Science",
+  "type": null,
+  "current_strength": null,
+  "measured": 4.9,
+  "reverse_measured": null,
+  "narrative": null,
+  "decision": {
+   "strength": null,
+   "direction": null,
+   "type": null,
+   "add": false
+  },
+  "year": null,
+  "transmitting_work": null,
+  "reasoning": "Reach 2.6 % (measured 4.9). Not added. Agent-based modelling (from 1990) postdates complexity science’s founding, and its methods came into it from CAS and artificial life; the reach plausibly reflects complexity-science works using Schelling’s segregation model or Sugarscape as examples, which is use of a method, not a documented act on which the programme built. Strength 4–5 at most if documented.",
+  "references": [
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "would close the cycle Complexity Science → Complex Adaptive Systems → Agent-Based Modelling → Complexity Science",
+   "would give Complexity Science a seventh source (it has six)"
+  ]
+ },
+ {
+  "id": null,
+  "source": "Commons & Polycentric Governance",
+  "target": "Complex Adaptive Systems",
+  "type": null,
+  "current_strength": null,
+  "measured": 4.6,
+  "reverse_measured": null,
+  "narrative": null,
+  "decision": {
+   "strength": null,
+   "direction": null,
+   "type": null,
+   "add": false
+  },
+  "year": null,
+  "transmitting_work": null,
+  "reasoning": "Reach 2.0 % (measured 4.6). Not added. CAS theorists took up the commons as a problem – Levin 1999, *Fragile Dominion: Complexity and the Commons*; Levin et al. 2013 on social-ecological systems as complex adaptive systems – which is CAS applied to commons questions, not CAS built on Ostrom’s programme, and the two meet in resilience thinking (151, 63). The commons canon includes Hardin’s “The Tragedy of the Commons”, which plausibly carries much of the reach. Strength 4 at most.",
+  "references": [
+   {
+    "cite": "Citation reach, renormalised (2026-10-14)",
+    "doi_or_url": "WORK/importance/strength/renormalised.json"
+   },
+   {
+    "cite": "Levin 1999, Fragile Dominion: Complexity and the Commons (Perseus Books)",
+    "doi_or_url": "https://openlibrary.org/works/OL64846W"
+   },
+   {
+    "cite": "Levin et al. 2013, “Social-ecological systems as complex adaptive systems: modeling and policy implications”, Environ. Dev. Econ. 18:111",
+    "doi_or_url": "https://doi.org/10.1017/S1355770X12000460"
+   },
+   {
+    "cite": "Canon lists per programme",
+    "doi_or_url": "WORK/importance/biblio/canon.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "would close the cycle Complex Adaptive Systems → Agent-Based Modelling → Commons & Polycentric Governance → Complex Adaptive Systems"
+  ]
+ }
+]

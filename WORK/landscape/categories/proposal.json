@@ -1,0 +1,93 @@
+{
+ "proposal": {
+  "Cybernetics & Mind": [
+   1,
+   2,
+   3,
+   13,
+   14,
+   29,
+   12,
+   16,
+   18,
+   39,
+   53,
+   34,
+   59
+  ],
+  "Systems Science & Practice": [
+   4,
+   5,
+   6,
+   37
+  ],
+  "Dynamics & Self-Organisation": [
+   20,
+   21,
+   8,
+   22,
+   24,
+   28,
+   17,
+   65
+  ],
+  "Complex Systems": [
+   7,
+   9,
+   10,
+   11,
+   26,
+   27,
+   33,
+   60,
+   64,
+   31,
+   30,
+   55,
+   58,
+   57
+  ],
+  "Social & Organisational Complexity": [
+   48,
+   49,
+   50,
+   51
+  ],
+  "Ecology & Earth Systems": [
+   32,
+   38,
+   42,
+   43,
+   63,
+   52,
+   54,
+   44
+  ],
+  "Symbiosis & Relational Ontologies": [
+   40,
+   41,
+   45,
+   46,
+   47,
+   62,
+   61,
+   56
+  ]
+ },
+ "weights": {
+  "influences": 0.4,
+  "citations": 0.1,
+  "people": 0.2,
+  "works": 0.1,
+  "topics": 0.15,
+  "overlap": 0.02,
+  "canon": 0.03
+ },
+ "binding": {
+  "Evolution": 1.5,
+  "Foundation": 1,
+  "Synthesis": 1,
+  "Application": 0.6,
+  "Critique": 0
+ }
+}

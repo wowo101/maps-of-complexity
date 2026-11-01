@@ -1,0 +1,5 @@
+# pnpm settings live here as of pnpm v10+. Single-project repo; the file exists only to
+# allow-list the dependency build scripts Astro needs (pnpm blocks them by default).
+allowBuilds:
+  esbuild: true
+  sharp: true

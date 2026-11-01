@@ -1,0 +1,94 @@
+name: Check, test and deploy
+
+# Every push and pull request is type-checked, tested and built. A push to main in the project's own
+# repository is then uploaded to the Cloudflare Pages project maps-of-complexity
+# (https://maps-of-complexity.pages.dev); a fork or a pull request never deploys.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  # Allow manual runs from the Actions tab.
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One run per branch at a time; a deployment in progress is not cancelled.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  PROJECT: maps-of-complexity
+  WRANGLER: wrangler@4.152.0
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check
+      - run: pnpm test
+
+  build:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v5
+        with:
+          # Keep in step with mise.toml; pnpm's version comes from package.json's packageManager.
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - uses: actions/upload-artifact@v7
+        with:
+          name: site
+          path: dist
+          if-no-files-found: error
+
+  # Only main in the project's repository publishes: a pull request, a fork or a manual run from
+  # another branch stops after the build.
+  deploy:
+    needs: build
+    if: github.repository == 'wowo101/maps-of-complexity' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment:
+      name: cloudflare-pages
+      url: https://maps-of-complexity.pages.dev
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - uses: actions/download-artifact@v8
+        with:
+          name: site
+          path: dist
+      # The first run creates the project with main as its production branch; a failed listing
+      # (a wrong token or account) stops the job here, and so does a project that was given
+      # another subdomain than maps-of-complexity.pages.dev (Pages subdomains are global).
+      - name: Create the Pages project if it is missing
+        run: |
+          listed() {
+            local projects
+            projects=$(npx --yes "$WRANGLER" pages project list --json) || exit 1
+            jq -e --arg p "$PROJECT" "$1" <<<"$projects" >/dev/null
+          }
+          if ! listed 'any(.[]; .["Project Name"] == $p)'; then
+            npx --yes "$WRANGLER" pages project create "$PROJECT" --production-branch=main
+          fi
+          listed 'any(.[]; .["Project Name"] == $p and (.["Project Domains"] | split(", ") | index($p + ".pages.dev")))' \
+            || { echo "$PROJECT does not serve $PROJECT.pages.dev"; exit 1; }
+      - name: Upload to Cloudflare Pages
+        run: npx --yes "$WRANGLER" pages deploy dist --project-name="$PROJECT" --branch=main --commit-hash="$GITHUB_SHA"

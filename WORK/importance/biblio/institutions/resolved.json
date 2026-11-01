@@ -1,0 +1,4209 @@
+[
+ {
+  "name": "Biological Computer Laboratory (BCL), University of Illinois",
+  "kind": "institute",
+  "founded": 1958,
+  "closed": 1976,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 1,
+    "share": 0.5
+   },
+   {
+    "id": 13,
+    "share": 0.5
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Biological Computer Laboratory\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "American Society for Cybernetics (ASC)",
+  "kind": "society",
+  "founded": 1964,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 1,
+    "share": 0.4
+   },
+   {
+    "id": 13,
+    "share": 0.6
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Ratio Club",
+  "kind": "society",
+  "founded": 1949,
+  "closed": 1958,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 1,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Cybernetics Society (UK)",
+  "kind": "society",
+  "founded": 1968,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 1,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "International Association for Cybernetics (Association Internationale de Cybernetique), Namur",
+  "kind": "society",
+  "founded": 1957,
+  "closed": 1998,
+  "country": "BE",
+  "programmes": [
+   {
+    "id": 1,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "World Organisation of Systems and Cybernetics (WOSC)",
+  "kind": "society",
+  "founded": 1969,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 1,
+    "share": 0.5
+   },
+   {
+    "id": 4,
+    "share": 0.25
+   },
+   {
+    "id": 5,
+    "share": 0.25
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Austrian Society for Cybernetic Studies (OSGK)",
+  "kind": "society",
+  "founded": 1969,
+  "closed": null,
+  "country": "AT",
+  "programmes": [
+   {
+    "id": 1,
+    "share": 0.7
+   },
+   {
+    "id": 4,
+    "share": 0.3
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "European Meetings on Cybernetics and Systems Research (EMCSR)",
+  "kind": "conference_series",
+  "founded": 1972,
+  "closed": null,
+  "country": "AT",
+  "programmes": [
+   {
+    "id": 1,
+    "share": 0.4
+   },
+   {
+    "id": 4,
+    "share": 0.3
+   },
+   {
+    "id": 5,
+    "share": 0.3
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Glushkov Institute of Cybernetics, Kyiv",
+  "kind": "institute",
+  "founded": 1962,
+  "closed": null,
+  "country": "UA",
+  "programmes": [
+   {
+    "id": 1,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "institution",
+  "institution_id": "I4210156878",
+  "openalex_name": "V.M. Glushkov Institute of Cybernetics",
+  "openalex_country": "UA",
+  "openalex_type": "facility",
+  "works_count": 3984,
+  "confidence": "high"
+ },
+ {
+  "name": "Max Planck Institute for Biological Cybernetics, Tuebingen",
+  "kind": "institute",
+  "founded": 1958,
+  "closed": null,
+  "country": "DE",
+  "programmes": [
+   {
+    "id": 1,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "institution",
+  "institution_id": "I4210112925",
+  "openalex_name": "Max Planck Institute for Biological Cybernetics",
+  "openalex_country": "DE",
+  "openalex_type": "facility",
+  "works_count": 12360,
+  "confidence": "high"
+ },
+ {
+  "name": "Kybernetik (journal), renamed Biological Cybernetics 1975",
+  "kind": "journal",
+  "founded": 1961,
+  "closed": 1975,
+  "country": "DE",
+  "programmes": [
+   {
+    "id": 1,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S4394735504"
+  ],
+  "openalex_name": "Kybernetik",
+  "works_count": 514,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Journal of Cybernetics / Cybernetics and Systems",
+  "kind": "journal",
+  "founded": 1971,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 1,
+    "share": 0.6
+   },
+   {
+    "id": 4,
+    "share": 0.4
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S117436046",
+   "S4210233685"
+  ],
+  "openalex_name": "Cybernetics & Systems",
+  "works_count": 2021,
+  "confidence": "high (ISSN)",
+  "note": "aliases are earlier or later titles held as separate OpenAlex sources"
+ },
+ {
+  "name": "Kybernetes",
+  "kind": "journal",
+  "founded": 1971,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 1,
+    "share": 0.6
+   },
+   {
+    "id": 4,
+    "share": 0.2
+   },
+   {
+    "id": 5,
+    "share": 0.2
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S168682784"
+  ],
+  "openalex_name": "Kybernetes",
+  "works_count": 6386,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Kibernetika / Cybernetics and Systems Analysis",
+  "kind": "journal",
+  "founded": 1965,
+  "closed": null,
+  "country": "UA",
+  "programmes": [
+   {
+    "id": 1,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S17910731"
+  ],
+  "openalex_name": "Cybernetics and Systems Analysis",
+  "works_count": 6730,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Cybernetics & Human Knowing",
+  "kind": "journal",
+  "founded": 1992,
+  "closed": null,
+  "country": "DK",
+  "programmes": [
+   {
+    "id": 13,
+    "share": 0.7
+   },
+   {
+    "id": 29,
+    "share": 0.3
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S933883312"
+  ],
+  "openalex_name": "Cybernetics & human knowing",
+  "works_count": 411,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Constructivist Foundations",
+  "kind": "journal",
+  "founded": 2005,
+  "closed": null,
+  "country": "BE",
+  "programmes": [
+   {
+    "id": 13,
+    "share": 0.5
+   },
+   {
+    "id": 29,
+    "share": 0.5
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S91348919"
+  ],
+  "openalex_name": "Constructivist Foundations",
+  "works_count": 991,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Heinz von Foerster Conferences, Vienna",
+  "kind": "conference_series",
+  "founded": 2003,
+  "closed": 2011,
+  "country": "AT",
+  "programmes": [
+   {
+    "id": 13,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Society for General Systems Research (SGSR)",
+  "kind": "society",
+  "founded": 1954,
+  "closed": 1988,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 4,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "International Society for the Systems Sciences (ISSS)",
+  "kind": "society",
+  "founded": 1988,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 5,
+    "share": 0.6
+   },
+   {
+    "id": 4,
+    "share": 0.4
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "General Systems (Yearbook of the SGSR)",
+  "kind": "journal",
+  "founded": 1956,
+  "closed": 1988,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 4,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S14116478"
+  ],
+  "openalex_name": "General systems",
+  "works_count": 5,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Behavioral Science (journal)",
+  "kind": "journal",
+  "founded": 1956,
+  "closed": 1997,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 4,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S4210175662"
+  ],
+  "openalex_name": "Behavioral Science",
+  "works_count": 4,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Systems Research / Systems Research and Behavioral Science",
+  "kind": "journal",
+  "founded": 1984,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 4,
+    "share": 0.4
+   },
+   {
+    "id": 5,
+    "share": 0.6
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S126013225",
+   "S181362308"
+  ],
+  "openalex_name": "Systems Research and Behavioral Science",
+  "works_count": 4589,
+  "confidence": "high (ISSN)",
+  "note": "aliases are earlier or later titles held as separate OpenAlex sources"
+ },
+ {
+  "name": "International Journal of General Systems",
+  "kind": "journal",
+  "founded": 1974,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 4,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S145553572"
+  ],
+  "openalex_name": "International Journal of General Systems",
+  "works_count": 2283,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Mental Health Research Institute, University of Michigan (general-systems era)",
+  "kind": "institute",
+  "founded": 1955,
+  "closed": 1967,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 4,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Mental Health Research Institute\" AND Michigan",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "International Federation for Systems Research (IFSR)",
+  "kind": "society",
+  "founded": 1980,
+  "closed": null,
+  "country": "AT",
+  "programmes": [
+   {
+    "id": 4,
+    "share": 0.5
+   },
+   {
+    "id": 5,
+    "share": 0.3
+   },
+   {
+    "id": 1,
+    "share": 0.2
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Bertalanffy Center for the Study of Systems Science (BCSSS), Vienna",
+  "kind": "institute",
+  "founded": 2004,
+  "closed": null,
+  "country": "AT",
+  "programmes": [
+   {
+    "id": 4,
+    "share": 0.6
+   },
+   {
+    "id": 5,
+    "share": 0.4
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "institution",
+  "institution_id": "I4210144089",
+  "openalex_name": "Bertalanffy Center for the Study of Systems Science",
+  "openalex_country": "AT",
+  "openalex_type": "other",
+  "works_count": 89,
+  "confidence": "high"
+ },
+ {
+  "name": "Department of Systems Science, SUNY Binghamton",
+  "kind": "institute",
+  "founded": 1976,
+  "closed": 1994,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 4,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Systems Science\" AND Binghamton",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Systems Science PhD Program, Portland State University",
+  "kind": "programme",
+  "founded": 1970,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 4,
+    "share": 0.6
+   },
+   {
+    "id": 5,
+    "share": 0.4
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Department of Systems Engineering / Department of Systems, Lancaster University",
+  "kind": "institute",
+  "founded": 1965,
+  "closed": 1999,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 5,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Department of Systems\" AND Lancaster",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Journal of Systems Engineering / Journal of Applied Systems Analysis (Lancaster)",
+  "kind": "journal",
+  "founded": 1969,
+  "closed": 1991,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 5,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "unresolved",
+  "why": "ISSN 0308-9541 not in OpenAlex; no source found by title"
+ },
+ {
+  "name": "Centre for Systems Studies, University of Hull",
+  "kind": "institute",
+  "founded": 1992,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 5,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Centre for Systems Studies\" AND Hull",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "United Kingdom Systems Society (UKSS)",
+  "kind": "society",
+  "founded": 1978,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 5,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Systems Practice / Systemic Practice and Action Research",
+  "kind": "journal",
+  "founded": 1988,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 5,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S69790668"
+  ],
+  "openalex_name": "Systemic Practice and Action Research",
+  "works_count": 1651,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "MIT Center for Organizational Learning",
+  "kind": "institute",
+  "founded": 1991,
+  "closed": 1997,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 5,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Center for Organizational Learning\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Society for Organizational Learning (SoL)",
+  "kind": "society",
+  "founded": 1997,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 5,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "MIT System Dynamics Group",
+  "kind": "institute",
+  "founded": 1956,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 6,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"System Dynamics\" AND (MIT OR \"Massachusetts Institute of Technology\")",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "System Dynamics Society",
+  "kind": "society",
+  "founded": 1983,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 6,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "International System Dynamics Conference",
+  "kind": "conference_series",
+  "founded": 1976,
+  "closed": null,
+  "country": "INT",
+  "programmes": [
+   {
+    "id": 6,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "System Dynamics Review",
+  "kind": "journal",
+  "founded": 1985,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 6,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S84101701"
+  ],
+  "openalex_name": "System Dynamics Review",
+  "works_count": 1125,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "System Dynamics Group, University of Bergen",
+  "kind": "institute",
+  "founded": 1971,
+  "closed": null,
+  "country": "NO",
+  "programmes": [
+   {
+    "id": 6,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"System Dynamics\" AND Bergen",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "International Master's and PhD programme in System Dynamics, Bergen",
+  "kind": "programme",
+  "founded": 1995,
+  "closed": null,
+  "country": "NO",
+  "programmes": [
+   {
+    "id": 6,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "European Master in System Dynamics (EMSD, Erasmus Mundus)",
+  "kind": "programme",
+  "founded": 2010,
+  "closed": null,
+  "country": "EU",
+  "programmes": [
+   {
+    "id": 6,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Department of Social Relations, Harvard",
+  "kind": "institute",
+  "founded": 1946,
+  "closed": 1972,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 14,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Social Relations\" AND Harvard",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Soziale Systeme. Zeitschrift fuer soziologische Theorie",
+  "kind": "journal",
+  "founded": 1995,
+  "closed": 2024,
+  "country": "DE",
+  "programmes": [
+   {
+    "id": 14,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S4210186908"
+  ],
+  "openalex_name": "Soziale Systeme",
+  "works_count": 601,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Niklas Luhmann - Theorie als Passion (Nachlass edition, Bielefeld)",
+  "kind": "institute",
+  "founded": 2015,
+  "closed": null,
+  "country": "DE",
+  "programmes": [
+   {
+    "id": 14,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Luhmann-Archiv\" OR (\"Niklas Luhmann\" AND Bielefeld)",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "ISA Research Committee on Sociocybernetics (RC51)",
+  "kind": "society",
+  "founded": 1980,
+  "closed": null,
+  "country": "INT",
+  "programmes": [
+   {
+    "id": 14,
+    "share": 0.4
+   },
+   {
+    "id": 13,
+    "share": 0.4
+   },
+   {
+    "id": 4,
+    "share": 0.2
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Journal of Sociocybernetics",
+  "kind": "journal",
+  "founded": 2000,
+  "closed": null,
+  "country": "INT",
+  "programmes": [
+   {
+    "id": 14,
+    "share": 0.4
+   },
+   {
+    "id": 13,
+    "share": 0.4
+   },
+   {
+    "id": 4,
+    "share": 0.2
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S4210237409"
+  ],
+  "openalex_name": "Journal of Sociocybernetics",
+  "works_count": 60,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Luhmann Conference, Inter-University Centre Dubrovnik",
+  "kind": "conference_series",
+  "founded": 2007,
+  "closed": null,
+  "country": "HR",
+  "programmes": [
+   {
+    "id": 14,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Antisubmarine Warfare Operations Research Group (ASWORG) / Operations Evaluation Group (OEG)",
+  "kind": "institute",
+  "founded": 1942,
+  "closed": 1962,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 37,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Operations Evaluation Group\" OR \"Antisubmarine Warfare Operations Research Group\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "RAND Corporation",
+  "kind": "institute",
+  "founded": 1948,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 37,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "institution",
+  "institution_id": "I1309849503",
+  "openalex_name": "RAND Corporation",
+  "openalex_country": "US",
+  "openalex_type": "nonprofit",
+  "works_count": 21546,
+  "confidence": "high"
+ },
+ {
+  "name": "Operational Research Club / Operational Research Society (UK)",
+  "kind": "society",
+  "founded": 1948,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 37,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Operations Research Society of America (ORSA)",
+  "kind": "society",
+  "founded": 1952,
+  "closed": 1995,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 37,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "The Institute of Management Sciences (TIMS)",
+  "kind": "society",
+  "founded": 1953,
+  "closed": 1995,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 37,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "INFORMS (Institute for Operations Research and the Management Sciences)",
+  "kind": "society",
+  "founded": 1995,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 37,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "International Federation of Operational Research Societies (IFORS)",
+  "kind": "society",
+  "founded": 1959,
+  "closed": null,
+  "country": "INT",
+  "programmes": [
+   {
+    "id": 37,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "IFORS International Conferences on Operational Research",
+  "kind": "conference_series",
+  "founded": 1957,
+  "closed": null,
+  "country": "INT",
+  "programmes": [
+   {
+    "id": 37,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Association of European Operational Research Societies (EURO) and EURO conferences",
+  "kind": "society",
+  "founded": 1975,
+  "closed": null,
+  "country": "EU",
+  "programmes": [
+   {
+    "id": 37,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "MIT Operations Research Center",
+  "kind": "institute",
+  "founded": 1953,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 37,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Operations Research Center\" AND (MIT OR \"Massachusetts Institute of Technology\")",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Office of the Assistant Secretary of Defense (Systems Analysis)",
+  "kind": "institute",
+  "founded": 1965,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 37,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Assistant Secretary of Defense\" AND \"Systems Analysis\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "International Institute for Applied Systems Analysis (IIASA)",
+  "kind": "institute",
+  "founded": 1972,
+  "closed": null,
+  "country": "AT",
+  "programmes": [
+   {
+    "id": 37,
+    "share": 0.7
+   },
+   {
+    "id": 5,
+    "share": 0.3
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "institution",
+  "institution_id": "I1317774081",
+  "openalex_name": "International Institute for Applied Systems Analysis",
+  "openalex_country": "AT",
+  "openalex_type": "nonprofit",
+  "works_count": 13927,
+  "confidence": "high"
+ },
+ {
+  "name": "Operations Research (journal)",
+  "kind": "journal",
+  "founded": 1952,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 37,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S125775545"
+  ],
+  "openalex_name": "Operations Research",
+  "works_count": 8505,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Management Science (journal)",
+  "kind": "journal",
+  "founded": 1954,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 37,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S33323087"
+  ],
+  "openalex_name": "Management Science",
+  "works_count": 13831,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Operational Research Quarterly / Journal of the Operational Research Society",
+  "kind": "journal",
+  "founded": 1950,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 37,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S169988927",
+   "S4210200307",
+   "S4210189869"
+  ],
+  "openalex_name": "Journal of the Operational Research Society",
+  "works_count": 15676,
+  "confidence": "high (ISSN)",
+  "note": "aliases are earlier or later titles held as separate OpenAlex sources"
+ },
+ {
+  "name": "Naval Research Logistics Quarterly / Naval Research Logistics",
+  "kind": "journal",
+  "founded": 1954,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 37,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S182666042",
+   "S160089246"
+  ],
+  "openalex_name": "Naval Research Logistics (NRL)",
+  "works_count": 2820,
+  "confidence": "high (ISSN)",
+  "note": "aliases are earlier or later titles held as separate OpenAlex sources"
+ },
+ {
+  "name": "European Journal of Operational Research",
+  "kind": "journal",
+  "founded": 1977,
+  "closed": null,
+  "country": "NL",
+  "programmes": [
+   {
+    "id": 37,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S103321696"
+  ],
+  "openalex_name": "European Journal of Operational Research",
+  "works_count": 24852,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Santa Fe Institute (SFI)",
+  "kind": "institute",
+  "founded": 1984,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 7,
+    "share": 0.35
+   },
+   {
+    "id": 9,
+    "share": 0.3
+   },
+   {
+    "id": 33,
+    "share": 0.15
+   },
+   {
+    "id": 10,
+    "share": 0.1
+   },
+   {
+    "id": 27,
+    "share": 0.05
+   },
+   {
+    "id": 11,
+    "share": 0.05
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "institution",
+  "institution_id": "I1308548392",
+  "openalex_name": "Santa Fe Institute",
+  "openalex_country": "US",
+  "openalex_type": "funder",
+  "works_count": 9759,
+  "confidence": "high"
+ },
+ {
+  "name": "SFI Complex Systems Summer School",
+  "kind": "conference_series",
+  "founded": 1988,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 7,
+    "share": 0.6
+   },
+   {
+    "id": 9,
+    "share": 0.4
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "New England Complex Systems Institute (NECSI)",
+  "kind": "institute",
+  "founded": 1996,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 7,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "institution",
+  "institution_id": "I80397470",
+  "openalex_name": "New England Complex Systems Institute",
+  "openalex_country": "US",
+  "openalex_type": "education",
+  "works_count": 334,
+  "confidence": "high"
+ },
+ {
+  "name": "International Conference on Complex Systems (ICCS, NECSI)",
+  "kind": "conference_series",
+  "founded": 1997,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 7,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Complex Systems Society (CSS)",
+  "kind": "society",
+  "founded": 2004,
+  "closed": null,
+  "country": "INT",
+  "programmes": [
+   {
+    "id": 7,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Conference on Complex Systems (ECCS/CCS)",
+  "kind": "conference_series",
+  "founded": 2004,
+  "closed": null,
+  "country": "INT",
+  "programmes": [
+   {
+    "id": 7,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Center for Complex Systems Research (CCSR), University of Illinois",
+  "kind": "institute",
+  "founded": 1986,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 7,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Center for Complex Systems Research\" AND Illinois",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Complex Systems (journal)",
+  "kind": "journal",
+  "founded": 1987,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 7,
+    "share": 0.6
+   },
+   {
+    "id": 26,
+    "share": 0.4
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S102748110"
+  ],
+  "openalex_name": "Complex Systems",
+  "works_count": 850,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Complexity (journal)",
+  "kind": "journal",
+  "founded": 1995,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 7,
+    "share": 0.7
+   },
+   {
+    "id": 9,
+    "share": 0.3
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S207319443"
+  ],
+  "openalex_name": "Complexity",
+  "works_count": 7897,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Advances in Complex Systems",
+  "kind": "journal",
+  "founded": 1998,
+  "closed": null,
+  "country": "SG",
+  "programmes": [
+   {
+    "id": 7,
+    "share": 0.7
+   },
+   {
+    "id": 10,
+    "share": 0.3
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S107361000"
+  ],
+  "openalex_name": "Advances in Complex Systems",
+  "works_count": 2050,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Journal of Physics: Complexity",
+  "kind": "journal",
+  "founded": 2020,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 7,
+    "share": 0.6
+   },
+   {
+    "id": 10,
+    "share": 0.4
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S4210184083"
+  ],
+  "openalex_name": "Journal of Physics Complexity",
+  "works_count": 469,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Max Planck Institute for the Physics of Complex Systems, Dresden",
+  "kind": "institute",
+  "founded": 1993,
+  "closed": null,
+  "country": "DE",
+  "programmes": [
+   {
+    "id": 7,
+    "share": 0.4
+   },
+   {
+    "id": 8,
+    "share": 0.3
+   },
+   {
+    "id": 22,
+    "share": 0.3
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "institution",
+  "institution_id": "I4210111875",
+  "openalex_name": "Max Planck Institute for the Physics of Complex Systems",
+  "openalex_country": "DE",
+  "openalex_type": "facility",
+  "works_count": 10075,
+  "confidence": "high"
+ },
+ {
+  "name": "Complexity Science Hub Vienna (CSH)",
+  "kind": "institute",
+  "founded": 2016,
+  "closed": null,
+  "country": "AT",
+  "programmes": [
+   {
+    "id": 7,
+    "share": 0.6
+   },
+   {
+    "id": 10,
+    "share": 0.2
+   },
+   {
+    "id": 33,
+    "share": 0.2
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "institution",
+  "institution_id": "I4210112164",
+  "openalex_name": "Complexity Science Hub",
+  "openalex_country": "AT",
+  "openalex_type": "nonprofit",
+  "works_count": 2317,
+  "confidence": "high"
+ },
+ {
+  "name": "Institut des Systemes Complexes de Paris Ile-de-France (ISC-PIF)",
+  "kind": "institute",
+  "founded": 2005,
+  "closed": null,
+  "country": "FR",
+  "programmes": [
+   {
+    "id": 7,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "institution",
+  "institution_id": "I4403386758",
+  "openalex_name": "Institut des Systèmes Complexes Paris Île-de-France",
+  "openalex_country": "FR",
+  "openalex_type": "facility",
+  "works_count": 663,
+  "confidence": "medium (name differs in form)"
+ },
+ {
+  "name": "Institut Rhonalpin des Systemes Complexes (IXXI), Lyon",
+  "kind": "institute",
+  "founded": 2006,
+  "closed": null,
+  "country": "FR",
+  "programmes": [
+   {
+    "id": 7,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "institution",
+  "institution_id": "I4405253471",
+  "openalex_name": "Institut Rhônalpin des Systèmes Complexes",
+  "openalex_country": "FR",
+  "openalex_type": "facility",
+  "works_count": 601,
+  "confidence": "high"
+ },
+ {
+  "name": "Center for the Study of Complex Systems (CSCS), University of Michigan",
+  "kind": "institute",
+  "founded": 1999,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 9,
+    "share": 0.6
+   },
+   {
+    "id": 7,
+    "share": 0.4
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Center for the Study of Complex Systems\" AND Michigan",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Northwestern Institute on Complex Systems (NICO)",
+  "kind": "institute",
+  "founded": 2004,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 7,
+    "share": 0.7
+   },
+   {
+    "id": 10,
+    "share": 0.3
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Northwestern Institute on Complex Systems\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Bristol Centre for Complexity Sciences (BCCS)",
+  "kind": "programme",
+  "founded": 2006,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 7,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Centre for Complexity Science, University of Warwick",
+  "kind": "institute",
+  "founded": 2007,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 7,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Centre for Complexity Science\" AND Warwick",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Center for Nonlinear Studies (CNLS), Los Alamos",
+  "kind": "institute",
+  "founded": 1980,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 8,
+    "share": 0.6
+   },
+   {
+    "id": 17,
+    "share": 0.2
+   },
+   {
+    "id": 7,
+    "share": 0.2
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Center for Nonlinear Studies\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Institute for Nonlinear Science, UC San Diego",
+  "kind": "institute",
+  "founded": 1986,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 8,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Institute for Nonlinear Science\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Dynamics Days (Europe, US)",
+  "kind": "conference_series",
+  "founded": 1980,
+  "closed": null,
+  "country": "INT",
+  "programmes": [
+   {
+    "id": 8,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Society for Chaos Theory in Psychology & Life Sciences (SCTPLS)",
+  "kind": "society",
+  "founded": 1991,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 8,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Nonlinear Dynamics, Psychology, and Life Sciences",
+  "kind": "journal",
+  "founded": 1997,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 8,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S190336160"
+  ],
+  "openalex_name": "Nonlinear Dynamics Psychology and Life Sciences",
+  "works_count": 168,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Physica D: Nonlinear Phenomena",
+  "kind": "journal",
+  "founded": 1980,
+  "closed": null,
+  "country": "NL",
+  "programmes": [
+   {
+    "id": 8,
+    "share": 0.6
+   },
+   {
+    "id": 17,
+    "share": 0.4
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S4210235043"
+  ],
+  "openalex_name": "Physica D Nonlinear Phenomena",
+  "works_count": 11411,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Nonlinearity",
+  "kind": "journal",
+  "founded": 1988,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 8,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S158842918"
+  ],
+  "openalex_name": "Nonlinearity",
+  "works_count": 5637,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "International Journal of Bifurcation and Chaos",
+  "kind": "journal",
+  "founded": 1991,
+  "closed": null,
+  "country": "SG",
+  "programmes": [
+   {
+    "id": 8,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S81011612"
+  ],
+  "openalex_name": "International Journal of Bifurcation and Chaos",
+  "works_count": 8617,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Chaos: An Interdisciplinary Journal of Nonlinear Science",
+  "kind": "journal",
+  "founded": 1991,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 8,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S187806540"
+  ],
+  "openalex_name": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+  "works_count": 9274,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Chaos, Solitons & Fractals",
+  "kind": "journal",
+  "founded": 1991,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 8,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S70718007"
+  ],
+  "openalex_name": "Chaos Solitons & Fractals",
+  "works_count": 18793,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Fractals",
+  "kind": "journal",
+  "founded": 1993,
+  "closed": null,
+  "country": "SG",
+  "programmes": [
+   {
+    "id": 8,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S204703277"
+  ],
+  "openalex_name": "Fractals",
+  "works_count": 4167,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Center for Statistical Mechanics (later Ilya Prigogine Center for Studies in Statistical Mechanics and Complex Systems), UT Austin",
+  "kind": "institute",
+  "founded": 1967,
+  "closed": 2006,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 17,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "(\"Center for Statistical Mechanics\" AND Texas) OR \"Prigogine Center\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "International Symposia on Synergetics, Schloss Elmau",
+  "kind": "conference_series",
+  "founded": 1972,
+  "closed": 1990,
+  "country": "DE",
+  "programmes": [
+   {
+    "id": 17,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Springer Series in Synergetics (book series)",
+  "kind": "journal",
+  "founded": 1977,
+  "closed": null,
+  "country": "DE",
+  "programmes": [
+   {
+    "id": 17,
+    "share": 0.7
+   },
+   {
+    "id": 8,
+    "share": 0.3
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S4210227470"
+  ],
+  "openalex_name": "Springer series in synergetics",
+  "works_count": 2268,
+  "confidence": "medium (title, no ISSN in the input)",
+  "note": null
+ },
+ {
+  "name": "Center for Complex Systems and Brain Sciences, Florida Atlantic University",
+  "kind": "institute",
+  "founded": 1985,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 17,
+    "share": 0.5
+   },
+   {
+    "id": 53,
+    "share": 0.3
+   },
+   {
+    "id": 7,
+    "share": 0.2
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Center for Complex Systems and Brain Sciences\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Journal of Non-Equilibrium Thermodynamics",
+  "kind": "journal",
+  "founded": 1976,
+  "closed": null,
+  "country": "DE",
+  "programmes": [
+   {
+    "id": 17,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S201183278"
+  ],
+  "openalex_name": "Journal of Non-Equilibrium Thermodynamics",
+  "works_count": 1775,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Phase Transitions (journal)",
+  "kind": "journal",
+  "founded": 1979,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 22,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S133935646"
+  ],
+  "openalex_name": "Phase Transitions",
+  "works_count": 4001,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Phase Transitions and Critical Phenomena (Domb-Green / Domb-Lebowitz series)",
+  "kind": "journal",
+  "founded": 1972,
+  "closed": 2001,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 22,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S4210237441"
+  ],
+  "openalex_name": "Phase transitions and critical phenomena",
+  "works_count": 30,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Program for Evolutionary Dynamics, Harvard",
+  "kind": "institute",
+  "founded": 2003,
+  "closed": 2021,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 31,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Program for Evolutionary Dynamics\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "International Conference on Genetic Algorithms (ICGA)",
+  "kind": "conference_series",
+  "founded": 1985,
+  "closed": 1997,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 9,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Complex Adaptive Systems Modeling (journal)",
+  "kind": "journal",
+  "founded": 2013,
+  "closed": 2020,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 9,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S3034459479"
+  ],
+  "openalex_name": "Complex Adaptive Systems Modeling",
+  "works_count": 94,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Workshop on Economics with Heterogeneous Interacting Agents (WEHIA)",
+  "kind": "conference_series",
+  "founded": 1996,
+  "closed": null,
+  "country": "INT",
+  "programmes": [
+   {
+    "id": 33,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Journal of Economic Interaction and Coordination",
+  "kind": "journal",
+  "founded": 2006,
+  "closed": null,
+  "country": "DE",
+  "programmes": [
+   {
+    "id": 33,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S146534985"
+  ],
+  "openalex_name": "Journal of Economic Interaction and Coordination",
+  "works_count": 504,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Econophysics Colloquium",
+  "kind": "conference_series",
+  "founded": 2005,
+  "closed": null,
+  "country": "INT",
+  "programmes": [
+   {
+    "id": 33,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Complexity Economics programme, INET Oxford",
+  "kind": "institute",
+  "founded": 2012,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 33,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Institute for New Economic Thinking\" AND Oxford",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "NetSci conference series",
+  "kind": "conference_series",
+  "founded": 2006,
+  "closed": null,
+  "country": "INT",
+  "programmes": [
+   {
+    "id": 10,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Network Science (journal)",
+  "kind": "journal",
+  "founded": 2013,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 10,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S2530642067"
+  ],
+  "openalex_name": "Network Science",
+  "works_count": 483,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Journal of Complex Networks",
+  "kind": "journal",
+  "founded": 2013,
+  "closed": null,
+  "country": "GB",
+  "programmes": [
+   {
+    "id": 10,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S2531583244"
+  ],
+  "openalex_name": "Journal of Complex Networks",
+  "works_count": 647,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Applied Network Science",
+  "kind": "journal",
+  "founded": 2016,
+  "closed": null,
+  "country": "DE",
+  "programmes": [
+   {
+    "id": 10,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S3035517252"
+  ],
+  "openalex_name": "Applied Network Science",
+  "works_count": 827,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Center for Complex Network Research (CCNR), Notre Dame then Northeastern",
+  "kind": "institute",
+  "founded": 2004,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 10,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Center for Complex Network Research\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Network Science Institute, Northeastern University",
+  "kind": "institute",
+  "founded": 2015,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 10,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Network Science Institute\" AND Northeastern",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "PhD in Network Science, Northeastern University",
+  "kind": "programme",
+  "founded": 2013,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 10,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Workshop in Political Theory and Policy Analysis (Ostrom Workshop), Indiana University",
+  "kind": "institute",
+  "founded": 1973,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 52,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Workshop in Political Theory and Policy Analysis\" OR \"Ostrom Workshop\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "International Association for the Study of the Commons (IASC; IASCP 1989-2006)",
+  "kind": "society",
+  "founded": 1989,
+  "closed": null,
+  "country": "INT",
+  "programmes": [
+   {
+    "id": 52,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "IASC global (biennial) conferences",
+  "kind": "conference_series",
+  "founded": 1990,
+  "closed": null,
+  "country": "INT",
+  "programmes": [
+   {
+    "id": 52,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "International Journal of the Commons",
+  "kind": "journal",
+  "founded": 2007,
+  "closed": null,
+  "country": "NL",
+  "programmes": [
+   {
+    "id": 52,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S2764545157"
+  ],
+  "openalex_name": "International Journal of the Commons",
+  "works_count": 687,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Center for the Study of Institutional Diversity / Center for Behavior, Institutions and the Environment, ASU",
+  "kind": "institute",
+  "founded": 2006,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 52,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Center for the Study of Institutional Diversity\" OR (\"Center for Behavior\" AND \"Arizona State\")",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "International Conference on Artificial Life (ALIFE), merged from 2018 into the annual Conference on Artificial Life",
+  "kind": "conference_series",
+  "founded": 1987,
+  "closed": null,
+  "country": "international",
+  "programmes": [
+   {
+    "id": 27,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S4306503192"
+  ],
+  "openalex_name": "Artificial Life Conference Proceedings",
+  "confidence": "medium (proceedings source by title)"
+ },
+ {
+  "name": "European Conference on Artificial Life (ECAL)",
+  "kind": "conference_series",
+  "founded": 1991,
+  "closed": 2018,
+  "country": "Europe",
+  "programmes": [
+   {
+    "id": 27,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S4306418309"
+  ],
+  "openalex_name": "European Conference on Artificial Life",
+  "confidence": "medium (proceedings source by title)"
+ },
+ {
+  "name": "International Society for Artificial Life (ISAL)",
+  "kind": "society",
+  "founded": 2001,
+  "closed": null,
+  "country": "international",
+  "programmes": [
+   {
+    "id": 27,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Artificial Life (journal)",
+  "kind": "journal",
+  "founded": 1993,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 27,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S2181302"
+  ],
+  "openalex_name": "Artificial Life",
+  "works_count": 1174,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Adaptive Behavior (journal)",
+  "kind": "journal",
+  "founded": 1992,
+  "closed": null,
+  "country": "UK/US",
+  "programmes": [
+   {
+    "id": 27,
+    "share": 0.8
+   },
+   {
+    "id": 29,
+    "share": 0.2
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S183337005"
+  ],
+  "openalex_name": "Adaptive Behavior",
+  "works_count": 977,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Simulation of Adaptive Behavior conference (SAB, From Animals to Animats)",
+  "kind": "conference_series",
+  "founded": 1990,
+  "closed": null,
+  "country": "international",
+  "programmes": [
+   {
+    "id": 27,
+    "share": 0.8
+   },
+   {
+    "id": 29,
+    "share": 0.2
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "International Symposium on Artificial Life and Robotics (AROB)",
+  "kind": "conference_series",
+  "founded": 1996,
+  "closed": null,
+  "country": "Japan",
+  "programmes": [
+   {
+    "id": 27,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Artificial Life and Robotics (journal)",
+  "kind": "journal",
+  "founded": 1997,
+  "closed": null,
+  "country": "Japan",
+  "programmes": [
+   {
+    "id": 27,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S104439334"
+  ],
+  "openalex_name": "Artificial Life and Robotics",
+  "works_count": 2149,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Workshops on Open-Ended Evolution (OEE1-OEE4)",
+  "kind": "conference_series",
+  "founded": 2015,
+  "closed": 2021,
+  "country": "international",
+  "programmes": [
+   {
+    "id": 27,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Journal of Cellular Automata",
+  "kind": "journal",
+  "founded": 2006,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 26,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S177762063"
+  ],
+  "openalex_name": "Journal of cellular automata",
+  "works_count": 183,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "ACRI, International Conference on Cellular Automata for Research and Industry",
+  "kind": "conference_series",
+  "founded": 1994,
+  "closed": null,
+  "country": "Europe",
+  "programmes": [
+   {
+    "id": 26,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "AUTOMATA, International Workshop on Cellular Automata and Discrete Complex Systems (IFIP WG 1.5)",
+  "kind": "conference_series",
+  "founded": 1995,
+  "closed": null,
+  "country": "international",
+  "programmes": [
+   {
+    "id": 26,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "NKS Summer School, later Wolfram Summer School",
+  "kind": "conference_series",
+  "founded": 2003,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 26,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Journal of Artificial Societies and Social Simulation (JASSS)",
+  "kind": "journal",
+  "founded": 1998,
+  "closed": null,
+  "country": "UK",
+  "programmes": [
+   {
+    "id": 11,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S131312518"
+  ],
+  "openalex_name": "Journal of Artificial Societies and Social Simulation",
+  "works_count": 1247,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "European Social Simulation Association (ESSA)",
+  "kind": "society",
+  "founded": 2003,
+  "closed": null,
+  "country": "Europe",
+  "programmes": [
+   {
+    "id": 11,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "SimSoc / ESSA conferences / Social Simulation Conference (SSC)",
+  "kind": "conference_series",
+  "founded": 1992,
+  "closed": null,
+  "country": "Europe",
+  "programmes": [
+   {
+    "id": 11,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Centre for Research in Social Simulation (CRESS), University of Surrey",
+  "kind": "institute",
+  "founded": 1997,
+  "closed": null,
+  "country": "UK",
+  "programmes": [
+   {
+    "id": 11,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Centre for Research in Social Simulation\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Computational Social Science Society of the Americas (CSSSA; CSSS, formerly NAACSOS)",
+  "kind": "society",
+  "founded": 2009,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 11,
+    "share": 0.8
+   },
+   {
+    "id": 49,
+    "share": 0.2
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "World Congress on Social Simulation (WCSS)",
+  "kind": "conference_series",
+  "founded": 2006,
+  "closed": null,
+  "country": "international",
+  "programmes": [
+   {
+    "id": 11,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "International Workshop on Active Inference (IWAI)",
+  "kind": "conference_series",
+  "founded": 2020,
+  "closed": null,
+  "country": "international",
+  "programmes": [
+   {
+    "id": 12,
+    "share": 0.9
+   },
+   {
+    "id": 16,
+    "share": 0.1
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Active Inference Institute (formerly Active Inference Lab)",
+  "kind": "institute",
+  "founded": 2022,
+  "closed": null,
+  "country": "US (online)",
+  "programmes": [
+   {
+    "id": 12,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Active Inference Institute\" OR \"Active Inference Lab\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Applied Active Inference Symposium (Active Inference Institute)",
+  "kind": "conference_series",
+  "founded": 2021,
+  "closed": null,
+  "country": "online",
+  "programmes": [
+   {
+    "id": 12,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Escuela Matríztica (Instituto de Formación Matríztica), Santiago",
+  "kind": "institute",
+  "founded": 2000,
+  "closed": null,
+  "country": "Chile",
+  "programmes": [
+   {
+    "id": 29,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "Matríztica OR Matriztica",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Phenomenology and the Cognitive Sciences (journal)",
+  "kind": "journal",
+  "founded": 2002,
+  "closed": null,
+  "country": "Netherlands",
+  "programmes": [
+   {
+    "id": 29,
+    "share": 1.0
+   }
+  ],
+  "dedication": 0.5,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S187602988"
+  ],
+  "openalex_name": "Phenomenology and the Cognitive Sciences",
+  "works_count": 1327,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Allen Discovery Center at Tufts University (Reading and Writing the Morphogenetic Code)",
+  "kind": "institute",
+  "founded": 2016,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 39,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Allen Discovery Center\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Institute for Computationally Designed Organisms (ICDO), UVM and Tufts",
+  "kind": "institute",
+  "founded": 2020,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 39,
+    "share": 0.8
+   },
+   {
+    "id": 27,
+    "share": 0.2
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Institute for Computationally Designed Organisms\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Dynamic Field Theory Summer School, Institut für Neuroinformatik, Bochum",
+  "kind": "conference_series",
+  "founded": 2009,
+  "closed": null,
+  "country": "Germany",
+  "programmes": [
+   {
+    "id": 53,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Resilience Alliance",
+  "kind": "society",
+  "founded": 1999,
+  "closed": null,
+  "country": "international",
+  "programmes": [
+   {
+    "id": 32,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Conservation Ecology, renamed Ecology and Society (journal)",
+  "kind": "journal",
+  "founded": 1997,
+  "closed": null,
+  "country": "Canada/US",
+  "programmes": [
+   {
+    "id": 32,
+    "share": 0.75
+   },
+   {
+    "id": 52,
+    "share": 0.15
+   },
+   {
+    "id": 43,
+    "share": 0.1
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S148307540",
+   "S149686788"
+  ],
+  "openalex_name": "Ecology and Society",
+  "works_count": 3341,
+  "confidence": "high (ISSN)",
+  "note": "aliases are earlier or later titles held as separate OpenAlex sources"
+ },
+ {
+  "name": "Stockholm Resilience Centre",
+  "kind": "institute",
+  "founded": 2007,
+  "closed": null,
+  "country": "Sweden",
+  "programmes": [
+   {
+    "id": 32,
+    "share": 0.6
+   },
+   {
+    "id": 43,
+    "share": 0.4
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "institution",
+  "institution_id": "I138595864",
+  "openalex_name": "Stockholm Resilience Centre",
+  "openalex_country": "SE",
+  "openalex_type": "education",
+  "works_count": 3752,
+  "confidence": "high"
+ },
+ {
+  "name": "International Science and Policy Conference on the Resilience of Social and Ecological Systems (Resilience 2008, 2011, 2014, 2017)",
+  "kind": "conference_series",
+  "founded": 2008,
+  "closed": null,
+  "country": "international",
+  "programmes": [
+   {
+    "id": 32,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Centre for Complex Systems in Transition (CST), Stellenbosch University",
+  "kind": "institute",
+  "founded": 2015,
+  "closed": 2020,
+  "country": "South Africa",
+  "programmes": [
+   {
+    "id": 32,
+    "share": 0.5
+   },
+   {
+    "id": 48,
+    "share": 0.5
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Centre for Complex Systems in Transition\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Ecological Modelling (journal)",
+  "kind": "journal",
+  "founded": 1975,
+  "closed": null,
+  "country": "Netherlands",
+  "programmes": [
+   {
+    "id": 38,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S88315673"
+  ],
+  "openalex_name": "Ecological Modelling",
+  "works_count": 12122,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "International Society for Ecological Modelling (ISEM)",
+  "kind": "society",
+  "founded": 1978,
+  "closed": null,
+  "country": "international (founded in Denmark)",
+  "programmes": [
+   {
+    "id": 38,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Institute of Radiation Ecology, then Institute of Ecology, University of Georgia",
+  "kind": "institute",
+  "founded": 1961,
+  "closed": 2001,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 38,
+    "share": 1.0
+   }
+  ],
+  "dedication": 0.6,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Institute of Radiation Ecology\" OR (\"Institute of Ecology\" AND Georgia)",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Symbiosis (journal)",
+  "kind": "journal",
+  "founded": 1985,
+  "closed": null,
+  "country": "Israel, later Netherlands",
+  "programmes": [
+   {
+    "id": 40,
+    "share": 1.0
+   }
+  ],
+  "dedication": 0.6,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S121779305"
+  ],
+  "openalex_name": "Symbiosis",
+  "works_count": 1361,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "International Society of Endocytobiology (ISE) and its international colloquia on endocytobiology and symbiosis",
+  "kind": "society",
+  "founded": 1980,
+  "closed": null,
+  "country": "international (German-led)",
+  "programmes": [
+   {
+    "id": 40,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "International Symbiosis Society (ISS) and its congresses",
+  "kind": "society",
+  "founded": 1996,
+  "closed": null,
+  "country": "international",
+  "programmes": [
+   {
+    "id": 40,
+    "share": 1.0
+   }
+  ],
+  "dedication": 0.6,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "International Conference on Holobionts",
+  "kind": "conference_series",
+  "founded": 2017,
+  "closed": null,
+  "country": "international",
+  "programmes": [
+   {
+    "id": 40,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Gaia Network (Gaia, the Society for Research and Education in Earth System Science), from 2001 the Geological Society's Earth System Science Specialist Group",
+  "kind": "society",
+  "founded": 1998,
+  "closed": 2001,
+  "country": "UK",
+  "programmes": [
+   {
+    "id": 41,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Gaia in Oxford meetings",
+  "kind": "conference_series",
+  "founded": 1994,
+  "closed": 1999,
+  "country": "UK",
+  "programmes": [
+   {
+    "id": 41,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Global Systems Institute, University of Exeter",
+  "kind": "institute",
+  "founded": 2018,
+  "closed": null,
+  "country": "UK",
+  "programmes": [
+   {
+    "id": 43,
+    "share": 0.6
+   },
+   {
+    "id": 41,
+    "share": 0.2
+   }
+  ],
+  "dedication": 0.7,
+  "dedicated_from": null,
+  "programmes_not_in_scope": [
+   42
+  ],
+  "method": "affiliation_text",
+  "affiliation_search": "\"Global Systems Institute\" AND Exeter",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Earth Commission (Future Earth)",
+  "kind": "institute",
+  "founded": 2019,
+  "closed": null,
+  "country": "international",
+  "programmes": [
+   {
+    "id": 43,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Earth Commission\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Global Tipping Points Conference, Exeter",
+  "kind": "conference_series",
+  "founded": 2022,
+  "closed": null,
+  "country": "UK",
+  "programmes": [
+   {
+    "id": 43,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "The Anthropocene Review (journal)",
+  "kind": "journal",
+  "founded": 2014,
+  "closed": null,
+  "country": "UK",
+  "programmes": [
+   {
+    "id": 43,
+    "share": 0.5
+   },
+   {
+    "id": 46,
+    "share": 0.2
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "programmes_not_in_scope": [
+   42
+  ],
+  "method": "source",
+  "source_ids": [
+   "S4210212405"
+  ],
+  "openalex_name": "The Anthropocene Review",
+  "works_count": 314,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Anthropocene Working Group (Subcommission on Quaternary Stratigraphy)",
+  "kind": "society",
+  "founded": 2009,
+  "closed": null,
+  "country": "international",
+  "programmes": [
+   {
+    "id": 43,
+    "share": 1.0
+   }
+  ],
+  "dedication": 0.5,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Human Ecology: An Interdisciplinary Journal",
+  "kind": "journal",
+  "founded": 1972,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 44,
+    "share": 1.0
+   }
+  ],
+  "dedication": 0.5,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S82712235"
+  ],
+  "openalex_name": "Human Ecology",
+  "works_count": 3071,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Anthropology and Environment Society (section of the American Anthropological Association)",
+  "kind": "society",
+  "founded": 1996,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 44,
+    "share": 0.5
+   },
+   {
+    "id": 46,
+    "share": 0.5
+   }
+  ],
+  "dedication": 0.5,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Centre de Sociologie de l'Innovation (CSI), École des Mines de Paris",
+  "kind": "institute",
+  "founded": 1967,
+  "closed": null,
+  "country": "France",
+  "programmes": [
+   {
+    "id": 45,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": 1982,
+  "method": "institution",
+  "institution_id": "I4210090425",
+  "openalex_name": "Centre de sociologie de l'innovation",
+  "openalex_country": "FR",
+  "openalex_type": "facility",
+  "works_count": 2246,
+  "confidence": "high"
+ },
+ {
+  "name": "médialab, Sciences Po",
+  "kind": "institute",
+  "founded": 2009,
+  "closed": null,
+  "country": "France",
+  "programmes": [
+   {
+    "id": 45,
+    "share": 1.0
+   }
+  ],
+  "dedication": 0.6,
+  "dedicated_from": null,
+  "method": "institution",
+  "institution_id": "I4405256168",
+  "openalex_name": "médialab Sciences Po",
+  "openalex_country": "FR",
+  "openalex_type": "facility",
+  "works_count": 1070,
+  "confidence": "high"
+ },
+ {
+  "name": "AURA, Aarhus University Research on the Anthropocene (Niels Bohr professorship of Anna Tsing)",
+  "kind": "institute",
+  "founded": 2013,
+  "closed": 2018,
+  "country": "Denmark",
+  "programmes": [
+   {
+    "id": 46,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Aarhus University Research on the Anthropocene\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Environmental Humanities (journal)",
+  "kind": "journal",
+  "founded": 2012,
+  "closed": null,
+  "country": "Australia, later US",
+  "programmes": [
+   {
+    "id": 46,
+    "share": 0.7
+   },
+   {
+    "id": 47,
+    "share": 0.3
+   }
+  ],
+  "dedication": 0.7,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S2764702281"
+  ],
+  "openalex_name": "Environmental Humanities",
+  "works_count": 526,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "COST Action IS1307 New Materialism: Networking European Scholarship on 'How Matter Comes to Matter'",
+  "kind": "society",
+  "founded": 2014,
+  "closed": 2018,
+  "country": "Europe",
+  "programmes": [
+   {
+    "id": 47,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Annual Conference on the New Materialisms",
+  "kind": "conference_series",
+  "founded": 2010,
+  "closed": null,
+  "country": "Europe",
+  "programmes": [
+   {
+    "id": 47,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Matter: Journal of New Materialist Research",
+  "kind": "journal",
+  "founded": 2020,
+  "closed": null,
+  "country": "Spain",
+  "programmes": [
+   {
+    "id": 47,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S4210201662"
+  ],
+  "openalex_name": "Matter Journal of New Materialist Research",
+  "works_count": 176,
+  "confidence": "medium (title, no ISSN in the input)",
+  "note": null
+ },
+ {
+  "name": "Emergence, later Emergence: Complexity and Organization (E:CO) (journal)",
+  "kind": "journal",
+  "founded": 1999,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 50,
+    "share": 0.6
+   },
+   {
+    "id": 48,
+    "share": 0.3
+   },
+   {
+    "id": 51,
+    "share": 0.1
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S4210228244"
+  ],
+  "openalex_name": "Emergence",
+  "works_count": 228,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Institute for the Study of Coherence and Emergence (ISCE)",
+  "kind": "institute",
+  "founded": 1999,
+  "closed": 2018,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 50,
+    "share": 0.7
+   },
+   {
+    "id": 48,
+    "share": 0.3
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Institute for the Study of Coherence and Emergence\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Complexity and Management Centre, University of Hertfordshire",
+  "kind": "institute",
+  "founded": 1995,
+  "closed": null,
+  "country": "UK",
+  "programmes": [
+   {
+    "id": 50,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Complexity and Management Centre\" OR \"Complexity and Management Center\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Doctor of Management (DMan), Hertfordshire Business School",
+  "kind": "programme",
+  "founded": 2000,
+  "closed": null,
+  "country": "UK",
+  "programmes": [
+   {
+    "id": 50,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Plexus Institute",
+  "kind": "institute",
+  "founded": 2001,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 50,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "institution",
+  "institution_id": "I4210108688",
+  "openalex_name": "Plexus Institute",
+  "openalex_country": "US",
+  "openalex_type": "nonprofit",
+  "works_count": 8,
+  "confidence": "high"
+ },
+ {
+  "name": "Centre for the Evaluation of Complexity Across the Nexus (CECAN)",
+  "kind": "institute",
+  "founded": 2016,
+  "closed": null,
+  "country": "UK",
+  "programmes": [
+   {
+    "id": 49,
+    "share": 0.6
+   },
+   {
+    "id": 11,
+    "share": 0.4
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Centre for the Evaluation of Complexity Across the Nexus\" OR CECAN",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "IBM Cynefin Centre for Organizational Complexity",
+  "kind": "institute",
+  "founded": 2002,
+  "closed": 2005,
+  "country": "UK/US (IBM)",
+  "programmes": [
+   {
+    "id": 51,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Cynefin Centre\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Cognitive Edge, renamed The Cynefin Company",
+  "kind": "institute",
+  "founded": 2005,
+  "closed": null,
+  "country": "UK/Singapore",
+  "programmes": [
+   {
+    "id": 51,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"Cognitive Edge\" OR \"Cynefin Company\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "Association pour la Pensée Complexe (APC), with the MCX programme (Réseau Intelligence de la Complexité)",
+  "kind": "society",
+  "founded": 1997,
+  "closed": null,
+  "country": "France",
+  "programmes": [
+   {
+    "id": 48,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Multiversidad Mundo Real Edgar Morin, Hermosillo",
+  "kind": "programme",
+  "founded": 2006,
+  "closed": null,
+  "country": "Mexico",
+  "programmes": [
+   {
+    "id": 48,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "IAS-Research Centre for Life, Mind and Society, University of the Basque Country (UPV/EHU)",
+  "kind": "institute",
+  "founded": 2007,
+  "closed": null,
+  "country": "Spain",
+  "programmes": [
+   {
+    "id": 29,
+    "share": 0.7
+   },
+   {
+    "id": 27,
+    "share": 0.3
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "affiliation_text",
+  "affiliation_search": "\"IAS-Research\"",
+  "confidence": "medium (no own OpenAlex institution; exact name in raw affiliation strings)"
+ },
+ {
+  "name": "International Society for Ecological Economics (ISEE)",
+  "kind": "society",
+  "founded": 1989,
+  "closed": null,
+  "country": null,
+  "programmes": [
+   {
+    "id": 63,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Ecological Economics (journal)",
+  "kind": "journal",
+  "founded": 1989,
+  "closed": null,
+  "country": "NL",
+  "programmes": [
+   {
+    "id": 63,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S136211407"
+  ],
+  "openalex_name": "Ecological Economics",
+  "works_count": 8934,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "International Society for Biosemiotic Studies (ISBS)",
+  "kind": "society",
+  "founded": 2005,
+  "closed": null,
+  "country": null,
+  "programmes": [
+   {
+    "id": 62,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Biosemiotics (journal)",
+  "kind": "journal",
+  "founded": 2008,
+  "closed": null,
+  "country": "NL",
+  "programmes": [
+   {
+    "id": 62,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S25965273"
+  ],
+  "openalex_name": "Biosemiotics",
+  "works_count": 653,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Journal of Biosemiotics",
+  "kind": "journal",
+  "founded": 2005,
+  "closed": 2006,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 62,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "unresolved",
+  "why": "ISSN None not in OpenAlex; no source found by title"
+ },
+ {
+  "name": "Gatherings in Biosemiotics",
+  "kind": "conference_series",
+  "founded": 2001,
+  "closed": null,
+  "country": null,
+  "programmes": [
+   {
+    "id": 62,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "no proceedings source",
+  "why": "no OpenAlex source for the series found by title"
+ },
+ {
+  "name": "Cultural Evolution Society",
+  "kind": "society",
+  "founded": 2016,
+  "closed": null,
+  "country": null,
+  "programmes": [
+   {
+    "id": 68,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Cliodynamics: The Journal of Quantitative History and Cultural Evolution",
+  "kind": "journal",
+  "founded": 2010,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 68,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S4210171126"
+  ],
+  "openalex_name": "Cliodynamics The Journal of Quantitative History and Cultural Evolution",
+  "works_count": 199,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "Sustainability Transitions Research Network (STRN)",
+  "kind": "society",
+  "founded": 2009,
+  "closed": null,
+  "country": null,
+  "programmes": [
+   {
+    "id": 72,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Environmental Innovation and Societal Transitions",
+  "kind": "journal",
+  "founded": 2011,
+  "closed": null,
+  "country": "NL",
+  "programmes": [
+   {
+    "id": 72,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S2764720322"
+  ],
+  "openalex_name": "Environmental Innovation and Societal Transitions",
+  "works_count": 1144,
+  "confidence": "high (ISSN)",
+  "note": null
+ },
+ {
+  "name": "PhysioNet, the Research Resource for Complex Physiologic Signals",
+  "kind": "programme",
+  "founded": 2000,
+  "closed": null,
+  "country": "US",
+  "programmes": [
+   {
+    "id": 71,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": null,
+  "status": "skipped",
+  "why": "no output to count"
+ },
+ {
+  "name": "Frontiers in Network Physiology",
+  "kind": "journal",
+  "founded": 2021,
+  "closed": null,
+  "country": "CH",
+  "programmes": [
+   {
+    "id": 71,
+    "share": 1.0
+   }
+  ],
+  "dedication": null,
+  "dedicated_from": null,
+  "method": "source",
+  "source_ids": [
+   "S4210233568"
+  ],
+  "openalex_name": "Frontiers in Network Physiology",
+  "works_count": 310,
+  "confidence": "high (ISSN)",
+  "note": null
+ }
+]

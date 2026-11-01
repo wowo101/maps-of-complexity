@@ -1,0 +1,3169 @@
+{
+ "\"dissipative structure\" OR \"dissipative structures\" OR synergetics OR \"slaving principle\" OR Brusselator OR (Prigogine AND (\"self-organization\" OR \"self-organisation\")) OR \"non-equilibrium self-organization\" OR \"nonequilibrium self-organization\"": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (Brusselator OR stemmed \"dissipative structure\" OR stemmed \"dissipative structures\" OR stemmed \"non-equilibrium self-organization\" OR stemmed \"nonequilibrium self-organization\" OR stemmed \"slaving principle\" OR synergetics OR (Prigogine AND (stemmed \"self-organisation\" OR stemmed \"self-organization\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3106559818",
+     "year": 1979,
+     "title": "Space experiments on dissipative structures",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "dissipative structures",
+      "space experiments",
+      "microgravity",
+      "self-organization",
+      "pattern formation"
+     ]
+    },
+    {
+     "id": "W1965345451",
+     "year": 1918,
+     "title": "RESTORATIVE EFFECT OF SALTS OF MAGNESIUM AND CALCIUM AFTER LETHAL DOSES OF SODIUM OXALATE",
+     "topic": "Poisoning and overdose treatments",
+     "field": "Medicine",
+     "keywords": [
+      "magnesium salts",
+      "calcium chloride",
+      "calcium oxalate precipitation",
+      "convulsions",
+      "intramuscular injection"
+     ]
+    },
+    {
+     "id": "W2409284803",
+     "year": 1966,
+     "title": "[Reciprocal innervation of directly and indirectly synergetic and antagonistic extrinsic muscles of the eye].",
+     "topic": "Ophthalmology and Eye Disorders",
+     "field": "Medicine",
+     "keywords": [
+      "reciprocal innervation",
+      "extraocular muscles",
+      "antagonist muscles",
+      "eye movements"
+     ]
+    },
+    {
+     "id": "W2332000308",
+     "year": 1970,
+     "title": "A combination of a PPAR-γ agonist and an angiotensin II receptor blocker attenuates proinflammatory signaling and stimulates expression of Smad7 in human peritoneal mesothelial cells",
+     "topic": "Dialysis and Renal Disease Management",
+     "field": "Medicine",
+     "keywords": [
+      "peritoneal mesothelial cells",
+      "peritoneal fibrosis",
+      "PPARγ agonists",
+      "angiotensin receptor blockers",
+      "losartan"
+     ]
+    },
+    {
+     "id": "W1972714551",
+     "year": 1972,
+     "title": "Light Scattering from Systems with Chemical Oscillations and Dissipative Structures",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "light scattering",
+      "chemical oscillations",
+      "dissipative structures",
+      "Lotka-Volterra model",
+      "oscillatory decay"
+     ]
+    },
+    {
+     "id": "W2081403826",
+     "year": 1975,
+     "title": "The synergetic enzyme theory of muscular contraction: A two-headed myosin model",
+     "topic": "Cardiomyopathy and Myosin Studies",
+     "field": "Medicine",
+     "keywords": [
+      "muscle contraction",
+      "myosin",
+      "cross-bridges",
+      "thin filament",
+      "thick filaments"
+     ]
+    },
+    {
+     "id": "W2064715820",
+     "year": 1962,
+     "title": "Investigation of the polymerization under pressure of some unsaturated cyclic hydrocarbons: Bicyclo-(2,2,1)-hept-2-ene, bicyclo-(2,2,1)-hepta-2,5-diene, and cycloheptatriene",
+     "topic": "Advanced Polymer Synthesis and Characterization",
+     "field": "Chemistry",
+     "keywords": [
+      "norbornene",
+      "norbornadiene",
+      "cycloheptatriene",
+      "supercapacitor electrodes",
+      "specific capacitance"
+     ]
+    },
+    {
+     "id": "W4405463875",
+     "year": 1977,
+     "title": "Multisteady state systems and dissipative structures in electrochemical kinetics",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "dissipative structures",
+      "electrochemical kinetics",
+      "electrochemical mechanism"
+     ]
+    },
+    {
+     "id": "W2567092346",
+     "year": 1978,
+     "title": "Synergetics: An Introduction – Nonequilibrium Phase Transitions and Self–Organisation in Physics, Chemistry and Biology",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "synergetics",
+      "self-organization",
+      "nonequilibrium phase transitions",
+      "Haken",
+      "macroscopic structure"
+     ]
+    },
+    {
+     "id": "W2315683226",
+     "year": 1966,
+     "title": "Some considerations on the use of lifting re-entry vehicles for synergetic maneuvers",
+     "topic": "Spacecraft Dynamics and Control",
+     "field": "Engineering",
+     "keywords": [
+      "reentry",
+      "reusable launch vehicles",
+      "aerodynamic lift",
+      "orbital maneuvers"
+     ]
+    },
+    {
+     "id": "W2119530408",
+     "year": 1979,
+     "title": "Computer simulation of chemical nucleation",
+     "topic": "Advanced Physical and Chemical Molecular Interactions",
+     "field": "Chemistry",
+     "keywords": [
+      "chemical instability",
+      "nonequilibrium phase transitions",
+      "dissipative structures",
+      "reactive molecular dynamics",
+      "first-order phase transition"
+     ]
+    },
+    {
+     "id": "W2501341016",
+     "year": 1977,
+     "title": "Development by Aminophenols III: a Kinetic Comparison with 1-Phenyl-3-Pyrazolidone",
+     "topic": "Photochemistry and Electron Transfer Studies",
+     "field": "Chemistry",
+     "keywords": [
+      "aminophenols",
+      "hydroquinone",
+      "induction period"
+     ]
+    },
+    {
+     "id": "W2007302155",
+     "year": 1968,
+     "title": "Dissipative Structures in Chemical Systems",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "dissipative structures",
+      "chemical instability",
+      "free diffusion",
+      "steady state stability",
+      "reaction kinetics"
+     ]
+    },
+    {
+     "id": "W2307936651",
+     "year": 1979,
+     "title": "Perturbation Theory of Self-Oscillating System with a Periodic Perturbation",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "self-oscillating systems",
+      "periodic perturbations",
+      "entrainment",
+      "limit cycle oscillations",
+      "Brusselator"
+     ]
+    },
+    {
+     "id": "W2312526637",
+     "year": 1972,
+     "title": "The struggle in Bangladesh",
+     "topic": "Bangladesh Politics, Society, and Development",
+     "field": "Social Sciences",
+     "keywords": [
+      "Bangladesh Liberation War",
+      "East Pakistan",
+      "West Pakistan",
+      "regional autonomy",
+      "US foreign policy"
+     ]
+    },
+    {
+     "id": "W2013443383",
+     "year": 1973,
+     "title": "Solitons and “Synacetics”",
+     "topic": "Nonlinear Waves and Solitons",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "solitons",
+      "Korteweg-de Vries equation",
+      "nonlinear lattices",
+      "shallow water waves",
+      "envelope solitons"
+     ]
+    },
+    {
+     "id": "W1978243208",
+     "year": 1973,
+     "title": "Kangro: Planck's Original Papers in Quantum Physics/Gould: Russian for the Mathematician/Haken: Synergetics/Marion: Physics/Wittern: Praktische Quantenmechanik/Morgan: Solid State Electronic Devices/Heptner: Magnetische und magnetinduktive Werkstoffprüfung",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "Max Planck",
+      "quantum mechanics",
+      "synergetics",
+      "classical mechanics"
+     ]
+    },
+    {
+     "id": "W2090201530",
+     "year": 1974,
+     "title": "The possibility of spontaneous resolution of enantiomers on a catalyst surface",
+     "topic": "Origins and Evolution of Life",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spontaneous resolution",
+      "enantiomers",
+      "asymmetric synthesis",
+      "stereospecificity",
+      "active site"
+     ]
+    },
+    {
+     "id": "W1995397995",
+     "year": 1977,
+     "title": "Self-Organization in Nonequilibrium Systems: From Dissipative Structures to Order through Fluctuations",
+     "topic": "Advanced Thermodynamics and Statistical Mechanics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organization",
+      "nonequilibrium systems",
+      "dissipative structures",
+      "nonequilibrium statistical mechanics"
+     ]
+    },
+    {
+     "id": "W4254538079",
+     "year": 1963,
+     "title": "1246. Longitudinal permeability in thin permalloy films",
+     "topic": "Magnetic properties of thin films",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "longitudinal permeability",
+      "magnetic permeability",
+      "soft magnetic materials",
+      "polyurethane elastomers",
+      "reactive compatibilization"
+     ]
+    },
+    {
+     "id": "W2964328696",
+     "year": 1978,
+     "title": "Stationary Dissipative Structures",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "dissipative structures",
+      "stationary states",
+      "self-organization",
+      "nonlinear dynamics",
+      "pattern formation"
+     ]
+    },
+    {
+     "id": "W1582412801",
+     "year": 1978,
+     "title": "Coupling between Diffusion and Chemical Reactions",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "diffusion-reaction coupling",
+      "self-organization",
+      "dissipative structures",
+      "concentration waves",
+      "reaction-diffusion systems"
+     ]
+    },
+    {
+     "id": "W1972348860",
+     "year": 1962,
+     "title": "On the Transformation of a Class of Boundary Value Problems into Initial Value Problems for Ordinary Differential Equations",
+     "topic": "Differential Equations and Boundary Problems",
+     "field": "Mathematics",
+     "keywords": [
+      "boundary value problems",
+      "initial value problems",
+      "transformation of differential equations",
+      "ordinary differential equations",
+      "group invariant solutions"
+     ]
+    },
+    {
+     "id": "W2411767753",
+     "year": 1976,
+     "title": "[Oscillations in the transepithelial electric potential and current under the influence of lithium].",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "transepithelial potential",
+      "lithium",
+      "sodium substitution",
+      "non-equilibrium thermodynamics",
+      "dissipative structures"
+     ]
+    },
+    {
+     "id": "W4246038777",
+     "year": 1973,
+     "title": "The world chemical compnay",
+     "topic": "Globalization, Economics, and Policies",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "multinational corporations",
+      "chemical industry",
+      "global economy",
+      "international market integration",
+      "chemical companies"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (Brusselator OR stemmed \"dissipative structure\" OR stemmed \"dissipative structures\" OR stemmed \"non-equilibrium self-organization\" OR stemmed \"nonequilibrium self-organization\" OR stemmed \"slaving principle\" OR synergetics OR (Prigogine AND (stemmed \"self-organisation\" OR stemmed \"self-organization\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2072146843",
+     "year": 1999,
+     "title": "Sponge-fishing, disease and farming in the Mediterranean Sea",
+     "topic": "Marine Sponges and Natural Products",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "sponge disease",
+      "Spongia",
+      "eutrophication control",
+      "fish cage farming",
+      "Mediterranean sponges"
+     ]
+    },
+    {
+     "id": "W2410707932",
+     "year": 1991,
+     "title": "[Synergetics--a possible hypothetical approach to better understanding of pathologic processes].",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "synergetics",
+      "self-organization",
+      "complex systems",
+      "pathogenesis",
+      "deterministic chaos"
+     ]
+    },
+    {
+     "id": "W1770633504",
+     "year": 1995,
+     "title": "Appendix notes",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "complexity",
+      "structural complexity",
+      "behavioral complexity",
+      "subjective complexity",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W2083147241",
+     "year": 1982,
+     "title": "Technology transfer in snow control engineering",
+     "topic": "Research, Science, and Academia",
+     "field": "Decision Sciences",
+     "keywords": [
+      "technology transfer",
+      "snow fences",
+      "road design",
+      "research-practice collaboration",
+      "snow removal"
+     ]
+    },
+    {
+     "id": "W2504861157",
+     "year": 1990,
+     "title": "From laser physics to synergetics and pattern recognition",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "laser physics",
+      "synergetics",
+      "pattern recognition"
+     ]
+    },
+    {
+     "id": "W2096734129",
+     "year": 1992,
+     "title": "The dependence of animal evolution on geotectonic stages and the 2n model",
+     "topic": "Earth Systems and Cosmic Evolution",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "animal evolution",
+      "synergetics",
+      "species extinction",
+      "Pythagoras",
+      "Plato"
+     ]
+    },
+    {
+     "id": "W348415297",
+     "year": 1987,
+     "title": "Small Fluctuations from the Homogeneous Steady State",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "homogeneous steady state",
+      "small fluctuations",
+      "negative differential resistance",
+      "current filaments",
+      "electric field domains"
+     ]
+    },
+    {
+     "id": "W3116280725",
+     "year": 1996,
+     "title": "Possible model for the formation of dissipative structures in epitaxial crystallization of III-V compounds",
+     "topic": "Solidification and crystal growth phenomena",
+     "field": "Materials Science",
+     "keywords": [
+      "dissipative structures",
+      "epitaxial crystallization",
+      "III-V semiconductors",
+      "crystal growth",
+      "pattern formation"
+     ]
+    },
+    {
+     "id": "W2015928495",
+     "year": 1999,
+     "title": "Erosion–corrosion of thermal-sprayed nylon coatings",
+     "topic": "Erosion and Abrasive Machining",
+     "field": "Environmental Science",
+     "keywords": [
+      "erosion-corrosion",
+      "thermal spray coatings",
+      "nylon 1010",
+      "SiC whisker reinforcement",
+      "alumina particles"
+     ]
+    },
+    {
+     "id": "W2362262401",
+     "year": 1998,
+     "title": "Study of the Effects of Low-Dose Radiation and rhEGF on Growth of Cultured Human Epithelial Cells",
+     "topic": "Effects of Radiation Exposure",
+     "field": "Medicine",
+     "keywords": [
+      "low-dose radiation",
+      "recombinant human epidermal growth factor",
+      "human epithelial cells",
+      "cell growth stimulation",
+      "synergistic effect"
+     ]
+    },
+    {
+     "id": "W2187491303",
+     "year": 1993,
+     "title": "FIELD DEPENDENT MICROWAVE ABSORPTION IN BI-BASED HIGH-Tc SUPERCONIIUG TORS WITH THE PARAMAGNETIC MEISSNER EFFECT",
+     "topic": "Physics of Superconductivity and Magnetism",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "high-temperature superconductors",
+      "YBa2Cu3O7-δ",
+      "microwave absorption",
+      "paramagnetic Meissner effect",
+      "Jahn-Teller transition"
+     ]
+    },
+    {
+     "id": "W1617372833",
+     "year": 1988,
+     "title": "Topological Approach to Problems of Vortex Dynamics and Turbulence",
+     "topic": "Fluid Dynamics and Turbulent Flows",
+     "field": "Engineering",
+     "keywords": [
+      "Euler flow",
+      "vortex dynamics",
+      "turbulent flow",
+      "relaxation techniques",
+      "coherent structures"
+     ]
+    },
+    {
+     "id": "W2395193059",
+     "year": 1996,
+     "title": "Population-based differences in thyrotropin and thyroxine distributions in healthy newborns revealing results from independent reagent evaluation.",
+     "topic": "Thyroid Disorders and Treatments",
+     "field": "Medicine",
+     "keywords": [
+      "thyroid-stimulating hormone",
+      "thyroxine",
+      "neonates",
+      "dried blood spots",
+      "population differences"
+     ]
+    },
+    {
+     "id": "W4233586359",
+     "year": 1981,
+     "title": "New Titles",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "nudibranchs",
+      "lysergic acid diethylamide",
+      "endocrine pharmacology",
+      "fisheries management",
+      "mechanical properties of biological materials"
+     ]
+    },
+    {
+     "id": "W824146086",
+     "year": 1999,
+     "title": "Pattern Formation Under Multiplicative Noise",
+     "topic": "stochastic dynamics and bifurcation",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "pattern formation",
+      "multiplicative noise",
+      "space-time fluctuations",
+      "dissipative structures"
+     ]
+    },
+    {
+     "id": "W2078461830",
+     "year": 1994,
+     "title": "A Hopf bifurcation with Robin boundary conditions",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "Hopf bifurcation",
+      "Robin boundary conditions",
+      "Brusselator",
+      "reaction-diffusion systems",
+      "periodic solutions"
+     ]
+    },
+    {
+     "id": "W208503389",
+     "year": 1999,
+     "title": "From Visual Perception to Decision Making: A Synergetic Approach",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "synergetics",
+      "complex systems",
+      "qualitative change",
+      "open systems",
+      "pattern formation"
+     ]
+    },
+    {
+     "id": "W2076349897",
+     "year": 1999,
+     "title": "Conformational transition of polystyrene chain near the critical point of N,N-dimethylformamide/cyclohexane mixed solvent system",
+     "topic": "Phase Equilibria and Thermodynamics",
+     "field": "Engineering",
+     "keywords": [
+      "polystyrene",
+      "critical points",
+      "conformational change",
+      "inherent viscosity",
+      "theta temperature"
+     ]
+    },
+    {
+     "id": "W3129495151",
+     "year": 1990,
+     "title": "Dissipative Structures and Weak Turbulence",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "weak turbulence",
+      "dissipative structures",
+      "temporal chaos",
+      "spatiotemporal chaos",
+      "envelope equations"
+     ]
+    },
+    {
+     "id": "W2060104054",
+     "year": 1987,
+     "title": "A Test for Synergetic Captodative Radical Stabilization",
+     "topic": "Chemical Reaction Mechanisms",
+     "field": "Chemistry",
+     "keywords": [
+      "ethane derivatives",
+      "substituent effects",
+      "anomeric effect"
+     ]
+    },
+    {
+     "id": "W100541373",
+     "year": 1984,
+     "title": "Synergetics and Dynamic Economic Models",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "synergetics",
+      "dynamic economic models",
+      "complex dynamical systems",
+      "general equilibrium",
+      "reaction mechanism"
+     ]
+    },
+    {
+     "id": "W4236103088",
+     "year": 1981,
+     "title": "Energetics of Beam Driven D-Cycle Plasmas",
+     "topic": "Magnetic confinement fusion research",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "deuterium fusion",
+      "neutral beam injection",
+      "fusion gain",
+      "ion concentration",
+      "reaction rate"
+     ]
+    },
+    {
+     "id": "W4243233724",
+     "year": 1990,
+     "title": "Book reviews",
+     "topic": "Vibration and Dynamic Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "vibration",
+      "continuous systems",
+      "asymptotic methods",
+      "synchrotron radiation",
+      "electron devices"
+     ]
+    },
+    {
+     "id": "W202722198",
+     "year": 1990,
+     "title": "Thermal Convection",
+     "topic": "Fluid Dynamics and Turbulent Flows",
+     "field": "Engineering",
+     "keywords": [
+      "Rayleigh-Bénard convection",
+      "marginal stability",
+      "nonlinear dynamics",
+      "dissipative structures",
+      "secondary instability"
+     ]
+    },
+    {
+     "id": "W2205728784",
+     "year": 1987,
+     "title": "The Synergetics of the Eye-Movements of REM Sleep",
+     "topic": "Sleep and Wakefulness Research",
+     "field": "Neuroscience",
+     "keywords": [
+      "REM sleep",
+      "eye movements",
+      "sleep stages",
+      "sleep physiology",
+      "synergetics"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (Brusselator OR stemmed \"dissipative structure\" OR stemmed \"dissipative structures\" OR stemmed \"non-equilibrium self-organization\" OR stemmed \"nonequilibrium self-organization\" OR stemmed \"slaving principle\" OR synergetics OR (Prigogine AND (stemmed \"self-organisation\" OR stemmed \"self-organization\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2792874636",
+     "year": 2017,
+     "title": "Synergetic control for three-tanks system: A comparison with the sliding mode control",
+     "topic": "Adaptive Control of Nonlinear Systems",
+     "field": "Engineering",
+     "keywords": [
+      "synergetic control",
+      "sliding mode control",
+      "chattering reduction",
+      "three-tank system",
+      "MIMO"
+     ]
+    },
+    {
+     "id": "W2386980860",
+     "year": 2016,
+     "title": "Microstructure and thermal properties of nanostructured gadolinia doped yttria-stabilized zirconia thermal barrier coatings produced by air plasma spraying",
+     "topic": "High-Temperature Coating Behaviors",
+     "field": "Engineering",
+     "keywords": [
+      "thermal barrier coatings",
+      "atmospheric plasma spraying",
+      "nanostructured coatings",
+      "microstructure",
+      "thermal conductivity"
+     ]
+    },
+    {
+     "id": "W4405769780",
+     "year": 2019,
+     "title": "SPEECH UNIVERSALS: ENERGETIC ESSENCE, REASONS OF GENERATION, RESEARCH METHODOLOGY",
+     "topic": "Linguistic research and analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "energetic model",
+      "communicative factors",
+      "situational communication",
+      "pragmatic communication",
+      "emotional communication"
+     ]
+    },
+    {
+     "id": "W4317759430",
+     "year": 2023,
+     "title": "CuInS2 Nanosheet Arrays with a MoS2 Heterojunction as a Photocathode for PEC Water Splitting",
+     "topic": "Advanced Photocatalysis Techniques",
+     "field": "Energy",
+     "keywords": [
+      "CdS",
+      "heterojunction",
+      "photocathodes",
+      "photoelectrochemical water splitting",
+      "solar hydrogen production"
+     ]
+    },
+    {
+     "id": "W4377696662",
+     "year": 2023,
+     "title": "Synergetic effect of site-controlled two-step Ca doping on magnetic and electrical properties of M-type strontium hexaferrites",
+     "topic": "Magnetic Properties and Synthesis of Ferrites",
+     "field": "Materials Science",
+     "keywords": [
+      "calcium doping",
+      "grain boundary diffusion",
+      "magnetocrystalline anisotropy",
+      "coercivity",
+      "remanent magnetization"
+     ]
+    },
+    {
+     "id": "W4407793386",
+     "year": 2025,
+     "title": "Molecular Insights into the Synergistic Inhibition of Microplastics-Derived Dissolved Organic Matter and Anions on the Transformation of Ferrihydrite",
+     "topic": "Iron oxide chemistry and applications",
+     "field": "Energy",
+     "keywords": [
+      "polystyrene",
+      "negative ions",
+      "phosphate",
+      "chloride",
+      "sulfate"
+     ]
+    },
+    {
+     "id": "W2039897520",
+     "year": 2004,
+     "title": "Role for tumor necrosis factor-α in UVB-induced conversion of 7-dehydrocholesterol to 1α,25-dihydroxyvitamin D3 in cultured keratinocytes",
+     "topic": "Vitamin D Research Studies",
+     "field": "Medicine",
+     "keywords": [
+      "TNF-α",
+      "UVB irradiation",
+      "7-dehydrocholesterol",
+      "1,25-dihydroxyvitamin D3",
+      "keratinocytes"
+     ]
+    },
+    {
+     "id": "W7161730862",
+     "year": 2026,
+     "title": "The category error at the heart of clinical medicine: Lyapunov divergence, fractal geometry, and the geometry of physiological complexity",
+     "topic": "Mathematical Dynamics and Fractals",
+     "field": "Mathematics",
+     "keywords": [
+      "Lyapunov spectrum",
+      "Kaplan-Yorke dimension",
+      "Grassberger-Procaccia algorithm",
+      "fractal dimension",
+      "heart rate variability"
+     ]
+    },
+    {
+     "id": "W2059209082",
+     "year": 2007,
+     "title": "Effects of Alcohols and Counterions on the Phase Behavior of 1-Octyl-3-methylimidazolium Chloride Aqueous Solution",
+     "topic": "Ionic liquids properties and applications",
+     "field": "Chemical Engineering",
+     "keywords": [
+      "1-octyl-3-methylimidazolium chloride",
+      "ternary systems",
+      "alcohol chemistry",
+      "counterions",
+      "lyotropic lamellar phase"
+     ]
+    },
+    {
+     "id": "W3136917671",
+     "year": 2021,
+     "title": "Synergetic effect of high Ni ratio and low oxygen defect interface zone of single crystals on the capacity retention of lithium rich layered oxides",
+     "topic": "Advancements in Battery Materials",
+     "field": "Engineering",
+     "keywords": [
+      "lithium-rich layered oxides",
+      "single crystals",
+      "polycrystalline cathodes",
+      "capacity retention",
+      "oxygen loss"
+     ]
+    },
+    {
+     "id": "W623499741",
+     "year": 2014,
+     "title": "Поиск смысла и идеалов бытия",
+     "topic": "Literacy, Media, and Education",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "synergetics",
+      "high school students",
+      "media education",
+      "film education",
+      "moral education"
+     ]
+    },
+    {
+     "id": "W3208113351",
+     "year": 2021,
+     "title": "Enhanced output of ZnO nanosheet-based piezoelectric nanogenerator with a novel device structure",
+     "topic": "Advanced Sensor and Energy Harvesting Materials",
+     "field": "Engineering",
+     "keywords": [
+      "piezoelectric nanogenerators",
+      "ZnO nanosheets",
+      "output voltage enhancement",
+      "aluminum substrate",
+      "hydrothermal synthesis"
+     ]
+    },
+    {
+     "id": "W3113832187",
+     "year": 2020,
+     "title": "Suppression of Dendritic Growth on Li Negative Electrode for All-Solid-State Rechargeable Battery",
+     "topic": "Advanced Battery Materials and Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "lithium dendrite suppression",
+      "lithium metal anode",
+      "all-solid-state lithium batteries",
+      "porous current collector",
+      "membrane filters"
+     ]
+    },
+    {
+     "id": "W1616237753",
+     "year": 2004,
+     "title": "Time-periodic forcing of Turing patterns in the Brusselator model",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "Turing patterns",
+      "Brusselator model",
+      "time-periodic forcing",
+      "reaction-diffusion systems",
+      "reaction kinetics"
+     ]
+    },
+    {
+     "id": "W3048948525",
+     "year": 2020,
+     "title": "Synergetic enhancement of surface reactions and charge separation over holey C3N4/TiO2 2D heterojunctions",
+     "topic": "Advanced Photocatalysis Techniques",
+     "field": "Energy",
+     "keywords": [
+      "photocatalytic hydrogen evolution",
+      "nanocrystalline TiO2",
+      "charge separation",
+      "surface reactions",
+      "porous nanosheets"
+     ]
+    },
+    {
+     "id": "W2908206518",
+     "year": 2019,
+     "title": "Interfacial Modification in Organic and Perovskite Solar Cells",
+     "topic": "Organic Electronics and Photovoltaics",
+     "field": "Engineering",
+     "keywords": [
+      "organic solar cells",
+      "perovskite solar cells",
+      "interface engineering",
+      "interfacial doping",
+      "biopolymers"
+     ]
+    },
+    {
+     "id": "W2586046732",
+     "year": 2017,
+     "title": "Neuroprotective effect of single-wall carbon nanotubes with built-in peroxidase-like activity against β-amyloid-induced neurotoxicity",
+     "topic": "Advanced Nanomaterials in Catalysis",
+     "field": "Materials Science",
+     "keywords": [
+      "single-walled carbon nanotubes",
+      "peroxidase-like activity",
+      "neurotoxicity",
+      "neuroprotection",
+      "Alzheimer's disease"
+     ]
+    },
+    {
+     "id": "W4399708129",
+     "year": 2024,
+     "title": "Synergetic Cu0 and Cu+ on the surface of Al2O3 support enhancing methanol steam reforming reaction",
+     "topic": "Catalysts for Methane Reforming",
+     "field": "Chemical Engineering",
+     "keywords": [
+      "methanol steam reforming",
+      "Cu-based catalysts",
+      "alumina support",
+      "hydrogen production",
+      "reverse water-gas shift reaction"
+     ]
+    },
+    {
+     "id": "W3154859756",
+     "year": 2021,
+     "title": "On the evolution of microstructure, texture and corrosion behavior of a hot-rolled and annealed AZ31 alloy",
+     "topic": "Magnesium Alloys: Properties and Applications",
+     "field": "Materials Science",
+     "keywords": [
+      "AZ31 magnesium alloy",
+      "hot rolling",
+      "annealing",
+      "microstructure evolution",
+      "deformation texture"
+     ]
+    },
+    {
+     "id": "W2939401933",
+     "year": 2019,
+     "title": "Synergetic Enhancement of Light-Matter Interaction by Nonlocality and Band Degeneracy in ZnO Thin Films",
+     "topic": "ZnO doping and properties",
+     "field": "Materials Science",
+     "keywords": [
+      "ZnO thin films",
+      "band degeneracy",
+      "light-matter interaction",
+      "ultrafast photophysics",
+      "transient grating spectroscopy"
+     ]
+    },
+    {
+     "id": "W7133348355",
+     "year": 2026,
+     "title": "Synergetic effects of inorganic sepiolite filler and electroactive polyaniline on the physical and charge transport properties of polyaniline-layered phosphonated PVA–sepiolite membranes",
+     "topic": "Fuel Cells and Related Materials",
+     "field": "Engineering",
+     "keywords": [
+      "sepiolite",
+      "polyaniline",
+      "polymer electrolyte membranes",
+      "proton exchange membranes",
+      "charge transport"
+     ]
+    },
+    {
+     "id": "W4412773330",
+     "year": 2025,
+     "title": "Enhanced FeNi nanoparticle-encapsulated carbon-graphite shells from sorghum straw and binder for efficient bifunctional oxygen electrocatalysts in DMFC and rechargeable zinc-air battery",
+     "topic": "Electrocatalysts for Energy Conversion",
+     "field": "Energy",
+     "keywords": [
+      "FeNi nanoparticles",
+      "sorghum straw",
+      "biomass-derived carbon",
+      "defective carbon",
+      "oxygen reduction reaction"
+     ]
+    },
+    {
+     "id": "W2915052552",
+     "year": 2019,
+     "title": "Interview with Tamim Asfour on “Anthropomatics: The State of the Art in Robotics and Challenges for Future Research”",
+     "topic": "Robot Manipulation and Learning",
+     "field": "Engineering",
+     "keywords": [
+      "humanoid robotics",
+      "sensorimotor control",
+      "cognitive architecture",
+      "human-robot interaction",
+      "grasping and manipulation"
+     ]
+    },
+    {
+     "id": "W2081856700",
+     "year": 2014,
+     "title": "A Taguchi Approach for the Synthesis Optimization of Metakaolin Based Geopolymers",
+     "topic": "Concrete and Cement Materials Research",
+     "field": "Engineering",
+     "keywords": [
+      "metakaolin-based geopolymer",
+      "Taguchi method",
+      "compressive strength",
+      "synthesis parameters",
+      "inorganic polymers"
+     ]
+    },
+    {
+     "id": "W2886401493",
+     "year": 2018,
+     "title": "Synergetic effects during co-pyrolysis of biomass and waste tire: A study on product distribution and reaction kinetics",
+     "topic": "Thermochemical Biomass Conversion Processes",
+     "field": "Engineering",
+     "keywords": [
+      "co-pyrolysis",
+      "biomass",
+      "waste tires",
+      "synergistic effect",
+      "product distribution"
+     ]
+    }
+   ]
+  }
+ },
+ "\"dissipative structure\" OR \"dissipative structures\" OR \"slaving principle\" OR Brusselator OR (synergetics AND (Haken OR \"order parameter\" OR \"order parameters\" OR \"self-organization\" OR \"self-organisation\" OR nonequilibrium OR \"non-equilibrium\")) OR ((\"self-organization\" OR \"self-organisation\") AND (Prigogine OR Haken OR nonequilibrium OR \"non-equilibrium\" OR \"far from equilibrium\" OR dissipative)) OR \"non-equilibrium self-organization\" OR \"nonequilibrium self-organization\"": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (Brusselator OR stemmed \"dissipative structure\" OR stemmed \"dissipative structures\" OR stemmed \"non-equilibrium self-organization\" OR stemmed \"nonequilibrium self-organization\" OR stemmed \"slaving principle\" OR (synergetics AND (Haken OR stemmed \"non-equilibrium\" OR stemmed \"order parameter\" OR stemmed \"order parameters\" OR stemmed \"self-organisation\" OR stemmed \"self-organization\" OR nonequilibrium)) OR ((Haken OR Prigogine OR stemmed \"far from equilibrium\" OR stemmed \"non-equilibrium\" OR dissipative OR nonequilibrium) AND (stemmed \"self-organisation\" OR stemmed \"self-organization\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3106559818",
+     "year": 1979,
+     "title": "Space experiments on dissipative structures",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "dissipative structures",
+      "space experiments",
+      "microgravity",
+      "self-organization",
+      "pattern formation"
+     ]
+    },
+    {
+     "id": "W1972714551",
+     "year": 1972,
+     "title": "Light Scattering from Systems with Chemical Oscillations and Dissipative Structures",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "light scattering",
+      "chemical oscillations",
+      "dissipative structures",
+      "Lotka-Volterra model",
+      "oscillatory decay"
+     ]
+    },
+    {
+     "id": "W4405463875",
+     "year": 1977,
+     "title": "Multisteady state systems and dissipative structures in electrochemical kinetics",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "dissipative structures",
+      "electrochemical kinetics",
+      "electrochemical mechanism"
+     ]
+    },
+    {
+     "id": "W2567092346",
+     "year": 1978,
+     "title": "Synergetics: An Introduction – Nonequilibrium Phase Transitions and Self–Organisation in Physics, Chemistry and Biology",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "synergetics",
+      "self-organization",
+      "nonequilibrium phase transitions",
+      "Haken",
+      "macroscopic structure"
+     ]
+    },
+    {
+     "id": "W2119530408",
+     "year": 1979,
+     "title": "Computer simulation of chemical nucleation",
+     "topic": "Advanced Physical and Chemical Molecular Interactions",
+     "field": "Chemistry",
+     "keywords": [
+      "chemical instability",
+      "nonequilibrium phase transitions",
+      "dissipative structures",
+      "reactive molecular dynamics",
+      "first-order phase transition"
+     ]
+    },
+    {
+     "id": "W2007302155",
+     "year": 1968,
+     "title": "Dissipative Structures in Chemical Systems",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "dissipative structures",
+      "chemical instability",
+      "free diffusion",
+      "steady state stability",
+      "reaction kinetics"
+     ]
+    },
+    {
+     "id": "W2307936651",
+     "year": 1979,
+     "title": "Perturbation Theory of Self-Oscillating System with a Periodic Perturbation",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "self-oscillating systems",
+      "periodic perturbations",
+      "entrainment",
+      "limit cycle oscillations",
+      "Brusselator"
+     ]
+    },
+    {
+     "id": "W1978243208",
+     "year": 1973,
+     "title": "Kangro: Planck's Original Papers in Quantum Physics/Gould: Russian for the Mathematician/Haken: Synergetics/Marion: Physics/Wittern: Praktische Quantenmechanik/Morgan: Solid State Electronic Devices/Heptner: Magnetische und magnetinduktive Werkstoffprüfung",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "Max Planck",
+      "quantum mechanics",
+      "synergetics",
+      "classical mechanics"
+     ]
+    },
+    {
+     "id": "W2090201530",
+     "year": 1974,
+     "title": "The possibility of spontaneous resolution of enantiomers on a catalyst surface",
+     "topic": "Origins and Evolution of Life",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spontaneous resolution",
+      "enantiomers",
+      "asymmetric synthesis",
+      "stereospecificity",
+      "active site"
+     ]
+    },
+    {
+     "id": "W1995397995",
+     "year": 1977,
+     "title": "Self-Organization in Nonequilibrium Systems: From Dissipative Structures to Order through Fluctuations",
+     "topic": "Advanced Thermodynamics and Statistical Mechanics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organization",
+      "nonequilibrium systems",
+      "dissipative structures",
+      "nonequilibrium statistical mechanics"
+     ]
+    },
+    {
+     "id": "W2964328696",
+     "year": 1978,
+     "title": "Stationary Dissipative Structures",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "dissipative structures",
+      "stationary states",
+      "self-organization",
+      "nonlinear dynamics",
+      "pattern formation"
+     ]
+    },
+    {
+     "id": "W1582412801",
+     "year": 1978,
+     "title": "Coupling between Diffusion and Chemical Reactions",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "diffusion-reaction coupling",
+      "self-organization",
+      "dissipative structures",
+      "concentration waves",
+      "reaction-diffusion systems"
+     ]
+    },
+    {
+     "id": "W1972348860",
+     "year": 1962,
+     "title": "On the Transformation of a Class of Boundary Value Problems into Initial Value Problems for Ordinary Differential Equations",
+     "topic": "Differential Equations and Boundary Problems",
+     "field": "Mathematics",
+     "keywords": [
+      "boundary value problems",
+      "initial value problems",
+      "transformation of differential equations",
+      "ordinary differential equations",
+      "group invariant solutions"
+     ]
+    },
+    {
+     "id": "W2411767753",
+     "year": 1976,
+     "title": "[Oscillations in the transepithelial electric potential and current under the influence of lithium].",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "transepithelial potential",
+      "lithium",
+      "sodium substitution",
+      "non-equilibrium thermodynamics",
+      "dissipative structures"
+     ]
+    },
+    {
+     "id": "W1969178605",
+     "year": 1975,
+     "title": "G. Nicolis and R. Leffever (Editors): Membranes, Dissipative Structures, and Evolution. Advances in Chemical Physics Vol. XXIX (Series Editors: I. Prigogine and Stuart A. Rice). John Wiley and Sons, New York‐London‐Sydney‐Toronto 1975, 390 Seiten, Preis: £ 13.00",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "membranes",
+      "dissipative structures",
+      "evolution",
+      "chemical physics",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W1970567655",
+     "year": 1978,
+     "title": "Stability analysis of dissipative structures in a nonlinear diffusion-reaction problem",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "dissipative structures",
+      "stability analysis",
+      "autocatalysis",
+      "topological degree",
+      "reaction-diffusion systems"
+     ]
+    },
+    {
+     "id": "W2078065262",
+     "year": 1975,
+     "title": "Reductive Perturbation Approach to Electrohydrodynamic Instabilities and Dissipative Structures in Liquid Crystals",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "electrohydrodynamic instability",
+      "nematic liquid crystals",
+      "reductive perturbation method",
+      "dissipative structures",
+      "1/f noise"
+     ]
+    },
+    {
+     "id": "W2125690898",
+     "year": 1967,
+     "title": "Water Control and Measurement on the Farm",
+     "topic": "Hydraulic flow and structures",
+     "field": "Engineering",
+     "keywords": [
+      "irrigation water control",
+      "open channel flow",
+      "closed irrigation system",
+      "discharge measurement",
+      "energy dissipation"
+     ]
+    },
+    {
+     "id": "W2056005528",
+     "year": 1969,
+     "title": "Mathematical Modeling and Fractal Clustering Algorithm in Online Shopping",
+     "topic": "Customer churn and segmentation",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "online shopping",
+      "fractal clustering",
+      "fractal dimension",
+      "dissipative structure theory",
+      "entropy theory"
+     ]
+    },
+    {
+     "id": "W2049971459",
+     "year": 1972,
+     "title": "Generation of Chemical Waves",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "chemical waves",
+      "chemical oscillations",
+      "malonic acid",
+      "cerium ions",
+      "bromate"
+     ]
+    },
+    {
+     "id": "W2963034743",
+     "year": 1978,
+     "title": "Review of the Theory of Dissipative Structures",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "dissipative structures",
+      "self-organization",
+      "nonlinear dynamics",
+      "pattern formation"
+     ]
+    },
+    {
+     "id": "W2034329114",
+     "year": 1973,
+     "title": "Membrane permeability change by aggregation of mobile glycoprotein units",
+     "topic": "Ion Transport and Channel Regulation",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "membrane permeability",
+      "ion transport",
+      "self-organization",
+      "membrane stability",
+      "ionic currents"
+     ]
+    },
+    {
+     "id": "W2150313602",
+     "year": 1978,
+     "title": "G. Nicolis und I. Prigogine: Self‐Organization in Nonequilibrium Systems. From Dissipative Structures to Order through Fluctuations. J. Wiley & Sons, New York, London, Sydney, Toronto 1977. 491 Seiten, Preis: £ 20.–, $ 34.–",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "self-organization",
+      "nonequilibrium systems",
+      "dissipative structures",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W288627848",
+     "year": 1979,
+     "title": "Mathematical Analysis of Artificial Enzymatically Active Membranes.",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "reaction-diffusion systems",
+      "dissipative structures",
+      "hysteresis",
+      "oscillations",
+      "wavefront propagation"
+     ]
+    },
+    {
+     "id": "W1586697502",
+     "year": 1971,
+     "title": "Lectures in Statistical Physics: From the Advanced School for Statistical Mechanics and Thermodynamics Austin, Texas, USA",
+     "topic": "Advanced Thermodynamics and Statistical Mechanics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "dissipative systems",
+      "transformation theory",
+      "kinetic theory of gases",
+      "general relativity",
+      "self-gravitating systems"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (Brusselator OR stemmed \"dissipative structure\" OR stemmed \"dissipative structures\" OR stemmed \"non-equilibrium self-organization\" OR stemmed \"nonequilibrium self-organization\" OR stemmed \"slaving principle\" OR (synergetics AND (Haken OR stemmed \"non-equilibrium\" OR stemmed \"order parameter\" OR stemmed \"order parameters\" OR stemmed \"self-organisation\" OR stemmed \"self-organization\" OR nonequilibrium)) OR ((Haken OR Prigogine OR stemmed \"far from equilibrium\" OR stemmed \"non-equilibrium\" OR dissipative OR nonequilibrium) AND (stemmed \"self-organisation\" OR stemmed \"self-organization\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2410707932",
+     "year": 1991,
+     "title": "[Synergetics--a possible hypothetical approach to better understanding of pathologic processes].",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "synergetics",
+      "self-organization",
+      "complex systems",
+      "pathogenesis",
+      "deterministic chaos"
+     ]
+    },
+    {
+     "id": "W1770633504",
+     "year": 1995,
+     "title": "Appendix notes",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "complexity",
+      "structural complexity",
+      "behavioral complexity",
+      "subjective complexity",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W348415297",
+     "year": 1987,
+     "title": "Small Fluctuations from the Homogeneous Steady State",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "homogeneous steady state",
+      "small fluctuations",
+      "negative differential resistance",
+      "current filaments",
+      "electric field domains"
+     ]
+    },
+    {
+     "id": "W3116280725",
+     "year": 1996,
+     "title": "Possible model for the formation of dissipative structures in epitaxial crystallization of III-V compounds",
+     "topic": "Solidification and crystal growth phenomena",
+     "field": "Materials Science",
+     "keywords": [
+      "dissipative structures",
+      "epitaxial crystallization",
+      "III-V semiconductors",
+      "crystal growth",
+      "pattern formation"
+     ]
+    },
+    {
+     "id": "W2187491303",
+     "year": 1993,
+     "title": "FIELD DEPENDENT MICROWAVE ABSORPTION IN BI-BASED HIGH-Tc SUPERCONIIUG TORS WITH THE PARAMAGNETIC MEISSNER EFFECT",
+     "topic": "Physics of Superconductivity and Magnetism",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "high-temperature superconductors",
+      "YBa2Cu3O7-δ",
+      "microwave absorption",
+      "paramagnetic Meissner effect",
+      "Jahn-Teller transition"
+     ]
+    },
+    {
+     "id": "W1617372833",
+     "year": 1988,
+     "title": "Topological Approach to Problems of Vortex Dynamics and Turbulence",
+     "topic": "Fluid Dynamics and Turbulent Flows",
+     "field": "Engineering",
+     "keywords": [
+      "Euler flow",
+      "vortex dynamics",
+      "turbulent flow",
+      "relaxation techniques",
+      "coherent structures"
+     ]
+    },
+    {
+     "id": "W4233586359",
+     "year": 1981,
+     "title": "New Titles",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "nudibranchs",
+      "lysergic acid diethylamide",
+      "endocrine pharmacology",
+      "fisheries management",
+      "mechanical properties of biological materials"
+     ]
+    },
+    {
+     "id": "W824146086",
+     "year": 1999,
+     "title": "Pattern Formation Under Multiplicative Noise",
+     "topic": "stochastic dynamics and bifurcation",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "pattern formation",
+      "multiplicative noise",
+      "space-time fluctuations",
+      "dissipative structures"
+     ]
+    },
+    {
+     "id": "W2078461830",
+     "year": 1994,
+     "title": "A Hopf bifurcation with Robin boundary conditions",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "Hopf bifurcation",
+      "Robin boundary conditions",
+      "Brusselator",
+      "reaction-diffusion systems",
+      "periodic solutions"
+     ]
+    },
+    {
+     "id": "W3129495151",
+     "year": 1990,
+     "title": "Dissipative Structures and Weak Turbulence",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "weak turbulence",
+      "dissipative structures",
+      "temporal chaos",
+      "spatiotemporal chaos",
+      "envelope equations"
+     ]
+    },
+    {
+     "id": "W4243233724",
+     "year": 1990,
+     "title": "Book reviews",
+     "topic": "Vibration and Dynamic Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "vibration",
+      "continuous systems",
+      "asymptotic methods",
+      "synchrotron radiation",
+      "electron devices"
+     ]
+    },
+    {
+     "id": "W202722198",
+     "year": 1990,
+     "title": "Thermal Convection",
+     "topic": "Fluid Dynamics and Turbulent Flows",
+     "field": "Engineering",
+     "keywords": [
+      "Rayleigh-Bénard convection",
+      "marginal stability",
+      "nonlinear dynamics",
+      "dissipative structures",
+      "secondary instability"
+     ]
+    },
+    {
+     "id": "W2361213576",
+     "year": 1998,
+     "title": "THE CHARACTER OF THE DISSIPATIVE STRUCTURE IN SELFPURIFICATION OF WATER BODY",
+     "topic": "Water Quality and Pollution Assessment",
+     "field": "Environmental Science",
+     "keywords": [
+      "self-purification",
+      "river water quality",
+      "dissipative structures",
+      "Streeter-Phelps model",
+      "biochemical oxygen demand"
+     ]
+    },
+    {
+     "id": "W2008832290",
+     "year": 1987,
+     "title": "Molecules, Dynamics, and Life. An Introduction to Self-Organization of Matter. Nonequilibrium Problems in the Physical Sciences and Biology. Volume IV. A. Babloyantz , I. Prigogine , G. NicolisComplex Systems-Operational Approaches in Neurobiology, Physics, and Computers. Proceedings of the International Symposium on Synergetics at Schloss Elmau, Bavaria, May 6-11, 1985. Herman Haken",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organization",
+      "nonequilibrium systems",
+      "synergetics",
+      "complex systems",
+      "molecular dynamics"
+     ]
+    },
+    {
+     "id": "W1973450337",
+     "year": 1980,
+     "title": "Unstable and Oscillatory Behaviour in Heterogeneous Catalysis",
+     "topic": "Catalytic Processes in Materials Science",
+     "field": "Materials Science",
+     "keywords": [
+      "hydrogen oxidation",
+      "CO oxidation",
+      "platinum catalysts",
+      "chemisorption",
+      "surface coverage"
+     ]
+    },
+    {
+     "id": "W2018421269",
+     "year": 1991,
+     "title": "A class of reaction-diffusion mechanisms which preferentially select striped patterns",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "reaction-diffusion systems",
+      "stripe patterns",
+      "pattern selection",
+      "Turing instability",
+      "slaving principle"
+     ]
+    },
+    {
+     "id": "W2089431285",
+     "year": 1999,
+     "title": "Variational criterion for dissipative structures dominated by coupled mechanisms",
+     "topic": "Granular flow and fluidized beds",
+     "field": "Engineering",
+     "keywords": [
+      "dissipative structures",
+      "bi-objective optimization",
+      "turbulent pipe flow",
+      "gas-solid fluidization"
+     ]
+    },
+    {
+     "id": "W19791290",
+     "year": 1992,
+     "title": "Application of Synergetics to Psychology",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "synergetics",
+      "perception",
+      "pattern recognition",
+      "learning",
+      "schizophrenia"
+     ]
+    },
+    {
+     "id": "W4393180286",
+     "year": 1981,
+     "title": "Experiments on Biogenesis",
+     "topic": "Origins and Evolution of Life",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "origin of life",
+      "biogenesis",
+      "self-replication",
+      "RNA template"
+     ]
+    },
+    {
+     "id": "W2043134892",
+     "year": 1997,
+     "title": "Phonon dissipative structures induced by microwave radiation in KEr(MoO4)2",
+     "topic": "Solid-state spectroscopy and crystallography",
+     "field": "Materials Science",
+     "keywords": [
+      "Jahn-Teller effect",
+      "structural phase transition",
+      "magnetic field-induced transition",
+      "Hopf bifurcation",
+      "threshold behavior"
+     ]
+    },
+    {
+     "id": "W2024841381",
+     "year": 1990,
+     "title": "Dissipative structures in a reaction-diffusion system",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "dissipative structures",
+      "reaction-diffusion systems",
+      "Brusselator model",
+      "transient analysis",
+      "steady-state instability"
+     ]
+    },
+    {
+     "id": "W2324131610",
+     "year": 1997,
+     "title": "Dissipative Structure of Polymer Solutions.",
+     "topic": "Rheology and Fluid Dynamics Studies",
+     "field": "Chemical Engineering",
+     "keywords": [
+      "dissipative structures",
+      "polymer solutions",
+      "polymer dynamics"
+     ]
+    },
+    {
+     "id": "W1979309580",
+     "year": 1991,
+     "title": "Global symmetry aspects of a compartmentalized reaction-diffusion system",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "reaction-diffusion systems",
+      "symmetry breaking",
+      "morphogenesis",
+      "self-organization",
+      "nonequilibrium phase transitions"
+     ]
+    },
+    {
+     "id": "W2048082584",
+     "year": 1999,
+     "title": "Cooperative structural effects in relaxing Pd-Er-H and Fe-C systems",
+     "topic": "Hydrogen Storage and Materials",
+     "field": "Materials Science",
+     "keywords": [
+      "Fe-C system",
+      "structural vibration",
+      "nonequilibrium dynamics",
+      "Mössbauer spectra",
+      "dynamical chaos"
+     ]
+    },
+    {
+     "id": "W1988481886",
+     "year": 1995,
+     "title": "Reaction-diffusion system with Brusselator kinetics: Control of a quasiperiodic route to chaos",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "reaction-diffusion systems",
+      "quasiperiodic route to chaos",
+      "torus doubling",
+      "chaos control",
+      "Poincaré map"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (Brusselator OR stemmed \"dissipative structure\" OR stemmed \"dissipative structures\" OR stemmed \"non-equilibrium self-organization\" OR stemmed \"nonequilibrium self-organization\" OR stemmed \"slaving principle\" OR (synergetics AND (Haken OR stemmed \"non-equilibrium\" OR stemmed \"order parameter\" OR stemmed \"order parameters\" OR stemmed \"self-organisation\" OR stemmed \"self-organization\" OR nonequilibrium)) OR ((Haken OR Prigogine OR stemmed \"far from equilibrium\" OR stemmed \"non-equilibrium\" OR dissipative OR nonequilibrium) AND (stemmed \"self-organisation\" OR stemmed \"self-organization\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4256701131",
+     "year": 2020,
+     "title": "SCHROEDINGER EQUATION USE FOR INVESTIGATIONS OF PHENOMENA TAKING PLACE IN PLASMA GENERATOR OF GLOW DISCHARGE",
+     "topic": "Plasma Diagnostics and Applications",
+     "field": "Engineering",
+     "keywords": [
+      "Schrödinger equation",
+      "glow discharge plasma",
+      "plasma generator",
+      "charged particle flow",
+      "ion energy distribution"
+     ]
+    },
+    {
+     "id": "W7161730862",
+     "year": 2026,
+     "title": "The category error at the heart of clinical medicine: Lyapunov divergence, fractal geometry, and the geometry of physiological complexity",
+     "topic": "Mathematical Dynamics and Fractals",
+     "field": "Mathematics",
+     "keywords": [
+      "Lyapunov spectrum",
+      "Kaplan-Yorke dimension",
+      "Grassberger-Procaccia algorithm",
+      "fractal dimension",
+      "heart rate variability"
+     ]
+    },
+    {
+     "id": "W1616237753",
+     "year": 2004,
+     "title": "Time-periodic forcing of Turing patterns in the Brusselator model",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "Turing patterns",
+      "Brusselator model",
+      "time-periodic forcing",
+      "reaction-diffusion systems",
+      "reaction kinetics"
+     ]
+    },
+    {
+     "id": "W3104590126",
+     "year": 2020,
+     "title": "Building a Case for Complexity Theory in the Construction of Art Education Curricula",
+     "topic": "Art Education and Development",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "complexity theory",
+      "art education",
+      "curriculum development",
+      "self-organization",
+      "bottom-up emergence"
+     ]
+    },
+    {
+     "id": "W2496214821",
+     "year": 2013,
+     "title": "Возможность формирования квантовых точек в тонких наноструктурированных аморфных пленках",
+     "topic": "Magnetic properties of thin films",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "quantum dots",
+      "amorphous films",
+      "nanocrystals",
+      "perpendicular magnetic anisotropy",
+      "explosive crystallization"
+     ]
+    },
+    {
+     "id": "W3031607032",
+     "year": 2010,
+     "title": "Prospects of use of system methodology in research of ethnopolitical processes",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "ethnopolitical processes",
+      "systems approach",
+      "synergetics",
+      "order parameter",
+      "ethnopolitical conflict"
+     ]
+    },
+    {
+     "id": "W2945287994",
+     "year": 2019,
+     "title": "P -Band Induced Self-Organization and Dynamics with Repulsively Driven Ultracold Atoms in an Optical Cavity",
+     "topic": "Cold Atom Physics and Bose-Einstein Condensates",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Bose-Einstein condensate",
+      "optical resonators",
+      "P-band",
+      "self-organization",
+      "driven-dissipative dynamics"
+     ]
+    },
+    {
+     "id": "W2910183730",
+     "year": 2019,
+     "title": "Modification of Mechanical Properties of High-Strength Titanium Alloys VT23 and VT23M Due to Impact-Oscillatory Loading",
+     "topic": "Titanium Alloys Microstructure and Properties",
+     "field": "Materials Science",
+     "keywords": [
+      "high-strength titanium alloys",
+      "mechanical properties",
+      "alpha-beta titanium alloys",
+      "sheet metal"
+     ]
+    },
+    {
+     "id": "W4368367961",
+     "year": 2023,
+     "title": "Turing‐Turing and Turing‐Hopf bifurcations in a general diffusive Brusselator model",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "Brusselator model",
+      "Turing instability",
+      "Turing-Hopf bifurcation",
+      "reaction-diffusion systems",
+      "Hopf bifurcation"
+     ]
+    },
+    {
+     "id": "W4250016092",
+     "year": 2011,
+     "title": "Stratified Constraint Satissfaction Networks in Synergetic Multi-Agent Simulations of Language Evolution",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "language evolution",
+      "multi-agent simulation",
+      "constraint satisfaction networks",
+      "self-organization",
+      "self-regulation"
+     ]
+    },
+    {
+     "id": "W1858150575",
+     "year": 2015,
+     "title": "The Evolution Research of Food Traceability System based on the Theory of the Coordination Theory",
+     "topic": "Food Supply Chain Traceability",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "food traceability systems",
+      "synergetics",
+      "coordination theory",
+      "food safety",
+      "food supply chain"
+     ]
+    },
+    {
+     "id": "W3001405376",
+     "year": 2019,
+     "title": "Application layer extension of system dissipative self-organization theory—example analysis of multi-living agent method",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organization",
+      "open complex giant systems"
+     ]
+    },
+    {
+     "id": "W2108220049",
+     "year": 2008,
+     "title": "Manufacturing information system evolution direction distinguishing model based on dissipative structure theory and gray relation entropy",
+     "topic": "Grey System Theory Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "manufacturing information systems",
+      "dissipative structure theory",
+      "product data model",
+      "product life cycle",
+      "CAPP system"
+     ]
+    },
+    {
+     "id": "W4414693260",
+     "year": 2025,
+     "title": "Retracted: Dynamic Heuristic Optimization in High-Order Runge–Kutta Schemes Using Reinforcement Learning and Genetic Algorithms",
+     "topic": "Numerical methods for differential equations",
+     "field": "Mathematics",
+     "keywords": [
+      "genetic algorithm",
+      "reinforcement learning",
+      "hybrid optimization",
+      "order conditions",
+      "time integration"
+     ]
+    },
+    {
+     "id": "W1970766346",
+     "year": 2009,
+     "title": "New Exact Solutions of the Brusselator Reaction Diffusion Model Using the Exp‐Function Method",
+     "topic": "Nonlinear Waves and Solitons",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "exact solutions",
+      "Exp-function method",
+      "soliton solutions",
+      "nonlinear reaction-diffusion equations",
+      "traveling wave solutions"
+     ]
+    },
+    {
+     "id": "W7154731193",
+     "year": 2026,
+     "title": "Structuristics: A Formal Field for the Study of Constructive and Decompositional Dynamics Across Domains, Substrates, and Scales",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "organizational structure",
+      "axiomatic systems",
+      "pigeonhole principle",
+      "organizational complexity",
+      "falsifiability"
+     ]
+    },
+    {
+     "id": "W2090005771",
+     "year": 2011,
+     "title": "Traveling-wave convection in colloids stratified by gravity",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "traveling-wave convection",
+      "colloidal mixtures",
+      "oscillatory convection",
+      "Rayleigh-Bénard convection",
+      "separation ratio"
+     ]
+    },
+    {
+     "id": "W4409203842",
+     "year": 2025,
+     "title": "OPTIMIZATION OF THE WORK OF HOLACRATIC TEAMS BASED ON PRINCIPLES OF SELF-ORGANIZATION",
+     "topic": "Corporate Management and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "holacracy",
+      "self-organization",
+      "project teams",
+      "synergetics",
+      "remote work"
+     ]
+    },
+    {
+     "id": "W3085923129",
+     "year": 2020,
+     "title": "Spatial localization and pattern formation in discrete optomechanical cavities and arrays",
+     "topic": "Mechanical and Optical Resonators",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "optomechanics",
+      "optomechanical arrays",
+      "mechanical resonators",
+      "spatial localization",
+      "pattern formation"
+     ]
+    },
+    {
+     "id": "W2359988340",
+     "year": 2015,
+     "title": "Research on Synergetic Management System for Cloud Service of Agri-product Logistics",
+     "topic": "Logistics and Infrastructure Analysis",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "cloud computing",
+      "synergetic management",
+      "self-organization mechanism",
+      "trust mechanisms",
+      "interest mechanism"
+     ]
+    },
+    {
+     "id": "W2380021058",
+     "year": 2011,
+     "title": "Enlightenment on the University High Level Sports Team's Management from Synergetics Theory",
+     "topic": "Physical Education and Sports Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "sports team management",
+      "non-equilibrium states",
+      "coordination mechanisms",
+      "management culture",
+      "management structure"
+     ]
+    },
+    {
+     "id": "W2940935948",
+     "year": 2019,
+     "title": "Revealing the nexus among energy-economy system with Haken model: Evidence from China's Beijing-Tianjin-Hebei region",
+     "topic": "Energy, Environment, Economic Growth",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "economic growth",
+      "energy consumption",
+      "decoupling index",
+      "Beijing-Tianjin-Hebei region",
+      "regional sustainability"
+     ]
+    },
+    {
+     "id": "W2984710472",
+     "year": 2019,
+     "title": "Dissipative Structure of Contact Interaction When Cutting Metals",
+     "topic": "Advanced machining processes and optimization",
+     "field": "Engineering",
+     "keywords": [
+      "dissipative structures",
+      "metal cutting",
+      "frictional interaction",
+      "cutting edge wear",
+      "nonequilibrium processes"
+     ]
+    },
+    {
+     "id": "W2753389638",
+     "year": 2017,
+     "title": "A conceptual and computational framework for modelling and understanding the non-equilibrium gene regulatory networks of mouse embryonic stem cells",
+     "topic": "Gene Regulatory Network Analysis",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "mouse embryonic stem cells",
+      "gene regulatory networks",
+      "stem cell fate determination",
+      "transcription factors",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W2116648102",
+     "year": 2003,
+     "title": "The Number of Autocatalytic Reactions in Systems of Oscillating Reaction",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "autocatalysis",
+      "chemical oscillations",
+      "Brusselator",
+      "Oregonator",
+      "positive feedback"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"dissipative structure\" OR \"dissipative structures\" OR \"slaving principle\" OR Brusselator OR (synergetics AND (Haken OR \"order parameter\" OR \"order parameters\" OR \"self-organization\" OR \"self-organisation\" OR nonequilibrium OR \"non-equilibrium\")) OR ((\"self-organization\" OR \"self-organisation\") AND (Prigogine OR Haken OR nonequilibrium OR \"non-equilibrium\" OR \"far from equilibrium\" OR dissipative)) OR \"non-equilibrium self-organization\" OR \"nonequilibrium self-organization\") NOT (\"energy dissipating structure\" OR \"energy dissipating structures\" OR \"heat dissipating structure\" OR \"heat dissipating structures\")": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has ((Brusselator OR stemmed \"dissipative structure\" OR stemmed \"dissipative structures\" OR stemmed \"non-equilibrium self-organization\" OR stemmed \"nonequilibrium self-organization\" OR stemmed \"slaving principle\" OR (synergetics AND (Haken OR stemmed \"non-equilibrium\" OR stemmed \"order parameter\" OR stemmed \"order parameters\" OR stemmed \"self-organisation\" OR stemmed \"self-organization\" OR nonequilibrium)) OR ((Haken OR Prigogine OR stemmed \"far from equilibrium\" OR stemmed \"non-equilibrium\" OR dissipative OR nonequilibrium) AND (stemmed \"self-organisation\" OR stemmed \"self-organization\"))) NOT (stemmed \"energy dissipating structure\" OR stemmed \"energy dissipating structures\" OR stemmed \"heat dissipating structure\" OR stemmed \"heat dissipating structures\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3106559818",
+     "year": 1979,
+     "title": "Space experiments on dissipative structures",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "dissipative structures",
+      "space experiments",
+      "microgravity",
+      "self-organization",
+      "pattern formation"
+     ]
+    },
+    {
+     "id": "W1972714551",
+     "year": 1972,
+     "title": "Light Scattering from Systems with Chemical Oscillations and Dissipative Structures",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "light scattering",
+      "chemical oscillations",
+      "dissipative structures",
+      "Lotka-Volterra model",
+      "oscillatory decay"
+     ]
+    },
+    {
+     "id": "W4405463875",
+     "year": 1977,
+     "title": "Multisteady state systems and dissipative structures in electrochemical kinetics",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "dissipative structures",
+      "electrochemical kinetics",
+      "electrochemical mechanism"
+     ]
+    },
+    {
+     "id": "W2007302155",
+     "year": 1968,
+     "title": "Dissipative Structures in Chemical Systems",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "dissipative structures",
+      "chemical instability",
+      "free diffusion",
+      "steady state stability",
+      "reaction kinetics"
+     ]
+    },
+    {
+     "id": "W2307936651",
+     "year": 1979,
+     "title": "Perturbation Theory of Self-Oscillating System with a Periodic Perturbation",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "self-oscillating systems",
+      "periodic perturbations",
+      "entrainment",
+      "limit cycle oscillations",
+      "Brusselator"
+     ]
+    },
+    {
+     "id": "W1978243208",
+     "year": 1973,
+     "title": "Kangro: Planck's Original Papers in Quantum Physics/Gould: Russian for the Mathematician/Haken: Synergetics/Marion: Physics/Wittern: Praktische Quantenmechanik/Morgan: Solid State Electronic Devices/Heptner: Magnetische und magnetinduktive Werkstoffprüfung",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "Max Planck",
+      "quantum mechanics",
+      "synergetics",
+      "classical mechanics"
+     ]
+    },
+    {
+     "id": "W2090201530",
+     "year": 1974,
+     "title": "The possibility of spontaneous resolution of enantiomers on a catalyst surface",
+     "topic": "Origins and Evolution of Life",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spontaneous resolution",
+      "enantiomers",
+      "asymmetric synthesis",
+      "stereospecificity",
+      "active site"
+     ]
+    },
+    {
+     "id": "W2964328696",
+     "year": 1978,
+     "title": "Stationary Dissipative Structures",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "dissipative structures",
+      "stationary states",
+      "self-organization",
+      "nonlinear dynamics",
+      "pattern formation"
+     ]
+    },
+    {
+     "id": "W1972348860",
+     "year": 1962,
+     "title": "On the Transformation of a Class of Boundary Value Problems into Initial Value Problems for Ordinary Differential Equations",
+     "topic": "Differential Equations and Boundary Problems",
+     "field": "Mathematics",
+     "keywords": [
+      "boundary value problems",
+      "initial value problems",
+      "transformation of differential equations",
+      "ordinary differential equations",
+      "group invariant solutions"
+     ]
+    },
+    {
+     "id": "W2411767753",
+     "year": 1976,
+     "title": "[Oscillations in the transepithelial electric potential and current under the influence of lithium].",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "transepithelial potential",
+      "lithium",
+      "sodium substitution",
+      "non-equilibrium thermodynamics",
+      "dissipative structures"
+     ]
+    },
+    {
+     "id": "W1969178605",
+     "year": 1975,
+     "title": "G. Nicolis and R. Leffever (Editors): Membranes, Dissipative Structures, and Evolution. Advances in Chemical Physics Vol. XXIX (Series Editors: I. Prigogine and Stuart A. Rice). John Wiley and Sons, New York‐London‐Sydney‐Toronto 1975, 390 Seiten, Preis: £ 13.00",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "membranes",
+      "dissipative structures",
+      "evolution",
+      "chemical physics",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W1970567655",
+     "year": 1978,
+     "title": "Stability analysis of dissipative structures in a nonlinear diffusion-reaction problem",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "dissipative structures",
+      "stability analysis",
+      "autocatalysis",
+      "topological degree",
+      "reaction-diffusion systems"
+     ]
+    },
+    {
+     "id": "W2150313602",
+     "year": 1978,
+     "title": "G. Nicolis und I. Prigogine: Self‐Organization in Nonequilibrium Systems. From Dissipative Structures to Order through Fluctuations. J. Wiley & Sons, New York, London, Sydney, Toronto 1977. 491 Seiten, Preis: £ 20.–, $ 34.–",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "self-organization",
+      "nonequilibrium systems",
+      "dissipative structures",
+      "nonlinear dynamics"
+     ]
+    },
+    {
+     "id": "W2078065262",
+     "year": 1975,
+     "title": "Reductive Perturbation Approach to Electrohydrodynamic Instabilities and Dissipative Structures in Liquid Crystals",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "electrohydrodynamic instability",
+      "nematic liquid crystals",
+      "reductive perturbation method",
+      "dissipative structures",
+      "1/f noise"
+     ]
+    },
+    {
+     "id": "W2056005528",
+     "year": 1969,
+     "title": "Mathematical Modeling and Fractal Clustering Algorithm in Online Shopping",
+     "topic": "Customer churn and segmentation",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "online shopping",
+      "fractal clustering",
+      "fractal dimension",
+      "dissipative structure theory",
+      "entropy theory"
+     ]
+    },
+    {
+     "id": "W2049971459",
+     "year": 1972,
+     "title": "Generation of Chemical Waves",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "chemical waves",
+      "chemical oscillations",
+      "malonic acid",
+      "cerium ions",
+      "bromate"
+     ]
+    },
+    {
+     "id": "W2963034743",
+     "year": 1978,
+     "title": "Review of the Theory of Dissipative Structures",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "dissipative structures",
+      "self-organization",
+      "nonlinear dynamics",
+      "pattern formation"
+     ]
+    },
+    {
+     "id": "W2034329114",
+     "year": 1973,
+     "title": "Membrane permeability change by aggregation of mobile glycoprotein units",
+     "topic": "Ion Transport and Channel Regulation",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "membrane permeability",
+      "ion transport",
+      "self-organization",
+      "membrane stability",
+      "ionic currents"
+     ]
+    },
+    {
+     "id": "W288627848",
+     "year": 1979,
+     "title": "Mathematical Analysis of Artificial Enzymatically Active Membranes.",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "reaction-diffusion systems",
+      "dissipative structures",
+      "hysteresis",
+      "oscillations",
+      "wavefront propagation"
+     ]
+    },
+    {
+     "id": "W1586697502",
+     "year": 1971,
+     "title": "Lectures in Statistical Physics: From the Advanced School for Statistical Mechanics and Thermodynamics Austin, Texas, USA",
+     "topic": "Advanced Thermodynamics and Statistical Mechanics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "dissipative systems",
+      "transformation theory",
+      "kinetic theory of gases",
+      "general relativity",
+      "self-gravitating systems"
+     ]
+    },
+    {
+     "id": "W2088306543",
+     "year": 1976,
+     "title": "Pattern formation in reacting and diffusing systems",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "pattern formation",
+      "dissipative structures",
+      "phase separation",
+      "boundary migration",
+      "singular perturbation analysis"
+     ]
+    },
+    {
+     "id": "W2415791201",
+     "year": 1979,
+     "title": "[Neuroendocrinological aspects of recognition of ovarian tumors as dissipative structures].",
+     "topic": "Ovarian cancer diagnosis and treatment",
+     "field": "Medicine",
+     "keywords": [
+      "ovarian neoplasms",
+      "dissipative structures",
+      "neuroendocrinology",
+      "tumor recognition"
+     ]
+    },
+    {
+     "id": "W2017930265",
+     "year": 1974,
+     "title": "Dissipative Structures, Catastrophes, and Pattern Formation: A Bifurcation Analysis",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "dissipative structures",
+      "chemical reaction-diffusion systems",
+      "pattern formation",
+      "bifurcation analysis",
+      "stability of solutions"
+     ]
+    },
+    {
+     "id": "W2013665291",
+     "year": 1976,
+     "title": "Periodic solutions to systems of reaction-diffusion equations",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "reaction-diffusion systems",
+      "periodic solutions",
+      "dissipative structures",
+      "existence conditions",
+      "reaction kinetics"
+     ]
+    },
+    {
+     "id": "W4230759950",
+     "year": 1974,
+     "title": "Evolution in Bioids: Hypercompetitivity as a Source of Bistability and a Possible Role of Metal Complexes as Prenucleoprotic Mediators of Molecular Asymmetry",
+     "topic": "Origins and Evolution of Life",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "bistability",
+      "autocatalysis",
+      "octahedral complexes",
+      "steady state stability",
+      "prebiotic evolution"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((Brusselator OR stemmed \"dissipative structure\" OR stemmed \"dissipative structures\" OR stemmed \"non-equilibrium self-organization\" OR stemmed \"nonequilibrium self-organization\" OR stemmed \"slaving principle\" OR (synergetics AND (Haken OR stemmed \"non-equilibrium\" OR stemmed \"order parameter\" OR stemmed \"order parameters\" OR stemmed \"self-organisation\" OR stemmed \"self-organization\" OR nonequilibrium)) OR ((Haken OR Prigogine OR stemmed \"far from equilibrium\" OR stemmed \"non-equilibrium\" OR dissipative OR nonequilibrium) AND (stemmed \"self-organisation\" OR stemmed \"self-organization\"))) NOT (stemmed \"energy dissipating structure\" OR stemmed \"energy dissipating structures\" OR stemmed \"heat dissipating structure\" OR stemmed \"heat dissipating structures\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2410707932",
+     "year": 1991,
+     "title": "[Synergetics--a possible hypothetical approach to better understanding of pathologic processes].",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "synergetics",
+      "self-organization",
+      "complex systems",
+      "pathogenesis",
+      "deterministic chaos"
+     ]
+    },
+    {
+     "id": "W1770633504",
+     "year": 1995,
+     "title": "Appendix notes",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "complexity",
+      "structural complexity",
+      "behavioral complexity",
+      "subjective complexity",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W43216198",
+     "year": 1982,
+     "title": "Current layers and filaments in a semiconductor model with an impact ionization induced instability",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "impact ionization",
+      "dissipative structures",
+      "negative differential resistance",
+      "S-shaped current-voltage characteristics",
+      "generation-recombination"
+     ]
+    },
+    {
+     "id": "W348415297",
+     "year": 1987,
+     "title": "Small Fluctuations from the Homogeneous Steady State",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "homogeneous steady state",
+      "small fluctuations",
+      "negative differential resistance",
+      "current filaments",
+      "electric field domains"
+     ]
+    },
+    {
+     "id": "W3116280725",
+     "year": 1996,
+     "title": "Possible model for the formation of dissipative structures in epitaxial crystallization of III-V compounds",
+     "topic": "Solidification and crystal growth phenomena",
+     "field": "Materials Science",
+     "keywords": [
+      "dissipative structures",
+      "epitaxial crystallization",
+      "III-V semiconductors",
+      "crystal growth",
+      "pattern formation"
+     ]
+    },
+    {
+     "id": "W2187491303",
+     "year": 1993,
+     "title": "FIELD DEPENDENT MICROWAVE ABSORPTION IN BI-BASED HIGH-Tc SUPERCONIIUG TORS WITH THE PARAMAGNETIC MEISSNER EFFECT",
+     "topic": "Physics of Superconductivity and Magnetism",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "high-temperature superconductors",
+      "YBa2Cu3O7-δ",
+      "microwave absorption",
+      "paramagnetic Meissner effect",
+      "Jahn-Teller transition"
+     ]
+    },
+    {
+     "id": "W1617372833",
+     "year": 1988,
+     "title": "Topological Approach to Problems of Vortex Dynamics and Turbulence",
+     "topic": "Fluid Dynamics and Turbulent Flows",
+     "field": "Engineering",
+     "keywords": [
+      "Euler flow",
+      "vortex dynamics",
+      "turbulent flow",
+      "relaxation techniques",
+      "coherent structures"
+     ]
+    },
+    {
+     "id": "W4233586359",
+     "year": 1981,
+     "title": "New Titles",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "nudibranchs",
+      "lysergic acid diethylamide",
+      "endocrine pharmacology",
+      "fisheries management",
+      "mechanical properties of biological materials"
+     ]
+    },
+    {
+     "id": "W824146086",
+     "year": 1999,
+     "title": "Pattern Formation Under Multiplicative Noise",
+     "topic": "stochastic dynamics and bifurcation",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "pattern formation",
+      "multiplicative noise",
+      "space-time fluctuations",
+      "dissipative structures"
+     ]
+    },
+    {
+     "id": "W1641482867",
+     "year": 1994,
+     "title": "Development and evolution: complexity and change in biology",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "infodynamics",
+      "biological complexity",
+      "Peircean semiotics",
+      "hierarchy theory",
+      "non-equilibrium thermodynamics"
+     ]
+    },
+    {
+     "id": "W4243233724",
+     "year": 1990,
+     "title": "Book reviews",
+     "topic": "Vibration and Dynamic Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "vibration",
+      "continuous systems",
+      "asymptotic methods",
+      "synchrotron radiation",
+      "electron devices"
+     ]
+    },
+    {
+     "id": "W202722198",
+     "year": 1990,
+     "title": "Thermal Convection",
+     "topic": "Fluid Dynamics and Turbulent Flows",
+     "field": "Engineering",
+     "keywords": [
+      "Rayleigh-Bénard convection",
+      "marginal stability",
+      "nonlinear dynamics",
+      "dissipative structures",
+      "secondary instability"
+     ]
+    },
+    {
+     "id": "W2361213576",
+     "year": 1998,
+     "title": "THE CHARACTER OF THE DISSIPATIVE STRUCTURE IN SELFPURIFICATION OF WATER BODY",
+     "topic": "Water Quality and Pollution Assessment",
+     "field": "Environmental Science",
+     "keywords": [
+      "self-purification",
+      "river water quality",
+      "dissipative structures",
+      "Streeter-Phelps model",
+      "biochemical oxygen demand"
+     ]
+    },
+    {
+     "id": "W2008832290",
+     "year": 1987,
+     "title": "Molecules, Dynamics, and Life. An Introduction to Self-Organization of Matter. Nonequilibrium Problems in the Physical Sciences and Biology. Volume IV. A. Babloyantz , I. Prigogine , G. NicolisComplex Systems-Operational Approaches in Neurobiology, Physics, and Computers. Proceedings of the International Symposium on Synergetics at Schloss Elmau, Bavaria, May 6-11, 1985. Herman Haken",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organization",
+      "nonequilibrium systems",
+      "synergetics",
+      "complex systems",
+      "molecular dynamics"
+     ]
+    },
+    {
+     "id": "W1973450337",
+     "year": 1980,
+     "title": "Unstable and Oscillatory Behaviour in Heterogeneous Catalysis",
+     "topic": "Catalytic Processes in Materials Science",
+     "field": "Materials Science",
+     "keywords": [
+      "hydrogen oxidation",
+      "CO oxidation",
+      "platinum catalysts",
+      "chemisorption",
+      "surface coverage"
+     ]
+    },
+    {
+     "id": "W2091276317",
+     "year": 1995,
+     "title": "Butterflies and Bifurcations: Can Chaos Theory Contribute to Our Understanding of Family Systems?",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "chaos theory",
+      "family systems",
+      "bifurcation",
+      "complex dynamical systems",
+      "sensitivity to initial conditions"
+     ]
+    },
+    {
+     "id": "W2018421269",
+     "year": 1991,
+     "title": "A class of reaction-diffusion mechanisms which preferentially select striped patterns",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "reaction-diffusion systems",
+      "stripe patterns",
+      "pattern selection",
+      "Turing instability",
+      "slaving principle"
+     ]
+    },
+    {
+     "id": "W2089431285",
+     "year": 1999,
+     "title": "Variational criterion for dissipative structures dominated by coupled mechanisms",
+     "topic": "Granular flow and fluidized beds",
+     "field": "Engineering",
+     "keywords": [
+      "dissipative structures",
+      "bi-objective optimization",
+      "turbulent pipe flow",
+      "gas-solid fluidization"
+     ]
+    },
+    {
+     "id": "W19791290",
+     "year": 1992,
+     "title": "Application of Synergetics to Psychology",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "synergetics",
+      "perception",
+      "pattern recognition",
+      "learning",
+      "schizophrenia"
+     ]
+    },
+    {
+     "id": "W2043134892",
+     "year": 1997,
+     "title": "Phonon dissipative structures induced by microwave radiation in KEr(MoO4)2",
+     "topic": "Solid-state spectroscopy and crystallography",
+     "field": "Materials Science",
+     "keywords": [
+      "Jahn-Teller effect",
+      "structural phase transition",
+      "magnetic field-induced transition",
+      "Hopf bifurcation",
+      "threshold behavior"
+     ]
+    },
+    {
+     "id": "W2324131610",
+     "year": 1997,
+     "title": "Dissipative Structure of Polymer Solutions.",
+     "topic": "Rheology and Fluid Dynamics Studies",
+     "field": "Chemical Engineering",
+     "keywords": [
+      "dissipative structures",
+      "polymer solutions",
+      "polymer dynamics"
+     ]
+    },
+    {
+     "id": "W1979309580",
+     "year": 1991,
+     "title": "Global symmetry aspects of a compartmentalized reaction-diffusion system",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "reaction-diffusion systems",
+      "symmetry breaking",
+      "morphogenesis",
+      "self-organization",
+      "nonequilibrium phase transitions"
+     ]
+    },
+    {
+     "id": "W2048082584",
+     "year": 1999,
+     "title": "Cooperative structural effects in relaxing Pd-Er-H and Fe-C systems",
+     "topic": "Hydrogen Storage and Materials",
+     "field": "Materials Science",
+     "keywords": [
+      "Fe-C system",
+      "structural vibration",
+      "nonequilibrium dynamics",
+      "Mössbauer spectra",
+      "dynamical chaos"
+     ]
+    },
+    {
+     "id": "W2004464370",
+     "year": 1983,
+     "title": "Non-Equilibrium Modeling and Dissipative Structures in Solid Material - Plasma Interactions",
+     "topic": "Plasma Diagnostics and Applications",
+     "field": "Engineering",
+     "keywords": [
+      "dissipative structures",
+      "plasma-surface interaction",
+      "plasma deposition",
+      "sputtering"
+     ]
+    },
+    {
+     "id": "W2065967312",
+     "year": 1996,
+     "title": "Entropy elasticity of isotropic rubber-like solids at finite strains",
+     "topic": "Elasticity and Material Modeling",
+     "field": "Engineering",
+     "keywords": [
+      "entropic elasticity",
+      "finite strain",
+      "thermoelasticity",
+      "thermal expansion",
+      "operator splitting"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((Brusselator OR stemmed \"dissipative structure\" OR stemmed \"dissipative structures\" OR stemmed \"non-equilibrium self-organization\" OR stemmed \"nonequilibrium self-organization\" OR stemmed \"slaving principle\" OR (synergetics AND (Haken OR stemmed \"non-equilibrium\" OR stemmed \"order parameter\" OR stemmed \"order parameters\" OR stemmed \"self-organisation\" OR stemmed \"self-organization\" OR nonequilibrium)) OR ((Haken OR Prigogine OR stemmed \"far from equilibrium\" OR stemmed \"non-equilibrium\" OR dissipative OR nonequilibrium) AND (stemmed \"self-organisation\" OR stemmed \"self-organization\"))) NOT (stemmed \"energy dissipating structure\" OR stemmed \"energy dissipating structures\" OR stemmed \"heat dissipating structure\" OR stemmed \"heat dissipating structures\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2033447402",
+     "year": 2002,
+     "title": "Self-organization in leaky threshold systems: The influence of near-mean field dynamics and its implications for earthquakes, neurobiology, and forecasting",
+     "topic": "earthquake and tectonic studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "self-organization",
+      "nucleation events",
+      "long-range interactions",
+      "dissipative effects",
+      "earthquake prediction"
+     ]
+    },
+    {
+     "id": "W3109283163",
+     "year": 2020,
+     "title": "The introduction of critical distance in the description of dynamic experiments based on simulation mesodefect evolution",
+     "topic": "Fatigue and fracture mechanics",
+     "field": "Engineering",
+     "keywords": [
+      "theory of critical distance",
+      "fracture prediction",
+      "stress concentration",
+      "notch tip",
+      "defect density"
+     ]
+    },
+    {
+     "id": "W7161730862",
+     "year": 2026,
+     "title": "The category error at the heart of clinical medicine: Lyapunov divergence, fractal geometry, and the geometry of physiological complexity",
+     "topic": "Mathematical Dynamics and Fractals",
+     "field": "Mathematics",
+     "keywords": [
+      "Lyapunov spectrum",
+      "Kaplan-Yorke dimension",
+      "Grassberger-Procaccia algorithm",
+      "fractal dimension",
+      "heart rate variability"
+     ]
+    },
+    {
+     "id": "W1616237753",
+     "year": 2004,
+     "title": "Time-periodic forcing of Turing patterns in the Brusselator model",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "Turing patterns",
+      "Brusselator model",
+      "time-periodic forcing",
+      "reaction-diffusion systems",
+      "reaction kinetics"
+     ]
+    },
+    {
+     "id": "W3104590126",
+     "year": 2020,
+     "title": "Building a Case for Complexity Theory in the Construction of Art Education Curricula",
+     "topic": "Art Education and Development",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "complexity theory",
+      "art education",
+      "curriculum development",
+      "self-organization",
+      "bottom-up emergence"
+     ]
+    },
+    {
+     "id": "W2496214821",
+     "year": 2013,
+     "title": "Возможность формирования квантовых точек в тонких наноструктурированных аморфных пленках",
+     "topic": "Magnetic properties of thin films",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "quantum dots",
+      "amorphous films",
+      "nanocrystals",
+      "perpendicular magnetic anisotropy",
+      "explosive crystallization"
+     ]
+    },
+    {
+     "id": "W2945287994",
+     "year": 2019,
+     "title": "P -Band Induced Self-Organization and Dynamics with Repulsively Driven Ultracold Atoms in an Optical Cavity",
+     "topic": "Cold Atom Physics and Bose-Einstein Condensates",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Bose-Einstein condensate",
+      "optical resonators",
+      "P-band",
+      "self-organization",
+      "driven-dissipative dynamics"
+     ]
+    },
+    {
+     "id": "W2910183730",
+     "year": 2019,
+     "title": "Modification of Mechanical Properties of High-Strength Titanium Alloys VT23 and VT23M Due to Impact-Oscillatory Loading",
+     "topic": "Titanium Alloys Microstructure and Properties",
+     "field": "Materials Science",
+     "keywords": [
+      "high-strength titanium alloys",
+      "mechanical properties",
+      "alpha-beta titanium alloys",
+      "sheet metal"
+     ]
+    },
+    {
+     "id": "W4368367961",
+     "year": 2023,
+     "title": "Turing‐Turing and Turing‐Hopf bifurcations in a general diffusive Brusselator model",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "Brusselator model",
+      "Turing instability",
+      "Turing-Hopf bifurcation",
+      "reaction-diffusion systems",
+      "Hopf bifurcation"
+     ]
+    },
+    {
+     "id": "W4250016092",
+     "year": 2011,
+     "title": "Stratified Constraint Satissfaction Networks in Synergetic Multi-Agent Simulations of Language Evolution",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "language evolution",
+      "multi-agent simulation",
+      "constraint satisfaction networks",
+      "self-organization",
+      "self-regulation"
+     ]
+    },
+    {
+     "id": "W1858150575",
+     "year": 2015,
+     "title": "The Evolution Research of Food Traceability System based on the Theory of the Coordination Theory",
+     "topic": "Food Supply Chain Traceability",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "food traceability systems",
+      "synergetics",
+      "coordination theory",
+      "food safety",
+      "food supply chain"
+     ]
+    },
+    {
+     "id": "W3001405376",
+     "year": 2019,
+     "title": "Application layer extension of system dissipative self-organization theory—example analysis of multi-living agent method",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organization",
+      "open complex giant systems"
+     ]
+    },
+    {
+     "id": "W2108220049",
+     "year": 2008,
+     "title": "Manufacturing information system evolution direction distinguishing model based on dissipative structure theory and gray relation entropy",
+     "topic": "Grey System Theory Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "manufacturing information systems",
+      "dissipative structure theory",
+      "product data model",
+      "product life cycle",
+      "CAPP system"
+     ]
+    },
+    {
+     "id": "W3143722822",
+     "year": 2018,
+     "title": "Continuum approaches to the evolution of phase and dislocation microstructures in deforming single crystals",
+     "topic": "Microstructure and mechanical properties",
+     "field": "Materials Science",
+     "keywords": [
+      "dislocation dynamics",
+      "dislocation patterning",
+      "single crystals",
+      "dislocation structure",
+      "energy functional"
+     ]
+    },
+    {
+     "id": "W4414693260",
+     "year": 2025,
+     "title": "Retracted: Dynamic Heuristic Optimization in High-Order Runge–Kutta Schemes Using Reinforcement Learning and Genetic Algorithms",
+     "topic": "Numerical methods for differential equations",
+     "field": "Mathematics",
+     "keywords": [
+      "genetic algorithm",
+      "reinforcement learning",
+      "hybrid optimization",
+      "order conditions",
+      "time integration"
+     ]
+    },
+    {
+     "id": "W1970766346",
+     "year": 2009,
+     "title": "New Exact Solutions of the Brusselator Reaction Diffusion Model Using the Exp‐Function Method",
+     "topic": "Nonlinear Waves and Solitons",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "exact solutions",
+      "Exp-function method",
+      "soliton solutions",
+      "nonlinear reaction-diffusion equations",
+      "traveling wave solutions"
+     ]
+    },
+    {
+     "id": "W7154731193",
+     "year": 2026,
+     "title": "Structuristics: A Formal Field for the Study of Constructive and Decompositional Dynamics Across Domains, Substrates, and Scales",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "organizational structure",
+      "axiomatic systems",
+      "pigeonhole principle",
+      "organizational complexity",
+      "falsifiability"
+     ]
+    },
+    {
+     "id": "W2090005771",
+     "year": 2011,
+     "title": "Traveling-wave convection in colloids stratified by gravity",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "traveling-wave convection",
+      "colloidal mixtures",
+      "oscillatory convection",
+      "Rayleigh-Bénard convection",
+      "separation ratio"
+     ]
+    },
+    {
+     "id": "W4205599832",
+     "year": 2022,
+     "title": "The Town as Agrarian Dissipative Structure: Cash Crops in the Medieval Kingdom of Galicia",
+     "topic": "Archaeology and ancient environmental studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "cash crops",
+      "medieval towns",
+      "Kingdom of Galicia",
+      "carpology",
+      "archaeobotany"
+     ]
+    },
+    {
+     "id": "W4409203842",
+     "year": 2025,
+     "title": "OPTIMIZATION OF THE WORK OF HOLACRATIC TEAMS BASED ON PRINCIPLES OF SELF-ORGANIZATION",
+     "topic": "Corporate Management and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "holacracy",
+      "self-organization",
+      "project teams",
+      "synergetics",
+      "remote work"
+     ]
+    },
+    {
+     "id": "W2359988340",
+     "year": 2015,
+     "title": "Research on Synergetic Management System for Cloud Service of Agri-product Logistics",
+     "topic": "Logistics and Infrastructure Analysis",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "cloud computing",
+      "synergetic management",
+      "self-organization mechanism",
+      "trust mechanisms",
+      "interest mechanism"
+     ]
+    },
+    {
+     "id": "W2380021058",
+     "year": 2011,
+     "title": "Enlightenment on the University High Level Sports Team's Management from Synergetics Theory",
+     "topic": "Physical Education and Sports Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "sports team management",
+      "non-equilibrium states",
+      "coordination mechanisms",
+      "management culture",
+      "management structure"
+     ]
+    },
+    {
+     "id": "W2940935948",
+     "year": 2019,
+     "title": "Revealing the nexus among energy-economy system with Haken model: Evidence from China's Beijing-Tianjin-Hebei region",
+     "topic": "Energy, Environment, Economic Growth",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "economic growth",
+      "energy consumption",
+      "decoupling index",
+      "Beijing-Tianjin-Hebei region",
+      "regional sustainability"
+     ]
+    },
+    {
+     "id": "W2984710472",
+     "year": 2019,
+     "title": "Dissipative Structure of Contact Interaction When Cutting Metals",
+     "topic": "Advanced machining processes and optimization",
+     "field": "Engineering",
+     "keywords": [
+      "dissipative structures",
+      "metal cutting",
+      "frictional interaction",
+      "cutting edge wear",
+      "nonequilibrium processes"
+     ]
+    },
+    {
+     "id": "W2116648102",
+     "year": 2003,
+     "title": "The Number of Autocatalytic Reactions in Systems of Oscillating Reaction",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "field": "Computer Science",
+     "keywords": [
+      "autocatalysis",
+      "chemical oscillations",
+      "Brusselator",
+      "Oregonator",
+      "positive feedback"
+     ]
+    }
+   ]
+  }
+ }
+}

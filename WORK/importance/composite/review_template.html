@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dataset changes from the importance index</title>
+<style>
+.viz-root{--surface:#fcfcfb;--card:#ffffff;--ink:#0b0b0b;--ink2:#52514e;--muted:#898781;--grid:#e1e0d9;--s1:#2a78d6;--s2:#eb6834;--band:#efeee8;--ok:#008300;--no:#e34948;
+ background:var(--surface);color:var(--ink);font:14px/1.45 system-ui,sans-serif;margin:0}
+@media (prefers-color-scheme:dark){.viz-root{--surface:#1a1a19;--card:#222220;--ink:#fff;--ink2:#c3c2b7;--muted:#898781;--grid:#2c2c2a;--s1:#3987e5;--s2:#d95926;--band:#2c2c2a;--ok:#3fa33f;--no:#e66767}}
+header{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--grid);padding:10px 24px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+header h1{font-size:16px;margin:0 12px 0 0}
+button,select{font:inherit;font-size:13px;border:1px solid var(--grid);background:var(--card);color:var(--ink);border-radius:6px;padding:4px 10px;cursor:pointer}
+button[aria-pressed=true]{border-color:var(--ink2);font-weight:600}
+main{padding:16px 24px 60px;max-width:1300px}
+.intro{color:var(--ink2);max-width:80em}
+.legend{display:flex;gap:18px;color:var(--ink2);font-size:12.5px;margin:6px 0}
+.key{display:inline-block;width:18px;height:2px;vertical-align:middle;margin-right:6px}
+.card{background:var(--card);border:1px solid var(--grid);border-radius:10px;padding:14px 16px;margin:14px 0;display:grid;grid-template-columns:420px 1fr;gap:18px}
+.card h2{font-size:15px;margin:0 0 2px}.meta{color:var(--muted);font-size:12px}
+.row{border-top:1px solid var(--grid);padding:8px 0;display:grid;grid-template-columns:130px 90px 110px 1fr auto;gap:10px;align-items:start}
+.row:first-of-type{border-top:0}.field{font-weight:600}.cur{color:var(--ink2)}
+.row input{width:96px;font:inherit;font-size:13px;padding:2px 4px;border:1px solid var(--grid);border-radius:4px;background:var(--surface);color:var(--ink)}
+.why{color:var(--ink2);font-size:12.5px}.acts{display:flex;gap:6px}
+.row[data-d=accept]{box-shadow:inset 3px 0 0 var(--ok);padding-left:8px}.row[data-d=reject]{box-shadow:inset 3px 0 0 var(--no);padding-left:8px;opacity:.65}
+.acc[aria-pressed=true]{color:var(--ok);border-color:var(--ok)}.rej[aria-pressed=true]{color:var(--no);border-color:var(--no)}
+textarea{width:100%;font:inherit;font-size:12.5px;border:1px solid var(--grid);border-radius:4px;background:var(--surface);color:var(--ink);margin-top:4px;min-height:1.8em}
+details{margin-top:8px;font-size:12.5px;color:var(--ink2)} summary{cursor:pointer;color:var(--ink)} ul{margin:4px 0;padding-left:18px}
+.none{color:var(--muted);font-size:12.5px;padding-top:6px}
+.chartwrap{position:relative} svg{display:block;width:100%;height:auto;overflow:visible}
+.tip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--grid);padding:3px 6px;font-size:11.5px;display:none;white-space:nowrap;border-radius:4px}
+.overview{background:var(--card);border:1px solid var(--grid);border-radius:10px;padding:14px 16px;margin:14px 0}
+.overview h2{font-size:15px;margin:0 0 4px}
+</style>
+</head>
+<body class="viz-root">
+<header>
+ <h1>Dataset changes from the importance index</h1>
+ <span id="counts" class="meta"></span>
+ <span>Show <button data-f="all" aria-pressed="true">all</button> <button data-f="open">undecided</button> <button data-f="accept">accepted</button> <button data-f="reject">rejected</button></span>
+ <button id="export">Export decisions</button>
+ <label><button id="importBtn" type="button">Import</button><input id="import" type="file" accept=".json" hidden></label>
+</header>
+<main>
+<p class="intro">Each card is one programme: its importance over time and the changes the measured data suggests to <code>paradigms.json</code>. Start, peak and end describe the <b>generative phase</b>; the later <b>uptake</b> will be drawn as a lighter extension of the band. Accept, reject, or edit the proposed value and leave a note; decisions are kept in this browser and leave it only through <b>Export decisions</b> (a <code>decisions.json</code> download). Nothing changes in the data until the export is applied and reviewed.</p>
+<div class="legend"><span><span class="key" style="background:var(--s1)"></span>Uptake: all its works, per million works of its home fields</span><span><span class="key" style="background:var(--s2)"></span>Generative: its core top-decile works (applications and off-topic matches removed), same unit</span><span><span class="key" style="background:var(--band);height:10px"></span>Stated peak</span><span><span class="key" style="border-top:2px dashed var(--ink2);height:0"></span>Measured generative peak</span><span>▲ canon work</span></div>
+<section class="overview" id="overview"><h2>Uptake against generativity</h2>
+<p class="meta">Each dot is a programme: its uptake at its maximum (works per million of its home fields, log scale) against the share of its work since 1960 that is core top-decile (applications and off-topic matches removed). All top-decile works would be 10 % on a field average. Up and left: generative for its size; down and right: wide uptake, fewer landmark works. Hover for names; click to jump to its card.</p>
+<div class="legend" id="catlegend"></div><div class="chartwrap" id="scatter"></div></section>
+<div id="cards"></div>
+</main>
+<script>
+const CARDS=__CARDS__, Y0=__Y0__, Y1=2024, KEY="importance-review-v1";
+const COLORS={"Cybernetics & Systems":"#b55e58","Dynamics & Self-Organisation":"#a18a00","Complex Systems":"#0f6abc","Computational Modelling":"#a53290","Mind & Cognition":"#8c74e5","Living & Earth Systems":"#387b05","Social & Relational Complexity":"#009d91"};
+let state=JSON.parse(localStorage.getItem(KEY)||"{}"), filter="all";
+const save=()=>{localStorage.setItem(KEY,JSON.stringify(state));counts();};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function counts(){const rows=CARDS.flatMap(c=>c.rows),a=rows.filter(r=>state[r.id]?.d==="accept").length,j=rows.filter(r=>state[r.id]?.d==="reject").length;
+ document.getElementById("counts").textContent=`${rows.length} proposals · ${a} accepted · ${j} rejected · ${rows.length-a-j} undecided`;}
+function chart(c){const W=420,H=150,M={l:34,r:8,t:8,b:18},x=y=>M.l+(y-Y0)/(Y1-Y0)*(W-M.l-M.r);
+ const vmax=Math.max(1e-9,...c.U.filter(v=>v!=null)),yv=v=>M.t+(1-v/vmax)*(H-M.t-M.b);
+ const path=a=>a.map((v,i)=>v==null?"":`${i&&a[i-1]!=null?"L":"M"}${x(Y0+i).toFixed(1)},${yv(v).toFixed(1)}`).join("");
+ const ticks=[0,vmax/2,vmax].map(v=>`<text x="${M.l-4}" y="${yv(v)+3}" font-size="9" fill="var(--muted)" text-anchor="end">${v>=100?Math.round(v):v.toFixed(1)}</text><line x1="${M.l}" x2="${W-M.r}" y1="${yv(v)}" y2="${yv(v)}" stroke="var(--grid)"/>`).join("");
+ return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(c.name)}: uptake and generative works per year">
+ <rect x="${x(c.peak[0])}" y="${M.t}" width="${Math.max(1,x(Math.min(c.peak[1],Y1))-x(c.peak[0]))}" height="${H-M.t-M.b}" fill="var(--band)"/>${ticks}
+ ${[1950,1975,2000].map(y=>`<text x="${x(y)}" y="${H-4}" font-size="9" fill="var(--muted)" text-anchor="middle">${y}</text>`).join("")}
+ <rect x="${x(c.gen[0])}" y="${M.t}" width="${Math.max(1,x(c.gen[1])-x(c.gen[0]))}" height="${H-M.t-M.b}" fill="none" stroke="var(--ink2)" stroke-dasharray="3 3"/>
+ ${[c.start,c.end].filter(v=>v!=null&&v>=Y0).map(y=>`<line x1="${x(y)}" x2="${x(y)}" y1="${yv(0)}" y2="${yv(0)+5}" stroke="var(--ink2)" stroke-width="1.5"/>`).join("")}
+ ${c.canon.filter(y=>y>=Y0&&y<=Y1).map(y=>`<path d="M${x(y)},${yv(0)-1}l-3,6h6z" fill="var(--ink2)"/>`).join("")}
+ <path d="${path(c.U)}" fill="none" stroke="var(--s1)" stroke-width="2"/><path d="${path(c.T)}" fill="none" stroke="var(--s2)" stroke-width="2"/>
+ <line class="cross" y1="${M.t}" y2="${H-M.b}" stroke="var(--muted)" visibility="hidden"/><rect class="hit" x="${M.l}" y="0" width="${W-M.l-M.r}" height="${H}" fill="transparent"/></svg><div class="tip"></div>`;}
+function wireChart(el,c){const svg=el.querySelector("svg"),cross=el.querySelector(".cross"),tip=el.querySelector(".tip"),W=420,M={l:34,r:8};
+ svg.addEventListener("pointermove",e=>{const r=svg.getBoundingClientRect(),sx=(e.clientX-r.left)/r.width*W,y=Math.max(Y0,Math.min(Y1,Math.round(Y0+(sx-M.l)/(W-M.l-M.r)*(Y1-Y0)))),i=y-Y0,px=M.l+(y-Y0)/(Y1-Y0)*(W-M.l-M.r);
+  cross.setAttribute("x1",px);cross.setAttribute("x2",px);cross.setAttribute("visibility","visible");tip.style.display="block";tip.style.left=Math.min(r.width-170,px/W*r.width+8)+"px";tip.style.top="6px";
+  const u=c.U[i],t=c.T[i];tip.textContent=`${y}  uptake ${u==null?"–":u.toFixed(1)}  generative ${t==null?"–":t.toFixed(1)}`;});
+ svg.addEventListener("pointerleave",()=>{cross.setAttribute("visibility","hidden");tip.style.display="none";});}
+function render(){const host=document.getElementById("cards");host.innerHTML="";
+ for(const c of CARDS){const vis=c.rows.filter(r=>filter==="all"||(filter==="open"?!state[r.id]?.d:state[r.id]?.d===filter));
+  if(filter!=="all"&&!vis.length)continue;
+  const el=document.createElement("article");el.className="card";el.id="p"+c.pid;
+  el.innerHTML=`<div><h2>${esc(c.name)}</h2><div class="meta">${esc(c.category)} · ${c.start}–${c.end??"ongoing"} · stated peak ${c.peak[0]}–${c.peak[1]} · core top-decile share ${Math.round(100*(c.share||0))} %</div><div class="chartwrap">${chart(c)}</div></div>
+  <div>${vis.length?vis.map(r=>{const s=state[r.id]||{};return `<div class="row" data-id="${r.id}" data-d="${s.d||""}"><div class="field">${r.field.replace("_"," ")}</div><div class="cur">${esc(r.current)}</div>
+   <div><input value="${esc(s.v??r.proposed)}" aria-label="proposed value"></div><div class="why">${esc(r.why)}<textarea placeholder="note (optional)">${esc(s.n||"")}</textarea></div>
+   <div class="acts"><button class="acc" aria-pressed="${s.d==="accept"}">Accept</button><button class="rej" aria-pressed="${s.d==="reject"}">Reject</button></div></div>`}).join(""):`<div class="none">No change proposed: the measured phases agree with the record within five years.</div>`}
+   <details open><summary>Evidence</summary><ul>${c.evidence.map(e=>`<li>${esc(e)}</li>`).join("")}</ul></details>
+   ${c.discrepancies.length?`<details><summary>Institutions research (${c.discrepancies.length})</summary><ul>${c.discrepancies.map(e=>`<li>${esc(e)}</li>`).join("")}</ul></details>`:""}
+   ${c.rationale.length?`<details><summary>Current rationale (docs/data-review.md)</summary>${c.rationale.map(e=>`<p>${esc(e)}</p>`).join("")}</details>`:""}</div>`;
+  host.appendChild(el);wireChart(el,c);
+  el.querySelectorAll(".row").forEach(row=>{const id=row.dataset.id,inp=row.querySelector("input"),note=row.querySelector("textarea");
+   const set=d=>{const s=state[id]||{};s.d=s.d===d?undefined:d;s.v=inp.value;s.n=note.value;state[id]=s;row.dataset.d=s.d||"";row.querySelector(".acc").setAttribute("aria-pressed",s.d==="accept");row.querySelector(".rej").setAttribute("aria-pressed",s.d==="reject");save();};
+   row.querySelector(".acc").onclick=()=>set("accept");row.querySelector(".rej").onclick=()=>set("reject");
+   inp.onchange=note.onchange=()=>{const s=state[id]||{};s.v=inp.value;s.n=note.value;state[id]=s;save();};});}
+ counts();}
+function scatter(){const W=1200,H=360,M={l:46,r:16,t:10,b:30},pts=CARDS.map(c=>({c,u:Math.max(...c.U.filter(v=>v!=null)),s:c.share||0}));
+ const lx=v=>Math.log10(Math.max(1,v)),xmin=0,xmax=Math.ceil(Math.max(...pts.map(p=>lx(p.u)))),smax=Math.ceil(Math.max(...pts.map(p=>p.s))*10)/10;
+ const x=v=>M.l+(lx(v)-xmin)/(xmax-xmin)*(W-M.l-M.r),y=s=>M.t+(1-s/smax)*(H-M.t-M.b);
+ let g="";for(let e=xmin;e<=xmax;e++)g+=`<line x1="${x(10**e)}" x2="${x(10**e)}" y1="${M.t}" y2="${H-M.b}" stroke="var(--grid)"/><text x="${x(10**e)}" y="${H-12}" font-size="10" fill="var(--muted)" text-anchor="middle">${10**e}</text>`;
+ for(let s=0;s<=smax+1e-9;s+=0.1)g+=`<line x1="${M.l}" x2="${W-M.r}" y1="${y(s)}" y2="${y(s)}" stroke="var(--grid)"/><text x="${M.l-6}" y="${y(s)+3}" font-size="10" fill="var(--muted)" text-anchor="end">${Math.round(s*100)} %</text>`;
+ g+=`<line x1="${M.l}" x2="${W-M.r}" y1="${y(0.1)}" y2="${y(0.1)}" stroke="var(--ink2)" stroke-dasharray="4 3"/><text x="${W-M.r}" y="${y(0.1)-4}" font-size="10" fill="var(--ink2)" text-anchor="end">field average</text>`;
+ g+=`<text x="${(W+M.l)/2}" y="${H}" font-size="10.5" fill="var(--ink2)" text-anchor="middle">uptake at its maximum, works per million of its home fields (log)</text>`;
+ g+=pts.map(p=>`<circle cx="${x(p.u)}" cy="${y(p.s)}" r="6" fill="${COLORS[p.c.category]}" stroke="var(--card)" stroke-width="2" data-pid="${p.c.pid}"><title>${esc(p.c.name)}</title></circle>`).join("");
+ const host=document.getElementById("scatter");host.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Uptake against top-decile share">${g}</svg><div class="tip"></div>`;
+ const tip=host.querySelector(".tip");host.querySelectorAll("circle").forEach(ci=>{const p=pts.find(q=>q.c.pid==ci.dataset.pid);
+  ci.style.cursor="pointer";ci.onclick=()=>document.getElementById("p"+p.c.pid)?.scrollIntoView({behavior:"smooth"});
+  ci.onpointerenter=e=>{const r=host.getBoundingClientRect();tip.style.display="block";tip.style.left=(e.clientX-r.left+10)+"px";tip.style.top=(e.clientY-r.top-10)+"px";tip.textContent=`${p.c.name}: ${Math.round(p.u)} per million, ${Math.round(p.s*100)} % top-decile`;};
+  ci.onpointerleave=()=>tip.style.display="none";});}
+document.querySelectorAll("header [data-f]").forEach(b=>b.onclick=()=>{filter=b.dataset.f;document.querySelectorAll("header [data-f]").forEach(x=>x.setAttribute("aria-pressed",x===b));render();});
+document.getElementById("export").onclick=()=>{const rows=CARDS.flatMap(c=>c.rows.map(r=>({id:r.id,pid:r.pid,programme:c.name,field:r.field,current:r.current,proposed:r.proposed,decision:state[r.id]?.d||null,value:state[r.id]?.v??r.proposed,note:state[r.id]?.n||""})));
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify({exported:new Date().toISOString(),decisions:rows},null,1)],{type:"application/json"}));a.download="decisions.json";a.click();};
+document.getElementById("importBtn").onclick=()=>document.getElementById("import").click();
+document.getElementById("import").onchange=async e=>{const d=JSON.parse(await e.target.files[0].text());for(const r of d.decisions||[])state[r.id]={d:r.decision||undefined,v:r.value,n:r.note};save();render();};
+document.getElementById("catlegend").innerHTML=Object.entries(COLORS).map(([k,c])=>`<span><span class="key" style="background:${c};width:10px;height:10px;border-radius:50%"></span>${esc(k)}</span>`).join("");
+scatter();render();
+</script>
+</body>
+</html>

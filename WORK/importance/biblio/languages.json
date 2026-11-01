@@ -1,0 +1,6169 @@
+{
+ "method": "Per programme, readings of how much of its literature is in each language other than English:   matches     the works its final query matches, 1925-2024, by OpenAlex's language label (group_by language, 10 credits);   citers      the works citing its canon, 1925-2024, by language (group_by language on cites:, 1 credit);   judged      its judged top-decile works from 1980 (noise.json, early.json's top-decile works) by the language they are               read in (top_bar.json: OpenAlex's label where the title agrees, lang_title.py);   with_probe  for the schools named as likely and those the readings come near (PROBES): the language's established               terms for the programme, from a cited article, matched outside the present query (10 credits), counted in               that language and scaled by the precision of a reading of 20 of their titles (languages/probes.txt; 10               credits), added to the language's matches. A language is a school of real size for a programme where it holds at least SCHOOL (a tenth) in one reading, on at least MIN_WORKS works (MIN_JUDGED judged works) (../languages/README.md, \"The threshold\").",
+ "school": 0.1,
+ "min_works": 200,
+ "programmes": {
+  "1": {
+   "name": "Cybernetics",
+   "query": "(cybernetics OR cybernetic OR \"requisite variety\" OR \"circular causality\" OR \"viable system model\") NOT (\"Institute of Cybernetics\" OR \"Media Cybernetics\" OR \"Man and Cybernetics\" OR \"Department of Cybernetics\" OR \"Faculty of Cybernetics\" OR \"Cybernetics and Informatics\" OR \"Journal on Cybernetics\" OR \"Computer Science and Cybernetics\" OR \"Applied Mathematics and Cybernetics\" OR \"Robotics and Cybernetics\" OR \"mathematical cybernetics\" OR \"cybernetic risk\" OR \"cybernetic modeling\" OR \"cybernetic model\" OR \"cybernetic controls\" OR \"Cross Ref\")",
+   "matches": {
+    "total": 24328,
+    "not_english": 0.0932,
+    "by_language": {
+     "en": 22061,
+     "es": 379,
+     "ru": 374,
+     "de": 333,
+     "uk": 197,
+     "pt": 195,
+     "fr": 186,
+     "pl": 85,
+     "it": 66,
+     "ko": 60,
+     "id": 57,
+     "ja": 52,
+     "cs": 49,
+     "nl": 27,
+     "zh": 27,
+     "sv": 18,
+     "hr": 17,
+     "ro": 15,
+     "sl": 14,
+     "tr": 11,
+     "el": 10,
+     "hu": 10,
+     "ar": 6,
+     "lt": 6,
+     "ms": 6,
+     "ca": 5,
+     "he": 5,
+     "et": 4,
+     "fa": 4,
+     "no": 4,
+     "sk": 4,
+     "sr": 4,
+     "th": 4,
+     "af": 3,
+     "fi": 3,
+     "kk": 3,
+     "la": 3,
+     "lv": 3,
+     "sh": 3,
+     "vi": 3,
+     "bs": 2,
+     "da": 2,
+     "eu": 2,
+     "az": 1,
+     "be": 1,
+     "bg": 1,
+     "eo": 1,
+     "gl": 1,
+     "uz": 1
+    }
+   },
+   "citers": {
+    "total": 49218,
+    "not_english": 0.0949,
+    "by_language": {
+     "en": 44549,
+     "de": 1393,
+     "pt": 948,
+     "fr": 743,
+     "es": 665,
+     "pl": 113,
+     "tr": 96,
+     "ru": 95,
+     "no": 88,
+     "it": 84,
+     "sv": 56,
+     "da": 54,
+     "nl": 39,
+     "hu": 34,
+     "uk": 31,
+     "ja": 26,
+     "fi": 23,
+     "ca": 22,
+     "sl": 20,
+     "zh": 16,
+     "el": 14,
+     "lv": 13,
+     "ar": 12,
+     "cs": 11,
+     "hr": 10,
+     "nn": 8,
+     "af": 6,
+     "id": 6,
+     "lt": 6,
+     "ko": 4,
+     "EN": 3,
+     "fa": 3,
+     "sr": 3,
+     "als": 2,
+     "he": 2,
+     "la": 2,
+     "ro": 2,
+     "sk": 2,
+     "th": 2,
+     "vi": 2,
+     "ceb": 1,
+     "et": 1,
+     "gl": 1,
+     "ia": 1,
+     "io": 1,
+     "is": 1,
+     "jbo": 1,
+     "kk": 1,
+     "ms": 1,
+     "sh": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 75,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 75,
+      "core": 8
+     }
+    }
+   },
+   "probes": {
+    "ru": {
+     "terms": "кибернетика OR кибернетики OR кибернетике OR кибернетику OR кибернетикой OR кибернетический OR кибернетическая OR кибернетические OR кибернетических",
+     "source": "https://ru.wikipedia.org/wiki/Кибернетика",
+     "matches_outside_query": 1161,
+     "in_language": 936,
+     "title_precision": 0.316,
+     "read": 19,
+     "estimated": 296,
+     "sample": [
+      {
+       "id": "W2971400680",
+       "year": 2012,
+       "title": "Компьютерные сети: технологии локальных сетей"
+      },
+      {
+       "id": "W657459499",
+       "year": 1971,
+       "title": "Саморегуляция головного мозга (кибернетические аспекты теории наркоза)"
+      },
+      {
+       "id": "W2227851934",
+       "year": 2010,
+       "title": "Виктор Иванович Шестаков и логическое моделирование"
+      },
+      {
+       "id": "W4321836163",
+       "year": 2022,
+       "title": "Обзор категории «цель» в психологии"
+      },
+      {
+       "id": "W2598939250",
+       "year": 2015,
+       "title": "Кибернетическая революция, глобальное старение и шестой технологический уклад."
+      },
+      {
+       "id": "W2515575759",
+       "year": 2016,
+       "title": "Мустафаев А.Г. Нейросетевая модель прогнозирования уровня глюкозы в крови у больных сахарным диабетом"
+      },
+      {
+       "id": "W3086884619",
+       "year": 2013,
+       "title": "Создание электронной библиотеки на факультете прикладной математики и информатики : отчет о научно-исследовательской работе (заключительный) / научный руководитель О. А. Кастрица"
+      },
+      {
+       "id": "W2580804508",
+       "year": 2017,
+       "title": "Сырьевая отрасль как кибернетическая система"
+      },
+      {
+       "id": "W3031455211",
+       "year": 2020,
+       "title": "Компьютерные сети : учебная программа учреждения высшего образования по учебной дисциплине для специальности 1-31 03 06 «Экономическая кибернетика» (по направлениям)"
+      },
+      {
+       "id": "W3202142968",
+       "year": 2019,
+       "title": "Внутрилитературный синтез как жанрообразующий фактор в повести С. Георгиевской \"Любовь и кибернетика\""
+      },
+      {
+       "id": "W2886177591",
+       "year": 2008,
+       "title": "РЫНОЧНЫЕ ОТНОШЕНИЯ: СМЫСЛ И ГРАНИЦЫ ЭФФЕКТИВНОСТИ"
+      },
+      {
+       "id": "W7132695630",
+       "year": 2023,
+       "title": "Численное решение задачи рассеяния электромагнитной волны на трехосном диэлектрическом эллипсоиде"
+      },
+      {
+       "id": "W2337794204",
+       "year": 2016,
+       "title": "О тестах замыкания для контактных схем"
+      },
+      {
+       "id": "W2507163589",
+       "year": 2013,
+       "title": "Муреев К.П. Программный агент обеспечения контроля и безопасности участников интернет олимпиад"
+      },
+      {
+       "id": "W2331373681",
+       "year": 2007,
+       "title": "О построении схем для перехода между полиномиальными и нормальными базисами конечных полей"
+      },
+      {
+       "id": "W4389949926",
+       "year": 2023,
+       "title": "Физиология возбудимых тканей : учебное пособие для студентов, обучающихся по специальностям 30.05.01 Медицинская биохимия, 30.05.02 Медицинская биофизика, 30.05.03 Медицинская кибернетика"
+      },
+      {
+       "id": "W3137065301",
+       "year": 1964,
+       "title": "К вопросу о конструкции мозжечка"
+      },
+      {
+       "id": "W2953035107",
+       "year": 2011,
+       "title": "Управление рисками: кибернетический и процессный подходы"
+      },
+      {
+       "id": "W7132600087",
+       "year": 2024,
+       "title": "Создание веб-ресурса для взаимодействия врача и пациента"
+      },
+      {
+       "id": "W2564617340",
+       "year": 2016,
+       "title": "Особенности и математические основы современной экономической кибернетики"
+      }
+     ],
+     "share_with_probe": 0.0272
+    }
+   },
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.0193,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.0151,
+     "judged": null,
+     "with_probe": null
+    },
+    "ru": {
+     "matches": 0.0154,
+     "citers": null,
+     "judged": null,
+     "with_probe": 0.0272
+    },
+    "es": {
+     "matches": 0.0156,
+     "citers": 0.0135,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": 0.0137,
+     "citers": 0.0283,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "4": {
+   "name": "General Systems Theory",
+   "query": "\"general system theory\" OR \"general systems theory\" OR \"general systems research\" OR \"general theory of systems\" OR \"Society for General Systems Research\"",
+   "matches": {
+    "total": 4063,
+    "not_english": 0.1105,
+    "by_language": {
+     "en": 3614,
+     "es": 121,
+     "ru": 95,
+     "pt": 66,
+     "de": 31,
+     "uk": 24,
+     "ko": 15,
+     "fr": 14,
+     "sv": 14,
+     "pl": 12,
+     "ja": 11,
+     "zh": 9,
+     "cs": 6,
+     "it": 5,
+     "hr": 3,
+     "af": 2,
+     "ar": 2,
+     "fi": 2,
+     "hu": 2,
+     "id": 2,
+     "nl": 2,
+     "ro": 2,
+     "sl": 2,
+     "th": 2,
+     "tr": 2,
+     "ca": 1,
+     "no": 1,
+     "sr": 1
+    }
+   },
+   "citers": {
+    "total": 10654,
+    "not_english": 0.0918,
+    "by_language": {
+     "en": 9676,
+     "es": 259,
+     "de": 224,
+     "pt": 190,
+     "fr": 105,
+     "pl": 39,
+     "it": 20,
+     "tr": 16,
+     "nl": 14,
+     "uk": 13,
+     "ru": 12,
+     "hu": 10,
+     "fi": 9,
+     "id": 9,
+     "af": 7,
+     "cs": 5,
+     "no": 5,
+     "th": 5,
+     "ar": 4,
+     "ca": 4,
+     "lt": 4,
+     "da": 3,
+     "hr": 3,
+     "sl": 3,
+     "sv": 3,
+     "el": 2,
+     "mk": 2,
+     "bs": 1,
+     "gl": 1,
+     "he": 1,
+     "ja": 1,
+     "ro": 1,
+     "sk": 1,
+     "sw": 1,
+     "zh": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 75,
+    "not_english": 0.0267,
+    "by_language": {
+     "en": {
+      "judged": 73,
+      "core": 10
+     },
+     "de": {
+      "judged": 1,
+      "core": 0
+     },
+     "sr": {
+      "judged": 1,
+      "core": 0
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "es": {
+     "matches": null,
+     "citers": 0.0243,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.021,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "5": {
+   "name": "Systems Thinking",
+   "query": "\"systems thinking\" OR \"soft systems methodology\" OR \"critical systems thinking\" OR \"critical systems heuristics\"",
+   "matches": {
+    "total": 23921,
+    "not_english": 0.0651,
+    "by_language": {
+     "en": 22363,
+     "id": 483,
+     "pt": 180,
+     "th": 157,
+     "es": 150,
+     "ko": 111,
+     "ru": 99,
+     "de": 46,
+     "zh": 36,
+     "cs": 34,
+     "fr": 31,
+     "ja": 30,
+     "sv": 27,
+     "it": 20,
+     "ar": 18,
+     "nl": 17,
+     "fi": 16,
+     "ms": 15,
+     "uk": 15,
+     "fa": 13,
+     "tr": 13,
+     "hu": 12,
+     "pl": 7,
+     "el": 4,
+     "no": 4,
+     "sk": 4,
+     "ca": 3,
+     "af": 2,
+     "he": 2,
+     "lt": 2,
+     "eo": 1,
+     "gl": 1,
+     "ro": 1,
+     "sl": 1,
+     "sr": 1,
+     "uz": 1,
+     "war": 1
+    }
+   },
+   "citers": {
+    "total": 42917,
+    "not_english": 0.0577,
+    "by_language": {
+     "en": 40439,
+     "es": 519,
+     "de": 512,
+     "pt": 428,
+     "fr": 219,
+     "pl": 130,
+     "id": 80,
+     "fi": 74,
+     "tr": 74,
+     "no": 63,
+     "nl": 57,
+     "sv": 52,
+     "ar": 39,
+     "it": 32,
+     "hu": 20,
+     "th": 18,
+     "da": 16,
+     "uk": 15,
+     "lt": 14,
+     "ru": 13,
+     "af": 11,
+     "el": 11,
+     "sl": 11,
+     "cs": 9,
+     "is": 8,
+     "ja": 8,
+     "ca": 7,
+     "vi": 5,
+     "et": 4,
+     "hr": 4,
+     "ms": 4,
+     "nn": 4,
+     "sh": 3,
+     "EN": 2,
+     "ceb": 1,
+     "eo": 1,
+     "gl": 1,
+     "he": 1,
+     "ia": 1,
+     "io": 1,
+     "ko": 1,
+     "lv": 1,
+     "mk": 1,
+     "ro": 1,
+     "sk": 1,
+     "zh": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 100,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 100,
+      "core": 22
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.01,
+     "judged": null,
+     "with_probe": null
+    },
+    "id": {
+     "matches": 0.0202,
+     "citers": null,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.0051,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": null,
+     "citers": 0.0121,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.0119,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "6": {
+   "name": "System Dynamics",
+   "query": "\"system dynamics model\" OR \"system dynamics modeling\" OR \"system dynamics modelling\" OR \"system dynamics approach\" OR \"system dynamics simulation\" OR \"system dynamics methodology\" OR \"causal loop diagram\" OR \"causal loop diagrams\" OR \"group model building\" OR (World3 AND (Meadows OR model OR \"limits to growth\")) || primary_topic.field.id:!21,primary_topic.subfield.id:!2203,primary_topic.subfield.id:!2202",
+   "matches": {
+    "total": 16859,
+    "not_english": 0.0416,
+    "by_language": {
+     "en": 16158,
+     "ko": 185,
+     "id": 162,
+     "es": 78,
+     "pt": 49,
+     "zh": 29,
+     "de": 25,
+     "ru": 22,
+     "fa": 19,
+     "cs": 18,
+     "fr": 18,
+     "tr": 13,
+     "ja": 12,
+     "it": 11,
+     "uk": 11,
+     "ms": 6,
+     "el": 5,
+     "nl": 5,
+     "pl": 5,
+     "hr": 4,
+     "sv": 3,
+     "th": 3,
+     "fi": 2,
+     "kn": 2,
+     "lv": 2,
+     "sr": 2,
+     "ar": 1,
+     "ca": 1,
+     "hu": 1,
+     "la": 1,
+     "lt": 1,
+     "mk": 1,
+     "no": 1,
+     "ro": 1,
+     "sl": 1,
+     "tl": 1
+    }
+   },
+   "citers": {
+    "total": 21540,
+    "not_english": 0.0667,
+    "by_language": {
+     "en": 20103,
+     "de": 371,
+     "es": 358,
+     "pt": 268,
+     "fr": 146,
+     "pl": 81,
+     "id": 38,
+     "tr": 23,
+     "ru": 22,
+     "it": 21,
+     "hu": 16,
+     "nl": 15,
+     "sv": 9,
+     "uk": 8,
+     "ca": 7,
+     "cs": 7,
+     "hr": 7,
+     "fa": 6,
+     "no": 5,
+     "fi": 4,
+     "ja": 4,
+     "sl": 3,
+     "th": 3,
+     "lt": 2,
+     "sr": 2,
+     "zh": 2,
+     "af": 1,
+     "bg": 1,
+     "cy": 1,
+     "da": 1,
+     "eu": 1,
+     "gl": 1,
+     "io": 1,
+     "ro": 1,
+     "sk": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 100,
+    "not_english": 0.01,
+    "by_language": {
+     "en": {
+      "judged": 99,
+      "core": 20
+     },
+     "fr": {
+      "judged": 1,
+      "core": 0
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.0124,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": null,
+     "citers": 0.0166,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.0172,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "7": {
+   "name": "Complexity Science",
+   "query": "(\"complexity science\" OR \"complexity sciences\" OR \"organized complexity\" OR \"organised complexity\" OR \"complex systems science\" OR \"edge of chaos\" OR \"autocatalytic set\" OR \"autocatalytic sets\" OR \"Santa Fe Institute\" OR ((\"science of complexity\" OR \"sciences of complexity\") AND (emergence OR \"self-organization\" OR \"self-organisation\" OR chaos OR adaptive OR nonlinear))) NOT (\"Systems Science and Complexity\" OR \"Nonlinear Science and Complexity\" OR \"Cross Ref\")",
+   "matches": {
+    "total": 7425,
+    "not_english": 0.0306,
+    "by_language": {
+     "en": 7198,
+     "es": 73,
+     "de": 26,
+     "fr": 17,
+     "pt": 17,
+     "ceb": 12,
+     "it": 12,
+     "ja": 11,
+     "ko": 10,
+     "nl": 9,
+     "ru": 5,
+     "zh": 5,
+     "hu": 4,
+     "pl": 4,
+     "uk": 3,
+     "da": 2,
+     "no": 2,
+     "ar": 1,
+     "arz": 1,
+     "cs": 1,
+     "el": 1,
+     "fa": 1,
+     "he": 1,
+     "hr": 1,
+     "id": 1,
+     "lt": 1,
+     "lv": 1,
+     "ms": 1,
+     "ro": 1,
+     "sl": 1,
+     "sv": 1,
+     "tr": 1
+    }
+   },
+   "citers": {
+    "total": 51124,
+    "not_english": 0.0495,
+    "by_language": {
+     "en": 48595,
+     "es": 591,
+     "de": 452,
+     "pt": 413,
+     "fr": 384,
+     "pl": 114,
+     "lv": 97,
+     "it": 74,
+     "ru": 57,
+     "nl": 56,
+     "tr": 33,
+     "sv": 26,
+     "id": 22,
+     "hu": 21,
+     "no": 21,
+     "th": 20,
+     "ja": 16,
+     "fi": 15,
+     "uk": 15,
+     "ca": 13,
+     "lt": 12,
+     "sl": 10,
+     "ar": 8,
+     "cs": 8,
+     "zh": 8,
+     "ceb": 4,
+     "da": 4,
+     "et": 4,
+     "sh": 4,
+     "el": 3,
+     "he": 3,
+     "ko": 3,
+     "af": 2,
+     "gl": 2,
+     "hr": 2,
+     "ms": 2,
+     "ro": 2,
+     "sr": 2,
+     "vi": 2,
+     "EN": 1,
+     "fa": 1,
+     "is": 1,
+     "sk": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 76,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 76,
+      "core": 17
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.0081,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.0075,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": null,
+     "citers": 0.0116,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.0088,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "8": {
+   "name": "Chaos Theory",
+   "query": "(\"chaos theory\" OR \"deterministic chaos\" OR \"chaotic dynamics\" OR \"strange attractor\" OR \"chaotic attractor\" OR \"Lyapunov exponent\" OR \"period-doubling bifurcation\" OR \"period-doubling route\") NOT \"Cross Ref\"",
+   "matches": {
+    "total": 57113,
+    "not_english": 0.028,
+    "by_language": {
+     "en": 55513,
+     "ru": 235,
+     "es": 197,
+     "fr": 176,
+     "de": 123,
+     "lv": 115,
+     "pt": 114,
+     "ko": 105,
+     "ja": 101,
+     "zh": 99,
+     "pl": 50,
+     "uk": 36,
+     "cs": 34,
+     "it": 32,
+     "tr": 27,
+     "id": 20,
+     "hu": 16,
+     "ca": 11,
+     "nl": 11,
+     "el": 10,
+     "ar": 9,
+     "fa": 9,
+     "sv": 8,
+     "fi": 6,
+     "hr": 6,
+     "th": 6,
+     "ceb": 4,
+     "he": 4,
+     "sl": 4,
+     "sr": 4,
+     "lt": 3,
+     "af": 2,
+     "bg": 2,
+     "et": 2,
+     "gr": 2,
+     "la": 2,
+     "lb": 2,
+     "ro": 2,
+     "sk": 2,
+     "war": 2,
+     "co": 1,
+     "eo": 1,
+     "io": 1,
+     "ms": 1,
+     "sh": 1,
+     "tl": 1,
+     "英语": 1
+    }
+   },
+   "citers": {
+    "total": 77744,
+    "not_english": 0.0352,
+    "by_language": {
+     "en": 75005,
+     "pt": 561,
+     "es": 560,
+     "de": 493,
+     "fr": 397,
+     "pl": 133,
+     "lv": 116,
+     "ru": 106,
+     "it": 62,
+     "tr": 55,
+     "uk": 37,
+     "id": 30,
+     "zh": 26,
+     "ca": 19,
+     "sl": 15,
+     "hu": 14,
+     "nl": 11,
+     "cs": 10,
+     "ar": 9,
+     "ja": 9,
+     "fi": 7,
+     "lt": 6,
+     "no": 6,
+     "ro": 6,
+     "ceb": 5,
+     "sr": 5,
+     "ko": 4,
+     "sv": 4,
+     "ga": 3,
+     "hr": 3,
+     "ms": 3,
+     "sh": 3,
+     "sk": 3,
+     "he": 2,
+     "kn": 2,
+     "af": 1,
+     "bn": 1,
+     "cy": 1,
+     "el": 1,
+     "et": 1,
+     "eu": 1,
+     "fa": 1,
+     "gl": 1,
+     "gv": 1,
+     "hy": 1,
+     "la": 1,
+     "nn": 1,
+     "th": 1,
+     "tl": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 100,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 100,
+      "core": 41
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.0072,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.0051,
+     "judged": null,
+     "with_probe": null
+    },
+    "ru": {
+     "matches": 0.0041,
+     "citers": null,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": null,
+     "citers": 0.0072,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.0063,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "9": {
+   "name": "Complex Adaptive Systems",
+   "query": "(\"complex adaptive system\" OR \"complex adaptive systems\") NOT (\"complex responsive processes\" OR \"complexity leadership\" OR \"Stacey matrix\" OR (((\"complexity theory\" OR \"complexity science\") AND (\"organizational change\" OR \"organisational change\" OR \"organization theory\" OR \"organisation theory\" OR \"organization science\" OR \"organizational behavior\" OR \"strategic management\" OR \"change management\" OR \"management science\" OR leadership OR \"health care\" OR healthcare)) NOT (\"computational complexity\" OR \"cognitive complexity\")) OR (\"complex adaptive system\" AND (\"health care\" OR healthcare OR leadership OR \"organizational change\" OR \"organisational change\" OR \"strategic management\")))",
+   "matches": {
+    "total": 7973,
+    "not_english": 0.0302,
+    "by_language": {
+     "en": 7732,
+     "pt": 64,
+     "es": 54,
+     "it": 19,
+     "ko": 15,
+     "de": 13,
+     "fr": 13,
+     "zh": 10,
+     "ja": 8,
+     "pl": 7,
+     "ru": 6,
+     "sv": 5,
+     "tr": 5,
+     "el": 4,
+     "fa": 3,
+     "uk": 3,
+     "hu": 2,
+     "id": 2,
+     "ms": 2,
+     "nl": 2,
+     "cs": 1,
+     "hr": 1,
+     "lt": 1,
+     "ro": 1
+    }
+   },
+   "citers": {
+    "total": 58243,
+    "not_english": 0.0385,
+    "by_language": {
+     "en": 56003,
+     "pt": 681,
+     "es": 532,
+     "fr": 280,
+     "de": 277,
+     "pl": 116,
+     "tr": 79,
+     "ru": 69,
+     "it": 43,
+     "hu": 14,
+     "id": 14,
+     "ca": 12,
+     "ja": 11,
+     "uk": 11,
+     "fi": 10,
+     "lv": 9,
+     "ar": 7,
+     "lt": 7,
+     "nl": 7,
+     "sv": 6,
+     "zh": 6,
+     "ko": 5,
+     "la": 5,
+     "el": 4,
+     "th": 4,
+     "vi": 4,
+     "hi": 3,
+     "no": 3,
+     "EN": 2,
+     "fa": 2,
+     "gl": 2,
+     "ro": 2,
+     "sh": 2,
+     "sk": 2,
+     "af": 1,
+     "et": 1,
+     "eu": 1,
+     "he": 1,
+     "jv": 1,
+     "mr": 1,
+     "ms": 1,
+     "sr": 1,
+     "tl": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 81,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 81,
+      "core": 11
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.0117,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.0048,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": null,
+     "citers": 0.0091,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.0048,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "10": {
+   "name": "Network Science",
+   "query": "(\"network science\" AND (complex OR social OR \"small-world\" OR \"scale-free\" OR graph OR graphs)) OR \"complex network theory\" OR \"small-world network\" OR \"small-world networks\" OR \"scale-free network\" OR \"scale-free networks\" OR (\"community detection\" AND (network OR networks OR graph OR graphs OR modularity)) OR (\"preferential attachment\" AND (\"degree distribution\" OR \"scale-free\" OR \"power law\" OR \"random graph\")) NOT \"Cross Ref\"",
+   "matches": {
+    "total": 31446,
+    "not_english": 0.0147,
+    "by_language": {
+     "en": 30984,
+     "zh": 79,
+     "fr": 62,
+     "es": 56,
+     "pt": 47,
+     "ja": 41,
+     "ko": 37,
+     "de": 14,
+     "ru": 13,
+     "id": 12,
+     "it": 11,
+     "el": 10,
+     "hu": 10,
+     "uk": 10,
+     "hr": 9,
+     "lv": 9,
+     "fa": 7,
+     "th": 5,
+     "tr": 5,
+     "nl": 4,
+     "pl": 4,
+     "ca": 3,
+     "cs": 3,
+     "sl": 3,
+     "sr": 2,
+     "af": 1,
+     "gr": 1,
+     "lt": 1,
+     "ro": 1,
+     "sh": 1,
+     "sv": 1
+    }
+   },
+   "citers": {
+    "total": 95283,
+    "not_english": 0.0278,
+    "by_language": {
+     "en": 92637,
+     "pt": 750,
+     "es": 581,
+     "fr": 439,
+     "de": 315,
+     "pl": 85,
+     "hu": 72,
+     "lv": 61,
+     "ru": 59,
+     "tr": 47,
+     "it": 31,
+     "ja": 28,
+     "uk": 26,
+     "zh": 24,
+     "ca": 19,
+     "nl": 15,
+     "sl": 12,
+     "id": 9,
+     "sv": 9,
+     "cs": 8,
+     "ko": 6,
+     "af": 4,
+     "gl": 4,
+     "no": 4,
+     "da": 3,
+     "el": 3,
+     "fa": 3,
+     "mn": 3,
+     "th": 3,
+     "vi": 3,
+     "ceb": 2,
+     "eu": 2,
+     "fi": 2,
+     "kk": 2,
+     "ro": 2,
+     "sh": 2,
+     "et": 1,
+     "fy": 1,
+     "he": 1,
+     "hr": 1,
+     "lmo": 1,
+     "lt": 1,
+     "ms": 1,
+     "sq": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 112,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 112,
+      "core": 55
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.0079,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.0046,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": null,
+     "citers": 0.0061,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.0033,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "11": {
+   "name": "Agent-Based Modelling",
+   "query": "\"agent-based model\" OR \"agent-based modelling\" OR \"agent-based modeling\" OR \"agent-based simulation\" OR \"individual-based model\" OR \"multi-agent simulation\" OR \"artificial societies\" OR NetLogo",
+   "matches": {
+    "total": 48713,
+    "not_english": 0.0295,
+    "by_language": {
+     "en": 47277,
+     "fr": 219,
+     "es": 202,
+     "pt": 170,
+     "ru": 166,
+     "ko": 123,
+     "ja": 115,
+     "de": 92,
+     "id": 64,
+     "zh": 46,
+     "it": 34,
+     "cs": 30,
+     "el": 23,
+     "uk": 23,
+     "fa": 21,
+     "ca": 14,
+     "pl": 14,
+     "hu": 9,
+     "sl": 9,
+     "tr": 9,
+     "nl": 7,
+     "sr": 5,
+     "sv": 5,
+     "th": 5,
+     "ms": 4,
+     "lv": 3,
+     "sh": 3,
+     "vi": 3,
+     "da": 2,
+     "gr": 2,
+     "hr": 2,
+     "war": 2,
+     "EN": 1,
+     "af": 1,
+     "ar": 1,
+     "bs": 1,
+     "et": 1,
+     "he": 1,
+     "lt": 1,
+     "nds": 1,
+     "no": 1,
+     "sk": 1
+    }
+   },
+   "citers": {
+    "total": 21575,
+    "not_english": 0.0532,
+    "by_language": {
+     "en": 20427,
+     "de": 269,
+     "es": 236,
+     "fr": 225,
+     "pt": 200,
+     "pl": 49,
+     "it": 30,
+     "ru": 26,
+     "ja": 16,
+     "tr": 13,
+     "uk": 11,
+     "hu": 9,
+     "nl": 9,
+     "ca": 8,
+     "id": 6,
+     "ar": 5,
+     "cs": 4,
+     "el": 3,
+     "et": 3,
+     "lv": 3,
+     "sv": 3,
+     "fa": 2,
+     "he": 2,
+     "no": 2,
+     "ro": 2,
+     "th": 2,
+     "af": 1,
+     "da": 1,
+     "fi": 1,
+     "fy": 1,
+     "ia": 1,
+     "ko": 1,
+     "sh": 1,
+     "sl": 1,
+     "sq": 1,
+     "zh": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 97,
+    "not_english": 0.0103,
+    "by_language": {
+     "en": {
+      "judged": 96,
+      "core": 29
+     },
+     "ko": {
+      "judged": 1,
+      "core": 0
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.0093,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": 0.0045,
+     "citers": 0.0104,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": 0.0041,
+     "citers": 0.0109,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.0125,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "12": {
+   "name": "Free Energy Principle & Active Inference",
+   "query": "(\"active inference\" OR ((\"free energy principle\" OR \"free-energy principle\" OR \"expected free energy\") AND (Friston OR brain OR inference OR perception OR cognition OR \"Markov blanket\" OR agent))) NOT (\"collective classification\" OR \"network tomography\" OR \"finite state machine\" OR \"finite state machines\" OR FSM OR FSMs OR \"state machines\" OR \"anomaly detection\" OR \"semantic web\" OR OLAP)",
+   "matches": {
+    "total": 1648,
+    "not_english": 0.0097,
+    "by_language": {
+     "en": 1632,
+     "fr": 8,
+     "pl": 2,
+     "pt": 2,
+     "de": 1,
+     "es": 1,
+     "it": 1,
+     "ja": 1
+    }
+   },
+   "citers": {
+    "total": 11007,
+    "not_english": 0.0194,
+    "by_language": {
+     "en": 10794,
+     "fr": 66,
+     "de": 45,
+     "es": 24,
+     "pt": 17,
+     "it": 14,
+     "hu": 8,
+     "pl": 7,
+     "ja": 6,
+     "nl": 5,
+     "ru": 5,
+     "zh": 4,
+     "hr": 3,
+     "ca": 2,
+     "cs": 1,
+     "da": 1,
+     "fi": 1,
+     "id": 1,
+     "kn": 1,
+     "ms": 1,
+     "uk": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 50,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 50,
+      "core": 40
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "13": {
+   "name": "Second-order Cybernetics",
+   "query": "\"second-order cybernetics\" OR \"second order cybernetics\" OR \"cybernetics of cybernetics\" OR \"radical constructivism\" OR \"Biological Computer Laboratory\" OR (\"conversation theory\" AND (Pask OR cybernetic OR cybernetics OR learning)) OR ((eigenform OR eigenforms) AND (Foerster OR cybernetics OR \"self-reference\"))",
+   "matches": {
+    "total": 1503,
+    "not_english": 0.0958,
+    "by_language": {
+     "en": 1359,
+     "de": 50,
+     "es": 21,
+     "pt": 12,
+     "ru": 12,
+     "fr": 9,
+     "it": 7,
+     "cs": 5,
+     "ko": 4,
+     "pl": 3,
+     "zh": 3,
+     "id": 2,
+     "ms": 2,
+     "sl": 2,
+     "sv": 2,
+     "uk": 2,
+     "af": 1,
+     "da": 1,
+     "hu": 1,
+     "ja": 1,
+     "nl": 1,
+     "no": 1,
+     "th": 1,
+     "tr": 1
+    }
+   },
+   "citers": {
+    "total": 2629,
+    "not_english": 0.1647,
+    "by_language": {
+     "en": 2196,
+     "de": 241,
+     "es": 93,
+     "pt": 45,
+     "fr": 16,
+     "da": 7,
+     "it": 7,
+     "pl": 5,
+     "sv": 3,
+     "ar": 2,
+     "fi": 2,
+     "nl": 2,
+     "ru": 2,
+     "ca": 1,
+     "el": 1,
+     "hr": 1,
+     "ja": 1,
+     "ko": 1,
+     "no": 1,
+     "ro": 1,
+     "tr": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 125,
+    "not_english": 0.04,
+    "by_language": {
+     "en": {
+      "judged": 120,
+      "core": 56
+     },
+     "es": {
+      "judged": 3,
+      "core": 1
+     },
+     "de": {
+      "judged": 1,
+      "core": 1
+     },
+     "ru": {
+      "judged": 1,
+      "core": 1
+     }
+    }
+   },
+   "probes": {
+    "de": {
+     "terms": "\"radikaler Konstruktivismus\" OR \"radikale Konstruktivismus\" OR \"radikalen Konstruktivismus\" OR \"Kybernetik zweiter Ordnung\"",
+     "source": "https://de.wikipedia.org/wiki/Radikaler_Konstruktivismus; https://de.wikipedia.org/wiki/Kybernetik_zweiter_Ordnung",
+     "matches_outside_query": 237,
+     "in_language": 229,
+     "title_precision": 0.706,
+     "read": 17,
+     "estimated": 162,
+     "sample": [
+      {
+       "id": "W3046646763",
+       "year": 2020,
+       "title": "Steuerung von evolutionärer Veränderung? Anregungen einer Kybernetik zweiter Ordnung zur einzelschulischen Entwicklung"
+      },
+      {
+       "id": "W63608928",
+       "year": 1990,
+       "title": "Der Radikale Konstruktivismus und Cognitive Science: unerwartete Zusammenhänge?"
+      },
+      {
+       "id": "W2775256163",
+       "year": 2017,
+       "title": "Der Irrläufer des Radikalen Konstruktivismus. Die unvollendete Aufklärung"
+      },
+      {
+       "id": "W1836840406",
+       "year": 1999,
+       "title": "Radikaler Konstruktivismus und Musikwissenschaft: Ideen und Perspektiven"
+      },
+      {
+       "id": "W2810036846",
+       "year": 1998,
+       "title": "Konstruktivismus : Konsequenzen für Bildungsmanagement und Seminargestaltung"
+      },
+      {
+       "id": "W2249872033",
+       "year": 2012,
+       "title": "Ethische Probleme der virtuellen Realitätserzeugung und des radikalen Konstruktivismus"
+      },
+      {
+       "id": "W4232472369",
+       "year": 1986,
+       "title": "0"
+      },
+      {
+       "id": "W646279101",
+       "year": 1990,
+       "title": "Können Unternehmen von der Natur lernen? Ein Begründungsversuch für Unternehmensethik aus der Sicht des ökologischen Diskurses"
+      },
+      {
+       "id": "W2252944768",
+       "year": 2016,
+       "title": "Jenseits von Synergetik und Autopoiesie"
+      },
+      {
+       "id": "W4247011125",
+       "year": 2013,
+       "title": "Poststrukturalismus"
+      },
+      {
+       "id": "W2908356979",
+       "year": 2018,
+       "title": "Diskussion des radikal-konstruktivistischen Denkens"
+      },
+      {
+       "id": "W4281391822",
+       "year": 2022,
+       "title": "2.2 Ein unerhörtes Sprachproblem: Wie sprechen vom radikalen Konstruktivismus?"
+      },
+      {
+       "id": "W4205307871",
+       "year": 1994,
+       "title": "Textverstehen"
+      },
+      {
+       "id": "W4281392962",
+       "year": 2022,
+       "title": "5.1.1.1 Relativiert Religiosität?"
+      },
+      {
+       "id": "W1573535356",
+       "year": 1987,
+       "title": "Der Diskurs des Radikalen Konstruktivismus"
+      },
+      {
+       "id": "W2097500473",
+       "year": 2014,
+       "title": "Semantisches Publizieren im interdisziplinären Wissenschaftsnetzwerk"
+      },
+      {
+       "id": "W3184980716",
+       "year": 2000,
+       "title": "Clemens Diesbergen: Radikal-konstruktivistische Pädagogik als problematische Konstruktion. Eine Studie zum Radikalen Konstruktivismus und seiner Anwendung in der Pädagogik. Bern, Berlin, Frankfurt/M., New York, Paris, Wien: Peter Lang, 1998."
+      },
+      {
+       "id": "W4248912378",
+       "year": 2000,
+       "title": "Sozialer Konstruktionismus"
+      },
+      {
+       "id": "W4249854960",
+       "year": 2012,
+       "title": "4. Konstruktivismen als Theorien der Bedeutungsschaffung"
+      },
+      {
+       "id": "W4211191848",
+       "year": 2001,
+       "title": "Theoretischer Bezugsrahmen"
+      }
+     ],
+     "share_with_probe": 0.1271
+    }
+   },
+   "readings": {
+    "de": {
+     "matches": null,
+     "citers": 0.0917,
+     "judged": null,
+     "with_probe": 0.1271
+    }
+   },
+   "schools": [
+    "de"
+   ]
+  },
+  "14": {
+   "name": "Social Systems Theory",
+   "query": "\"social systems theory\" OR \"theory of social systems\" OR \"social system theory\" OR Luhmann OR (\"social system\" AND Parsons)",
+   "matches": {
+    "total": 12169,
+    "not_english": 0.6142,
+    "by_language": {
+     "en": 4695,
+     "de": 3775,
+     "es": 1174,
+     "pt": 1143,
+     "fr": 313,
+     "it": 209,
+     "da": 141,
+     "ko": 78,
+     "ja": 77,
+     "ru": 76,
+     "sv": 62,
+     "nl": 61,
+     "no": 61,
+     "id": 45,
+     "pl": 38,
+     "cs": 33,
+     "hu": 33,
+     "zh": 29,
+     "el": 23,
+     "uk": 20,
+     "hr": 12,
+     "tr": 12,
+     "fi": 10,
+     "af": 8,
+     "ca": 6,
+     "nn": 4,
+     "sl": 4,
+     "sr": 4,
+     "sh": 3,
+     "ar": 2,
+     "et": 2,
+     "fa": 2,
+     "ms": 2,
+     "nds": 2,
+     "sk": 2,
+     "bg": 1,
+     "bs": 1,
+     "gl": 1,
+     "he": 1,
+     "la": 1,
+     "lt": 1,
+     "ro": 1,
+     "tl": 1
+    }
+   },
+   "citers": {
+    "total": 22511,
+    "not_english": 0.2937,
+    "by_language": {
+     "en": 15900,
+     "de": 5061,
+     "es": 441,
+     "pt": 346,
+     "fr": 261,
+     "pl": 90,
+     "it": 52,
+     "no": 49,
+     "nl": 40,
+     "da": 35,
+     "sv": 32,
+     "hu": 29,
+     "ru": 25,
+     "tr": 25,
+     "fi": 17,
+     "cs": 16,
+     "id": 14,
+     "ja": 12,
+     "af": 8,
+     "lt": 7,
+     "uk": 7,
+     "ar": 6,
+     "ca": 5,
+     "el": 5,
+     "nn": 4,
+     "et": 3,
+     "hr": 3,
+     "ro": 3,
+     "he": 2,
+     "sl": 2,
+     "EN": 1,
+     "eo": 1,
+     "hi": 1,
+     "ko": 1,
+     "lv": 1,
+     "ms": 1,
+     "sh": 1,
+     "sk": 1,
+     "sr": 1,
+     "tl": 1,
+     "zh": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 125,
+    "not_english": 0.432,
+    "by_language": {
+     "en": {
+      "judged": 71,
+      "core": 13
+     },
+     "de": {
+      "judged": 41,
+      "core": 19
+     },
+     "es": {
+      "judged": 5,
+      "core": 2
+     },
+     "fr": {
+      "judged": 4,
+      "core": 2
+     },
+     "da": {
+      "judged": 2,
+      "core": 2
+     },
+     "nl": {
+      "judged": 1,
+      "core": 0
+     },
+     "no": {
+      "judged": 1,
+      "core": 0
+     }
+    }
+   },
+   "probes": {
+    "de": {
+     "terms": "\"soziale Systeme\" OR \"sozialer Systeme\" OR \"sozialen Systemen\" OR \"sozialen Systeme\" OR Funktionssystem OR Funktionssysteme OR Funktionssystems OR Funktionssystemen OR \"funktionale Differenzierung\" OR \"funktionaler Differenzierung\" OR \"funktional differenzierte\" OR \"funktional differenzierten\" OR \"funktional differenzierter\" OR \"Beobachtung zweiter Ordnung\" OR \"Beobachter zweiter Ordnung\" OR systemtheoretisch OR systemtheoretische OR systemtheoretischen OR systemtheoretischer OR systemtheoretisches OR (Systemtheorie AND (Gesellschaft OR Kommunikation OR Soziologie OR soziologische OR Organisation OR Recht OR Politik OR Autopoiesis)) OR (Weltgesellschaft AND (Funktionssysteme OR Differenzierung OR Kommunikation OR Systemtheorie OR systemtheoretisch))",
+     "source": "https://de.wikipedia.org/wiki/Systemtheorie_(Luhmann)",
+     "matches_outside_query": 6204,
+     "in_language": 6005,
+     "title_precision": 0.6,
+     "read": 15,
+     "estimated": 3603,
+     "sample": [
+      {
+       "id": "W4249287493",
+       "year": 2013,
+       "title": "Definition"
+      },
+      {
+       "id": "W237995829",
+       "year": 1973,
+       "title": "Erweiterungsmöglichkeiten des dargestellten Konzeptes"
+      },
+      {
+       "id": "W235620266",
+       "year": 1989,
+       "title": "Systemtheoretische Beschreibung physikalischer Phänomene"
+      },
+      {
+       "id": "W2784162318",
+       "year": 2012,
+       "title": "Geographische Namen als Mittel raumbezogener Identitätsbildung"
+      },
+      {
+       "id": "W4232545126",
+       "year": 2019,
+       "title": "Allgemeine Funktionssysteme"
+      },
+      {
+       "id": "W2991131309",
+       "year": 2020,
+       "title": "Technikgestaltung und Ethik für die Arbeitswelt 4.0"
+      },
+      {
+       "id": "W194700722",
+       "year": 2008,
+       "title": "Zugehörigkeit und Teilhabe von Migranten in der Mediengesellschaft: Neue Fernsehkanäle und die alte Aufgabe Integration"
+      },
+      {
+       "id": "W64611322",
+       "year": 1990,
+       "title": "Die Unternehmungskultur als Problem von Managementlehre und Managementpraxis"
+      },
+      {
+       "id": "W4243744768",
+       "year": 2019,
+       "title": "2. Theorie der Kommunikation"
+      },
+      {
+       "id": "W4211025051",
+       "year": 1997,
+       "title": "Einführung"
+      },
+      {
+       "id": "W1129919273",
+       "year": 2013,
+       "title": "Teamarbeit: Positive Umwelten schaffen"
+      },
+      {
+       "id": "W4318537279",
+       "year": 2022,
+       "title": "Journalismus als Funktionssystem der Gesellschaft"
+      },
+      {
+       "id": "W2502939077",
+       "year": 1988,
+       "title": "Soziale Systeme. Grundriß einer allgemeinen Theorie"
+      },
+      {
+       "id": "W4211087920",
+       "year": 2008,
+       "title": "Zeit sozialer Systeme"
+      },
+      {
+       "id": "W4229976624",
+       "year": 2008,
+       "title": "Einleitung"
+      },
+      {
+       "id": "W4247300540",
+       "year": 2005,
+       "title": "Wissen aufbauen und teilen"
+      },
+      {
+       "id": "W3023836955",
+       "year": 2016,
+       "title": "Die Bibel als Akteur. Kanon, Inspiration und Wahrheit der Heiligen Schrift in systemtheoretischer Perspektive"
+      },
+      {
+       "id": "W646084295",
+       "year": 2001,
+       "title": "Medienkompetenz : eine Bestandsaufnahme und Vorüberlegungen zu einem systemtheoretischen Rahmenkonzept"
+      },
+      {
+       "id": "W4253855363",
+       "year": 2008,
+       "title": "Kontrolle und Organisation des Raums durch Funktionssysteme der Weltgesellschaft"
+      },
+      {
+       "id": "W629293902",
+       "year": 2000,
+       "title": "Geschlechterungleichheit als soziale Konstruktion"
+      }
+     ],
+     "share_with_probe": 0.4642
+    },
+    "es": {
+     "terms": "\"teoría de sistemas sociales\" OR \"teoría de los sistemas sociales\" OR \"sistemas sociales autopoiéticos\" OR \"teoria de sistemas sociales\" OR \"teoria de los sistemas sociales\"",
+     "source": "https://es.wikipedia.org/wiki/Niklas_Luhmann",
+     "matches_outside_query": 97,
+     "in_language": 94,
+     "title_precision": 0.667,
+     "read": 18,
+     "estimated": 63,
+     "sample": [
+      {
+       "id": "W2919278991",
+       "year": 2018,
+       "title": "De la crisis a las transiciones críticas en sistemas complejos: Hacia una actualización de la teoría de sistemas sociales"
+      },
+      {
+       "id": "W1859021745",
+       "year": 2014,
+       "title": "El concepto cultura en la sociedad moderna: una observación desde la teoría de sistemas sociales."
+      },
+      {
+       "id": "W4251481110",
+       "year": 2011,
+       "title": "Complejidades emergentes: la comunicación genética y el inicio de la otra historia"
+      },
+      {
+       "id": "W7215371139",
+       "year": 2014,
+       "title": "Aplicación de la teoría de los sistemas sociales en empresas camagüeyanas"
+      },
+      {
+       "id": "W2080401461",
+       "year": 2002,
+       "title": "LA COMUNICACIÓN GENÉTICA DESDE LA PERSPECTIVA DE LOS SISTEMAS SOCIALES"
+      },
+      {
+       "id": "W7209133030",
+       "year": 2018,
+       "title": "Hipertextos | Volumen 6 | Número 9"
+      },
+      {
+       "id": "W7133438718",
+       "year": 2011,
+       "title": "Social intervention in the occupational health section, for preventing psychosocial risk in acueducto metropolitano de bucaramanga s.a. e.s.p amb technical standard ohsas 18001:20071."
+      },
+      {
+       "id": "W1979830241",
+       "year": 2013,
+       "title": "Hacia la observación de una sociedad venidera: Una entrevista con Dirk Baecker"
+      },
+      {
+       "id": "W2119487831",
+       "year": 2012,
+       "title": "Veinticinco años en pos de un nuevo paradigma social: lecciones aprendidas"
+      },
+      {
+       "id": "W2292554406",
+       "year": 2015,
+       "title": "El otro en la teoría de los sistemas sociales autopoiéticos: Fragmentación del derecho y"
+      },
+      {
+       "id": "W4392638411",
+       "year": 2024,
+       "title": "Por un \"situacionismo sistémico\" La teoría de sistemas sociales y el análisis institucional en el estudio de los nuevos movimientos sociales"
+      },
+      {
+       "id": "W1552313025",
+       "year": 2013,
+       "title": "Imaginarios sociales de jóvenes universitarios sobre su participación ciudadana en redes sociales virtuales"
+      },
+      {
+       "id": "W4288037733",
+       "year": 2020,
+       "title": "Violencia e institución : aportes para una ética de la responsabilidad social"
+      },
+      {
+       "id": "W4412603501",
+       "year": 2023,
+       "title": "Resiliencia y organización: La innovación como desafío de las universidades"
+      },
+      {
+       "id": "W7155584599",
+       "year": 2024,
+       "title": "Decisiones familiares en el cuidado de plantas ornamentales del Área Natural Protegida Cañón del Usumacinta"
+      },
+      {
+       "id": "W4301302906",
+       "year": 1991,
+       "title": "Por un situacionismo sistémico. Lo teoría de sistemas sociales y el análisis institucional en el estudio de los nuevos movimientos sociales"
+      },
+      {
+       "id": "W4297359695",
+       "year": 2022,
+       "title": "MIGRACIÓN Y POBREZA: SOBRE LA CONSTRUCCIÓN DE LA CRIMINALIDAD"
+      },
+      {
+       "id": "W2138033167",
+       "year": 2011,
+       "title": "La Recreación de la Identidad Étnica en la Protesta Mapuche: Un Punto de Partida Para el Uso de la Teoría de Sistemas Sociales en la Política de la Identidad"
+      },
+      {
+       "id": "W239863158",
+       "year": 1992,
+       "title": "Notas sobre los cambios de directriz en la teoría de sistemas"
+      },
+      {
+       "id": "W3098961807",
+       "year": 2018,
+       "title": "Interpelaciones entre el big data y la teoría de los sistemas sociales"
+      }
+     ],
+     "share_with_probe": 0.0778
+    },
+    "pt": {
+     "terms": "\"teoria dos sistemas sociais\" OR \"teoria de sistemas sociais\" OR \"teoria geral dos sistemas sociais\" OR \"sistemas sociais autopoiéticos\"",
+     "source": "https://pt.wikipedia.org/wiki/Niklas_Luhmann",
+     "matches_outside_query": 76,
+     "in_language": 72,
+     "title_precision": 0.833,
+     "read": 12,
+     "estimated": 60,
+     "sample": [
+      {
+       "id": "W1588307852",
+       "year": 2008,
+       "title": "João Hélio, Pasárgada e a formação de uma nova cultura jurídica no Brasil: problemas de alteridade e de direitos fundamentais desde a teoria dos sistemas sociais autopoiéticos"
+      },
+      {
+       "id": "W2479839092",
+       "year": 2015,
+       "title": "O USO DE NANOTECNOLOGIAS NA PRODUÇÃO DE MEDICAMENTOS: O ESTADO DA ARTE DA REGULAÇÃO NO BRASIL THE USE OF NANOTECHNOLOGY IN THE PRODUCTION OF MEDICINES: THE STATE OF THE ART REGULATION IN BRAZIL"
+      },
+      {
+       "id": "W3084843927",
+       "year": 2020,
+       "title": "OS LIMITES REGULAMENTADORES DA PROPAGANDA ELEITORAL NO ÂMBITO DAS REDES SOCIAIS A PARTIR DA TEORIA DOS SISTEMAS AUTOPOIÉTICOS"
+      },
+      {
+       "id": "W2946171928",
+       "year": 2007,
+       "title": "O outro na teoria dos sistemas sociais autopoiéticos: direitos fundamentais e Rio de Janeiro"
+      },
+      {
+       "id": "W4386211909",
+       "year": 2023,
+       "title": "Fake news e a improbabilidade da comunicação pela comunicação da exceção"
+      },
+      {
+       "id": "W4384029312",
+       "year": 2023,
+       "title": "Entre a cultura da dissuasão e da persuasão regulatória está a participação social qualificada: desafio maior para o estado"
+      },
+      {
+       "id": "W1804133870",
+       "year": 2015,
+       "title": "Direito civil constitucional: tomo I – pluralismo, cidadania e hermenêutica : o outsider"
+      },
+      {
+       "id": "W4285264211",
+       "year": 2022,
+       "title": "GOVERNANÇA NO SETOR PÚBLICO: ASPECTOS HISTÓRICOS E REFLEXÕES TÉORICAS À LUZ DA TEORIA DOS SISTEMAS SOCIAIS"
+      },
+      {
+       "id": "W3123730939",
+       "year": 2017,
+       "title": "A INTERSECÇÃO ENTRE A ARTE E O DIREITO: O ROCK COMO OBJETO DE ESTUDO DA CRIMINOLOGIA SOB SEU ASPECTO CULTURAL"
+      },
+      {
+       "id": "W3135522687",
+       "year": 2020,
+       "title": "Da “sociedade em equilíbrio” à “sociedade mundial”: o percurso da teoria dos sistemas sociais no último século"
+      },
+      {
+       "id": "W2958124306",
+       "year": 2018,
+       "title": "Extrafiscalidade: uma observação a partir da Teoria dos Sistemas Sociais"
+      },
+      {
+       "id": "W2908519304",
+       "year": 2018,
+       "title": "Sistema de informação de custos no Setor Público Municipal: um estudo sistêmico no Estado do Pará"
+      },
+      {
+       "id": "W3186226211",
+       "year": 2021,
+       "title": "DESENVOLVIMENTO E FELICIDADE"
+      },
+      {
+       "id": "W4282577020",
+       "year": 2022,
+       "title": "Autodeterminação informacional vs. Regulação do risco: Uma abordagem sistêmica da regulamentação digital"
+      },
+      {
+       "id": "W2886067411",
+       "year": 2018,
+       "title": "IL DIRITTO FRATERNO E IL PARADOSSO DEI BENI COMUNI DELL’UMANITÀ"
+      },
+      {
+       "id": "W3179991533",
+       "year": 2020,
+       "title": "Concorrência no sistema financeiro nacional : um estudo crítico sobre a competência do CADE em atos de concentração"
+      },
+      {
+       "id": "W2943372657",
+       "year": 2019,
+       "title": "Direito subjetivo e interesse público no âmbito das relações de trabalho: da dogmática juslaboralista ao funcionalismo sistêmico"
+      },
+      {
+       "id": "W2944941108",
+       "year": 2008,
+       "title": "(Im)possibilidade de lei interpretativa modificar jurisprudência do Superior Tribunal de Justiça: uma breve reflexão sobre a decisão da Corte Especial do STJ à luz da teoria dos sistemas sociais autopoiéticos [Jurisprudência comentada]"
+      },
+      {
+       "id": "W2942207704",
+       "year": 2018,
+       "title": "Direito e consequência"
+      },
+      {
+       "id": "W4390228067",
+       "year": 2023,
+       "title": "Subinclusão na modernidade periférica: uma análise sistêmica do poder coercitivo encarceratório do Estado Brasileiro"
+      }
+     ],
+     "share_with_probe": 0.0757
+    }
+   },
+   "readings": {
+    "pt": {
+     "matches": 0.0939,
+     "citers": 0.0154,
+     "judged": null,
+     "with_probe": 0.0757
+    },
+    "fr": {
+     "matches": 0.0257,
+     "citers": 0.0116,
+     "judged": null,
+     "with_probe": null
+    },
+    "it": {
+     "matches": 0.0172,
+     "citers": null,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": 0.0965,
+     "citers": 0.0196,
+     "judged": null,
+     "with_probe": 0.0778
+    },
+    "de": {
+     "matches": 0.3102,
+     "citers": 0.2248,
+     "judged": 0.328,
+     "with_probe": 0.4642
+    }
+   },
+   "schools": [
+    "de"
+   ]
+  },
+  "16": {
+   "name": "Bayesian Brain",
+   "query": "\"Bayesian brain\" OR \"probabilistic population code\" OR \"probabilistic population codes\" OR \"Helmholtz machine\" OR (\"Bayesian observer\" AND (perception OR perceptual OR psychophysics)) OR ((\"cue integration\" OR \"cue combination\") AND (Bayesian OR optimal OR reliability OR \"maximum likelihood\" OR multisensory)) OR (Bayesian AND sensorimotor)",
+   "matches": {
+    "total": 1529,
+    "not_english": 0.0144,
+    "by_language": {
+     "en": 1507,
+     "fr": 8,
+     "ko": 3,
+     "de": 2,
+     "ja": 2,
+     "pt": 2,
+     "ca": 1,
+     "es": 1,
+     "fi": 1,
+     "it": 1,
+     "nl": 1
+    }
+   },
+   "citers": {
+    "total": 8350,
+    "not_english": 0.0156,
+    "by_language": {
+     "en": 8220,
+     "de": 59,
+     "fr": 41,
+     "pt": 13,
+     "es": 7,
+     "ja": 4,
+     "zh": 2,
+     "it": 1,
+     "pl": 1,
+     "tr": 1,
+     "uk": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 72,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 72,
+      "core": 47
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "17": {
+   "name": "Dissipative Structures & Synergetics",
+   "query": "(\"dissipative structure\" OR \"dissipative structures\" OR \"slaving principle\" OR Brusselator OR (synergetics AND (Haken OR \"order parameter\" OR \"order parameters\" OR \"self-organization\" OR \"self-organisation\" OR nonequilibrium OR \"non-equilibrium\")) OR ((\"self-organization\" OR \"self-organisation\") AND (Prigogine OR Haken OR nonequilibrium OR \"non-equilibrium\" OR \"far from equilibrium\" OR dissipative)) OR \"non-equilibrium self-organization\" OR \"nonequilibrium self-organization\") NOT (\"energy dissipating structure\" OR \"energy dissipating structures\" OR \"heat dissipating structure\" OR \"heat dissipating structures\")",
+   "matches": {
+    "total": 8843,
+    "not_english": 0.0679,
+    "by_language": {
+     "en": 8243,
+     "ru": 265,
+     "uk": 110,
+     "de": 43,
+     "fr": 33,
+     "es": 30,
+     "zh": 25,
+     "ja": 19,
+     "lv": 12,
+     "pt": 12,
+     "ko": 8,
+     "it": 7,
+     "pl": 5,
+     "ca": 4,
+     "nl": 4,
+     "id": 3,
+     "sl": 3,
+     "af": 2,
+     "ceb": 2,
+     "el": 2,
+     "sv": 2,
+     "be": 1,
+     "eo": 1,
+     "gl": 1,
+     "hr": 1,
+     "hu": 1,
+     "lt": 1,
+     "ms": 1,
+     "nds": 1,
+     "tr": 1
+    }
+   },
+   "citers": {
+    "total": 29609,
+    "not_english": 0.0477,
+    "by_language": {
+     "en": 28197,
+     "de": 366,
+     "es": 280,
+     "pt": 251,
+     "fr": 235,
+     "pl": 34,
+     "ru": 34,
+     "it": 33,
+     "lv": 29,
+     "uk": 25,
+     "sl": 16,
+     "fi": 13,
+     "tr": 12,
+     "id": 10,
+     "nl": 8,
+     "af": 7,
+     "ca": 6,
+     "ja": 6,
+     "ceb": 5,
+     "hu": 5,
+     "lt": 5,
+     "zh": 4,
+     "da": 3,
+     "el": 3,
+     "sv": 3,
+     "EN": 2,
+     "eo": 2,
+     "sk": 2,
+     "war": 2,
+     "ar": 1,
+     "cs": 1,
+     "et": 1,
+     "la": 1,
+     "mg": 1,
+     "no": 1,
+     "sh": 1,
+     "sr": 1,
+     "tl": 1,
+     "vi": 1,
+     "yi": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 100,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 100,
+      "core": 28
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.0085,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.0079,
+     "judged": null,
+     "with_probe": null
+    },
+    "ru": {
+     "matches": 0.03,
+     "citers": null,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": null,
+     "citers": 0.0095,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.0124,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "18": {
+   "name": "Predictive Processing",
+   "query": "((\"predictive processing\" AND (\"prediction error\" OR Friston OR Clark OR Hohwy OR \"generative model\" OR \"free energy\" OR \"active inference\" OR hierarchical OR \"Bayesian brain\")) NOT (kriging OR geostatistical OR geostatistics OR \"spatial data\" OR \"spatial datasets\" OR \"point processes\" OR \"spatial process\")) OR (\"prediction error minimization\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR (\"prediction error minimisation\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR \"interoceptive inference\" OR ((\"predictive coding\" AND (cortex OR cortical OR perception OR brain)) NOT (\"image compression\" OR \"image coding\" OR \"video coding\" OR codec OR \"speech coding\" OR cDNA OR \"coding sequence\" OR \"linear predictive\"))",
+   "matches": {
+    "total": 2738,
+    "not_english": 0.0088,
+    "by_language": {
+     "en": 2714,
+     "fr": 11,
+     "es": 2,
+     "ru": 2,
+     "ar": 1,
+     "cs": 1,
+     "de": 1,
+     "fi": 1,
+     "it": 1,
+     "pl": 1,
+     "pt": 1,
+     "中文": 1,
+     "英语": 1
+    }
+   },
+   "citers": {
+    "total": 14436,
+    "not_english": 0.0266,
+    "by_language": {
+     "en": 14052,
+     "de": 155,
+     "fr": 75,
+     "es": 44,
+     "pt": 33,
+     "pl": 23,
+     "ja": 11,
+     "it": 9,
+     "ru": 7,
+     "hu": 6,
+     "da": 4,
+     "nl": 3,
+     "hr": 2,
+     "id": 2,
+     "zh": 2,
+     "ar": 1,
+     "ca": 1,
+     "cs": 1,
+     "fi": 1,
+     "he": 1,
+     "ms": 1,
+     "sv": 1,
+     "uk": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 53,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 53,
+      "core": 44
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "22": {
+   "name": "Phase Transitions & Critical Phenomena",
+   "query": "((\"critical phenomena\" OR \"critical exponent\" OR \"critical exponents\" OR \"renormalization group\" OR \"renormalisation group\" OR \"Ising model\" OR \"universality class\" OR \"spin glass\") NOT (\"density matrix renormalization group\" OR \"density-matrix renormalization group\" OR \"numerical renormalization group\" OR \"similarity renormalization group\" OR \"RNG k-epsilon\")) NOT (\"k-epsilon\" OR \"k-ε\" OR \"κ-ε\" OR \"turbulence model\" OR \"turbulence models\" OR \"RNG turbulence\")",
+   "matches": {
+    "total": 98482,
+    "not_english": 0.0554,
+    "by_language": {
+     "en": 93026,
+     "lv": 3668,
+     "fr": 516,
+     "de": 281,
+     "ja": 246,
+     "pt": 164,
+     "ru": 129,
+     "es": 81,
+     "zh": 76,
+     "it": 56,
+     "he": 34,
+     "ko": 27,
+     "pl": 16,
+     "hu": 15,
+     "tr": 15,
+     "id": 14,
+     "uk": 12,
+     "nl": 11,
+     "ca": 9,
+     "yi": 9,
+     "cs": 8,
+     "fa": 6,
+     "hr": 6,
+     "sl": 6,
+     "fi": 5,
+     "ar": 4,
+     "lt": 4,
+     "sh": 4,
+     "sk": 4,
+     "ceb": 3,
+     "eo": 3,
+     "sv": 3,
+     "bs": 2,
+     "el": 2,
+     "sr": 2,
+     "th": 2,
+     "tt": 2,
+     "vi": 2,
+     "eu": 1,
+     "gr": 1,
+     "gv": 1,
+     "la": 1,
+     "ms": 1,
+     "nds": 1,
+     "tk": 1,
+     "vep": 1,
+     "中文": 1
+    }
+   },
+   "citers": {
+    "total": 42441,
+    "not_english": 0.0443,
+    "by_language": {
+     "en": 40562,
+     "lv": 1061,
+     "de": 230,
+     "fr": 229,
+     "pt": 102,
+     "ru": 76,
+     "es": 71,
+     "it": 29,
+     "pl": 18,
+     "nl": 8,
+     "id": 6,
+     "ca": 5,
+     "sl": 5,
+     "uk": 5,
+     "he": 3,
+     "ja": 3,
+     "tr": 3,
+     "ceb": 2,
+     "hu": 2,
+     "sv": 2,
+     "eo": 1,
+     "eu": 1,
+     "fa": 1,
+     "fi": 1,
+     "hr": 1,
+     "ka": 1,
+     "kn": 1,
+     "la": 1,
+     "lt": 1,
+     "ms": 1,
+     "sh": 1,
+     "sk": 1,
+     "sr": 1,
+     "sw": 1,
+     "th": 1,
+     "tl": 1,
+     "tt": 1,
+     "yi": 1,
+     "zh": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 125,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 125,
+      "core": 41
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "fr": {
+     "matches": 0.0052,
+     "citers": 0.0054,
+     "judged": null,
+     "with_probe": null
+    },
+    "lv": {
+     "matches": 0.0372,
+     "citers": 0.025,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": 0.0029,
+     "citers": 0.0054,
+     "judged": null,
+     "with_probe": null
+    },
+    "ja": {
+     "matches": 0.0025,
+     "citers": null,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "24": {
+   "name": "Catastrophe Theory",
+   "query": "(\"catastrophe theory\" OR \"cusp catastrophe\" OR \"elementary catastrophe\" OR \"elementary catastrophes\" OR \"butterfly catastrophe\" OR \"swallowtail catastrophe\") NOT (\"error catastrophe\" OR \"error catastrophes\")",
+   "matches": {
+    "total": 4504,
+    "not_english": 0.0362,
+    "by_language": {
+     "en": 4341,
+     "ru": 41,
+     "de": 21,
+     "fr": 18,
+     "zh": 17,
+     "es": 12,
+     "it": 8,
+     "ko": 7,
+     "ja": 5,
+     "lv": 5,
+     "pt": 4,
+     "cs": 3,
+     "el": 3,
+     "ca": 2,
+     "fa": 2,
+     "id": 2,
+     "pl": 2,
+     "sl": 2,
+     "uk": 2,
+     "ar": 1,
+     "bg": 1,
+     "bs": 1,
+     "fi": 1,
+     "hu": 1,
+     "nl": 1,
+     "tr": 1
+    }
+   },
+   "citers": {
+    "total": 8494,
+    "not_english": 0.0523,
+    "by_language": {
+     "en": 8050,
+     "de": 145,
+     "fr": 108,
+     "es": 59,
+     "pt": 38,
+     "ru": 24,
+     "lv": 17,
+     "it": 13,
+     "pl": 10,
+     "lt": 3,
+     "tr": 3,
+     "uk": 3,
+     "he": 2,
+     "id": 2,
+     "nl": 2,
+     "sl": 2,
+     "zh": 2,
+     "ar": 1,
+     "ca": 1,
+     "ceb": 1,
+     "cs": 1,
+     "fa": 1,
+     "hr": 1,
+     "hu": 1,
+     "ms": 1,
+     "no": 1,
+     "ro": 1,
+     "sv": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 75,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 75,
+      "core": 7
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "26": {
+   "name": "Cellular Automata",
+   "query": "(\"cellular automata\" OR \"cellular automaton\" OR \"self-reproducing automata\" OR \"lattice gas automata\" OR (\"game of life\" AND (Conway OR cellular OR automaton))) NOT (\"quantum-dot cellular automata\" OR \"quantum-dot cellular automaton\" OR \"quantum dot cellular automata\")",
+   "matches": {
+    "total": 37105,
+    "not_english": 0.0347,
+    "by_language": {
+     "en": 35816,
+     "id": 169,
+     "ru": 151,
+     "ja": 149,
+     "fr": 133,
+     "pt": 126,
+     "ko": 112,
+     "es": 105,
+     "de": 55,
+     "zh": 54,
+     "lv": 29,
+     "uk": 24,
+     "it": 22,
+     "pl": 22,
+     "cs": 19,
+     "tr": 18,
+     "el": 11,
+     "hr": 10,
+     "sv": 9,
+     "fa": 8,
+     "ms": 8,
+     "hu": 7,
+     "th": 7,
+     "ca": 5,
+     "la": 4,
+     "sr": 4,
+     "ar": 3,
+     "nds": 3,
+     "nl": 3,
+     "vi": 3,
+     "EN": 2,
+     "fi": 2,
+     "gr": 2,
+     "he": 2,
+     "sk": 2,
+     "et": 1,
+     "km": 1,
+     "no": 1,
+     "ro": 1,
+     "sh": 1,
+     "sl": 1
+    }
+   },
+   "citers": {
+    "total": 14599,
+    "not_english": 0.0393,
+    "by_language": {
+     "en": 14025,
+     "de": 140,
+     "es": 114,
+     "fr": 90,
+     "pt": 87,
+     "pl": 30,
+     "lv": 27,
+     "ru": 13,
+     "tr": 11,
+     "it": 10,
+     "hu": 8,
+     "id": 8,
+     "nl": 7,
+     "ca": 4,
+     "ceb": 2,
+     "eu": 2,
+     "ja": 2,
+     "ko": 2,
+     "no": 2,
+     "sr": 2,
+     "uk": 2,
+     "ar": 1,
+     "az": 1,
+     "da": 1,
+     "gl": 1,
+     "he": 1,
+     "hr": 1,
+     "lt": 1,
+     "ro": 1,
+     "sl": 1,
+     "sv": 1,
+     "zh": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 100,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 100,
+      "core": 32
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "27": {
+   "name": "Artificial Life",
+   "query": "(\"artificial life\" NOT \"artificial life support\") OR \"open-ended evolution\" OR \"artificial chemistry\" OR \"evolutionary robotics\" OR (boids AND (flocking OR Reynolds OR swarm OR simulation)) OR (Avida AND (digital OR software OR Ofria))",
+   "matches": {
+    "total": 7465,
+    "not_english": 0.0438,
+    "by_language": {
+     "en": 7138,
+     "de": 58,
+     "es": 56,
+     "ko": 41,
+     "ja": 36,
+     "fr": 26,
+     "pt": 17,
+     "cs": 16,
+     "id": 12,
+     "ru": 9,
+     "it": 7,
+     "uk": 7,
+     "pl": 6,
+     "nl": 5,
+     "ceb": 4,
+     "zh": 4,
+     "el": 3,
+     "gr": 3,
+     "hr": 3,
+     "hu": 2,
+     "sv": 2,
+     "tr": 2,
+     "ar": 1,
+     "fi": 1,
+     "lt": 1,
+     "no": 1,
+     "ro": 1,
+     "sk": 1,
+     "sl": 1,
+     "th": 1
+    }
+   },
+   "citers": {
+    "total": 15475,
+    "not_english": 0.0252,
+    "by_language": {
+     "en": 15085,
+     "fr": 103,
+     "de": 88,
+     "pt": 58,
+     "es": 56,
+     "pl": 21,
+     "tr": 11,
+     "ja": 10,
+     "it": 8,
+     "hu": 3,
+     "id": 3,
+     "lv": 3,
+     "ca": 2,
+     "ko": 2,
+     "lt": 2,
+     "nl": 2,
+     "uk": 2,
+     "zh": 2,
+     "ar": 1,
+     "ceb": 1,
+     "el": 1,
+     "eu": 1,
+     "fi": 1,
+     "kn": 1,
+     "no": 1,
+     "ro": 1,
+     "ru": 1,
+     "sh": 1,
+     "sk": 1,
+     "th": 1,
+     "vi": 1,
+     "영어": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 151,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 151,
+      "core": 72
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "28": {
+   "name": "Self-Organised Criticality",
+   "query": "\"self-organized criticality\" OR \"self-organised criticality\" OR \"sandpile model\" OR \"Bak-Sneppen\" OR \"neuronal avalanches\" OR \"critical brain hypothesis\"",
+   "matches": {
+    "total": 6207,
+    "not_english": 0.028,
+    "by_language": {
+     "en": 6033,
+     "lv": 32,
+     "fr": 21,
+     "pt": 20,
+     "ru": 20,
+     "ja": 17,
+     "zh": 17,
+     "es": 16,
+     "de": 11,
+     "it": 3,
+     "pl": 3,
+     "hu": 2,
+     "id": 2,
+     "no": 2,
+     "ca": 1,
+     "el": 1,
+     "gr": 1,
+     "he": 1,
+     "ko": 1,
+     "lt": 1,
+     "nl": 1,
+     "uk": 1
+    }
+   },
+   "citers": {
+    "total": 16628,
+    "not_english": 0.0301,
+    "by_language": {
+     "en": 16127,
+     "fr": 92,
+     "pt": 85,
+     "lv": 83,
+     "de": 82,
+     "es": 72,
+     "ru": 25,
+     "pl": 13,
+     "it": 10,
+     "tr": 6,
+     "nl": 5,
+     "uk": 5,
+     "ja": 4,
+     "zh": 4,
+     "ca": 2,
+     "lt": 2,
+     "ro": 2,
+     "af": 1,
+     "ar": 1,
+     "da": 1,
+     "gl": 1,
+     "he": 1,
+     "hu": 1,
+     "id": 1,
+     "no": 1,
+     "sv": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 138,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 138,
+      "core": 65
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "29": {
+   "name": "Autopoiesis & Enactivism",
+   "query": "autopoiesis OR autopoietic OR enactivism OR enactivist OR neurophenomenology OR \"participatory sense-making\" OR \"enactive approach\" OR \"enactive cognition\" OR \"enactive mind\" OR (enactive AND (Varela OR autopoiesis OR enactivism OR \"sense-making\")) OR (\"embodied mind\" AND (Varela OR enactive OR phenomenology OR Thompson))",
+   "matches": {
+    "total": 9120,
+    "not_english": 0.1771,
+    "by_language": {
+     "en": 7505,
+     "es": 467,
+     "pt": 326,
+     "de": 305,
+     "fr": 101,
+     "it": 96,
+     "ru": 51,
+     "pl": 41,
+     "ko": 40,
+     "ja": 26,
+     "cs": 25,
+     "uk": 18,
+     "sv": 17,
+     "nl": 15,
+     "da": 13,
+     "id": 8,
+     "lt": 6,
+     "sl": 6,
+     "tr": 6,
+     "zh": 6,
+     "fi": 5,
+     "hr": 5,
+     "hu": 5,
+     "ca": 4,
+     "no": 4,
+     "sh": 4,
+     "ro": 3,
+     "ceb": 2,
+     "he": 2,
+     "sr": 2,
+     "bg": 1,
+     "el": 1,
+     "fa": 1,
+     "lv": 1,
+     "sk": 1,
+     "th": 1
+    }
+   },
+   "citers": {
+    "total": 25257,
+    "not_english": 0.1106,
+    "by_language": {
+     "en": 22464,
+     "es": 646,
+     "pt": 602,
+     "de": 566,
+     "fr": 488,
+     "it": 141,
+     "pl": 81,
+     "nl": 47,
+     "ru": 28,
+     "hu": 23,
+     "tr": 18,
+     "uk": 17,
+     "fi": 16,
+     "da": 14,
+     "sv": 14,
+     "no": 12,
+     "ca": 10,
+     "cs": 9,
+     "ja": 7,
+     "lt": 7,
+     "hr": 6,
+     "et": 4,
+     "sl": 4,
+     "el": 3,
+     "sr": 3,
+     "af": 2,
+     "ceb": 2,
+     "he": 2,
+     "is": 2,
+     "ko": 2,
+     "la": 2,
+     "ms": 2,
+     "nn": 2,
+     "sk": 2,
+     "EN": 1,
+     "ar": 1,
+     "eu": 1,
+     "gl": 1,
+     "id": 1,
+     "kw": 1,
+     "sh": 1,
+     "tl": 1,
+     "zh": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 101,
+    "not_english": 0.0792,
+    "by_language": {
+     "en": {
+      "judged": 93,
+      "core": 22
+     },
+     "de": {
+      "judged": 5,
+      "core": 0
+     },
+     "pl": {
+      "judged": 1,
+      "core": 0
+     },
+     "fr": {
+      "judged": 1,
+      "core": 0
+     },
+     "it": {
+      "judged": 1,
+      "core": 0
+     }
+    }
+   },
+   "probes": {
+    "es": {
+     "terms": "autopoiético OR autopoiética OR autopoiéticos OR autopoiéticas OR autopoietico OR autopoietica OR enacción OR enactivismo OR \"biología del conocer\" OR \"biología del conocimiento\" OR \"biología del amor\"",
+     "source": "https://es.wikipedia.org/wiki/Autopoiesis; https://es.wikipedia.org/wiki/Enacción",
+     "matches_outside_query": 848,
+     "in_language": 383,
+     "title_precision": 0.438,
+     "read": 16,
+     "estimated": 168,
+     "sample": [
+      {
+       "id": "W2791467132",
+       "year": 2018,
+       "title": "Niklas Luhmann, ¿una teoría sistémica de la democracia?"
+      },
+      {
+       "id": "W2777821536",
+       "year": 2017,
+       "title": "Aprendizaje significativo como un referente para la organización de la enseñanza"
+      },
+      {
+       "id": "W2997934954",
+       "year": 2007,
+       "title": "O consumo de drogas e os comportamentos aditivos: alguns modelos teórico-explicativos"
+      },
+      {
+       "id": "W4312831103",
+       "year": 2022,
+       "title": "Competencia comunicativa intercultural como enacción"
+      },
+      {
+       "id": "W2907935266",
+       "year": 2015,
+       "title": "La mediación de conflictos ambientales: una visión sistémico-funcional hacia el desarrollo sostenible"
+      },
+      {
+       "id": "W4283591856",
+       "year": 2022,
+       "title": "HACIA LA PEDAGOGÍA DE LA COMPLEJIDAD"
+      },
+      {
+       "id": "W2095887319",
+       "year": 2013,
+       "title": "Post-constructivismo, lenguajes y ambientes de aprendizaje. Del estudio de los media e hipertextos, a la web 2.0, el diseño instruccional, el post-constructivismo y la enacción"
+      },
+      {
+       "id": "W2029657515",
+       "year": 2014,
+       "title": "Las Voces del Silencio. Resistencia Indígena en Chimborazo en tiempos de León Febres-Cordero, 1984-1988 de François-Xavier Tinel"
+      },
+      {
+       "id": "W4297781388",
+       "year": 2017,
+       "title": "Contacto de lenguas y enacción. Algunas reflexiones sobre el jopara paraguayo"
+      },
+      {
+       "id": "W2942786733",
+       "year": 2019,
+       "title": "Rituales psicoterapéuticos y mediación intercultural. De la representación a la enacción"
+      },
+      {
+       "id": "W2996912156",
+       "year": 2019,
+       "title": "Lenguaje, paisaje lingüístico y enacción"
+      },
+      {
+       "id": "W4366595125",
+       "year": 2023,
+       "title": "La emoción en acción: ¿Sentir con el cuerpo o sentir en el cuerpo?"
+      },
+      {
+       "id": "W3176629724",
+       "year": 2021,
+       "title": "Movimientos para/en experienciar la investigación; anclajes y complicidades que cohabitan paisajes metodológicos"
+      },
+      {
+       "id": "W1849482047",
+       "year": 2012,
+       "title": "Suburbanismo y el arte de la memoria"
+      },
+      {
+       "id": "W7206282201",
+       "year": 2012,
+       "title": "Diverse views: democracy of love"
+      },
+      {
+       "id": "W2990457208",
+       "year": 2018,
+       "title": "Enacción, Neurofenomenología y Lenguaje en Segunda Persona"
+      },
+      {
+       "id": "W2132566717",
+       "year": 1997,
+       "title": "Distinciones y Comunicaciones"
+      },
+      {
+       "id": "W2175923003",
+       "year": 2014,
+       "title": "Socialización del conocimiento nutricional mediante la conformación de una red alimentaria autopoiética. Caso comunidades \"José Ignacio Acevedo\" Y \"Fórmula 1\". Municipio Los Guayos. Estado Carabobo"
+      },
+      {
+       "id": "W146557449",
+       "year": 2003,
+       "title": "Los límites de la historia natural: hacia una nueva biología del conocimiento"
+      },
+      {
+       "id": "W4385252859",
+       "year": 2007,
+       "title": "La conversión de las Cajas de Ahorros europeas en sociedades anónimas. Un «trasplante legal» desde el derecho comparado"
+      }
+     ],
+     "share_with_probe": 0.0663
+    },
+    "pt": {
+     "terms": "autopoiese OR autopoiético OR autopoiética OR autopoiéticos OR autopoiéticas OR enação OR enativismo OR \"biologia do conhecer\" OR \"biologia do conhecimento\" OR \"biologia do amor\"",
+     "source": "https://pt.wikipedia.org/wiki/Autopoiese",
+     "matches_outside_query": 1121,
+     "in_language": 813,
+     "title_precision": 0.353,
+     "read": 17,
+     "estimated": 287,
+     "sample": [
+      {
+       "id": "W4405538952",
+       "year": 2024,
+       "title": "Direito, economia e linguagem:"
+      },
+      {
+       "id": "W2067662410",
+       "year": 2015,
+       "title": "Luhmann e os paradoxos do Direito"
+      },
+      {
+       "id": "W2471313855",
+       "year": 2014,
+       "title": "Direito, tributo e meio ambiente: a autopoiese da sociedade diante do risco ecológico"
+      },
+      {
+       "id": "W1596394771",
+       "year": 2002,
+       "title": "Informações do ambiente externo em organizações das configurações em rede no campo da ciência da informação"
+      },
+      {
+       "id": "W2769376732",
+       "year": 2017,
+       "title": "Luhmann sob o olhar de Horkheimer: explorando a crítica latente na teoria dos sistemas autopoiéticos aplicada ao Direito"
+      },
+      {
+       "id": "W4225796238",
+       "year": 2022,
+       "title": "A formação dos(as) trabalhadores(as) da saúde na construção de um acesso à saúde integral, equânime e universal à população trans"
+      },
+      {
+       "id": "W2995551356",
+       "year": 2019,
+       "title": "Ciência Jurídica e o critério de refundação epistêmico segundo a autopoiese do ôntico-humanista"
+      },
+      {
+       "id": "W3084843927",
+       "year": 2020,
+       "title": "OS LIMITES REGULAMENTADORES DA PROPAGANDA ELEITORAL NO ÂMBITO DAS REDES SOCIAIS A PARTIR DA TEORIA DOS SISTEMAS AUTOPOIÉTICOS"
+      },
+      {
+       "id": "W3196891276",
+       "year": 2020,
+       "title": "Operação ‘Sobre Viventes!’ Entrelaçamentos de Amorosidade, Autopoiese e Comunicação-Trama em ‘Tempos De Casa’, Decorrentes da Pandemia Covid-19"
+      },
+      {
+       "id": "W3142012681",
+       "year": 2021,
+       "title": "Os Institutos Federais de Educação, Ciência e Tecnologia como Sistemas Sociais Autopoiéticos"
+      },
+      {
+       "id": "W2939015297",
+       "year": 2019,
+       "title": "Autopoiese feminina de empreendedoras criativas do segmento do artesanato em Parintins/AM"
+      },
+      {
+       "id": "W1953519972",
+       "year": 2000,
+       "title": "AUTO-ORGANIZAÇÃO E AUTOPOIESE NA PERSPECTIVA DO CONHECIMENTO: REFLEXÕES QUE ESBOÇAM UM ENSAIO."
+      },
+      {
+       "id": "W4386357088",
+       "year": 2023,
+       "title": "Análise da aplicação do modelo de Meleis na avaliação da teoria sistêmica ecológica cibernética de enfermagem"
+      },
+      {
+       "id": "W4226189111",
+       "year": 2022,
+       "title": "Narrativas de aborto na web: uma abordagem enativa acerca das alianças de gênero"
+      },
+      {
+       "id": "W2944011964",
+       "year": 2014,
+       "title": "Imunologia: Mudança no Paradigma Autopoiético?"
+      },
+      {
+       "id": "W1571465127",
+       "year": 2003,
+       "title": "A ciência da informação discutida à luz da perspectiva cognitiva: resultados de pesquisas e perspectivas"
+      },
+      {
+       "id": "W2471930830",
+       "year": 2012,
+       "title": "A teoria sistêmica autopoiética e a juridicização temporal: o recurso externo da linguagem visual ao tempo útil do direito processual"
+      },
+      {
+       "id": "W2946171928",
+       "year": 2007,
+       "title": "O outro na teoria dos sistemas sociais autopoiéticos: direitos fundamentais e Rio de Janeiro"
+      },
+      {
+       "id": "W2190535774",
+       "year": 2015,
+       "title": "Educação ambiental entre brincadeiras com os Mascarados do Congo nas oficinas culturais com cotidianos escolares Environmental education using plays with Mascarados do Congo in cultural workshops with school everyday"
+      },
+      {
+       "id": "W2615636585",
+       "year": 2023,
+       "title": "“Eu sou porque nós somos”: Experiências do emocionar nas aprendizagens umbandistas"
+      }
+     ],
+     "share_with_probe": 0.064
+    }
+   },
+   "readings": {
+    "pt": {
+     "matches": 0.0357,
+     "citers": 0.0238,
+     "judged": null,
+     "with_probe": 0.064
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.0193,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": 0.0512,
+     "citers": 0.0256,
+     "judged": null,
+     "with_probe": 0.0663
+    },
+    "de": {
+     "matches": 0.0334,
+     "citers": 0.0224,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "31": {
+   "name": "Evolutionary Game Theory",
+   "query": "\"evolutionary game theory\" OR \"evolutionary game\" OR \"evolutionarily stable strategy\" OR \"evolutionarily stable strategies\" OR (\"replicator dynamics\" AND (game OR strategy OR payoff)) OR (\"evolution of cooperation\" AND (game OR dilemma OR strategy OR reciprocity OR altruism)) OR (\"hawk-dove\" AND (game OR strategy OR strategies))",
+   "matches": {
+    "total": 15953,
+    "not_english": 0.0113,
+    "by_language": {
+     "en": 15772,
+     "ja": 21,
+     "de": 20,
+     "fr": 20,
+     "pt": 20,
+     "es": 19,
+     "zh": 18,
+     "hu": 8,
+     "pl": 8,
+     "cs": 7,
+     "it": 7,
+     "ko": 7,
+     "ru": 5,
+     "el": 4,
+     "ca": 3,
+     "id": 3,
+     "bs": 2,
+     "hr": 2,
+     "af": 1,
+     "fa": 1,
+     "lt": 1,
+     "lv": 1,
+     "nl": 1,
+     "sl": 1,
+     "uk": 1
+    }
+   },
+   "citers": {
+    "total": 43020,
+    "not_english": 0.0401,
+    "by_language": {
+     "en": 41293,
+     "de": 556,
+     "es": 315,
+     "pt": 313,
+     "fr": 242,
+     "pl": 84,
+     "it": 34,
+     "hu": 32,
+     "nl": 20,
+     "ru": 19,
+     "ja": 12,
+     "tr": 12,
+     "ca": 11,
+     "lv": 10,
+     "no": 10,
+     "sv": 9,
+     "ko": 6,
+     "zh": 6,
+     "cs": 5,
+     "el": 5,
+     "da": 4,
+     "ro": 3,
+     "th": 3,
+     "ar": 2,
+     "fi": 2,
+     "hr": 2,
+     "eo": 1,
+     "id": 1,
+     "is": 1,
+     "kn": 1,
+     "lt": 1,
+     "sh": 1,
+     "sl": 1,
+     "sq": 1,
+     "uk": 1,
+     "vi": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 171,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 171,
+      "core": 84
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.0073,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.0056,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": null,
+     "citers": 0.0073,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.0129,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "32": {
+   "name": "Resilience Thinking",
+   "query": "(\"ecological resilience\" AND (Holling OR \"regime shift\" OR \"alternative stable states\" OR threshold OR thresholds OR disturbance OR \"adaptive capacity\" OR \"social-ecological\")) OR \"social-ecological resilience\" OR \"resilience thinking\" OR (panarchy AND (resilience OR ecological OR Holling OR \"adaptive cycle\")) OR (\"adaptive cycle\" AND (panarchy OR resilience OR Holling OR ecosystem OR ecological OR \"social-ecological\")) OR (\"regime shift\" AND (ecosystem OR ecological) AND (resilience OR \"alternative stable states\" OR \"alternate stable states\" OR hysteresis OR \"early warning\" OR \"critical transition\" OR \"critical transitions\" OR \"social-ecological\" OR Holling OR lake OR lakes OR \"tipping point\" OR \"tipping points\")) OR (\"social-ecological system\" AND resilience) OR (resilience AND stability AND (\"domains of attraction\" OR Holling))",
+   "matches": {
+    "total": 5991,
+    "not_english": 0.0154,
+    "by_language": {
+     "en": 5899,
+     "es": 17,
+     "fr": 14,
+     "pt": 12,
+     "ja": 9,
+     "id": 8,
+     "de": 7,
+     "it": 5,
+     "fa": 4,
+     "sv": 4,
+     "zh": 4,
+     "ko": 2,
+     "fi": 1,
+     "hu": 1,
+     "pl": 1,
+     "ro": 1,
+     "th": 1,
+     "vi": 1
+    }
+   },
+   "citers": {
+    "total": 35795,
+    "not_english": 0.0617,
+    "by_language": {
+     "en": 33587,
+     "es": 574,
+     "fr": 455,
+     "pt": 416,
+     "de": 269,
+     "ru": 90,
+     "tr": 62,
+     "pl": 58,
+     "id": 44,
+     "hu": 33,
+     "it": 26,
+     "no": 24,
+     "nl": 21,
+     "sv": 15,
+     "fi": 14,
+     "uk": 13,
+     "sl": 12,
+     "ar": 8,
+     "ca": 8,
+     "hr": 8,
+     "da": 6,
+     "th": 6,
+     "zh": 6,
+     "cs": 5,
+     "el": 5,
+     "ja": 4,
+     "sh": 4,
+     "sr": 4,
+     "lt": 3,
+     "lv": 3,
+     "he": 2,
+     "ms": 2,
+     "nn": 2,
+     "gl": 1,
+     "la": 1,
+     "mk": 1,
+     "sk": 1,
+     "sq": 1,
+     "vi": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 80,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 80,
+      "core": 29
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.0116,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.0127,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": null,
+     "citers": 0.016,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.0075,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "33": {
+   "name": "Complexity Economics",
+   "query": "(\"complexity economics\" OR \"agent-based computational economics\" OR (\"El Farol\" AND bar) OR \"artificial stock market\" OR \"agent-based macroeconomic\" OR (\"increasing returns\" AND \"lock-in\")) NOT (econophysics OR econophysical OR econophysicists OR sociophysics OR sociophysical OR \"Sznajd model\" OR \"Galam model\" OR \"kinetic exchange model\" OR \"kinetic exchange models\" OR \"kinetic wealth exchange\" OR \"minority game\" OR \"minority games\" OR ((\"voter model\" OR \"voter models\") AND (opinion OR consensus OR social OR sociophysics OR \"statistical physics\" OR \"mean-field\" OR coarsening OR \"complex networks\")) OR ((\"opinion dynamics\" OR \"opinion formation\") AND (\"statistical physics\" OR \"statistical mechanics\" OR Ising OR \"phase transition\" OR \"mean-field\" OR \"bounded confidence\" OR Sznajd OR Deffuant OR Hegselmann)) OR ((\"statistical physics\" OR \"statistical mechanics\") AND (\"financial market\" OR \"financial markets\" OR \"stock market\" OR \"stock markets\" OR \"wealth distribution\" OR \"income distribution\" OR money OR \"social dynamics\")) OR (\"random matrix theory\" AND (stock OR stocks OR financial OR portfolio)) OR (multifractal AND (stock OR stocks OR \"stock market\" OR \"financial markets\" OR \"exchange rate\" OR \"exchange rates\" OR cryptocurrency OR Bitcoin)))",
+   "matches": {
+    "total": 1397,
+    "not_english": 0.0401,
+    "by_language": {
+     "en": 1341,
+     "fr": 10,
+     "es": 9,
+     "ja": 7,
+     "de": 6,
+     "pt": 6,
+     "cs": 4,
+     "tr": 4,
+     "zh": 3,
+     "ca": 1,
+     "hu": 1,
+     "it": 1,
+     "ko": 1,
+     "pl": 1,
+     "ru": 1,
+     "sl": 1
+    }
+   },
+   "citers": {
+    "total": 17132,
+    "not_english": 0.0875,
+    "by_language": {
+     "en": 15633,
+     "de": 368,
+     "pt": 312,
+     "fr": 303,
+     "es": 222,
+     "pl": 93,
+     "it": 45,
+     "hu": 27,
+     "tr": 23,
+     "ru": 19,
+     "nl": 13,
+     "sv": 13,
+     "uk": 8,
+     "no": 7,
+     "cs": 4,
+     "el": 4,
+     "id": 4,
+     "da": 3,
+     "fi": 3,
+     "ga": 3,
+     "ja": 3,
+     "he": 2,
+     "hr": 2,
+     "ro": 2,
+     "th": 2,
+     "EN": 1,
+     "af": 1,
+     "ar": 1,
+     "bg": 1,
+     "ca": 1,
+     "et": 1,
+     "fa": 1,
+     "gl": 1,
+     "ia": 1,
+     "ko": 1,
+     "lv": 1,
+     "nn": 1,
+     "sh": 1,
+     "zh": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 95,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 95,
+      "core": 54
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.0182,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.0177,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": null,
+     "citers": 0.013,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.0215,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "38": {
+   "name": "Systems Ecology",
+   "query": "(\"systems ecology\" OR \"emergy analysis\" OR \"emergy accounting\" OR \"emergy evaluation\" OR \"emergy synthesis\" OR (emergy AND Odum) OR \"maximum power principle\" OR (\"ecological network analysis\" NOT \"molecular ecological network\") OR \"energy systems language\" OR \"ecosystem energetics\" OR (\"energy flow\" AND (\"energy budget\" OR \"ecological efficiency\" OR \"ecosystem model\") AND (ecosystem OR community))) NOT (\"social-ecological\" OR resilience OR metabarcoding OR \"green infrastructure\" OR \"species interaction\" OR \"species interactions\")",
+   "matches": {
+    "total": 3899,
+    "not_english": 0.0333,
+    "by_language": {
+     "en": 3769,
+     "pt": 32,
+     "ko": 22,
+     "es": 17,
+     "fr": 15,
+     "de": 5,
+     "id": 5,
+     "it": 5,
+     "sv": 5,
+     "zh": 5,
+     "ru": 4,
+     "uk": 4,
+     "ja": 3,
+     "ceb": 1,
+     "da": 1,
+     "hu": 1,
+     "ms": 1,
+     "nl": 1,
+     "sh": 1,
+     "th": 1,
+     "tr": 1
+    }
+   },
+   "citers": {
+    "total": 11958,
+    "not_english": 0.0525,
+    "by_language": {
+     "en": 11330,
+     "de": 139,
+     "pt": 136,
+     "es": 134,
+     "fr": 101,
+     "it": 21,
+     "id": 18,
+     "pl": 10,
+     "tr": 9,
+     "ca": 8,
+     "zh": 7,
+     "ru": 6,
+     "ceb": 4,
+     "hu": 4,
+     "th": 4,
+     "ja": 3,
+     "nl": 3,
+     "sv": 3,
+     "uk": 3,
+     "hr": 2,
+     "ms": 2,
+     "ro": 2,
+     "af": 1,
+     "cs": 1,
+     "el": 1,
+     "eu": 1,
+     "fi": 1,
+     "he": 1,
+     "ko": 1,
+     "lv": 1,
+     "vi": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 75,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 75,
+      "core": 21
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "39": {
+   "name": "Basal Cognition & Diverse Intelligence",
+   "query": "(\"diverse intelligence\" AND (Levin OR minds OR biology OR agency)) OR (\"basal cognition\" AND (cell OR cells OR cellular OR organisms OR bacteria OR plants OR Levin OR \"non-neural\")) OR xenobot OR xenobots OR (anthrobots AND (cells OR tracheal OR biobots OR Levin)) OR (\"minimal cognition\" NOT (patients OR children)) OR \"cognitive light cone\" OR ((bioelectric AND morphogenesis) NOT \"bioelectrical impedance\")",
+   "matches": {
+    "total": 300,
+    "not_english": 0.0367,
+    "by_language": {
+     "en": 289,
+     "es": 3,
+     "de": 2,
+     "fr": 2,
+     "it": 1,
+     "lt": 1,
+     "pt": 1,
+     "ru": 1
+    }
+   },
+   "citers": {
+    "total": 1171,
+    "not_english": 0.0231,
+    "by_language": {
+     "en": 1144,
+     "es": 7,
+     "fr": 5,
+     "de": 4,
+     "pt": 3,
+     "pl": 2,
+     "tr": 2,
+     "it": 1,
+     "nl": 1,
+     "ro": 1,
+     "ru": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 26,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 26,
+      "core": 15
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "40": {
+   "name": "Symbiogenesis & Holobiont Biology",
+   "query": "symbiogenesis OR holobiont OR holobionts OR hologenome OR \"endosymbiotic theory\" OR \"serial endosymbiosis\" OR \"endosymbiotic origin\"",
+   "matches": {
+    "total": 4340,
+    "not_english": 0.0214,
+    "by_language": {
+     "en": 4247,
+     "fr": 20,
+     "de": 16,
+     "es": 15,
+     "pt": 7,
+     "ru": 5,
+     "cs": 4,
+     "hr": 3,
+     "hu": 3,
+     "pl": 3,
+     "zh": 3,
+     "it": 2,
+     "ja": 2,
+     "tr": 2,
+     "bs": 1,
+     "ca": 1,
+     "el": 1,
+     "lt": 1,
+     "sh": 1,
+     "sl": 1,
+     "sv": 1,
+     "th": 1
+    }
+   },
+   "citers": {
+    "total": 8884,
+    "not_english": 0.0325,
+    "by_language": {
+     "en": 8595,
+     "fr": 99,
+     "de": 55,
+     "es": 55,
+     "pt": 40,
+     "pl": 5,
+     "ru": 5,
+     "id": 4,
+     "it": 4,
+     "zh": 3,
+     "ca": 2,
+     "ceb": 2,
+     "he": 2,
+     "no": 2,
+     "tr": 2,
+     "vi": 2,
+     "eu": 1,
+     "hu": 1,
+     "ja": 1,
+     "ko": 1,
+     "ms": 1,
+     "nl": 1,
+     "ro": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 100,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 100,
+      "core": 38
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "41": {
+   "name": "Gaia Theory",
+   "query": "\"Gaia hypothesis\" OR \"Gaia theory\" OR Daisyworld OR \"CLAW hypothesis\" OR (Gaia AND (Lovelock OR homeostasis OR biosphere OR biota))",
+   "matches": {
+    "total": 1423,
+    "not_english": 0.1216,
+    "by_language": {
+     "en": 1250,
+     "es": 60,
+     "pt": 26,
+     "de": 23,
+     "fr": 22,
+     "ko": 8,
+     "it": 6,
+     "ru": 5,
+     "cs": 3,
+     "ja": 3,
+     "tr": 3,
+     "ca": 2,
+     "hu": 2,
+     "th": 2,
+     "zh": 2,
+     "ar": 1,
+     "bg": 1,
+     "fi": 1,
+     "he": 1,
+     "ro": 1,
+     "sl": 1
+    }
+   },
+   "citers": {
+    "total": 12433,
+    "not_english": 0.0521,
+    "by_language": {
+     "en": 11785,
+     "pt": 159,
+     "es": 139,
+     "de": 125,
+     "fr": 93,
+     "pl": 24,
+     "it": 17,
+     "sl": 11,
+     "fi": 9,
+     "hu": 9,
+     "tr": 7,
+     "ca": 6,
+     "nl": 6,
+     "no": 5,
+     "ru": 5,
+     "ja": 4,
+     "th": 4,
+     "da": 3,
+     "ceb": 2,
+     "cs": 2,
+     "el": 2,
+     "he": 2,
+     "ko": 2,
+     "ro": 2,
+     "af": 1,
+     "ar": 1,
+     "fa": 1,
+     "id": 1,
+     "ms": 1,
+     "ne": 1,
+     "sv": 1,
+     "uk": 1,
+     "war": 1,
+     "zh": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 75,
+    "not_english": 0.0267,
+    "by_language": {
+     "en": {
+      "judged": 73,
+      "core": 36
+     },
+     "es": {
+      "judged": 1,
+      "core": 0
+     },
+     "fr": {
+      "judged": 1,
+      "core": 0
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "43": {
+   "name": "Planetary Boundaries & Tipping Points",
+   "query": "((\"planetary boundaries\" AND (Rockström OR \"safe operating space\" OR \"Earth system\" OR transgress OR transgressed OR transgression OR doughnut OR \"control variable\" OR \"control variables\" OR Anthropocene OR \"biophysical limits\")) OR \"positive tipping points\" OR (\"tipping cascade\" AND (climate OR \"Earth system\" OR \"tipping point\" OR \"tipping element\")) OR (\"tipping cascades\" AND (climate OR \"Earth system\" OR \"tipping point\" OR \"tipping element\")) OR (\"tipping element\" AND (climate OR \"Earth system\" OR ecosystem OR Lenton)) OR (\"tipping elements\" AND (climate OR \"Earth system\" OR ecosystem OR Lenton)) OR (\"safe operating space\" AND (planetary OR humanity OR Earth OR boundaries OR sustainability)) OR (Anthropocene AND (\"Earth system\" OR \"tipping point\" OR \"Great Acceleration\"))) NOT (\"boundary layer\" OR \"boundary condition\" OR atmospheric OR magnetopause OR magnetosphere OR ionosphere OR PBL OR crack OR fracture OR blade OR rotor OR compressor)",
+   "matches": {
+    "total": 3019,
+    "not_english": 0.0255,
+    "by_language": {
+     "en": 2942,
+     "es": 14,
+     "pt": 14,
+     "de": 12,
+     "fr": 8,
+     "sv": 5,
+     "it": 3,
+     "ja": 3,
+     "ko": 3,
+     "pl": 3,
+     "af": 2,
+     "ca": 1,
+     "ceb": 1,
+     "cs": 1,
+     "da": 1,
+     "fi": 1,
+     "hr": 1,
+     "id": 1,
+     "no": 1,
+     "sk": 1,
+     "th": 1
+    }
+   },
+   "citers": {
+    "total": 31819,
+    "not_english": 0.0868,
+    "by_language": {
+     "en": 29056,
+     "de": 795,
+     "pt": 600,
+     "es": 483,
+     "fr": 431,
+     "pl": 76,
+     "nl": 57,
+     "tr": 46,
+     "hu": 43,
+     "fi": 39,
+     "it": 25,
+     "no": 21,
+     "ru": 18,
+     "sv": 17,
+     "zh": 17,
+     "id": 10,
+     "ja": 10,
+     "da": 9,
+     "uk": 9,
+     "ca": 6,
+     "lv": 6,
+     "hr": 5,
+     "cs": 4,
+     "sr": 4,
+     "ar": 3,
+     "sk": 3,
+     "th": 3,
+     "vi": 3,
+     "af": 2,
+     "eu": 2,
+     "he": 2,
+     "nn": 2,
+     "sl": 2,
+     "ceb": 1,
+     "el": 1,
+     "eo": 1,
+     "et": 1,
+     "gl": 1,
+     "is": 1,
+     "ko": 1,
+     "mk": 1,
+     "sh": 1,
+     "sq": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 77,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 77,
+      "core": 24
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.0189,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.0135,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": null,
+     "citers": 0.0152,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.025,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "44": {
+   "name": "Ecological Anthropology",
+   "query": "\"ecological anthropology\" OR ((\"cultural ecology\" AND (anthropology OR anthropological OR Steward OR subsistence OR archaeology OR archaeological OR pastoralists OR hunter-gatherers)) NOT (netnography OR \"intangible cultural heritage\")) OR ((\"ecosystem approach\" AND anthropology) NOT \"Ecosystem Approaches to Human Health\") OR (Rappaport AND ritual AND (ecology OR ecological OR cybernetics OR homeostasis OR pigs))",
+   "matches": {
+    "total": 1052,
+    "not_english": 0.0751,
+    "by_language": {
+     "en": 973,
+     "es": 18,
+     "pl": 7,
+     "id": 6,
+     "ru": 5,
+     "th": 5,
+     "cs": 4,
+     "fr": 4,
+     "hu": 4,
+     "pt": 4,
+     "ar": 3,
+     "ceb": 2,
+     "da": 2,
+     "de": 2,
+     "uk": 2,
+     "zh": 2,
+     "eu": 1,
+     "fa": 1,
+     "fi": 1,
+     "hr": 1,
+     "it": 1,
+     "ja": 1,
+     "ko": 1,
+     "sr": 1,
+     "sv": 1
+    }
+   },
+   "citers": {
+    "total": 6290,
+    "not_english": 0.075,
+    "by_language": {
+     "en": 5818,
+     "es": 111,
+     "pt": 84,
+     "de": 82,
+     "fr": 79,
+     "id": 31,
+     "nl": 17,
+     "hu": 7,
+     "ru": 7,
+     "fi": 6,
+     "no": 6,
+     "pl": 6,
+     "ca": 5,
+     "cs": 5,
+     "da": 5,
+     "it": 3,
+     "tr": 3,
+     "uk": 3,
+     "ms": 2,
+     "sv": 2,
+     "bn": 1,
+     "el": 1,
+     "et": 1,
+     "he": 1,
+     "nn": 1,
+     "sl": 1,
+     "th": 1,
+     "vi": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 75,
+    "not_english": 0.0267,
+    "by_language": {
+     "en": {
+      "judged": 73,
+      "core": 28
+     },
+     "es": {
+      "judged": 1,
+      "core": 0
+     },
+     "hu": {
+      "judged": 1,
+      "core": 0
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "45": {
+   "name": "Actor-Network Theory",
+   "query": "\"actor-network theory\" OR \"actor network theory\" OR \"obligatory passage point\" OR (\"sociology of translation\" AND (Callon OR Latour OR actor OR network)) OR ((actant OR actants) AND (Latour OR Callon OR nonhuman OR \"non-human\"))",
+   "matches": {
+    "total": 11115,
+    "not_english": 0.1118,
+    "by_language": {
+     "en": 9872,
+     "pt": 317,
+     "es": 150,
+     "fr": 139,
+     "sv": 106,
+     "de": 101,
+     "ko": 63,
+     "ru": 51,
+     "pl": 44,
+     "cs": 43,
+     "id": 41,
+     "da": 28,
+     "it": 28,
+     "nl": 17,
+     "zh": 16,
+     "no": 15,
+     "fi": 13,
+     "ja": 11,
+     "th": 9,
+     "ca": 7,
+     "tr": 7,
+     "uk": 6,
+     "el": 5,
+     "ar": 3,
+     "fa": 3,
+     "nn": 3,
+     "af": 2,
+     "eo": 2,
+     "hr": 2,
+     "hu": 2,
+     "eu": 1,
+     "gl": 1,
+     "he": 1,
+     "is": 1,
+     "ms": 1,
+     "ng": 1,
+     "sl": 1,
+     "sr": 1,
+     "tl": 1
+    }
+   },
+   "citers": {
+    "total": 57864,
+    "not_english": 0.0904,
+    "by_language": {
+     "en": 52634,
+     "de": 1245,
+     "pt": 1152,
+     "es": 1127,
+     "fr": 708,
+     "da": 130,
+     "no": 127,
+     "it": 118,
+     "pl": 107,
+     "sv": 105,
+     "fi": 64,
+     "nl": 53,
+     "tr": 42,
+     "ru": 31,
+     "cs": 27,
+     "hu": 26,
+     "id": 23,
+     "ja": 22,
+     "uk": 14,
+     "ca": 11,
+     "ar": 8,
+     "nn": 8,
+     "el": 6,
+     "et": 6,
+     "he": 6,
+     "hr": 6,
+     "is": 5,
+     "af": 4,
+     "lv": 4,
+     "sl": 4,
+     "th": 4,
+     "zh": 4,
+     "fa": 3,
+     "la": 3,
+     "lt": 3,
+     "sk": 3,
+     "yi": 3,
+     "eu": 2,
+     "gl": 2,
+     "ko": 2,
+     "ro": 2,
+     "sr": 2,
+     "als": 1,
+     "arz": 1,
+     "bs": 1,
+     "ceb": 1,
+     "gd": 1,
+     "ilo": 1,
+     "kk": 1,
+     "war": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 87,
+    "not_english": 0.046,
+    "by_language": {
+     "en": {
+      "judged": 83,
+      "core": 17
+     },
+     "fr": {
+      "judged": 2,
+      "core": 2
+     },
+     "de": {
+      "judged": 2,
+      "core": 0
+     }
+    }
+   },
+   "probes": {
+    "fr": {
+     "terms": "\"acteur-réseau\" OR \"acteur réseau\" OR \"sociologie de la traduction\"",
+     "source": "https://fr.wikipedia.org/wiki/Théorie_de_l'acteur-réseau",
+     "matches_outside_query": 372,
+     "in_language": 334,
+     "title_precision": 0.077,
+     "read": 13,
+     "estimated": 26,
+     "sample": [
+      {
+       "id": "W1566063974",
+       "year": 2011,
+       "title": "Médiation des tensions dans une coopérative de solidarité : des chiffres et des lettres"
+      },
+      {
+       "id": "W7133427519",
+       "year": 2018,
+       "title": "Quand les humoristes québécois traversent l'Atlantique : : l'adaptation est-elle une nécessité ou une altération?"
+      },
+      {
+       "id": "W7213712138",
+       "year": 2006,
+       "title": "Zhang Liang, La naissance du concept de patrimoine en Chine, XIXe - XXe siècles, Paris, IPRAUS, 2003, 288 p."
+      },
+      {
+       "id": "W4303437672",
+       "year": 2022,
+       "title": "Traduction et circulation transnationale : le cas de la littérature gabonaise"
+      },
+      {
+       "id": "W4399561542",
+       "year": 2024,
+       "title": "Histoire des premières traductions de la littérature hébraïque moderne en français"
+      },
+      {
+       "id": "W4366362136",
+       "year": 2020,
+       "title": "Traduction / Translation studies / Sociologie de la traduction"
+      },
+      {
+       "id": "W7213697317",
+       "year": 2006,
+       "title": "Ge Jianxiong, et alii Zhongguo renkoushi, (Histoire de la population chinoise) Shanghai, Presses de l’Université Fudan, 2000-2002,6 vol., 4208 p."
+      },
+      {
+       "id": "W4292918587",
+       "year": 2018,
+       "title": "Bibliographie générale"
+      },
+      {
+       "id": "W7148387824",
+       "year": 2017,
+       "title": "Représentations spatiales et Processus de Gestion Intégrées des Zones Côtières (GIZC) : application à deux territoires côtiers bretons"
+      },
+      {
+       "id": "W4236829664",
+       "year": 2012,
+       "title": "Bibliographie"
+      },
+      {
+       "id": "W7149002674",
+       "year": 2019,
+       "title": "Réception et traduction de la poésie d’Adrienne Rich en France"
+      },
+      {
+       "id": "W7134640193",
+       "year": 2015,
+       "title": "To tighten up the European higher education apparatus with the learning outcomes"
+      },
+      {
+       "id": "W4387679567",
+       "year": 2023,
+       "title": "Les messages portés par les produits agroalimentaires positionnés sur la santé. Intentions des émetteurs ou émettrices et réception dans les familles"
+      },
+      {
+       "id": "W4294199414",
+       "year": 2022,
+       "title": "Activité Physique Adaptée : penser la capacitation en réseau."
+      },
+      {
+       "id": "W2059343096",
+       "year": 2012,
+       "title": "À propos de l’expertise collective de l’Institut national de la santé et de la recherche médicale (INSERM)1"
+      },
+      {
+       "id": "W1559351345",
+       "year": 2013,
+       "title": "Mettre en récits et partager l’expérience"
+      },
+      {
+       "id": "W1530773039",
+       "year": 2001,
+       "title": "Peeters, Jean, (1999) : La médiation de l’étranger. Une sociologie de la traduction, Arras, Artois Presses Université, coll. « Traductologie », 367 p."
+      },
+      {
+       "id": "W4400303702",
+       "year": 2015,
+       "title": "Théorie de l’acteur-réseau"
+      },
+      {
+       "id": "W416143990",
+       "year": 2004,
+       "title": "La politique extérieure de la littérature : une sociologie de la traduction des littératures d'Europe de l'Est (1947-1989)"
+      },
+      {
+       "id": "W7134359720",
+       "year": 2021,
+       "title": "Parent’s participation : to experiment co-elaboration of expertise within the parenthood policy framework : an action-research at the heart of parenthood actors network"
+      }
+     ],
+     "share_with_probe": 0.0148
+    }
+   },
+   "readings": {
+    "pt": {
+     "matches": 0.0285,
+     "citers": 0.0199,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.0122,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": null,
+     "citers": 0.0195,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.0215,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "46": {
+   "name": "More-than-Human Anthropology",
+   "query": "(\"more-than-human\" AND (multispecies OR ethnography OR ethnographic OR anthropology OR geography OR posthuman OR entanglement OR nonhuman OR ecology)) OR \"multispecies ethnography\" OR (multispecies AND (anthropology OR ethnography OR ethnographic)) OR \"anthropology beyond the human\" OR (\"ontological turn\" AND (anthropology OR ethnography OR ethnographic OR indigenous OR Viveiros OR Holbraad OR Descola)) OR sympoiesis OR Plantationocene OR Chthulucene",
+   "matches": {
+    "total": 5692,
+    "not_english": 0.0446,
+    "by_language": {
+     "en": 5438,
+     "de": 51,
+     "es": 50,
+     "pt": 34,
+     "it": 30,
+     "fr": 19,
+     "pl": 14,
+     "cs": 10,
+     "fi": 6,
+     "ja": 6,
+     "da": 4,
+     "ru": 4,
+     "sv": 4,
+     "ko": 3,
+     "nl": 3,
+     "th": 3,
+     "he": 2,
+     "id": 2,
+     "no": 2,
+     "fa": 1,
+     "hr": 1,
+     "hu": 1,
+     "lt": 1,
+     "sl": 1,
+     "uk": 1,
+     "zh": 1
+    }
+   },
+   "citers": {
+    "total": 25253,
+    "not_english": 0.1439,
+    "by_language": {
+     "en": 21619,
+     "es": 959,
+     "pt": 883,
+     "fr": 648,
+     "de": 604,
+     "pl": 101,
+     "no": 68,
+     "it": 61,
+     "da": 56,
+     "fi": 47,
+     "nl": 33,
+     "tr": 23,
+     "sv": 22,
+     "et": 12,
+     "id": 12,
+     "ca": 11,
+     "sl": 11,
+     "cs": 10,
+     "hu": 10,
+     "ru": 9,
+     "hr": 6,
+     "gl": 5,
+     "ja": 5,
+     "he": 4,
+     "uk": 4,
+     "el": 3,
+     "ceb": 2,
+     "la": 2,
+     "nn": 2,
+     "ro": 2,
+     "sh": 2,
+     "uz": 2,
+     "yi": 2,
+     "af": 1,
+     "als": 1,
+     "ar": 1,
+     "eo": 1,
+     "fa": 1,
+     "ko": 1,
+     "lt": 1,
+     "lv": 1,
+     "ms": 1,
+     "nds": 1,
+     "sr": 1,
+     "yue": 1,
+     "zh": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 57,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 57,
+      "core": 19
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.035,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.0257,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": null,
+     "citers": 0.038,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.0239,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "47": {
+   "name": "Assemblage Theory & New Materialism",
+   "query": "(\"assemblage theory\" AND (DeLanda OR Deleuze OR Guattari OR social OR \"new materialism\")) OR ((\"new materialism\" OR \"new materialisms\" OR \"new materialist\") AND (Barad OR Bennett OR DeLanda OR Braidotti OR posthuman OR posthumanism OR Deleuze OR \"more-than-human\" OR agency OR agential)) OR \"agential realism\" OR \"vibrant matter\" OR \"feminist new materialism\"",
+   "matches": {
+    "total": 4465,
+    "not_english": 0.039,
+    "by_language": {
+     "en": 4291,
+     "de": 43,
+     "sv": 21,
+     "es": 18,
+     "fr": 13,
+     "pl": 13,
+     "fi": 9,
+     "it": 8,
+     "ko": 8,
+     "pt": 6,
+     "zh": 6,
+     "nl": 5,
+     "da": 3,
+     "no": 3,
+     "ru": 3,
+     "cs": 2,
+     "el": 2,
+     "hr": 2,
+     "af": 1,
+     "ca": 1,
+     "eo": 1,
+     "fa": 1,
+     "hu": 1,
+     "nn": 1,
+     "sk": 1,
+     "tr": 1,
+     "war": 1
+    }
+   },
+   "citers": {
+    "total": 50971,
+    "not_english": 0.0749,
+    "by_language": {
+     "en": 47153,
+     "de": 1136,
+     "es": 841,
+     "pt": 504,
+     "fr": 423,
+     "no": 107,
+     "pl": 107,
+     "da": 89,
+     "it": 79,
+     "sv": 74,
+     "tr": 62,
+     "fi": 61,
+     "nl": 55,
+     "ru": 26,
+     "he": 21,
+     "ar": 18,
+     "ca": 17,
+     "cs": 15,
+     "hu": 15,
+     "sl": 15,
+     "ms": 14,
+     "nn": 12,
+     "af": 11,
+     "id": 11,
+     "ro": 10,
+     "lt": 9,
+     "ceb": 8,
+     "uk": 8,
+     "el": 7,
+     "la": 7,
+     "et": 6,
+     "sr": 5,
+     "hr": 4,
+     "ja": 4,
+     "eu": 3,
+     "gl": 3,
+     "mk": 3,
+     "th": 3,
+     "fa": 2,
+     "ko": 2,
+     "sh": 2,
+     "sk": 2,
+     "uz": 2,
+     "yi": 2,
+     "als": 1,
+     "cy": 1,
+     "eo": 1,
+     "ilo": 1,
+     "is": 1,
+     "lv": 1,
+     "nds": 1,
+     "sah": 1,
+     "si": 1,
+     "tl": 1,
+     "war": 1,
+     "yue": 1,
+     "zh": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 54,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 54,
+      "core": 18
+     }
+    }
+   },
+   "probes": {
+    "fr": {
+     "terms": "agencement AND (Deleuze OR Guattari)",
+     "source": "https://fr.wikipedia.org/wiki/Agencement_(philosophie)",
+     "matches_outside_query": 162,
+     "in_language": 72,
+     "title_precision": 0.833,
+     "read": 12,
+     "estimated": 60,
+     "sample": [
+      {
+       "id": "W3038974276",
+       "year": 2018,
+       "title": "Les objets composés"
+      },
+      {
+       "id": "W4402408575",
+       "year": 2024,
+       "title": "Cartographie écopoétique des visages du Cantique des cantiques comme agencements plus qu’humains"
+      },
+      {
+       "id": "W3211713326",
+       "year": 2021,
+       "title": "Portrait d’une lutte pour l’émancipation des personnes ayant des incapacités face au dispositif du CHSLD : des questions d’agencements et de devenirs"
+      },
+      {
+       "id": "W2054611196",
+       "year": 2001,
+       "title": "Médiation et agencement : une poétique de la langue de spécialité"
+      },
+      {
+       "id": "W7113226311",
+       "year": 2020,
+       "title": "Aesthetics of technological arts according to “Capitalism and Schizophrenia I & II” of Gilles Deleuze and Félix Guattari"
+      },
+      {
+       "id": "W2235435191",
+       "year": 2012,
+       "title": "La Jetée : um e outro"
+      },
+      {
+       "id": "W1560276695",
+       "year": 2005,
+       "title": "Félix Guattari et les agencements post-média"
+      },
+      {
+       "id": "W3005706927",
+       "year": 1990,
+       "title": "Hétérogenèse de l’inconscient, ou les Cartographies bien tempérées"
+      },
+      {
+       "id": "W2059129627",
+       "year": 2006,
+       "title": "Guattari's Proust: From Signs to Assemblages"
+      },
+      {
+       "id": "W4297938037",
+       "year": 2017,
+       "title": "De la société disciplinaire à la société algorithmique : considérations éthiques autour de l’enjeu du Big data"
+      },
+      {
+       "id": "W7134371239",
+       "year": 2021,
+       "title": "Reticular artistic practices : approaches and representations of wandering in contemporary artistic creation"
+      },
+      {
+       "id": "W2616790407",
+       "year": 2016,
+       "title": "Dessiner une écosophie transductive : matières résiduelles, milieux associés, arts technologiques"
+      },
+      {
+       "id": "W2089575491",
+       "year": 2009,
+       "title": "Diagramme et agencement chez Gilles Deleuze: L'élaboration du concept de diagramme au contact de Foucault"
+      },
+      {
+       "id": "W2313293651",
+       "year": 2005,
+       "title": "Termitières numériques"
+      },
+      {
+       "id": "W3193322512",
+       "year": 2021,
+       "title": "Incendies de Wajdi Mouawad : Un carrefour traumatique"
+      },
+      {
+       "id": "W4365457460",
+       "year": 2023,
+       "title": "Un refus de professionnalisation"
+      },
+      {
+       "id": "W7113077553",
+       "year": 2023,
+       "title": "Actualisation et événement:De la constellation à la carte"
+      },
+      {
+       "id": "W2988349427",
+       "year": 2019,
+       "title": "« Le funambule apatride ou la question du rythme chez Gherasim Luca »"
+      },
+      {
+       "id": "W2106474568",
+       "year": 2007,
+       "title": "Agencement et cinéma : la pertinence du modèle discursif en question"
+      },
+      {
+       "id": "W1984289409",
+       "year": 2008,
+       "title": "Vers une écriture rhizomatique : style et syntaxe dans La Bataille de Pharsale de Claude Simon"
+      }
+     ],
+     "share_with_probe": 0.0161
+    }
+   },
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.0099,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.0083,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": null,
+     "citers": 0.0165,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.0223,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "48": {
+   "name": "Complex Thought & Critical Complexity",
+   "query": "(\"Edgar Morin\" AND (complexity OR complexité OR complejidad OR complexidade)) OR (\"restricted complexity\" AND (Morin OR \"general complexity\" OR epistemology)) OR ((\"complexité restreinte\" OR \"complejidad restringida\" OR \"complexidade restrita\") AND (\"complexité générale\" OR \"complejidad general\" OR \"complexidade geral\" OR Morin)) OR ((\"pensée complexe\" OR \"pensamiento complejo\" OR \"pensamento complexo\" OR \"paradigma de la complejidad\" OR \"paradigma da complexidade\" OR \"paradigme de la complexité\" OR \"complex thought\") AND (Morin OR transdisciplinarity OR transdisciplinary OR transdisciplinarité OR transdisciplinariedad OR transdisciplinaridade OR paradigma OR paradigme)) OR ((\"critical complexity\" OR \"paradigm of complexity\" OR \"general complexity\" OR \"complexité générale\" OR \"complejidad general\" OR \"complexidade geral\") AND (Morin OR Cilliers OR epistemology OR épistémologie OR epistemología OR epistemologia OR transdisciplinary OR transdisciplinarity OR transdisciplinarité OR transdisciplinariedad OR postmodern)) OR (Cilliers AND complexity)",
+   "matches": {
+    "total": 4510,
+    "not_english": 0.9047,
+    "by_language": {
+     "pt": 2262,
+     "es": 1450,
+     "en": 430,
+     "fr": 326,
+     "it": 12,
+     "ca": 8,
+     "gl": 5,
+     "ru": 5,
+     "uk": 3,
+     "nl": 2,
+     "de": 1,
+     "eu": 1,
+     "la": 1,
+     "lt": 1,
+     "pl": 1,
+     "ro": 1,
+     "sv": 1
+    }
+   },
+   "citers": {
+    "total": 4134,
+    "not_english": 0.2339,
+    "by_language": {
+     "en": 3167,
+     "fr": 420,
+     "pt": 201,
+     "es": 152,
+     "de": 128,
+     "it": 13,
+     "pl": 13,
+     "nl": 11,
+     "fi": 4,
+     "ar": 3,
+     "hu": 3,
+     "sv": 3,
+     "ca": 2,
+     "no": 2,
+     "af": 1,
+     "ceb": 1,
+     "el": 1,
+     "gl": 1,
+     "hr": 1,
+     "ja": 1,
+     "lt": 1,
+     "ro": 1,
+     "ru": 1,
+     "sl": 1,
+     "sr": 1,
+     "uk": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 54,
+    "not_english": 0.6667,
+    "by_language": {
+     "pt": {
+      "judged": 19,
+      "core": 2
+     },
+     "en": {
+      "judged": 18,
+      "core": 3
+     },
+     "es": {
+      "judged": 14,
+      "core": 1
+     },
+     "fr": {
+      "judged": 3,
+      "core": 0
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": 0.5016,
+     "citers": 0.0486,
+     "judged": 0.3519,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": 0.0723,
+     "citers": 0.1016,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": 0.3215,
+     "citers": null,
+     "judged": 0.2593,
+     "with_probe": null
+    }
+   },
+   "schools": [
+    "es",
+    "fr",
+    "pt"
+   ]
+  },
+  "49": {
+   "name": "Complexity Sociology",
+   "query": "(\"complexity turn\" AND (Urry OR sociology OR social)) OR (\"complex realism\" AND (Byrne OR \"critical realism\" OR Bhaskar)) OR \"case-based complexity\" OR \"complexity sociology\" OR \"sociology of complexity\" OR ((\"complexity theory\" AND sociology AND (Byrne OR Urry OR Walby OR Castellani OR \"critical realism\" OR \"social theory\" OR \"case-based\")) NOT (organizational OR organisational OR leadership)) OR ((\"complexity theory\" OR \"complex systems\" OR \"complexity turn\" OR \"complex realism\") AND (\"David Byrne\" OR \"John Urry\" OR Walby OR Castellani))",
+   "matches": {
+    "total": 139,
+    "not_english": 0.0719,
+    "by_language": {
+     "en": 129,
+     "de": 3,
+     "fr": 3,
+     "es": 1,
+     "fa": 1,
+     "pt": 1,
+     "uk": 1
+    }
+   },
+   "citers": {
+    "total": 3167,
+    "not_english": 0.0565,
+    "by_language": {
+     "en": 2988,
+     "es": 49,
+     "pt": 33,
+     "de": 30,
+     "fr": 17,
+     "pl": 8,
+     "tr": 7,
+     "fi": 6,
+     "sv": 5,
+     "it": 3,
+     "nl": 3,
+     "hr": 2,
+     "id": 2,
+     "ro": 2,
+     "uk": 2,
+     "ca": 1,
+     "cs": 1,
+     "el": 1,
+     "he": 1,
+     "hu": 1,
+     "ja": 1,
+     "no": 1,
+     "sk": 1,
+     "sl": 1,
+     "th": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 32,
+    "not_english": 0.0312,
+    "by_language": {
+     "en": {
+      "judged": 31,
+      "core": 8
+     },
+     "fr": {
+      "judged": 1,
+      "core": 0
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "50": {
+   "name": "Complexity & Organisation",
+   "query": "\"complex responsive processes\" OR \"complexity leadership\" OR \"Stacey matrix\" OR (((\"complexity theory\" OR \"complexity science\") AND (\"organizational change\" OR \"organisational change\" OR \"organization theory\" OR \"organisation theory\" OR \"organization science\" OR \"organizational behavior\" OR \"strategic management\" OR \"change management\" OR \"management science\" OR leadership OR \"health care\" OR healthcare)) NOT (\"computational complexity\" OR \"cognitive complexity\")) OR (\"complex adaptive system\" AND (\"health care\" OR healthcare OR leadership OR \"organizational change\" OR \"organisational change\" OR \"strategic management\"))",
+   "matches": {
+    "total": 3300,
+    "not_english": 0.02,
+    "by_language": {
+     "en": 3234,
+     "pt": 17,
+     "de": 6,
+     "es": 6,
+     "id": 4,
+     "pl": 4,
+     "sv": 4,
+     "fi": 3,
+     "ko": 3,
+     "cs": 2,
+     "fr": 2,
+     "ru": 2,
+     "tr": 2,
+     "ar": 1,
+     "da": 1,
+     "et": 1,
+     "fa": 1,
+     "hr": 1,
+     "it": 1,
+     "ja": 1,
+     "ms": 1,
+     "nl": 1,
+     "th": 1,
+     "zh": 1
+    }
+   },
+   "citers": {
+    "total": 11824,
+    "not_english": 0.0695,
+    "by_language": {
+     "en": 11002,
+     "pt": 201,
+     "es": 156,
+     "de": 143,
+     "fr": 131,
+     "pl": 63,
+     "tr": 23,
+     "sv": 15,
+     "fi": 12,
+     "it": 12,
+     "no": 11,
+     "da": 10,
+     "nl": 9,
+     "hu": 6,
+     "id": 5,
+     "sl": 4,
+     "uk": 4,
+     "ar": 3,
+     "ca": 2,
+     "ja": 2,
+     "ru": 2,
+     "af": 1,
+     "el": 1,
+     "fa": 1,
+     "is": 1,
+     "ko": 1,
+     "lv": 1,
+     "th": 1,
+     "zh": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 99,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 99,
+      "core": 30
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.017,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "51": {
+   "name": "Cynefin",
+   "query": "(Cynefin AND (framework OR complexity OR complex OR domain OR domains OR Snowden)) OR \"anthro-complexity\" OR anthrocomplexity OR \"distributed ethnography\" OR (\"safe-to-fail\" AND probe) OR ((\"Dave Snowden\" OR \"David Snowden\") AND complexity)",
+   "matches": {
+    "total": 356,
+    "not_english": 0.0646,
+    "by_language": {
+     "en": 333,
+     "de": 10,
+     "fr": 4,
+     "es": 3,
+     "pt": 3,
+     "it": 1,
+     "tr": 1,
+     "uk": 1
+    }
+   },
+   "citers": {
+    "total": 2738,
+    "not_english": 0.0782,
+    "by_language": {
+     "en": 2524,
+     "pt": 75,
+     "de": 44,
+     "es": 30,
+     "fr": 20,
+     "pl": 14,
+     "it": 5,
+     "tr": 5,
+     "fi": 3,
+     "id": 3,
+     "sl": 3,
+     "af": 2,
+     "lt": 2,
+     "nl": 2,
+     "ro": 2,
+     "is": 1,
+     "lv": 1,
+     "no": 1,
+     "uk": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 41,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 41,
+      "core": 5
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "52": {
+   "name": "Commons & Polycentric Governance",
+   "query": "\"polycentric governance\" OR (polycentricity AND Ostrom) OR \"common-pool resource\" OR \"common-pool resources\" OR \"common pool resources\" OR \"institutional analysis and development\" OR \"governing the commons\" OR \"commons governance\" OR (\"tragedy of the commons\" AND (Ostrom OR institution OR institutions OR institutional OR \"collective action\" OR \"common property\" OR \"community-based\" OR \"self-governance\"))",
+   "matches": {
+    "total": 7765,
+    "not_english": 0.0722,
+    "by_language": {
+     "en": 7204,
+     "pl": 88,
+     "es": 74,
+     "pt": 69,
+     "fr": 64,
+     "de": 37,
+     "id": 36,
+     "ko": 36,
+     "ru": 29,
+     "th": 25,
+     "it": 22,
+     "ja": 21,
+     "sv": 15,
+     "nl": 10,
+     "cs": 6,
+     "no": 4,
+     "zh": 4,
+     "ms": 3,
+     "uk": 3,
+     "el": 2,
+     "fa": 2,
+     "hu": 2,
+     "nn": 2,
+     "da": 1,
+     "la": 1,
+     "lt": 1,
+     "lv": 1,
+     "ro": 1,
+     "sk": 1,
+     "sr": 1
+    }
+   },
+   "citers": {
+    "total": 57950,
+    "not_english": 0.0891,
+    "by_language": {
+     "en": 52789,
+     "es": 1229,
+     "pt": 1152,
+     "fr": 1082,
+     "de": 761,
+     "pl": 315,
+     "id": 79,
+     "it": 76,
+     "nl": 70,
+     "tr": 49,
+     "ru": 47,
+     "no": 41,
+     "hu": 39,
+     "sv": 29,
+     "sl": 20,
+     "ja": 19,
+     "cs": 17,
+     "uk": 17,
+     "ca": 13,
+     "da": 11,
+     "lt": 9,
+     "zh": 9,
+     "fi": 8,
+     "he": 7,
+     "th": 7,
+     "el": 5,
+     "gl": 5,
+     "fa": 4,
+     "ko": 4,
+     "lv": 4,
+     "hr": 3,
+     "kk": 3,
+     "ms": 3,
+     "ro": 3,
+     "et": 2,
+     "eu": 2,
+     "is": 2,
+     "nn": 2,
+     "sh": 2,
+     "sk": 2,
+     "sr": 2,
+     "af": 1,
+     "ar": 1,
+     "bg": 1,
+     "ceb": 1,
+     "eo": 1,
+     "ta": 1,
+     "uz": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 125,
+    "not_english": 0.016,
+    "by_language": {
+     "en": {
+      "judged": 123,
+      "core": 48
+     },
+     "nl": {
+      "judged": 1,
+      "core": 0
+     },
+     "de": {
+      "judged": 1,
+      "core": 0
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.0199,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.0187,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": null,
+     "citers": 0.0212,
+     "judged": null,
+     "with_probe": null
+    },
+    "pl": {
+     "matches": null,
+     "citers": 0.0054,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.0131,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "53": {
+   "name": "Dynamic Systems Approach to Development",
+   "query": "((\"dynamic systems approach\" OR \"dynamic systems theory\" OR \"dynamic systems perspective\" OR \"dynamical systems approach\") AND (development OR developmental OR infant OR infants OR child OR children OR Thelen OR cognition OR embodied OR enactive OR \"second language\" OR motor)) OR \"dynamic field theory\" OR \"dynamic neural field\" || primary_topic.field.id:32|28|33|12",
+   "matches": {
+    "total": 2110,
+    "not_english": 0.0232,
+    "by_language": {
+     "en": 2061,
+     "pt": 10,
+     "es": 7,
+     "de": 6,
+     "fr": 6,
+     "id": 4,
+     "it": 3,
+     "ja": 3,
+     "ko": 2,
+     "nl": 2,
+     "cs": 1,
+     "fi": 1,
+     "is": 1,
+     "pl": 1,
+     "ru": 1,
+     "zh": 1
+    }
+   },
+   "citers": {
+    "total": 9639,
+    "not_english": 0.062,
+    "by_language": {
+     "en": 9041,
+     "pt": 171,
+     "es": 121,
+     "fr": 120,
+     "de": 69,
+     "it": 35,
+     "nl": 26,
+     "pl": 14,
+     "hu": 7,
+     "ja": 7,
+     "sv": 7,
+     "tr": 4,
+     "cs": 2,
+     "da": 2,
+     "ru": 2,
+     "zh": 2,
+     "bs": 1,
+     "ceb": 1,
+     "et": 1,
+     "fi": 1,
+     "he": 1,
+     "hr": 1,
+     "is": 1,
+     "no": 1,
+     "ro": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 102,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 102,
+      "core": 37
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "61": {
+   "name": "Extended Evolutionary Synthesis",
+   "query": "\"extended evolutionary synthesis\" OR (\"extended synthesis\" AND evolution) OR \"inclusive inheritance\" OR (\"developmental bias\" AND (evolution OR evolutionary OR evolvability OR \"phenotypic variation\")) OR \"plasticity-led evolution\" OR \"plasticity-first evolution\" OR (\"genetic accommodation\" AND plasticity) OR (\"biological relativity\" AND (Noble OR causation OR \"levels of organization\" OR \"levels of organisation\")) OR (\"reciprocal causation\" AND (evolutionary OR \"natural selection\" OR \"niche construction\")) OR (\"niche construction\" AND evolution)",
+   "matches": {
+    "total": 1338,
+    "not_english": 0.0306,
+    "by_language": {
+     "en": 1297,
+     "es": 10,
+     "de": 7,
+     "fr": 5,
+     "pt": 5,
+     "it": 4,
+     "ru": 4,
+     "ca": 1,
+     "ceb": 1,
+     "ja": 1,
+     "ko": 1,
+     "pl": 1,
+     "sk": 1
+    }
+   },
+   "citers": {
+    "total": 7136,
+    "not_english": 0.0541,
+    "by_language": {
+     "en": 6750,
+     "es": 118,
+     "pt": 97,
+     "fr": 71,
+     "de": 50,
+     "it": 7,
+     "pl": 7,
+     "ru": 6,
+     "fi": 5,
+     "cs": 4,
+     "tr": 4,
+     "nl": 3,
+     "ar": 2,
+     "hr": 2,
+     "hu": 2,
+     "no": 2,
+     "ca": 1,
+     "ceb": 1,
+     "da": 1,
+     "id": 1,
+     "ne": 1,
+     "sl": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 93,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 93,
+      "core": 44
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "62": {
+   "name": "Biosemiotics",
+   "query": "biosemiotics OR biosemiotic OR biosemiotician OR biosemioticians OR zoosemiotics OR zoosemiotic OR phytosemiotics OR ecosemiotics OR ecosemiotic OR \"code biology\" OR \"semantic biology\" OR (\"organic codes\" AND Barbieri) OR \"semiotic freedom\" OR \"semiotic scaffolding\" OR (Umwelt AND semiotic AND Uexküll)",
+   "matches": {
+    "total": 2110,
+    "not_english": 0.0635,
+    "by_language": {
+     "en": 1976,
+     "es": 34,
+     "ceb": 27,
+     "de": 12,
+     "fr": 10,
+     "pt": 10,
+     "ru": 9,
+     "it": 8,
+     "cs": 3,
+     "id": 3,
+     "pl": 3,
+     "tr": 3,
+     "ko": 2,
+     "sv": 2,
+     "ar": 1,
+     "et": 1,
+     "fi": 1,
+     "ga": 1,
+     "is": 1,
+     "ja": 1,
+     "no": 1,
+     "zh": 1
+    }
+   },
+   "citers": {
+    "total": 1793,
+    "not_english": 0.0731,
+    "by_language": {
+     "en": 1662,
+     "es": 44,
+     "pt": 22,
+     "fr": 18,
+     "ceb": 16,
+     "de": 13,
+     "pl": 4,
+     "it": 3,
+     "et": 2,
+     "sv": 2,
+     "cs": 1,
+     "da": 1,
+     "ja": 1,
+     "la": 1,
+     "lv": 1,
+     "ru": 1,
+     "uk": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 117,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 117,
+      "core": 83
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "63": {
+   "name": "Ecological Economics",
+   "query": "(\"ecological economics\" OR \"ecological economist\" OR \"ecological economists\" OR \"steady-state economy\" OR \"steady-state economics\" OR \"uneconomic growth\" OR \"biophysical economics\" OR (\"entropy law\" AND Georgescu-Roegen) OR (bioeconomics AND Georgescu-Roegen) OR (\"strong sustainability\" AND \"natural capital\") OR degrowth OR (\"post-growth\" AND (economy OR economic OR economics OR society OR degrowth)) OR \"postgrowth economy\" OR \"postgrowth society\" OR \"prosperity without growth\" OR \"ecological macroeconomics\") NOT (emergy OR \"internet web services\" OR \"comprehensive dictionary brings together\")",
+   "matches": {
+    "total": 8873,
+    "not_english": 0.0864,
+    "by_language": {
+     "en": 8106,
+     "de": 177,
+     "es": 163,
+     "fr": 99,
+     "pt": 96,
+     "ja": 29,
+     "cs": 21,
+     "hu": 21,
+     "pl": 19,
+     "it": 18,
+     "uk": 14,
+     "ru": 13,
+     "fi": 12,
+     "tr": 12,
+     "sv": 9,
+     "zh": 9,
+     "nl": 8,
+     "ca": 7,
+     "id": 6,
+     "ko": 5,
+     "hr": 4,
+     "no": 4,
+     "sk": 3,
+     "da": 2,
+     "fa": 2,
+     "lt": 2,
+     "sh": 2,
+     "sl": 2,
+     "sr": 2,
+     "el": 1,
+     "et": 1,
+     "gl": 1,
+     "lv": 1,
+     "ro": 1,
+     "th": 1
+    }
+   },
+   "citers": {
+    "total": 28870,
+    "not_english": 0.0983,
+    "by_language": {
+     "en": 26031,
+     "pt": 949,
+     "es": 665,
+     "fr": 491,
+     "de": 310,
+     "pl": 123,
+     "tr": 41,
+     "hu": 40,
+     "it": 37,
+     "uk": 26,
+     "id": 22,
+     "ca": 14,
+     "nl": 14,
+     "zh": 14,
+     "cs": 10,
+     "sv": 10,
+     "fi": 9,
+     "ru": 9,
+     "ja": 6,
+     "lv": 4,
+     "sl": 4,
+     "th": 4,
+     "vi": 4,
+     "he": 3,
+     "hr": 3,
+     "ko": 3,
+     "no": 3,
+     "sk": 3,
+     "ar": 2,
+     "el": 2,
+     "eu": 2,
+     "gl": 2,
+     "lt": 2,
+     "af": 1,
+     "ceb": 1,
+     "et": 1,
+     "fa": 1,
+     "mn": 1,
+     "ms": 1,
+     "ro": 1,
+     "sh": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 79,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 79,
+      "core": 42
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.0329,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.017,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": null,
+     "citers": 0.023,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.0107,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "64": {
+   "name": "Urban Complexity & Scaling",
+   "query": "((\"urban scaling\" AND (superlinear OR sublinear OR \"power law\" OR \"power-law\" OR Bettencourt OR allometry OR allometric OR \"scaling exponent\" OR \"scaling exponents\")) OR ((\"scaling law\" OR \"scaling laws\" OR \"scaling relation\" OR \"scaling relations\") AND (cities OR urban) AND (\"city size\" OR superlinear OR sublinear)) OR \"fractal cities\" OR \"fractal city\" OR (\"urban form\" AND fractal) OR (\"urban morphology\" AND fractal) OR (\"science of cities\" AND (scaling OR complexity OR Batty OR Bettencourt)) OR \"complexity theories of cities\" OR \"complexity theory of cities\" OR ((\"cities as complex systems\" OR \"city as a complex system\" OR \"urban complexity\") AND (Batty OR Portugali OR Bettencourt)) OR \"self-organizing cities\" OR \"self-organising cities\" OR \"self-organizing city\" OR \"self-organising city\") NOT (\"cellular automata\" OR \"cellular automaton\" OR \"smart city\" OR \"smart cities\")",
+   "matches": {
+    "total": 785,
+    "not_english": 0.0331,
+    "by_language": {
+     "en": 759,
+     "fr": 7,
+     "pt": 7,
+     "es": 4,
+     "de": 2,
+     "fa": 1,
+     "ko": 1,
+     "nl": 1,
+     "ru": 1,
+     "sv": 1,
+     "tr": 1
+    }
+   },
+   "citers": {
+    "total": 7443,
+    "not_english": 0.0411,
+    "by_language": {
+     "en": 7137,
+     "es": 76,
+     "pt": 67,
+     "fr": 57,
+     "pl": 25,
+     "de": 20,
+     "it": 12,
+     "tr": 11,
+     "zh": 9,
+     "nl": 6,
+     "ca": 3,
+     "lt": 3,
+     "gl": 2,
+     "hu": 2,
+     "ru": 2,
+     "sh": 2,
+     "ar": 1,
+     "cs": 1,
+     "fa": 1,
+     "id": 1,
+     "ja": 1,
+     "sk": 1,
+     "sl": 1,
+     "sv": 1,
+     "uk": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 90,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 90,
+      "core": 51
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "65": {
+   "name": "Collective Behaviour",
+   "query": "((\"collective motion\" AND (animal OR animals OR bird OR birds OR fish OR flock OR flocks OR flocking OR herd OR herds OR swarm OR swarms OR swarming OR locust OR locusts OR insects OR \"self-propelled\" OR Vicsek OR midges)) OR \"collective animal behavior\" OR \"collective animal behaviour\" OR ((\"collective behavior\" OR \"collective behaviour\") AND (\"fish schools\" OR \"animal groups\" OR \"bird flocks\")) OR \"Vicsek model\" OR \"Vicsek-type\" OR \"Toner-Tu\" OR (\"self-propelled particles\" AND (flocking OR Vicsek OR \"collective motion\")) OR (flocking AND (\"self-propelled\" OR Vicsek OR \"phase transition\" OR \"collective motion\" OR \"animal groups\"))) NOT (\"swarm robotics\" OR \"multi-agent\" OR multiagent OR \"multi-robot\" OR robots OR robot OR UAV OR UAVs OR drones OR nucleon OR nucleons OR \"particle swarm\" OR \"bee colony\" OR \"swarm intelligence\" OR \"swarm optimization\" OR \"autonomous agents\" OR \"mobile agents\" OR \"formation control\" OR nanorobots OR nanorobot OR microrobots OR microrobot OR microrobotic OR \"consensus-based optimization\")",
+   "matches": {
+    "total": 1995,
+    "not_english": 0.0175,
+    "by_language": {
+     "en": 1960,
+     "fr": 7,
+     "pt": 6,
+     "es": 5,
+     "hu": 5,
+     "it": 2,
+     "lv": 2,
+     "sv": 2,
+     "ceb": 1,
+     "de": 1,
+     "ko": 1,
+     "ru": 1,
+     "uk": 1,
+     "zh": 1
+    }
+   },
+   "citers": {
+    "total": 14011,
+    "not_english": 0.0146,
+    "by_language": {
+     "en": 13806,
+     "fr": 61,
+     "pt": 38,
+     "de": 29,
+     "es": 26,
+     "lv": 18,
+     "it": 6,
+     "hu": 4,
+     "ru": 4,
+     "pl": 3,
+     "ca": 2,
+     "id": 2,
+     "sr": 2,
+     "tr": 2,
+     "zh": 2,
+     "EN": 1,
+     "ceb": 1,
+     "el": 1,
+     "la": 1,
+     "nl": 1,
+     "sv": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 96,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 96,
+      "core": 62
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "66": {
+   "name": "Econophysics & Sociophysics",
+   "query": "(econophysics OR econophysical OR econophysicists OR (sociophysics AND (physics OR physicists OR \"statistical physics\" OR \"statistical mechanics\" OR opinion OR opinions OR Galam OR Ising OR voting OR \"mean-field\" OR \"phase transition\" OR agents OR econophysics)) OR \"Sznajd model\" OR \"Galam model\" OR \"kinetic exchange model\" OR \"kinetic exchange models\" OR \"kinetic wealth exchange\" OR \"minority game\" OR \"minority games\" OR ((\"voter model\" OR \"voter models\") AND (opinion OR consensus OR sociophysics OR \"statistical physics\" OR \"mean-field\" OR coarsening OR \"complex networks\")) OR ((\"opinion dynamics\" OR \"opinion formation\") AND (\"statistical physics\" OR \"statistical mechanics\" OR Ising OR \"phase transition\" OR \"mean-field\" OR \"bounded confidence\" OR Sznajd OR Deffuant OR Hegselmann)) OR ((\"statistical physics\" OR \"statistical mechanics\") AND (\"financial market\" OR \"financial markets\" OR \"stock market\" OR \"stock markets\" OR \"wealth distribution\" OR \"income distribution\" OR money OR \"social dynamics\")) OR (\"random matrix theory\" AND (stock OR stocks OR financial OR portfolio)) OR (multifractal AND (stock OR stocks OR \"stock market\" OR \"financial markets\" OR \"exchange rate\" OR \"exchange rates\" OR cryptocurrency OR Bitcoin))) NOT (\"Cross Ref\" OR \"median voter\" OR \"pivotal voter\" OR \"pivotal-voter\" OR \"probabilistic voting\")",
+   "matches": {
+    "total": 6388,
+    "not_english": 0.031,
+    "by_language": {
+     "en": 6190,
+     "cs": 32,
+     "es": 26,
+     "ja": 24,
+     "pt": 22,
+     "ru": 15,
+     "fr": 13,
+     "zh": 12,
+     "de": 11,
+     "id": 6,
+     "lv": 6,
+     "it": 5,
+     "tr": 5,
+     "uk": 5,
+     "ko": 4,
+     "bg": 1,
+     "ceb": 1,
+     "el": 1,
+     "et": 1,
+     "fa": 1,
+     "hr": 1,
+     "lt": 1,
+     "pl": 1,
+     "ro": 1,
+     "sh": 1,
+     "sl": 1,
+     "sv": 1
+    }
+   },
+   "citers": {
+    "total": 12753,
+    "not_english": 0.025,
+    "by_language": {
+     "en": 12434,
+     "pt": 68,
+     "es": 66,
+     "fr": 48,
+     "de": 30,
+     "pl": 27,
+     "lv": 23,
+     "uk": 19,
+     "it": 9,
+     "tr": 5,
+     "ca": 2,
+     "cs": 2,
+     "eu": 2,
+     "hu": 2,
+     "ja": 2,
+     "nl": 2,
+     "ru": 2,
+     "bs": 1,
+     "ceb": 1,
+     "el": 1,
+     "fi": 1,
+     "id": 1,
+     "ko": 1,
+     "lt": 1,
+     "ms": 1,
+     "sv": 1,
+     "zh": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 74,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 74,
+      "core": 45
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "67": {
+   "name": "Embodied & Extended Cognition",
+   "query": "((\"4E cognition\" OR \"4EA cognition\" OR ((\"4E approach\" OR \"4E approaches\" OR \"4E framework\" OR \"4E perspective\") AND (cognition OR cognitive OR embodied OR enactive OR mind)) OR \"embodied cognition\" OR \"embedded cognition\" OR \"extended cognition\" OR \"extended mind\" OR \"situated cognition\" OR \"distributed cognition\" OR \"grounded cognition\" OR \"radical embodied cognitive science\" OR \"embodied cognitive science\" OR \"cognitive extension\") NOT (\"cognitive radio\" OR \"cognitive radios\" OR \"spectrum sensing\"))",
+   "matches": {
+    "total": 12982,
+    "not_english": 0.0679,
+    "by_language": {
+     "en": 12100,
+     "es": 139,
+     "it": 131,
+     "de": 125,
+     "fr": 122,
+     "pt": 96,
+     "ko": 71,
+     "pl": 27,
+     "ru": 27,
+     "ja": 24,
+     "nl": 23,
+     "zh": 21,
+     "sv": 16,
+     "da": 8,
+     "el": 7,
+     "cs": 6,
+     "fi": 5,
+     "hu": 5,
+     "id": 4,
+     "he": 3,
+     "no": 3,
+     "ro": 3,
+     "sl": 3,
+     "th": 3,
+     "tr": 3,
+     "ceb": 1,
+     "fa": 1,
+     "hr": 1,
+     "sk": 1,
+     "sr": 1,
+     "su": 1,
+     "uk": 1
+    }
+   },
+   "citers": {
+    "total": 34019,
+    "not_english": 0.0645,
+    "by_language": {
+     "en": 31825,
+     "fr": 785,
+     "es": 435,
+     "de": 364,
+     "pt": 215,
+     "it": 70,
+     "pl": 67,
+     "tr": 27,
+     "sv": 25,
+     "da": 24,
+     "hu": 22,
+     "no": 21,
+     "ru": 16,
+     "ja": 14,
+     "nl": 14,
+     "cs": 13,
+     "fi": 13,
+     "ar": 6,
+     "ca": 6,
+     "el": 6,
+     "et": 5,
+     "uk": 5,
+     "hr": 4,
+     "id": 4,
+     "ko": 4,
+     "he": 3,
+     "sl": 3,
+     "zh": 3,
+     "ceb": 2,
+     "lt": 2,
+     "sk": 2,
+     "sr": 2,
+     "af": 1,
+     "bs": 1,
+     "cy": 1,
+     "eu": 1,
+     "fy": 1,
+     "is": 1,
+     "la": 1,
+     "lv": 1,
+     "nn": 1,
+     "ro": 1,
+     "sh": 1,
+     "uz": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 86,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 86,
+      "core": 21
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.0063,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.0231,
+     "judged": null,
+     "with_probe": null
+    },
+    "es": {
+     "matches": null,
+     "citers": 0.0128,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.0107,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "68": {
+   "name": "Cultural Evolution",
+   "query": "(\"cultural evolution\" AND (Darwinian OR \"social learning\" OR \"cultural transmission\" OR \"transmission bias\" OR \"transmission biases\" OR conformist OR \"conformity bias\" OR \"prestige bias\" OR \"cumulative culture\" OR \"cultural inheritance\" OR \"dual inheritance\" OR phylogenetic OR phylogenetics OR \"cultural selection\" OR \"cultural drift\" OR \"population genetics\" OR \"gene-culture\" OR \"cultural variants\")) OR \"gene-culture coevolution\" OR \"dual inheritance theory\" OR \"dual-inheritance theory\" OR (\"cumulative culture\" AND (learning OR evolution OR transmission OR innovation OR primates OR chimpanzees OR humans OR ratchet)) OR \"cumulative cultural evolution\" OR (\"cultural transmission\" AND (evolution OR evolutionary) AND (\"social learning\" OR bias OR biases OR conformist OR \"population genetics\")) OR \"cultural group selection\" OR \"cultural phylogenetics\" OR \"cultural macroevolution\" OR \"cultural attraction theory\" OR cliodynamics OR cliodynamic OR \"structural-demographic theory\"",
+   "matches": {
+    "total": 2876,
+    "not_english": 0.0223,
+    "by_language": {
+     "en": 2812,
+     "es": 15,
+     "de": 8,
+     "fr": 8,
+     "pt": 6,
+     "cs": 5,
+     "ko": 5,
+     "pl": 4,
+     "ru": 4,
+     "id": 2,
+     "nl": 2,
+     "zh": 2,
+     "hu": 1,
+     "it": 1,
+     "ja": 1
+    }
+   },
+   "citers": {
+    "total": 18048,
+    "not_english": 0.0449,
+    "by_language": {
+     "en": 17237,
+     "es": 209,
+     "de": 193,
+     "pt": 134,
+     "fr": 120,
+     "pl": 29,
+     "it": 18,
+     "ru": 17,
+     "nl": 13,
+     "hu": 11,
+     "id": 10,
+     "cs": 8,
+     "tr": 6,
+     "da": 5,
+     "hr": 5,
+     "no": 5,
+     "sv": 5,
+     "ca": 3,
+     "fi": 2,
+     "he": 2,
+     "ja": 2,
+     "ko": 2,
+     "ro": 2,
+     "sk": 2,
+     "uk": 2,
+     "arz": 1,
+     "et": 1,
+     "gl": 1,
+     "la": 1,
+     "nn": 1,
+     "vi": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 109,
+    "not_english": 0.0092,
+    "by_language": {
+     "en": {
+      "judged": 108,
+      "core": 76
+     },
+     "es": {
+      "judged": 1,
+      "core": 0
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "es": {
+     "matches": null,
+     "citers": 0.0116,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  },
+  "70": {
+   "name": "Network Approach to Psychopathology",
+   "query": "((\"symptom network\" OR \"symptom networks\" OR \"network psychometrics\" OR \"psychological network\" OR \"psychological networks\" OR \"network approach to psychopathology\" OR \"network theory of mental disorders\" OR \"network perspective on psychopathology\" OR \"bridge symptom\" OR \"bridge symptoms\" OR ((\"network approach\" OR \"network perspective\" OR \"network model\" OR \"network models\" OR \"network theory\" OR \"causal network\" OR \"causal networks\" OR \"causal system\" OR \"causal systems\") AND (psychopathology OR comorbidity OR \"mental disorder\" OR \"mental disorders\" OR \"psychiatric disorder\" OR \"psychiatric disorders\") AND (symptom OR symptoms)) OR (\"network analysis\" AND (symptom OR symptoms) AND (psychopathology OR depression OR depressive OR anxiety OR PTSD OR posttraumatic OR \"post-traumatic\" OR psychosis OR psychotic OR schizophrenia OR \"mental disorder\" OR \"mental disorders\" OR \"mental health\")) OR (\"critical slowing down\" AND (depression OR depressive OR mood OR psychopathology OR \"mental disorder\" OR \"mental disorders\")) OR (\"Ising model\" AND (symptoms OR psychopathology OR psychological))) NOT (\"functional connectivity\" OR fMRI OR \"resting-state\" OR \"resting state\" OR connectome OR EEG OR \"brain network\" OR \"brain networks\" OR \"default mode\" OR \"co-expression\" OR coexpression OR WGCNA OR \"network pharmacology\" OR \"protein-protein\"))",
+   "matches": {
+    "total": 3229,
+    "not_english": 0.0164,
+    "by_language": {
+     "en": 3176,
+     "fr": 13,
+     "es": 8,
+     "de": 6,
+     "中文": 5,
+     "ko": 4,
+     "zh": 4,
+     "ja": 3,
+     "pt": 2,
+     "th": 2,
+     "fi": 1,
+     "id": 1,
+     "it": 1,
+     "nl": 1,
+     "ru": 1,
+     "tr": 1
+    }
+   },
+   "citers": {
+    "total": 7933,
+    "not_english": 0.0334,
+    "by_language": {
+     "en": 7668,
+     "pt": 68,
+     "es": 60,
+     "fr": 54,
+     "de": 44,
+     "nl": 10,
+     "pl": 5,
+     "tr": 4,
+     "hr": 3,
+     "it": 3,
+     "ja": 3,
+     "ar": 2,
+     "id": 2,
+     "ru": 2,
+     "no": 1,
+     "sk": 1,
+     "uk": 1,
+     "zh": 1,
+     "zh-cn": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 45,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 45,
+      "core": 37
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "71": {
+   "name": "Dynamical Disease & Physiological Complexity",
+   "query": "((\"dynamical disease\" OR \"dynamical diseases\") AND (nonlinear OR bifurcation OR bifurcations OR chaos OR chaotic OR oscillation OR oscillations OR \"control system\" OR \"control systems\" OR \"differential equation\" OR \"differential equations\" OR attractor OR attractors OR Glass OR Mackey)) OR ((\"physiological control system\" OR \"physiological control systems\") AND (chaos OR chaotic OR bifurcation OR bifurcations OR oscillation OR oscillations OR \"nonlinear dynamics\")) OR ((\"physiological complexity\" OR \"physiologic complexity\") AND (aging OR ageing OR entropy OR fractal OR multifractal OR multiscale OR \"heart rate\" OR gait OR frailty OR nonlinear OR \"loss of complexity\" OR variability OR \"time series\")) OR \"fractal physiology\" OR \"network physiology\" OR (\"loss of complexity\" AND (aging OR ageing OR frailty OR senescence) AND (physiological OR physiologic OR \"heart rate\" OR gait OR entropy OR fractal OR variability)) OR ((fractal OR fractals OR multifractal OR \"nonlinear dynamics\" OR \"chaos theory\" OR \"deterministic chaos\" OR \"chaotic dynamics\") AND (physiological OR physiologic) AND (aging OR ageing OR disease OR diseases OR health)) OR (\"heart rate variability\" AND (fractal OR multifractal OR \"detrended fluctuation\" OR \"approximate entropy\" OR \"sample entropy\" OR \"multiscale entropy\" OR \"nonlinear dynamics\" OR chaos OR chaotic)) OR (\"detrended fluctuation analysis\" AND (heartbeat OR \"heart rate\" OR gait OR \"stride interval\" OR physiological OR physiologic OR EEG OR \"postural sway\")) OR ((\"multiscale entropy\" OR \"approximate entropy\" OR \"sample entropy\") AND (physiological OR physiologic OR \"heart rate\" OR heartbeat OR gait OR \"postural sway\" OR \"blood pressure\" OR EEG)) OR (\"Mackey-Glass\" AND (physiological OR hematopoiesis OR haematopoiesis OR \"blood cell\" OR respiration OR disease))",
+   "matches": {
+    "total": 7460,
+    "not_english": 0.0202,
+    "by_language": {
+     "en": 7309,
+     "pt": 26,
+     "ru": 23,
+     "de": 19,
+     "es": 19,
+     "zh": 14,
+     "fr": 11,
+     "ko": 11,
+     "id": 5,
+     "it": 4,
+     "ja": 3,
+     "af": 2,
+     "lv": 2,
+     "nl": 2,
+     "pl": 2,
+     "tr": 2,
+     "ca": 1,
+     "cs": 1,
+     "gl": 1,
+     "hu": 1,
+     "uk": 1,
+     "vi": 1
+    }
+   },
+   "citers": {
+    "total": 31559,
+    "not_english": 0.0192,
+    "by_language": {
+     "en": 30954,
+     "es": 195,
+     "pt": 135,
+     "fr": 65,
+     "de": 59,
+     "lv": 30,
+     "ru": 23,
+     "tr": 18,
+     "pl": 14,
+     "uk": 13,
+     "ja": 10,
+     "it": 7,
+     "zh": 7,
+     "hu": 3,
+     "vi": 3,
+     "ca": 2,
+     "cs": 2,
+     "el": 2,
+     "id": 2,
+     "EN": 1,
+     "af": 1,
+     "eu": 1,
+     "fa": 1,
+     "gl": 1,
+     "hr": 1,
+     "lt": 1,
+     "nl": 1,
+     "no": 1,
+     "ro": 1,
+     "sl": 1,
+     "sr": 1,
+     "ta": 1,
+     "th": 1,
+     "tl": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 126,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 126,
+      "core": 62
+     }
+    }
+   },
+   "probes": {},
+   "readings": {},
+   "schools": []
+  },
+  "72": {
+   "name": "Sustainability Transitions",
+   "query": "((\"sustainability transition\" OR \"sustainability transitions\") AND (\"multi-level perspective\" OR \"transition management\" OR \"strategic niche management\" OR \"transitions research\" OR \"transition studies\" OR \"transitions literature\" OR \"innovation system\" OR \"innovation systems\" OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR \"socio-technical system\" OR \"socio-technical systems\" OR \"sociotechnical system\" OR \"sociotechnical systems\" OR niche OR niches OR \"grassroots innovation\" OR \"grassroots innovations\" OR Geels OR Loorbach OR Rotmans OR Schot OR STRN)) OR \"socio-technical transition\" OR \"socio-technical transitions\" OR \"sociotechnical transition\" OR \"sociotechnical transitions\" OR \"strategic niche management\" OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR (\"transition management\" AND (\"transition arena\" OR \"transition arenas\" OR Loorbach OR Rotmans OR \"socio-technical\" OR sociotechnical OR \"system innovation\" OR \"societal transition\" OR \"societal transitions\" OR \"sustainability transition\" OR \"sustainability transitions\" OR niche OR niches OR frontrunners OR \"transition experiments\")) OR (\"multi-level perspective\" AND (niche OR niches OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR \"sustainability transition\" OR \"sustainability transitions\" OR Geels OR \"landscape pressure\" OR \"landscape pressures\")) OR \"functions of innovation systems\" OR ((\"technological innovation system\" OR \"technological innovation systems\") AND (functions OR functional OR transition OR transitions OR sustainability OR renewable OR \"system functions\"))",
+   "matches": {
+    "total": 4849,
+    "not_english": 0.0268,
+    "by_language": {
+     "en": 4719,
+     "fr": 30,
+     "pt": 24,
+     "es": 15,
+     "ko": 12,
+     "sv": 11,
+     "de": 7,
+     "ru": 7,
+     "fi": 4,
+     "nl": 4,
+     "no": 3,
+     "el": 2,
+     "it": 2,
+     "et": 1,
+     "fa": 1,
+     "gr": 1,
+     "id": 1,
+     "pl": 1,
+     "sl": 1,
+     "th": 1,
+     "uk": 1,
+     "zh": 1
+    }
+   },
+   "citers": {
+    "total": 15310,
+    "not_english": 0.0779,
+    "by_language": {
+     "en": 14118,
+     "fr": 383,
+     "de": 298,
+     "pt": 200,
+     "es": 130,
+     "nl": 36,
+     "pl": 27,
+     "hu": 16,
+     "it": 16,
+     "fi": 13,
+     "no": 13,
+     "tr": 9,
+     "sv": 7,
+     "id": 6,
+     "uk": 5,
+     "el": 4,
+     "lt": 4,
+     "ru": 4,
+     "lv": 3,
+     "ar": 2,
+     "hr": 2,
+     "ja": 2,
+     "sh": 2,
+     "cs": 1,
+     "da": 1,
+     "et": 1,
+     "eu": 1,
+     "ko": 1,
+     "nn": 1,
+     "ro": 1,
+     "sl": 1,
+     "th": 1,
+     "vi": 1
+    }
+   },
+   "judged_from_1980": {
+    "total": 78,
+    "not_english": 0.0,
+    "by_language": {
+     "en": {
+      "judged": 78,
+      "core": 51
+     }
+    }
+   },
+   "probes": {},
+   "readings": {
+    "pt": {
+     "matches": null,
+     "citers": 0.0131,
+     "judged": null,
+     "with_probe": null
+    },
+    "fr": {
+     "matches": null,
+     "citers": 0.025,
+     "judged": null,
+     "with_probe": null
+    },
+    "de": {
+     "matches": null,
+     "citers": 0.0195,
+     "judged": null,
+     "with_probe": null
+    }
+   },
+   "schools": []
+  }
+ }
+}

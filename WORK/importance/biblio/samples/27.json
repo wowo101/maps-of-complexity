@@ -1,0 +1,2007 @@
+{
+ "\"artificial life\" OR \"open-ended evolution\" OR \"artificial chemistry\" OR \"evolutionary robotics\" OR boids OR Avida": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (Avida OR stemmed \"artificial chemistry\" OR stemmed \"artificial life\" OR stemmed \"evolutionary robotics\" OR stemmed \"open-ended evolution\" OR boids);\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2185849630",
+     "year": 1977,
+     "title": "LIFE HISTORIES AND DISTRIBUTION PATTERNS OF HUNTIN G SPIDERS (ARANEIDA) IN AN ONTARIO MEADO W",
+     "topic": "Spider Taxonomy and Behavior Studies",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "hunting spiders",
+      "Araneidae",
+      "life history",
+      "population distribution",
+      "Xysticus"
+     ]
+    },
+    {
+     "id": "W2080006009",
+     "year": 1969,
+     "title": "A contact sex pheromone and some response parameters in lycosid spiders",
+     "topic": "Insect Pheromone Research and Control",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "contact sex pheromone",
+      "male sexual response",
+      "contact chemoreception",
+      "species specificity"
+     ]
+    },
+    {
+     "id": "W4231551807",
+     "year": 1705,
+     "title": "Dissertatio prior De uro, Germanice Auer-Ochsen ...",
+     "topic": "Linguistics and language evolution",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "springs",
+      "medicinal springs",
+      "foxes",
+      "natural history of animals",
+      "Latin vocabulary"
+     ]
+    },
+    {
+     "id": "W2335478434",
+     "year": 1977,
+     "title": "Upper Miocene Snakes (Reptilia, Serpentes) from Southeastern Nebraska",
+     "topic": "Evolution and Paleontology Studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "fossil snakes",
+      "snakes",
+      "Upper Miocene",
+      "Natricinae",
+      "Colubridae"
+     ]
+    },
+    {
+     "id": "W1517438297",
+     "year": 1978,
+     "title": "Legal Aspects of Prolonged Use of Artificial Life Supports",
+     "topic": "Organ Donation and Transplantation",
+     "field": "Medicine",
+     "keywords": [
+      "prolonged mechanical ventilation",
+      "artificial life support",
+      "brain death",
+      "withdrawal of life-sustaining treatment",
+      "withholding life-sustaining treatment"
+     ]
+    },
+    {
+     "id": "W2323756554",
+     "year": 1979,
+     "title": "Technology and Human Existence",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "technology and human existence",
+      "medical technology",
+      "technology assessment",
+      "metaphysics of technology",
+      "moral status of machines"
+     ]
+    },
+    {
+     "id": "W2155675600",
+     "year": 1891,
+     "title": "Vitiligo as a Sequela of Influenza and Erysipelas",
+     "topic": "melanin and skin pigmentation",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "vitiligo",
+      "influenza",
+      "erysipelas",
+      "coccidia",
+      "psoriasis"
+     ]
+    },
+    {
+     "id": "W2332386931",
+     "year": 1944,
+     "title": "Towards Defining the Intensive Course",
+     "topic": "EFL/ESL Teaching and Learning",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "intensive language course",
+      "foreign language teaching",
+      "direct method",
+      "language teaching",
+      "military language training"
+     ]
+    },
+    {
+     "id": "W2908209529",
+     "year": 1979,
+     "title": "Paleontology and geology of the Badwater Creek area, central Wyoming. Part 17. The Late Eocene snakes",
+     "topic": "Evolution and Paleontology Studies",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "fossil snakes",
+      "Late Eocene",
+      "new genus and species",
+      "boid snakes",
+      "snake taxonomy"
+     ]
+    },
+    {
+     "id": "W4231794803",
+     "year": 1976,
+     "title": "Separation of some isoenzymes of Trypanosoma evansi by electrophoresis",
+     "topic": "Trypanosoma species research and implications",
+     "field": "Medicine",
+     "keywords": [
+      "Trypanosoma evansi",
+      "isozymes",
+      "isoenzyme separation",
+      "electrophoresis",
+      "trypanosomes"
+     ]
+    },
+    {
+     "id": "W2072564171",
+     "year": 1939,
+     "title": "Tuberculosis in the Last War",
+     "topic": "Polyomavirus and related diseases",
+     "field": "Medicine",
+     "keywords": [
+      "tuberculosis",
+      "World War I",
+      "military medicine",
+      "history of tuberculosis"
+     ]
+    },
+    {
+     "id": "W4408143289",
+     "year": 1971,
+     "title": "INFRARED RECEPTION IN BOID SNAKES",
+     "topic": "Amphibian and Reptile Biology",
+     "field": "Environmental Science",
+     "keywords": [
+      "boid snakes",
+      "snakes",
+      "infrared detection",
+      "thermal sensation",
+      "snake vision"
+     ]
+    },
+    {
+     "id": "W2074970476",
+     "year": 1963,
+     "title": "El Cuauhtémoc de plata",
+     "topic": "Latin American Literature Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Mexican novel",
+      "biblical allusion",
+      "proverbs",
+      "vernacular language",
+      "literary criticism as philosophy"
+     ]
+    },
+    {
+     "id": "W2054775036",
+     "year": 1963,
+     "title": "La poesía de José Gorostiza",
+     "topic": "Latin American Literature Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "José Gorostiza",
+      "Mexican novel",
+      "biblical allusion",
+      "proverbs",
+      "vernacular language"
+     ]
+    },
+    {
+     "id": "W4376480080",
+     "year": 1936,
+     "title": "De los cerros",
+     "topic": "Latin American Literature Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "mountains",
+      "female figure",
+      "landscape",
+      "mountain fire",
+      "memory"
+     ]
+    },
+    {
+     "id": "W2081457367",
+     "year": 1972,
+     "title": "Herpetofauna of the Calf Creek Local Fauna (Lower Oligocene: Cypress Hills Formation) of Saskatchewan",
+     "topic": "Paleontology and Evolutionary Biology",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "Lower Oligocene",
+      "herpetofauna",
+      "fossil amphibians",
+      "fossil reptiles",
+      "salamanders"
+     ]
+    },
+    {
+     "id": "W2317706408",
+     "year": 1933,
+     "title": "A Study of the Variation of the Dorsal Scale Rows of Charina bottae (Blainville)",
+     "topic": "Amphibian and Reptile Biology",
+     "field": "Environmental Science",
+     "keywords": [
+      "dorsal scale rows",
+      "regional variation",
+      "snake taxonomy",
+      "synonymy",
+      "subspecies status"
+     ]
+    },
+    {
+     "id": "W1983487429",
+     "year": 1923,
+     "title": "INFLUENCE OF TEMPERATURE ON THE PECTINASE PRODUCTION OF DIFFERENT SPECIES OF RHIZOPUS",
+     "topic": "Enzyme Production and Characterization",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "pectinase production",
+      "Rhizopus",
+      "temperature effects",
+      "Ipomoea batatas",
+      "parasitic fungi"
+     ]
+    },
+    {
+     "id": "W2203801087",
+     "year": 1970,
+     "title": "AN AUTOMATA BASED SIMULATION OFCO-OPERATIVE DECISION MAKING",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "cooperative decision-making",
+      "car drivers",
+      "automata",
+      "artificial life",
+      "emergent behavior"
+     ]
+    },
+    {
+     "id": "W2041344990",
+     "year": 1975,
+     "title": "The Karen Ann Quinlan Case",
+     "topic": "Palliative Care and End-of-Life Issues",
+     "field": "Medicine",
+     "keywords": [
+      "withholding life-sustaining treatment",
+      "end-of-life care",
+      "physician ethics",
+      "medical ethics",
+      "dying patients"
+     ]
+    },
+    {
+     "id": "W62939583",
+     "year": 1975,
+     "title": "Epizootic of Fatal Amebiasis Among Exhibited Snakes: Epidemiologic, Pathologic, and Chemotherapeutic Considerations",
+     "topic": "Amoebic Infections and Treatments",
+     "field": "Medicine",
+     "keywords": [
+      "Entamoeba invadens",
+      "epizootic",
+      "captive snakes",
+      "Boa constrictor",
+      "Burmese python"
+     ]
+    },
+    {
+     "id": "W4238908346",
+     "year": 1970,
+     "title": "The Development of the Osteocranium of the Egyptian Cobra",
+     "topic": "Comparative Animal Anatomy Studies",
+     "field": "Medicine",
+     "keywords": [
+      "Naja haje",
+      "Egyptian cobra",
+      "osteocranium",
+      "cranial osteology",
+      "premaxilla"
+     ]
+    },
+    {
+     "id": "W2330231879",
+     "year": 1978,
+     "title": "Arthropod Populations in Permanent Pastures Treated and Untreated With Mirex for Red Imported Fire Ant 1 Control 2",
+     "topic": "Insect and Arachnid Ecology and Behavior",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "Solenopsis invicta",
+      "mirex",
+      "insecticide baits",
+      "arthropod populations",
+      "permanent pasture"
+     ]
+    },
+    {
+     "id": "W2890652492",
+     "year": 1960,
+     "title": "A review of the pardalis-maculatus complex of the boid genus Tropidophis of the West Indies, by Albert Schwartz and Robert J. Marsh",
+     "topic": "Amphibian and Reptile Biology",
+     "field": "Environmental Science",
+     "keywords": [
+      "Tropidophis",
+      "boids",
+      "snakes",
+      "taxonomy",
+      "West Indies"
+     ]
+    },
+    {
+     "id": "W4256172023",
+     "year": 1743,
+     "title": "Caroli Linnæi ... Oratio de necessitate peregrinationum intra patriam, ejusque Elenchus animalium per sueciam observatorum /",
+     "topic": "History of Science and Natural History",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "medical tourism",
+      "animal observations",
+      "natural history",
+      "Carl Linnaeus",
+      "medical education"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (Avida OR stemmed \"artificial chemistry\" OR stemmed \"artificial life\" OR stemmed \"evolutionary robotics\" OR stemmed \"open-ended evolution\" OR boids);\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1587103387",
+     "year": 1998,
+     "title": "Designing Emergence in Animated Artificial Life Worlds",
+     "topic": "Human Motion and Animation",
+     "field": "Engineering",
+     "keywords": [
+      "artificial life",
+      "emergent behavior",
+      "locomotion evolution",
+      "anatomical evolution",
+      "mate choice"
+     ]
+    },
+    {
+     "id": "W1543519457",
+     "year": 1995,
+     "title": "Escaping from the Cartesian mind-set: Heidegger and artificial life",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "Martin Heidegger",
+      "artificial life",
+      "animals",
+      "behavioral ecology",
+      "evolutionarily stable strategy"
+     ]
+    },
+    {
+     "id": "W4246328880",
+     "year": 1994,
+     "title": "Artificial Life as Philosophy",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "philosophy of mind"
+     ]
+    },
+    {
+     "id": "W2411383153",
+     "year": 1991,
+     "title": "Statutory criteria for determining human death.",
+     "topic": "Organ Donation and Transplantation",
+     "field": "Medicine",
+     "keywords": [
+      "death determination",
+      "brain death",
+      "artificial life support",
+      "irreversible coma",
+      "organ transplantation"
+     ]
+    },
+    {
+     "id": "W2323256092",
+     "year": 1999,
+     "title": "An Identification of Non-Structural System from Data Mining using Neural Network",
+     "topic": "Neural Networks and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "data mining",
+      "artificial neural networks",
+      "artificial life",
+      "red tide",
+      "Tokyo Bay"
+     ]
+    },
+    {
+     "id": "W1552530808",
+     "year": 1995,
+     "title": "Artificial life and real world computing",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial life",
+      "biological mechanisms",
+      "software agents",
+      "emergence of complexity",
+      "bio-inspired systems"
+     ]
+    },
+    {
+     "id": "W2116910824",
+     "year": 1996,
+     "title": "A RULE-BASED APPROACH TO ANIMATING MULTI-AGENT ENVIRONMENTS",
+     "topic": "Human Motion and Animation",
+     "field": "Engineering",
+     "keywords": [
+      "expert systems",
+      "visual programming environment",
+      "behavioral rules",
+      "inference engine",
+      "artificial life"
+     ]
+    },
+    {
+     "id": "W163731735",
+     "year": 1992,
+     "title": "Putting Artificial Life to Work.",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial life",
+      "genetic algorithm",
+      "swarm robotics",
+      "error correction",
+      "corrupted images"
+     ]
+    },
+    {
+     "id": "W1607291456",
+     "year": 1998,
+     "title": "Collection of papers ER2000 : Evolutionary Robotics Symposium from intelligent robots to artificial life : Canadian Embassy, Tokyo Japan, April 27-28, 2000",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "evolutionary robotics",
+      "intelligent robots",
+      "artificial life",
+      "evolutionary computation",
+      "robot evolution"
+     ]
+    },
+    {
+     "id": "W2316692282",
+     "year": 1998,
+     "title": "As Art Is Lifelike: Evolution, Art, and the Readymade",
+     "topic": "Art, Technology, and Culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "artificial life",
+      "readymades",
+      "art and everyday life",
+      "technoscience",
+      "computer simulation"
+     ]
+    },
+    {
+     "id": "W355363154",
+     "year": 1994,
+     "title": "Artificial Life as Constructivist AI (知能システム )",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "artificial life",
+      "constructivism",
+      "artificial intelligence"
+     ]
+    },
+    {
+     "id": "W4235751429",
+     "year": 1998,
+     "title": "Animal Consciousness",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "animal consciousness",
+      "philosophy of mind",
+      "artificial intelligence",
+      "cognitive ethology",
+      "artificial life"
+     ]
+    },
+    {
+     "id": "W2009972770",
+     "year": 1992,
+     "title": "Evidence of hyperplanes in the genetic learning of neural networks",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "genetic algorithm",
+      "neural network learning",
+      "crossover",
+      "genetic mutations",
+      "hyperplanes"
+     ]
+    },
+    {
+     "id": "W203677237",
+     "year": 1994,
+     "title": "Introduction: Creating Artificial Life in Virtual Reality",
+     "topic": "Computer Graphics and Visualization Techniques",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial life",
+      "virtual reality",
+      "virtual worlds",
+      "computer-generated imagery",
+      "3D visualization"
+     ]
+    },
+    {
+     "id": "W2063093890",
+     "year": 1999,
+     "title": "Scratching itches",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "units of selection",
+      "adaptationism",
+      "contingency in evolution",
+      "epigenesis",
+      "morphospace"
+     ]
+    },
+    {
+     "id": "W2132324670",
+     "year": 1999,
+     "title": "Design, Observation, Surprise! A Test of Emergence",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "emergence",
+      "emergence test",
+      "observation",
+      "surprise"
+     ]
+    },
+    {
+     "id": "W98089262",
+     "year": 1992,
+     "title": "The Evolution of Sexual Selection and Female Choice",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "sexual selection",
+      "female mate choice",
+      "artificial life",
+      "artificial evolution",
+      "artificial organisms"
+     ]
+    },
+    {
+     "id": "W652514719",
+     "year": 1989,
+     "title": "Artificial life : the proceedings of an Interdisciplinary Workshop on the Synthesis and Simulation of Living Systems held September, 1987, in Los Alamos, New Mexico",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial life",
+      "origin of life",
+      "artificial organisms",
+      "cellular automata",
+      "reaction-diffusion systems"
+     ]
+    },
+    {
+     "id": "W4388331904",
+     "year": 1999,
+     "title": "Artificial Life and Computer Modeling of Biogeochemical Scenarios",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "artificial life",
+      "computer modeling",
+      "artificial intelligence",
+      "philosophy of biology"
+     ]
+    },
+    {
+     "id": "W2125509808",
+     "year": 1988,
+     "title": "Feeding Habits of the Diamond Python, Morelia s. spilota: Ambush Predation by a Boid Snake",
+     "topic": "Amphibian and Reptile Biology",
+     "field": "Environmental Science",
+     "keywords": [
+      "feeding habits",
+      "ambush predation",
+      "foraging behavior",
+      "diet",
+      "Rattus"
+     ]
+    },
+    {
+     "id": "W3121331709",
+     "year": 1995,
+     "title": "How to Get Alife",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "artificial life",
+      "economic processes",
+      "emergence"
+     ]
+    },
+    {
+     "id": "W1551265320",
+     "year": 1995,
+     "title": "An artificial life model for predicting the tertiary structure of unknown proteins that emulates the folding process",
+     "topic": "Protein Structure and Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "protein folding",
+      "protein tertiary structure prediction",
+      "artificial life",
+      "ab initio structure prediction",
+      "folding potential"
+     ]
+    },
+    {
+     "id": "W2033034731",
+     "year": 1990,
+     "title": "Moving iconic objects in scientific visualization",
+     "topic": "Computer Graphics and Visualization Techniques",
+     "field": "Computer Science",
+     "keywords": [
+      "boids",
+      "scientific visualization",
+      "interactive data exploration",
+      "knowledge navigation",
+      "interactive visualization tool"
+     ]
+    },
+    {
+     "id": "W2410571031",
+     "year": 1995,
+     "title": "[Functional complementarity methods in the artificial life support equipment].",
+     "topic": "Mechanical Circulatory Support Devices",
+     "field": "Engineering",
+     "keywords": [
+      "functional complementarity",
+      "complementary functions",
+      "life support systems"
+     ]
+    },
+    {
+     "id": "W2549472379",
+     "year": 1995,
+     "title": "Beyond Digital Naturalism",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "organizational theory",
+      "philosophy of biology"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (Avida OR stemmed \"artificial chemistry\" OR stemmed \"artificial life\" OR stemmed \"evolutionary robotics\" OR stemmed \"open-ended evolution\" OR boids);\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2135721745",
+     "year": 2008,
+     "title": "To Die, to Sleep: US Physicians' Religious and Other Objections to Physician-Assisted Suicide, Terminal Sedation, and Withdrawal of Life Support",
+     "topic": "Palliative Care and End-of-Life Issues",
+     "field": "Medicine",
+     "keywords": [
+      "physician-assisted suicide",
+      "palliative sedation",
+      "physician attitudes",
+      "religious beliefs",
+      "religiosity"
+     ]
+    },
+    {
+     "id": "W1562342058",
+     "year": 2001,
+     "title": "Artificial Life Simulation of Living Alga Cells and Its Sorption Mechanisms",
+     "topic": "Simulation Techniques and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "artificial life simulation",
+      "Chlorella kessleri",
+      "algae",
+      "heavy metal adsorption",
+      "arsenic removal"
+     ]
+    },
+    {
+     "id": "W2107085004",
+     "year": 2013,
+     "title": "Introduction to Recent Developments in Living Technology",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "living technology",
+      "autonomy",
+      "homeostasis",
+      "robustness",
+      "adaptability"
+     ]
+    },
+    {
+     "id": "W4403999497",
+     "year": 2017,
+     "title": "Co je na životě tak zvláštního? Příklad redukcionismu René Descarta (What is so special about life? The example of René Descartes‘ reductionism )",
+     "topic": "Seventeenth-Century Political and Philosophical Thought",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "René Descartes",
+      "reductionism",
+      "nature of life",
+      "concept of life",
+      "origin of life"
+     ]
+    },
+    {
+     "id": "W4393241411",
+     "year": 2024,
+     "title": "What Is Artificial Life Today, and Where Should It Go?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "concept of life",
+      "digital evolution",
+      "philosophy of biology"
+     ]
+    },
+    {
+     "id": "W4252724056",
+     "year": 2010,
+     "title": "Title Page iii - Volume 1",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "artificial neural networks",
+      "genetic algorithm",
+      "evolutionary computation",
+      "fuzzy systems",
+      "soft computing"
+     ]
+    },
+    {
+     "id": "W4313159233",
+     "year": 2022,
+     "title": "A Counter-swarm Splitting Strategy using Receding Horizon Control Algorithm",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "model predictive control",
+      "Boids model",
+      "neighbor selection",
+      "collision avoidance",
+      "polarization index"
+     ]
+    },
+    {
+     "id": "W2209065379",
+     "year": 2010,
+     "title": "Digital evolution with avida",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "digital evolution",
+      "Avida",
+      "digital organisms",
+      "artificial life",
+      "evolutionary computation"
+     ]
+    },
+    {
+     "id": "W2731242500",
+     "year": 2017,
+     "title": "포스트휴먼 관점에서 본 『프랑켄슈타인』",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "Frankenstein",
+      "Mary Shelley",
+      "posthumanism",
+      "artificial life",
+      "the monster"
+     ]
+    },
+    {
+     "id": "W2753007277",
+     "year": 2017,
+     "title": "Physical Universality, State-Dependent Dynamical Laws and Open-Ended Novelty",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "universal constructor",
+      "John von Neumann",
+      "open-ended evolution",
+      "dissipative systems",
+      "Poincaré recurrence"
+     ]
+    },
+    {
+     "id": "W2924102411",
+     "year": 2014,
+     "title": "RoboGen: Robot Generation through Artificial Evolution",
+     "topic": "Educational Robotics and Engineering",
+     "field": "Computer Science",
+     "keywords": [
+      "evolutionary robotics",
+      "neural network controller",
+      "3D printing",
+      "Arduino",
+      "physics simulation"
+     ]
+    },
+    {
+     "id": "W2101739374",
+     "year": 2008,
+     "title": "Research on Knowledge Processing System Based on Simulating Actions of Creatures",
+     "topic": "Cognitive Computing and Networks",
+     "field": "Computer Science",
+     "keywords": [
+      "knowledge processing systems",
+      "artificial life",
+      "self-learning",
+      "adaptive systems",
+      "expert systems"
+     ]
+    },
+    {
+     "id": "W2138125425",
+     "year": 2007,
+     "title": "Evolution and Collective Intelligence of the Electric Sheep",
+     "topic": "Art, Technology, and Culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "collective intelligence",
+      "genetic algorithm",
+      "artificial life",
+      "screen savers",
+      "render farm"
+     ]
+    },
+    {
+     "id": "W174383308",
+     "year": 2011,
+     "title": "España busca análisis y debate internacional",
+     "topic": "Media Studies and Communication",
+     "field": "Social Sciences",
+     "keywords": [
+      "Arab Spring",
+      "international news",
+      "Spanish foreign policy",
+      "economic crisis",
+      "media experts"
+     ]
+    },
+    {
+     "id": "W795366230",
+     "year": 2008,
+     "title": "Artificial-Life Ecosystems: What are they and what could they become?",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial life",
+      "artificial ecosystems",
+      "agent-based modeling",
+      "artificial evolution",
+      "virtual ecosystems"
+     ]
+    },
+    {
+     "id": "W1580392680",
+     "year": 2023,
+     "title": "An Artificial Life Simulation Library Based on Genetic Algorithm, 3-Character Genetic Code and Biological Hierarchy",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "artificial life simulation",
+      "digital organisms",
+      "genetic algorithm",
+      "biological hierarchy",
+      "mutation rate"
+     ]
+    },
+    {
+     "id": "W7134908798",
+     "year": 2026,
+     "title": "Stabilizing Learned Quality-Diversity Descriptors for Mobile Eigenform Agents in 3D Lenia",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "developmental stability",
+      "Lean 4 formal verification",
+      "Heyting algebras",
+      "topos theory"
+     ]
+    },
+    {
+     "id": "W2242431519",
+     "year": 2015,
+     "title": "An Ansatz for a Theory of Living Systems",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "theoretical biology",
+      "biological systems",
+      "computational modelling",
+      "artificial life",
+      "levels of abstraction"
+     ]
+    },
+    {
+     "id": "W2174972235",
+     "year": 2008,
+     "title": "Techniques of Acceleration for Association Rule Induction with Pseudo Artificial Life Algorithm",
+     "topic": "Data Mining Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "association rule mining",
+      "frequent pattern mining",
+      "acceleration techniques",
+      "Apriori algorithm comparison",
+      "market basket data"
+     ]
+    },
+    {
+     "id": "W2351117189",
+     "year": 2005,
+     "title": "Swarm Intelligence and Artificial Life",
+     "topic": "Modular Robots and Swarm Intelligence",
+     "field": "Engineering",
+     "keywords": [
+      "swarm intelligence",
+      "artificial life"
+     ]
+    },
+    {
+     "id": "W4404573740",
+     "year": 2024,
+     "title": "Emergence of Implicit World Models from Mortal Agents",
+     "topic": "Reinforcement Learning in Robotics",
+     "field": "Computer Science",
+     "keywords": [
+      "world models",
+      "open-endedness",
+      "autonomous agents",
+      "homeostasis",
+      "extrinsic motivation"
+     ]
+    },
+    {
+     "id": "W2969899963",
+     "year": 2019,
+     "title": "Stochastic model of BKPy Virus replication and assembly",
+     "topic": "Polyomavirus and related diseases",
+     "field": "Medicine",
+     "keywords": [
+      "BK virus",
+      "viral replication",
+      "viral assembly",
+      "salivary gland cells",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W1522798521",
+     "year": 2008,
+     "title": "Animated Robotの研究 : 水中姿勢制御の獲得",
+     "topic": "Human Motion and Animation",
+     "field": "Engineering",
+     "keywords": [
+      "artificial creatures",
+      "physical simulation",
+      "behavior acquisition",
+      "position control"
+     ]
+    },
+    {
+     "id": "W2333341211",
+     "year": 2015,
+     "title": "Artificial life programming in the robust-first attractor",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial life",
+      "active media",
+      "probabilistic cellular automata",
+      "hardware-software relationship"
+     ]
+    },
+    {
+     "id": "W2110662696",
+     "year": 2004,
+     "title": "Military applications of agent-based simulations",
+     "topic": "Military Strategy and Technology",
+     "field": "Engineering",
+     "keywords": [
+      "agent-based modeling",
+      "military applications",
+      "complex adaptive systems",
+      "future force",
+      "network-centric warfare"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"artificial life\" NOT \"artificial life support\") OR \"open-ended evolution\" OR \"artificial chemistry\" OR \"evolutionary robotics\" OR (boids AND (flocking OR Reynolds OR swarm OR simulation)) OR (Avida AND (digital OR software OR Ofria))": {
+  "to1979": {
+   "n": 20,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"artificial chemistry\" OR stemmed \"evolutionary robotics\" OR stemmed \"open-ended evolution\" OR (stemmed \"artificial life\" NOT stemmed \"artificial life support\") OR (Avida AND (Ofria OR digital OR software)) OR (boids AND (Reynolds OR flocking OR simulation OR swarm)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2323756554",
+     "year": 1979,
+     "title": "Technology and Human Existence",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "technology and human existence",
+      "medical technology",
+      "technology assessment",
+      "metaphysics of technology",
+      "moral status of machines"
+     ]
+    },
+    {
+     "id": "W2332386931",
+     "year": 1944,
+     "title": "Towards Defining the Intensive Course",
+     "topic": "EFL/ESL Teaching and Learning",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "intensive language course",
+      "foreign language teaching",
+      "direct method",
+      "language teaching",
+      "military language training"
+     ]
+    },
+    {
+     "id": "W2203801087",
+     "year": 1970,
+     "title": "AN AUTOMATA BASED SIMULATION OFCO-OPERATIVE DECISION MAKING",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "cooperative decision-making",
+      "car drivers",
+      "automata",
+      "artificial life",
+      "emergent behavior"
+     ]
+    },
+    {
+     "id": "W2615836201",
+     "year": 1963,
+     "title": "Certain issues in teacher advanced life lessons and the practice of building communism",
+     "topic": "Values and Moral Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "humanities education",
+      "life lessons",
+      "communist upbringing",
+      "life skills",
+      "vulgarization"
+     ]
+    },
+    {
+     "id": "W2084433871",
+     "year": 1911,
+     "title": "The Creation of, “Artificial Life”",
+     "topic": "Origins and Evolution of Life",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "artificial life",
+      "synthetic organisms",
+      "biotechnology"
+     ]
+    },
+    {
+     "id": "W2083726632",
+     "year": 1905,
+     "title": "Some obstacles to hygienic achievement",
+     "topic": "Public Health Policies and Education",
+     "field": "Health Professions",
+     "keywords": [
+      "health care",
+      "hospitals",
+      "medical profession",
+      "disease prevention",
+      "healthy living"
+     ]
+    },
+    {
+     "id": "W2150552078",
+     "year": 1977,
+     "title": "The Right to Refuse Treatment and Natural Death Legislation",
+     "topic": "Palliative Care and End-of-Life Issues",
+     "field": "Medicine",
+     "keywords": [
+      "right to refuse treatment",
+      "withholding life-sustaining treatment",
+      "withdrawal of life-sustaining treatment",
+      "terminal illness",
+      "clinical decision-making"
+     ]
+    },
+    {
+     "id": "W4238592841",
+     "year": 1911,
+     "title": "Artificial Life",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial life"
+     ]
+    },
+    {
+     "id": "W4231483093",
+     "year": 1972,
+     "title": "Biology of future to focus on synthesis",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "synthetic biology",
+      "theoretical biology"
+     ]
+    },
+    {
+     "id": "W7139593707",
+     "year": 1976,
+     "title": "An Act to Amend the Public Health Law, in Relation to Removal of Artificial Life-Sustaining Devices From Certain Terminally Sick or Injured Persons. S.B. 8932-A. Introduced 23 March 1976. Referred to the Committee on Health. Died In Committee",
+     "topic": "Palliative Care and End-of-Life Issues",
+     "field": "Medicine",
+     "keywords": [
+      "dying patients",
+      "end-of-life care",
+      "public health law",
+      "medical ethics",
+      "New York State legislation"
+     ]
+    },
+    {
+     "id": "W2072133670",
+     "year": 1936,
+     "title": "THE ABC OF ESCAPISM",
+     "topic": "Modernist Literature and Criticism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "escapism",
+      "love",
+      "will to live",
+      "self-pity",
+      "sentimentality"
+     ]
+    },
+    {
+     "id": "W7139368946",
+     "year": 1977,
+     "title": "An Act Relating to Wills and Succession; Expressing Legislative Purpose; Providing for a Death With Dignity Act; Defining Terms; Establishing Procedures and Forms for Executing and Withdrawing Living Wills Providing for Termination of Artificial Life-Sustained Procedures; ... and Providing Effective Date",
+     "topic": "Palliative Care and End-of-Life Issues",
+     "field": "Medicine",
+     "keywords": [
+      "living wills",
+      "advance directives",
+      "dying with dignity",
+      "withdrawal of life-sustaining treatment",
+      "end-of-life decisions"
+     ]
+    },
+    {
+     "id": "W4241869143",
+     "year": 1902,
+     "title": "Congress at Manchester",
+     "topic": "Public Health Policies and Education",
+     "field": "Health Professions",
+     "keywords": [
+      "disease prevention",
+      "sanitary legislation",
+      "fresh air",
+      "outdoor life",
+      "national health"
+     ]
+    },
+    {
+     "id": "W4234395536",
+     "year": 1907,
+     "title": "Artificial Life",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial life"
+     ]
+    },
+    {
+     "id": "W4406248069",
+     "year": 1974,
+     "title": "Artificial Life Revisited",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "artificial life",
+      "synthetic biology"
+     ]
+    },
+    {
+     "id": "W306668639",
+     "year": 1977,
+     "title": "Human Performance Simulation.",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "socially intelligent agents",
+      "human behavior modeling",
+      "emotions",
+      "individual differences",
+      "group decision making"
+     ]
+    },
+    {
+     "id": "W4230582283",
+     "year": 1930,
+     "title": "Reports of Artificial Life Viewed with Skepticism",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "artificial life",
+      "skepticism",
+      "artificial intelligence",
+      "machine intelligence"
+     ]
+    },
+    {
+     "id": "W2582969886",
+     "year": 1967,
+     "title": "Public health in Malta",
+     "topic": "Public Health Policies and Education",
+     "field": "Health Professions",
+     "keywords": [
+      "brucellosis",
+      "infant mortality",
+      "vaccination",
+      "diphtheria",
+      "pertussis"
+     ]
+    },
+    {
+     "id": "W3090380217",
+     "year": 1949,
+     "title": "New French research on the artificial life of organs.",
+     "topic": "Tissue Engineering and Regenerative Medicine",
+     "field": "Medicine",
+     "keywords": [
+      "artificial organs",
+      "organ replacement",
+      "French research"
+     ]
+    },
+    {
+     "id": "W2008694481",
+     "year": 1932,
+     "title": "Cytology of Mycetozoa",
+     "topic": "Slime Mold and Myxomycetes Research",
+     "field": "Engineering",
+     "keywords": [
+      "slime molds",
+      "Didymium nigripes",
+      "swarm cells",
+      "nucleus",
+      "chromosomes"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"artificial chemistry\" OR stemmed \"evolutionary robotics\" OR stemmed \"open-ended evolution\" OR (stemmed \"artificial life\" NOT stemmed \"artificial life support\") OR (Avida AND (Ofria OR digital OR software)) OR (boids AND (Reynolds OR flocking OR simulation OR swarm)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1587103387",
+     "year": 1998,
+     "title": "Designing Emergence in Animated Artificial Life Worlds",
+     "topic": "Human Motion and Animation",
+     "field": "Engineering",
+     "keywords": [
+      "artificial life",
+      "emergent behavior",
+      "locomotion evolution",
+      "anatomical evolution",
+      "mate choice"
+     ]
+    },
+    {
+     "id": "W1543519457",
+     "year": 1995,
+     "title": "Escaping from the Cartesian mind-set: Heidegger and artificial life",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "Martin Heidegger",
+      "artificial life",
+      "animals",
+      "behavioral ecology",
+      "evolutionarily stable strategy"
+     ]
+    },
+    {
+     "id": "W4246328880",
+     "year": 1994,
+     "title": "Artificial Life as Philosophy",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "philosophy of mind"
+     ]
+    },
+    {
+     "id": "W2323256092",
+     "year": 1999,
+     "title": "An Identification of Non-Structural System from Data Mining using Neural Network",
+     "topic": "Neural Networks and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "data mining",
+      "artificial neural networks",
+      "artificial life",
+      "red tide",
+      "Tokyo Bay"
+     ]
+    },
+    {
+     "id": "W1552530808",
+     "year": 1995,
+     "title": "Artificial life and real world computing",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial life",
+      "biological mechanisms",
+      "software agents",
+      "emergence of complexity",
+      "bio-inspired systems"
+     ]
+    },
+    {
+     "id": "W2116910824",
+     "year": 1996,
+     "title": "A RULE-BASED APPROACH TO ANIMATING MULTI-AGENT ENVIRONMENTS",
+     "topic": "Human Motion and Animation",
+     "field": "Engineering",
+     "keywords": [
+      "expert systems",
+      "visual programming environment",
+      "behavioral rules",
+      "inference engine",
+      "artificial life"
+     ]
+    },
+    {
+     "id": "W163731735",
+     "year": 1992,
+     "title": "Putting Artificial Life to Work.",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial life",
+      "genetic algorithm",
+      "swarm robotics",
+      "error correction",
+      "corrupted images"
+     ]
+    },
+    {
+     "id": "W1607291456",
+     "year": 1998,
+     "title": "Collection of papers ER2000 : Evolutionary Robotics Symposium from intelligent robots to artificial life : Canadian Embassy, Tokyo Japan, April 27-28, 2000",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "evolutionary robotics",
+      "intelligent robots",
+      "artificial life",
+      "evolutionary computation",
+      "robot evolution"
+     ]
+    },
+    {
+     "id": "W2316692282",
+     "year": 1998,
+     "title": "As Art Is Lifelike: Evolution, Art, and the Readymade",
+     "topic": "Art, Technology, and Culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "artificial life",
+      "readymades",
+      "art and everyday life",
+      "technoscience",
+      "computer simulation"
+     ]
+    },
+    {
+     "id": "W355363154",
+     "year": 1994,
+     "title": "Artificial Life as Constructivist AI (知能システム )",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "artificial life",
+      "constructivism",
+      "artificial intelligence"
+     ]
+    },
+    {
+     "id": "W4235751429",
+     "year": 1998,
+     "title": "Animal Consciousness",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "animal consciousness",
+      "philosophy of mind",
+      "artificial intelligence",
+      "cognitive ethology",
+      "artificial life"
+     ]
+    },
+    {
+     "id": "W2009972770",
+     "year": 1992,
+     "title": "Evidence of hyperplanes in the genetic learning of neural networks",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "genetic algorithm",
+      "neural network learning",
+      "crossover",
+      "genetic mutations",
+      "hyperplanes"
+     ]
+    },
+    {
+     "id": "W203677237",
+     "year": 1994,
+     "title": "Introduction: Creating Artificial Life in Virtual Reality",
+     "topic": "Computer Graphics and Visualization Techniques",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial life",
+      "virtual reality",
+      "virtual worlds",
+      "computer-generated imagery",
+      "3D visualization"
+     ]
+    },
+    {
+     "id": "W2063093890",
+     "year": 1999,
+     "title": "Scratching itches",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "units of selection",
+      "adaptationism",
+      "contingency in evolution",
+      "epigenesis",
+      "morphospace"
+     ]
+    },
+    {
+     "id": "W2132324670",
+     "year": 1999,
+     "title": "Design, Observation, Surprise! A Test of Emergence",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "emergence",
+      "emergence test",
+      "observation",
+      "surprise"
+     ]
+    },
+    {
+     "id": "W98089262",
+     "year": 1992,
+     "title": "The Evolution of Sexual Selection and Female Choice",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "sexual selection",
+      "female mate choice",
+      "artificial life",
+      "artificial evolution",
+      "artificial organisms"
+     ]
+    },
+    {
+     "id": "W652514719",
+     "year": 1989,
+     "title": "Artificial life : the proceedings of an Interdisciplinary Workshop on the Synthesis and Simulation of Living Systems held September, 1987, in Los Alamos, New Mexico",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial life",
+      "origin of life",
+      "artificial organisms",
+      "cellular automata",
+      "reaction-diffusion systems"
+     ]
+    },
+    {
+     "id": "W4388331904",
+     "year": 1999,
+     "title": "Artificial Life and Computer Modeling of Biogeochemical Scenarios",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "artificial life",
+      "computer modeling",
+      "artificial intelligence",
+      "philosophy of biology"
+     ]
+    },
+    {
+     "id": "W3121331709",
+     "year": 1995,
+     "title": "How to Get Alife",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "artificial life",
+      "economic processes",
+      "emergence"
+     ]
+    },
+    {
+     "id": "W1551265320",
+     "year": 1995,
+     "title": "An artificial life model for predicting the tertiary structure of unknown proteins that emulates the folding process",
+     "topic": "Protein Structure and Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "protein folding",
+      "protein tertiary structure prediction",
+      "artificial life",
+      "ab initio structure prediction",
+      "folding potential"
+     ]
+    },
+    {
+     "id": "W2549472379",
+     "year": 1995,
+     "title": "Beyond Digital Naturalism",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "organizational theory",
+      "philosophy of biology"
+     ]
+    },
+    {
+     "id": "W1977023370",
+     "year": 1997,
+     "title": "Evolutionary Robotics and the Radical Envelope-of-Noise Hypothesis",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "evolutionary robotics",
+      "physical fitness assessment",
+      "simulation fidelity",
+      "Khepera robot",
+      "gantry robot"
+     ]
+    },
+    {
+     "id": "W1981476192",
+     "year": 1997,
+     "title": "Autonomy in Robots and Other Agents",
+     "topic": "Psychiatry, Mental Health, Neuroscience",
+     "field": "Computer Science",
+     "keywords": [
+      "autonomy",
+      "autonomous robots",
+      "autonomous agents",
+      "artificial life",
+      "self-regulation"
+     ]
+    },
+    {
+     "id": "W2121353063",
+     "year": 1994,
+     "title": "Evolving Multi-Cellular Artificial Life",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial life",
+      "digital organisms",
+      "artificial ecology",
+      "natural selection",
+      "parallelism"
+     ]
+    },
+    {
+     "id": "W1533128291",
+     "year": 1993,
+     "title": "Swarms, Phase Transitions, and Collective Intelligence (Paper 1); and A Nonequilibrium Statistical Field Theory of Swarms and Other Spatially Extended Complex Systems (Paper 2)",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "swarming",
+      "collective intelligence",
+      "phase transitions",
+      "morphogens",
+      "ant swarms"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"artificial chemistry\" OR stemmed \"evolutionary robotics\" OR stemmed \"open-ended evolution\" OR (stemmed \"artificial life\" NOT stemmed \"artificial life support\") OR (Avida AND (Ofria OR digital OR software)) OR (boids AND (Reynolds OR flocking OR simulation OR swarm)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1562342058",
+     "year": 2001,
+     "title": "Artificial Life Simulation of Living Alga Cells and Its Sorption Mechanisms",
+     "topic": "Simulation Techniques and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "artificial life simulation",
+      "Chlorella kessleri",
+      "algae",
+      "heavy metal adsorption",
+      "arsenic removal"
+     ]
+    },
+    {
+     "id": "W2107085004",
+     "year": 2013,
+     "title": "Introduction to Recent Developments in Living Technology",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "living technology",
+      "autonomy",
+      "homeostasis",
+      "robustness",
+      "adaptability"
+     ]
+    },
+    {
+     "id": "W4403999497",
+     "year": 2017,
+     "title": "Co je na životě tak zvláštního? Příklad redukcionismu René Descarta (What is so special about life? The example of René Descartes‘ reductionism )",
+     "topic": "Seventeenth-Century Political and Philosophical Thought",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "René Descartes",
+      "reductionism",
+      "nature of life",
+      "concept of life",
+      "origin of life"
+     ]
+    },
+    {
+     "id": "W4393241411",
+     "year": 2024,
+     "title": "What Is Artificial Life Today, and Where Should It Go?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "concept of life",
+      "digital evolution",
+      "philosophy of biology"
+     ]
+    },
+    {
+     "id": "W4252724056",
+     "year": 2010,
+     "title": "Title Page iii - Volume 1",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "artificial neural networks",
+      "genetic algorithm",
+      "evolutionary computation",
+      "fuzzy systems",
+      "soft computing"
+     ]
+    },
+    {
+     "id": "W4313159233",
+     "year": 2022,
+     "title": "A Counter-swarm Splitting Strategy using Receding Horizon Control Algorithm",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "model predictive control",
+      "Boids model",
+      "neighbor selection",
+      "collision avoidance",
+      "polarization index"
+     ]
+    },
+    {
+     "id": "W2209065379",
+     "year": 2010,
+     "title": "Digital evolution with avida",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "digital evolution",
+      "Avida",
+      "digital organisms",
+      "artificial life",
+      "evolutionary computation"
+     ]
+    },
+    {
+     "id": "W2731242500",
+     "year": 2017,
+     "title": "포스트휴먼 관점에서 본 『프랑켄슈타인』",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "Frankenstein",
+      "Mary Shelley",
+      "posthumanism",
+      "artificial life",
+      "the monster"
+     ]
+    },
+    {
+     "id": "W2753007277",
+     "year": 2017,
+     "title": "Physical Universality, State-Dependent Dynamical Laws and Open-Ended Novelty",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "universal constructor",
+      "John von Neumann",
+      "open-ended evolution",
+      "dissipative systems",
+      "Poincaré recurrence"
+     ]
+    },
+    {
+     "id": "W2924102411",
+     "year": 2014,
+     "title": "RoboGen: Robot Generation through Artificial Evolution",
+     "topic": "Educational Robotics and Engineering",
+     "field": "Computer Science",
+     "keywords": [
+      "evolutionary robotics",
+      "neural network controller",
+      "3D printing",
+      "Arduino",
+      "physics simulation"
+     ]
+    },
+    {
+     "id": "W2101739374",
+     "year": 2008,
+     "title": "Research on Knowledge Processing System Based on Simulating Actions of Creatures",
+     "topic": "Cognitive Computing and Networks",
+     "field": "Computer Science",
+     "keywords": [
+      "knowledge processing systems",
+      "artificial life",
+      "self-learning",
+      "adaptive systems",
+      "expert systems"
+     ]
+    },
+    {
+     "id": "W2138125425",
+     "year": 2007,
+     "title": "Evolution and Collective Intelligence of the Electric Sheep",
+     "topic": "Art, Technology, and Culture",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "collective intelligence",
+      "genetic algorithm",
+      "artificial life",
+      "screen savers",
+      "render farm"
+     ]
+    },
+    {
+     "id": "W795366230",
+     "year": 2008,
+     "title": "Artificial-Life Ecosystems: What are they and what could they become?",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial life",
+      "artificial ecosystems",
+      "agent-based modeling",
+      "artificial evolution",
+      "virtual ecosystems"
+     ]
+    },
+    {
+     "id": "W1580392680",
+     "year": 2023,
+     "title": "An Artificial Life Simulation Library Based on Genetic Algorithm, 3-Character Genetic Code and Biological Hierarchy",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "artificial life simulation",
+      "digital organisms",
+      "genetic algorithm",
+      "biological hierarchy",
+      "mutation rate"
+     ]
+    },
+    {
+     "id": "W7134908798",
+     "year": 2026,
+     "title": "Stabilizing Learned Quality-Diversity Descriptors for Mobile Eigenform Agents in 3D Lenia",
+     "topic": "Evolutionary Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "developmental stability",
+      "Lean 4 formal verification",
+      "Heyting algebras",
+      "topos theory"
+     ]
+    },
+    {
+     "id": "W2242431519",
+     "year": 2015,
+     "title": "An Ansatz for a Theory of Living Systems",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "theoretical biology",
+      "biological systems",
+      "computational modelling",
+      "artificial life",
+      "levels of abstraction"
+     ]
+    },
+    {
+     "id": "W2174972235",
+     "year": 2008,
+     "title": "Techniques of Acceleration for Association Rule Induction with Pseudo Artificial Life Algorithm",
+     "topic": "Data Mining Algorithms and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "association rule mining",
+      "frequent pattern mining",
+      "acceleration techniques",
+      "Apriori algorithm comparison",
+      "market basket data"
+     ]
+    },
+    {
+     "id": "W2351117189",
+     "year": 2005,
+     "title": "Swarm Intelligence and Artificial Life",
+     "topic": "Modular Robots and Swarm Intelligence",
+     "field": "Engineering",
+     "keywords": [
+      "swarm intelligence",
+      "artificial life"
+     ]
+    },
+    {
+     "id": "W4404573740",
+     "year": 2024,
+     "title": "Emergence of Implicit World Models from Mortal Agents",
+     "topic": "Reinforcement Learning in Robotics",
+     "field": "Computer Science",
+     "keywords": [
+      "world models",
+      "open-endedness",
+      "autonomous agents",
+      "homeostasis",
+      "extrinsic motivation"
+     ]
+    },
+    {
+     "id": "W1522798521",
+     "year": 2008,
+     "title": "Animated Robotの研究 : 水中姿勢制御の獲得",
+     "topic": "Human Motion and Animation",
+     "field": "Engineering",
+     "keywords": [
+      "artificial creatures",
+      "physical simulation",
+      "behavior acquisition",
+      "position control"
+     ]
+    },
+    {
+     "id": "W2333341211",
+     "year": 2015,
+     "title": "Artificial life programming in the robust-first attractor",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "artificial life",
+      "active media",
+      "probabilistic cellular automata",
+      "hardware-software relationship"
+     ]
+    },
+    {
+     "id": "W2110662696",
+     "year": 2004,
+     "title": "Military applications of agent-based simulations",
+     "topic": "Military Strategy and Technology",
+     "field": "Engineering",
+     "keywords": [
+      "agent-based modeling",
+      "military applications",
+      "complex adaptive systems",
+      "future force",
+      "network-centric warfare"
+     ]
+    },
+    {
+     "id": "W1013177347",
+     "year": 2011,
+     "title": "Neurodynamics and Evolutionary Robotics",
+     "topic": "Robotic Locomotion and Control",
+     "field": "Engineering",
+     "keywords": [
+      "neurodynamics",
+      "evolutionary robotics",
+      "attractors",
+      "parameter space",
+      "bifurcation"
+     ]
+    },
+    {
+     "id": "W2590253742",
+     "year": 2004,
+     "title": "3P254 A Model of Proto-cells based on Three Dimensional Lattice Artificial Chemistry",
+     "topic": "Origins and Evolution of Life",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "protocells",
+      "artificial chemistry",
+      "three-dimensional lattice",
+      "cellular automata",
+      "origin of life"
+     ]
+    },
+    {
+     "id": "W2953450955",
+     "year": 2015,
+     "title": "Pergerakan otonom pasukan menggunakan algoritma Boids berbasis Particle Swarm Optimization",
+     "topic": "Evacuation and Crowd Dynamics",
+     "field": "Engineering",
+     "keywords": [
+      "Boids model",
+      "particle swarm optimization",
+      "real-time strategy games",
+      "obstacle avoidance",
+      "crowd simulation"
+     ]
+    }
+   ]
+  }
+ }
+}

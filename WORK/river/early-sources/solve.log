@@ -1,0 +1,15 @@
+$ tsx scripts/river-solve.ts --reorder --out=WORK/river/early-sources/pinned-early.json
+  order: 180 crossings with a strand, 30 trunk on trunk, 21/82 strands not beside their trunk
+  lane order: cost 19860 -> 12500 (seeds 3: 12519, 4: 12500, 5: 12600, 6: 12531)
+  order: 204 crossings with a strand, 17 trunk on trunk, 17/82 strands not beside their trunk
+  qp pass 1: {"iterations": 40000, "primal": 0.06957105136197761, "dual": 7.065769480618656e-07, "converged": false, "seconds": 70.2, "variables": 5391, "constraints": 7932, "max_gap_violation_px": 0.07}
+  qp pass 2: {"iterations": 40000, "primal": 0.10794637998523626, "dual": 9.890325394223964e-07, "converged": false, "seconds": 71.0, "variables": 5391, "constraints": 7932, "max_gap_violation_px": 0.108}
+  drawn gaps below 4 px after pass 2: 0 half-years
+  qp pass 3: {"iterations": 40000, "primal": 0.1192508398549883, "dual": 1.6611206650196664e-06, "converged": false, "seconds": 72.5, "variables": 5391, "constraints": 7932, "max_gap_violation_px": 0.119}
+  drawn gaps below 4 px after pass 3: 0 half-years
+  qp pass 4: {"iterations": 40000, "primal": 0.11932983843784939, "dual": 1.6578099906183752e-06, "converged": false, "seconds": 68.6, "variables": 5391, "constraints": 7932, "max_gap_violation_px": 0.119}
+  drawn gaps below 4 px after pass 4: 0 half-years
+  qp pass 5: {"iterations": 40000, "primal": 0.11928502227083015, "dual": 1.669505074630706e-06, "converged": false, "seconds": 68.9, "variables": 5391, "constraints": 7932, "max_gap_violation_px": 0.119}
+  drawn gaps below 4 px after pass 5: 0 half-years
+  fit: extent 1246 px scaled by 1.28
+pinned 50 bands and 82 strands in WORK/river/early-sources/pinned-early.json

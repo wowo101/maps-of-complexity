@@ -1,0 +1,1396 @@
+{
+ "((\"collective motion\" AND (animal OR animals OR bird OR birds OR fish OR flock OR flocks OR flocking OR herd OR herds OR swarm OR swarms OR swarming OR locust OR locusts OR insects OR \"self-propelled\" OR Vicsek OR midges)) OR \"collective animal behavior\" OR \"collective animal behaviour\" OR ((\"collective behavior\" OR \"collective behaviour\") AND (\"fish schools\" OR \"animal groups\" OR \"bird flocks\")) OR \"Vicsek model\" OR \"Vicsek-type\" OR \"Toner-Tu\" OR (\"self-propelled particles\" AND (flocking OR Vicsek OR \"collective motion\")) OR (flocking AND (\"self-propelled\" OR Vicsek OR \"phase transition\" OR \"collective motion\" OR \"animal groups\"))) NOT (\"swarm robotics\" OR \"multi-agent\" OR multiagent OR \"multi-robot\" OR robots OR robot OR UAV OR UAVs OR drones OR nucleon OR nucleons OR \"particle swarm\" OR \"bee colony\" OR \"swarm intelligence\" OR \"swarm optimization\" OR \"autonomous agents\" OR \"mobile agents\" OR \"formation control\" OR nanorobots OR nanorobot OR microrobots OR microrobot OR microrobotic OR \"consensus-based optimization\")": {
+  "to1979": {
+   "count": 0,
+   "mode": "none",
+   "n": 0,
+   "works": []
+  },
+  "1980-1999": {
+   "count": 16,
+   "mode": "sample",
+   "seed": 20261012,
+   "n": 16,
+   "works": [
+    {
+     "id": "W2089485478",
+     "year": 1996,
+     "title": "ORIENTATION-INDUCED PATTERN FORMATION: SWARM DYNAMICS IN A LATTICE-GAS AUTOMATON MODEL",
+     "topic": "Cellular Automata and Applications",
+     "subfield": "Computational Theory and Mathematics",
+     "field": "Computer Science",
+     "keywords": [
+      "pattern formation",
+      "collective motion",
+      "orientation dynamics",
+      "aggregation patterns",
+      "nonlocal interactions"
+     ]
+    },
+    {
+     "id": "W1522727408",
+     "year": 1997,
+     "title": "Animal Groups in Three Dimensions",
+     "topic": "Animal Behavior and Reproduction",
+     "subfield": "Ecology, Evolution, Behavior and Systematics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "animal collective behavior",
+      "collective motion",
+      "fish schools",
+      "bird flocks",
+      "insect swarms"
+     ]
+    },
+    {
+     "id": "W2020982711",
+     "year": 1989,
+     "title": "Collective patterns and decision-making",
+     "topic": "Animal Behavior and Reproduction",
+     "subfield": "Ecology, Evolution, Behavior and Systematics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "collective behavior",
+      "decision-making",
+      "social insects",
+      "animal groups",
+      "schooling behavior"
+     ]
+    },
+    {
+     "id": "W2024747931",
+     "year": 1994,
+     "title": "Self-organizing Dynamic Model of Fish Schooling",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "fish schooling",
+      "collective motion",
+      "self-organization",
+      "polarization",
+      "order-disorder transition"
+     ]
+    },
+    {
+     "id": "W4232003346",
+     "year": 1996,
+     "title": "Oligochaeta and Aphanoneura in ancient lakes: a review",
+     "topic": "Invertebrate Taxonomy and Ecology",
+     "subfield": "Ecology, Evolution, Behavior and Systematics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "Oligochaeta",
+      "ancient lakes",
+      "endemic fauna",
+      "Lake Baikal",
+      "Lake Tanganyika"
+     ]
+    },
+    {
+     "id": "W1553267721",
+     "year": 1997,
+     "title": "Perspectives on sensory integration systems: Problems, opportunities, and predictions",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "animal group dynamics",
+      "animal aggregation",
+      "schooling behavior",
+      "flocking",
+      "predator-prey interactions"
+     ]
+    },
+    {
+     "id": "W1998632207",
+     "year": 1996,
+     "title": "Oligochaeta and Aphanoneura in ancient lakes: a review",
+     "topic": "Invertebrate Taxonomy and Ecology",
+     "subfield": "Ecology, Evolution, Behavior and Systematics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "Oligochaeta",
+      "ancient lakes",
+      "endemic fauna",
+      "Lake Baikal",
+      "Lake Tanganyika"
+     ]
+    },
+    {
+     "id": "W1968367630",
+     "year": 1983,
+     "title": "Heuristic definitions of fish shoaling behaviour",
+     "topic": "Animal Behavior and Reproduction",
+     "subfield": "Ecology, Evolution, Behavior and Systematics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "fish schooling",
+      "collective behavior",
+      "shoaling behaviour",
+      "predation risk",
+      "predator attack"
+     ]
+    },
+    {
+     "id": "W2090034886",
+     "year": 1991,
+     "title": "A response to “ignorance, myopia, and naiveté in computer vision systems” by R. C. Jain and T. O. Binford",
+     "topic": "Advanced Vision and Imaging",
+     "subfield": "Computer Vision and Pattern Recognition",
+     "field": "Computer Science",
+     "keywords": [
+      "bird flocking",
+      "animal collective behavior",
+      "Sturnidae",
+      "aerial display",
+      "flock density"
+     ]
+    },
+    {
+     "id": "W2037572788",
+     "year": 1997,
+     "title": "Mean-Field Analysis of a Dynamical Phase Transition in a Cellular Automaton Model for Collective Motion",
+     "topic": "Theoretical and Computational Physics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "dynamical phase transitions",
+      "cellular automata model",
+      "collective motion",
+      "swarming",
+      "random walkers"
+     ]
+    },
+    {
+     "id": "W2053612859",
+     "year": 1996,
+     "title": "Formation of complex bacterial colonies via self-generated vortices",
+     "topic": "Micro and Nano Robotics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "bacterial colony formation",
+      "collective motion",
+      "Bacillus subtilis",
+      "multicellular behavior",
+      "nutrient diffusion"
+     ]
+    },
+    {
+     "id": "W2090465694",
+     "year": 1999,
+     "title": "Collective Motion of Self-Propelled Particles: Kinetic Phase Transition in One Dimension",
+     "topic": "Micro and Nano Robotics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-propelled particles",
+      "collective motion",
+      "kinetic phase transition",
+      "spontaneous symmetry breaking",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W2063134919",
+     "year": 1995,
+     "title": "Long-Range Order in a Two-Dimensional Dynamical XY Model: How Birds Fly Together",
+     "topic": "Theoretical and Computational Physics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "long-range order",
+      "collective motion",
+      "flocking",
+      "birds",
+      "scaling exponents"
+     ]
+    },
+    {
+     "id": "W2051114397",
+     "year": 1999,
+     "title": "Noise-induced breakdown of coherent collective motion in swarms",
+     "topic": "stochastic dynamics and bifurcation",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-propelled particles",
+      "swarms",
+      "noise-induced transitions",
+      "collective motion",
+      "traveling waves"
+     ]
+    },
+    {
+     "id": "W2074221676",
+     "year": 1999,
+     "title": "Collective motion of organisms in three dimensions",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "collective motion",
+      "flocking",
+      "self-propelled particles",
+      "noise",
+      "phase transitions"
+     ]
+    },
+    {
+     "id": "W2060203271",
+     "year": 1998,
+     "title": "Flocks, herds, and schools: A quantitative theory of flocking",
+     "topic": "Theoretical and Computational Physics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "flocking",
+      "self-propelled particles",
+      "collective motion",
+      "spontaneous symmetry breaking",
+      "rotational symmetry"
+     ]
+    }
+   ]
+  },
+  "2000-2011": {
+   "count": 121,
+   "mode": "sample",
+   "seed": 20261012,
+   "n": 50,
+   "works": [
+    {
+     "id": "W1589398023",
+     "year": 2005,
+     "title": "Imaging the unanesthetized rat brain with PET: a feasibility study",
+     "topic": "Medical Imaging Techniques and Applications",
+     "subfield": "Radiology, Nuclear Medicine and Imaging",
+     "field": "Medicine",
+     "keywords": [
+      "LSO scintillation crystals",
+      "avalanche photodiode",
+      "rodent brain imaging"
+     ]
+    },
+    {
+     "id": "W2144713064",
+     "year": 2008,
+     "title": "Collective cognition in animal groups",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "collective cognition",
+      "animal collective behavior",
+      "group decision making",
+      "swarming",
+      "fish schooling"
+     ]
+    },
+    {
+     "id": "W2084424226",
+     "year": 2008,
+     "title": "New statistical tools for analyzing the structure of animal groups",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "starling flocks",
+      "animal collective behavior",
+      "conditional probability density",
+      "pair correlation function",
+      "density fluctuations"
+     ]
+    },
+    {
+     "id": "W2071986229",
+     "year": 2006,
+     "title": "Birds of a feather and birds flocking together: Physical versus behavioral cues may lead to trait- versus goal-based group perception.",
+     "topic": "Social and Intergroup Psychology",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "entitativity",
+      "group perception",
+      "physical similarity",
+      "behavioral similarity",
+      "group cohesion"
+     ]
+    },
+    {
+     "id": "W1995920349",
+     "year": 2007,
+     "title": "Mutual information as a tool for identifying phase transitions in dynamical complex systems with limited data",
+     "topic": "Complex Systems and Dynamics",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "mutual information",
+      "phase transitions",
+      "flocking",
+      "Vicsek model",
+      "order-disorder transition"
+     ]
+    },
+    {
+     "id": "W3149459702",
+     "year": 2008,
+     "title": "Introducing age-based parameters into simulations of crowd dymanics",
+     "topic": "Evacuation and Crowd Dynamics",
+     "subfield": "Ocean Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "crowd dynamics",
+      "social forces",
+      "individual characteristics",
+      "crowd simulation",
+      "model validation"
+     ]
+    },
+    {
+     "id": "W2045780635",
+     "year": 2006,
+     "title": "Nonequilibrium clustering of self-propelled rods",
+     "topic": "Micro and Nano Robotics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-propelled rods",
+      "active matter",
+      "collective motion",
+      "gliding bacteria",
+      "excluded volume"
+     ]
+    },
+    {
+     "id": "W1975680834",
+     "year": 2011,
+     "title": "Collective Animal Behavior from Bayesian Estimation and Probability Matching",
+     "topic": "Animal Behavior and Reproduction",
+     "subfield": "Ecology, Evolution, Behavior and Systematics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "animal collective behavior",
+      "Bayesian estimation",
+      "probability matching",
+      "social decision-making",
+      "social information"
+     ]
+    },
+    {
+     "id": "W2094971551",
+     "year": 2006,
+     "title": "Simple Model for Active Nematics: Quasi-Long-Range Order and Giant Fluctuations",
+     "topic": "Micro and Nano Robotics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "active nematics",
+      "Vicsek model",
+      "self-propelled particles",
+      "Kosterlitz-Thouless transition",
+      "quasi-long-range order"
+     ]
+    },
+    {
+     "id": "W2124894105",
+     "year": 2011,
+     "title": "Colloids in a bacterial bath: simulations and experiments",
+     "topic": "Micro and Nano Robotics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "bacterial motility",
+      "Bacillus subtilis",
+      "superdiffusion",
+      "mean square displacement",
+      "active particles"
+     ]
+    },
+    {
+     "id": "W1990039283",
+     "year": 2006,
+     "title": "Phase transition in the collective migration of tissue cells: Experiment and model",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "collective cell migration",
+      "phase transitions",
+      "keratocytes",
+      "flocking model",
+      "short-range interactions"
+     ]
+    },
+    {
+     "id": "W2143969246",
+     "year": 2002,
+     "title": "Collective Memory and Spatial Sorting in Animal Groups",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "collective memory",
+      "self-organizing models",
+      "fish schools",
+      "bird flocks",
+      "behavioral transitions"
+     ]
+    },
+    {
+     "id": "W2404849402",
+     "year": 2008,
+     "title": "Programmable Architectures That Are Complex and Self-Organized: From Morphogenesis to Engineering",
+     "topic": "Cellular Automata and Applications",
+     "subfield": "Computational Theory and Mathematics",
+     "field": "Computer Science",
+     "keywords": [
+      "morphogenesis",
+      "self-organization",
+      "self-assembly",
+      "pattern formation",
+      "genetic control"
+     ]
+    },
+    {
+     "id": "W2007208321",
+     "year": 2010,
+     "title": "Leadership and social information use in human crowds",
+     "topic": "Primate Behavior and Ecology",
+     "subfield": "Social Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "leadership",
+      "social information use",
+      "human crowds",
+      "animal collective behavior",
+      "group performance"
+     ]
+    },
+    {
+     "id": "W195629526",
+     "year": 2003,
+     "title": "Individual-based Models of Cohort Migration in Cell Cultures",
+     "topic": "Mathematical Biology Tumor Growth",
+     "subfield": "Modeling and Simulation",
+     "field": "Mathematics",
+     "keywords": [
+      "collective migration",
+      "self-propelled particles",
+      "cell migration",
+      "pattern formation",
+      "cellular automata"
+     ]
+    },
+    {
+     "id": "W1966089110",
+     "year": 2008,
+     "title": "Information transfer in moving animal groups",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "collective behavior",
+      "fish schooling",
+      "locust swarms",
+      "homing pigeons",
+      "phase transitions"
+     ]
+    },
+    {
+     "id": "W2097490641",
+     "year": 2006,
+     "title": "From Disorder to Order in Marching Locusts",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "Schistocerca gregaria",
+      "locust nymphs",
+      "collective motion",
+      "critical density",
+      "disordered-to-ordered transition"
+     ]
+    },
+    {
+     "id": "W2036157106",
+     "year": 2009,
+     "title": "Phase transitions induced by complex nonlinear noise in a system of self-propelled agents",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "self-propelled agents",
+      "flocking",
+      "noise-induced phase transition",
+      "nonlinear noise",
+      "angular noise"
+     ]
+    },
+    {
+     "id": "W2071304811",
+     "year": 2010,
+     "title": "FROM EMPIRICAL DATA TO INTER-INDIVIDUAL INTERACTIONS: UNVEILING THE RULES OF COLLECTIVE ANIMAL BEHAVIOR",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "animal collective behavior",
+      "animal aggregation",
+      "starling flocks",
+      "inter-individual interactions",
+      "topological interactions"
+     ]
+    },
+    {
+     "id": "W2962784045",
+     "year": 2008,
+     "title": "The STARFLAG handbook on collective animal behaviour: 2. Three-dimensional analysis",
+     "topic": "Animal Behavior and Reproduction",
+     "subfield": "Ecology, Evolution, Behavior and Systematics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "animal collective behavior",
+      "three-dimensional analysis",
+      "animal group dynamics"
+     ]
+    },
+    {
+     "id": "W2067258650",
+     "year": 2009,
+     "title": "Double milling in self-propelled swarms from kinetic theory",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "self-propelled particles",
+      "swarms",
+      "kinetic theory",
+      "Liouville equation",
+      "flocking"
+     ]
+    },
+    {
+     "id": "W2131767739",
+     "year": 2011,
+     "title": "Adaptive-network models of swarm dynamics",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "swarm dynamics",
+      "adaptive network model",
+      "collective motion",
+      "spontaneous symmetry breaking",
+      "order-disorder transition"
+     ]
+    },
+    {
+     "id": "W1998151761",
+     "year": 2009,
+     "title": "Predictive protocol of flocks with small-world connection pattern",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "small-world networks",
+      "long-range interactions",
+      "motion prediction",
+      "consensus",
+      "formation stability"
+     ]
+    },
+    {
+     "id": "W2962747915",
+     "year": 2011,
+     "title": "Numerical Simulations of a Nonconservative Hyperbolic System with Geometric Constraints Describing Swarming Behavior",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "Vicsek model",
+      "non-conservative hyperbolic systems",
+      "geometric constraints",
+      "collective behavior",
+      "swarming"
+     ]
+    },
+    {
+     "id": "W2110209467",
+     "year": 2007,
+     "title": "Oscillator Models and Collective Motion",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "collective motion",
+      "relative equilibria",
+      "coupled phase oscillators",
+      "cooperative control",
+      "self-propelled particles"
+     ]
+    },
+    {
+     "id": "W2057348628",
+     "year": 2008,
+     "title": "Collective Motion and Cannibalism in Locust Migratory Bands",
+     "topic": "Orthoptera Research and Taxonomy",
+     "subfield": "Ecology, Evolution, Behavior and Systematics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "Schistocerca gregaria",
+      "mass migration",
+      "collective motion",
+      "cannibalism",
+      "marching bands"
+     ]
+    },
+    {
+     "id": "W2147449010",
+     "year": 2005,
+     "title": "The principles of collective animal behaviour",
+     "topic": "Complex Systems and Dynamics",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "animal collective behavior",
+      "self-organization",
+      "pheromone trails",
+      "honey bee foraging",
+      "positive feedback"
+     ]
+    },
+    {
+     "id": "W2153776646",
+     "year": 2008,
+     "title": "AN EXPERIMENTAL STUDY OF HABITAT SELECTION BY BIRDS IN A COFFEE PLANTATION",
+     "topic": "Avian ecology and behavior",
+     "subfield": "Ecology",
+     "field": "Environmental Science",
+     "keywords": [
+      "habitat selection",
+      "epiphytes",
+      "vascular epiphytes",
+      "agroforestry",
+      "Basileuterus culicivorus"
+     ]
+    },
+    {
+     "id": "W1598863269",
+     "year": 2011,
+     "title": "Traffic Jams, Gliders, and Bands in the Quest for Collective Motion of Self-Propelled Particles",
+     "topic": "Theoretical and Computational Physics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-propelled particles",
+      "collective motion",
+      "ferromagnetic alignment",
+      "excluded volume",
+      "traffic congestion"
+     ]
+    },
+    {
+     "id": "W2047922326",
+     "year": 2010,
+     "title": "Multiscale analysis of collective motion and decision-making in swarms: An advection–diffusion equation with memory approach",
+     "topic": "Fractional Differential Equations Solutions",
+     "subfield": "Modeling and Simulation",
+     "field": "Mathematics",
+     "keywords": [
+      "collective motion",
+      "self-propelled particles",
+      "continuous time random walk",
+      "coarse-graining",
+      "multiscale analysis"
+     ]
+    },
+    {
+     "id": "W1987365226",
+     "year": 2008,
+     "title": "Modeling collective motion: variations on the Vicsek model",
+     "topic": "Micro and Nano Robotics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Vicsek model",
+      "collective motion",
+      "active matter",
+      "self-propelled particles",
+      "alignment dynamics"
+     ]
+    },
+    {
+     "id": "W1990987212",
+     "year": 2011,
+     "title": "Polar pattern formation: hydrodynamic coupling of driven filaments",
+     "topic": "Micro and Nano Robotics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "hydrodynamic interactions",
+      "active filaments",
+      "self-organization",
+      "active matter",
+      "self-propelled particles"
+     ]
+    },
+    {
+     "id": "W2015007955",
+     "year": 2009,
+     "title": "Navigation in human crowds; testing the many-wrongs principle",
+     "topic": "Evacuation and Crowd Dynamics",
+     "subfield": "Ocean Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "group cohesion",
+      "collective navigation",
+      "human crowds",
+      "directional uncertainty",
+      "group size"
+     ]
+    },
+    {
+     "id": "W2124081923",
+     "year": 2010,
+     "title": "Consensus Over Numerosity-Constrained Random Networks",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "consensus",
+      "numerosity",
+      "random networks",
+      "directed graphs",
+      "mean square convergence"
+     ]
+    },
+    {
+     "id": "W2044371211",
+     "year": 2010,
+     "title": "Polar patterns of driven filaments",
+     "topic": "Micro and Nano Robotics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "pattern formation",
+      "self-propelled particles",
+      "F-actin",
+      "motor proteins",
+      "active fluids"
+     ]
+    },
+    {
+     "id": "W1983101018",
+     "year": 2010,
+     "title": "Fluctuation-induced collective motion: A single-particle density analysis",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "collective motion",
+      "self-propelled particles",
+      "directional alignment",
+      "Fokker-Planck equation",
+      "linear stability analysis"
+     ]
+    },
+    {
+     "id": "W2130441167",
+     "year": 2010,
+     "title": "Limited interactions in flocks: relating model simulations to empirical data",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "self-organization",
+      "topological interactions",
+      "nearest-neighbor interactions",
+      "agent-based modeling",
+      "flocking"
+     ]
+    },
+    {
+     "id": "W2169722953",
+     "year": 2011,
+     "title": "From individual cell motility to collective behaviors: insights from a prokaryote,Myxococcus xanthus",
+     "topic": "Bacterial Genetics and Biotechnology",
+     "subfield": "Genetics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "Myxococcus xanthus",
+      "bacterial motility",
+      "collective behavior",
+      "chemotaxis",
+      "cell-to-cell communication"
+     ]
+    },
+    {
+     "id": "W2061817859",
+     "year": 2010,
+     "title": "Fluctuations and pattern formation in self-propelled particles",
+     "topic": "Micro and Nano Robotics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-propelled particles",
+      "flocking",
+      "pattern formation",
+      "hydrodynamic equations",
+      "density fluctuations"
+     ]
+    },
+    {
+     "id": "W2027373832",
+     "year": 2007,
+     "title": "Collective motion of a class of social foraging swarms",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "collective motion",
+      "collision avoidance",
+      "nutrient profile",
+      "swarm aggregation",
+      "cluster formation"
+     ]
+    },
+    {
+     "id": "W2056499816",
+     "year": 2008,
+     "title": "Emergence of agent swarm migration and vortex formation through inelastic collisions",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "collective motion",
+      "vortex formation",
+      "inelastic collisions",
+      "self-propelled agents",
+      "velocity correlations"
+     ]
+    },
+    {
+     "id": "W2128910041",
+     "year": 2010,
+     "title": "Social networks and models for collective motion in animals",
+     "topic": "Animal Behavior and Reproduction",
+     "subfield": "Ecology, Evolution, Behavior and Systematics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "collective motion",
+      "animal social networks",
+      "social network structure",
+      "group formation",
+      "social ties"
+     ]
+    },
+    {
+     "id": "W2018580609",
+     "year": 2008,
+     "title": "Collective motion of self-propelled particles interacting without cohesion",
+     "topic": "Micro and Nano Robotics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-propelled particles",
+      "Vicsek model",
+      "collective motion",
+      "first-order phase transition",
+      "density fluctuations"
+     ]
+    },
+    {
+     "id": "W2033286692",
+     "year": 2006,
+     "title": "A flocking based algorithm for document clustering analysis",
+     "topic": "Advanced Clustering Algorithms Research",
+     "subfield": "Artificial Intelligence",
+     "field": "Computer Science",
+     "keywords": [
+      "flocking algorithm",
+      "document clustering",
+      "swarm intelligence",
+      "bird flocking",
+      "boids"
+     ]
+    },
+    {
+     "id": "W2065140406",
+     "year": 2006,
+     "title": "Experimental evidences of a structural and dynamical transition in fish school",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "fish schooling",
+      "collective behavior",
+      "phase transitions",
+      "structural phase transition",
+      "Oreochromis niloticus"
+     ]
+    },
+    {
+     "id": "W2157942701",
+     "year": 2006,
+     "title": "Self-Propelled Particles with Soft-Core Interactions: Patterns, Stability, and Collapse",
+     "topic": "Micro and Nano Robotics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-propelled particles",
+      "soft-core interactions",
+      "collective motion",
+      "pattern formation",
+      "collapse"
+     ]
+    },
+    {
+     "id": "W4250874492",
+     "year": 2010,
+     "title": "Active Matter",
+     "topic": "Micro and Nano Robotics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "active matter",
+      "active particles",
+      "self-propelled particles",
+      "collective behavior",
+      "nonequilibrium phase transitions"
+     ]
+    },
+    {
+     "id": "W2035610779",
+     "year": 2011,
+     "title": "A Macroscopic Model for a System of Swarming Agents Using Curvature Control",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "collective motion",
+      "swarming",
+      "Vicsek model",
+      "curvature control",
+      "macroscopic limit"
+     ]
+    },
+    {
+     "id": "W1975767327",
+     "year": 2009,
+     "title": "Critical Population Density Triggers Rapid Formation of Vast Oceanic Fish Shoals",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "fish shoals",
+      "collective behavior",
+      "population density",
+      "critical density",
+      "spawning"
+     ]
+    },
+    {
+     "id": "W2127422990",
+     "year": 2011,
+     "title": "Collective personalities in honeybee colonies are linked to colony fitness",
+     "topic": "Insect and Arachnid Ecology and Behavior",
+     "subfield": "Genetics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "collective personality",
+      "honey bee colonies",
+      "Apis mellifera",
+      "behavioral syndromes",
+      "colony fitness"
+     ]
+    }
+   ],
+   "seed2": 20261013,
+   "enlarged": "2026-10-13: second seeded sample (seed 20261013) minus works already sampled, seeded shuffle, first to make 50"
+  },
+  "2012-2024": {
+   "count": 372,
+   "mode": "sample",
+   "seed": 20261012,
+   "n": 25,
+   "works": [
+    {
+     "id": "W1916691925",
+     "year": 2015,
+     "title": "Short-range interactions versus long-range correlations in bird flocks",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "bird flocks",
+      "collective motion",
+      "velocity correlations",
+      "short-range interactions",
+      "long-range correlations"
+     ]
+    },
+    {
+     "id": "W3095565034",
+     "year": 2020,
+     "title": "Dry Active Matter Exhibits a Self-Organized Cross Sea Phase",
+     "topic": "Micro and Nano Robotics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Vicsek model",
+      "self-propelled particles",
+      "active matter",
+      "polar order",
+      "phase separation"
+     ]
+    },
+    {
+     "id": "W3021678593",
+     "year": 2020,
+     "title": "Inferring the Dynamics of Underdamped Stochastic Systems",
+     "topic": "stochastic dynamics and bifurcation",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "stochastic dynamics",
+      "inverse problems",
+      "cell migration",
+      "alignment interactions",
+      "measurement error"
+     ]
+    },
+    {
+     "id": "W2028137471",
+     "year": 2012,
+     "title": "Selfish-herd behaviour of sheep under threat",
+     "topic": "Animal Behavior and Reproduction",
+     "subfield": "Ecology, Evolution, Behavior and Systematics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "flocking",
+      "collective behavior",
+      "sheep",
+      "herding dogs",
+      "predation risk"
+     ]
+    },
+    {
+     "id": "W4382467400",
+     "year": 2023,
+     "title": "Geometry-induced dynamics of confined chiral active matter",
+     "topic": "Micro and Nano Robotics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "chiral active matter",
+      "self-propelled particles",
+      "collective motion",
+      "rotational symmetry breaking",
+      "pattern formation"
+     ]
+    },
+    {
+     "id": "W2055427159",
+     "year": 2013,
+     "title": "HYDRODYNAMICS OF THE KURAMOTO–VICSEK MODEL OF ROTATING SELF-PROPELLED PARTICLES",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "self-propelled particles",
+      "collective rotation",
+      "synchronization",
+      "local alignment",
+      "agent-based modeling"
+     ]
+    },
+    {
+     "id": "W2414859589",
+     "year": 2015,
+     "title": "Bifurcation phenomena of two self-propelled camphor disks on an annular field depending on system length",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "self-propelled particles",
+      "mode bifurcation",
+      "synchronization",
+      "collective motion",
+      "reaction-diffusion systems"
+     ]
+    },
+    {
+     "id": "W4400412590",
+     "year": 2024,
+     "title": "Integrating Diverse Evolutionary Patterns of Collective Animal Behaviours into a Unified Selfish Herd Model",
+     "topic": "Animal Behavior and Reproduction",
+     "subfield": "Ecology, Evolution, Behavior and Systematics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "animal collective behavior",
+      "evolutionary patterns",
+      "unified model",
+      "animal evolution",
+      "predator-prey interactions"
+     ]
+    },
+    {
+     "id": "W2989953592",
+     "year": 2019,
+     "title": "The Role of Individual Heterogeneity in Collective Animal Behaviour",
+     "topic": "Animal Behavior and Reproduction",
+     "subfield": "Ecology, Evolution, Behavior and Systematics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "individual heterogeneity",
+      "animal collective behavior",
+      "social grouping",
+      "phenotypic variability",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W2165908886",
+     "year": 2013,
+     "title": "A new interaction potential for swarming models",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "collective motion",
+      "interaction energy",
+      "Morse potential",
+      "flocking",
+      "macroscopic equations"
+     ]
+    },
+    {
+     "id": "W2395582565",
+     "year": 2015,
+     "title": "Silent Flocks: Constraints on Signal Propagation Across Biological Groups",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "collective motion",
+      "bird flocks",
+      "second sound",
+      "information dissemination",
+      "dispersion relation"
+     ]
+    },
+    {
+     "id": "W2272556241",
+     "year": 2015,
+     "title": "Hydrodynamic schooling of flapping swimmers",
+     "topic": "Biomimetic flight and propulsion mechanisms",
+     "subfield": "Aerospace Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "collective locomotion",
+      "flapping wings",
+      "hydrodynamic interactions",
+      "fish schooling",
+      "bird flocking"
+     ]
+    },
+    {
+     "id": "W2098304011",
+     "year": 2013,
+     "title": "Diffusion of individual birds in starling flocks",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "starling flocks",
+      "animal collective behavior",
+      "flocking",
+      "anisotropic diffusion",
+      "self-organization"
+     ]
+    },
+    {
+     "id": "W2791616629",
+     "year": 2018,
+     "title": "Personality and the collective: bold homing pigeons occupy higher leadership ranks in flocks",
+     "topic": "Animal Behavior and Reproduction",
+     "subfield": "Ecology, Evolution, Behavior and Systematics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "animal personality",
+      "boldness",
+      "exploratory behavior",
+      "collective movement",
+      "distributed leadership"
+     ]
+    },
+    {
+     "id": "W2154649024",
+     "year": 2012,
+     "title": "Birth, Death, and Flight: A Theory of Malthusian Flocks",
+     "topic": "Stochastic processes and statistical mechanics",
+     "subfield": "Mathematical Physics",
+     "field": "Mathematics",
+     "keywords": [
+      "self-propelled particles",
+      "flocking",
+      "long-range order",
+      "collective motion",
+      "number fluctuations"
+     ]
+    },
+    {
+     "id": "W4393930399",
+     "year": 2024,
+     "title": "Colloquium : Magnetotactic bacteria: From flagellar motor to collective effects",
+     "topic": "Micro and Nano Robotics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "magnetotactic bacteria",
+      "magnetosomes",
+      "flagellar motor",
+      "oxygen sensing",
+      "bacterial swimming"
+     ]
+    },
+    {
+     "id": "W2942327432",
+     "year": 2019,
+     "title": "Collective Motion as an Ultimate Effect in Crowded Selfish Herds",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "collective motion",
+      "crowding",
+      "predation risk",
+      "evolutionary simulation"
+     ]
+    },
+    {
+     "id": "W2229605182",
+     "year": 2016,
+     "title": "The Physics of the Vicsek model",
+     "topic": "Micro and Nano Robotics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Vicsek model",
+      "collective motion",
+      "self-propelled particles",
+      "universality class",
+      "symmetry breaking"
+     ]
+    },
+    {
+     "id": "W2369225956",
+     "year": 2016,
+     "title": "Chapman–Enskog expansion for the Vicsek model of self-propelled particles",
+     "topic": "Gas Dynamics and Kinetic Theory",
+     "subfield": "Applied Mathematics",
+     "field": "Mathematics",
+     "keywords": [
+      "Vicsek model",
+      "self-propelled particles",
+      "Chapman-Enskog expansion",
+      "Enskog equation",
+      "transport properties"
+     ]
+    },
+    {
+     "id": "W2218908383",
+     "year": 2015,
+     "title": "Polar pattern formation in driven filament systems requires non-binary particle collisions",
+     "topic": "Micro and Nano Robotics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "F-actin",
+      "binary collisions",
+      "self-organization",
+      "active matter",
+      "Boltzmann equation"
+     ]
+    },
+    {
+     "id": "W3026203099",
+     "year": 2020,
+     "title": "Speed-dispersion-induced alignment: A one-dimensional model inspired by swimming droplets experiments",
+     "topic": "Micro and Nano Robotics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-propelled droplets",
+      "active particles",
+      "collective motion",
+      "speed dispersion",
+      "droplet condensation"
+     ]
+    },
+    {
+     "id": "W2115445832",
+     "year": 2015,
+     "title": "Topological Data Analysis of Biological Aggregation Models",
+     "topic": "Topological and Geometric Data Analysis",
+     "subfield": "Computational Theory and Mathematics",
+     "field": "Computer Science",
+     "keywords": [
+      "topological data analysis",
+      "biological aggregation",
+      "Vicsek model",
+      "collective motion",
+      "persistent homology"
+     ]
+    },
+    {
+     "id": "W2579385145",
+     "year": 2017,
+     "title": "The confusion effect when attacking simulated three-dimensional starling flocks",
+     "topic": "Animal Behavior and Reproduction",
+     "subfield": "Ecology, Evolution, Behavior and Systematics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "confusion effect",
+      "Sturnus vulgaris",
+      "flocking",
+      "group size",
+      "flock density"
+     ]
+    },
+    {
+     "id": "W2060282948",
+     "year": 2013,
+     "title": "Emergent dynamics of laboratory insect swarms",
+     "topic": "Distributed Control Multi-Agent Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "insect swarms",
+      "animal collective behavior",
+      "Chironomus riparius",
+      "midges",
+      "correlated motions"
+     ]
+    },
+    {
+     "id": "W2992436967",
+     "year": 2019,
+     "title": "Self-organization of multiple self-propelling flapping foils: energy saving and increased speed",
+     "topic": "Biomimetic flight and propulsion mechanisms",
+     "subfield": "Aerospace Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "self-organization",
+      "flapping foil",
+      "anguilliform swimming",
+      "hydrodynamic interactions",
+      "velocity enhancement"
+     ]
+    }
+   ]
+  }
+ }
+}

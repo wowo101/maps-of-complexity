@@ -1,0 +1,5 @@
+# Dev toolchain pinned per-repo. pnpm is deliberately not pinned here: package.json's
+# `packageManager` field is the single source of truth, pnpm re-execs to that version by
+# itself, and CI (pnpm/action-setup) reads the same field.
+[tools]
+node = "24"

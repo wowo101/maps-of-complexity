@@ -1,0 +1,1745 @@
+{
+ "(\"network science\" AND (complex OR social OR \"small-world\" OR \"scale-free\" OR graph OR graphs)) OR \"complex network theory\" OR \"small-world network\" OR \"small-world networks\" OR \"scale-free network\" OR \"scale-free networks\" OR (\"community detection\" AND (network OR networks OR graph OR graphs OR modularity)) OR (\"preferential attachment\" AND (\"degree distribution\" OR \"scale-free\" OR \"power law\" OR \"random graph\")) NOT \"Cross Ref\"": {
+  "to1979": {
+   "count": 2,
+   "mode": "all",
+   "seed": null,
+   "n": 3,
+   "works": [
+    {
+     "id": "W2072581810",
+     "year": 1972,
+     "title": "The autoradiographic demonstration of axonal connections in the central nervous system",
+     "topic": "Functional Brain Connectivity Studies",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "frontoparietal network",
+      "cortical connectivity",
+      "small-world networks",
+      "phase synchronization",
+      "neural network topology"
+     ]
+    },
+    {
+     "id": "W4252613559",
+     "year": 1884,
+     "title": "Celestial photography",
+     "topic": "Solar and Space Plasma Dynamics",
+     "subfield": "Astronomy and Astrophysics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organized criticality",
+      "solar flares",
+      "magnetic reconnection",
+      "scale-free networks",
+      "avalanches"
+     ]
+    },
+    {
+     "id": "W2066153263",
+     "year": 1976,
+     "title": "Future OPEC price and production strategies as affected by its capacity to absorb oil revenues",
+     "topic": "Market Dynamics and Volatility",
+     "subfield": "Economics and Econometrics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "OPEC",
+      "oil prices",
+      "complex networks",
+      "resource dependence theory",
+      "network centrality"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "count": 11,
+   "mode": "all",
+   "seed": null,
+   "n": 11,
+   "works": [
+    {
+     "id": "W2112090702",
+     "year": 1998,
+     "title": "Collective dynamics of ‘small-world’ networks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "small-world networks",
+      "network topology",
+      "coupled dynamical systems",
+      "synchronization",
+      "signal propagation"
+     ]
+    },
+    {
+     "id": "W2032332507",
+     "year": 1999,
+     "title": "Scaling and percolation in the small-world network model",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "small-world networks",
+      "Watts-Strogatz model",
+      "finite-size scaling",
+      "critical points",
+      "correlation length"
+     ]
+    },
+    {
+     "id": "W2170766502",
+     "year": 1999,
+     "title": "Renormalization group analysis of the small-world network model",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "small-world networks",
+      "renormalization group",
+      "real-space renormalization",
+      "critical points",
+      "degree of randomness"
+     ]
+    },
+    {
+     "id": "W2035409992",
+     "year": 1999,
+     "title": "Small-World Networks: Evidence for a Crossover Picture",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "small-world networks",
+      "Watts-Strogatz model",
+      "crossover phenomena",
+      "average distance",
+      "network diameter"
+     ]
+    },
+    {
+     "id": "W2138419063",
+     "year": 1999,
+     "title": "Characterization and control of small-world networks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "small-world networks",
+      "network characterization",
+      "product advertisement",
+      "Watts-Strogatz model",
+      "network topology"
+     ]
+    },
+    {
+     "id": "W2059424131",
+     "year": 1998,
+     "title": "How to Quantify 'Small-World Networks'?",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "small-world networks",
+      "Watts-Strogatz model",
+      "closed-form expressions",
+      "random connections",
+      "regular networks"
+     ]
+    },
+    {
+     "id": "W2146580628",
+     "year": 1987,
+     "title": "Multidimensional digital filters with closed loss behavior designed by complex network theory approach",
+     "topic": "Digital Filter Design and Implementation",
+     "subfield": "Signal Processing",
+     "field": "Computer Science",
+     "keywords": [
+      "multidimensional digital filters",
+      "complex network theory",
+      "wave digital filters",
+      "filter design",
+      "transfer function design"
+     ]
+    },
+    {
+     "id": "W4231146329",
+     "year": 1998,
+     "title": "It's a small world",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "six degrees of separation",
+      "small-world networks",
+      "network theory",
+      "cellular networks",
+      "infection spread"
+     ]
+    },
+    {
+     "id": "W1583729138",
+     "year": 1999,
+     "title": "The Small World Web",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "small-world networks",
+      "World Wide Web",
+      "web graph",
+      "clustering coefficient",
+      "path length"
+     ]
+    },
+    {
+     "id": "W2047478566",
+     "year": 1999,
+     "title": "‘Small worlds’ and the evolution of virulence: infection occurs locally and at a distance",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "subfield": "Public Health, Environmental and Occupational Health",
+     "field": "Medicine",
+     "keywords": [
+      "virulence evolution",
+      "small-world networks",
+      "spatial structure",
+      "vector-borne diseases",
+      "waterborne diseases"
+     ]
+    },
+    {
+     "id": "W2056580315",
+     "year": 1993,
+     "title": "An egocentric network tale: comment on Bien et al. (1991)",
+     "topic": "Social Power and Status Dynamics",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "personal networks",
+      "thin-slice judgment",
+      "strangers",
+      "social network size",
+      "network interconnectedness"
+     ]
+    }
+   ]
+  },
+  "2000-2011": {
+   "count": 1583,
+   "mode": "sample",
+   "seed": 20261012,
+   "n": 50,
+   "works": [
+    {
+     "id": "W1965661232",
+     "year": 2001,
+     "title": "Critical behavior of propagation on small-world networks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "small-world networks",
+      "rumor propagation",
+      "critical behavior",
+      "critical exponents",
+      "finite-size scaling"
+     ]
+    },
+    {
+     "id": "W2069763596",
+     "year": 2009,
+     "title": "Social network analysis in virtual learning community at faculty of information technologies (fit), Mostar",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "social network analysis",
+      "online learning communities",
+      "knowledge sharing",
+      "small-world networks",
+      "scale-free networks"
+     ]
+    },
+    {
+     "id": "W2048744899",
+     "year": 2010,
+     "title": "Image clustering through community detection on hybrid image similarity graphs",
+     "topic": "Image Retrieval and Classification Techniques",
+     "subfield": "Computer Vision and Pattern Recognition",
+     "field": "Computer Science",
+     "keywords": [
+      "image clustering",
+      "community detection",
+      "image tags",
+      "user-generated content",
+      "image sharing"
+     ]
+    },
+    {
+     "id": "W2164817911",
+     "year": 2006,
+     "title": "Awaking and sleeping of a complex network",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "bistability",
+      "global bifurcation",
+      "logistic map",
+      "scale-free networks",
+      "synchronization"
+     ]
+    },
+    {
+     "id": "W2139741681",
+     "year": 2009,
+     "title": "Distributed processing and temporal codes in neuronal networks",
+     "topic": "Neural dynamics and brain function",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "distributed computing",
+      "temporal coding",
+      "rate coding",
+      "cell assemblies",
+      "spike timing"
+     ]
+    },
+    {
+     "id": "W3146866070",
+     "year": 2008,
+     "title": "Analysis of urban complex networks",
+     "topic": "Urban Design and Spatial Analysis",
+     "subfield": "Building and Construction",
+     "field": "Engineering",
+     "keywords": [
+      "urban texture",
+      "normalized Laplacian spectrum",
+      "spectral graph theory"
+     ]
+    },
+    {
+     "id": "W1989012208",
+     "year": 2000,
+     "title": "Small-world Rouse networks as models of cross-linked polymers",
+     "topic": "Theoretical and Computational Physics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "small-world networks",
+      "polymer networks",
+      "Rouse chain",
+      "polymer chain dynamics",
+      "density of states"
+     ]
+    },
+    {
+     "id": "W2056235999",
+     "year": 2011,
+     "title": "Can Network Analysis Improve Pattern Recognition Among Adverse Events Following Immunization Reported to VAERS?",
+     "topic": "Pharmacovigilance and Adverse Drug Reactions",
+     "subfield": "Toxicology",
+     "field": "Pharmacology, Toxicology and Pharmaceutics",
+     "keywords": [
+      "network analysis",
+      "VAERS",
+      "vaccine adverse events",
+      "spontaneous reporting systems",
+      "scale-free networks"
+     ]
+    },
+    {
+     "id": "W2075557508",
+     "year": 2011,
+     "title": "Uncovering space-independent communities in spatial networks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "spatial networks",
+      "community detection",
+      "modularity function",
+      "human mobility data",
+      "mobile phone networks"
+     ]
+    },
+    {
+     "id": "W2010432070",
+     "year": 2009,
+     "title": "Comparison of characteristics between region-and voxel-based network analyses in resting-state fMRI data",
+     "topic": "Functional Brain Connectivity Studies",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "resting-state fMRI",
+      "functional brain networks",
+      "small-world networks",
+      "scale-free networks",
+      "degree distribution"
+     ]
+    },
+    {
+     "id": "W2009300407",
+     "year": 2005,
+     "title": "Graph operations and synchronization of complex networks",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "network synchronization",
+      "graph operations",
+      "network coupling",
+      "synchronizability",
+      "Laplacian eigenvalues"
+     ]
+    },
+    {
+     "id": "W2161409973",
+     "year": 2005,
+     "title": "Reverse engineering of regulatory networks in human B cells",
+     "topic": "Gene Regulatory Network Analysis",
+     "subfield": "Molecular Biology",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "gene regulatory networks",
+      "reverse engineering",
+      "ARACNE",
+      "human B cells",
+      "c-Myc"
+     ]
+    },
+    {
+     "id": "W2124620758",
+     "year": 2005,
+     "title": "Ultrafast consensus in small-world networks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "consensus problem",
+      "small-world networks",
+      "algebraic connectivity",
+      "Laplacian spectrum",
+      "random rewiring"
+     ]
+    },
+    {
+     "id": "W2044745288",
+     "year": 2002,
+     "title": "Anomalous diffusion and relaxation in macromolecular systems",
+     "topic": "Fractional Differential Equations Solutions",
+     "subfield": "Modeling and Simulation",
+     "field": "Mathematics",
+     "keywords": [
+      "anomalous diffusion",
+      "relaxation",
+      "scaling",
+      "fractional calculus",
+      "generalized Gaussian distribution"
+     ]
+    },
+    {
+     "id": "W2027022480",
+     "year": 2004,
+     "title": "Why Rest Stimulates Bone Formation: A Hypothesis Based on Complex Adaptive Phenomenon",
+     "topic": "Bone health and osteoporosis research",
+     "subfield": "Orthopedics and Sports Medicine",
+     "field": "Medicine",
+     "keywords": [
+      "bone formation",
+      "mechanical loading",
+      "osteocytes",
+      "small-world networks",
+      "bone remodeling"
+     ]
+    },
+    {
+     "id": "W2123820136",
+     "year": 2002,
+     "title": "Percolation critical exponents in scale-free networks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "percolation",
+      "critical exponents",
+      "scale-free networks",
+      "percolation threshold",
+      "connectivity distribution"
+     ]
+    },
+    {
+     "id": "W2058279460",
+     "year": 2010,
+     "title": "Modeling Spatial Structure of Wireless Communication Networks",
+     "topic": "Point processes and geometric inequalities",
+     "subfield": "Applied Mathematics",
+     "field": "Mathematics",
+     "keywords": [
+      "wireless networks",
+      "spatial statistics",
+      "network topology",
+      "cognitive radio networks",
+      "network science"
+     ]
+    },
+    {
+     "id": "W2624370907",
+     "year": 2006,
+     "title": "A Geometric Preferential Attachment Model of Networks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "random geometric graphs",
+      "preferential attachment",
+      "power-law degree distribution",
+      "graph connectivity",
+      "graph diameter"
+     ]
+    },
+    {
+     "id": "W2006489743",
+     "year": 2005,
+     "title": "Random initial condition in small Barabasi-Albert networks and deviations from the scale-free behavior",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Barabási-Albert model",
+      "scale-free networks",
+      "preferential attachment",
+      "random initial conditions",
+      "degree distribution"
+     ]
+    },
+    {
+     "id": "W586825953",
+     "year": 2008,
+     "title": "Low-Power NoC for High-Performance SoC Design",
+     "topic": "Interconnection Networks and Systems",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "network-on-chip",
+      "system-on-chip",
+      "low power design",
+      "interconnect architecture",
+      "NoC topology"
+     ]
+    },
+    {
+     "id": "W2082131324",
+     "year": 2003,
+     "title": "Scale-free networks from a Hamiltonian dynamics",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "scale-free networks",
+      "growing networks",
+      "Hamiltonian dynamics",
+      "power-law degree distribution",
+      "hierarchical clustering"
+     ]
+    },
+    {
+     "id": "W2156950624",
+     "year": 2006,
+     "title": "Locally-Connected and Small-World Associative Memories in Large Networks",
+     "topic": "Neural Networks and Applications",
+     "subfield": "Artificial Intelligence",
+     "field": "Computer Science",
+     "keywords": [
+      "associative memory",
+      "locally connected networks",
+      "small-world networks",
+      "sparse connectivity",
+      "network capacity"
+     ]
+    },
+    {
+     "id": "W2086320116",
+     "year": 2005,
+     "title": "A deterministic small-world network created by edge iterations",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "small-world networks",
+      "deterministic network model",
+      "network topology",
+      "communication networks"
+     ]
+    },
+    {
+     "id": "W1492373812",
+     "year": 2008,
+     "title": "Social Architecture, Judicial Peer Effects and the Evolution of the Law: Toward a Positive Theory of Judicial Social Structure",
+     "topic": "Judicial and Constitutional Studies",
+     "subfield": "Law",
+     "field": "Social Sciences",
+     "keywords": [
+      "judicial decision-making",
+      "legal change",
+      "common law",
+      "social architecture",
+      "network analysis"
+     ]
+    },
+    {
+     "id": "W2089344303",
+     "year": 2008,
+     "title": "Phase transition and hysteresis loop in structured games with global updating",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolution of cooperation",
+      "structured populations",
+      "prisoner's dilemma",
+      "snowdrift game",
+      "phase transitions"
+     ]
+    },
+    {
+     "id": "W1998460673",
+     "year": 2011,
+     "title": "Fast network centrality analysis using GPUs",
+     "topic": "Bioinformatics and Genomic Networks",
+     "subfield": "Molecular Biology",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "network centrality",
+      "GPU computing",
+      "GPGPU",
+      "all-pairs shortest paths",
+      "betweenness centrality"
+     ]
+    },
+    {
+     "id": "W1980931141",
+     "year": 2004,
+     "title": "Jamming is limited in scale-free systems",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "scale-free networks",
+      "jamming",
+      "network congestion",
+      "power-law degree distribution",
+      "transport efficiency"
+     ]
+    },
+    {
+     "id": "W2090235841",
+     "year": 2009,
+     "title": "Stochastic epidemics and rumours on finite random networks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "stochastic epidemic model",
+      "SIR epidemic",
+      "rumor propagation",
+      "final size distribution",
+      "degree correlation"
+     ]
+    },
+    {
+     "id": "W2092197500",
+     "year": 2010,
+     "title": "Effect of clustering coefficient on cooperation in scale-free public goods game",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "clustering coefficient",
+      "evolution of cooperation",
+      "public goods game",
+      "scale-free networks",
+      "common neighbors"
+     ]
+    },
+    {
+     "id": "W2143269484",
+     "year": 2004,
+     "title": "Response of complex networks to stimuli",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "complex networks",
+      "sensitivity",
+      "robustness",
+      "scale-free networks",
+      "random networks"
+     ]
+    },
+    {
+     "id": "W2156756547",
+     "year": 2003,
+     "title": "Scaling properties of random walks on small-world networks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "random walks",
+      "small-world networks",
+      "scaling behavior",
+      "mean square displacement",
+      "one-dimensional networks"
+     ]
+    },
+    {
+     "id": "W3123386325",
+     "year": 2010,
+     "title": "Legislative Success in a Small World: Social Network Analysis and the Dynamics of Congressional Legislation",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "congressional legislation",
+      "small-world networks",
+      "social network structure",
+      "co-sponsorship",
+      "legislative success"
+     ]
+    },
+    {
+     "id": "W1996463627",
+     "year": 2005,
+     "title": "Emergence of weight-topology correlations in complex scale-free networks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "weighted scale-free networks",
+      "node strength",
+      "network growth dynamics",
+      "phase transitions",
+      "complex networks"
+     ]
+    },
+    {
+     "id": "W2130222998",
+     "year": 2009,
+     "title": "On complex network approach for fault detection in power grids",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "complex networks",
+      "power grid",
+      "fault detection",
+      "power system modeling",
+      "graph theory"
+     ]
+    },
+    {
+     "id": "W2074697083",
+     "year": 2005,
+     "title": "Clustering and the synchronization of oscillator networks",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "clustering coefficient",
+      "synchronization",
+      "phase oscillators",
+      "oscillator networks",
+      "scale-free networks"
+     ]
+    },
+    {
+     "id": "W1987236914",
+     "year": 2005,
+     "title": "Towards a Theory of Scale-Free Graphs: Definition, Properties, and Implications",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "scale-free networks",
+      "structural metrics",
+      "Internet topology",
+      "metabolic networks",
+      "self-similarity"
+     ]
+    },
+    {
+     "id": "W2135722352",
+     "year": 2002,
+     "title": "Morphological characterization ofin vitroneuronal networks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "in vitro neuronal networks",
+      "network morphology",
+      "small-world networks",
+      "neuronal growth",
+      "network connectivity"
+     ]
+    },
+    {
+     "id": "W2056038999",
+     "year": 2006,
+     "title": "Scale-Free Network Growth by Ranking",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "scale-free networks",
+      "network expansion",
+      "node ranking",
+      "degree distribution",
+      "power-law degree distribution"
+     ]
+    },
+    {
+     "id": "W2096796893",
+     "year": 2008,
+     "title": "Traffic dynamics in scale-free networks with limited buffers and decongestion strategy",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "traffic dynamics",
+      "scale-free networks",
+      "Barabási-Albert model",
+      "packet queues",
+      "network congestion"
+     ]
+    },
+    {
+     "id": "W1994889847",
+     "year": 2011,
+     "title": "Global and Local Features of Semantic Networks: Evidence from the Hebrew Mental Lexicon",
+     "topic": "Neurobiology of Language and Bilingualism",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "semantic networks",
+      "small-world networks",
+      "scale-free networks",
+      "clustering coefficient",
+      "semantic similarity"
+     ]
+    },
+    {
+     "id": "W2964174123",
+     "year": 2011,
+     "title": "The nature of explosive percolation phase transition",
+     "topic": "Theoretical and Computational Physics",
+     "subfield": "Condensed Matter Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "explosive percolation",
+      "second-order phase transition",
+      "order parameter distribution",
+      "percolation threshold",
+      "finite-size effects"
+     ]
+    },
+    {
+     "id": "W1494374563",
+     "year": 2004,
+     "title": "Semantic small world: an overlay network for peer-to-peer search",
+     "topic": "Peer-to-Peer Network Technologies",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "peer-to-peer networks",
+      "semantic search",
+      "overlay networks",
+      "small-world networks",
+      "semantic clustering"
+     ]
+    },
+    {
+     "id": "W2071563060",
+     "year": 2009,
+     "title": "Resilience of public transport networks against attacks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "public transport",
+      "network resilience",
+      "targeted attacks",
+      "scale-free networks",
+      "network vulnerability"
+     ]
+    },
+    {
+     "id": "W1991098816",
+     "year": 2003,
+     "title": "Modularity and Extreme Edges of the Internet",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "internet networks",
+      "network modularity",
+      "diffusion",
+      "spectral properties",
+      "participation ratio"
+     ]
+    },
+    {
+     "id": "W2073550304",
+     "year": 2002,
+     "title": "Synchronization on small-world networks",
+     "topic": "Nonlinear Dynamics and Pattern Formation",
+     "subfield": "Computer Networks and Communications",
+     "field": "Computer Science",
+     "keywords": [
+      "collective synchronization",
+      "small-world networks",
+      "coupled oscillators",
+      "phase synchronization",
+      "frequency synchronization"
+     ]
+    },
+    {
+     "id": "W2119114096",
+     "year": 2005,
+     "title": "High‐Betweenness Proteins in the Yeast Protein Interaction Network",
+     "topic": "Bioinformatics and Genomic Networks",
+     "subfield": "Molecular Biology",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "betweenness centrality",
+      "protein-protein interaction network",
+      "Saccharomyces cerevisiae",
+      "scale-free networks",
+      "network modularity"
+     ]
+    },
+    {
+     "id": "W2138189573",
+     "year": 2008,
+     "title": "NETWORK ANALYSIS REVEALS CONTRASTING EFFECTS OF INTRASPECIFIC COMPETITION ON INDIVIDUAL VS. POPULATION DIETS",
+     "topic": "Animal Behavior and Reproduction",
+     "subfield": "Ecology, Evolution, Behavior and Systematics",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "intraspecific competition",
+      "diet breadth",
+      "Gasterosteus aculeatus",
+      "optimal foraging theory",
+      "niche breadth"
+     ]
+    },
+    {
+     "id": "W2064493113",
+     "year": 2001,
+     "title": "Statistical and dynamical study of disease propagation in a small world network",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "disease propagation",
+      "small-world networks",
+      "percolation threshold",
+      "epidemic dynamics",
+      "elementary school students"
+     ]
+    },
+    {
+     "id": "W2169095542",
+     "year": 2006,
+     "title": "Evolution of page popularity under random web graph models",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "preferential attachment",
+      "random graph models",
+      "power-law degree distribution",
+      "link structure",
+      "web page quality"
+     ]
+    },
+    {
+     "id": "W2102076416",
+     "year": 2005,
+     "title": "Decentralized search in networks using homophily and degree disparity",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "decentralized search",
+      "homophily",
+      "decision making under uncertainty",
+      "local network topology",
+      "small-world networks"
+     ]
+    }
+   ],
+   "seed2": 20261013,
+   "enlarged": "2026-10-13: second seeded sample (seed 20261013) minus works already sampled, seeded shuffle, first to make 50"
+  },
+  "2012-2024": {
+   "count": 4272,
+   "mode": "sample",
+   "seed": 20261012,
+   "n": 50,
+   "works": [
+    {
+     "id": "W2974087526",
+     "year": 2019,
+     "title": "Systematic Literature Review on the Spread of Health-related Misinformation on Social Media",
+     "topic": "Misinformation and Its Impacts",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "health misinformation",
+      "fake news",
+      "social media",
+      "misinformation spread",
+      "vaccine misinformation"
+     ]
+    },
+    {
+     "id": "W2092727610",
+     "year": 2015,
+     "title": "Dependency Links Can Hinder the Evolution of Cooperation in the Prisoner’s Dilemma Game on Lattices and Networks",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolution of cooperation",
+      "prisoner's dilemma",
+      "interdependent networks",
+      "spatial networks",
+      "scale-free networks"
+     ]
+    },
+    {
+     "id": "W1979103721",
+     "year": 2014,
+     "title": "Brain Network Informed Subject Community Detection In Early-Onset Schizophrenia",
+     "topic": "Functional Brain Connectivity Studies",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "early-onset schizophrenia",
+      "resting-state networks",
+      "community detection",
+      "default mode network",
+      "fronto-temporal network"
+     ]
+    },
+    {
+     "id": "W2987106204",
+     "year": 2019,
+     "title": "Creation and Analysis of Large-Scale Bibliometric Networks",
+     "topic": "scientometrics and bibliometrics research",
+     "subfield": "Statistics, Probability and Uncertainty",
+     "field": "Decision Sciences",
+     "keywords": [
+      "bibliometric networks",
+      "bibliographic networks",
+      "network partitioning",
+      "community detection",
+      "network visualization"
+     ]
+    },
+    {
+     "id": "W1983130680",
+     "year": 2013,
+     "title": "Assessing protein resilience via a complex network approach",
+     "topic": "Protein Structure and Dynamics",
+     "subfield": "Molecular Biology",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "protein contact networks",
+      "network resilience",
+      "giant component",
+      "node removal",
+      "clustering coefficient"
+     ]
+    },
+    {
+     "id": "W3104267360",
+     "year": 2016,
+     "title": "A Comparative Analysis of Community Detection Algorithms on Artificial Networks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "community detection",
+      "algorithm comparison",
+      "LFR benchmark",
+      "artificial networks",
+      "mesoscopic structure"
+     ]
+    },
+    {
+     "id": "W2297018065",
+     "year": 2016,
+     "title": "I/O efficient ECC graph decomposition via graph reduction",
+     "topic": "Graph Theory and Algorithms",
+     "subfield": "Computer Vision and Pattern Recognition",
+     "field": "Computer Science",
+     "keywords": [
+      "graph reduction",
+      "I/O efficiency",
+      "memory efficiency",
+      "graph connectivity",
+      "large-scale graphs"
+     ]
+    },
+    {
+     "id": "W4214721934",
+     "year": 2022,
+     "title": "Modeling multi-scale data via a network of networks",
+     "topic": "Bioinformatics and Genomic Networks",
+     "subfield": "Molecular Biology",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "network of networks",
+      "protein function prediction",
+      "biological networks",
+      "data integration",
+      "multilevel networks"
+     ]
+    },
+    {
+     "id": "W8217912",
+     "year": 2013,
+     "title": "A Small World Perspective on Urban Systems",
+     "topic": "Global Urban Networks and Dynamics",
+     "subfield": "Urban Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "small-world networks",
+      "urban systems",
+      "preferential attachment",
+      "scale-free networks",
+      "community detection"
+     ]
+    },
+    {
+     "id": "W2410601744",
+     "year": 2016,
+     "title": "Sampling methods for the quasistationary regime of epidemic processes on regular and complex networks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "epidemic process",
+      "absorbing states",
+      "contact process",
+      "SIS epidemic model",
+      "scale-free networks"
+     ]
+    },
+    {
+     "id": "W2285428181",
+     "year": 2015,
+     "title": "Scale-Free Network Topologies with Clustering Similar to Online Social Networks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "scale-free networks",
+      "social networking sites",
+      "clustering coefficient",
+      "preferential attachment",
+      "network growth models"
+     ]
+    },
+    {
+     "id": "W2781951010",
+     "year": 2018,
+     "title": "A Novel Method for Detecting New Overlapping Community in Complex Evolving Networks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "overlapping community detection",
+      "evolving networks",
+      "node fitness",
+      "preferential attachment",
+      "multiscaling"
+     ]
+    },
+    {
+     "id": "W4381335216",
+     "year": 2023,
+     "title": "Meta Heuristic-Based Community Detection of Social Network Using Cuckoo with InfoMap Algorithm",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "community detection",
+      "social networks",
+      "cuckoo search algorithm",
+      "metaheuristic optimization",
+      "Facebook"
+     ]
+    },
+    {
+     "id": "W2550720082",
+     "year": 2017,
+     "title": "The many facets of community detection in complex networks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "community detection",
+      "complex networks",
+      "community structure",
+      "benchmark graphs",
+      "graph decomposition"
+     ]
+    },
+    {
+     "id": "W4395013198",
+     "year": 2024,
+     "title": "Complex quantum networks: a topical review",
+     "topic": "Quantum many-body systems",
+     "subfield": "Atomic and Molecular Physics, and Optics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "complex networks",
+      "quantum algorithms",
+      "network science",
+      "Hamiltonian design",
+      "phase diagram"
+     ]
+    },
+    {
+     "id": "W2583071269",
+     "year": 2017,
+     "title": "Systems, Networks, and Policy",
+     "topic": "Complex Systems and Decision Making",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "systems theory",
+      "network science",
+      "social networks",
+      "policy informatics",
+      "complex systems"
+     ]
+    },
+    {
+     "id": "W2970951326",
+     "year": 2019,
+     "title": "Overlapping Community Detection in Directed and Undirected Attributed Networks Using a Multiobjective Evolutionary Algorithm",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "overlapping community detection",
+      "attributed graphs",
+      "directed graphs",
+      "undirected graphs",
+      "multi-objective evolutionary algorithms"
+     ]
+    },
+    {
+     "id": "W2998119497",
+     "year": 2019,
+     "title": "Computational network biology: Data, models, and applications",
+     "topic": "Bioinformatics and Genomic Networks",
+     "subfield": "Molecular Biology",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "biological networks",
+      "network structural properties",
+      "network metrics",
+      "human disease",
+      "drug development"
+     ]
+    },
+    {
+     "id": "W4299476656",
+     "year": 2012,
+     "title": "A tale of two cities",
+     "topic": "Infrastructure Resilience and Vulnerability Analysis",
+     "subfield": "Civil and Structural Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "public transit networks",
+      "network resilience",
+      "random failures",
+      "cascading failures",
+      "network connectivity"
+     ]
+    },
+    {
+     "id": "W2090885093",
+     "year": 2012,
+     "title": "Evolutionary games on scale-free networks with tunable degree distribution",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionary game theory",
+      "scale-free networks",
+      "power-law degree distribution",
+      "degree heterogeneity",
+      "cooperation"
+     ]
+    },
+    {
+     "id": "W2114212875",
+     "year": 2013,
+     "title": "On community detection in real-world networks and the importance of degree assortativity",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "community detection",
+      "graph clustering",
+      "degree assortativity",
+      "edge weighting",
+      "real-world networks"
+     ]
+    },
+    {
+     "id": "W4309080187",
+     "year": 2022,
+     "title": "Community detection algorithms for recommendation systems: techniques and metrics",
+     "topic": "Recommender Systems and Techniques",
+     "subfield": "Information Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "community detection",
+      "recommender systems",
+      "social networks",
+      "graph clustering",
+      "evaluation metrics"
+     ]
+    },
+    {
+     "id": "W4403843969",
+     "year": 2024,
+     "title": "Complex Words as Shortest Paths in the Network of Lexical Knowledge",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "subfield": "Language and Linguistics",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "complex words",
+      "shortest path",
+      "word segmentation",
+      "morpheme segmentation",
+      "morphological knowledge"
+     ]
+    },
+    {
+     "id": "W2008396339",
+     "year": 2012,
+     "title": "Local Community Detection Using Link Similarity",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "local community detection",
+      "community structure",
+      "social networks"
+     ]
+    },
+    {
+     "id": "W2972530906",
+     "year": 2020,
+     "title": "Graph-based data clustering via multiscale community detection",
+     "topic": "Advanced Clustering Algorithms Research",
+     "subfield": "Artificial Intelligence",
+     "field": "Computer Science",
+     "keywords": [
+      "clustering",
+      "graph construction",
+      "optimal number of clusters",
+      "parameter sensitivity",
+      "graph clustering"
+     ]
+    },
+    {
+     "id": "W2888960770",
+     "year": 2018,
+     "title": "Analysis of social interaction network properties and growth on Twitter",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "social interaction networks",
+      "Twitter",
+      "network expansion",
+      "power-law degree distribution",
+      "small-world property"
+     ]
+    },
+    {
+     "id": "W23222979",
+     "year": 2014,
+     "title": "Community Detection in Protein-Protein Interaction Networks Using Spectral and Graph Approaches",
+     "topic": "Bioinformatics and Genomic Networks",
+     "subfield": "Molecular Biology",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "community detection",
+      "protein-protein interaction network",
+      "spectral clustering",
+      "graph clustering",
+      "Saccharomyces cerevisiae"
+     ]
+    },
+    {
+     "id": "W1985643497",
+     "year": 2013,
+     "title": "Parallel Overlapping Community Detection with SLPA",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "overlapping community detection",
+      "SlpA",
+      "social networks",
+      "parallel computing",
+      "scalability"
+     ]
+    },
+    {
+     "id": "W2290805605",
+     "year": 2016,
+     "title": "Community detection in social networks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "community detection",
+      "social networks",
+      "social networking sites",
+      "graph clustering",
+      "community detection algorithms"
+     ]
+    },
+    {
+     "id": "W4400105654",
+     "year": 2024,
+     "title": "Problematic online behaviors constitute related yet distinct conditions: A cross-sectional study",
+     "topic": "Impact of Technology on Adolescents",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "problematic online behavior",
+      "internet addiction",
+      "online games",
+      "online gambling",
+      "online sexual behavior"
+     ]
+    },
+    {
+     "id": "W3008313157",
+     "year": 2020,
+     "title": "Community Detection by Motif-Aware Label Propagation",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "community detection",
+      "label propagation",
+      "network motifs",
+      "triangles",
+      "higher-order network structure"
+     ]
+    },
+    {
+     "id": "W4211091012",
+     "year": 2017,
+     "title": "Network neuroscience",
+     "topic": "Functional Brain Connectivity Studies",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "network neuroscience",
+      "brain networks",
+      "network dynamics",
+      "network manipulation",
+      "network science"
+     ]
+    },
+    {
+     "id": "W2912518195",
+     "year": 2019,
+     "title": "Applying Complex Network Theory to the Vulnerability Assessment of Interdependent Energy Infrastructures",
+     "topic": "Infrastructure Resilience and Vulnerability Analysis",
+     "subfield": "Civil and Structural Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "cascading failures",
+      "vulnerability assessment",
+      "complex network theory",
+      "N-k contingencies",
+      "network decomposition"
+     ]
+    },
+    {
+     "id": "W2093915651",
+     "year": 2014,
+     "title": "Flows in Complex Networks: Theory, Algorithms, and Application to Lennard–Jones Cluster Rearrangement",
+     "topic": "Advanced Physical and Chemical Molecular Interactions",
+     "subfield": "Physical and Theoretical Chemistry",
+     "field": "Chemistry",
+     "keywords": [
+      "transition path theory",
+      "complex networks",
+      "reactive trajectories",
+      "transition pathways",
+      "network bottlenecks"
+     ]
+    },
+    {
+     "id": "W2019935267",
+     "year": 2014,
+     "title": "Efficiency of attack strategies on complex model and real-world networks",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "node removal",
+      "largest connected component",
+      "betweenness centrality",
+      "degree centrality",
+      "Erdős-Rényi random graphs"
+     ]
+    },
+    {
+     "id": "W2760612228",
+     "year": 2017,
+     "title": "Dynamics of an epidemic model with quarantine on scale-free networks",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "subfield": "Public Health, Environmental and Occupational Health",
+     "field": "Medicine",
+     "keywords": [
+      "epidemic modeling",
+      "quarantine",
+      "scale-free networks",
+      "basic reproduction number",
+      "network heterogeneity"
+     ]
+    },
+    {
+     "id": "W2056671106",
+     "year": 2013,
+     "title": "Scale-free homophilic network",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "homophily",
+      "scale-free networks",
+      "Barabási-Albert model",
+      "preferential attachment",
+      "network expansion"
+     ]
+    },
+    {
+     "id": "W2212703767",
+     "year": 2015,
+     "title": "A community driven social recommendation system",
+     "topic": "Recommender Systems and Techniques",
+     "subfield": "Information Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "collaborative filtering",
+      "community detection",
+      "social graphs",
+      "rating prediction",
+      "cold start"
+     ]
+    },
+    {
+     "id": "W3025274489",
+     "year": 2020,
+     "title": "Relationships between childhood trauma and perceived stress in the general population: a network perspective",
+     "topic": "Child Abuse and Trauma",
+     "subfield": "Clinical Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "childhood trauma",
+      "perceived stress",
+      "neglect",
+      "abuse",
+      "self-efficacy"
+     ]
+    },
+    {
+     "id": "W3034506286",
+     "year": 2020,
+     "title": "Contributions of modern network science to the cognitive sciences: revisiting research spirals of representation and process",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "network science",
+      "cognitive networks",
+      "graph theory",
+      "mental representation",
+      "cognitive processes"
+     ]
+    },
+    {
+     "id": "W2514252672",
+     "year": 2016,
+     "title": "Project systemic risk: Application examples of a network model",
+     "topic": "Construction Project Management and Performance",
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "keywords": [
+      "network science",
+      "complexity theory",
+      "project risk management",
+      "conflict management",
+      "Gantt chart"
+     ]
+    },
+    {
+     "id": "W3170152309",
+     "year": 2021,
+     "title": "Community evolution on Stack Overflow",
+     "topic": "Expert finding and Q&A systems",
+     "subfield": "Information Systems",
+     "field": "Computer Science",
+     "keywords": [
+      "Stack Overflow",
+      "question-and-answer websites",
+      "online developer communities",
+      "community evolution",
+      "community detection"
+     ]
+    },
+    {
+     "id": "W4211075792",
+     "year": 2022,
+     "title": "The Topology of Cultural Destinations’ Accessibility: The Case of Attica, Greece",
+     "topic": "Urbanism, Landscape, and Tourism Studies",
+     "subfield": "Cultural Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "cultural tourism",
+      "cultural tourism destinations",
+      "multilayer networks",
+      "museums",
+      "archaeological site"
+     ]
+    },
+    {
+     "id": "W4200083735",
+     "year": 2021,
+     "title": "Collective minds: social network topology shapes collective cognition",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "collective cognition",
+      "social network topology",
+      "collective memory",
+      "belief propagation",
+      "problem solving"
+     ]
+    },
+    {
+     "id": "W2896503290",
+     "year": 2019,
+     "title": "Against Fundamentalism",
+     "topic": "Epistemology, Ethics, and Metaphysics",
+     "subfield": "Philosophy",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "fundamentalism",
+      "science wars",
+      "physicalism",
+      "scale-free networks",
+      "epistemology"
+     ]
+    },
+    {
+     "id": "W2944164454",
+     "year": 2019,
+     "title": "The impact of rare but severe vaccine adverse events on behaviour-disease dynamics: a network model",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "vaccine adverse events",
+      "vaccine hesitancy",
+      "vaccine uptake",
+      "rumor propagation",
+      "social networks"
+     ]
+    },
+    {
+     "id": "W3215649624",
+     "year": 2021,
+     "title": "Study of multinational currency co-movement and exchange rate stability base on network game",
+     "topic": "Complex Systems and Time Series Analysis",
+     "subfield": "Economics and Econometrics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "exchange rate co-movement",
+      "exchange rate stability",
+      "small-world networks",
+      "complex network analysis",
+      "network games"
+     ]
+    },
+    {
+     "id": "W2021064255",
+     "year": 2014,
+     "title": "Optimizing SCImago Journal & Country Rank classification by community detection",
+     "topic": "scientometrics and bibliometrics research",
+     "subfield": "Statistics, Probability and Uncertainty",
+     "field": "Decision Sciences",
+     "keywords": [
+      "SCImago Journal & Country Rank",
+      "journal classification",
+      "subject classification",
+      "community detection",
+      "modularity optimization"
+     ]
+    },
+    {
+     "id": "W2814678026",
+     "year": 2018,
+     "title": "Location selection of intra-city distribution hubs in the metro-integrated logistics system",
+     "topic": "Urban and Freight Transport Logistics",
+     "subfield": "Building and Construction",
+     "field": "Engineering",
+     "keywords": [
+      "complex network theory",
+      "analytic hierarchy process",
+      "TOPSIS",
+      "location models",
+      "same-day delivery"
+     ]
+    },
+    {
+     "id": "W4379507693",
+     "year": 2023,
+     "title": "On the Optimal Design of a Scale-Free Supply Network",
+     "topic": "Complex Network Analysis Techniques",
+     "subfield": "Statistical and Nonlinear Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "scale-free networks",
+      "supply network design",
+      "Barabási-Albert model",
+      "preferential attachment",
+      "carrying capacity"
+     ]
+    }
+   ],
+   "seed2": 20261013,
+   "enlarged": "2026-10-13: second seeded sample (seed 20261013) minus works already sampled, seeded shuffle, first to make 50"
+  }
+ }
+}

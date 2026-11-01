@@ -1,0 +1,112 @@
+import { existsSync, readFileSync } from "node:fs";
+import { describe, expect, test } from "vitest";
+import { loadModel } from "../src/lib/model";
+
+// The method page's figures for the early tail and the small programmes, from the bibliometric files
+const read = (path: string) => JSON.parse(readFileSync(path, "utf8"));
+const method = readFileSync("src/pages/method.astro", "utf8").replace(/\s+/g, " ");
+const programmes = loadModel().paradigms.filter((p) => p.kind === "programme");
+const start = new Map(programmes.map((p) => [String(p.id), p.startYear]));
+const name = new Map(programmes.map((p) => [String(p.id), p.name.split(" & ")[0]!]));
+const series = read("WORK/importance/biblio/series.json") as { years: [number, number]; programmes: Record<string, { P_all: (number | null)[] }> };
+// the early tails of the current programmes; a paradigm measured as a programme and since made a discipline keeps its record
+const early = Object.fromEntries(
+  Object.entries(read("WORK/importance/biblio/early.json").programmes as Record<string, { start: number; window_end: number; works: Record<string, { id: string; year: number }[]> }>).filter(([id]) => start.has(id)),
+);
+const excluded = read("WORK/importance/biblio/exclusions.json").programmes as Record<string, { works: { id: string; year: number; verdict: string; matched: boolean }[] }>;
+const words = ["none", "one", "two", "three", "four", "five", "six"];
+// matched works of programme id over [from, to), net of the exclusions
+const matched = (id: string, from: number, to: number) => {
+  let n = 0;
+  for (let y = from; y < to; y++) n += series.programmes[id]!.P_all[y - series.years[0]] ?? 0;
+  return n;
+};
+
+describe("the method page's early-tail figures", () => {
+  test("name the programmes whose first ten years were judged from an earlier start", () => {
+    const moved = Object.entries(early).filter(([id, p]) => p.start !== start.get(id));
+    for (const [id, p] of moved) expect(p.start).toBeLessThan(start.get(id)!);
+    const names = moved.map(([id]) => name.get(id)!.toLowerCase());
+    const list = `${names.slice(0, -1).join(", ")} and ${names.at(-1)}`;
+    expect(method).toContain(`For ${words[moved.length]} programmes whose start has since moved later – ${list} – the first ten years were counted from the earlier start.`);
+  });
+  test("claim no programme whose judged years run beyond its first ten, since none does", () => {
+    const longer = Object.entries(early).filter(([, p]) => p.window_end > p.start + 9);
+    expect(longer.map(([id, p]) => [name.get(id), p.window_end])).toEqual([]);
+    expect(method).not.toContain("judged years run on to");
+  });
+  test("count the matches before each programme's start from 1925: judged, excluded and kept", () => {
+    let offTopic = 0, precursors = 0, kept = 0, unjudged = 0;
+    for (const [id, from] of start) {
+      if (from <= series.years[0]) continue;
+      const before = (w: { year: number }) => w.year >= series.years[0] && w.year < from;
+      const out = (excluded[id]?.works ?? []).filter((w) => w.matched && before(w));
+      offTopic += out.filter((w) => w.verdict === "off-topic").length;
+      precursors += out.filter((w) => w.verdict === "precursor").length;
+      const ids = new Set((excluded[id]?.works ?? []).map((w) => w.id));
+      // judged in the early-tail pass or listed afresh (exclusions/<id>.list.json) and not excluded: kept in the
+      // counts; the matches left over are unjudged
+      const judged = new Set(Object.values(early[id]?.works ?? {}).flat().filter(before).map((w) => w.id));
+      const list = `WORK/importance/biblio/exclusions/${id}.list.json`;
+      // a work listed only because it cites the canon (`matched: false`) is no match, kept or not
+      if (existsSync(list)) for (const w of read(list).works as { id: string; year: number; matched?: boolean }[]) if (before(w) && w.matched !== false) judged.add(w.id);
+      const keep = [...judged].filter((w) => !ids.has(w)).length;
+      kept += keep;
+      unjudged += matched(id, series.years[0], from) - keep;
+    }
+    expect(method).toContain(
+      `All but ${words[unjudged]} matches before a programme’s start, from ${series.years[0]} on, are judged. Of these ${offTopic + precursors + kept} works, ${offTopic} are false matches and ${precursors} precursors`,
+    );
+    expect(method).toContain(`The other ${kept} are the programme’s own work or applications, and stay in.`);
+  });
+});
+
+describe("the method page's generativity", () => {
+  test("counts the programmes whose canon years give more than half of generativity at its highest value", () => {
+    const index = read("WORK/importance/composite/index.json") as { years: [number, number]; last: number; programmes: Record<string, { G: (number | null)[]; Gc: number[] }> };
+    const n = index.last - index.years[0] + 1;
+    // the canon term as composite.py adds it to G (0.3 of the scaled canon years), smoothed as G is, over ±4 years
+    const smooth = (xs: number[]) =>
+      xs.map((_, i) => {
+        let num = 0, den = 0;
+        for (let k = -4; k <= 4; k++) if (i + k >= 0 && i + k < xs.length) (num += (5 - Math.abs(k)) * xs[i + k]!), (den += 5 - Math.abs(k));
+        return num / den;
+      });
+    const canonLed = Object.values(index.programmes).filter((p) => {
+      const G = p.G.slice(0, n).map((g) => g ?? 0);
+      const peak = G.indexOf(Math.max(...G));
+      return smooth(p.Gc.slice(0, n).map((c) => 0.3 * c))[peak]! / G[peak]! > 0.5;
+    }).length;
+    expect(Object.keys(index.programmes)).toHaveLength(programmes.length);
+    expect(method).toContain(`For ${canonLed} of the ${programmes.length} programmes, the canon years give more than half of generativity at its highest value.`);
+  });
+});
+
+describe("the method page's small programmes", () => {
+  test("are the three with the fewest matched works since their start, with their range", () => {
+    const last = read("WORK/importance/composite/index.json").last as number;
+    const counts = [...start].map(([id, from]) => ({ id, n: matched(id, from, last + 1) })).sort((a, b) => a.n - b.n).slice(0, 3);
+    const names = counts.map((c) => name.get(c.id)!);
+    expect(method).toContain(
+      `Small programmes – ${names[0]}, ${names[1]} and ${names[2]}, with ${counts[0]!.n} to ${counts[2]!.n} matched works each since their start – are measured noisily`,
+    );
+  });
+});
+
+describe("the method page's dating ranges", () => {
+  test("count the programmes whose emergence or peak one canon work moves by three years or more", () => {
+    const index = read("WORK/importance/composite/index.json") as { programmes: Record<string, { derived: { lifecycle: { dating: Record<string, { drivers?: unknown[] }> } } }> };
+    const moved = Object.values(index.programmes).filter((p) => ["emergence", "peak_start", "peak_end"].some((k) => (p.derived.lifecycle.dating[k]?.drivers ?? []).length > 0)).length;
+    expect(method).toContain(`peak by three years or more for ${moved} of the ${programmes.length} programmes`);
+  });
+});
+
+describe("the method page's sections", () => {
+  test("take every heading from SECTIONS, in its order, so the contents list cannot part from them", () => {
+    const source = readFileSync("src/pages/method.astro", "utf8");
+    const listed = [...source.slice(source.indexOf("const SECTIONS"), source.indexOf("} as const")).matchAll(/^\s+(\w+): "/gm)].map((m) => m[1]);
+    const headings = [...source.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/g)].map((m) => m[0]);
+    expect(headings.length).toBe(listed.length);
+    headings.forEach((h, i) => expect(h).toBe(`<h2 id="${listed[i]}">{SECTIONS.${listed[i]}}</h2>`));
+  });
+});

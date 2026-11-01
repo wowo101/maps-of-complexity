@@ -1,0 +1,1037 @@
+---
+// How the maps were made: why they exist and whose view they show, how they are made and who did
+// what, what every map shows (paradigms, families, influences, works and people), how uptake and
+// generativity are measured, how far measurement and judgement agree, the limits and what is done
+// about them, then each map in turn with screenshot details; the contents stick in a column beside
+// the text
+import Base from "../layouts/Base.astro";
+import Shot from "../components/Shot.astro";
+import { CATEGORIES } from "../lib/config";
+import { loadModel, RELATIONSHIP_TYPES } from "../lib/model";
+import { loadImportance } from "../lib/river/importance";
+
+// The sections in page order, each heading's one source: the contents list and the headings read it
+const SECTIONS = {
+    why: "Why these maps",
+    approach: "How they are made",
+    paradigms: "Paradigms and families",
+    influences: "Influences",
+    measurement: "Uptake and generativity",
+    agreement: "Comparing the two kinds of evidence",
+    limits: "Limits and corrections",
+    timeline: "The timeline",
+    network: "The network",
+    lifecycles: "Lifecycles",
+    sources: "Sources",
+    contributions: "Who did what",
+    licences: "Licences",
+} as const;
+const model = loadModel();
+const programmes = model.paradigms.filter((p) => p.kind === "programme");
+const disciplines = model.paradigms.length - programmes.length;
+const bounded = programmes.filter((p) => !p.ongoing).length;
+const byType = Object.fromEntries(
+    RELATIONSHIP_TYPES.map((t) => [
+        t,
+        model.relationships.filter((r) => r.type === t).length,
+    ]),
+);
+const strengths = model.relationships.map((r) => r.strength);
+const weakest = Math.min(...strengths);
+const strongest = Math.max(...strengths);
+const workKinds = (type: string) =>
+    model.works.filter((w) => w.type === type).length;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const importance = loadImportance();
+---
+
+<Base
+    title="How the maps were made – Maps of Complexity"
+    description="Why Maps of Complexity exists and whose view it shows, how it delineates and groups complexity paradigms, grades the influences between them and measures their uptake and generativity in OpenAlex, and how each map draws them."
+>
+    <Fragment slot="masthead">
+        <p class="masthead-link">
+            <a href={`${base}/`}>
+                <span aria-hidden="true">← </span>Maps of Complexity
+            </a>
+        </p>
+        <h1>How the maps were made</h1>
+    </Fragment>
+
+    <div class="method-page">
+        <nav class="method-toc" aria-label="Contents">
+            <ol>
+                {Object.entries(SECTIONS).map(([id, heading]) => (
+                    <li>
+                        <a href={`#${id}`}>{heading}</a>
+                    </li>
+                ))}
+            </ol>
+        </nav>
+
+        <main class="method">
+            <h2 id="why">{SECTIONS.why}</h2>
+            <p>
+                Maps of Complexity grew out of my attempt to make sense of the
+                scientfic field of complexity: where its ideas came from, how
+                they travelled between disciplines, and which of them are still
+                producing new work. The maps show {model.paradigms.length}{" "}
+                paradigms – {programmes.length} research programmes and{" "}
+                {disciplines} disciplines – in {CATEGORIES.length} families, and{" "}
+                {model.relationships.length} influences between them.
+            </p>
+            <p>
+                They show my reading of the field, and they are biased by my
+                perspective. They focus on Western science and leave out most
+                other ways of knowing and traditions of thought. Some of these
+                traditions show up in the maps through their influence, for
+                example in Autopoiesis &amp; Enactivism or in the relational
+                programmes of the Symbiosis &amp; Relational Ontologies family,
+                but they are largely outside the maps’ scope. I also bring a
+                conceptual framework of my own, which has been shaped by
+                particular thinkers in the field – Kauffman, Juarrero, Cilliers,
+                DeLanda, Friston and Levin among them.
+            </p>
+            <p>
+                Everything the maps show is an interpretation. Choosing which
+                programmes exist, where one ends and the next begins, and which
+                belong together are editorial decisions, and the timeline in
+                particular reflects how I understand the field, and how my
+                understanding is evolving through my work on the maps. The data
+                collected for the maps can only stand in for these ideas or
+                challenge them; they cannot prove them. The way the data are
+                found and gathered is homemade and keeps changing. The guiding
+                principle is heuristic fecundity – how well a map helps me see
+                patterns and ask generative questions – more than
+                representational accuracy.
+            </p>
+
+            <h2 id="approach">{SECTIONS.approach}</h2>
+            <p>
+                The maps combine two kinds of evidence, which check each other.
+            </p>
+            <ul>
+                <li>
+                    <strong>Editorial judgement from sources.</strong> Which
+                    paradigms there are, when each began, which families they
+                    form and which influenced which are judgements made from
+                    histories of the field, founding works and their reference
+                    lists, and the records of institutions. Claude agents
+                    researched and drafted these judgements, including first
+                    estimates of each influence’s strength, and I made the
+                    editorial decisions. The reason for every judgement is
+                    recorded beside the data.
+                </li>
+                <li>
+                    <strong>Measurement of the literature.</strong> For each
+                    research programme, two yearly indices are computed from
+                    counts of publications, citations, books and institutions:
+                    how widely its ideas were taken up, and how much new work of
+                    note it produced. The same counts test the editorial
+                    judgements: whether an influence shows in who cites whom,
+                    whether a family’s members are read together, and whether a
+                    programme’s dates match its literature.
+                </li>
+            </ul>
+            <p>
+                Where the two disagree, the disagreement is examined case by
+                case. Sometimes the record was changed to match the measurement:
+                most end years now follow a measured rule, and many influence
+                strengths were revised against citation data. Sometimes the
+                record stands, with its reason stated, where the measurement is
+                known to be weak or where a connection is conceptual and does
+                not show in citations.
+            </p>
+            <p>
+                I used Claude as an assistant for research, data analysis and
+                validation, content drafting, and writing all the code needed
+                both for this and for the presentation. Who did what is
+                described below under <a href="#contributions">Who did what</a>.
+            </p>
+            <p>
+                The next five sections describe what is common to all three
+                maps. The sections after them describe how each map draws it.
+            </p>
+
+            <h2 id="paradigms">{SECTIONS.paradigms}</h2>
+            <p>
+                A <strong>research programme</strong> is a community working on
+                shared questions with shared methods. It has founding works,
+                people who continue the work, and institutions, journals or
+                meetings of its own. A single thinker without such a community
+                is not a programme, however important: Cilliers and Juarrero
+                appear as people linked to programmes, and Helmholtz as the
+                source of one programme’s key idea.
+            </p>
+            <p>
+                A <strong>discipline</strong> – statistical mechanics, game
+                theory, operations research, Earth system science – is a whole
+                field with its own chairs and journals. The programmes drew on
+                the disciplines, but a discipline is not itself a complexity
+                programme. The disciplines are shown as ongoing, and they are
+                not measured.
+            </p>
+            <p>
+                The {CATEGORIES.length} <strong>families</strong> –{" "}
+                {CATEGORIES.join(", ")} – group the paradigms. A family brings
+                together paradigms that are connected in two ways. Some
+                connections are causal: one programme grew out of another,
+                people moved between them, they worked on the same problems or
+                with each other, and their literatures cite the same works.
+                Other connections are conceptual: two programmes look at the
+                world through the same lens, even where they rarely cite each
+                other. The relational lens that the actor-network, assemblage
+                and more-than-human programmes share with symbiosis, Gaia theory
+                and biosemiotics is an example. Seeing a conceptual connection
+                is an editorial act. The families are a reading aid, and their
+                boundaries are not sharp.
+            </p>
+            <p>
+                Each paradigm has a <strong>start</strong>: the year of its
+                founding work or institution, as the histories give it – for
+                ecological anthropology, Geertz’s{" "}
+                <em>Agricultural Involution</em> in 1963. A programme also has a
+                peak and, where its new work has faded, an end. These dates
+                summarise the measured lifecycle described below; the timeline
+                and the Lifecycles view show the lifecycle itself. {bounded} of
+                the {programmes.length} programmes have ended. A programme’s{" "}
+                <strong>significance</strong>, from 0 to 10, rates its weight at
+                its peak. It follows the programme’s rank by its highest uptake,
+                and it is the part of the record most open to disagreement.
+            </p>
+            <p>
+                The paradigms come with their landmark works –{" "}
+                {workKinds("paper")} papers, {workKinds("book")} books,{" "}
+                {workKinds("event")} events and {workKinds("software")} pieces
+                of software, {model.works.length} in all – and{" "}
+                {model.people.length} people, each with a note on their part in
+                a paradigm. The {model.people.filter((q) => q.bio).length}{" "}
+                people who worked in three or more paradigms have a short
+                biography. These works are chosen for the reader. They are kept
+                apart from the lists of key works used in the measurement, so
+                adding or removing one changes no measurement.
+            </p>
+
+            <h2 id="influences">{SECTIONS.influences}</h2>
+            <p>
+                An influence runs from a source paradigm to a target. Each is
+                one of five kinds. The kinds are tested in this order, and the
+                first that fits is used:
+            </p>
+            <ul>
+                <li>
+                    <strong>Critique</strong> ({byType.Critique}): the target
+                    defines itself partly against the source, as Haraway’s
+                    sympoiesis responds to autopoiesis.
+                </li>
+                <li>
+                    <strong>Evolution</strong> ({byType.Evolution}): the target
+                    grows out of the source’s own community, whose people or
+                    institutions continue the work under new questions.
+                </li>
+                <li>
+                    <strong>Synthesis</strong> ({byType.Synthesis}): the target
+                    unifies several programmes into one framework and names the
+                    source among them, or an umbrella programme includes the
+                    source as one of its parts.
+                </li>
+                <li>
+                    <strong>Application</strong> ({byType.Application}): the
+                    target uses the source’s methods, models or concepts in its
+                    own field, largely as they are.
+                </li>
+                <li>
+                    <strong>Foundation</strong> ({byType.Foundation}): the
+                    target builds a theory of its own on the source’s ideas or
+                    results, and reworks them in the process.
+                </li>
+            </ul>
+            <p>
+                An influence is included when a citation, an acknowledgement or
+                a historical account documents it. Its <strong>year</strong> is
+                the earliest documented transmission: the paper, book, talk,
+                course or institution through which the source’s ideas reached
+                the target. The reading panel names that work. A transmission
+                can come before the target began.
+            </p>
+            <p>
+                Its <strong>strength</strong>, from 0 to 10, rates how much of
+                the target depends on the source; on the map it runs from{" "}
+                {weakest} to {strongest}. Each strength combines a judgement
+                from the sources with a measurement: the share of the target’s
+                literature that cites the source’s key works, set against pairs
+                of programmes with no known connection. Where the measurement is
+                reliable, the two count equally. Where it is only partly
+                reliable – before 1980, for a small literature, or where one
+                famous work makes up most of the citations – the judgement
+                counts three times as much. Critiques and influences from or
+                into disciplines rest on the judgement alone, because citation
+                counts cannot tell disagreement from agreement, and the
+                disciplines are not measured. Most judgements and the blend were
+                made by Claude agents under a written brief; a few strengths are
+                my own calls, marked as such in the record.
+            </p>
+            <p>
+                No paradigm has more than seven sources. Where ideas
+                cross-pollinated, influences may run both ways between two
+                paradigms or close a loop, when they are strong or documented by
+                a dated work or event, and never as a critique. Influences that
+                are weak, rest on a single passing citation or break these rules
+                are recorded with their reasons and left off the map.
+            </p>
+
+            <h2 id="measurement">{SECTIONS.measurement}</h2>
+            <p>
+                Two indices describe each research programme year by year, from{" "}
+                {importance.years[0]} to {importance.last}. They are kept apart
+                because they describe different things.
+            </p>
+            <ul>
+                <li>
+                    <strong>Uptake</strong> is how widely the programme’s ideas
+                    are used: how often the wider literature uses its name,
+                    cites its key works and mentions it in books.
+                </li>
+                <li>
+                    <strong>Generativity</strong> is how much new work of note
+                    the programme itself produces: how much of its own core work
+                    is among the most cited in its field, and when its key works
+                    appeared. It stands in for Lakatos’s idea of a progressive
+                    research programme, one that keeps producing new results;
+                    his own test, novel predictions, is not measured.
+                </li>
+            </ul>
+            <p>
+                A programme can be widely used long after its new work has
+                thinned. System dynamics kept three fifths of its peak uptake in
+                2024, while its generativity stood at a fifth of its peak.
+                Generativity is the leading measure: the lifecycle is dated by
+                it.
+            </p>
+
+            <h3>The data</h3>
+            <p>
+                The literature comes from{" "}
+                <a href="https://openalex.org/">OpenAlex</a>, an open index of
+                scholarly works and their citations.
+            </p>
+            <ul>
+                <li>
+                    <strong>Publications</strong> are the works whose title or
+                    abstract matches a search query written for the programme.
+                    The query combines the programme’s name with a few
+                    distinctive phrases and excludes namesakes. Generic phrases
+                    such as “complex systems” count only together with a second
+                    term. The query for Catastrophe Theory, for example, matches
+                    “catastrophe theory” and the named catastrophes, such as the
+                    cusp, but not “error catastrophe”, a theory of ageing. Where
+                    two queries were bound to find the same works, the shared
+                    works count for the programme whose subject they are:
+                    complex adaptive systems in organisations, leadership and
+                    health care count for Complexity &amp; Organisation, not for
+                    Complex Adaptive Systems. A matched work among the most
+                    cited tenth of its year and subfield counts ten times.
+                </li>
+                <li>
+                    <strong>Canon uptake</strong> counts the works that cite the
+                    programme’s key works – its canon – whatever words they use.
+                    A paper that builds on Prigogine without saying
+                    “self-organisation” still counts. The canon is a list of its
+                    own, taken from histories of the field and from the works
+                    the maps showed when it was first compiled.
+                </li>
+                <li>
+                    <strong>Books</strong> are counted by how often a few
+                    defining phrases appear in the English Google Books Ngram
+                    corpus.
+                </li>
+                <li>
+                    <strong>Institutions and events</strong> are dedicated
+                    institutes, journals, societies, conferences and degree
+                    programmes, each dated from a cited source.
+                </li>
+            </ul>
+            <p>
+                Every query is tested on samples of the works it finds. A Claude
+                agent judged each sampled work from its title and abstract under
+                a written set of rules, and each verdict is stored with its
+                reason.
+            </p>
+            <ul>
+                <li>
+                    <strong>Precision</strong> is the share of matches that are
+                    really about the programme. Random samples from three eras
+                    are judged. Queries that do poorly are rewritten and judged
+                    again.
+                </li>
+                <li>
+                    <strong>Recall</strong> is the share of the programme’s key
+                    works that the query finds. It is often low, because
+                    founding works often come before their field’s vocabulary:
+                    Lorenz’s “Deterministic Nonperiodic Flow” never says chaos.
+                    Canon uptake makes up for this.
+                </li>
+                <li>
+                    <strong>Core or application.</strong> Samples of the most
+                    cited matches are sorted into core work, which develops the
+                    programme’s theory, methods or understanding of itself;
+                    applications of it to another field’s questions; and false
+                    matches.
+                </li>
+                <li>
+                    <strong>The early years.</strong> Many early matches are
+                    misdated or off-topic. So the works matched before a
+                    programme’s start and in its first ten years are judged one
+                    by one, or in samples where there are many. For four
+                    programmes whose start has since moved later – chaos theory,
+                    phase transitions, catastrophe theory and cellular automata
+                    – the first ten years were counted from the earlier start.
+                    The judgements correct only the years they cover; the rest
+                    of the decade uses the era’s samples. All but three matches
+                    before a programme’s start, from 1925 on, are judged. Of
+                    these 891 works, 616 are false matches and 249 precursors;
+                    both are removed from the counts. The few precursors that
+                    the programme’s own works cite are drawn as its ancestors.
+                    The other 26 are the programme’s own work or applications,
+                    and stay in.
+                </li>
+            </ul>
+
+            <h3>From counts to indices</h3>
+            <p>
+                Raw counts are distorted in known ways. Each correction below
+                removes one distortion; the <a href="#limits">limits</a> section
+                lists what remains.
+            </p>
+            <dl>
+                <dt>Fields differ in size</dt>
+                <dd>
+                    Publications are counted per million works of the
+                    programme’s home fields in that year.
+                </dd>
+                <dt>The literature grows</dt>
+                <dd>
+                    Citing works are counted per million works published that
+                    year, so recent decades do not dwarf the 1950s by volume
+                    alone.
+                </dd>
+                <dt>Reference lists grow longer</dt>
+                <dd>
+                    Citing works are divided by the average length of reference
+                    lists that year, since longer lists alone raise the count.
+                </dd>
+                <dt>Old works lack abstracts</dt>
+                <dd>
+                    OpenAlex has abstracts for far more recent works than old
+                    ones. Matches found only in an abstract are divided by the
+                    share of the programme’s own title matches that have an
+                    abstract that year, compared with 2000–2020. Where a year
+                    has few title matches, the common curve of all programmes is
+                    used.
+                </dd>
+                <dt>Searches catch false matches</dt>
+                <dd>
+                    Counts are multiplied by the share judged relevant in their
+                    era. The years judged one by one use their own judgements,
+                    and matches before a programme’s start that are false or
+                    precursors are removed.
+                </dd>
+                <dt>
+                    “Most cited” means little where most items are never cited
+                </dt>
+                <dd>
+                    A work counts as among the most cited when its citations
+                    reach the top tenth of the articles with a reference list in
+                    its year and subfield. Where a subfield has too few such
+                    articles in a year, the threshold comes from its field or
+                    from all articles, scaled by the subfield’s own ratio to it
+                    in 1990–2005. A book chapter or conference paper is compared
+                    with works of its own type, whose threshold lies at about a
+                    quarter of the articles’. A work in another language is
+                    compared with articles in its own language.
+                </dd>
+                <dt>One famous work can dominate</dt>
+                <dd>
+                    No key work may make up more than a quarter of a programme’s
+                    citations, and a canon work among the most cited matches
+                    counts once, in the canon.
+                </dd>
+                <dt>Different measures have different units</dt>
+                <dd>
+                    Each measure is divided by its average over a period in
+                    which all are reliable, so works, citations and book counts
+                    can be averaged. These averages are fixed numbers, taken
+                    once over the 50 programmes the map held on 22 October 2026,
+                    as is the common curve of abstract coverage. Adding or
+                    removing a programme therefore changes no other programme’s
+                    curves or dates.
+                </dd>
+                <dt>The early record is thin</dt>
+                <dd>
+                    Early publications and citations count less, least before
+                    1955 and fully only from 1985. Books drop out after 2022,
+                    where the book corpus ends.
+                </dd>
+                <dt>Yearly counts are noisy</dt>
+                <dd>
+                    The series are smoothed over nine years, four either side,
+                    and most of the counts behind them are first smoothed over
+                    five years. A date read from them is good to a few years.
+                </dd>
+                <dt>The last years are incomplete</dt>
+                <dd>The series stop at {importance.last}.</dd>
+            </dl>
+            <p>
+                <strong>Uptake</strong> is then a weighted average of
+                publications, canon uptake and books. Institutions and events
+                raise it by at most half: they never create uptake where there
+                is none, because institutions outlive their programme’s
+                productive years.
+            </p>
+            <p>
+                <strong>Generativity</strong> has two parts. The larger (70 %)
+                is the programme’s most cited works, counting only the share
+                judged core work, since applications are uptake. The smaller (30
+                %) is the years in which its canon’s works appeared. The weight
+                between the two is fixed, set by a reference set of 50
+                programmes, not by whichever programmes are on the map. Every
+                programme but one has 8 to 17 canon works from its own years,
+                whatever its size, so the canon years add a similar amount to
+                each. Ecological Economics has 4, because three of its founding
+                books, from 1971 to 1987, are older than the programme. Some
+                programmes have few core works among their most cited: small
+                ones, and large ones whose most cited works are mostly
+                applications. For them the canon years make up most of
+                generativity, and the curve shows mainly when their key works
+                appeared. For 35 of the 50 programmes, the canon years give more
+                than half of generativity at its highest value. (That is why the
+                end is read from the most cited core works alone, see below.)
+            </p>
+
+            <h3>Dating a lifecycle</h3>
+            <p>
+                The start, peak and end of a programme summarise its measured
+                lifecycle in a few years. Each is read from the measurement by a
+                fixed rule, with a range for how far it could move:
+            </p>
+            <ul>
+                <li>
+                    The <strong>start</strong> is the founding work’s year from
+                    the histories. It stands as long as the earliest year the
+                    measured emergence could fall in – the first year in which
+                    generativity reaches a tenth of its highest value and stays
+                    there for five years – lies no more than five years after
+                    it.
+                </li>
+                <li>
+                    The <strong>peak</strong> is the period around the highest
+                    value in which generativity stays at 70 % of it or more.
+                </li>
+                <li>
+                    The <strong>end</strong> is read from one count only: the
+                    programme’s core works among the most cited, per million
+                    works of its home fields. A programme has ended once that
+                    count has stayed below a third of its best ten-year average
+                    for five years, and is ongoing while its last five measured
+                    years average a third or more. By default the end year lies
+                    within five years of the last year the count stood at a
+                    third.
+                </li>
+            </ul>
+            <p>
+                The ranges come from measuring again with one key work left out
+                at a time – one work more or less moves the emergence or the
+                peak by three years or more for 20 of the 50 programmes – and
+                from drawing the judged samples and yearly counts again 200
+                times. Where a programme’s measurement is unsure or rests on
+                fewer than about one such work a year, its record is set to the
+                year inside the range closest to the date its sources give.
+                Three programmes depart from the end rule, each with its reason
+                recorded. Gaia theory is ongoing, because new work entered it
+                after the years its few counts give. Complexity economics is
+                ongoing, because work continues in reviews and books that the
+                counts miss, and part of its later work is counted under
+                econophysics. Second-order cybernetics ends in 1985: its counts
+                rise only from the 1990s, when the name spread retrospectively,
+                and so measure its later uptake more than its generative phase.
+            </p>
+            <p>
+                Key works older than a programme’s start, and the few judged
+                precursors its own works cite, are its{" "}
+                <strong>ancestors</strong>: part of its lineage, but not of its
+                own output. Influences dated no later than three years after a
+                programme’s start are its <strong>founders</strong>.
+            </p>
+
+            <h2 id="agreement">{SECTIONS.agreement}</h2>
+            <p>
+                Where the measured data and the editorial record can be
+                compared, they agree or disagree as follows.
+            </p>
+            <ul>
+                <li>
+                    <strong>Starts.</strong> Every programme’s founding work, as
+                    the histories give it, fits its measured emergence: none
+                    lies more than five years before the earliest year the
+                    emergence could fall in.
+                </li>
+                <li>
+                    <strong>Ends.</strong> {programmes.length - 3} of the{" "}
+                    {programmes.length} programmes end where the measured rule
+                    puts them; three depart, each for the reason given above.
+                </li>
+                <li>
+                    <strong>Influence strengths.</strong> Citations pick out the
+                    strongest influences clearly but barely order the middle of
+                    the scale: when the editorial ratings were first set against
+                    citation reach, across 79 influences between programmes,
+                    their rank correlation was 0.15. That is why each strength
+                    combines the measurement with a judgement.
+                </li>
+                <li>
+                    <strong>Families.</strong> Measured by which programmes’ key
+                    works are cited together and which topics their literatures
+                    share, the seven families group the programmes far better
+                    than chance: 15 to 19 standard deviations above random
+                    groupings of the same sizes, and 76 to 83 % of the best
+                    grouping a clustering algorithm finds. The literature alone
+                    forms four or five groups; the seven I kept also reflect
+                    conceptual connections or differences, lineages in the
+                    historical record, or a rule that uses influence strength to
+                    place programmes.
+                </li>
+                <li>
+                    <strong>Works.</strong> For 150 of the 168 landmark works of
+                    a programme, the works citing them lean most to that
+                    programme or to a paradigm the work is linked to. Four
+                    landmark works – one of a programme and three of disciplines
+                    – lean clearly to another family; three of them are older
+                    than the programme they lean to.
+                </li>
+                <li>
+                    <strong>Judging.</strong> Two judging agents’ shares of core
+                    work differ by up to about 13 percentage points, mostly
+                    because they draw the line between core work and application
+                    differently.
+                </li>
+            </ul>
+
+            <h2 id="limits">{SECTIONS.limits}</h2>
+            <p>
+                Each limit below comes with what is done about it, if anything,
+                and what remains.
+            </p>
+            <dl>
+                <dt>OpenAlex is thin before the 1960s</dt>
+                <dd>
+                    Early publications and citations count less, the early
+                    decades rely more on books, key works and events, and early
+                    matches are judged one by one. The early parts of the curves
+                    are still rougher than the later ones.
+                </dd>
+                <dt>The literature counted is mostly English</dt>
+                <dd>
+                    Where another language accounts for a tenth or more of a
+                    programme’s literature, its own terms are searched and
+                    judged against works in that language: German for Social
+                    Systems Theory and Second-order Cybernetics, and French,
+                    Spanish and Portuguese for Complex Thought. Other programmes
+                    are measured in English only, and some key works, such as
+                    Bogdanov’s <em>Tectology</em>, could not be found in
+                    OpenAlex.
+                </dd>
+                <dt>Searches miss works and catch false ones</dt>
+                <dd>
+                    Precision is judged in samples, canon uptake counts citing
+                    works whatever their words, and matches in abstracts are
+                    corrected so that old and new works can be compared. A
+                    programme whose vocabulary is generic is still measured less
+                    precisely.
+                </dd>
+                <dt>
+                    The line between core work and application is a judgement
+                </dt>
+                <dd>
+                    It is drawn under written rules, in samples from each era.
+                    Two judging agents differed by up to about 13 points in the
+                    share of core work, which shifts the level of generativity
+                    more than its shape.
+                </dd>
+                <dt>Small programmes have few works to count</dt>
+                <dd>
+                    Small programmes – Complexity Sociology, Basal Cognition and
+                    Cynefin, with 135 to 355 matched works each since their
+                    start – are measured noisily. Their dates follow the same
+                    rules, with wider ranges, and the strengths of the
+                    influences into them rest mostly on the literature.
+                </dd>
+                <dt>Umbrella programmes score low in generativity</dt>
+                <dd>
+                    Much of complexity science’s own work is counted under its
+                    offshoots, such as network science. Nothing corrects for
+                    this; the maps show the offshoots as its descendants.
+                </dd>
+                <dt>Institutions are shared in fixed proportions</dt>
+                <dd>
+                    Several institutions moved from one programme to another
+                    over time; the measurement splits each one the same way
+                    throughout, and nothing corrects for this yet.
+                </dd>
+                <dt>Bibliographic records contain errors and change</dt>
+                <dd>
+                    A record can merge two works, be dated by a reprint, or
+                    disappear. In November 2026 a screen flagged the canon
+                    records most likely to belong to other works, a Claude agent
+                    checked each of them, and the wrong ones were removed or
+                    replaced; excluded records that OpenAlex has since changed
+                    are followed up. Some errors surely remain.
+                </dd>
+                <dt>Histories under-credit some people</dt>
+                <dd>
+                    Histories of science under-credit women and others outside
+                    the field’s centres. I try to correct for this when choosing
+                    people and works, but omissions surely remain.
+                </dd>
+                <dt>The scope is one tradition</dt>
+                <dd>
+                    The maps cover complexity as Western science developed it.
+                    Other traditions appear only where they influenced it.
+                </dd>
+            </dl>
+
+            <h2 id="timeline">{SECTIONS.timeline}</h2>
+            <p>
+                The timeline draws the {programmes.length} research programmes
+                as bands flowing through time, from left to right. The
+                disciplines are not drawn. Selecting a band, an influence or a
+                person fades the rest by how far it lies from the selection.
+            </p>
+            <Shot
+                name="timeline"
+                width={680}
+                height={580}
+                alt="The whole timeline: bands coloured by family, flowing from the 1920s on the left to the 2020s on the right, with thinner strands leaving some bands and joining others."
+            >
+                The whole timeline at a glance. Each colour is a family.
+            </Shot>
+            <p>
+                A <strong>band</strong> is a thin thread until the programme’s
+                measured emergence, and its height then follows the programme’s
+                uptake year by year. After the programme’s end the band runs on
+                while its uptake or generativity stays at 15 % of its maximum or
+                more, then tapers away. The heights level off at both ends of
+                the scale, so the largest programmes do not overwhelm the rest,
+                and every band stays thick enough for its name. A thread leads
+                into a band from its ancestors, with their works marked on it.
+            </p>
+            <p>
+                The timeline has two readings, chosen under Show.{" "}
+                <strong>Shape and shade</strong>, the default, colours a band
+                darker the closer the programme is to its own generative peak,
+                so a small programme at its peak looks as vigorous as a large
+                one.
+            </p>
+            <Shot
+                name="shade"
+                width={680}
+                height={400}
+                alt="A detail of the timeline in shape and shade: bands of different heights whose colour deepens where the programme is most generative, with strands passing between them and small round marks for works."
+            >
+                Shape and shade: height is uptake, depth of colour is
+                generativity relative to the programme’s own peak.
+            </Shot>
+            <p>
+                <strong>Core and halo</strong> draws the same band as a pale
+                halo with a solid core inside it. The core’s share of the band
+                is the share of the programme’s literature that is core work
+                among the most cited, drawn in proportion so that a share of a
+                quarter or more fills the band. A programme whose literature is
+                mostly use and application has a thin core.
+            </p>
+            <Shot
+                name="halo"
+                width={680}
+                height={400}
+                alt="The same detail in core and halo: each band is a pale halo with a darker core of varying thickness inside it."
+            >
+                Core and halo: the core shows how much of the literature is new
+                core work of note.
+            </Shot>
+            <p>
+                <strong>Strands</strong> are the influences of strength 6 and
+                up, as wide as their strength. A strand leaves its source a few
+                years before the influence’s year and joins its target a few
+                years after it, or at the target’s start for a founder. In shape
+                and shade, where a strand crosses another band, it is drawn over
+                the band where the strand’s colour is the more intense, and
+                under it where the band’s is; in core and halo, strands run over
+                the pale halos and under the cores. Weaker influences, those
+                with no room to leave their source, and those between
+                neighbouring bands too close for a strand to cross the gap, are
+                drawn as <strong>thin lines</strong> from border to border,
+                shown only when one of their programmes is selected or hovered.{" "}
+                <strong>Works and events</strong> are marks inside their band at
+                their year; selecting a band labels its works.
+            </p>
+            <Shot
+                name="selection"
+                width={680}
+                height={440}
+                alt="A selected band at full strength with the strands that join it to its neighbours, while unrelated bands are faded, and the labels of its works beside their marks."
+            >
+                A selected programme: its influences stay at full strength, the
+                rest fades, and its works are labelled.
+            </Shot>
+            <p>
+                The <strong>order of the bands</strong>, from top to bottom, is
+                computed. A search looks for the one order, kept for all years,
+                in which strands cross the fewest bands, programmes with many
+                influences sit near the programmes they influence, linked
+                programmes stay close, a programme that grew out of another (an
+                Evolution) starts beside it, and a source that shaped a
+                programme at its start counts three times as much as one that
+                came ten years later or more, since an early source shapes a
+                programme more. A second step then sets each band’s height on
+                the page year by year, keeping gaps between bands and the curves
+                gentle. Strands leaving the same side of one band at about the
+                same time nest: the one travelling farther leaves first, so they
+                do not cross. The order is fixed once found, so the timeline
+                keeps its shape when the data change a little.
+            </p>
+            <p>
+                The timeline needs Chrome 111, Edge 111, Safari 16.2, Firefox
+                113 or a later version, for its colours.
+            </p>
+
+            <h2 id="network">{SECTIONS.network}</h2>
+            <p>
+                The network view draws the paradigms and their influences in
+                three dimensions. Each programme is a sphere sized by its
+                significance, and each influence a link that narrows from source
+                to target. The layout is computed once, with linked paradigms
+                pulled together and all others pushed apart. Under Show, the
+                disciplines can be added, each a transparent balloon around a
+                small core, and with them their influences, so that all{" "}
+                {model.relationships.length} are shown; so can the people, drawn
+                beside the paradigms they worked in. Each kind of influence can
+                be hidden. The view needs WebGL.
+            </p>
+            <Shot
+                name="network"
+                width={680}
+                height={510}
+                alt="The network view: coloured spheres of different sizes for the programmes, joined by tapering links, with each programme's name beside its sphere."
+            >
+                The network view. Drag to turn it, scroll or pinch to zoom.
+            </Shot>
+
+            <h2 id="lifecycles">{SECTIONS.lifecycles}</h2>
+            <p>
+                The Lifecycles view gives each of the {programmes.length}{" "}
+                research programmes a panel of its own, on one time axis from{" "}
+                {importance.years[0]} to {importance.last}, the last year
+                measured. The solid line is uptake, the dashed line
+                generativity; the shaded band is the peak stated in the data,
+                and ticks below the baseline mark the programme’s first and last
+                years, so the record can be read against the measurement.
+                Selecting a programme outlines its panel and marks its works and
+                events below its baseline at their years. The panels start in
+                one column per family, ordered by first year; the tools above
+                the view group them by decade or not at all, sort them by either
+                peak, by the uptake kept today or by name, and fit them into one
+                column per group, one row per group or lines.
+            </p>
+            <p>
+                The lines can be read on two scales.{" "}
+                <strong>Relative to peak</strong>, the default, draws each line
+                against its own highest value up to {importance.last}. Every
+                programme fills its panel, which shows the shape and timing of
+                its life – when it emerged, peaked and declined, and whether its
+                uptake outlasted its generativity – but not its size.
+            </p>
+            <Shot
+                name="lifecycles-peak"
+                width={680}
+                height={362}
+                alt="Two rows of Lifecycles panels on the relative scale: in each, a solid uptake line and a dashed generativity line rise and fall, with the peak shaded."
+            >
+                Relative to peak: the shape and timing of each programme’s life.
+            </Shot>
+            <p>
+                <strong>Works per million in its fields</strong> draws counts
+                instead: the solid line is the works matched to the programme,
+                less the share judged false matches, and the dashed line those
+                among the most cited tenth that are judged core work, both per
+                million works of the programme’s home fields. These are the
+                publications behind the two indices, without citations, books,
+                events or canon years. Both lines share one axis, so it shows
+                how large a programme’s literature is and how much of it is core
+                work of note. The axis has a square-root scale, so small values
+                are not lost at the baseline; it is labelled at its top and at a
+                quarter of its height, which is a sixteenth of the top value. In
+                the median programme, top core works peak at a twentieth of all
+                works’ peak, which the square root draws at just under a quarter
+                of the height. The home fields differ in size, so heights
+                compared across programmes are only indicative.
+            </p>
+            <Shot
+                name="lifecycles-works"
+                width={680}
+                height={362}
+                alt="The same panels on the works scale: each panel's top value printed, with a solid line for all matched works and a dashed line, much lower, for core works among the most cited."
+            >
+                Works per million in its fields: how large each literature is,
+                and how much of it is core work of note.
+            </Shot>
+            <p>
+                Because the series are smoothed, a rise or a fall is spread out,
+                and a date read from a line is good to a few years. The lines
+                stop at {importance.last}: a line that ends high may still be
+                rising or already falling.
+            </p>
+            <p>
+                In every view, the reading panel gives a paradigm’s description,
+                years, people, ideas, works and influences; an influence’s kind,
+                strength and the work that dates it; or a person’s part in each
+                paradigm.
+            </p>
+
+            <h2 id="sources">{SECTIONS.sources}</h2>
+            <p>
+                Dates and influences rest on primary works and their reference
+                lists wherever these could be read, on historical accounts (such
+                as Waldrop’s <em>Complexity</em>) and, for founding dates, on
+                the Wikipedia articles of each field. The measurements rest on
+                OpenAlex, the Google Books Ngram corpus and the pages of the
+                institutions themselves. The data files can be downloaded:{" "}
+                <a href={`${base}/data/paradigms.json`}>paradigms</a>,{" "}
+                <a href={`${base}/data/relationships.json`}>influences</a>,{" "}
+                <a href={`${base}/data/descriptions.json`}>descriptions</a>,{" "}
+                <a href={`${base}/data/people.json`}>people</a>,{" "}
+                <a href={`${base}/data/works.json`}>works</a> and the measured{" "}
+                <a href={`${base}/data/importance.json`}>
+                    uptake and generativity
+                </a>
+                . The influences file gives the work behind every influence. The
+                source code, the data and the research records behind the
+                measurements – queries, samples and their judgements, scripts
+                and notes – are on GitHub at{" "}
+                <a href="https://github.com/wowo101/maps-of-complexity">
+                    github.com/wowo101/maps-of-complexity
+                </a>
+                ; errors and suggestions can be reported there.
+            </p>
+
+            <h2 id="contributions">{SECTIONS.contributions}</h2>
+            <p>
+                The maps were researched and built with Claude, Anthropic’s AI
+                model. I directed research and development, defined the
+                information architecture and the conceptual framework, and made
+                the editorial decisions: which paradigms and families there are,
+                the rules for dating, and every case where the record departs
+                from a rule. Many of these decisions are marked as mine, with
+                their dates, in the project’s records.
+            </p>
+            <p>
+                Claude searched and read sources, drafted the data, the
+                descriptions and the biographies, wrote the OpenAlex queries,
+                ran the measurements and wrote the code. Work that needed many
+                separate judgements was given to Claude agents working under
+                written rules: judging sampled works as relevant or not and as
+                core or application, rating influences against the evidence, and
+                checking the canon’s records. Each verdict is stored with its
+                reason. Where this page says a work was judged, a Claude agent
+                judged it. Other Claude agents reviewed the data, the
+                measurements and the code independently, and the errors they
+                found were corrected. I tested, reviewed and edited the results.
+            </p>
+            <p>
+                Claude agents checked claims against publicly available sources
+                and my own research library where possible; a small number of
+                unconfirmed claims remains. Validation, just as overall
+                development of this site, will stay work in progress.
+            </p>
+            <p>
+                Linda Doyle contributed important feedback and great ideas – the
+                timeline and network views wouldn’t exist without her. But most
+                importantly she's pushed me to make this real when I was
+                stalling - in this way the whole website wouldn't exist without
+                her.
+            </p>
+            <p>
+                All descriptions should be considered drafts under review.
+                Errors are likely in a data set of this size; corrections are
+                most welcome, as{" "}
+                <a href="https://github.com/wowo101/maps-of-complexity/issues">
+                    issues on GitHub
+                </a>
+                , ideally with a source.
+            </p>
+
+            <h2 id="licences">{SECTIONS.licences}</h2>
+            <p>
+                The data – paradigms, influences, descriptions, people, works
+                and the measured indices – is in the public domain under{" "}
+                <a
+                    href="https://creativecommons.org/publicdomain/zero/1.0/"
+                    rel="license"
+                >
+                    CC0 1.0
+                </a>
+                ; attribution is welcome. The source code is published under the{" "}
+                <a href="https://www.mozilla.org/MPL/2.0/" rel="license">
+                    Mozilla Public License 2.0
+                </a>
+                , and the site’s texts, images and visual design under{" "}
+                <a
+                    href="https://creativecommons.org/licenses/by-sa/4.0/"
+                    rel="license"
+                >
+                    Creative Commons Attribution-ShareAlike 4.0
+                </a>
+                . The typefaces (Literata, Archivo) are under the SIL Open Font
+                License; d3 and three.js under the ISC and MIT licences.
+            </p>
+        </main>
+    </div>
+
+    <script>
+        import { wireTheme } from "../lib/view/theme";
+        wireTheme(
+            document.querySelector<HTMLElement>(".theme-switch")!,
+            () => {},
+        );
+        // The contents mark the section being read: the last whose heading has passed the top
+        // third of the window, and none above the first
+        const items = [
+            ...document.querySelectorAll<HTMLAnchorElement>(".method-toc a"),
+        ].map((a) => ({
+            li: a.parentElement!,
+            a,
+            h: document.querySelector<HTMLElement>(a.hash)!,
+        }));
+        let ticking = false;
+        const mark = () => {
+            ticking = false;
+            const line = innerHeight / 3;
+            const current = items
+                .filter((i) => i.h.getBoundingClientRect().top <= line)
+                .at(-1);
+            for (const i of items) {
+                const on = i === current;
+                i.li.classList.toggle("is-current", on);
+                if (on) i.a.setAttribute("aria-current", "location");
+                else i.a.removeAttribute("aria-current");
+            }
+        };
+        addEventListener(
+            "scroll",
+            () => {
+                if (!ticking) requestAnimationFrame(mark);
+                ticking = true;
+            },
+            { passive: true },
+        );
+        mark();
+    </script>
+</Base>

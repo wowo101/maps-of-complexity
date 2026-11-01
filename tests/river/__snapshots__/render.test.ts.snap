@@ -1,0 +1,39 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`the halo reading > keeps its measured geometry 1`] = `
+{
+  "closest": 5.2,
+  "cutByBox": 0,
+  "gaps": 0,
+  "offAngle": 4,
+  "offEdge": 0,
+  "shortRibbons": 42,
+  "thin": [],
+  "turningBack": [
+    "Systems Thinking",
+    "Systems Ecology",
+    "Commons & Polycentric Governance",
+  ],
+  "unlabelled": [],
+  "upAndDown": 1,
+}
+`;
+
+exports[`the shade reading > keeps its measured geometry 1`] = `
+{
+  "closest": 5.2,
+  "cutByBox": 0,
+  "gaps": 0,
+  "offAngle": 4,
+  "offEdge": 0,
+  "shortRibbons": 42,
+  "thin": [],
+  "turningBack": [
+    "Systems Thinking",
+    "Systems Ecology",
+    "Commons & Polycentric Governance",
+  ],
+  "unlabelled": [],
+  "upAndDown": 1,
+}
+`;

@@ -1,0 +1,83 @@
+/* The river's map area: as tall as the window below the sticky tools and the year axis, less the
+   axis along its foot (.river-axis-foot), scrolling both ways, the SVG at its own size (river.ts sets it) below a margin that keeps the
+   highest band clear of the top at Fit; a vertical scroll at its edge carries on into the page, a
+   horizontal one stops there (the browser would take it for a back gesture) */
+.river { position: relative; height: calc(100vh - var(--sticky-top, 0px) - 112px); min-height: 360px; max-height: calc(var(--river-height) + 56px); overflow: auto; overscroll-behavior: contain auto; touch-action: pan-x pan-y; margin-left: var(--inset); }
+/* a river narrower than its area (zoomed out to the whole of it) keeps to the area's right edge */
+.map .river svg { display: block; width: auto; height: auto; margin: 40px 0 16px auto; max-width: none; overflow: visible; touch-action: pan-y; }
+/* The year axis, in the sticky map head, clipped to the river's width and moved with its
+   horizontal scroll by river.ts */
+.river-axis-strip { height: 24px; margin-left: var(--inset); overflow: hidden; pointer-events: none; background: var(--bg); border-bottom: 1px solid var(--line); }
+.river-axis-strip svg { display: block; overflow: visible; }
+.river-axis-strip text { font-family: var(--sans); font-size: 11px; fill: var(--fg-3); }
+/* the same axis along the foot of the river's area, below its scrolling box, so the years stay in
+   view at the bottom too (river.ts writes and moves both) */
+.river-axis-foot { height: 24px; margin-left: var(--inset); overflow: hidden; pointer-events: none; background: var(--bg); border-top: 1px solid var(--line); }
+.river-axis-foot svg { display: block; overflow: visible; }
+.river-axis-foot text { font-family: var(--sans); font-size: 11px; fill: var(--fg-3); }
+
+/* Bands follow the highlight through --o; a strand's group through --og, the strongest of its own
+   opacity (0.72 at rest is full) and its two bands', which its fade mask (river.ts) scales down
+   where the strand is fainter than they are. A change is drawn at once, without a
+   fade: every frame of a fade repaints the river with its masks (a 0.15 s fade measured three
+   times the raster work and five times the main thread's of drawing the change once) */
+.priver .pbar { opacity: var(--o, 1); cursor: pointer; }
+.priver .pconn { opacity: var(--og, 1); cursor: pointer; }
+/* a lit strand comes forward over the bands (river.ts lifts it) in the colours it has at rest,
+   which its bands have where it joins them */
+/* a strand's or a weak line's fade mask (river.ts sets --fa, --fm and --fb on its gradient), drawn
+   only while it fades */
+.priver .pconn:not(.is-faded) > g[mask] { mask: none; }
+/* the fade's stops are white, so its alpha alone is its luminance: an alpha mask draws the same
+   without converting the mask's colour (a tenth less raster work on a change) */
+.priver mask[id^="river-f-"] { mask-type: alpha; }
+/* a gradient's stop of its own category carries only its share of it (svg.ts) */
+.priver stop[style^="--m"] { stop-color: color-mix(in srgb, var(--c) var(--m), var(--bg)); }
+/* a mark of an older work takes its band's colour from its group */
+.priver .pancestor { stroke: var(--bg); stroke-width: 1px; }
+.priver stop.fa, .priver stop.fm, .priver stop.fb, .priver stop.ea, .priver stop.eb { stop-color: white; }
+.priver stop.fa { stop-opacity: var(--fa, 1); }
+.priver stop.fm { stop-opacity: var(--fm, 1); }
+.priver stop.fb { stop-opacity: var(--fb, 1); }
+.priver stop.ea { stop-opacity: calc(0.75 * var(--fa, 1) + 0.25 * var(--fm, 1)); }
+.priver stop.eb { stop-opacity: calc(0.75 * var(--fb, 1) + 0.25 * var(--fm, 1)); }
+.priver .is-hidden { pointer-events: none; }
+.priver.hover-band:not(.has-selection) .plift .pconn { pointer-events: none; }
+/* a work's lines a band's hover shows take no pointer, so they neither catch a press meant for the band
+   nor turn the hover to the work */
+.priver.hover-band:not(.has-selection) .pwork-hit { pointer-events: none; }
+/* influences drawn as no strand show only while lit (a selection's or a hover's network) */
+.priver .pweak { display: none; }
+.priver .pweak.is-lit:not(.is-hidden) { display: inline; }
+.priver .pbar:focus { outline: none; }
+.priver .pbar:focus-visible .pbody { stroke: var(--fg); stroke-width: 1.5; }
+/* the decade lines take no pointer, so a press beside a band reaches it */
+.priver .paxis { pointer-events: none; }
+.priver .paxis line { stroke: var(--fg); stroke-opacity: 0.06; }
+.priver .plabel { font-family: var(--sans); font-weight: 500; pointer-events: none; fill: var(--ink); }
+/* in shape and shade a band's labels lie in a group of their own over the strands drawn over the
+   bands: the group stays opaque and the ink is blended into the surface by the band's opacity, so a
+   faded label reads as it would inside its faded band (a group faded over the faded body would
+   blend its ink into the body's colour); a hidden band's labels fade with the group, so they leave
+   no mark on what passes beneath */
+.priver .pbar.plabels:not(.is-hidden) { opacity: 1; }
+.priver .plabels:not(.is-hidden) .plabel { fill: color-mix(in srgb, var(--ink) calc(var(--o, 1) * 100%), var(--bg)); }
+/* a strand's copy over the bands it crosses over is hidden while the strand is lit: the page lifts
+   the strand itself over the bands */
+.priver .pover.is-lit { display: none; }
+.priver mask[id^="river-v-"] { mask-type: alpha; }
+/* works and events (marks styled in works.css): labels at one size, shown on the band's
+   selection, unless no place beside the mark is clear (`d`), and on the work's own hover */
+.priver .pwork-label { font-size: 9px; stroke-width: 2.5px; }
+.priver .pworks.is-focus .pwork:not([data-l~="d"]) .pwork-label { display: inline; }
+.priver .pwork { cursor: pointer; }
+/* label ink per theme, chosen at build time against what lies under the label: CONFIG.colors.text
+   (#ffffff) and CONFIG.colors.textOnLight (#1a1a2e); with no theme chosen the system's applies */
+.priver .ink-l-dark { --ink: #1a1a2e; }
+.priver .ink-l-light { --ink: #ffffff; }
+html[data-theme="dark"] .priver .ink-d-dark { --ink: #1a1a2e; }
+html[data-theme="dark"] .priver .ink-d-light { --ink: #ffffff; }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) .priver .ink-d-dark { --ink: #1a1a2e; }
+  html:not([data-theme]) .priver .ink-d-light { --ink: #ffffff; }
+}

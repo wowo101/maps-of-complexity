@@ -1,0 +1,2007 @@
+{
+ "institutions": [
+  {
+   "name": "International Conference on Artificial Life (ALIFE), merged from 2018 into the annual Conference on Artificial Life",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 27,
+     "share": 1.0
+    }
+   ],
+   "founded": 1987,
+   "closed": null,
+   "country": "international",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://alife.org/conferences/conferences-isal-past/"
+   ],
+   "confidence": "high",
+   "note": "ALIFE 1 Los Alamos, 21-25 Sept 1987 (Langton); biennial ALIFE I-XV to 2016, then merged with ECAL in 2018 into the annual Conference on Artificial Life (ALIFE 2018 Tokyo onwards, still running in 2026). Counted as one continuing series."
+  },
+  {
+   "name": "European Conference on Artificial Life (ECAL)",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 27,
+     "share": 1.0
+    }
+   ],
+   "founded": 1991,
+   "closed": 2018,
+   "country": "Europe",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://alife.org/conferences/conferences-isal-past/",
+    "https://alife.org/about/"
+   ],
+   "confidence": "high",
+   "note": "1st ECAL Paris, 11-13 Dec 1991; biennial to ECAL 2017 Lyon; merged with ALIFE into the annual ISAL conference from 2018 (closed then, the merged series continues under ALIFE). Independent of ISAL before 2011."
+  },
+  {
+   "name": "International Society for Artificial Life (ISAL)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 27,
+     "share": 1.0
+    }
+   ],
+   "founded": 2001,
+   "closed": null,
+   "country": "international",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://alife.org/about/"
+   ],
+   "confidence": "high",
+   "note": "Founded May 2001 (articles of association dated 9 May 2001); publishes Artificial Life (MIT Press) and runs the annual conference."
+  },
+  {
+   "name": "Artificial Life (journal)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 27,
+     "share": 1.0
+    }
+   ],
+   "founded": 1993,
+   "closed": null,
+   "country": "US",
+   "issn": "1064-5462",
+   "publisher": "MIT Press",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Artificial_Life_(journal)",
+    "https://alife.org/about/"
+   ],
+   "confidence": "high",
+   "note": "Established 1993; official journal of ISAL. Online ISSN 1530-9185."
+  },
+  {
+   "name": "Adaptive Behavior (journal)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 27,
+     "share": 0.8
+    },
+    {
+     "id": 29,
+     "share": 0.2
+    }
+   ],
+   "founded": 1992,
+   "closed": null,
+   "country": "UK/US",
+   "issn": "1059-7123",
+   "publisher": "MIT Press (to c. 2000s), SAGE Publications",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Adaptive_Behavior_(journal)"
+   ],
+   "confidence": "medium",
+   "note": "Established 1992; official journal of the International Society for Adaptive Behavior. Animat research is ALife's behavioural wing (0.8); a share to enactivism (0.2) for its sensorimotor and enactive-robotics strand (current editor Tom Froese). Online ISSN 1741-2633."
+  },
+  {
+   "name": "Simulation of Adaptive Behavior conference (SAB, From Animals to Animats)",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 27,
+     "share": 0.8
+    },
+    {
+     "id": 29,
+     "share": 0.2
+    }
+   ],
+   "founded": 1990,
+   "closed": null,
+   "country": "international",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "http://conferences.visionbib.com/2004/sab-7-04-call.html",
+    "https://sab2024.socsci.uci.edu"
+   ],
+   "confidence": "medium",
+   "note": "SAB'04 (Los Angeles) was the eighth, organised by ISAB; the biennial series therefore began in 1990 (Paris). SAB 2024 Irvine was the 17th. Shares as for Adaptive Behavior. The 1990 start is inferred from the numbering, not read at a source naming Paris 1990."
+  },
+  {
+   "name": "International Symposium on Artificial Life and Robotics (AROB)",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 27,
+     "share": 1.0
+    }
+   ],
+   "founded": 1996,
+   "closed": null,
+   "country": "Japan",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://isarob.org/symposium/past_events",
+    "https://isarob.org/symposium/"
+   ],
+   "confidence": "high",
+   "note": "Founded 1996 with Japanese ministry support, annual, mostly at Beppu; the 32nd is January 2027. Scope is artificial life together with robotics and soft computing broadly, so dedication to ALife proper is partial."
+  },
+  {
+   "name": "Artificial Life and Robotics (journal)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 27,
+     "share": 1.0
+    }
+   ],
+   "founded": 1997,
+   "closed": null,
+   "country": "Japan",
+   "issn": "1433-5298",
+   "publisher": "Springer (for the International Society of Artificial Life and Robotics)",
+   "sources": [
+    "https://isarob.org/journal/",
+    "https://api.openalex.org/works?filter=primary_location.source.id:S104439334&group_by=publication_year"
+   ],
+   "confidence": "medium",
+   "note": "Journal of the AROB symposium society; OpenAlex counts its regular output from 1997 (one stray 1995 record), vol. 31 in 2026. Broad scope (robotics, soft computing, chaos), so dedication to ALife is partial; online ISSN 1614-7456."
+  },
+  {
+   "name": "Workshops on Open-Ended Evolution (OEE1-OEE4)",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 27,
+     "share": 1.0
+    }
+   ],
+   "founded": 2015,
+   "closed": 2021,
+   "country": "international",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.tim-taylor.com/paper-details/taylor2016openended.html"
+   ],
+   "confidence": "medium",
+   "note": "OEE1 at ECAL 2015 York, OEE2 at ALIFE XV Cancun 2016, OEE4 at ALIFE 2021; the 2021 edition is the last verified, so closed is the last seen edition, not a documented end."
+  },
+  {
+   "name": "Journal of Cellular Automata",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 26,
+     "share": 1.0
+    }
+   ],
+   "founded": 2006,
+   "closed": null,
+   "country": "US",
+   "issn": "1557-5969",
+   "publisher": "Old City Publishing",
+   "sources": [
+    "https://www.oldcitypublishing.com/journals/jca-home/"
+   ],
+   "confidence": "high",
+   "note": "Volume 1 (2006) to present; editor-in-chief Andrew Adamatzky; online ISSN 1557-5997. OpenAlex indexes it well only to 2019 (one record a year after), so its yearly output needs another source."
+  },
+  {
+   "name": "ACRI, International Conference on Cellular Automata for Research and Industry",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 26,
+     "share": 1.0
+    }
+   ],
+   "founded": 1994,
+   "closed": null,
+   "country": "Europe",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://staff.icar.cnr.it/spezzano/acri94.html",
+    "https://acri2022.unige.ch"
+   ],
+   "confidence": "high",
+   "note": "ACRI'94 Rende (proceedings ENEA, eds Di Gregorio and Spezzano); biennial; the 15th in Geneva 2022, the 16th in Florence 2024 (LNCS 14978)."
+  },
+  {
+   "name": "AUTOMATA, International Workshop on Cellular Automata and Discrete Complex Systems (IFIP WG 1.5)",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 26,
+     "share": 1.0
+    }
+   ],
+   "founded": 1995,
+   "closed": null,
+   "country": "international",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.oldcitypublishing.com/?p=4874",
+    "https://fg-afs.gi.de/veranstaltung/the-25th-international-workshop-on-cellular-automata-and-discrete-complex-systems"
+   ],
+   "confidence": "high",
+   "note": "AUTOMATA 2009 was the fifteenth and AUTOMATA 2019 the 25th, so annual from 1995; annual event of IFIP Working Group 1.5 (Cellular Automata and Discrete Complex Systems)."
+  },
+  {
+   "name": "NKS Summer School, later Wolfram Summer School",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 26,
+     "share": 1.0
+    }
+   ],
+   "founded": 2003,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://education.wolfram.com/summer-school/alumni/"
+   ],
+   "confidence": "low",
+   "note": "Class archives run 2003-2026 and alumni still call it the NKS Summer School. Founded to teach A New Kind of Science; its later editions cover Wolfram technology broadly, and the year its focus drifted from NKS was not verified, so dedication after the early 2010s is doubtful."
+  },
+  {
+   "name": "Journal of Artificial Societies and Social Simulation (JASSS)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 11,
+     "share": 1.0
+    }
+   ],
+   "founded": 1998,
+   "closed": null,
+   "country": "UK",
+   "issn": "1460-7425",
+   "publisher": "University of Surrey (self-published, open access)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nigel_Gilbert",
+    "https://www.jasss.org/about.html",
+    "https://api.openalex.org/works?filter=primary_location.source.id:S131312518&group_by=publication_year"
+   ],
+   "confidence": "high",
+   "note": "Launched 1998 by Nigel Gilbert, editor to 2014; OpenAlex counts output from 1998 (10 items) to 2026."
+  },
+  {
+   "name": "European Social Simulation Association (ESSA)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 11,
+     "share": 1.0
+    }
+   ],
+   "founded": 2003,
+   "closed": null,
+   "country": "Europe",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.essa.eu.org/",
+    "https://essa.eu.org/?p=318"
+   ],
+   "confidence": "medium",
+   "note": "Its homepage says the association rests on a manifesto signed by social-simulation researchers and dates it to 1993, which does not fit the 2003 first conference and is unresolved; first ESSA conference Groningen, 18-21 Sept 2003. Founded set to 2003, the first conference; a PhilPapers record seen in search results gives 2002."
+  },
+  {
+   "name": "SimSoc / ESSA conferences / Social Simulation Conference (SSC)",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 11,
+     "share": 1.0
+    }
+   ],
+   "founded": 1992,
+   "closed": null,
+   "country": "Europe",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://essa.eu.org/event-type/conference"
+   ],
+   "confidence": "high",
+   "note": "ESSA traces its annual conference series to the first SimSoc conference (Guildford 1992) and the first ICSS&SS (Cortona 1997); ESSA conferences from 2003; renamed Social Simulation Conference from 2014; SSC 2026 announced. Early SimSoc meetings were irregular."
+  },
+  {
+   "name": "Centre for Research in Social Simulation (CRESS), University of Surrey",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 11,
+     "share": 1.0
+    }
+   ],
+   "founded": 1997,
+   "closed": null,
+   "country": "UK",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nigel_Gilbert",
+    "https://cress.soc.surrey.ac.uk/"
+   ],
+   "confidence": "medium",
+   "note": "Founded by Nigel Gilbert in 1997 (Wikipedia, citing Surrey); the centre's own site states its agent-based-modelling remit but no founding year."
+  },
+  {
+   "name": "Computational Social Science Society of the Americas (CSSSA; CSSS, formerly NAACSOS)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 11,
+     "share": 0.8
+    },
+    {
+     "id": 49,
+     "share": 0.2
+    }
+   ],
+   "founded": 2009,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://forum.comses.net/t/computational-social-science-society/1863",
+    "https://www.uni-kassel.de/forschung/en/cesr/research-projects/wcss.html"
+   ],
+   "confidence": "medium",
+   "note": "CSSS registered in Washington DC on 16 Dec 2009 as successor of NAACSOS, decided at NAACSOS's last meeting; later CSSSA, annual conference. NAACSOS (North American Association for Computational Social and Organizational Sciences) was active from the early 2000s; its founding year was not verified, so the predecessor is not counted. Its scope is computational social science centred on agent-based models (0.8), with a share to complexity sociology (0.2)."
+  },
+  {
+   "name": "World Congress on Social Simulation (WCSS)",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 11,
+     "share": 1.0
+    }
+   ],
+   "founded": 2006,
+   "closed": null,
+   "country": "international",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.uni-kassel.de/forschung/en/cesr/research-projects/wcss.html"
+   ],
+   "confidence": "medium",
+   "note": "WCSS 2010 (Kassel) was the third, sponsored jointly by ESSA, CSSS and PAAA; biennial, so the first was 2006. Later editions and whether it continues were not checked; closed left null."
+  },
+  {
+   "name": "International Workshop on Active Inference (IWAI)",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 12,
+     "share": 0.9
+    },
+    {
+     "id": 16,
+     "share": 0.1
+    }
+   ],
+   "founded": 2020,
+   "closed": null,
+   "country": "international",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://iwaiworkshop.github.io/"
+   ],
+   "confidence": "high",
+   "note": "IWAI 2026 (Madrid, 14-16 Oct) is the 7th, so annual from 2020. Its call names Bayesian-brain research as one of its streams, hence a 0.1 share to 16."
+  },
+  {
+   "name": "Active Inference Institute (formerly Active Inference Lab)",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 12,
+     "share": 1.0
+    }
+   ],
+   "founded": 2022,
+   "closed": null,
+   "country": "US (online)",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://activeinferenceinstitute.substack.com/p/actinflab-june-2022-newsletter-with"
+   ],
+   "confidence": "medium",
+   "note": "In June 2022 the Active Inference Lab announced it was becoming the Active Inference Institute; first board elected October 2022 (search result, newsletter not fetched). The Lab existed before (from about 2020/2021, not verified), so 2022 is a conservative start. An online, volunteer-run organisation, not a university institute."
+  },
+  {
+   "name": "Applied Active Inference Symposium (Active Inference Institute)",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 12,
+     "share": 1.0
+    }
+   ],
+   "founded": 2021,
+   "closed": null,
+   "country": "online",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.hackernoon.com/exploring-the-spatial-web-protocol-at-the-4th-annual-applied-active-inference-symposium"
+   ],
+   "confidence": "medium",
+   "note": "The 4th annual symposium was held 13-15 Nov 2024, so the first was 2021 (inferred from the numbering)."
+  },
+  {
+   "name": "Escuela Matríztica (Instituto de Formación Matríztica), Santiago",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 29,
+     "share": 1.0
+    }
+   ],
+   "founded": 2000,
+   "closed": null,
+   "country": "Chile",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://matriztica.org/"
+   ],
+   "confidence": "high",
+   "note": "Founded 2000 by Humberto Maturana and Ximena Dávila; teaches their cultural biology (biología-cultural), the later development of autopoiesis. A training and outreach school rather than a research institute."
+  },
+  {
+   "name": "Phenomenology and the Cognitive Sciences (journal)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 29,
+     "share": 1.0
+    }
+   ],
+   "dedication": 0.5,
+   "founded": 2002,
+   "closed": null,
+   "country": "Netherlands",
+   "issn": "1568-7759",
+   "publisher": "Springer (Kluwer at launch)",
+   "sources": [
+    "https://api.openalex.org/works?filter=primary_location.source.id:S187602988&group_by=publication_year"
+   ],
+   "confidence": "medium",
+   "note": "OpenAlex output from 2002 (35 items) to 2026. Its scope is phenomenology and cognitive science, where enactivism and neurophenomenology are the leading strands, but much is phenomenology off this chart; dedication 0.5 marks that. Online ISSN 1572-8676."
+  },
+  {
+   "name": "Allen Discovery Center at Tufts University (Reading and Writing the Morphogenetic Code)",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 39,
+     "share": 1.0
+    }
+   ],
+   "founded": 2016,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://allencenter.tufts.edu/",
+    "https://now.tufts.edu/2016/03/29/tufts-receives-10-million-study-life-sciences"
+   ],
+   "confidence": "high",
+   "note": "Announced 23 March 2016 by the Paul G. Allen Frontiers Group, led by Michael Levin, $10M over four years; works on bioelectric pattern memory and decision-making by cell networks."
+  },
+  {
+   "name": "Institute for Computationally Designed Organisms (ICDO), UVM and Tufts",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 39,
+     "share": 0.8
+    },
+    {
+     "id": 27,
+     "share": 0.2
+    }
+   ],
+   "founded": 2020,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://icdorgs.org/"
+   ],
+   "confidence": "low",
+   "note": "Co-directed by Bongard (UVM Morphology, Evolution & Cognition Lab) and Levin (Allen Center); its site tells its origin from the 2020 xenobot paper but gives no founding year; 2020 is the earliest date tied to it. Share to Artificial Life for the evolutionary-robotics design pipeline."
+  },
+  {
+   "name": "Dynamic Field Theory Summer School, Institut für Neuroinformatik, Bochum",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 53,
+     "share": 1.0
+    }
+   ],
+   "founded": 2009,
+   "closed": null,
+   "country": "Germany",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://ini.rub.de/news/dynamic_field_theory_summerschool_28_aug_-_1_sep_2017",
+    "https://www.gk-ev.de/events/dft-summer-school-2025-bochum-germany/"
+   ],
+   "confidence": "medium",
+   "note": "The 2017 edition was the 9th; annual, so first c. 2009 (inferred); 2025 edition held, coordinated by Gregor Schöner. Dynamic field theory is the surviving technical core of the dynamic systems approach to development, now also applied to robotics and embodied cognition."
+  },
+  {
+   "name": "Resilience Alliance",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 32,
+     "share": 1.0
+    }
+   ],
+   "founded": 1999,
+   "closed": null,
+   "country": "international",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.resalliance.org/about"
+   ],
+   "confidence": "high",
+   "note": "Established 1999, Holling among the founding members; international research network on social-ecological resilience; publishes Ecology and Society, runs an annual science meeting and co-hosts the triennial resilience conference. Kind society: a membership research network rather than a single institute."
+  },
+  {
+   "name": "Conservation Ecology, renamed Ecology and Society (journal)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 32,
+     "share": 0.75
+    },
+    {
+     "id": 52,
+     "share": 0.15
+    },
+    {
+     "id": 43,
+     "share": 0.1
+    }
+   ],
+   "founded": 1997,
+   "closed": null,
+   "country": "Canada/US",
+   "issn": "1708-3087",
+   "publisher": "Resilience Alliance",
+   "sources": [
+    "https://www.ecologyandsociety.org/about.php",
+    "https://api.openalex.org/works?filter=primary_location.source.id:S148307540&group_by=publication_year",
+    "https://api.openalex.org/works?filter=primary_location.source.id:S149686788&group_by=publication_year"
+   ],
+   "confidence": "high",
+   "note": "Online and open access since 1997; OpenAlex holds Conservation Ecology (ISSN 1195-5449) for 1997-2003 and Ecology and Society from 2004, so the rename fell in 2003-04; count both sources. The Resilience Alliance's journal: social-ecological resilience (0.75), with Ostrom-school commons work (0.15, programme 52 in part 1) and Rockström et al. 2009's planetary-boundaries paper (0.1)."
+  },
+  {
+   "name": "Stockholm Resilience Centre",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 32,
+     "share": 0.6
+    },
+    {
+     "id": 43,
+     "share": 0.4
+    }
+   ],
+   "founded": 2007,
+   "closed": null,
+   "country": "Sweden",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.stockholmresilience.org/about-us.html"
+   ],
+   "confidence": "high",
+   "note": "Founded 2007 as a collaboration of Stockholm University and the Beijer Institute. Home of social-ecological resilience research (0.6) and of the planetary-boundaries framework (Rockström et al. 2009) (0.4)."
+  },
+  {
+   "name": "International Science and Policy Conference on the Resilience of Social and Ecological Systems (Resilience 2008, 2011, 2014, 2017)",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 32,
+     "share": 1.0
+    }
+   ],
+   "founded": 2008,
+   "closed": null,
+   "country": "international",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://swed.bio/news/resilience-frontiers-for-global-sustainability-the-resilience-2017-conference/",
+    "https://steps-centre.org/understanding-sustainability/resilience-2008-resilience-adaption-and-transformation-in-turbulent-times/",
+    "https://www.resalliance.org/about"
+   ],
+   "confidence": "medium",
+   "note": "Triennial: Stockholm April 2008, Tempe 2011, Montpellier 2014, Stockholm August 2017 (over 1000 participants). No edition after 2017 was found; the Resilience Alliance still describes the conference as triennial. If none followed, closed should be 2017."
+  },
+  {
+   "name": "Centre for Complex Systems in Transition (CST), Stellenbosch University",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 32,
+     "share": 0.5
+    },
+    {
+     "id": 48,
+     "share": 0.5
+    }
+   ],
+   "founded": 2015,
+   "closed": 2020,
+   "country": "South Africa",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www0.sun.ac.za/cst/?p=6720",
+    "https://www0.sun.ac.za/cst/?p=5408",
+    "https://www.globalresiliencepartnership.org/partner/centre-for-complex-transitions-university-of-stellenbosch-cst/"
+   ],
+   "confidence": "medium",
+   "note": "Flagship initiative 2015-2020 joining complexity thinking and sustainability science (co-directors Swilling and Biggs; Preiser's critical complexity). Succeeded by a departmental Centre for Sustainability Transitions, whose focus is sustainability transitions, so closed 2020. Shares: social-ecological resilience (Biggs) and Stellenbosch critical complexity (Cilliers's legacy, Preiser)."
+  },
+  {
+   "name": "Ecological Modelling (journal)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 38,
+     "share": 1.0
+    }
+   ],
+   "founded": 1975,
+   "closed": null,
+   "country": "Netherlands",
+   "issn": "0304-3800",
+   "publisher": "Elsevier",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ecological_Modelling",
+    "https://api.openalex.org/works?filter=primary_location.source.id:S88315673&group_by=publication_year",
+    "https://www.isemworld.org/about-isem/"
+   ],
+   "confidence": "high",
+   "note": "1975 to present, founded and edited (to 2009) by Sven Erik Jørgensen; official journal of ISEM. OpenAlex output from 1975 (31) to over 300 a year now. Systems analysis and simulation in ecology is the systems-ecology programme's method; its growth after 1995 is the modelling practice generalised beyond the programme, so the post-1995 counts overstate the programme itself."
+  },
+  {
+   "name": "International Society for Ecological Modelling (ISEM)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 38,
+     "share": 1.0
+    }
+   ],
+   "founded": 1978,
+   "closed": null,
+   "country": "international (founded in Denmark)",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.isemworld.org/about-isem/"
+   ],
+   "confidence": "high",
+   "note": "Formed in Denmark in 1978 on Jørgensen's initiative; promotes systems analysis and simulation in ecology and natural-resource management; regional chapters."
+  },
+  {
+   "name": "Institute of Radiation Ecology, then Institute of Ecology, University of Georgia",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 38,
+     "share": 1.0
+    }
+   ],
+   "dedication": 0.6,
+   "founded": 1961,
+   "closed": 2001,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.ecology.uga.edu/about/history/"
+   ],
+   "confidence": "medium",
+   "note": "Formed 1961 on the UGA campus (E. P. Odum's base), Radiation dropped from the name five years later; a school within Franklin College from 1993; merged in 2001 into the College of Environment and Design (closed then; the later Odum School of Ecology covers ecology broadly). Ecosystem ecology in the Odum tradition, but not exclusively systems ecology, hence dedication 0.6."
+  },
+  {
+   "name": "Symbiosis (journal)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 40,
+     "share": 1.0
+    }
+   ],
+   "dedication": 0.6,
+   "founded": 1985,
+   "closed": null,
+   "country": "Israel, later Netherlands",
+   "issn": "0334-5114",
+   "publisher": "Balaban Publishers, later Springer",
+   "sources": [
+    "https://api.openalex.org/works?filter=primary_location.source.id:S121779305&group_by=publication_year"
+   ],
+   "confidence": "medium",
+   "note": "OpenAlex output runs from 1985 (a block of 15 records dated 1967 is a mis-attribution); journal of the International Symbiosis Society. Covers symbiosis research of all kinds, much of it physiology and ecology of mutualisms rather than the symbiogenetic and holobiont programme, hence dedication 0.6. Online ISSN 1878-7665."
+  },
+  {
+   "name": "International Society of Endocytobiology (ISE) and its international colloquia on endocytobiology and symbiosis",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 40,
+     "share": 1.0
+    }
+   ],
+   "founded": 1980,
+   "closed": null,
+   "country": "international (German-led)",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://endocytobiology.org/",
+    "https://endocytobiology.org/colloquia/colloquium-vii-1998/comitee.html"
+   ],
+   "confidence": "medium",
+   "note": "International colloquia every three years since 1980 (Germany, USA, France, Japan, Norway, Austria, Canada); Colloquium VII in 1998. Endocytobiology is the study of intracellular symbionts and organelle origins, the serial-endosymbiosis core. The society's own founding year was not found; 1980 is the first colloquium. Margulis co-organised the 4th colloquium (Lyon 1990, per search result, not fetched)."
+  },
+  {
+   "name": "International Symbiosis Society (ISS) and its congresses",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 40,
+     "share": 1.0
+    }
+   ],
+   "dedication": 0.6,
+   "founded": 1996,
+   "closed": null,
+   "country": "international",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.bu.edu/bridge/archive/2003/02-14/symbiol.htm",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3589625/"
+   ],
+   "confidence": "low",
+   "note": "Fourth ISS congress Halifax August 2003 (president Douglas Zook); 7th Krakow 2012, dedicated to Margulis among others; 10th Lyon 2022 jointly with the 3rd holobiont conference. Founding year 1996 comes from a 2022 Symbiosis paper citing Richardson 2011, seen only as a search snippet; earliest fetched evidence is 2003. Dedication 0.6 as for the journal."
+  },
+  {
+   "name": "International Conference on Holobionts",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 40,
+     "share": 1.0
+    }
+   ],
+   "founded": 2017,
+   "closed": null,
+   "country": "international",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://genomequebec.com/en/news-and-publications/the-second-international-conference-on-holobionts-will-take-place-in-montreal/",
+    "https://borea.mnhn.fr/en/node/4913"
+   ],
+   "confidence": "medium",
+   "note": "1st Paris (MNHN) 19-21 April 2017, about 200 researchers; 2nd Montreal 8-10 May 2019; 3rd Lyon July 2022 jointly with the 10th ISS congress. Editions after 2022 not checked."
+  },
+  {
+   "name": "Gaia Network (Gaia, the Society for Research and Education in Earth System Science), from 2001 the Geological Society's Earth System Science Specialist Group",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 41,
+     "share": 1.0
+    }
+   ],
+   "founded": 1998,
+   "closed": 2001,
+   "country": "UK",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.geolsoc.org.uk/science-and-policy/specialist-groups/earth-system-science-group/group-history"
+   ],
+   "confidence": "high",
+   "note": "Founded February 1998; in 2001 it continued as the Geological Society of London's specialist group on Earth System Science, which still holds annual meetings at Burlington House (Coevolution of life and the planet, Lovelock centenary 2019). Closed here at the 2001 refocus; the specialist group itself belongs mainly to Earth System Science (42, part 1), with perhaps a 0.3 share to Gaia."
+  },
+  {
+   "name": "Gaia in Oxford meetings",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 41,
+     "share": 1.0
+    }
+   ],
+   "founded": 1994,
+   "closed": 1999,
+   "country": "UK",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://gaian.systems/the-evolution-of-gaian-science/"
+   ],
+   "confidence": "medium",
+   "note": "Three meetings, 1994, 1996 and 1999, per the first-hand account of Lee Klinger (attendee); participants included Harding, Watson, Lenton, Westbroek, Kauffman, Goodwin and W. D. Hamilton."
+  },
+  {
+   "name": "Global Systems Institute, University of Exeter",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 43,
+     "share": 0.6
+    },
+    {
+     "id": 41,
+     "share": 0.2
+    },
+    {
+     "id": 42,
+     "share": 0.2
+    }
+   ],
+   "dedication": 0.7,
+   "founded": 2018,
+   "closed": null,
+   "country": "UK",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://news.exeter.ac.uk/faculty-of-environment-science-and-economy/global-systems-institute-gets-new-director/",
+    "https://news-archive.exeter.ac.uk/2018/july/title_668669_en.html"
+   ],
+   "confidence": "high",
+   "note": "Created 2018 with Tim Lenton as founding director (to 2023, then Peter Cox). Home of the Global Tipping Points conferences and reports (0.6 to 43); Lenton's Gaia work (0.2 to 41) and Earth system science (0.2 to 42, part 1). Dedication 0.7: its remit also covers sustainability solutions broadly."
+  },
+  {
+   "name": "Earth Commission (Future Earth)",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 43,
+     "share": 1.0
+    }
+   ],
+   "founded": 2019,
+   "closed": null,
+   "country": "international",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://earthcommission.org/about/"
+   ],
+   "confidence": "high",
+   "note": "Convened by Future Earth; first cohort of commissioners 2019, phase one 2019-2023 (Safe and Just Earth System Boundaries, Nature 2023), second cohort 2023, refining boundaries from 2024; partner of the Planetary Boundaries Science Initiative. A commission rather than an institute; institute is the nearest kind."
+  },
+  {
+   "name": "Global Tipping Points Conference, Exeter",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 43,
+     "share": 1.0
+    }
+   ],
+   "founded": 2022,
+   "closed": null,
+   "country": "UK",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://global-tipping-points.org/about-gtp/",
+    "https://global-tipping-points.org/conferences"
+   ],
+   "confidence": "high",
+   "note": "First conference September 2022, second July 2025 (co-hosted by Exeter GSI, PIK and the MPI of Geoanthropology)."
+  },
+  {
+   "name": "The Anthropocene Review (journal)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 43,
+     "share": 0.5
+    },
+    {
+     "id": 42,
+     "share": 0.3
+    },
+    {
+     "id": 46,
+     "share": 0.2
+    }
+   ],
+   "founded": 2014,
+   "closed": null,
+   "country": "UK",
+   "issn": "2053-0196",
+   "publisher": "SAGE",
+   "sources": [
+    "https://api.openalex.org/works?filter=primary_location.source.id:S4210212405&group_by=publication_year"
+   ],
+   "confidence": "medium",
+   "note": "OpenAlex output from 2014 (one 2013 online-first item). Anthropocene science and humanities: the Anthropocene and Great Acceleration as framed in programme 43 (0.5), Earth system science (0.3, part 1), environmental humanities (0.2). Online ISSN 2053-020X. Founding year from OpenAlex only."
+  },
+  {
+   "name": "Anthropocene Working Group (Subcommission on Quaternary Stratigraphy)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 43,
+     "share": 1.0
+    }
+   ],
+   "dedication": 0.5,
+   "founded": 2009,
+   "closed": null,
+   "country": "international",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anthropocene_Working_Group"
+   ],
+   "confidence": "medium",
+   "note": "Established 2009 by the SQS to examine the Anthropocene as a formal unit; first in-person meeting Berlin (HKW) October 2014; 2023 proposal for a 1952 start; the SQS rejected the epoch in March 2024 (dataset) but the group continued (chair Zalasiewicz again from 2024). A working group, not a society; dedication 0.5 because stratigraphic formalisation is adjacent to, not the core of, the boundaries-and-tipping programme."
+  },
+  {
+   "name": "Human Ecology: An Interdisciplinary Journal",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 44,
+     "share": 1.0
+    }
+   ],
+   "dedication": 0.5,
+   "founded": 1972,
+   "closed": null,
+   "country": "US",
+   "issn": "0300-7839",
+   "publisher": "Plenum, later Springer",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Human_Ecology_(journal)"
+   ],
+   "confidence": "medium",
+   "note": "Established 1972 by Andrew P. Vayda, the ecological anthropologist; online ISSN 1572-9915. It broadened into human ecology generally (political ecology, ethnobiology, resource management); no dated refocus was found, so it stays open with dedication 0.5."
+  },
+  {
+   "name": "Anthropology and Environment Society (section of the American Anthropological Association)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 44,
+     "share": 0.5
+    },
+    {
+     "id": 46,
+     "share": 0.5
+    }
+   ],
+   "dedication": 0.5,
+   "founded": 1996,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://openaccess.hu/relation/539838/text"
+   ],
+   "confidence": "low",
+   "note": "Founded 1996 per Crumley as cited by Farkas; about 700 members in 2016, awards the Rappaport Prize and the Julian Steward Award. Environmental anthropology after the ecological-anthropology period: the heir of 44 and one home of multispecies work (46); much is political ecology off this chart, hence dedication 0.5."
+  },
+  {
+   "name": "Centre de Sociologie de l'Innovation (CSI), École des Mines de Paris",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 45,
+     "share": 1.0
+    }
+   ],
+   "dedicated_from": 1982,
+   "founded": 1967,
+   "closed": null,
+   "country": "France",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Centre_de_sociologie_de_l%27innovation",
+    "https://en.wikipedia.org/wiki/Centre_de_sociologie_de_l%27innovation",
+    "https://en.wikipedia.org/wiki/Bruno_Latour"
+   ],
+   "confidence": "medium",
+   "note": "Founded 1967 at the École des Mines; the home of actor-network theory (Callon, Akrich, Latour, who was there 1982-2006). Before the late 1970s it was not an ANT centre, so count it from dedicated_from 1982 (Latour's arrival; Callon's early translation work c. 1980 is the other candidate). Its current research (controversies, technical democracy, markets) continues the ANT line; CNRS unit UMR 9217."
+  },
+  {
+   "name": "médialab, Sciences Po",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 45,
+     "share": 1.0
+    }
+   ],
+   "dedication": 0.6,
+   "founded": 2009,
+   "closed": null,
+   "country": "France",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://vbn.aau.dk/da/publications/an-unexpected-journey-a-few-lessons-from-sciences-po-m%C3%A9dialabs-ex"
+   ],
+   "confidence": "high",
+   "note": "Founded 2009 by Latour with Venturini and others (Venturini, Jacomy, Meunier and Latour 2017, Big Data & Society); digital methods built on actor-network theory. Dedication 0.6: much of its later work is computational social science and digital methods without ANT."
+  },
+  {
+   "name": "AURA, Aarhus University Research on the Anthropocene (Niels Bohr professorship of Anna Tsing)",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 46,
+     "share": 1.0
+    }
+   ],
+   "founded": 2013,
+   "closed": 2018,
+   "country": "Denmark",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://anthropocene.au.dk/"
+   ],
+   "confidence": "high",
+   "note": "Funded by the Danish National Research Foundation from 1 September 2013 to 31 December 2018; trans-disciplinary multispecies Anthropocene research, source of Arts of Living on a Damaged Planet (2017) and the Patchy Anthropocene work."
+  },
+  {
+   "name": "Environmental Humanities (journal)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 46,
+     "share": 0.7
+    },
+    {
+     "id": 47,
+     "share": 0.3
+    }
+   ],
+   "dedication": 0.7,
+   "founded": 2012,
+   "closed": null,
+   "country": "Australia, later US",
+   "issn": "2201-1919",
+   "publisher": "Environmental Humanities Programme, UNSW; later Duke University Press",
+   "sources": [
+    "https://www.thomvandooren.org/about/",
+    "https://portal.issn.org/resource/ISSN/2201-1919"
+   ],
+   "confidence": "high",
+   "note": "Co-founded 2012 by Deborah Bird Rose and Thom van Dooren, the first open-access journal of the field. Multispecies and more-than-human scholarship is its centre (0.7), with new-materialist work (0.3); environmental history and ecocriticism off this chart, hence dedication 0.7."
+  },
+  {
+   "name": "COST Action IS1307 New Materialism: Networking European Scholarship on 'How Matter Comes to Matter'",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 47,
+     "share": 1.0
+    }
+   ],
+   "founded": 2014,
+   "closed": 2018,
+   "country": "Europe",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.cost.eu/actions/IS1307/",
+    "https://newmaterialism.eu/"
+   ],
+   "confidence": "high",
+   "note": "Approved 15 Nov 2013, ran 23 April 2014 to 22 April 2018. A funded European research network; society is the nearest kind."
+  },
+  {
+   "name": "Annual Conference on the New Materialisms",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 47,
+     "share": 1.0
+    }
+   ],
+   "founded": 2010,
+   "closed": null,
+   "country": "Europe",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://newmaterialism.eu/",
+    "https://revistes.ub.edu/index.php/matter/about"
+   ],
+   "confidence": "medium",
+   "note": "The 8th was in Paris, 7-9 June 2017 and the 6th in 2015, so annual from 2010 (inferred). Editions after 2017 were not checked."
+  },
+  {
+   "name": "Matter: Journal of New Materialist Research",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 47,
+     "share": 1.0
+    }
+   ],
+   "founded": 2020,
+   "closed": null,
+   "country": "Spain",
+   "issn": null,
+   "publisher": "Universitat de Barcelona",
+   "sources": [
+    "https://revistes.ub.edu/index.php/matter/issue/archive",
+    "https://revistes.ub.edu/index.php/matter/about"
+   ],
+   "confidence": "high",
+   "note": "Vol. 1 2020 to vol. 11 2026, two volumes a year in 2020-2023. ISSN not found on the pages fetched."
+  },
+  {
+   "name": "Emergence, later Emergence: Complexity and Organization (E:CO) (journal)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 50,
+     "share": 0.6
+    },
+    {
+     "id": 48,
+     "share": 0.3
+    },
+    {
+     "id": 51,
+     "share": 0.1
+    }
+   ],
+   "founded": 1999,
+   "closed": null,
+   "country": "US",
+   "issn": "1521-3250",
+   "publisher": "Lawrence Erlbaum for NECSI at first; then ISCE Publishing / Emergent Publications",
+   "sources": [
+    "https://www.isce.edu/index-5.html",
+    "https://www5.unitn.it/Biblioteca/en/Web/PeriodiciDettaglio/18090"
+   ],
+   "confidence": "medium",
+   "note": "Vol. 1 1999 as Emergence: a journal of complexity issues in organizations and management, published for NECSI; later issued by ISCE and the Complexity Society as E:CO (online only from 2002 per the Trento holdings note). Organisation and management (0.6); Cilliers, Juarrero and Morin's general complexity appeared there (0.3); Snowden (0.1). Online ISSN 1532-7000. Whether it is still published after ISCE closed in 2018 was not verified."
+  },
+  {
+   "name": "Institute for the Study of Coherence and Emergence (ISCE)",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 50,
+     "share": 0.7
+    },
+    {
+     "id": 48,
+     "share": 0.3
+    }
+   ],
+   "founded": 1999,
+   "closed": 2018,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.isce.edu/index-5.html"
+   ],
+   "confidence": "high",
+   "note": "Founded 1999 to connect academics and practitioners on complexity thinking for the management of organisations; published E:CO and a book series; closed December 2018 (a successor of the same acronym at isce.edu says it was refounded in 2026 under another programme; not counted)."
+  },
+  {
+   "name": "Complexity and Management Centre, University of Hertfordshire",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 50,
+     "share": 1.0
+    }
+   ],
+   "founded": 1995,
+   "closed": null,
+   "country": "UK",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ralph_D._Stacey"
+   ],
+   "confidence": "medium",
+   "note": "Set up 1995 by Stacey, Griffin and Shaw with Stacey as director; the school of complex responsive processes of relating. Whether the centre as such still exists was not checked; the doctorate below continues."
+  },
+  {
+   "name": "Doctor of Management (DMan), Hertfordshire Business School",
+   "kind": "programme",
+   "programmes": [
+    {
+     "id": 50,
+     "share": 1.0
+    }
+   ],
+   "founded": 2000,
+   "closed": null,
+   "country": "UK",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ralph_D._Stacey",
+    "https://complexityandmanagement.com/2021/12/03/remembering-ralph-stacey/"
+   ],
+   "confidence": "high",
+   "note": "Founded 2000 by Stacey, Griffin and Shaw, directed by Stacey to 2011 then Chris Mowles; still running in 2021-22 (71 completions per Mowles)."
+  },
+  {
+   "name": "Plexus Institute",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 50,
+     "share": 1.0
+    }
+   ],
+   "founded": 2001,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://plexusinstitute.org/?p=11370"
+   ],
+   "confidence": "high",
+   "note": "Not-for-profit officially formed 2001; applies complexity science to the health of organisations and communities, from the VHA Edgeware circle (Lindberg). A practitioner network rather than a research institute."
+  },
+  {
+   "name": "Centre for the Evaluation of Complexity Across the Nexus (CECAN)",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 49,
+     "share": 0.6
+    },
+    {
+     "id": 11,
+     "share": 0.4
+    }
+   ],
+   "founded": 2016,
+   "closed": null,
+   "country": "UK",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.cecan.ac.uk/"
+   ],
+   "confidence": "high",
+   "note": "Since 2016; complexity-appropriate policy evaluation with UK government departments (University of Surrey, led from CRESS circles). Complexity sociology's applied wing (0.6), with agent-based and system models among its methods (0.4)."
+  },
+  {
+   "name": "IBM Cynefin Centre for Organizational Complexity",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 51,
+     "share": 1.0
+    }
+   ],
+   "founded": 2002,
+   "closed": 2005,
+   "country": "UK/US (IBM)",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cynefin_framework"
+   ],
+   "confidence": "medium",
+   "note": "Established 2002 inside IBM with Snowden as founder and director; closed taken as 2005, when Snowden founded Cognitive Edge outside IBM (end date not read at a source)."
+  },
+  {
+   "name": "Cognitive Edge, renamed The Cynefin Company",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 51,
+     "share": 1.0
+    }
+   ],
+   "founded": 2005,
+   "closed": null,
+   "country": "UK/Singapore",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://thecynefin.co/about-us/"
+   ],
+   "confidence": "high",
+   "note": "Founded 2005 by Dave Snowden; a company with an action-research network and the Cynefin Centre; renamed The Cynefin Company (2022 per the dataset brief, not dated on the page)."
+  },
+  {
+   "name": "Association pour la Pensée Complexe (APC), with the MCX programme (Réseau Intelligence de la Complexité)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 48,
+     "share": 1.0
+    }
+   ],
+   "founded": 1997,
+   "closed": null,
+   "country": "France",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://everybodywiki.com/Association_pour_la_pens%C3%A9e_complexe",
+    "https://www.intelligence-complexite.org/"
+   ],
+   "confidence": "low",
+   "note": "APC created 1997 by Edgar Morin (wiki citing intelligence-complexite.org); works jointly with Le Moigne's European programme Modélisation de la Complexité (MCX), set up 1988-89 per a tribute text seen only in search results, as the Réseau Intelligence de la Complexité, still active in 2026. If the MCX date is accepted, the network's start is 1988."
+  },
+  {
+   "name": "Multiversidad Mundo Real Edgar Morin, Hermosillo",
+   "kind": "programme",
+   "programmes": [
+    {
+     "id": 48,
+     "share": 1.0
+    }
+   ],
+   "founded": 2006,
+   "closed": null,
+   "country": "Mexico",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.uni2study.com/universities/mexico/edgar-morin-real-world-multiversity"
+   ],
+   "confidence": "low",
+   "note": "Private university teaching on Morin's complex thought, with master's and doctoral programmes. Founding year conflicts: a directory gives 2006, an agroecology paper says Morin laid its foundations in 1998, the dataset says 2002. Kind programme for its degree programmes."
+  },
+  {
+   "name": "IAS-Research Centre for Life, Mind and Society, University of the Basque Country (UPV/EHU)",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 29,
+     "share": 0.7
+    },
+    {
+     "id": 27,
+     "share": 0.3
+    }
+   ],
+   "founded": 2007,
+   "closed": null,
+   "country": "Spain",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://ekoizpen-zientifikoa.ehu.eus/grupos/10455/detalle?lang=en",
+    "https://www.ias-research.net/"
+   ],
+   "confidence": "medium",
+   "note": "The university's research registry gives the group's date of inception as 1 Jan 2007 (another registry listing says 2010); its registered funding period ends 31 Dec 2025, but the centre's site is active in 2026. Enactive approach and participatory sense-making (Di Paolo, Barandiaran) (0.7); origins of life, minimal autonomy and artificial life (Moreno, Ruiz-Mirazo) (0.3)."
+  }
+ ],
+ "events": [
+  {
+   "name": "Interdisciplinary Workshop on the Synthesis and Simulation of Living Systems (Artificial Life I), Los Alamos",
+   "kind": "workshop",
+   "year": 1987,
+   "end_year": null,
+   "constitutive": true,
+   "constitutive_source": "https://en.wikipedia.org/wiki/Christopher_Langton",
+   "programmes": [
+    27
+   ],
+   "sources": [
+    "https://alife.org/conferences/conferences-isal-past/",
+    "https://en.wikipedia.org/wiki/Artificial_life",
+    "https://en.wikipedia.org/wiki/Christopher_Langton"
+   ],
+   "confidence": "high",
+   "note": "21-25 September 1987, organised by Langton; Wikipedia's Artificial life and Langton articles call it the first conference of the field, where the name was put into use."
+  },
+  {
+   "name": "First Workshop on Open-Ended Evolution (OEE1), York, and its Artificial Life report",
+   "kind": "workshop",
+   "year": 2015,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    27
+   ],
+   "sources": [
+    "https://www.tim-taylor.com/paper-details/taylor2016openended.html"
+   ],
+   "confidence": "high",
+   "note": "Held at ECAL 2015; report Taylor et al. 2016, Artificial Life 22(3):408. The dataset cites it as restating Bedau's open problems."
+  },
+  {
+   "name": "Cellular Automata: interdisciplinary workshop, Los Alamos (Physica D 10)",
+   "kind": "workshop",
+   "year": 1983,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    26
+   ],
+   "sources": [
+    "https://bibliotecas.uncu.edu.ar/explorador3/Record/BCCAB009287/Details"
+   ],
+   "confidence": "high",
+   "note": "7-11 March 1983, eds Farmer, Toffoli and Wolfram; proceedings Physica D 10(1-2), 1984, with Wolfram's Universality and complexity in cellular automata. Commonly treated as the meeting that made CA a physics-and-complexity programme, but no history naming it constitutive was fetched."
+  },
+  {
+   "name": "First SimSoc conference (Simulating Societies), Guildford",
+   "kind": "symposium",
+   "year": 1992,
+   "end_year": null,
+   "constitutive": true,
+   "constitutive_source": "https://essa.eu.org/event-type/conference",
+   "programmes": [
+    11
+   ],
+   "sources": [
+    "https://essa.eu.org/event-type/conference"
+   ],
+   "confidence": "high",
+   "note": "ESSA names it as the origin of the social-simulation conference series. Precedes the dataset's ABM start (1990) by two years, within tolerance."
+  },
+  {
+   "name": "Sackler Colloquium Adaptive Agents, Intelligence, and Emergent Human Organization: Capturing Complexity through Agent-Based Modeling, Irvine (PNAS 99 suppl. 3)",
+   "kind": "symposium",
+   "year": 2001,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    11
+   ],
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC128579"
+   ],
+   "confidence": "high",
+   "note": "Beckman Center, Irvine, 4-6 Oct 2001; proceedings PNAS 99 suppl. 3 (May 2002). Year given is the meeting; the special issue appeared in 2002."
+  },
+  {
+   "name": "Trends in Cognitive Sciences special issue Probabilistic models of cognition (vol. 10 no. 7)",
+   "kind": "special_issue",
+   "year": 2006,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    16
+   ],
+   "sources": [
+    "https://www.cs.jhu.edu/%7Eayuille/pubs/ucla/A202_nchater_b_TICS2006.pdf"
+   ],
+   "confidence": "high",
+   "note": "July 2006, eds Chater, Tenenbaum and Yuille; includes Kording and Wolpert on Bayesian decision theory in sensorimotor control. Bayesian cognition broadly, of which the Bayesian brain is the neural strand."
+  },
+  {
+   "name": "IPAM workshop Probabilistic Models of Cognition: The Mathematics of Mind, UCLA",
+   "kind": "workshop",
+   "year": 2005,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    16
+   ],
+   "sources": [
+    "https://www.ipam.ucla.edu/?p=1628"
+   ],
+   "confidence": "high",
+   "note": "24-28 January 2005; models cognition as probabilistic inference, citing Ernst and Banks 2002 cue integration."
+  },
+  {
+   "name": "Philosophy and Predictive Processing (open-access collection, MIND Group)",
+   "kind": "special_issue",
+   "year": 2017,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    18
+   ],
+   "sources": [
+    "https://predictive-mind.net/press/press-release-in-english"
+   ],
+   "confidence": "high",
+   "note": "Released 8 March 2017, eds Metzinger and Wiese; 26 contributions by 28 authors, all on the philosophy of predictive processing."
+  },
+  {
+   "name": "Synthese special issue Predictive brains and embodied, enactive cognition (vol. 195 no. 6)",
+   "kind": "special_issue",
+   "year": 2018,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    18,
+    29,
+    12
+   ],
+   "sources": [
+    "https://api.openalex.org/works/doi:10.1007/s11229-017-1534-5"
+   ],
+   "confidence": "high",
+   "note": "Ed. Michael Kirchhoff; introduction online 2017, issue 2018; Allen and Friston's From cognitivism to autopoiesis among the papers. Bridges predictive processing, enactivism and the FEP."
+  },
+  {
+   "name": "Journal of Consciousness Studies special issue The View from Within: First-Person Approaches to the Study of Consciousness (6:2-3)",
+   "kind": "special_issue",
+   "year": 1999,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    29
+   ],
+   "sources": [
+    "https://library.upol.cz/arl-upol/en/detail-upol_us_cat-0240741-The-view-from-within"
+   ],
+   "confidence": "high",
+   "note": "Eds Varela and Shear, Imprint Academic 1999; the methodological programme of neurophenomenology."
+  },
+  {
+   "name": "Phil. Trans. R. Soc. B theme issues Basal cognition (376:1820 and 1821)",
+   "kind": "special_issue",
+   "year": 2021,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    39
+   ],
+   "sources": [
+    "https://api.openalex.org/works/doi:10.1098/rstb.2019.0750",
+    "https://api.openalex.org/works/doi:10.1098/rstb.2020.0458"
+   ],
+   "confidence": "high",
+   "note": "Double issue edited by Lyon, Keijzer, Arendt and Levin; the dataset names it among the peak landmarks."
+  },
+  {
+   "name": "Developmental Science special issue Connectionist and Dynamic Systems Approaches to Development (vol. 6 no. 4)",
+   "kind": "special_issue",
+   "year": 2003,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    53
+   ],
+   "sources": [
+    "https://mailman.srv.cs.cmu.edu/pipermail/connectionists/2003-August/021310.html"
+   ],
+   "confidence": "medium",
+   "note": "Introduced by Spencer and Thelen, with Thelen and Bates, Spencer and Schöner, Smith and Samuelson; announced August 2003. Volume number from the citation of Thelen and Bates (Dev. Sci. 6:378), not from the announcement, which mislabels it."
+  },
+  {
+   "name": "International Biological Programme (IBP)",
+   "kind": "conference",
+   "year": 1964,
+   "end_year": 1974,
+   "constitutive": true,
+   "constitutive_source": "https://en.wikipedia.org/wiki/International_Biological_Program",
+   "programmes": [
+    38
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/International_Biological_Program"
+   ],
+   "confidence": "medium",
+   "note": "A research programme rather than a conference (no better kind in the schema); 1964 to June 1974, big-science ecosystem ecology with five biome studies (Grassland Biome, Eastern Deciduous Forest Biome). Wikipedia says it marked a dramatic and lasting increase in funding for ecosystem ecology; the dataset takes it as the peak of systems ecology."
+  },
+  {
+   "name": "Conference on Ecological Modelling, Copenhagen (ISEM's first)",
+   "kind": "conference",
+   "year": 1978,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    38
+   ],
+   "sources": [
+    "https://lternet.edu/biblio/state-of-the-art-in-ecological-modelling-proceedings-of-the-conference-on-ecological-modelling-copenhagen-denmark-28-august-2-september-1978",
+    "https://www.isemworld.org/about-isem/"
+   ],
+   "confidence": "high",
+   "note": "28 Aug-2 Sept 1978; proceedings State-of-the-art in Ecological Modelling (1979). Held the year ISEM was formed."
+  },
+  {
+   "name": "Conference on Gaia: Theory, Practice and Implications, Worthyvale Manor, Camelford",
+   "kind": "conference",
+   "year": 1987,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    41
+   ],
+   "sources": [
+    "https://www.cambridge.org/core/journals/environmental-conservation/article/conference-on-gaia-theory-practice-and-implications-held-at-worthyvale-manor-camelford-cornwall-england-uk-2124-october-1987/BFA513DF973C9AC607B773B1DA92524A"
+   ],
+   "confidence": "high",
+   "note": "21-24 October 1987, reported in Environmental Conservation."
+  },
+  {
+   "name": "First AGU Chapman Conference on the Gaia Hypothesis, San Diego",
+   "kind": "conference",
+   "year": 1988,
+   "end_year": null,
+   "constitutive": true,
+   "constitutive_source": "https://gaian.systems/the-evolution-of-gaian-science/",
+   "programmes": [
+    41
+   ],
+   "sources": [
+    "https://gaian.systems/the-evolution-of-gaian-science/"
+   ],
+   "confidence": "medium",
+   "note": "1988 (March in most sources, June in Klinger's recollection); proceedings Scientists on Gaia (Schneider and Boston, MIT 1991). Constitutive in the sense of a turning point: the first time mainstream geoscience debated Gaia, as the dataset's peak entry and Kirchner 1989 record; Klinger's account presents it as the start of the scientific Gaia community."
+  },
+  {
+   "name": "Second AGU Chapman Conference on the Gaia Hypothesis, Valencia",
+   "kind": "conference",
+   "year": 2000,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    41
+   ],
+   "sources": [
+    "https://www.uv.es/pardomv/np/np35/np35_02.html",
+    "https://gaian.systems/the-evolution-of-gaian-science/"
+   ],
+   "confidence": "high",
+   "note": "19-23 June 2000; proceedings Scientists Debate Gaia (MIT 2004)."
+  },
+  {
+   "name": "Global Tipping Points Report (first edition, launched at COP28)",
+   "kind": "special_issue",
+   "year": 2023,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    43
+   ],
+   "sources": [
+    "https://global-tipping-points.org/about-gtp/"
+   ],
+   "confidence": "high",
+   "note": "A report, entered as special_issue for want of a better kind; second edition 2025."
+  },
+  {
+   "name": "Man the Hunter symposium, Chicago (Wenner-Gren)",
+   "kind": "symposium",
+   "year": 1966,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    44
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Man_the_Hunter"
+   ],
+   "confidence": "high",
+   "note": "Organised by Richard Lee and Irven DeVore; Eriksen and Nielsen (cited in Wikipedia) call it one of the high points of cultural ecology. Cultural ecology rather than Rappaport's systems-ecological strand, so not marked constitutive for 44."
+  },
+  {
+   "name": "Actor Network and After workshop, Keele University",
+   "kind": "workshop",
+   "year": 1997,
+   "end_year": null,
+   "constitutive": true,
+   "constitutive_source": "https://www.lancaster.ac.uk/fass/resources/sociology-online-papers/papers/latour-recalling-ant.pdf",
+   "programmes": [
+    45
+   ],
+   "sources": [
+    "https://www.lancaster.ac.uk/fass/resources/sociology-online-papers/papers/latour-recalling-ant.pdf"
+   ],
+   "confidence": "high",
+   "note": "July 1997; Latour's On recalling ANT and Law's After ANT were given there and published in Law and Hassard (eds), Actor Network Theory and After (Blackwell/Sociological Review, 1998/1999). The turning point at which ANT's founders took stock of it and its critics; constitutive as a turning point."
+  },
+  {
+   "name": "Cultural Anthropology issue on multispecies ethnography (vol. 25 no. 4), with Kirksey and Helmreich, The emergence of multispecies ethnography",
+   "kind": "special_issue",
+   "year": 2010,
+   "end_year": null,
+   "constitutive": true,
+   "constitutive_source": "https://api.openalex.org/works/doi:10.1111/j.1548-1360.2010.01069.x",
+   "programmes": [
+    46
+   ],
+   "sources": [
+    "https://api.openalex.org/works/doi:10.1111/j.1548-1360.2010.01069.x"
+   ],
+   "confidence": "medium",
+   "note": "Kirksey and Helmreich 2010 (Cult. Anthropol. 25:545) named the field, as the dataset records; the issue carried a cluster of multispecies papers. That the whole issue was a themed special issue was not verified at the source, hence medium."
+  },
+  {
+   "name": "Current Anthropology supplement 20, Patchy Anthropocene (Wenner-Gren symposium)",
+   "kind": "special_issue",
+   "year": 2019,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    46
+   ],
+   "sources": [
+    "https://api.openalex.org/works/doi:10.1086/703391"
+   ],
+   "confidence": "high",
+   "note": "Curr. Anthropol. 60 S20 (2019), introduced by Tsing, Mathews and Bubandt; from a Wenner-Gren symposium (2016, place and date not verified)."
+  },
+  {
+   "name": "Colloque de Royaumont L'unité de l'homme: invariants biologiques et universaux culturels",
+   "kind": "symposium",
+   "year": 1972,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    48
+   ],
+   "sources": [
+    "https://www.normalesup.org/~adanchin/causeries/royaumont.html"
+   ],
+   "confidence": "medium",
+   "note": "Centre Royaumont pour une Science de l'Homme (Monod), organised at Morin's initiative; proceedings eds Morin and Piattelli-Palmarini (Seuil 1974). The page fetched confirms the centre and the 1974 volume; the 1972 date rests on library records seen in search results (one source says 1973). Precedes La Méthode (1977), the dataset's start."
+  },
+  {
+   "name": "Theory, Culture & Society special issue on complexity (22:5), with Urry, The complexity turn",
+   "kind": "special_issue",
+   "year": 2005,
+   "end_year": null,
+   "constitutive": true,
+   "constitutive_source": "https://api.crossref.org/works/10.1177/0263276405057188",
+   "programmes": [
+    49
+   ],
+   "sources": [
+    "https://api.crossref.org/works/10.1177/0263276405057188"
+   ],
+   "confidence": "high",
+   "note": "October 2005; Urry's introduction names the complexity turn in social science, the dataset's peak marker."
+  },
+  {
+   "name": "Organization Science special issue Application of Complexity Theory to Organization Science (10:3)",
+   "kind": "special_issue",
+   "year": 1999,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    50
+   ],
+   "sources": [
+    "https://ideas.repec.org/a/inm/ororsc/v10y1999i3p233-236.html",
+    "https://api.crossref.org/works/10.1287/orsc.10.3.216"
+   ],
+   "confidence": "high",
+   "note": "May-June 1999; seven articles, introduced by Anderson, Meyer, Eisenhardt, Carley and Pettigrew, from the 1996 Organization Science Winter Conference on complexity (search result)."
+  },
+  {
+   "name": "BMJ series Complexity science (Plsek and Greenhalgh, The challenge of complexity in health care, and following papers)",
+   "kind": "special_issue",
+   "year": 2001,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    50
+   ],
+   "sources": [
+    "https://api.crossref.org/works/10.1136/bmj.323.7313.625"
+   ],
+   "confidence": "medium",
+   "note": "BMJ 323:625, 15 Sept 2001, the opening paper of the BMJ's complexity-science series on health care; the number of papers in the series was not checked."
+  },
+  {
+   "name": "Leadership Quarterly special issue on Leadership and Complexity (18:4)",
+   "kind": "special_issue",
+   "year": 2007,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    50
+   ],
+   "sources": [
+    "https://api.crossref.org/works/10.1016/j.leaqua.2007.04.001",
+    "https://api.crossref.org/works/10.1016/j.leaqua.2007.04.002"
+   ],
+   "confidence": "high",
+   "note": "August 2007; includes Uhl-Bien, Marion and McKelvey, Complexity leadership theory."
+  },
+  {
+   "name": "Conference behind Symbiosis as a Source of Evolutionary Innovation (eds Margulis and Fester, MIT Press 1991)",
+   "kind": "conference",
+   "year": 1989,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    40
+   ],
+   "sources": [
+    "https://nettime.org/Lists-Archives/nettime-l-2404/msg00046.html"
+   ],
+   "confidence": "low",
+   "note": "The 1989 conference behind the volume; dated only by a mailing-list post, and its place (Bellagio is often given) was not verified."
+  }
+ ],
+ "discrepancies": [
+  {
+   "programme": 27,
+   "field": "end_year",
+   "dataset": 2010,
+   "evidence": "Every dedicated ALife institution is still active in 2026: the ALIFE conference (annual since the 2018 merger with ECAL), ISAL (2001-), the journal Artificial Life (1993-), AROB (1996-, 32nd edition 2027) and its journal, the OEE workshops 2015-2021. The merger into an annual conference in 2018 is a sign of growth, not decline. The dataset's end rests on theoretical generativity, which institutions do not measure, but N will keep the band high after 2010.",
+   "sources": [
+    "https://alife.org/conferences/conferences-isal-past/",
+    "https://isarob.org/symposium/past_events",
+    "https://www.tim-taylor.com/paper-details/taylor2016openended.html"
+   ]
+  },
+  {
+   "programme": 26,
+   "field": "end_year",
+   "dataset": 2005,
+   "evidence": "The CA institutions are later than the dataset's peak and outlive its end: ACRI biennial from 1994 to the 16th edition in 2024, AUTOMATA annual from 1995 (30th in 2024, per search result), the Journal of Cellular Automata from 2006. Institutional activity is steady through the 2010s and 2020s.",
+   "sources": [
+    "https://acri2022.unige.ch",
+    "https://www.oldcitypublishing.com/?p=4874",
+    "https://www.oldcitypublishing.com/journals/jca-home/"
+   ]
+  },
+  {
+   "programme": 26,
+   "field": "peak",
+   "dataset": "1970-1990",
+   "evidence": "No dedicated CA institution was found before 1994 apart from the 1983 Los Alamos workshop; the conference series and journal all date from 1994-2006, so N peaks after the dataset's peak window. Institutions lag ideas, so this is a reason to read N with a lag, not necessarily to move the peak.",
+   "sources": [
+    "https://staff.icar.cnr.it/spezzano/acri94.html",
+    "https://bibliotecas.uncu.edu.ar/explorador3/Record/BCCAB009287/Details"
+   ]
+  },
+  {
+   "programme": 53,
+   "field": "end_year",
+   "dataset": 2015,
+   "evidence": "The Dynamic Field Theory Summer School at Bochum has run annually since about 2009 (9th edition 2017) and was held in 2025, coordinated by Schöner. The dataset already names dynamic field theory as the reason to reverse the end date if counted as generative.",
+   "sources": [
+    "https://ini.rub.de/news/dynamic_field_theory_summerschool_28_aug_-_1_sep_2017",
+    "https://www.gk-ev.de/events/dft-summer-school-2025-bochum-germany/"
+   ]
+  },
+  {
+   "programme": 41,
+   "field": "peak",
+   "dataset": "1979-1991",
+   "evidence": "Gaia's institutional activity continues for a decade beyond the peak: Gaia in Oxford meetings 1994, 1996, 1999; the Gaia Network founded 1998 (Earth System Science group of the Geological Society from 2001); the second Chapman conference in Valencia, June 2000. The institutional peak is 1987-2001.",
+   "sources": [
+    "https://gaian.systems/the-evolution-of-gaian-science/",
+    "https://www.geolsoc.org.uk/science-and-policy/specialist-groups/earth-system-science-group/group-history",
+    "https://www.uv.es/pardomv/np/np35/np35_02.html"
+   ]
+  },
+  {
+   "programme": 40,
+   "field": "peak",
+   "dataset": "2007-2016",
+   "evidence": "The holobiont phase institutionalised after the dataset's peak ends: International Conferences on Holobionts in 2017 (Paris), 2019 (Montreal) and 2022 (Lyon, jointly with the ISS congress). The peak may run later than 2016, or the critiques of 2015-16 did not stop the community's growth.",
+   "sources": [
+    "https://genomequebec.com/en/news-and-publications/the-second-international-conference-on-holobionts-will-take-place-in-montreal/",
+    "https://borea.mnhn.fr/en/node/4913"
+   ]
+  },
+  {
+   "programme": 47,
+   "field": "peak",
+   "dataset": "2006-2016",
+   "evidence": "New-materialist institutions cluster after 2010: the annual New Materialisms conferences from 2010 (8th in 2017), COST Action IS1307 2014-2018, Matter journal from 2020. The institutional peak is about 2014-2020, later than the dataset's peak end of 2016.",
+   "sources": [
+    "https://www.cost.eu/actions/IS1307/",
+    "https://newmaterialism.eu/",
+    "https://revistes.ub.edu/index.php/matter/issue/archive"
+   ]
+  },
+  {
+   "programme": 38,
+   "field": "end_year",
+   "dataset": 1995,
+   "evidence": "ISEM (1978-) and Ecological Modelling (1975-) are active and growing in 2026, but their scope is ecological modelling in general, the systems-ecology method generalised. Weak evidence against the end date; the analyst should damp them after 1995 (they carry no dedication below 1 in this file).",
+   "sources": [
+    "https://www.isemworld.org/about-isem/",
+    "https://en.wikipedia.org/wiki/Ecological_Modelling"
+   ]
+  },
+  {
+   "programme": 12,
+   "field": "start_year",
+   "dataset": 2005,
+   "evidence": "No dedicated Active Inference institution exists before 2020 (IWAI 2020, the Applied Active Inference Symposium 2021, the Active Inference Institute 2022). Not a challenge to the 2005 start, which is the founding paper, but N is zero for the first fifteen years and then rises steeply, which supports the peak running to the present.",
+   "sources": [
+    "https://iwaiworkshop.github.io/",
+    "https://activeinferenceinstitute.substack.com/p/actinflab-june-2022-newsletter-with"
+   ]
+  }
+ ]
+}

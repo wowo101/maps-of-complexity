@@ -1,0 +1,1587 @@
+{
+ "\"more-than-human\" OR \"multispecies ethnography\" OR (multispecies AND (anthropology OR ethnography OR ethnographic)) OR \"anthropology beyond the human\" OR \"ontological turn\" OR sympoiesis OR Plantationocene OR Chthulucene": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (Chthulucene OR Plantationocene OR stemmed \"anthropology beyond the human\" OR stemmed \"more-than-human\" OR stemmed \"multispecies ethnography\" OR stemmed \"ontological turn\" OR sympoiesis OR (multispecies AND (anthropology OR ethnographic OR ethnography)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2249180463",
+     "year": 1934,
+     "title": "A Central Bank for Canada",
+     "topic": "Banking stability, regulation, efficiency",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "central banking",
+      "Canadian banking system",
+      "banking crisis",
+      "monetary policy"
+     ]
+    },
+    {
+     "id": "W2484825646",
+     "year": 1863,
+     "title": "The new family herbal comprising a description, and the medical virtues of British and foreign plants, founded on the works of eminent modern English and American writers on the medical properties of herbs: to which is added, The botanic family physician; valuable medical receipts; and important directions regarding diet, clothing, bathing, air, exercise, &c., &c",
+     "topic": "Complementary and Alternative Medicine Studies",
+     "field": "Medicine",
+     "keywords": [
+      "medicinal plants",
+      "herbal medicine",
+      "medical receipts",
+      "diet",
+      "clothing"
+     ]
+    },
+    {
+     "id": "W1989978621",
+     "year": 1901,
+     "title": "The “Usefulness” of Science",
+     "topic": "Diverse Historical and Scientific Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "history of astronomy",
+      "astrology",
+      "Aristotle",
+      "contemplation",
+      "mathematics"
+     ]
+    },
+    {
+     "id": "W1992603132",
+     "year": 1970,
+     "title": "Auto-choreography: Animating Sentient Archives",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "surf culture",
+      "environmental humanities",
+      "more-than-human",
+      "spatiality",
+      "performative interaction"
+     ]
+    },
+    {
+     "id": "W2070621061",
+     "year": 1925,
+     "title": "A Machine that is More than Human",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "artificial intelligence",
+      "human-machine interaction",
+      "machine intelligence"
+     ]
+    },
+    {
+     "id": "W2064201037",
+     "year": 1952,
+     "title": "The Sibylline Books of Tribal Art",
+     "topic": "Anthropological Studies and Insights",
+     "field": "Social Sciences",
+     "keywords": [
+      "tribal culture",
+      "cultural preservation",
+      "cultural change",
+      "anthropological critique",
+      "colonialism"
+     ]
+    },
+    {
+     "id": "W2046026628",
+     "year": 1868,
+     "title": "Action of under-currents in the Mississippi",
+     "topic": "Urban Planning and Landscape Design",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban biodiversity",
+      "biodiversity conservation",
+      "urban planning",
+      "built environment",
+      "more-than-human"
+     ]
+    },
+    {
+     "id": "W3021504954",
+     "year": 1974,
+     "title": "Number Theory",
+     "topic": "Analytic Number Theory Research",
+     "field": "Mathematics",
+     "keywords": [
+      "number theory",
+      "integers",
+      "history of number theory",
+      "Pythagoreans",
+      "Pythagoras"
+     ]
+    },
+    {
+     "id": "W2334129251",
+     "year": 1976,
+     "title": "The Ontological Turn",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "ontology",
+      "ontological turn"
+     ]
+    },
+    {
+     "id": "W2340231156",
+     "year": 1970,
+     "title": "Administration and Medical Direction of a Home for the Aged",
+     "topic": "Geriatric Care and Nursing Homes",
+     "field": "Health Professions",
+     "keywords": [
+      "nursing homes",
+      "medical direction",
+      "elderly care",
+      "home for the aged",
+      "institutional care of the elderly"
+     ]
+    },
+    {
+     "id": "W4379804809",
+     "year": 1959,
+     "title": "STILL MORE LIGHT ON THE KENDALL COLONY: A UNIQUE SLOOPER LETTER",
+     "topic": "History and Cultural Heritage",
+     "field": "Social Sciences",
+     "keywords": [
+      "Quakers",
+      "Norwegian Americans",
+      "loan applications",
+      "New York City",
+      "Stavanger"
+     ]
+    },
+    {
+     "id": "W607404864",
+     "year": 1953,
+     "title": "More Than Human",
+     "topic": null,
+     "field": null,
+     "keywords": []
+    },
+    {
+     "id": "W2070059495",
+     "year": 1940,
+     "title": "NEW RELIGION FOR OLD",
+     "topic": "Religion, Theology, History, Judaism, Christianity",
+     "field": "Social Sciences",
+     "keywords": [
+      "National Socialism",
+      "Christianity",
+      "Adolf Hitler",
+      "Mein Kampf",
+      "Christian ethics"
+     ]
+    },
+    {
+     "id": "W2315369116",
+     "year": 1952,
+     "title": "Nature Myth in Faulkner's \"The Bear\"",
+     "topic": "American and British Literature Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "William Faulkner",
+      "The Bear",
+      "nature myths",
+      "Yoknapatawpha",
+      "myth-making"
+     ]
+    },
+    {
+     "id": "W2258982203",
+     "year": 1969,
+     "title": "Sacred Cows and Shibboleths! (Some Confessions of an Unconventional Caseworker)",
+     "topic": "Social Work Education and Practice",
+     "field": "Social Sciences",
+     "keywords": [
+      "social casework",
+      "social work practice"
+     ]
+    },
+    {
+     "id": "W2792706625",
+     "year": 1974,
+     "title": "The meaning of meaning and the meaning of revelation",
+     "topic": "Biblical Studies and Interpretation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "meaning of meaning",
+      "revelation",
+      "interpretation of Scripture",
+      "hermeneutics",
+      "Word of God"
+     ]
+    },
+    {
+     "id": "W2030965898",
+     "year": 1937,
+     "title": "HUMANISM AND THE CLAIMS OF GOD",
+     "topic": "Evelyn Waugh and Hans Urs von Balthasar Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Christian humanism",
+      "holiness",
+      "divine transcendence",
+      "mysticism",
+      "love"
+     ]
+    },
+    {
+     "id": "W1996779277",
+     "year": 1962,
+     "title": "The California Legislature Looks At the State Constitution",
+     "topic": "American Constitutional Law and Politics",
+     "field": "Social Sciences",
+     "keywords": [
+      "California Constitution",
+      "constitutional amendment",
+      "California Legislature",
+      "state constitutions",
+      "constitutional reform"
+     ]
+    },
+    {
+     "id": "W2076701215",
+     "year": 1975,
+     "title": "The Ontological Turn. Studies in the Philosophy of Gustav Bergmann.",
+     "topic": "Phenomenology and Existential Philosophy",
+     "field": "Psychology",
+     "keywords": [
+      "Gustav Bergmann",
+      "ontology",
+      "metaphysics",
+      "philosophy of science",
+      "philosophy of mathematics"
+     ]
+    },
+    {
+     "id": "W2735658782",
+     "year": 1978,
+     "title": "With Eyes Far More Than Human': Transcendence in the Poetry of James Dickey",
+     "topic": "Poetry Analysis and Criticism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "James Dickey",
+      "transcendence",
+      "poetry",
+      "American poetry",
+      "religious experience in poetry"
+     ]
+    },
+    {
+     "id": "W1964955740",
+     "year": 1947,
+     "title": "Composition of Mares’ Milk as Compared with that of Other Species",
+     "topic": "Animal Diversity and Health Studies",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "mare's milk",
+      "milk composition",
+      "Percheron horse",
+      "milk protein",
+      "vitamin C"
+     ]
+    },
+    {
+     "id": "W618785850",
+     "year": 1949,
+     "title": "Some Legal Aspects of the Hiss Case",
+     "topic": "Criminal Law and Evidence",
+     "field": "Social Sciences",
+     "keywords": [
+      "perjury",
+      "Whittaker Chambers",
+      "statute of limitations",
+      "jury deliberation",
+      "jury secrecy"
+     ]
+    },
+    {
+     "id": "W2963069011",
+     "year": 1976,
+     "title": "Il concetto di eros in Le deuxième sexe di Simone de Beauvoir",
+     "topic": "Simone de Beauvoir and Sartre",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Simone de Beauvoir",
+      "The Second Sex",
+      "eros",
+      "female sexuality",
+      "ideology"
+     ]
+    },
+    {
+     "id": "W2078693678",
+     "year": 1921,
+     "title": "The More-Than-Human Values of Religion",
+     "topic": "Religion, Ecology, and Ethics",
+     "field": "Social Sciences",
+     "keywords": [
+      "more-than-human",
+      "religion",
+      "non-human beings",
+      "animism",
+      "animality"
+     ]
+    },
+    {
+     "id": "W2051637421",
+     "year": 1974,
+     "title": "Strangers in a Room: A Delicate Balance Revisited",
+     "topic": "American and British Literature Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Edward Albee",
+      "character names",
+      "biblical allusion",
+      "friendship",
+      "political allegory"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (Chthulucene OR Plantationocene OR stemmed \"anthropology beyond the human\" OR stemmed \"more-than-human\" OR stemmed \"multispecies ethnography\" OR stemmed \"ontological turn\" OR sympoiesis OR (multispecies AND (anthropology OR ethnographic OR ethnography)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3092943800",
+     "year": 1999,
+     "title": "The Dream of the Millennium",
+     "topic": "Utopian, Dystopian, and Speculative Fiction",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "millenarianism",
+      "Second Coming of Christ",
+      "eschatology",
+      "Judeo-Christian tradition",
+      "Norman Cohn"
+     ]
+    },
+    {
+     "id": "W4256162121",
+     "year": 1999,
+     "title": "Of Divine Cunning and Prolonged Madness: Amos Funkenstein on Maimonides' Historical Reasoning",
+     "topic": "Medieval and Classical Philosophy",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Maimonides",
+      "divine accommodation",
+      "contextual reasoning",
+      "historical reasoning",
+      "biblical exegesis"
+     ]
+    },
+    {
+     "id": "W650890824",
+     "year": 1986,
+     "title": "Something More than Human : Biographies of Leaders in American Methodist Higher Education",
+     "topic": "Biographical and Historical Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Methodist higher education",
+      "university presidents",
+      "university leadership",
+      "Methodist Church",
+      "American higher education history"
+     ]
+    },
+    {
+     "id": "W2038078031",
+     "year": 1991,
+     "title": "Theoretical Foundations of Ethics in Public Administration",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "public administration ethics",
+      "ethics",
+      "intuition",
+      "R. M. Hare",
+      "John Rawls"
+     ]
+    },
+    {
+     "id": "W4245435003",
+     "year": 1996,
+     "title": "Short courses on horse protection and emergency and disaster preparedness",
+     "topic": "Pleistocene-Era Hominins and Archaeology",
+     "field": "Social Sciences",
+     "keywords": [
+      "Australopithecus",
+      "shoulder girdle",
+      "clavicle",
+      "scapula",
+      "arboreal behavior"
+     ]
+    },
+    {
+     "id": "W1695606389",
+     "year": 1999,
+     "title": "Pragmatic Liberalism",
+     "topic": "Pragmatism in Philosophy and Education",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "pragmatic liberalism",
+      "critique of Enlightenment",
+      "ordinary knowledge",
+      "autonomy",
+      "human community"
+     ]
+    },
+    {
+     "id": "W158542643",
+     "year": 1986,
+     "title": "Castañeda’s Ontology",
+     "topic": "Classical Philosophy and Thought",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Castañeda",
+      "ontology",
+      "ontological turn",
+      "Plato",
+      "Aristotle"
+     ]
+    },
+    {
+     "id": "W2338725608",
+     "year": 1981,
+     "title": "Four Cultures: The Ontological Turn",
+     "topic": "Philosophy and Historical Thought",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Great Chain of Being",
+      "Hellenistic culture",
+      "Western civilization",
+      "ontology",
+      "scientific culture"
+     ]
+    },
+    {
+     "id": "W2094090341",
+     "year": 1996,
+     "title": "Enhanced Translation of Rat β-Glucuronidase cDNA Is Conferred by 155-bp Segment of Internal Coding Sequence",
+     "topic": "Lysosomal Storage Disorders Research",
+     "field": "Medicine",
+     "keywords": [
+      "chimeric cDNA",
+      "mRNA secondary structure",
+      "stem-loop structure",
+      "enzyme replacement therapy",
+      "recombinant protein expression"
+     ]
+    },
+    {
+     "id": "W55742672",
+     "year": 1988,
+     "title": "Goddess Imagery In Greek Folk Costume",
+     "topic": "Fashion and Cultural Textiles",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "goddess iconography",
+      "Great Goddess",
+      "matriarchy",
+      "Neolithic figurines",
+      "fertility symbolism"
+     ]
+    },
+    {
+     "id": "W2046196410",
+     "year": 1997,
+     "title": "The Spell of the Sensuous: Perception and Language in a More Than Human World",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "more-than-human",
+      "perception",
+      "language",
+      "sensory experience",
+      "human-animal relations"
+     ]
+    },
+    {
+     "id": "W1991014729",
+     "year": 1996,
+     "title": "Staying in? Invited comments on ‘Coming out: exposing social theory in medical geography’",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "posthumanism",
+      "medical geography",
+      "social theory",
+      "embodiment",
+      "materiality"
+     ]
+    },
+    {
+     "id": "W2495726159",
+     "year": 1995,
+     "title": "Summary and Conclusions: Jesus and the Apostolic Conference",
+     "topic": "Biblical Studies and Interpretation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Jesus Christ",
+      "Kingdom of God",
+      "Israel",
+      "Jewish identity",
+      "New Testament theology"
+     ]
+    },
+    {
+     "id": "W2026242297",
+     "year": 1997,
+     "title": "Four Laws of Therapeutic Dynamics",
+     "topic": "Medicine, History, and Philosophy",
+     "field": "Medicine",
+     "keywords": [
+      "therapeutic dynamics",
+      "medicalization",
+      "life expectancy",
+      "mortality rates",
+      "health care system"
+     ]
+    },
+    {
+     "id": "W2040597709",
+     "year": 1999,
+     "title": "Fleshing the Text: Greenaway's Pillow Book and the Erasure of the Body",
+     "topic": "Cinema History and Criticism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Peter Greenaway",
+      "The Pillow Book",
+      "representation",
+      "intertextuality",
+      "film and painting"
+     ]
+    },
+    {
+     "id": "W2932283467",
+     "year": 1989,
+     "title": "Mere Creatures: A Study of Modern Fantasy Tales for Children by Elliott Gose",
+     "topic": "Themes in Literature Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "children's fantasy",
+      "animal stories",
+      "human-animal relations",
+      "children's literature",
+      "Winnicott"
+     ]
+    },
+    {
+     "id": "W260721211",
+     "year": 1988,
+     "title": "The Two Most Powerful Weapons against Doublespeak",
+     "topic": "Rhetoric and Communication Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "doublespeak",
+      "political rhetoric",
+      "belles-lettres",
+      "literature and politics",
+      "political language"
+     ]
+    },
+    {
+     "id": "W4255965387",
+     "year": 1981,
+     "title": "The Role of the \"Guardians\" in T. S. Eliot's Cocktail Party",
+     "topic": "Modernist Literature and Criticism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "parties",
+      "T. S. Eliot",
+      "The Cocktail Party",
+      "ghosts",
+      "ritual magic"
+     ]
+    },
+    {
+     "id": "W2527233644",
+     "year": 1997,
+     "title": "The Human Rights protection in the frames of the Organisation on security and co-operation in Europe",
+     "topic": "European Politics and Security",
+     "field": "Social Sciences",
+     "keywords": [
+      "human rights protection",
+      "Helsinki Final Act",
+      "Helsinki process",
+      "OSCE",
+      "Cold War détente"
+     ]
+    },
+    {
+     "id": "W2756134806",
+     "year": 1981,
+     "title": "An Imperfect Art: Competing Patterns in More Than Human",
+     "topic": "Utopian, Dystopian, and Speculative Fiction",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "more-than-human",
+      "human-animal relations",
+      "speculative fiction"
+     ]
+    },
+    {
+     "id": "W4254774157",
+     "year": 1983,
+     "title": "Introduction",
+     "topic": "Shakespeare, Adaptation, and Literary Criticism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "A Midsummer Night's Dream",
+      "Oberon",
+      "titanium dioxide",
+      "fairies",
+      "Shakespeare"
+     ]
+    },
+    {
+     "id": "W1492790758",
+     "year": 1981,
+     "title": "Introduction to Part II",
+     "topic": "History of Medicine and Tropical Health",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "yellow fever",
+      "malaria",
+      "innate immunity",
+      "adaptive immunity",
+      "racial differences in disease susceptibility"
+     ]
+    },
+    {
+     "id": "W2490721043",
+     "year": 1982,
+     "title": "The Ambivalence of The Mill on the Floss",
+     "topic": "Thomas Hardy Literature Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "The Mill on the Floss",
+      "George Eliot",
+      "Maggie Tulliver",
+      "ambivalence",
+      "Victorian novel"
+     ]
+    },
+    {
+     "id": "W2498594966",
+     "year": 1991,
+     "title": "Count Dracula and the Martians",
+     "topic": "Gothic Literature and Media Analysis",
+     "field": "Social Sciences",
+     "keywords": [
+      "Dracula",
+      "The War of the Worlds",
+      "Bram Stoker",
+      "H. G. Wells",
+      "Martians"
+     ]
+    },
+    {
+     "id": "W594920664",
+     "year": 1986,
+     "title": "No More Than Human",
+     "topic": "Mosquito-borne diseases and control",
+     "field": "Medicine",
+     "keywords": []
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (Chthulucene OR Plantationocene OR stemmed \"anthropology beyond the human\" OR stemmed \"more-than-human\" OR stemmed \"multispecies ethnography\" OR stemmed \"ontological turn\" OR sympoiesis OR (multispecies AND (anthropology OR ethnographic OR ethnography)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4387522440",
+     "year": 2023,
+     "title": "Glimmers of Interspecies Resurgence in Public Art: A Reinterpretation of Joanna Rajkowska’s Oxygenator",
+     "topic": "Geographies of human-animal interactions",
+     "field": "Social Sciences",
+     "keywords": [
+      "oxygenator",
+      "public art",
+      "more-than-human",
+      "Anna Tsing",
+      "Chantal Mouffe"
+     ]
+    },
+    {
+     "id": "W7133382563",
+     "year": 2025,
+     "title": "Resistance to mining extractivism in and with metaphysical spaces in the Sanga area (DRC)",
+     "topic": "Extractivism and Socioeconomic Issues",
+     "field": "Social Sciences",
+     "keywords": [
+      "supernatural beings",
+      "ancestor veneration",
+      "magic",
+      "dreams",
+      "human-nonhuman relations"
+     ]
+    },
+    {
+     "id": "W4306949280",
+     "year": 2022,
+     "title": "On being Chinese and being complexified: Chinese IR as a transcultural project",
+     "topic": "International Relations and Foreign Policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "Chinese international relations theory",
+      "Chinese identity",
+      "transculturality",
+      "nature and culture",
+      "Roy Wagner"
+     ]
+    },
+    {
+     "id": "W2969133517",
+     "year": 2019,
+     "title": "Matter in Action: What is superconductivity?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "superconductivity",
+      "scientific objects",
+      "multiple objects",
+      "scientific practice",
+      "objectivity"
+     ]
+    },
+    {
+     "id": "W7164253382",
+     "year": 2025,
+     "title": "Multispecies Storytelling: movement, myth and experience",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "tarantella",
+      "female madness",
+      "hysteria",
+      "more-than-human",
+      "ecological entanglement"
+     ]
+    },
+    {
+     "id": "W7134195179",
+     "year": 2026,
+     "title": "Stitching Together Body, Land, and Data through Embroidered Geographies",
+     "topic": "Crafts, Textile, and Design",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "embroidery",
+      "GIS maps",
+      "hand embroidery",
+      "more-than-human entanglements",
+      "feminist epistemology"
+     ]
+    },
+    {
+     "id": "W2061139170",
+     "year": 2008,
+     "title": "Logic and Ontology in the Syllogistic of Robert Kilwardby (review)",
+     "topic": "Medieval Philosophy and Theology",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Robert Kilwardby",
+      "syllogistic",
+      "medieval logic",
+      "Aristotelian ontology",
+      "necessity and contingency"
+     ]
+    },
+    {
+     "id": "W7167535637",
+     "year": 2026,
+     "title": "Multispecies Stories",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "multispecies justice",
+      "posthumanism",
+      "Anthropocene",
+      "Capitalocene",
+      "Chthulucene"
+     ]
+    },
+    {
+     "id": "W4297239711",
+     "year": 2022,
+     "title": "Economic Geographies",
+     "topic": "Social Sciences and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "community economy",
+      "activism",
+      "staying with the trouble",
+      "uncertainty",
+      "research ethics"
+     ]
+    },
+    {
+     "id": "W2744671409",
+     "year": 2017,
+     "title": "Humans, Animals and Biopolitics: The More-than-Human Condition",
+     "topic": "Geographies of human-animal interactions",
+     "field": "Social Sciences",
+     "keywords": [
+      "biopolitics",
+      "Michel Foucault",
+      "human-animal studies",
+      "human exceptionalism",
+      "surveillance"
+     ]
+    },
+    {
+     "id": "W4411625403",
+     "year": 2023,
+     "title": "Symbiotic Wood",
+     "topic": "Wood Treatment and Properties",
+     "field": "Engineering",
+     "keywords": [
+      "spruce bark beetle",
+      "spruce monoculture",
+      "logging",
+      "climate change",
+      "fungal infestation"
+     ]
+    },
+    {
+     "id": "W3034375090",
+     "year": 2020,
+     "title": "Conceitos outros: as coisas e a Virada Ontológica",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "ontological turn",
+      "things",
+      "material culture",
+      "otherness",
+      "ontology"
+     ]
+    },
+    {
+     "id": "W4415733074",
+     "year": 2025,
+     "title": "The destabilisation of truth",
+     "topic": "Critical and Liberation Pedagogy",
+     "field": "Social Sciences",
+     "keywords": [
+      "critique",
+      "social change",
+      "justice",
+      "more-than-human",
+      "animals"
+     ]
+    },
+    {
+     "id": "W4409813165",
+     "year": 2024,
+     "title": "Experimental pedagogies: Towards strange and unknown regions of future coexistence",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "experimental pedagogy",
+      "new materialism",
+      "Gaia hypothesis",
+      "embodied cognition",
+      "affectivity"
+     ]
+    },
+    {
+     "id": "W4366958164",
+     "year": 2023,
+     "title": "Pacific Literatures as World Literature",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Pacific literature",
+      "world literature",
+      "territorial sovereignty",
+      "ecological solidarity",
+      "multispecies ethnography"
+     ]
+    },
+    {
+     "id": "W7164846154",
+     "year": 2026,
+     "title": "Fungal Flesh",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "decolonial aesthetics",
+      "kinship",
+      "care",
+      "ecological justice",
+      "mycelial networks"
+     ]
+    },
+    {
+     "id": "W2957422374",
+     "year": 2019,
+     "title": "Appalachian Affects: Fieldwork as Material Ecology",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "sensory ethnography",
+      "Appalachian history",
+      "affect",
+      "non-human bodies",
+      "ethnographic fieldwork"
+     ]
+    },
+    {
+     "id": "W2930660453",
+     "year": 2019,
+     "title": "What if schools were lively more-than-human agencements all along? Troubling environmental education with moldschools",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "environmental education",
+      "molds",
+      "school buildings",
+      "toxic mold",
+      "microorganisms"
+     ]
+    },
+    {
+     "id": "W2483053007",
+     "year": 2016,
+     "title": "We Have Never Been Neoliberal",
+     "topic": "Literary Theory and Cultural Hermeneutics",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "neoliberalism",
+      "political discourse",
+      "ontology",
+      "contemporary fiction",
+      "postmodernism"
+     ]
+    },
+    {
+     "id": "W7122390259",
+     "year": 2026,
+     "title": "Conclusion",
+     "topic": "Geographies of human-animal interactions",
+     "field": "Social Sciences",
+     "keywords": [
+      "more-than-human",
+      "biodiversity",
+      "non-human species",
+      "biopower",
+      "human-animal relations"
+     ]
+    },
+    {
+     "id": "W3027046417",
+     "year": 2020,
+     "title": "Ways to Be Understood: The Ontological Turn and Interpretive Social Science",
+     "topic": "Critical Realism in Sociology",
+     "field": "Social Sciences",
+     "keywords": [
+      "ontological turn",
+      "interpretive social science",
+      "reconceptualization",
+      "anthropological methodology",
+      "Ian Hacking"
+     ]
+    },
+    {
+     "id": "W7202277460",
+     "year": 2026,
+     "title": "Surfing symphonies: engaging Lefebvre’s rhythmanalysis in sport research",
+     "topic": "Physical Education and Sports Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "rhythmanalysis",
+      "Henri Lefebvre",
+      "surfing",
+      "rhythmicity",
+      "embodiment"
+     ]
+    },
+    {
+     "id": "W4366963537",
+     "year": 2023,
+     "title": "More-than-Human Commoning through Women’s Kokorozashi Business for Collective Well-being: A Case from Aging and Depopulating Rural Japan",
+     "topic": "Rural development and sustainability",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "rural depopulation",
+      "community welfare",
+      "natural resource management",
+      "rural revitalization policy",
+      "women's empowerment"
+     ]
+    },
+    {
+     "id": "W4309967083",
+     "year": 2022,
+     "title": "A matter of knowledge or death",
+     "topic": "Philosophical Thought and Analysis",
+     "field": "Social Sciences",
+     "keywords": [
+      "post-truth",
+      "ignorance",
+      "social heuristics",
+      "imagination",
+      "Anthropocene"
+     ]
+    },
+    {
+     "id": "W2943554343",
+     "year": 2018,
+     "title": "Ethics, Relationality and Global Citizenship Education: Decolonial Possibilities within Complicity",
+     "topic": "Global Education and Multiculturalism",
+     "field": "Social Sciences",
+     "keywords": [
+      "global citizenship education",
+      "decolonial pedagogy",
+      "relational ethics",
+      "complicity",
+      "Canadian exceptionalism"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"more-than-human\" AND (multispecies OR ethnography OR ethnographic OR anthropology OR geography OR posthuman OR entanglement OR nonhuman OR ecology)) OR \"multispecies ethnography\" OR (multispecies AND (anthropology OR ethnography OR ethnographic)) OR \"anthropology beyond the human\" OR (\"ontological turn\" AND (anthropology OR ethnography OR ethnographic OR indigenous OR Viveiros OR Holbraad OR Descola)) OR sympoiesis OR Plantationocene OR Chthulucene": {
+  "to1979": {
+   "n": 2,
+   "oql": "get works where published before 1980\n  and title-abstract has (Chthulucene OR Plantationocene OR stemmed \"anthropology beyond the human\" OR stemmed \"multispecies ethnography\" OR sympoiesis OR (stemmed \"more-than-human\" AND (anthropology OR ecology OR entanglement OR ethnographic OR ethnography OR geography OR multispecies OR nonhuman OR posthuman)) OR (stemmed \"ontological turn\" AND (Descola OR Holbraad OR Viveiros OR anthropology OR ethnographic OR ethnography OR indigenous)) OR (multispecies AND (anthropology OR ethnographic OR ethnography)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1992603132",
+     "year": 1970,
+     "title": "Auto-choreography: Animating Sentient Archives",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "surf culture",
+      "environmental humanities",
+      "more-than-human",
+      "spatiality",
+      "performative interaction"
+     ]
+    },
+    {
+     "id": "W2948230935",
+     "year": 1969,
+     "title": "No Sugar, Please! Tobacco Anthropology and the Merits of Contingent Conceptualisation",
+     "topic": "Anthropological Studies and Insights",
+     "field": "Social Sciences",
+     "keywords": [
+      "sugar",
+      "Fernando Ortiz",
+      "counterpoint",
+      "ontological turn",
+      "generality and particularity"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 10,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (Chthulucene OR Plantationocene OR stemmed \"anthropology beyond the human\" OR stemmed \"multispecies ethnography\" OR sympoiesis OR (stemmed \"more-than-human\" AND (anthropology OR ecology OR entanglement OR ethnographic OR ethnography OR geography OR multispecies OR nonhuman OR posthuman)) OR (stemmed \"ontological turn\" AND (Descola OR Holbraad OR Viveiros OR anthropology OR ethnographic OR ethnography OR indigenous)) OR (multispecies AND (anthropology OR ethnographic OR ethnography)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3092943800",
+     "year": 1999,
+     "title": "The Dream of the Millennium",
+     "topic": "Utopian, Dystopian, and Speculative Fiction",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "millenarianism",
+      "Second Coming of Christ",
+      "eschatology",
+      "Judeo-Christian tradition",
+      "Norman Cohn"
+     ]
+    },
+    {
+     "id": "W1991014729",
+     "year": 1996,
+     "title": "Staying in? Invited comments on ‘Coming out: exposing social theory in medical geography’",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "posthumanism",
+      "medical geography",
+      "social theory",
+      "embodiment",
+      "materiality"
+     ]
+    },
+    {
+     "id": "W2040597709",
+     "year": 1999,
+     "title": "Fleshing the Text: Greenaway's Pillow Book and the Erasure of the Body",
+     "topic": "Cinema History and Criticism",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Peter Greenaway",
+      "The Pillow Book",
+      "representation",
+      "intertextuality",
+      "film and painting"
+     ]
+    },
+    {
+     "id": "W2292098240",
+     "year": 1982,
+     "title": "Ecological Theory and Ethnic Differentiation Among Human Populations [and Comments and Replies]",
+     "topic": "Race, Genetics, and Society",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "ethnic differentiation",
+      "ethnic boundaries",
+      "species boundaries",
+      "species diversification",
+      "multispecies communities"
+     ]
+    },
+    {
+     "id": "W4241750556",
+     "year": 1993,
+     "title": "World Development Report 1993",
+     "topic": "Global Health Care Issues",
+     "field": "Health Professions",
+     "keywords": [
+      "health policy",
+      "health investment",
+      "economic development",
+      "global burden of disease",
+      "intervention cost-effectiveness"
+     ]
+    },
+    {
+     "id": "W4237660616",
+     "year": 1980,
+     "title": "Neurobiology of social communication in primates. An evolutionary perspective",
+     "topic": "Primate Behavior and Ecology",
+     "field": "Psychology",
+     "keywords": [
+      "social communication",
+      "hominin evolution",
+      "great apes",
+      "character optimization",
+      "ancestral state reconstruction"
+     ]
+    },
+    {
+     "id": "W2740067665",
+     "year": 1997,
+     "title": "Countryside conservation: Landscape ecology, planning and management",
+     "topic": "Geographies of human-animal interactions",
+     "field": "Social Sciences",
+     "keywords": [
+      "gentrification",
+      "horses",
+      "human-animal relations",
+      "affect",
+      "more-than-human agency"
+     ]
+    },
+    {
+     "id": "W2394889164",
+     "year": 1999,
+     "title": "Correspondence",
+     "topic": "Tourism, Volunteerism, and Development",
+     "field": "Social Sciences",
+     "keywords": [
+      "global health",
+      "health geography",
+      "medical sociology",
+      "inequality",
+      "professional knowledge construction"
+     ]
+    },
+    {
+     "id": "W2060232120",
+     "year": 1998,
+     "title": "The ecopsychology of global environmental change.",
+     "topic": "Environmental Philosophy and Ethics",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecopsychology",
+      "global change",
+      "deep ecology",
+      "spatial and temporal scales",
+      "more-than-human"
+     ]
+    },
+    {
+     "id": "W2161451571",
+     "year": 1999,
+     "title": "Book Review: The Embodiment and Ecology of Language and Literacy",
+     "topic": "Media, Communication, and Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "embodiment",
+      "language and ecology",
+      "literacy",
+      "more-than-human",
+      "David Abram"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (Chthulucene OR Plantationocene OR stemmed \"anthropology beyond the human\" OR stemmed \"multispecies ethnography\" OR sympoiesis OR (stemmed \"more-than-human\" AND (anthropology OR ecology OR entanglement OR ethnographic OR ethnography OR geography OR multispecies OR nonhuman OR posthuman)) OR (stemmed \"ontological turn\" AND (Descola OR Holbraad OR Viveiros OR anthropology OR ethnographic OR ethnography OR indigenous)) OR (multispecies AND (anthropology OR ethnographic OR ethnography)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7133382563",
+     "year": 2025,
+     "title": "Resistance to mining extractivism in and with metaphysical spaces in the Sanga area (DRC)",
+     "topic": "Extractivism and Socioeconomic Issues",
+     "field": "Social Sciences",
+     "keywords": [
+      "supernatural beings",
+      "ancestor veneration",
+      "magic",
+      "dreams",
+      "human-nonhuman relations"
+     ]
+    },
+    {
+     "id": "W4306949280",
+     "year": 2022,
+     "title": "On being Chinese and being complexified: Chinese IR as a transcultural project",
+     "topic": "International Relations and Foreign Policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "Chinese international relations theory",
+      "Chinese identity",
+      "transculturality",
+      "nature and culture",
+      "Roy Wagner"
+     ]
+    },
+    {
+     "id": "W2969133517",
+     "year": 2019,
+     "title": "Matter in Action: What is superconductivity?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "superconductivity",
+      "scientific objects",
+      "multiple objects",
+      "scientific practice",
+      "objectivity"
+     ]
+    },
+    {
+     "id": "W7164253382",
+     "year": 2025,
+     "title": "Multispecies Storytelling: movement, myth and experience",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "tarantella",
+      "female madness",
+      "hysteria",
+      "more-than-human",
+      "ecological entanglement"
+     ]
+    },
+    {
+     "id": "W7134195179",
+     "year": 2026,
+     "title": "Stitching Together Body, Land, and Data through Embroidered Geographies",
+     "topic": "Crafts, Textile, and Design",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "embroidery",
+      "GIS maps",
+      "hand embroidery",
+      "more-than-human entanglements",
+      "feminist epistemology"
+     ]
+    },
+    {
+     "id": "W7167535637",
+     "year": 2026,
+     "title": "Multispecies Stories",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "multispecies justice",
+      "posthumanism",
+      "Anthropocene",
+      "Capitalocene",
+      "Chthulucene"
+     ]
+    },
+    {
+     "id": "W4297239711",
+     "year": 2022,
+     "title": "Economic Geographies",
+     "topic": "Social Sciences and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "community economy",
+      "activism",
+      "staying with the trouble",
+      "uncertainty",
+      "research ethics"
+     ]
+    },
+    {
+     "id": "W4411625403",
+     "year": 2023,
+     "title": "Symbiotic Wood",
+     "topic": "Wood Treatment and Properties",
+     "field": "Engineering",
+     "keywords": [
+      "spruce bark beetle",
+      "spruce monoculture",
+      "logging",
+      "climate change",
+      "fungal infestation"
+     ]
+    },
+    {
+     "id": "W4366958164",
+     "year": 2023,
+     "title": "Pacific Literatures as World Literature",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Pacific literature",
+      "world literature",
+      "territorial sovereignty",
+      "ecological solidarity",
+      "multispecies ethnography"
+     ]
+    },
+    {
+     "id": "W2957422374",
+     "year": 2019,
+     "title": "Appalachian Affects: Fieldwork as Material Ecology",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "sensory ethnography",
+      "Appalachian history",
+      "affect",
+      "non-human bodies",
+      "ethnographic fieldwork"
+     ]
+    },
+    {
+     "id": "W7122390259",
+     "year": 2026,
+     "title": "Conclusion",
+     "topic": "Geographies of human-animal interactions",
+     "field": "Social Sciences",
+     "keywords": [
+      "more-than-human",
+      "biodiversity",
+      "non-human species",
+      "biopower",
+      "human-animal relations"
+     ]
+    },
+    {
+     "id": "W3027046417",
+     "year": 2020,
+     "title": "Ways to Be Understood: The Ontological Turn and Interpretive Social Science",
+     "topic": "Critical Realism in Sociology",
+     "field": "Social Sciences",
+     "keywords": [
+      "ontological turn",
+      "interpretive social science",
+      "reconceptualization",
+      "anthropological methodology",
+      "Ian Hacking"
+     ]
+    },
+    {
+     "id": "W7202277460",
+     "year": 2026,
+     "title": "Surfing symphonies: engaging Lefebvre’s rhythmanalysis in sport research",
+     "topic": "Physical Education and Sports Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "rhythmanalysis",
+      "Henri Lefebvre",
+      "surfing",
+      "rhythmicity",
+      "embodiment"
+     ]
+    },
+    {
+     "id": "W4401162074",
+     "year": 2024,
+     "title": "The Multispecies Metropolis: Anthropological Ruminations on Bestial Urbanism",
+     "topic": "Geographies of human-animal interactions",
+     "field": "Social Sciences",
+     "keywords": [
+      "human-animal cohabitation",
+      "multispecies justice",
+      "design anthropology",
+      "speculative design",
+      "urban animals"
+     ]
+    },
+    {
+     "id": "W4310258458",
+     "year": 2022,
+     "title": "The Body Politics of Glocal Social Work",
+     "topic": "Posthumanist Ethics and Activism",
+     "field": "Social Sciences",
+     "keywords": [
+      "body politics",
+      "glocalization",
+      "social work",
+      "decolonization",
+      "post-anthropocentrism"
+     ]
+    },
+    {
+     "id": "W4412560889",
+     "year": 2025,
+     "title": "Democratic Assemblage",
+     "topic": "Political Theory and Democracy",
+     "field": "Social Sciences",
+     "keywords": [
+      "democratic innovation",
+      "deliberative democracy",
+      "participatory democracy",
+      "materiality",
+      "more-than-human"
+     ]
+    },
+    {
+     "id": "W7170165798",
+     "year": 2026,
+     "title": "Reimagining entrepreneurship education in the Anthropocene. A critical posthuman practice approach",
+     "topic": "Entrepreneurship Studies and Influences",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "entrepreneurship education",
+      "Anthropocene",
+      "critical posthumanism",
+      "response-ability",
+      "entrepreneurship as practice"
+     ]
+    },
+    {
+     "id": "W4398178543",
+     "year": 2024,
+     "title": "Infrastructure, Circulation, and Ecology in the Maldives",
+     "topic": "Island Studies and Pacific Affairs",
+     "field": "Social Sciences",
+     "keywords": [
+      "infrastructure",
+      "circulation",
+      "ecology",
+      "Maldives",
+      "ocean"
+     ]
+    },
+    {
+     "id": "W4319003292",
+     "year": 2023,
+     "title": "Conclusion: Never Straight from The Horse's Mouth",
+     "topic": "Geographies of human-animal interactions",
+     "field": "Social Sciences",
+     "keywords": [
+      "human-animal relations",
+      "animal agency",
+      "multispecies ethnography",
+      "epistemology of ethics",
+      "epistemic responsibility"
+     ]
+    },
+    {
+     "id": "W7135978240",
+     "year": 2023,
+     "title": "More-than-human cohabitation: gentrification, displacement and belonging",
+     "topic": "Geographies of human-animal interactions",
+     "field": "Social Sciences",
+     "keywords": [
+      "gentrification",
+      "displacement",
+      "more-than-human relations",
+      "sense of belonging",
+      "ecofeminism"
+     ]
+    },
+    {
+     "id": "W4311551344",
+     "year": 2022,
+     "title": "A heuristic for innovative invasive species management actions and strategies",
+     "topic": "Environmental Philosophy and Ethics",
+     "field": "Environmental Science",
+     "keywords": [
+      "invasive species management",
+      "value pluralism",
+      "deliberative democracy",
+      "conservation ethics",
+      "human-nonhuman relations"
+     ]
+    },
+    {
+     "id": "W4390660646",
+     "year": 2024,
+     "title": "Beyond the Norms",
+     "topic": "Death, Funerary Practices, and Mourning",
+     "field": "Social Sciences",
+     "keywords": [
+      "thanatology",
+      "corpses",
+      "meaning of death",
+      "self-continuity",
+      "collective death"
+     ]
+    },
+    {
+     "id": "W3134165687",
+     "year": 2021,
+     "title": "Conceptualizing alternatives to contemporary renewable energy development: Community Renewable Energy Ecologies (CREE)",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "community renewable energy",
+      "community economy",
+      "prosumption",
+      "alternative economy",
+      "group decision making"
+     ]
+    },
+    {
+     "id": "W1586199280",
+     "year": 2007,
+     "title": "Aktiiviseen kansalaisuuteen kasvattaminen yläkoulun maantieteen opetuksessa",
+     "topic": "Geography Education and Pedagogy",
+     "field": "Social Sciences",
+     "keywords": [
+      "active citizenship",
+      "citizenship education",
+      "geography education",
+      "upper secondary school",
+      "geography teachers"
+     ]
+    },
+    {
+     "id": "W7117679394",
+     "year": 2025,
+     "title": "Editorial: Companionship in Literature and Cultural Studies",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "companionship",
+      "friendship",
+      "more-than-human relations",
+      "Indigenous futurism",
+      "colonialism"
+     ]
+    }
+   ]
+  }
+ }
+}

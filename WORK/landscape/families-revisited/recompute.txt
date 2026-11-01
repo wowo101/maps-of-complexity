@@ -1,0 +1,374 @@
+# Recomputed families
+
+
+## as is
+
+consensus k=6, Q 0.475:
+- (0.60) Game Theory*, Evolutionary Game Theory, Resilience Thinking, Operations Research & Systems Analysis*, Systems Ecology, Symbiogenesis & Holobiont Biology, Gaia Theory, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism, Commons & Polycentric Governance, Population Ecology*, Population Genetics*, Ecological Economics
+- (0.84) Complexity Science, Complex Adaptive Systems, Agent-Based Modelling, Dissipative Structures & Synergetics, Cellular Automata, Artificial Life, Complexity Economics, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Evolutionary Computation & Swarm Intelligence*, Urban Complexity & Scaling, Collective Behaviour
+- (0.96) Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- (0.94) Control Theory*, Chaos Theory, Dynamical Systems*, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Catastrophe Theory, Self-Organised Criticality
+- (0.79) Network Science, Evolutionary Developmental Biology*, Systems Biology*, Social Network Analysis*, Extended Evolutionary Synthesis, Biosemiotics
+- (1.00) General Systems Theory, Systems Thinking, System Dynamics, Cynefin
+
+consensus k=7, Q 0.476:
+- (0.84) Complexity Science, Complex Adaptive Systems, Agent-Based Modelling, Dissipative Structures & Synergetics, Cellular Automata, Artificial Life, Complexity Economics, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Evolutionary Computation & Swarm Intelligence*, Urban Complexity & Scaling, Collective Behaviour
+- (0.86) Resilience Thinking, Systems Ecology, Symbiogenesis & Holobiont Biology, Gaia Theory, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism, Commons & Polycentric Governance, Population Ecology*, Ecological Economics
+- (0.96) Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- (0.94) Control Theory*, Chaos Theory, Dynamical Systems*, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Catastrophe Theory, Self-Organised Criticality
+- (0.79) Network Science, Evolutionary Developmental Biology*, Systems Biology*, Social Network Analysis*, Extended Evolutionary Synthesis, Biosemiotics
+- (1.00) General Systems Theory, Systems Thinking, System Dynamics, Cynefin
+- (1.00) Game Theory*, Evolutionary Game Theory, Operations Research & Systems Analysis*, Population Genetics*
+
+consensus k=8, Q 0.472:
+- (0.84) Complexity Science, Complex Adaptive Systems, Agent-Based Modelling, Dissipative Structures & Synergetics, Cellular Automata, Artificial Life, Complexity Economics, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Evolutionary Computation & Swarm Intelligence*, Urban Complexity & Scaling, Collective Behaviour
+- (0.96) Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- (0.91) Resilience Thinking, Systems Ecology, Symbiogenesis & Holobiont Biology, Gaia Theory, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism, Commons & Polycentric Governance, Ecological Economics
+- (0.94) Control Theory*, Chaos Theory, Dynamical Systems*, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Catastrophe Theory, Self-Organised Criticality
+- (0.79) Network Science, Evolutionary Developmental Biology*, Systems Biology*, Social Network Analysis*, Extended Evolutionary Synthesis, Biosemiotics
+- (1.00) General Systems Theory, Systems Thinking, System Dynamics, Cynefin
+- (1.00) Game Theory*, Evolutionary Game Theory, Operations Research & Systems Analysis*, Population Genetics*
+- (1.00) Population Ecology*
+
+| scheme | Q evidence | entries under 0.25 inside | lowest internal share |
+|---|---|---|---|
+| current seven | 0.412 | 4 (Population Genetics 0.0, Social Network Analysis 0.0, Biosemiotics 0.17, Ecological Anthropology 0.25) | Social & Organisational Complexity 0.42 |
+| proposal | 0.451 | 1 (Operations Research & Systems Analysis 0.22) | Social & Organisational Complexity 0.43 |
+| proposal, Cybernetics & Systems kept, Mind apart | 0.441 | 0 () | Social & Organisational Complexity 0.43 |
+| the seven of 2026-09-26 | 0.370 | 6 (Population Genetics 0.0, Cognitive Science 0.0, Neural Networks & Deep Learning 0.03, Agent-Based Modelling 0.18, Information Theory 0.24, Ecological Anthropology 0.25) | Computational Modelling 0.29 |
+| recommended | 0.441 | 0 () | Social & Organisational Complexity 0.43 |
+| recommended, Information Theory in Mind | 0.442 | 0 () | Social & Organisational Complexity 0.43 |
+| recommended, Systems Biology in Complex Systems | 0.441 | 0 () | Social & Organisational Complexity 0.43 |
+| recommended, Population Genetics in Symbiosis & Relational | 0.434 | 1 (Population Genetics 0.0) | Social & Organisational Complexity 0.43 |
+| recommended, Autopoiesis with Cybernetics | 0.425 | 1 (Dynamic Systems Approach to Development 0.25) | Social & Organisational Complexity 0.43 |
+
+family cohesion: share of member pairs tied directly, mean hops between members, pairs unconnected inside
+  proposal | Complex Systems | 14 | 0.46 | 1.67 | 0
+  proposal | Cybernetics & Mind | 13 | 0.44 | 1.64 | 0
+  proposal | Dynamics & Self-Organisation | 8 | 0.57 | 1.43 | 0
+  proposal | Ecology & Earth Systems | 8 | 0.50 | 1.54 | 0
+  proposal | Social & Organisational Complexity | 4 | 0.83 | 1.17 | 0
+  proposal | Symbiosis & Relational Ontologies | 8 | 0.39 | 1.89 | 0
+  proposal | Systems Science & Practice | 4 | 0.83 | 1.17 | 0
+  recommended | Complex Systems | 13 | 0.49 | 1.64 | 0
+  recommended | Cybernetics & Systems | 10 | 0.42 | 1.64 | 0
+  recommended | Dynamics & Self-Organisation | 8 | 0.57 | 1.43 | 0
+  recommended | Ecology & Earth Systems | 8 | 0.50 | 1.54 | 0
+  recommended | Mind & Cognition | 8 | 0.64 | 1.50 | 0
+  recommended | Social & Organisational Complexity | 4 | 0.83 | 1.17 | 0
+  recommended | Symbiosis & Relational Ontologies | 8 | 0.39 | 1.89 | 0
+
+## corrected
+
+consensus k=6, Q 0.473:
+- (0.49) Control Theory*, Chaos Theory, Network Science, Dynamical Systems*, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Catastrophe Theory, Self-Organised Criticality, Evolutionary Developmental Biology*, Systems Biology*, Social Network Analysis*, Extended Evolutionary Synthesis, Biosemiotics
+- (0.82) Complexity Science, Complex Adaptive Systems, Agent-Based Modelling, Dissipative Structures & Synergetics, Cellular Automata, Artificial Life, Complexity Economics, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Evolutionary Computation & Swarm Intelligence*, Urban Complexity & Scaling, Collective Behaviour
+- (0.85) Resilience Thinking, Systems Ecology, Symbiogenesis & Holobiont Biology, Gaia Theory, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism, Commons & Polycentric Governance, Population Ecology*, Ecological Economics
+- (0.99) Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- (1.00) General Systems Theory, Systems Thinking, System Dynamics, Cynefin
+- (1.00) Game Theory*, Evolutionary Game Theory, Operations Research & Systems Analysis*, Population Genetics*
+
+consensus k=7, Q 0.474:
+- (0.82) Complexity Science, Complex Adaptive Systems, Agent-Based Modelling, Dissipative Structures & Synergetics, Cellular Automata, Artificial Life, Complexity Economics, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Evolutionary Computation & Swarm Intelligence*, Urban Complexity & Scaling, Collective Behaviour
+- (0.85) Resilience Thinking, Systems Ecology, Symbiogenesis & Holobiont Biology, Gaia Theory, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism, Commons & Polycentric Governance, Population Ecology*, Ecological Economics
+- (0.99) Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- (0.91) Control Theory*, Chaos Theory, Dynamical Systems*, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Catastrophe Theory, Self-Organised Criticality
+- (0.78) Network Science, Evolutionary Developmental Biology*, Systems Biology*, Social Network Analysis*, Extended Evolutionary Synthesis, Biosemiotics
+- (1.00) General Systems Theory, Systems Thinking, System Dynamics, Cynefin
+- (1.00) Game Theory*, Evolutionary Game Theory, Operations Research & Systems Analysis*, Population Genetics*
+
+consensus k=8, Q 0.470:
+- (0.82) Complexity Science, Complex Adaptive Systems, Agent-Based Modelling, Dissipative Structures & Synergetics, Cellular Automata, Artificial Life, Complexity Economics, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Evolutionary Computation & Swarm Intelligence*, Urban Complexity & Scaling, Collective Behaviour
+- (0.99) Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- (0.90) Resilience Thinking, Systems Ecology, Symbiogenesis & Holobiont Biology, Gaia Theory, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism, Commons & Polycentric Governance, Ecological Economics
+- (0.91) Control Theory*, Chaos Theory, Dynamical Systems*, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Catastrophe Theory, Self-Organised Criticality
+- (0.78) Network Science, Evolutionary Developmental Biology*, Systems Biology*, Social Network Analysis*, Extended Evolutionary Synthesis, Biosemiotics
+- (1.00) General Systems Theory, Systems Thinking, System Dynamics, Cynefin
+- (1.00) Game Theory*, Evolutionary Game Theory, Operations Research & Systems Analysis*, Population Genetics*
+- (1.00) Population Ecology*
+
+| scheme | Q evidence | entries under 0.25 inside | lowest internal share |
+|---|---|---|---|
+| current seven | 0.411 | 4 (Population Genetics 0.0, Social Network Analysis 0.0, Biosemiotics 0.17, Ecological Anthropology 0.25) | Social & Organisational Complexity 0.42 |
+| proposal | 0.450 | 1 (Operations Research & Systems Analysis 0.22) | Social & Organisational Complexity 0.43 |
+| proposal, Cybernetics & Systems kept, Mind apart | 0.439 | 0 () | Social & Organisational Complexity 0.43 |
+| the seven of 2026-09-26 | 0.368 | 6 (Population Genetics 0.0, Cognitive Science 0.0, Neural Networks & Deep Learning 0.03, Agent-Based Modelling 0.18, Information Theory 0.24, Ecological Anthropology 0.25) | Computational Modelling 0.29 |
+| recommended | 0.440 | 0 () | Social & Organisational Complexity 0.43 |
+| recommended, Information Theory in Mind | 0.440 | 0 () | Social & Organisational Complexity 0.43 |
+| recommended, Systems Biology in Complex Systems | 0.439 | 0 () | Social & Organisational Complexity 0.43 |
+| recommended, Population Genetics in Symbiosis & Relational | 0.433 | 1 (Population Genetics 0.0) | Social & Organisational Complexity 0.43 |
+| recommended, Autopoiesis with Cybernetics | 0.423 | 1 (Dynamic Systems Approach to Development 0.25) | Social & Organisational Complexity 0.43 |
+
+## + ties
+
+consensus k=6, Q 0.473:
+- (0.59) Game Theory*, Evolutionary Game Theory, Resilience Thinking, Operations Research & Systems Analysis*, Systems Ecology, Symbiogenesis & Holobiont Biology, Gaia Theory, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism, Commons & Polycentric Governance, Population Ecology*, Population Genetics*, Ecological Economics
+- (0.81) Complexity Science, Complex Adaptive Systems, Agent-Based Modelling, Dissipative Structures & Synergetics, Cellular Automata, Artificial Life, Complexity Economics, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Evolutionary Computation & Swarm Intelligence*, Urban Complexity & Scaling, Collective Behaviour
+- (0.96) Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- (0.90) Control Theory*, Chaos Theory, Network Science, Dynamical Systems*, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Catastrophe Theory, Self-Organised Criticality, Systems Biology*, Social Network Analysis*
+- (1.00) General Systems Theory, Systems Thinking, System Dynamics, Cynefin
+- (1.00) Evolutionary Developmental Biology*, Extended Evolutionary Synthesis, Biosemiotics
+
+consensus k=7, Q 0.474:
+- (0.81) Complexity Science, Complex Adaptive Systems, Agent-Based Modelling, Dissipative Structures & Synergetics, Cellular Automata, Artificial Life, Complexity Economics, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Evolutionary Computation & Swarm Intelligence*, Urban Complexity & Scaling, Collective Behaviour
+- (0.84) Resilience Thinking, Systems Ecology, Symbiogenesis & Holobiont Biology, Gaia Theory, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism, Commons & Polycentric Governance, Population Ecology*, Ecological Economics
+- (0.96) Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- (0.90) Control Theory*, Chaos Theory, Network Science, Dynamical Systems*, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Catastrophe Theory, Self-Organised Criticality, Systems Biology*, Social Network Analysis*
+- (1.00) General Systems Theory, Systems Thinking, System Dynamics, Cynefin
+- (1.00) Game Theory*, Evolutionary Game Theory, Operations Research & Systems Analysis*, Population Genetics*
+- (1.00) Evolutionary Developmental Biology*, Extended Evolutionary Synthesis, Biosemiotics
+
+consensus k=8, Q 0.470:
+- (0.81) Complexity Science, Complex Adaptive Systems, Agent-Based Modelling, Dissipative Structures & Synergetics, Cellular Automata, Artificial Life, Complexity Economics, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Evolutionary Computation & Swarm Intelligence*, Urban Complexity & Scaling, Collective Behaviour
+- (0.96) Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- (0.89) Resilience Thinking, Systems Ecology, Symbiogenesis & Holobiont Biology, Gaia Theory, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism, Commons & Polycentric Governance, Ecological Economics
+- (0.90) Control Theory*, Chaos Theory, Network Science, Dynamical Systems*, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Catastrophe Theory, Self-Organised Criticality, Systems Biology*, Social Network Analysis*
+- (1.00) General Systems Theory, Systems Thinking, System Dynamics, Cynefin
+- (1.00) Game Theory*, Evolutionary Game Theory, Operations Research & Systems Analysis*, Population Genetics*
+- (1.00) Evolutionary Developmental Biology*, Extended Evolutionary Synthesis, Biosemiotics
+- (1.00) Population Ecology*
+
+| scheme | Q evidence | entries under 0.25 inside | lowest internal share |
+|---|---|---|---|
+| current seven | 0.411 | 5 (Population Genetics 0.0, Social Network Analysis 0.0, Biosemiotics 0.17, Systems Biology 0.22, Ecological Anthropology 0.25) | Social & Organisational Complexity 0.42 |
+| proposal | 0.447 | 1 (Operations Research & Systems Analysis 0.22) | Social & Organisational Complexity 0.43 |
+| proposal, Cybernetics & Systems kept, Mind apart | 0.439 | 0 () | Social & Organisational Complexity 0.43 |
+| the seven of 2026-09-26 | 0.369 | 7 (Population Genetics 0.0, Cognitive Science 0.0, Neural Networks & Deep Learning 0.03, Agent-Based Modelling 0.18, Systems Biology 0.22, Information Theory 0.24, Ecological Anthropology 0.25) | Computational Modelling 0.29 |
+| recommended | 0.440 | 0 () | Social & Organisational Complexity 0.43 |
+| recommended, Information Theory in Mind | 0.440 | 0 () | Social & Organisational Complexity 0.43 |
+| recommended, Systems Biology in Complex Systems | 0.439 | 0 () | Social & Organisational Complexity 0.43 |
+| recommended, Population Genetics in Symbiosis & Relational | 0.433 | 1 (Population Genetics 0.0) | Social & Organisational Complexity 0.43 |
+| recommended, Autopoiesis with Cybernetics | 0.423 | 0 () | Social & Organisational Complexity 0.43 |
+
+family cohesion: share of member pairs tied directly, mean hops between members, pairs unconnected inside
+  proposal | Complex Systems | 14 | 0.46 | 1.67 | 0
+  proposal | Cybernetics & Mind | 13 | 0.45 | 1.58 | 0
+  proposal | Dynamics & Self-Organisation | 8 | 0.57 | 1.43 | 0
+  proposal | Ecology & Earth Systems | 8 | 0.50 | 1.54 | 0
+  proposal | Social & Organisational Complexity | 4 | 0.83 | 1.17 | 0
+  proposal | Symbiosis & Relational Ontologies | 8 | 0.39 | 1.89 | 0
+  proposal | Systems Science & Practice | 4 | 0.83 | 1.17 | 0
+  recommended | Complex Systems | 13 | 0.49 | 1.64 | 0
+  recommended | Cybernetics & Systems | 10 | 0.44 | 1.58 | 0
+  recommended | Dynamics & Self-Organisation | 8 | 0.57 | 1.43 | 0
+  recommended | Ecology & Earth Systems | 8 | 0.50 | 1.54 | 0
+  recommended | Mind & Cognition | 8 | 0.64 | 1.50 | 0
+  recommended | Social & Organisational Complexity | 4 | 0.83 | 1.17 | 0
+  recommended | Symbiosis & Relational Ontologies | 8 | 0.39 | 1.89 | 0
+
+## + left-out
+
+consensus k=6, Q 0.462:
+- (0.71) Complexity Science, Complex Adaptive Systems, Agent-Based Modelling, Dissipative Structures & Synergetics, Cellular Automata, Artificial Life, Complexity Economics, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Cynefin, Evolutionary Computation & Swarm Intelligence*, Urban Complexity & Scaling, Collective Behaviour
+- (0.87) Resilience Thinking, Systems Ecology, Symbiogenesis & Holobiont Biology, Gaia Theory, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism, Commons & Polycentric Governance, Population Ecology*, Ecological Economics
+- (0.97) Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- (0.89) Control Theory*, Chaos Theory, Network Science, Dynamical Systems*, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Catastrophe Theory, Self-Organised Criticality, Systems Biology*, Social Network Analysis*
+- (0.64) General Systems Theory, Systems Thinking, System Dynamics, Game Theory*, Evolutionary Game Theory, Operations Research & Systems Analysis*, Population Genetics*
+- (1.00) Evolutionary Developmental Biology*, Extended Evolutionary Synthesis, Biosemiotics
+
+consensus k=7, Q 0.462:
+- (0.71) Complexity Science, Complex Adaptive Systems, Agent-Based Modelling, Dissipative Structures & Synergetics, Cellular Automata, Artificial Life, Complexity Economics, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Cynefin, Evolutionary Computation & Swarm Intelligence*, Urban Complexity & Scaling, Collective Behaviour
+- (0.87) Resilience Thinking, Systems Ecology, Symbiogenesis & Holobiont Biology, Gaia Theory, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism, Commons & Polycentric Governance, Population Ecology*, Ecological Economics
+- (0.97) Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- (0.89) Control Theory*, Chaos Theory, Network Science, Dynamical Systems*, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Catastrophe Theory, Self-Organised Criticality, Systems Biology*, Social Network Analysis*
+- (1.00) Game Theory*, Evolutionary Game Theory, Operations Research & Systems Analysis*, Population Genetics*
+- (1.00) General Systems Theory, Systems Thinking, System Dynamics
+- (1.00) Evolutionary Developmental Biology*, Extended Evolutionary Synthesis, Biosemiotics
+
+consensus k=8, Q 0.453:
+- (0.87) Resilience Thinking, Systems Ecology, Symbiogenesis & Holobiont Biology, Gaia Theory, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism, Commons & Polycentric Governance, Population Ecology*, Ecological Economics
+- (0.97) Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- (0.89) Control Theory*, Chaos Theory, Network Science, Dynamical Systems*, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Catastrophe Theory, Self-Organised Criticality, Systems Biology*, Social Network Analysis*
+- (0.92) Complexity Science, Complex Adaptive Systems, Dissipative Structures & Synergetics, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Cynefin, Urban Complexity & Scaling
+- (0.98) Agent-Based Modelling, Cellular Automata, Artificial Life, Complexity Economics, Evolutionary Computation & Swarm Intelligence*, Collective Behaviour
+- (1.00) Game Theory*, Evolutionary Game Theory, Operations Research & Systems Analysis*, Population Genetics*
+- (1.00) General Systems Theory, Systems Thinking, System Dynamics
+- (1.00) Evolutionary Developmental Biology*, Extended Evolutionary Synthesis, Biosemiotics
+
+| scheme | Q evidence | entries under 0.25 inside | lowest internal share |
+|---|---|---|---|
+| current seven | 0.403 | 6 (Population Genetics 0.0, Social Network Analysis 0.0, Biosemiotics 0.17, Systems Biology 0.22, Cynefin 0.23, Ecological Anthropology 0.24) | Social & Organisational Complexity 0.39 |
+| proposal | 0.436 | 2 (Operations Research & Systems Analysis 0.22, Cynefin 0.23) | Social & Organisational Complexity 0.40 |
+| proposal, Cybernetics & Systems kept, Mind apart | 0.428 | 1 (Cynefin 0.23) | Social & Organisational Complexity 0.40 |
+| the seven of 2026-09-26 | 0.360 | 7 (Population Genetics 0.0, Cognitive Science 0.0, Neural Networks & Deep Learning 0.03, Agent-Based Modelling 0.18, Systems Biology 0.22, Ecological Anthropology 0.24, Information Theory 0.24) | Computational Modelling 0.28 |
+| recommended | 0.429 | 1 (Cynefin 0.23) | Social & Organisational Complexity 0.40 |
+| recommended, Information Theory in Mind | 0.429 | 1 (Cynefin 0.23) | Social & Organisational Complexity 0.40 |
+| recommended, Systems Biology in Complex Systems | 0.428 | 1 (Cynefin 0.23) | Social & Organisational Complexity 0.40 |
+| recommended, Population Genetics in Symbiosis & Relational | 0.422 | 2 (Population Genetics 0.0, Cynefin 0.23) | Social & Organisational Complexity 0.40 |
+| recommended, Autopoiesis with Cybernetics | 0.412 | 1 (Cynefin 0.23) | Social & Organisational Complexity 0.40 |
+
+## + critique 0.3
+
+consensus k=6, Q 0.473:
+- (0.87) Complexity Science, Complex Adaptive Systems, Agent-Based Modelling, Dissipative Structures & Synergetics, Cellular Automata, Artificial Life, Complexity Economics, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Evolutionary Computation & Swarm Intelligence*, Urban Complexity & Scaling, Collective Behaviour
+- (0.89) Resilience Thinking, Systems Ecology, Symbiogenesis & Holobiont Biology, Gaia Theory, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism, Commons & Polycentric Governance, Population Ecology*, Ecological Economics
+- (1.00) Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- (0.91) Control Theory*, Chaos Theory, Network Science, Dynamical Systems*, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Catastrophe Theory, Self-Organised Criticality, Systems Biology*, Social Network Analysis*
+- (0.74) General Systems Theory, Systems Thinking, System Dynamics, Game Theory*, Evolutionary Game Theory, Operations Research & Systems Analysis*, Cynefin, Population Genetics*
+- (1.00) Evolutionary Developmental Biology*, Extended Evolutionary Synthesis, Biosemiotics
+
+consensus k=7, Q 0.472:
+- (0.87) Complexity Science, Complex Adaptive Systems, Agent-Based Modelling, Dissipative Structures & Synergetics, Cellular Automata, Artificial Life, Complexity Economics, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Evolutionary Computation & Swarm Intelligence*, Urban Complexity & Scaling, Collective Behaviour
+- (0.89) Resilience Thinking, Systems Ecology, Symbiogenesis & Holobiont Biology, Gaia Theory, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism, Commons & Polycentric Governance, Population Ecology*, Ecological Economics
+- (1.00) Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- (0.91) Control Theory*, Chaos Theory, Network Science, Dynamical Systems*, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Catastrophe Theory, Self-Organised Criticality, Systems Biology*, Social Network Analysis*
+- (1.00) General Systems Theory, Systems Thinking, System Dynamics, Cynefin
+- (1.00) Game Theory*, Evolutionary Game Theory, Operations Research & Systems Analysis*, Population Genetics*
+- (1.00) Evolutionary Developmental Biology*, Extended Evolutionary Synthesis, Biosemiotics
+
+consensus k=8, Q 0.469:
+- (0.87) Complexity Science, Complex Adaptive Systems, Agent-Based Modelling, Dissipative Structures & Synergetics, Cellular Automata, Artificial Life, Complexity Economics, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Evolutionary Computation & Swarm Intelligence*, Urban Complexity & Scaling, Collective Behaviour
+- (1.00) Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- (0.93) Resilience Thinking, Systems Ecology, Symbiogenesis & Holobiont Biology, Gaia Theory, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism, Commons & Polycentric Governance, Ecological Economics
+- (0.91) Control Theory*, Chaos Theory, Network Science, Dynamical Systems*, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Catastrophe Theory, Self-Organised Criticality, Systems Biology*, Social Network Analysis*
+- (1.00) General Systems Theory, Systems Thinking, System Dynamics, Cynefin
+- (1.00) Game Theory*, Evolutionary Game Theory, Operations Research & Systems Analysis*, Population Genetics*
+- (1.00) Evolutionary Developmental Biology*, Extended Evolutionary Synthesis, Biosemiotics
+- (1.00) Population Ecology*
+
+| scheme | Q evidence | entries under 0.25 inside | lowest internal share |
+|---|---|---|---|
+| current seven | 0.411 | 5 (Social Network Analysis 0.0, Population Genetics 0.12, Biosemiotics 0.17, Ecological Anthropology 0.22, Systems Biology 0.22) | Social & Organisational Complexity 0.42 |
+| proposal | 0.445 | 0 () | Social & Organisational Complexity 0.42 |
+| proposal, Cybernetics & Systems kept, Mind apart | 0.438 | 0 () | Social & Organisational Complexity 0.42 |
+| the seven of 2026-09-26 | 0.368 | 7 (Neural Networks & Deep Learning 0.03, Population Genetics 0.12, Cognitive Science 0.13, Agent-Based Modelling 0.17, Ecological Anthropology 0.22, Systems Biology 0.22, Information Theory 0.24) | Computational Modelling 0.29 |
+| recommended | 0.438 | 0 () | Social & Organisational Complexity 0.42 |
+| recommended, Information Theory in Mind | 0.438 | 0 () | Social & Organisational Complexity 0.42 |
+| recommended, Systems Biology in Complex Systems | 0.438 | 0 () | Social & Organisational Complexity 0.42 |
+| recommended, Population Genetics in Symbiosis & Relational | 0.433 | 1 (Population Genetics 0.12) | Social & Organisational Complexity 0.42 |
+| recommended, Autopoiesis with Cybernetics | 0.420 | 0 () | Social & Organisational Complexity 0.42 |
+
+## Co-assignment of the focus entries (with Cybernetics, Social Systems Theory, Autopoiesis, the Mind core of BB/PP/FEP/DI, GST, Network Science, Complexity Science)
+
+| entry | variant | Cyb | SST | Autop. | Mind core | GST | NetSci | CompSci |
+|---|---|---|---|---|---|---|---|---|
+| Social Systems Theory | as is | 1.00 | 1.00 | 0.94 | 0.94 | 0.00 | 0.00 | 0.00 |
+| Social Systems Theory | corrected | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Social Systems Theory | + ties | 1.00 | 1.00 | 0.93 | 0.93 | 0.00 | 0.00 | 0.00 |
+| Social Systems Theory | + left-out | 1.00 | 1.00 | 0.95 | 0.95 | 0.00 | 0.00 | 0.00 |
+| Social Systems Theory | + critique 0.3 | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Cybernetics | as is | 1.00 | 1.00 | 0.94 | 0.94 | 0.00 | 0.00 | 0.00 |
+| Cybernetics | corrected | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Cybernetics | + ties | 1.00 | 1.00 | 0.93 | 0.93 | 0.00 | 0.00 | 0.00 |
+| Cybernetics | + left-out | 1.00 | 1.00 | 0.95 | 0.95 | 0.00 | 0.00 | 0.00 |
+| Cybernetics | + critique 0.3 | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Second-order Cybernetics | as is | 1.00 | 1.00 | 0.94 | 0.94 | 0.00 | 0.00 | 0.00 |
+| Second-order Cybernetics | corrected | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Second-order Cybernetics | + ties | 1.00 | 1.00 | 0.93 | 0.93 | 0.00 | 0.00 | 0.00 |
+| Second-order Cybernetics | + left-out | 1.00 | 1.00 | 0.95 | 0.95 | 0.00 | 0.00 | 0.00 |
+| Second-order Cybernetics | + critique 0.3 | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Autopoiesis & Enactivism | as is | 0.94 | 0.94 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Autopoiesis & Enactivism | corrected | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Autopoiesis & Enactivism | + ties | 0.93 | 0.93 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Autopoiesis & Enactivism | + left-out | 0.95 | 0.95 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Autopoiesis & Enactivism | + critique 0.3 | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Dynamic Systems Approach to Development | as is | 0.94 | 0.94 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Dynamic Systems Approach to Development | corrected | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Dynamic Systems Approach to Development | + ties | 0.93 | 0.93 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Dynamic Systems Approach to Development | + left-out | 0.95 | 0.95 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Dynamic Systems Approach to Development | + critique 0.3 | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Bayesian Brain | as is | 0.94 | 0.94 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Bayesian Brain | corrected | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Bayesian Brain | + ties | 0.93 | 0.93 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Bayesian Brain | + left-out | 0.95 | 0.95 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Bayesian Brain | + critique 0.3 | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Predictive Processing | as is | 0.94 | 0.94 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Predictive Processing | corrected | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Predictive Processing | + ties | 0.93 | 0.93 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Predictive Processing | + left-out | 0.95 | 0.95 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Predictive Processing | + critique 0.3 | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Free Energy Principle & Active Inference | as is | 0.94 | 0.94 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Free Energy Principle & Active Inference | corrected | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Free Energy Principle & Active Inference | + ties | 0.93 | 0.93 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Free Energy Principle & Active Inference | + left-out | 0.95 | 0.95 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Free Energy Principle & Active Inference | + critique 0.3 | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Basal Cognition & Diverse Intelligence | as is | 0.94 | 0.94 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Basal Cognition & Diverse Intelligence | corrected | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Basal Cognition & Diverse Intelligence | + ties | 0.93 | 0.93 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Basal Cognition & Diverse Intelligence | + left-out | 0.95 | 0.95 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Basal Cognition & Diverse Intelligence | + critique 0.3 | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Control Theory | as is | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.30 | 0.00 |
+| Control Theory | corrected | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.33 | 0.00 |
+| Control Theory | + ties | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.88 | 0.00 |
+| Control Theory | + left-out | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.81 | 0.00 |
+| Control Theory | + critique 0.3 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.87 | 0.00 |
+| Information Theory | as is | 0.99 | 0.99 | 0.93 | 0.93 | 0.00 | 0.00 | 0.00 |
+| Information Theory | corrected | 0.98 | 0.98 | 0.98 | 0.98 | 0.00 | 0.00 | 0.00 |
+| Information Theory | + ties | 0.98 | 0.98 | 0.92 | 0.92 | 0.00 | 0.00 | 0.00 |
+| Information Theory | + left-out | 0.99 | 0.99 | 0.94 | 0.94 | 0.00 | 0.00 | 0.00 |
+| Information Theory | + critique 0.3 | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Cognitive Science | as is | 0.99 | 0.99 | 0.93 | 0.93 | 0.00 | 0.00 | 0.00 |
+| Cognitive Science | corrected | 0.98 | 0.98 | 0.98 | 0.98 | 0.00 | 0.00 | 0.00 |
+| Cognitive Science | + ties | 0.98 | 0.98 | 0.92 | 0.92 | 0.00 | 0.00 | 0.00 |
+| Cognitive Science | + left-out | 0.99 | 0.99 | 0.94 | 0.94 | 0.00 | 0.00 | 0.00 |
+| Cognitive Science | + critique 0.3 | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Neural Networks & Deep Learning | as is | 0.99 | 0.99 | 0.93 | 0.93 | 0.00 | 0.00 | 0.00 |
+| Neural Networks & Deep Learning | corrected | 0.98 | 0.98 | 0.98 | 0.98 | 0.00 | 0.00 | 0.00 |
+| Neural Networks & Deep Learning | + ties | 0.98 | 0.98 | 0.92 | 0.92 | 0.00 | 0.00 | 0.00 |
+| Neural Networks & Deep Learning | + left-out | 0.99 | 0.99 | 0.94 | 0.94 | 0.00 | 0.00 | 0.00 |
+| Neural Networks & Deep Learning | + critique 0.3 | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| Systems Biology | as is | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 1.00 | 0.06 |
+| Systems Biology | corrected | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 1.00 | 0.05 |
+| Systems Biology | + ties | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 1.00 | 0.01 |
+| Systems Biology | + left-out | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 1.00 | 0.00 |
+| Systems Biology | + critique 0.3 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 1.00 | 0.01 |
+| Population Genetics | as is | 0.00 | 0.00 | 0.00 | 0.00 | 0.06 | 0.00 | 0.00 |
+| Population Genetics | corrected | 0.00 | 0.00 | 0.00 | 0.00 | 0.07 | 0.00 | 0.00 |
+| Population Genetics | + ties | 0.00 | 0.00 | 0.00 | 0.00 | 0.07 | 0.00 | 0.00 |
+| Population Genetics | + left-out | 0.00 | 0.00 | 0.00 | 0.00 | 0.37 | 0.00 | 0.00 |
+| Population Genetics | + critique 0.3 | 0.00 | 0.00 | 0.00 | 0.00 | 0.55 | 0.00 | 0.00 |
+| Social Network Analysis | as is | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 1.00 | 0.06 |
+| Social Network Analysis | corrected | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 1.00 | 0.05 |
+| Social Network Analysis | + ties | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 1.00 | 0.01 |
+| Social Network Analysis | + left-out | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 1.00 | 0.00 |
+| Social Network Analysis | + critique 0.3 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 1.00 | 0.01 |
+
+## The older logic: the timeline's deterministic Louvain (layout affinities: influences by type, works 0.5)
+
+### as is, resolution 1.0
+- Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- Control Theory*, General Systems Theory, Systems Thinking, System Dynamics, Network Science, Evolutionary Developmental Biology*, Systems Biology*, Social Network Analysis*, Extended Evolutionary Synthesis, Biosemiotics
+- Complexity Science, Complex Adaptive Systems, Dissipative Structures & Synergetics, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Self-Organised Criticality, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Cynefin, Urban Complexity & Scaling, Collective Behaviour
+- Chaos Theory, Dynamical Systems*, Catastrophe Theory, Resilience Thinking, Systems Ecology, Symbiogenesis & Holobiont Biology, Gaia Theory, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism, Commons & Polycentric Governance, Population Ecology*, Ecological Economics
+- Agent-Based Modelling, Cellular Automata, Artificial Life, Game Theory*, Evolutionary Game Theory, Complexity Economics, Operations Research & Systems Analysis*, Population Genetics*, Evolutionary Computation & Swarm Intelligence*
+
+### as is, resolution 1.2
+- Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Bayesian Brain, Predictive Processing, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Cognitive Science*
+- Control Theory*, General Systems Theory, Systems Thinking, System Dynamics, Network Science, Evolutionary Developmental Biology*, Systems Biology*, Social Network Analysis*, Extended Evolutionary Synthesis, Biosemiotics
+- Complexity Science, Complex Adaptive Systems, Dissipative Structures & Synergetics, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Self-Organised Criticality, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Cynefin, Urban Complexity & Scaling, Collective Behaviour
+- Chaos Theory, Dynamical Systems*, Catastrophe Theory, Resilience Thinking, Systems Ecology, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Commons & Polycentric Governance, Population Ecology*, Ecological Economics
+- Agent-Based Modelling, Cellular Automata, Artificial Life, Game Theory*, Evolutionary Game Theory, Complexity Economics, Operations Research & Systems Analysis*, Population Genetics*, Evolutionary Computation & Swarm Intelligence*
+- Second-order Cybernetics, Social Systems Theory, Autopoiesis & Enactivism, Dynamic Systems Approach to Development
+- Symbiogenesis & Holobiont Biology, Gaia Theory, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism
+
+### + ties, resolution 1.0
+- Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- Control Theory*, General Systems Theory, Systems Thinking, System Dynamics, Network Science, Evolutionary Developmental Biology*, Systems Biology*, Social Network Analysis*, Extended Evolutionary Synthesis, Biosemiotics
+- Complexity Science, Complex Adaptive Systems, Dissipative Structures & Synergetics, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Self-Organised Criticality, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Cynefin, Urban Complexity & Scaling, Collective Behaviour
+- Chaos Theory, Dynamical Systems*, Catastrophe Theory, Resilience Thinking, Systems Ecology, Symbiogenesis & Holobiont Biology, Gaia Theory, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism, Commons & Polycentric Governance, Population Ecology*, Ecological Economics
+- Agent-Based Modelling, Cellular Automata, Artificial Life, Game Theory*, Evolutionary Game Theory, Complexity Economics, Operations Research & Systems Analysis*, Population Genetics*, Evolutionary Computation & Swarm Intelligence*
+
+### + ties, resolution 1.2
+- Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- Control Theory*, General Systems Theory, Systems Thinking, System Dynamics, Network Science, Evolutionary Developmental Biology*, Systems Biology*, Social Network Analysis*, Extended Evolutionary Synthesis, Biosemiotics
+- Complexity Science, Complex Adaptive Systems, Dissipative Structures & Synergetics, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Self-Organised Criticality, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Cynefin, Urban Complexity & Scaling, Collective Behaviour
+- Chaos Theory, Dynamical Systems*, Catastrophe Theory, Resilience Thinking, Systems Ecology, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Commons & Polycentric Governance, Population Ecology*, Ecological Economics
+- Agent-Based Modelling, Cellular Automata, Artificial Life, Game Theory*, Evolutionary Game Theory, Complexity Economics, Operations Research & Systems Analysis*, Population Genetics*, Evolutionary Computation & Swarm Intelligence*
+- Symbiogenesis & Holobiont Biology, Gaia Theory, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism
+
+### + left-out, resolution 1.0
+- Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- Control Theory*, General Systems Theory, Systems Thinking, System Dynamics, Network Science, Evolutionary Developmental Biology*, Systems Biology*, Social Network Analysis*, Extended Evolutionary Synthesis, Biosemiotics
+- Complexity Science, Complex Adaptive Systems, Dissipative Structures & Synergetics, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Self-Organised Criticality, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Cynefin, Urban Complexity & Scaling, Collective Behaviour
+- Chaos Theory, Dynamical Systems*, Catastrophe Theory, Resilience Thinking, Systems Ecology, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Commons & Polycentric Governance, Population Ecology*, Ecological Economics
+- Agent-Based Modelling, Cellular Automata, Artificial Life, Game Theory*, Evolutionary Game Theory, Complexity Economics, Operations Research & Systems Analysis*, Population Genetics*, Evolutionary Computation & Swarm Intelligence*
+- Symbiogenesis & Holobiont Biology, Gaia Theory, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism
+
+### + left-out, resolution 1.2
+- Cybernetics, Information Theory*, Free Energy Principle & Active Inference, Second-order Cybernetics, Social Systems Theory, Bayesian Brain, Predictive Processing, Autopoiesis & Enactivism, Neural Networks & Deep Learning*, Basal Cognition & Diverse Intelligence, Dynamic Systems Approach to Development, Cognitive Science*
+- Control Theory*, General Systems Theory, Systems Thinking, System Dynamics, Network Science, Evolutionary Developmental Biology*, Systems Biology*, Social Network Analysis*, Extended Evolutionary Synthesis, Biosemiotics
+- Complexity Science, Complex Adaptive Systems, Dissipative Structures & Synergetics, Statistical Mechanics*, Phase Transitions & Critical Phenomena, Self-Organised Criticality, Complex Thought & Critical Complexity, Complexity Sociology, Complexity & Organisation, Cynefin, Urban Complexity & Scaling, Collective Behaviour
+- Chaos Theory, Dynamical Systems*, Catastrophe Theory, Resilience Thinking, Systems Ecology, Earth System Science*, Planetary Boundaries & Tipping Points, Ecological Anthropology, Commons & Polycentric Governance, Population Ecology*, Ecological Economics
+- Agent-Based Modelling, Cellular Automata, Artificial Life, Game Theory*, Evolutionary Game Theory, Complexity Economics, Operations Research & Systems Analysis*, Population Genetics*, Evolutionary Computation & Swarm Intelligence*
+- Symbiogenesis & Holobiont Biology, Gaia Theory, Actor-Network Theory, More-than-Human Anthropology, Assemblage Theory & New Materialism
+

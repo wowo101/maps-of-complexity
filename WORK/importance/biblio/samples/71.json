@@ -1,0 +1,3856 @@
+{
+ "\"dynamical disease\" OR \"dynamical diseases\" OR \"physiological complexity\" OR \"physiologic complexity\" OR \"fractal physiology\" OR \"network physiology\" OR (\"loss of complexity\" AND (aging OR ageing OR disease OR frailty OR physiological OR physiologic OR \"heart rate\")) OR (\"heart rate variability\" AND (fractal OR multifractal OR \"detrended fluctuation\" OR \"approximate entropy\" OR \"sample entropy\" OR \"multiscale entropy\" OR \"nonlinear dynamics\" OR chaos OR chaotic)) OR (\"detrended fluctuation analysis\" AND (heartbeat OR \"heart rate\" OR gait OR \"stride interval\" OR physiological OR physiologic OR EEG OR \"postural sway\")) OR ((\"multiscale entropy\" OR \"approximate entropy\" OR \"sample entropy\") AND (physiological OR physiologic OR \"heart rate\" OR heartbeat OR gait OR \"postural sway\" OR \"blood pressure\" OR EEG)) OR (\"Mackey-Glass\" AND (physiological OR hematopoiesis OR haematopoiesis OR \"blood cell\" OR respiration OR disease))": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"dynamical disease\" OR stemmed \"dynamical diseases\" OR stemmed \"fractal physiology\" OR stemmed \"network physiology\" OR stemmed \"physiologic complexity\" OR stemmed \"physiological complexity\" OR (stemmed \"Mackey-Glass\" AND (stemmed \"blood cell\" OR disease OR haematopoiesis OR hematopoiesis OR physiological OR respiration)) OR (stemmed \"detrended fluctuation analysis\" AND (EEG OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR stemmed \"stride interval\" OR gait OR heartbeat OR physiologic OR physiological)) OR (stemmed \"heart rate variability\" AND (stemmed \"approximate entropy\" OR stemmed \"detrended fluctuation\" OR stemmed \"multiscale entropy\" OR stemmed \"nonlinear dynamics\" OR stemmed \"sample entropy\" OR chaos OR chaotic OR fractal OR multifractal)) OR (stemmed \"loss of complexity\" AND (stemmed \"heart rate\" OR ageing OR aging OR disease OR frailty OR physiologic OR physiological)) OR ((EEG OR stemmed \"blood pressure\" OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR gait OR heartbeat OR physiologic OR physiological) AND (stemmed \"approximate entropy\" OR stemmed \"multiscale entropy\" OR stemmed \"sample entropy\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1549451595",
+     "year": 1960,
+     "title": "ELECTROLYTE METABOLISM AND ALDOSTERONE SECRETION IN BENIGN AND MALIGNANT HYPERTENSION",
+     "topic": "Hormonal Regulation and Hypertension",
+     "field": "Medicine",
+     "keywords": [
+      "benign hypertension",
+      "malignant hypertension",
+      "aldosterone secretion",
+      "electrolyte metabolism",
+      "sodium balance"
+     ]
+    },
+    {
+     "id": "W2287577100",
+     "year": 1977,
+     "title": null,
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "fuzzy entropy",
+      "approximate entropy",
+      "sample entropy",
+      "fuzzy set theory"
+     ]
+    },
+    {
+     "id": "W4238979650",
+     "year": 1970,
+     "title": "BOOK NOTICES",
+     "topic": "Effects of Environmental Stressors on Livestock",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "pigs",
+      "thermoregulation",
+      "heat loss",
+      "metabolic rate",
+      "fat deposition"
+     ]
+    },
+    {
+     "id": "W2031753087",
+     "year": 1968,
+     "title": "Fractional Brownian Motions, Fractional Noises and Applications",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "fractional Brownian motion",
+      "fractional noise",
+      "long-range dependence",
+      "Hurst exponent",
+      "self-similar processes"
+     ]
+    },
+    {
+     "id": "W4237720370",
+     "year": 1978,
+     "title": "Dynamical diseases",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "disease dynamics",
+      "epidemic dynamics",
+      "population dynamics",
+      "infectious disease transmission"
+     ]
+    },
+    {
+     "id": "W2491215588",
+     "year": 1960,
+     "title": "Psychopharmacologic theories: a critical review",
+     "topic": "Neurotransmitter Receptor Influence on Behavior",
+     "field": "Neuroscience",
+     "keywords": [
+      "psychopharmacology",
+      "psychotropic drugs",
+      "drug action mechanisms",
+      "behavioral measures",
+      "reaction time"
+     ]
+    },
+    {
+     "id": "W2175861144",
+     "year": 1971,
+     "title": "Toward a Metabolic Interpretation of Genetic Recombination of E. Coli and its Phages",
+     "topic": "Bacterial Genetics and Biotechnology",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "genetic recombination",
+      "Escherichia coli",
+      "bacteriophages",
+      "synapsis",
+      "recombination-deficient mutants"
+     ]
+    },
+    {
+     "id": "W2301611495",
+     "year": 1977,
+     "title": "Infective endocarditis: a current review.",
+     "topic": "Infective Endocarditis Diagnosis and Management",
+     "field": "Medicine",
+     "keywords": [
+      "infective endocarditis",
+      "antimicrobial therapy",
+      "blood culture",
+      "Enterococcus",
+      "antibiotic prophylaxis"
+     ]
+    },
+    {
+     "id": "W2094498594",
+     "year": 1979,
+     "title": "PSORIASIS: A DYNAMIC DISEASE",
+     "topic": "Psoriasis: Treatment and Pathogenesis",
+     "field": "Immunology and Microbiology",
+     "keywords": [
+      "psoriasis",
+      "disease dynamics",
+      "disease progression"
+     ]
+    },
+    {
+     "id": "W2079721463",
+     "year": 1965,
+     "title": "The Association of Nocturnal Angina Pectoris with Dreaming",
+     "topic": "Heart rate and cardiovascular health",
+     "field": "Medicine",
+     "keywords": [
+      "dreams",
+      "sleep",
+      "chest pain",
+      "angina pectoris",
+      "sleep disorders"
+     ]
+    },
+    {
+     "id": "W1978310536",
+     "year": 1979,
+     "title": "Bilateral Carotid Body Resection in Children with Severe Asthma",
+     "topic": "Asthma and respiratory diseases",
+     "field": "Medicine",
+     "keywords": [
+      "severe asthma",
+      "hypoxic ventilatory drive",
+      "hypoxia",
+      "bronchospasm",
+      "disodium cromoglycate"
+     ]
+    },
+    {
+     "id": "W2056059480",
+     "year": 1972,
+     "title": "Gap junctions between dendrites in the primate neocortex",
+     "topic": "Connexins and lens biology",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "gap junctions",
+      "electrical synapses",
+      "mixed synapses",
+      "primate neocortex"
+     ]
+    },
+    {
+     "id": "W1470342350",
+     "year": 1967,
+     "title": "Drug Actions on Thermoregulatory Mechanisms",
+     "topic": "Thermoregulation and physiological responses",
+     "field": "Medicine",
+     "keywords": [
+      "thermoregulation",
+      "set-point control",
+      "integral action",
+      "proportional control",
+      "on-off control"
+     ]
+    },
+    {
+     "id": "W2040373134",
+     "year": 1960,
+     "title": "Anaesthesia in the Fowl",
+     "topic": "Veterinary Pharmacology and Anesthesia",
+     "field": "Veterinary",
+     "keywords": [
+      "poultry",
+      "electroconvulsive therapy",
+      "seizure duration",
+      "sample entropy",
+      "EEG"
+     ]
+    },
+    {
+     "id": "W1966742700",
+     "year": 1972,
+     "title": "A Simple Heart Model Designed to Demonstrate Biological System Simulation",
+     "topic": "Experimental Learning in Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "heart model",
+      "cardiovascular simulation",
+      "analog computer",
+      "bioengineering education",
+      "variable capacitor"
+     ]
+    },
+    {
+     "id": "W2137295153",
+     "year": 1969,
+     "title": "Non-Parametric Estimation of a Multivariate Probability Density",
+     "topic": "Probability and Statistical Research",
+     "field": "Mathematics",
+     "keywords": [
+      "nonparametric density estimation",
+      "kernel density estimation",
+      "Epanechnikov kernel",
+      "Parzen window",
+      "bivariate density estimation"
+     ]
+    },
+    {
+     "id": "W2426818569",
+     "year": 1979,
+     "title": "[Pattern recognition in dynamic disease state].",
+     "topic": "Artificial Intelligence in Healthcare",
+     "field": "Health Professions",
+     "keywords": [
+      "pattern recognition",
+      "disease progression"
+     ]
+    },
+    {
+     "id": "W2095313489",
+     "year": 1973,
+     "title": "Evidence of electrotonic transmission in the vestibular nuclei of the rat",
+     "topic": "Connexins and lens biology",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "vestibular nuclei",
+      "electrical synapses",
+      "gap junctions",
+      "mixed synapses",
+      "electrical coupling"
+     ]
+    },
+    {
+     "id": "W2021345917",
+     "year": 1976,
+     "title": "Motoneuron-presynaptic interaction in the spinal cord of the cat: rebuttal to a denial",
+     "topic": "Connexins and lens biology",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "spinal cord",
+      "electrical synapses",
+      "gap junctions",
+      "mixed synapses",
+      "interneurons"
+     ]
+    },
+    {
+     "id": "W4251892769",
+     "year": 1898,
+     "title": "The Diseases of the Stomach.",
+     "topic": "Gastrointestinal motility and disorders",
+     "field": "Medicine",
+     "keywords": [
+      "gastric diseases",
+      "gastric motility disorders",
+      "gastric anatomy"
+     ]
+    },
+    {
+     "id": "W232131018",
+     "year": 1979,
+     "title": "Contributions of the epididymis and vas deferens in maturation of spermatozoa.",
+     "topic": "Sperm and Testicular Function",
+     "field": "Medicine",
+     "keywords": [
+      "sperm maturation",
+      "epididymis",
+      "vas deferens",
+      "sialic acid",
+      "androgens"
+     ]
+    },
+    {
+     "id": "W2023148396",
+     "year": 1961,
+     "title": "Certain properties of hypocotyl of Impatiens balsamina reflecting physiological complexity",
+     "topic": "Light effects on plants",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "Impatiens balsamina",
+      "hypocotyl",
+      "physiological complexity"
+     ]
+    },
+    {
+     "id": "W2057817197",
+     "year": 1977,
+     "title": "Specific immunorecognition by histocompatibility markers: The original polymorphic system of immunoreactivity characteristic of all multicellular animals",
+     "topic": "T-cell and B-cell Immunology",
+     "field": "Immunology and Microbiology",
+     "keywords": [
+      "immunorecognition",
+      "H-systems",
+      "cell-mediated immunity",
+      "humoral immunity",
+      "immunoglobulin evolution"
+     ]
+    },
+    {
+     "id": "W2094456936",
+     "year": 1969,
+     "title": "Klinik und Pathologie der Netzhautgefässe",
+     "topic": "Retinal Diseases and Treatments",
+     "field": "Medicine",
+     "keywords": [
+      "retinal vasculature",
+      "retinal vasculitis",
+      "retinal disease",
+      "fundus examination",
+      "histopathology"
+     ]
+    },
+    {
+     "id": "W2415283135",
+     "year": 1941,
+     "title": "The treatment of subacute bacterial endocarditis",
+     "topic": "Infective Endocarditis Diagnosis and Management",
+     "field": "Medicine",
+     "keywords": [
+      "subacute bacterial endocarditis",
+      "heart rate complexity",
+      "multiscale entropy",
+      "traumatic brain injury",
+      "torso injuries"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"dynamical disease\" OR stemmed \"dynamical diseases\" OR stemmed \"fractal physiology\" OR stemmed \"network physiology\" OR stemmed \"physiologic complexity\" OR stemmed \"physiological complexity\" OR (stemmed \"Mackey-Glass\" AND (stemmed \"blood cell\" OR disease OR haematopoiesis OR hematopoiesis OR physiological OR respiration)) OR (stemmed \"detrended fluctuation analysis\" AND (EEG OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR stemmed \"stride interval\" OR gait OR heartbeat OR physiologic OR physiological)) OR (stemmed \"heart rate variability\" AND (stemmed \"approximate entropy\" OR stemmed \"detrended fluctuation\" OR stemmed \"multiscale entropy\" OR stemmed \"nonlinear dynamics\" OR stemmed \"sample entropy\" OR chaos OR chaotic OR fractal OR multifractal)) OR (stemmed \"loss of complexity\" AND (stemmed \"heart rate\" OR ageing OR aging OR disease OR frailty OR physiologic OR physiological)) OR ((EEG OR stemmed \"blood pressure\" OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR gait OR heartbeat OR physiologic OR physiological) AND (stemmed \"approximate entropy\" OR stemmed \"multiscale entropy\" OR stemmed \"sample entropy\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3091258282",
+     "year": 1997,
+     "title": "Extracting Fractal Components from Heart Rate Variability Signals",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "1/f spectra"
+     ]
+    },
+    {
+     "id": "W4300526857",
+     "year": 1997,
+     "title": "Study of the Lyapunov Exponents in Heart Rate Variability Signals",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "Lyapunov exponents",
+      "heart rate variability",
+      "nonlinear dynamics",
+      "chaos",
+      "autonomic nervous system"
+     ]
+    },
+    {
+     "id": "W2119260859",
+     "year": 1999,
+     "title": "Dynamic Behavior of Heart Rate in Ischemic Stroke",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "ischemic stroke",
+      "hemispheric stroke",
+      "brainstem infarction",
+      "medullary infarction"
+     ]
+    },
+    {
+     "id": "W2414174649",
+     "year": 1991,
+     "title": "Neuroimmune Networks: Physiology and Disease",
+     "topic": "Neuroinflammation and Neurodegeneration Mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "neuroimmune interactions",
+      "central nervous system",
+      "neuroinflammation",
+      "neuroimmune network",
+      "neuroimmunological diseases"
+     ]
+    },
+    {
+     "id": "W2000915744",
+     "year": 1998,
+     "title": "Mucositis as a biological process: a new hypothesis for the development of chemotherapy-induced stomatotoxicity",
+     "topic": "Oral health in cancer treatment",
+     "field": "Medicine",
+     "keywords": [
+      "chemotherapy-induced stomatitis",
+      "mucositis",
+      "anticancer agents",
+      "oral mucosal injury",
+      "inflammatory phase"
+     ]
+    },
+    {
+     "id": "W2020660062",
+     "year": 1983,
+     "title": "The physiology of vesicular–arbuscular endomycorrhizal symbiosis",
+     "topic": "Mycorrhizal Fungi and Plant Interactions",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "vesicular-arbuscular mycorrhizae",
+      "arbuscular mycorrhizal fungi",
+      "plant-fungal symbiosis",
+      "phosphate uptake",
+      "mycotrophy"
+     ]
+    },
+    {
+     "id": "W2066029814",
+     "year": 1994,
+     "title": "Twelve months clinical experience with the Vicon clinical manager",
+     "topic": "Balance, Gait, and Falls Prevention",
+     "field": "Health Professions",
+     "keywords": [
+      "multiple sclerosis",
+      "postural control",
+      "balance disorders",
+      "approximate entropy",
+      "nonlinear analysis"
+     ]
+    },
+    {
+     "id": "W2168179235",
+     "year": 1986,
+     "title": "Technique that works",
+     "topic": "Sepsis Diagnosis and Treatment",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "fractal complexity",
+      "detrended fluctuation analysis",
+      "sepsis",
+      "septic shock"
+     ]
+    },
+    {
+     "id": "W1991055905",
+     "year": 1996,
+     "title": "Dutch elm disease and the future of the elm in the U.K.: a quantitative analysis",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "Dutch elm disease",
+      "epidemic modeling",
+      "fungal life cycle",
+      "host-pathogen interaction"
+     ]
+    },
+    {
+     "id": "W1522159018",
+     "year": 1997,
+     "title": "The rising trends in asthma",
+     "topic": "Asthma and respiratory diseases",
+     "field": "Medicine",
+     "keywords": [
+      "asthma",
+      "asthma epidemiology",
+      "allergic inflammation",
+      "T cells",
+      "genetic susceptibility"
+     ]
+    },
+    {
+     "id": "W2004910177",
+     "year": 1988,
+     "title": "Fractal Physiology And Nuclear Medicine Scans",
+     "topic": "Medical Imaging Techniques and Applications",
+     "field": "Medicine",
+     "keywords": [
+      "scintigraphy",
+      "liver scintigraphy",
+      "power spectrum",
+      "fractal dimension",
+      "liver parenchyma"
+     ]
+    },
+    {
+     "id": "W4234192786",
+     "year": 1995,
+     "title": "Physiological complexity and plant genetic manipulation",
+     "topic": "Genetically Modified Organisms Research",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "plant genetic engineering",
+      "transgene integration",
+      "introgression",
+      "physiological networks",
+      "co-adaptation"
+     ]
+    },
+    {
+     "id": "W2152702278",
+     "year": 1996,
+     "title": "Age-related alterations in the fractal scaling of cardiac interbeat interval dynamics",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "aging",
+      "fractal scaling",
+      "heart rate variability",
+      "long-range correlations",
+      "detrended fluctuation analysis"
+     ]
+    },
+    {
+     "id": "W2036160258",
+     "year": 1987,
+     "title": "Laser Surgery for Children",
+     "topic": "Dermatologic Treatments and Research",
+     "field": "Medicine",
+     "keywords": [
+      "laser surgery",
+      "pediatric surgery",
+      "argon laser",
+      "CO2 laser",
+      "port-wine stain"
+     ]
+    },
+    {
+     "id": "W2074140397",
+     "year": 1994,
+     "title": "Greater signal regularity may indicate increased system isolation",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "signal regularity",
+      "approximate entropy",
+      "system isolation",
+      "biological time series",
+      "chaos"
+     ]
+    },
+    {
+     "id": "W2164088768",
+     "year": 1997,
+     "title": "Effect of age on long-term heart rate variability",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "aging",
+      "spectral power",
+      "fractal dimension",
+      "very low frequency"
+     ]
+    },
+    {
+     "id": "W1929967672",
+     "year": 1995,
+     "title": "On the fractal nature of heart rate variability in humans: effects of respiratory sinus arrhythmia",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "fractal analysis",
+      "respiratory sinus arrhythmia",
+      "tidal volume variability",
+      "RR interval"
+     ]
+    },
+    {
+     "id": "W2032024976",
+     "year": 1995,
+     "title": "Age-related changes in the ‘‘complexity’’ of cardiovascular dynamics: A potential marker of vulnerability to disease",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "cardiovascular aging",
+      "heart rate variability",
+      "blood pressure variability",
+      "nonlinear dynamics",
+      "approximate entropy"
+     ]
+    },
+    {
+     "id": "W200167883",
+     "year": 1995,
+     "title": "Chaos detection methods with application to heart rate variability",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "chaos detection",
+      "heart rate variability",
+      "nonlinear dynamics",
+      "chaos theory"
+     ]
+    },
+    {
+     "id": "W2083593706",
+     "year": 1996,
+     "title": "Fractal Physiology, by James B. Bassingthwaighte, Larry S. Liebovitch, and Bruce J. West and Nonlinear Dynamics and Chaos, by Steven H. Strogatz",
+     "topic": "Mathematical Dynamics and Fractals",
+     "field": "Mathematics",
+     "keywords": [
+      "nonlinear dynamics",
+      "chaos theory",
+      "fractals",
+      "biological systems"
+     ]
+    },
+    {
+     "id": "W2114950753",
+     "year": 1999,
+     "title": "Statistical physics and physiology: Monofractal and multifractal approaches",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate dynamics",
+      "multifractal analysis",
+      "detrended fluctuation analysis",
+      "wavelet analysis",
+      "nonequilibrium fluctuations"
+     ]
+    },
+    {
+     "id": "W1967946323",
+     "year": 1987,
+     "title": "U–Pb zircon, monazite, and sphene ages for granitic orthogneiss of the Barkerville terrane, east-central British Columbia",
+     "topic": "Geological and Geochemical Analysis",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "zircon U-Pb geochronology",
+      "monazite geochronology",
+      "crystallization age",
+      "zircon Pb loss",
+      "inheritance"
+     ]
+    },
+    {
+     "id": "W2410747840",
+     "year": 1992,
+     "title": "Probing heart rate and blood pressure control mechanisms during graded levels of lower body negative pressure (LBNP).",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "lower body negative pressure",
+      "heart rate variability",
+      "systolic blood pressure variability",
+      "fractal dimension",
+      "cardiovascular deconditioning"
+     ]
+    },
+    {
+     "id": "W2324544904",
+     "year": 1992,
+     "title": "PSYCHOPHARMACOLOGY AND SUCCESSFUL CEREBRAL AGING",
+     "topic": "Dementia and Cognitive Impairment Research",
+     "field": "Medicine",
+     "keywords": [
+      "brain aging",
+      "theories of aging",
+      "dementia",
+      "cognitive decline",
+      "nootropic drugs"
+     ]
+    },
+    {
+     "id": "W2138126396",
+     "year": 1994,
+     "title": "Temporal heterogeneity of the blood flow velocity at the middle cerebral artery in the normal human characterized by fractal analysis",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "middle cerebral artery",
+      "blood flow velocity",
+      "temporal heterogeneity",
+      "fractal dimension",
+      "temporal correlation"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"dynamical disease\" OR stemmed \"dynamical diseases\" OR stemmed \"fractal physiology\" OR stemmed \"network physiology\" OR stemmed \"physiologic complexity\" OR stemmed \"physiological complexity\" OR (stemmed \"Mackey-Glass\" AND (stemmed \"blood cell\" OR disease OR haematopoiesis OR hematopoiesis OR physiological OR respiration)) OR (stemmed \"detrended fluctuation analysis\" AND (EEG OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR stemmed \"stride interval\" OR gait OR heartbeat OR physiologic OR physiological)) OR (stemmed \"heart rate variability\" AND (stemmed \"approximate entropy\" OR stemmed \"detrended fluctuation\" OR stemmed \"multiscale entropy\" OR stemmed \"nonlinear dynamics\" OR stemmed \"sample entropy\" OR chaos OR chaotic OR fractal OR multifractal)) OR (stemmed \"loss of complexity\" AND (stemmed \"heart rate\" OR ageing OR aging OR disease OR frailty OR physiologic OR physiological)) OR ((EEG OR stemmed \"blood pressure\" OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR gait OR heartbeat OR physiologic OR physiological) AND (stemmed \"approximate entropy\" OR stemmed \"multiscale entropy\" OR stemmed \"sample entropy\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2898749743",
+     "year": 2017,
+     "title": "Role of Glia in the Development of Ethanol Tolerance",
+     "topic": "Neurobiology and Insect Physiology Research",
+     "field": "Neuroscience",
+     "keywords": [
+      "ethanol tolerance",
+      "glial cells",
+      "astrocytes",
+      "perineural cells",
+      "blood-brain barrier"
+     ]
+    },
+    {
+     "id": "W290460278",
+     "year": 2015,
+     "title": "Computational Neuroengineering Approaches to Characterise Cognitive Activity in EEG Data",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "EEG",
+      "cognitive activity",
+      "complex network analysis",
+      "brain networks",
+      "graph mining"
+     ]
+    },
+    {
+     "id": "W1985832257",
+     "year": 2013,
+     "title": "Online Bayesian change point detection algorithms for segmentation of epileptic activity",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "change point detection",
+      "Bayesian inference",
+      "online algorithms",
+      "epilepsy",
+      "EEG segmentation"
+     ]
+    },
+    {
+     "id": "W1991948263",
+     "year": 2012,
+     "title": "The influence of pathologies upon sensory perception and sensory coordination in children with developmental dyslexia and learning disorders: A unified theory of developmental dyslexia",
+     "topic": "Reading and Literacy Development",
+     "field": "Psychology",
+     "keywords": [
+      "developmental dyslexia",
+      "learning disabilities",
+      "autism spectrum disorder",
+      "sensory perception",
+      "phonological theory"
+     ]
+    },
+    {
+     "id": "W2137478377",
+     "year": 2001,
+     "title": "EEG complexity as a measure of depth of anesthesia for patients",
+     "topic": "Anesthesia and Sedative Agents",
+     "field": "Medicine",
+     "keywords": [
+      "depth of anesthesia",
+      "EEG complexity",
+      "Lempel-Ziv complexity",
+      "general anesthesia",
+      "sevoflurane"
+     ]
+    },
+    {
+     "id": "W2075336941",
+     "year": 2006,
+     "title": "Effects of task complexity on perceptual organization of speech cues by older listeners",
+     "topic": "Hearing Loss and Rehabilitation",
+     "field": "Neuroscience",
+     "keywords": [
+      "older adults",
+      "age-related hearing loss",
+      "speech perception",
+      "task complexity",
+      "perceptual organization"
+     ]
+    },
+    {
+     "id": "W4412087616",
+     "year": 2025,
+     "title": "Multidomain Connectivity as a Marker of HIIT-Induced Adaptation in Elite Youth Soccer Players: A Correlational Mapping Approach",
+     "topic": "Sports Performance and Training",
+     "field": "Medicine",
+     "keywords": [
+      "high-intensity interval training",
+      "youth football players",
+      "network physiology",
+      "cardiorespiratory fitness",
+      "brain-derived neurotrophic factor"
+     ]
+    },
+    {
+     "id": "W1982913595",
+     "year": 2013,
+     "title": "Emerging micro- and nanotechnologies in cancer diagnosis and therapy",
+     "topic": "3D Printing in Biomedical Research",
+     "field": "Engineering",
+     "keywords": [
+      "metastasis",
+      "cancer diagnosis",
+      "cancer therapy",
+      "micro- and nanotechnology",
+      "in vitro cell culture model"
+     ]
+    },
+    {
+     "id": "W7128924627",
+     "year": 2026,
+     "title": "Morphophysiological disorders and metabolic reprogramming in Physalis peruviana infected with the physalis rugose mosaic virus",
+     "topic": "Plant Virus Research Studies",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "Physalis peruviana",
+      "plant virus infection",
+      "metabolic reprogramming",
+      "plant defense response",
+      "TCA cycle"
+     ]
+    },
+    {
+     "id": "W2592783107",
+     "year": 2017,
+     "title": "Asymmetric acceleration/deceleration dynamics in heart rate variability",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "serial correlation",
+      "detrended fluctuation analysis",
+      "Hurst exponent",
+      "congestive heart failure"
+     ]
+    },
+    {
+     "id": "W2792689897",
+     "year": 2018,
+     "title": "Understanding Irregularity Characteristics of Short-Term HRV Signals Using Sample Entropy Profile",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "sample entropy",
+      "heart rate variability",
+      "tolerance parameter",
+      "regularity analysis",
+      "arrhythmia classification"
+     ]
+    },
+    {
+     "id": "W7139255215",
+     "year": 2003,
+     "title": "Assessment of the impact of an alternating magnetic field on selected cardiac parameters : preliminary coverage",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "alternating magnetic field",
+      "heart rate variability",
+      "phonocardiography",
+      "electrocardiogram",
+      "fractal scaling exponent"
+     ]
+    },
+    {
+     "id": "W3014421200",
+     "year": 2020,
+     "title": "Estimating the Value of New Antimicrobials in the Context of Antimicrobial Resistance: Development and Application of a Dynamic Disease Transmission Model",
+     "topic": "Antibiotic Use and Resistance",
+     "field": "Immunology and Microbiology",
+     "keywords": [
+      "antimicrobial resistance",
+      "novel antibiotics",
+      "cost-effectiveness",
+      "antibiotic use",
+      "antibiotic availability"
+     ]
+    },
+    {
+     "id": "W1846350432",
+     "year": 2012,
+     "title": "Cardiorespiratory synchronisation in infants during sleep",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "cardiorespiratory coupling",
+      "infants",
+      "sleep",
+      "sleep-disordered breathing",
+      "central sleep apnea"
+     ]
+    },
+    {
+     "id": "W4211022724",
+     "year": 2021,
+     "title": "A Local-Feedback-Global-Cascade Model for Hierarchical l Heart Rate Variability in Healthy Humans",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "hierarchy",
+      "defect dynamics",
+      "discrete scale invariance",
+      "cardiovascular dynamics"
+     ]
+    },
+    {
+     "id": "W2267653472",
+     "year": 2015,
+     "title": "Discriminating Multiple Emotional States from EEG Using a Data-Adaptive, Multiscale Information-Theoretic Approach",
+     "topic": "Emotion and Mood Recognition",
+     "field": "Psychology",
+     "keywords": [
+      "EEG",
+      "emotion recognition",
+      "signal complexity",
+      "multivariate empirical mode decomposition",
+      "multiscale analysis"
+     ]
+    },
+    {
+     "id": "W3194295827",
+     "year": 2021,
+     "title": "Heart Rate Variability in Adults with Sickle Cell Anemia During a Multitasking Field Test",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "sickle cell disease",
+      "heart rate variability",
+      "autonomic nervous system",
+      "parasympathetic activity",
+      "sympathovagal imbalance"
+     ]
+    },
+    {
+     "id": "W1983295923",
+     "year": 2007,
+     "title": "Multiscale Entropy under the Inverse Gaussian Distribution: Analytical Results",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "multiscale entropy",
+      "inverse Gaussian distribution",
+      "heavy-tailed distributions",
+      "1/f noise",
+      "time series complexity"
+     ]
+    },
+    {
+     "id": "W4308428060",
+     "year": 2022,
+     "title": "Sensitivity Estimations in Favor of Using Inter-fractal Angle in Detrended Fluctuation Analysis",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "detrended fluctuation analysis",
+      "respiratory signals",
+      "slow-paced breathing",
+      "posture"
+     ]
+    },
+    {
+     "id": "W2435947189",
+     "year": 2003,
+     "title": "Leberersatztherapie",
+     "topic": "Liver Disease and Transplantation",
+     "field": "Medicine",
+     "keywords": [
+      "liver failure",
+      "bioartificial liver",
+      "artificial liver support",
+      "extracorporeal liver perfusion",
+      "hemoadsorption"
+     ]
+    },
+    {
+     "id": "W1984272239",
+     "year": 2009,
+     "title": "A CLASSIFICATION METHOD OF DIFFERENT MOTOR IMAGERY TASKS BASED ON FRACTAL FEATURES FOR BRAIN-MACHINE INTERFACE",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "motor imagery classification",
+      "brain-computer interface",
+      "fractal dimension",
+      "detrended fluctuation analysis",
+      "EEG"
+     ]
+    },
+    {
+     "id": "W2169982451",
+     "year": 2005,
+     "title": "Identification of Quantitative Trait Loci That Regulate Arabidopsis Root System Size and Plasticity",
+     "topic": "Genetic Mapping and Diversity in Plants and Animals",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "root system size",
+      "root system plasticity",
+      "quantitative trait loci",
+      "osmotic stress",
+      "lateral root development"
+     ]
+    },
+    {
+     "id": "W4406025631",
+     "year": 2025,
+     "title": "Comparison of Entropy Values in EEG of Patients with Juvenile Myoclonic Epilepsy and Healthy Individuals",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "juvenile myoclonic epilepsy",
+      "idiopathic generalized epilepsy",
+      "EEG background activity",
+      "approximate entropy",
+      "multiscale sample entropy"
+     ]
+    },
+    {
+     "id": "W2946667336",
+     "year": 2019,
+     "title": "Complexity-based classification of EEG signal in normal subjects and patients with epilepsy",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "EEG complexity",
+      "fractal analysis",
+      "epilepsy",
+      "seizure detection",
+      "approximate entropy"
+     ]
+    },
+    {
+     "id": "W2943909286",
+     "year": 2018,
+     "title": "Functional analysis of ADHD in children using nonlinear features of EEG signals",
+     "topic": "Attention Deficit Hyperactivity Disorder",
+     "field": "Medicine",
+     "keywords": [
+      "attention deficit hyperactivity disorder",
+      "largest Lyapunov exponent",
+      "approximate entropy",
+      "resting-state EEG",
+      "children"
+     ]
+    }
+   ]
+  }
+ },
+ "((\"dynamical disease\" OR \"dynamical diseases\") AND (nonlinear OR bifurcation OR bifurcations OR chaos OR chaotic OR oscillation OR oscillations OR \"control system\" OR \"control systems\" OR \"differential equation\" OR \"differential equations\" OR attractor OR attractors OR Glass OR Mackey)) OR ((\"physiological complexity\" OR \"physiologic complexity\") AND (aging OR ageing OR entropy OR fractal OR multifractal OR multiscale OR \"heart rate\" OR gait OR frailty OR nonlinear OR \"loss of complexity\" OR variability OR \"time series\")) OR \"fractal physiology\" OR \"network physiology\" OR (\"loss of complexity\" AND (aging OR ageing OR frailty OR senescence) AND (physiological OR physiologic OR \"heart rate\" OR gait OR entropy OR fractal OR variability)) OR (\"heart rate variability\" AND (fractal OR multifractal OR \"detrended fluctuation\" OR \"approximate entropy\" OR \"sample entropy\" OR \"multiscale entropy\" OR \"nonlinear dynamics\" OR chaos OR chaotic)) OR (\"detrended fluctuation analysis\" AND (heartbeat OR \"heart rate\" OR gait OR \"stride interval\" OR physiological OR physiologic OR EEG OR \"postural sway\")) OR ((\"multiscale entropy\" OR \"approximate entropy\" OR \"sample entropy\") AND (physiological OR physiologic OR \"heart rate\" OR heartbeat OR gait OR \"postural sway\" OR \"blood pressure\" OR EEG)) OR (\"Mackey-Glass\" AND (physiological OR hematopoiesis OR haematopoiesis OR \"blood cell\" OR respiration OR disease))": {
+  "to1979": {
+   "n": 10,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"fractal physiology\" OR stemmed \"network physiology\" OR (stemmed \"Mackey-Glass\" AND (stemmed \"blood cell\" OR disease OR haematopoiesis OR hematopoiesis OR physiological OR respiration)) OR (stemmed \"detrended fluctuation analysis\" AND (EEG OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR stemmed \"stride interval\" OR gait OR heartbeat OR physiologic OR physiological)) OR (stemmed \"heart rate variability\" AND (stemmed \"approximate entropy\" OR stemmed \"detrended fluctuation\" OR stemmed \"multiscale entropy\" OR stemmed \"nonlinear dynamics\" OR stemmed \"sample entropy\" OR chaos OR chaotic OR fractal OR multifractal)) OR (stemmed \"loss of complexity\" AND (stemmed \"heart rate\" OR entropy OR fractal OR gait OR physiologic OR physiological OR variability) AND (ageing OR aging OR frailty OR senescence)) OR ((EEG OR stemmed \"blood pressure\" OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR gait OR heartbeat OR physiologic OR physiological) AND (stemmed \"approximate entropy\" OR stemmed \"multiscale entropy\" OR stemmed \"sample entropy\")) OR ((Glass OR Mackey OR stemmed \"control system\" OR stemmed \"control systems\" OR stemmed \"differential equation\" OR stemmed \"differential equations\" OR attractor OR attractors OR bifurcation OR bifurcations OR chaos OR chaotic OR nonlinear OR oscillation OR oscillations) AND (stemmed \"dynamical disease\" OR stemmed \"dynamical diseases\")) OR ((stemmed \"heart rate\" OR stemmed \"loss of complexity\" OR stemmed \"time series\" OR ageing OR aging OR entropy OR fractal OR frailty OR gait OR multifractal OR multiscale OR nonlinear OR variability) AND (stemmed \"physiologic complexity\" OR stemmed \"physiological complexity\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1549451595",
+     "year": 1960,
+     "title": "ELECTROLYTE METABOLISM AND ALDOSTERONE SECRETION IN BENIGN AND MALIGNANT HYPERTENSION",
+     "topic": "Hormonal Regulation and Hypertension",
+     "field": "Medicine",
+     "keywords": [
+      "benign hypertension",
+      "malignant hypertension",
+      "aldosterone secretion",
+      "electrolyte metabolism",
+      "sodium balance"
+     ]
+    },
+    {
+     "id": "W2287577100",
+     "year": 1977,
+     "title": null,
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "fuzzy entropy",
+      "approximate entropy",
+      "sample entropy",
+      "fuzzy set theory"
+     ]
+    },
+    {
+     "id": "W2031753087",
+     "year": 1968,
+     "title": "Fractional Brownian Motions, Fractional Noises and Applications",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "fractional Brownian motion",
+      "fractional noise",
+      "long-range dependence",
+      "Hurst exponent",
+      "self-similar processes"
+     ]
+    },
+    {
+     "id": "W2079721463",
+     "year": 1965,
+     "title": "The Association of Nocturnal Angina Pectoris with Dreaming",
+     "topic": "Heart rate and cardiovascular health",
+     "field": "Medicine",
+     "keywords": [
+      "dreams",
+      "sleep",
+      "chest pain",
+      "angina pectoris",
+      "sleep disorders"
+     ]
+    },
+    {
+     "id": "W2040373134",
+     "year": 1960,
+     "title": "Anaesthesia in the Fowl",
+     "topic": "Veterinary Pharmacology and Anesthesia",
+     "field": "Veterinary",
+     "keywords": [
+      "poultry",
+      "electroconvulsive therapy",
+      "seizure duration",
+      "sample entropy",
+      "EEG"
+     ]
+    },
+    {
+     "id": "W2137295153",
+     "year": 1969,
+     "title": "Non-Parametric Estimation of a Multivariate Probability Density",
+     "topic": "Probability and Statistical Research",
+     "field": "Mathematics",
+     "keywords": [
+      "nonparametric density estimation",
+      "kernel density estimation",
+      "Epanechnikov kernel",
+      "Parzen window",
+      "bivariate density estimation"
+     ]
+    },
+    {
+     "id": "W2415283135",
+     "year": 1941,
+     "title": "The treatment of subacute bacterial endocarditis",
+     "topic": "Infective Endocarditis Diagnosis and Management",
+     "field": "Medicine",
+     "keywords": [
+      "subacute bacterial endocarditis",
+      "heart rate complexity",
+      "multiscale entropy",
+      "traumatic brain injury",
+      "torso injuries"
+     ]
+    },
+    {
+     "id": "W2036611761",
+     "year": 1979,
+     "title": "Periodic auto-immune hemolytic anemia: An induced dynamical disease",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "Hopf bifurcation",
+      "rabbit model"
+     ]
+    },
+    {
+     "id": "W2616526000",
+     "year": 1979,
+     "title": "Pattern generation in the lobster (Panulirus) stomatogastric ganglion",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "stomatogastric ganglion",
+      "pyloric network",
+      "motor pattern generation",
+      "pyloric dilator neuron",
+      "neuronal bursting"
+     ]
+    },
+    {
+     "id": "W2067288427",
+     "year": 1976,
+     "title": "Possible role of ionic changes in the appearance of arrhythmias",
+     "topic": "Cardiac electrophysiology and arrhythmias",
+     "field": "Medicine",
+     "keywords": [
+      "acute alcohol withdrawal",
+      "cardiac arrhythmias",
+      "QT interval variability",
+      "QT variability index",
+      "approximate entropy"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"fractal physiology\" OR stemmed \"network physiology\" OR (stemmed \"Mackey-Glass\" AND (stemmed \"blood cell\" OR disease OR haematopoiesis OR hematopoiesis OR physiological OR respiration)) OR (stemmed \"detrended fluctuation analysis\" AND (EEG OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR stemmed \"stride interval\" OR gait OR heartbeat OR physiologic OR physiological)) OR (stemmed \"heart rate variability\" AND (stemmed \"approximate entropy\" OR stemmed \"detrended fluctuation\" OR stemmed \"multiscale entropy\" OR stemmed \"nonlinear dynamics\" OR stemmed \"sample entropy\" OR chaos OR chaotic OR fractal OR multifractal)) OR (stemmed \"loss of complexity\" AND (stemmed \"heart rate\" OR entropy OR fractal OR gait OR physiologic OR physiological OR variability) AND (ageing OR aging OR frailty OR senescence)) OR ((EEG OR stemmed \"blood pressure\" OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR gait OR heartbeat OR physiologic OR physiological) AND (stemmed \"approximate entropy\" OR stemmed \"multiscale entropy\" OR stemmed \"sample entropy\")) OR ((Glass OR Mackey OR stemmed \"control system\" OR stemmed \"control systems\" OR stemmed \"differential equation\" OR stemmed \"differential equations\" OR attractor OR attractors OR bifurcation OR bifurcations OR chaos OR chaotic OR nonlinear OR oscillation OR oscillations) AND (stemmed \"dynamical disease\" OR stemmed \"dynamical diseases\")) OR ((stemmed \"heart rate\" OR stemmed \"loss of complexity\" OR stemmed \"time series\" OR ageing OR aging OR entropy OR fractal OR frailty OR gait OR multifractal OR multiscale OR nonlinear OR variability) AND (stemmed \"physiologic complexity\" OR stemmed \"physiological complexity\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3091258282",
+     "year": 1997,
+     "title": "Extracting Fractal Components from Heart Rate Variability Signals",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "1/f spectra"
+     ]
+    },
+    {
+     "id": "W4300526857",
+     "year": 1997,
+     "title": "Study of the Lyapunov Exponents in Heart Rate Variability Signals",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "Lyapunov exponents",
+      "heart rate variability",
+      "nonlinear dynamics",
+      "chaos",
+      "autonomic nervous system"
+     ]
+    },
+    {
+     "id": "W2119260859",
+     "year": 1999,
+     "title": "Dynamic Behavior of Heart Rate in Ischemic Stroke",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "ischemic stroke",
+      "hemispheric stroke",
+      "brainstem infarction",
+      "medullary infarction"
+     ]
+    },
+    {
+     "id": "W2414174649",
+     "year": 1991,
+     "title": "Neuroimmune Networks: Physiology and Disease",
+     "topic": "Neuroinflammation and Neurodegeneration Mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "neuroimmune interactions",
+      "central nervous system",
+      "neuroinflammation",
+      "neuroimmune network",
+      "neuroimmunological diseases"
+     ]
+    },
+    {
+     "id": "W2066029814",
+     "year": 1994,
+     "title": "Twelve months clinical experience with the Vicon clinical manager",
+     "topic": "Balance, Gait, and Falls Prevention",
+     "field": "Health Professions",
+     "keywords": [
+      "multiple sclerosis",
+      "postural control",
+      "balance disorders",
+      "approximate entropy",
+      "nonlinear analysis"
+     ]
+    },
+    {
+     "id": "W2168179235",
+     "year": 1986,
+     "title": "Technique that works",
+     "topic": "Sepsis Diagnosis and Treatment",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "fractal complexity",
+      "detrended fluctuation analysis",
+      "sepsis",
+      "septic shock"
+     ]
+    },
+    {
+     "id": "W2004910177",
+     "year": 1988,
+     "title": "Fractal Physiology And Nuclear Medicine Scans",
+     "topic": "Medical Imaging Techniques and Applications",
+     "field": "Medicine",
+     "keywords": [
+      "scintigraphy",
+      "liver scintigraphy",
+      "power spectrum",
+      "fractal dimension",
+      "liver parenchyma"
+     ]
+    },
+    {
+     "id": "W2152702278",
+     "year": 1996,
+     "title": "Age-related alterations in the fractal scaling of cardiac interbeat interval dynamics",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "aging",
+      "fractal scaling",
+      "heart rate variability",
+      "long-range correlations",
+      "detrended fluctuation analysis"
+     ]
+    },
+    {
+     "id": "W2074140397",
+     "year": 1994,
+     "title": "Greater signal regularity may indicate increased system isolation",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "signal regularity",
+      "approximate entropy",
+      "system isolation",
+      "biological time series",
+      "chaos"
+     ]
+    },
+    {
+     "id": "W2164088768",
+     "year": 1997,
+     "title": "Effect of age on long-term heart rate variability",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "aging",
+      "spectral power",
+      "fractal dimension",
+      "very low frequency"
+     ]
+    },
+    {
+     "id": "W1929967672",
+     "year": 1995,
+     "title": "On the fractal nature of heart rate variability in humans: effects of respiratory sinus arrhythmia",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "fractal analysis",
+      "respiratory sinus arrhythmia",
+      "tidal volume variability",
+      "RR interval"
+     ]
+    },
+    {
+     "id": "W2032024976",
+     "year": 1995,
+     "title": "Age-related changes in the ‘‘complexity’’ of cardiovascular dynamics: A potential marker of vulnerability to disease",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "cardiovascular aging",
+      "heart rate variability",
+      "blood pressure variability",
+      "nonlinear dynamics",
+      "approximate entropy"
+     ]
+    },
+    {
+     "id": "W200167883",
+     "year": 1995,
+     "title": "Chaos detection methods with application to heart rate variability",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "chaos detection",
+      "heart rate variability",
+      "nonlinear dynamics",
+      "chaos theory"
+     ]
+    },
+    {
+     "id": "W2083593706",
+     "year": 1996,
+     "title": "Fractal Physiology, by James B. Bassingthwaighte, Larry S. Liebovitch, and Bruce J. West and Nonlinear Dynamics and Chaos, by Steven H. Strogatz",
+     "topic": "Mathematical Dynamics and Fractals",
+     "field": "Mathematics",
+     "keywords": [
+      "nonlinear dynamics",
+      "chaos theory",
+      "fractals",
+      "biological systems"
+     ]
+    },
+    {
+     "id": "W2114950753",
+     "year": 1999,
+     "title": "Statistical physics and physiology: Monofractal and multifractal approaches",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate dynamics",
+      "multifractal analysis",
+      "detrended fluctuation analysis",
+      "wavelet analysis",
+      "nonequilibrium fluctuations"
+     ]
+    },
+    {
+     "id": "W2410747840",
+     "year": 1992,
+     "title": "Probing heart rate and blood pressure control mechanisms during graded levels of lower body negative pressure (LBNP).",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "lower body negative pressure",
+      "heart rate variability",
+      "systolic blood pressure variability",
+      "fractal dimension",
+      "cardiovascular deconditioning"
+     ]
+    },
+    {
+     "id": "W2324544904",
+     "year": 1992,
+     "title": "PSYCHOPHARMACOLOGY AND SUCCESSFUL CEREBRAL AGING",
+     "topic": "Dementia and Cognitive Impairment Research",
+     "field": "Medicine",
+     "keywords": [
+      "brain aging",
+      "theories of aging",
+      "dementia",
+      "cognitive decline",
+      "nootropic drugs"
+     ]
+    },
+    {
+     "id": "W2138126396",
+     "year": 1994,
+     "title": "Temporal heterogeneity of the blood flow velocity at the middle cerebral artery in the normal human characterized by fractal analysis",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "middle cerebral artery",
+      "blood flow velocity",
+      "temporal heterogeneity",
+      "fractal dimension",
+      "temporal correlation"
+     ]
+    },
+    {
+     "id": "W2408813598",
+     "year": 1994,
+     "title": "Effect of 28-day head-down bed rest with countermeasures on heart rate variability during LBNP.",
+     "topic": "Spaceflight effects on biology",
+     "field": "Medicine",
+     "keywords": [
+      "head-down bed rest",
+      "lower body negative pressure",
+      "resistance training",
+      "countermeasures",
+      "cardiovascular deconditioning"
+     ]
+    },
+    {
+     "id": "W1906818985",
+     "year": 1994,
+     "title": "Sympathetic and parasympathetic indicators of heart rate control at altitude studied by spectral analysis",
+     "topic": "High Altitude and Hypoxia",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "high-altitude adaptation",
+      "heart rate variability",
+      "sympathetic nervous system",
+      "parasympathetic nervous system",
+      "propranolol"
+     ]
+    },
+    {
+     "id": "W1989116535",
+     "year": 1995,
+     "title": "Fractal dimension predicts arrhythmia recurrence in patients being treated for life-threatening ventricular arrhythmias",
+     "topic": "Cardiac electrophysiology and arrhythmias",
+     "field": "Medicine",
+     "keywords": [
+      "fractal dimension",
+      "ventricular arrhythmia recurrence",
+      "life-threatening ventricular arrhythmias",
+      "premature ventricular contractions",
+      "ventricular tachycardia"
+     ]
+    },
+    {
+     "id": "W2049619032",
+     "year": 1998,
+     "title": "RELIEF OF CHRONIC PAIN INCREASES HEART RATE VARIABILITY",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "chronic pain",
+      "analgesia",
+      "heart rate variability",
+      "caudal epidural injection",
+      "bupivacaine"
+     ]
+    },
+    {
+     "id": "W939724189",
+     "year": 1998,
+     "title": "Fractal Dimension Analysis of Heart Rate Variability with Left Ventricular Assist Device",
+     "topic": "Mechanical Circulatory Support Devices",
+     "field": "Engineering",
+     "keywords": [
+      "left ventricular assist device",
+      "heart rate variability",
+      "fractal dimension",
+      "hemodynamic stability",
+      "box-counting method"
+     ]
+    },
+    {
+     "id": "W2221831393",
+     "year": 1995,
+     "title": "Quantification of scaling exponents and crossover phenomena in nonstationary heartbeat time series",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "long-range correlations",
+      "scaling exponents",
+      "crossover phenomena",
+      "detrended fluctuation analysis"
+     ]
+    },
+    {
+     "id": "W4407837901",
+     "year": 1999,
+     "title": "Short and Long-Term Heart Rate Dynamics in Atrial Fibrillation",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "atrial fibrillation",
+      "heart rate variability",
+      "detrended fluctuation analysis",
+      "fractal scaling",
+      "correlation dimension"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"fractal physiology\" OR stemmed \"network physiology\" OR (stemmed \"Mackey-Glass\" AND (stemmed \"blood cell\" OR disease OR haematopoiesis OR hematopoiesis OR physiological OR respiration)) OR (stemmed \"detrended fluctuation analysis\" AND (EEG OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR stemmed \"stride interval\" OR gait OR heartbeat OR physiologic OR physiological)) OR (stemmed \"heart rate variability\" AND (stemmed \"approximate entropy\" OR stemmed \"detrended fluctuation\" OR stemmed \"multiscale entropy\" OR stemmed \"nonlinear dynamics\" OR stemmed \"sample entropy\" OR chaos OR chaotic OR fractal OR multifractal)) OR (stemmed \"loss of complexity\" AND (stemmed \"heart rate\" OR entropy OR fractal OR gait OR physiologic OR physiological OR variability) AND (ageing OR aging OR frailty OR senescence)) OR ((EEG OR stemmed \"blood pressure\" OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR gait OR heartbeat OR physiologic OR physiological) AND (stemmed \"approximate entropy\" OR stemmed \"multiscale entropy\" OR stemmed \"sample entropy\")) OR ((Glass OR Mackey OR stemmed \"control system\" OR stemmed \"control systems\" OR stemmed \"differential equation\" OR stemmed \"differential equations\" OR attractor OR attractors OR bifurcation OR bifurcations OR chaos OR chaotic OR nonlinear OR oscillation OR oscillations) AND (stemmed \"dynamical disease\" OR stemmed \"dynamical diseases\")) OR ((stemmed \"heart rate\" OR stemmed \"loss of complexity\" OR stemmed \"time series\" OR ageing OR aging OR entropy OR fractal OR frailty OR gait OR multifractal OR multiscale OR nonlinear OR variability) AND (stemmed \"physiologic complexity\" OR stemmed \"physiological complexity\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W290460278",
+     "year": 2015,
+     "title": "Computational Neuroengineering Approaches to Characterise Cognitive Activity in EEG Data",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "EEG",
+      "cognitive activity",
+      "complex network analysis",
+      "brain networks",
+      "graph mining"
+     ]
+    },
+    {
+     "id": "W1991948263",
+     "year": 2012,
+     "title": "The influence of pathologies upon sensory perception and sensory coordination in children with developmental dyslexia and learning disorders: A unified theory of developmental dyslexia",
+     "topic": "Reading and Literacy Development",
+     "field": "Psychology",
+     "keywords": [
+      "developmental dyslexia",
+      "learning disabilities",
+      "autism spectrum disorder",
+      "sensory perception",
+      "phonological theory"
+     ]
+    },
+    {
+     "id": "W2137478377",
+     "year": 2001,
+     "title": "EEG complexity as a measure of depth of anesthesia for patients",
+     "topic": "Anesthesia and Sedative Agents",
+     "field": "Medicine",
+     "keywords": [
+      "depth of anesthesia",
+      "EEG complexity",
+      "Lempel-Ziv complexity",
+      "general anesthesia",
+      "sevoflurane"
+     ]
+    },
+    {
+     "id": "W4412087616",
+     "year": 2025,
+     "title": "Multidomain Connectivity as a Marker of HIIT-Induced Adaptation in Elite Youth Soccer Players: A Correlational Mapping Approach",
+     "topic": "Sports Performance and Training",
+     "field": "Medicine",
+     "keywords": [
+      "high-intensity interval training",
+      "youth football players",
+      "network physiology",
+      "cardiorespiratory fitness",
+      "brain-derived neurotrophic factor"
+     ]
+    },
+    {
+     "id": "W2592783107",
+     "year": 2017,
+     "title": "Asymmetric acceleration/deceleration dynamics in heart rate variability",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "serial correlation",
+      "detrended fluctuation analysis",
+      "Hurst exponent",
+      "congestive heart failure"
+     ]
+    },
+    {
+     "id": "W2792689897",
+     "year": 2018,
+     "title": "Understanding Irregularity Characteristics of Short-Term HRV Signals Using Sample Entropy Profile",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "sample entropy",
+      "heart rate variability",
+      "tolerance parameter",
+      "regularity analysis",
+      "arrhythmia classification"
+     ]
+    },
+    {
+     "id": "W7139255215",
+     "year": 2003,
+     "title": "Assessment of the impact of an alternating magnetic field on selected cardiac parameters : preliminary coverage",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "alternating magnetic field",
+      "heart rate variability",
+      "phonocardiography",
+      "electrocardiogram",
+      "fractal scaling exponent"
+     ]
+    },
+    {
+     "id": "W1846350432",
+     "year": 2012,
+     "title": "Cardiorespiratory synchronisation in infants during sleep",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "cardiorespiratory coupling",
+      "infants",
+      "sleep",
+      "sleep-disordered breathing",
+      "central sleep apnea"
+     ]
+    },
+    {
+     "id": "W4211022724",
+     "year": 2021,
+     "title": "A Local-Feedback-Global-Cascade Model for Hierarchical l Heart Rate Variability in Healthy Humans",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "hierarchy",
+      "defect dynamics",
+      "discrete scale invariance",
+      "cardiovascular dynamics"
+     ]
+    },
+    {
+     "id": "W2267653472",
+     "year": 2015,
+     "title": "Discriminating Multiple Emotional States from EEG Using a Data-Adaptive, Multiscale Information-Theoretic Approach",
+     "topic": "Emotion and Mood Recognition",
+     "field": "Psychology",
+     "keywords": [
+      "EEG",
+      "emotion recognition",
+      "signal complexity",
+      "multivariate empirical mode decomposition",
+      "multiscale analysis"
+     ]
+    },
+    {
+     "id": "W3194295827",
+     "year": 2021,
+     "title": "Heart Rate Variability in Adults with Sickle Cell Anemia During a Multitasking Field Test",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "sickle cell disease",
+      "heart rate variability",
+      "autonomic nervous system",
+      "parasympathetic activity",
+      "sympathovagal imbalance"
+     ]
+    },
+    {
+     "id": "W1983295923",
+     "year": 2007,
+     "title": "Multiscale Entropy under the Inverse Gaussian Distribution: Analytical Results",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "multiscale entropy",
+      "inverse Gaussian distribution",
+      "heavy-tailed distributions",
+      "1/f noise",
+      "time series complexity"
+     ]
+    },
+    {
+     "id": "W4308428060",
+     "year": 2022,
+     "title": "Sensitivity Estimations in Favor of Using Inter-fractal Angle in Detrended Fluctuation Analysis",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "detrended fluctuation analysis",
+      "respiratory signals",
+      "slow-paced breathing",
+      "posture"
+     ]
+    },
+    {
+     "id": "W1984272239",
+     "year": 2009,
+     "title": "A CLASSIFICATION METHOD OF DIFFERENT MOTOR IMAGERY TASKS BASED ON FRACTAL FEATURES FOR BRAIN-MACHINE INTERFACE",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "motor imagery classification",
+      "brain-computer interface",
+      "fractal dimension",
+      "detrended fluctuation analysis",
+      "EEG"
+     ]
+    },
+    {
+     "id": "W4406025631",
+     "year": 2025,
+     "title": "Comparison of Entropy Values in EEG of Patients with Juvenile Myoclonic Epilepsy and Healthy Individuals",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "juvenile myoclonic epilepsy",
+      "idiopathic generalized epilepsy",
+      "EEG background activity",
+      "approximate entropy",
+      "multiscale sample entropy"
+     ]
+    },
+    {
+     "id": "W2946667336",
+     "year": 2019,
+     "title": "Complexity-based classification of EEG signal in normal subjects and patients with epilepsy",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "EEG complexity",
+      "fractal analysis",
+      "epilepsy",
+      "seizure detection",
+      "approximate entropy"
+     ]
+    },
+    {
+     "id": "W2943909286",
+     "year": 2018,
+     "title": "Functional analysis of ADHD in children using nonlinear features of EEG signals",
+     "topic": "Attention Deficit Hyperactivity Disorder",
+     "field": "Medicine",
+     "keywords": [
+      "attention deficit hyperactivity disorder",
+      "largest Lyapunov exponent",
+      "approximate entropy",
+      "resting-state EEG",
+      "children"
+     ]
+    },
+    {
+     "id": "W2735439738",
+     "year": 2018,
+     "title": "A moving window approximate entropy in wavelet framework for automatic detection of the onset of epileptic seizures",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "approximate entropy",
+      "sliding window analysis",
+      "wavelet transform",
+      "EEG signals",
+      "epilepsy"
+     ]
+    },
+    {
+     "id": "W7140114646",
+     "year": 2026,
+     "title": "Designing a model to detect beta burst in EEG using nonlinear dynamic features based on machine learning",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "beta bursts",
+      "beta oscillations",
+      "fractal dimension",
+      "wavelet entropy",
+      "sample entropy"
+     ]
+    },
+    {
+     "id": "W4415298309",
+     "year": 2025,
+     "title": "BS02 Developing a human 3D self-organised microvascular model to understand the pathological effect of hyperglycaemia on blood-brain barrier integrity",
+     "topic": "Barrier Structure and Function Studies",
+     "field": "Neuroscience",
+     "keywords": [
+      "hyperglycemia",
+      "blood-brain barrier integrity",
+      "diabetes mellitus",
+      "microfluidics",
+      "endothelial cells"
+     ]
+    },
+    {
+     "id": "W2071366088",
+     "year": 2013,
+     "title": "Suppression of autonomic drive determined by nonlinear HRV analysis in therapeutic hypothermia after cardiac arrest",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "therapeutic hypothermia",
+      "cardiac arrest",
+      "sample entropy",
+      "Poincaré plot",
+      "LF/HF ratio"
+     ]
+    },
+    {
+     "id": "W1525195494",
+     "year": 2015,
+     "title": "Variations of high frequency parameter of heart rate variability following osteopathic manipulative treatment in healthy subjects compared to control group and sham therapy: randomized controlled trial",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "osteopathic manipulative treatment",
+      "heart rate variability",
+      "autonomic nervous system",
+      "parasympathetic activity",
+      "sympathetic activity"
+     ]
+    },
+    {
+     "id": "W2887545858",
+     "year": 2018,
+     "title": "Recognition and Feature Extraction of Motor Imagery EEG Signals Based on Complementary Ensemble Empirical Mode Decomposition",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "motor imagery",
+      "EEG classification",
+      "complementary ensemble empirical mode decomposition",
+      "feature extraction",
+      "Hilbert transform"
+     ]
+    },
+    {
+     "id": "W2282112474",
+     "year": 2013,
+     "title": "Continuous Glucose Monitoring and Tight Glycaemic Control in Critically Ill Patients",
+     "topic": "Hyperglycemia and glycemic control in critically ill and hospitalized patients",
+     "field": "Medicine",
+     "keywords": [
+      "continuous glucose monitoring",
+      "tight glycemic control",
+      "critically ill patients",
+      "hyperglycemia",
+      "hypoglycemia"
+     ]
+    },
+    {
+     "id": "W2094523611",
+     "year": 2009,
+     "title": "An Extra-Systole Arrhythmia Lowers the Scaling Exponent: DFA as a Beneficial Biomedical Tool",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "detrended fluctuation analysis",
+      "scaling exponents",
+      "premature ventricular contractions",
+      "heart rate variability",
+      "cardiac alternans"
+     ]
+    }
+   ]
+  }
+ },
+ "((\"dynamical disease\" OR \"dynamical diseases\") AND (nonlinear OR bifurcation OR bifurcations OR chaos OR chaotic OR oscillation OR oscillations OR \"control system\" OR \"control systems\" OR \"differential equation\" OR \"differential equations\" OR attractor OR attractors OR Glass OR Mackey)) OR ((\"physiological complexity\" OR \"physiologic complexity\") AND (aging OR ageing OR entropy OR fractal OR multifractal OR multiscale OR \"heart rate\" OR gait OR frailty OR nonlinear OR \"loss of complexity\" OR variability OR \"time series\")) OR \"fractal physiology\" OR \"network physiology\" OR (\"loss of complexity\" AND (aging OR ageing OR frailty OR senescence) AND (physiological OR physiologic OR \"heart rate\" OR gait OR entropy OR fractal OR variability)) OR ((fractal OR fractals OR multifractal OR \"nonlinear dynamics\" OR chaos OR chaotic) AND (physiological OR physiologic) AND (aging OR ageing OR disease OR diseases OR health)) OR (\"heart rate variability\" AND (fractal OR multifractal OR \"detrended fluctuation\" OR \"approximate entropy\" OR \"sample entropy\" OR \"multiscale entropy\" OR \"nonlinear dynamics\" OR chaos OR chaotic)) OR (\"detrended fluctuation analysis\" AND (heartbeat OR \"heart rate\" OR gait OR \"stride interval\" OR physiological OR physiologic OR EEG OR \"postural sway\")) OR ((\"multiscale entropy\" OR \"approximate entropy\" OR \"sample entropy\") AND (physiological OR physiologic OR \"heart rate\" OR heartbeat OR gait OR \"postural sway\" OR \"blood pressure\" OR EEG)) OR (\"Mackey-Glass\" AND (physiological OR hematopoiesis OR haematopoiesis OR \"blood cell\" OR respiration OR disease))": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"fractal physiology\" OR stemmed \"network physiology\" OR (stemmed \"Mackey-Glass\" AND (stemmed \"blood cell\" OR disease OR haematopoiesis OR hematopoiesis OR physiological OR respiration)) OR (stemmed \"detrended fluctuation analysis\" AND (EEG OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR stemmed \"stride interval\" OR gait OR heartbeat OR physiologic OR physiological)) OR (stemmed \"heart rate variability\" AND (stemmed \"approximate entropy\" OR stemmed \"detrended fluctuation\" OR stemmed \"multiscale entropy\" OR stemmed \"nonlinear dynamics\" OR stemmed \"sample entropy\" OR chaos OR chaotic OR fractal OR multifractal)) OR (stemmed \"loss of complexity\" AND (stemmed \"heart rate\" OR entropy OR fractal OR gait OR physiologic OR physiological OR variability) AND (ageing OR aging OR frailty OR senescence)) OR ((EEG OR stemmed \"blood pressure\" OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR gait OR heartbeat OR physiologic OR physiological) AND (stemmed \"approximate entropy\" OR stemmed \"multiscale entropy\" OR stemmed \"sample entropy\")) OR ((Glass OR Mackey OR stemmed \"control system\" OR stemmed \"control systems\" OR stemmed \"differential equation\" OR stemmed \"differential equations\" OR attractor OR attractors OR bifurcation OR bifurcations OR chaos OR chaotic OR nonlinear OR oscillation OR oscillations) AND (stemmed \"dynamical disease\" OR stemmed \"dynamical diseases\")) OR ((stemmed \"heart rate\" OR stemmed \"loss of complexity\" OR stemmed \"time series\" OR ageing OR aging OR entropy OR fractal OR frailty OR gait OR multifractal OR multiscale OR nonlinear OR variability) AND (stemmed \"physiologic complexity\" OR stemmed \"physiological complexity\")) OR ((stemmed \"nonlinear dynamics\" OR chaos OR chaotic OR fractal OR fractals OR multifractal) AND (ageing OR aging OR disease OR diseases OR health) AND (physiologic OR physiological)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1549451595",
+     "year": 1960,
+     "title": "ELECTROLYTE METABOLISM AND ALDOSTERONE SECRETION IN BENIGN AND MALIGNANT HYPERTENSION",
+     "topic": "Hormonal Regulation and Hypertension",
+     "field": "Medicine",
+     "keywords": [
+      "benign hypertension",
+      "malignant hypertension",
+      "aldosterone secretion",
+      "electrolyte metabolism",
+      "sodium balance"
+     ]
+    },
+    {
+     "id": "W2091715906",
+     "year": 1967,
+     "title": "Familial Mental Retardation: A Continuing Dilemma",
+     "topic": "Down syndrome and intellectual disability research",
+     "field": "Medicine",
+     "keywords": [
+      "etiology of intellectual disability",
+      "polygenic inheritance",
+      "cognitive structure",
+      "motivational factors",
+      "experiential factors"
+     ]
+    },
+    {
+     "id": "W2287577100",
+     "year": 1977,
+     "title": null,
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "fuzzy entropy",
+      "approximate entropy",
+      "sample entropy",
+      "fuzzy set theory"
+     ]
+    },
+    {
+     "id": "W2031753087",
+     "year": 1968,
+     "title": "Fractional Brownian Motions, Fractional Noises and Applications",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "fractional Brownian motion",
+      "fractional noise",
+      "long-range dependence",
+      "Hurst exponent",
+      "self-similar processes"
+     ]
+    },
+    {
+     "id": "W4255081085",
+     "year": 1916,
+     "title": "A physiological study of two strains of Fusarium in their casual relation to tuber rot and wilt of potato",
+     "topic": "Plant Pathogens and Fungal Diseases",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "Fusarium",
+      "potato tuber rot",
+      "potato wilt",
+      "Fusarium oxysporum",
+      "Fusarium solani"
+     ]
+    },
+    {
+     "id": "W2079721463",
+     "year": 1965,
+     "title": "The Association of Nocturnal Angina Pectoris with Dreaming",
+     "topic": "Heart rate and cardiovascular health",
+     "field": "Medicine",
+     "keywords": [
+      "dreams",
+      "sleep",
+      "chest pain",
+      "angina pectoris",
+      "sleep disorders"
+     ]
+    },
+    {
+     "id": "W4249778439",
+     "year": 1927,
+     "title": "THYMIC SYMPTOMS",
+     "topic": "T-cell and B-cell Immunology",
+     "field": "Immunology and Microbiology",
+     "keywords": [
+      "thymus",
+      "thymic involution",
+      "thymic function",
+      "thymic pathology",
+      "thymectomy"
+     ]
+    },
+    {
+     "id": "W566530148",
+     "year": 1925,
+     "title": "Les rayons ultra-violets et associés en thérapeutique.",
+     "topic": "Skin Protection and Aging",
+     "field": "Medicine",
+     "keywords": [
+      "ultraviolet radiation",
+      "ultraviolet therapy",
+      "ultraviolet light source",
+      "photochemistry"
+     ]
+    },
+    {
+     "id": "W4232024315",
+     "year": 1931,
+     "title": "CORRELATION OF BIOLOGIC REACTIONS IN HEALTH AND IN DISEASE",
+     "topic": "Medicine, History, and Philosophy",
+     "field": "Medicine",
+     "keywords": [
+      "biological reactions",
+      "health and disease",
+      "nature versus nurture",
+      "genotype and phenotype",
+      "hormonal regulation"
+     ]
+    },
+    {
+     "id": "W2040373134",
+     "year": 1960,
+     "title": "Anaesthesia in the Fowl",
+     "topic": "Veterinary Pharmacology and Anesthesia",
+     "field": "Veterinary",
+     "keywords": [
+      "poultry",
+      "electroconvulsive therapy",
+      "seizure duration",
+      "sample entropy",
+      "EEG"
+     ]
+    },
+    {
+     "id": "W2151191794",
+     "year": 1973,
+     "title": "Prostaglandins: Their Pathophysiological Roles and Therapeutic Applications.",
+     "topic": "Inflammatory mediators and NSAID effects",
+     "field": "Medicine",
+     "keywords": [
+      "prostaglandins",
+      "prostaglandin therapy",
+      "abortifacients",
+      "prostaglandin inhibitors",
+      "lipid mediators"
+     ]
+    },
+    {
+     "id": "W4234942651",
+     "year": 1896,
+     "title": "The Nature of the Physiological Element in Emotion",
+     "topic": "Memory and Neural Mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "emotions",
+      "physiological basis of emotion",
+      "neural tension",
+      "reflexes",
+      "somatic nerves"
+     ]
+    },
+    {
+     "id": "W12869066",
+     "year": 1965,
+     "title": "Statistics in the Design and Analysis of Physiology Experiments",
+     "topic": "Optimal Experimental Design Methods",
+     "field": "Decision Sciences",
+     "keywords": [
+      "experimental design",
+      "statistical analysis",
+      "continuing education"
+     ]
+    },
+    {
+     "id": "W2032451360",
+     "year": 1974,
+     "title": "Postsynaptic localization of muscarinic cholinergic receptor binding in rat hippocampus",
+     "topic": "Neuroscience and Neuropharmacology Research",
+     "field": "Neuroscience",
+     "keywords": [
+      "muscarinic receptors",
+      "hippocampus",
+      "choline uptake",
+      "bifurcation analysis",
+      "chaotic dynamics"
+     ]
+    },
+    {
+     "id": "W2137295153",
+     "year": 1969,
+     "title": "Non-Parametric Estimation of a Multivariate Probability Density",
+     "topic": "Probability and Statistical Research",
+     "field": "Mathematics",
+     "keywords": [
+      "nonparametric density estimation",
+      "kernel density estimation",
+      "Epanechnikov kernel",
+      "Parzen window",
+      "bivariate density estimation"
+     ]
+    },
+    {
+     "id": "W2025327920",
+     "year": 1963,
+     "title": "REGENERATION IN THE HYDROZOA",
+     "topic": "Marine Invertebrate Physiology and Ecology",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "regeneration",
+      "Hydrozoa",
+      "hydroids",
+      "Hydra",
+      "Tubularia"
+     ]
+    },
+    {
+     "id": "W2030378442",
+     "year": 1966,
+     "title": "The Circus Movement (Entrapped Circuit Wave) Hypothesis and Atrial Flutter",
+     "topic": "Cardiac Arrhythmias and Treatments",
+     "field": "Medicine",
+     "keywords": [
+      "atrial flutter",
+      "cardiac arrhythmia mechanisms",
+      "scyphomedusae",
+      "nerve conduction",
+      "atrial fibrillation"
+     ]
+    },
+    {
+     "id": "W4232882094",
+     "year": 1871,
+     "title": "Thoughts on the Higher Education of Women*",
+     "topic": "Historical Education Studies Worldwide",
+     "field": "Social Sciences",
+     "keywords": [
+      "women's professional training",
+      "social class and education",
+      "women in professions",
+      "women in the military",
+      "women civil servants"
+     ]
+    },
+    {
+     "id": "W1965267942",
+     "year": 1934,
+     "title": "NOISE AND HEALTH",
+     "topic": "Noise Effects and Management",
+     "field": "Health Professions",
+     "keywords": [
+      "noise",
+      "noise-induced health effects",
+      "acoustic waves"
+     ]
+    },
+    {
+     "id": "W4232482533",
+     "year": 1946,
+     "title": "British Food Journal Volume 48 Issue 5 1946",
+     "topic": "Food Safety and Hygiene",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "food labeling",
+      "Ministry of Food",
+      "food adulteration",
+      "food purity",
+      "consumer protection"
+     ]
+    },
+    {
+     "id": "W1968805712",
+     "year": 1904,
+     "title": "USE OF DIAPHORESIS AND DIAPHORETIC AGENTS IN OPHTHALMIC THERAPEUTICS.",
+     "topic": "Ocular Infections and Treatments",
+     "field": "Medicine",
+     "keywords": [
+      "diaphoresis",
+      "ophthalmic drugs",
+      "eye diseases",
+      "clinical experience"
+     ]
+    },
+    {
+     "id": "W2050788534",
+     "year": 1958,
+     "title": "Myoelastic-Aerodynamic Theory of Voice Production",
+     "topic": "Voice and Speech Disorders",
+     "field": "Medicine",
+     "keywords": [
+      "phonation",
+      "vocal cords",
+      "larynx",
+      "aerodynamic forces",
+      "vocal fold mechanics"
+     ]
+    },
+    {
+     "id": "W169941765",
+     "year": 1966,
+     "title": "INTRACELLULAR TRANSPORT IN THE AMOEBA CHAOS CHAOS11Supported by Public Health Service Research Grant CA-01957 from the National Cancer Institute and by Research Career Development Award 5-K3-GM 477 from the National Institute of General Medical Sciences, of the United States Public Health Service.",
+     "topic": "Cellular transport and secretion",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "intracellular transport",
+      "pinocytosis",
+      "phagocytosis",
+      "ion regulation",
+      "osmoregulation"
+     ]
+    },
+    {
+     "id": "W2094631910",
+     "year": 1977,
+     "title": "Oscillation and Chaos in Physiological Control Systems",
+     "topic": "Chaos control and synchronization",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "physiological control systems",
+      "limit cycle oscillations",
+      "chaotic dynamics",
+      "aperiodic solutions",
+      "respiratory diseases"
+     ]
+    },
+    {
+     "id": "W2415283135",
+     "year": 1941,
+     "title": "The treatment of subacute bacterial endocarditis",
+     "topic": "Infective Endocarditis Diagnosis and Management",
+     "field": "Medicine",
+     "keywords": [
+      "subacute bacterial endocarditis",
+      "heart rate complexity",
+      "multiscale entropy",
+      "traumatic brain injury",
+      "torso injuries"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"fractal physiology\" OR stemmed \"network physiology\" OR (stemmed \"Mackey-Glass\" AND (stemmed \"blood cell\" OR disease OR haematopoiesis OR hematopoiesis OR physiological OR respiration)) OR (stemmed \"detrended fluctuation analysis\" AND (EEG OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR stemmed \"stride interval\" OR gait OR heartbeat OR physiologic OR physiological)) OR (stemmed \"heart rate variability\" AND (stemmed \"approximate entropy\" OR stemmed \"detrended fluctuation\" OR stemmed \"multiscale entropy\" OR stemmed \"nonlinear dynamics\" OR stemmed \"sample entropy\" OR chaos OR chaotic OR fractal OR multifractal)) OR (stemmed \"loss of complexity\" AND (stemmed \"heart rate\" OR entropy OR fractal OR gait OR physiologic OR physiological OR variability) AND (ageing OR aging OR frailty OR senescence)) OR ((EEG OR stemmed \"blood pressure\" OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR gait OR heartbeat OR physiologic OR physiological) AND (stemmed \"approximate entropy\" OR stemmed \"multiscale entropy\" OR stemmed \"sample entropy\")) OR ((Glass OR Mackey OR stemmed \"control system\" OR stemmed \"control systems\" OR stemmed \"differential equation\" OR stemmed \"differential equations\" OR attractor OR attractors OR bifurcation OR bifurcations OR chaos OR chaotic OR nonlinear OR oscillation OR oscillations) AND (stemmed \"dynamical disease\" OR stemmed \"dynamical diseases\")) OR ((stemmed \"heart rate\" OR stemmed \"loss of complexity\" OR stemmed \"time series\" OR ageing OR aging OR entropy OR fractal OR frailty OR gait OR multifractal OR multiscale OR nonlinear OR variability) AND (stemmed \"physiologic complexity\" OR stemmed \"physiological complexity\")) OR ((stemmed \"nonlinear dynamics\" OR chaos OR chaotic OR fractal OR fractals OR multifractal) AND (ageing OR aging OR disease OR diseases OR health) AND (physiologic OR physiological)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3091258282",
+     "year": 1997,
+     "title": "Extracting Fractal Components from Heart Rate Variability Signals",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "1/f spectra"
+     ]
+    },
+    {
+     "id": "W4300526857",
+     "year": 1997,
+     "title": "Study of the Lyapunov Exponents in Heart Rate Variability Signals",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "Lyapunov exponents",
+      "heart rate variability",
+      "nonlinear dynamics",
+      "chaos",
+      "autonomic nervous system"
+     ]
+    },
+    {
+     "id": "W2119260859",
+     "year": 1999,
+     "title": "Dynamic Behavior of Heart Rate in Ischemic Stroke",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "ischemic stroke",
+      "hemispheric stroke",
+      "brainstem infarction",
+      "medullary infarction"
+     ]
+    },
+    {
+     "id": "W2414174649",
+     "year": 1991,
+     "title": "Neuroimmune Networks: Physiology and Disease",
+     "topic": "Neuroinflammation and Neurodegeneration Mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "neuroimmune interactions",
+      "central nervous system",
+      "neuroinflammation",
+      "neuroimmune network",
+      "neuroimmunological diseases"
+     ]
+    },
+    {
+     "id": "W2029908069",
+     "year": 1987,
+     "title": "Factors affecting tissue distribution of heavy metals",
+     "topic": "Environmental Toxicology and Ecotoxicology",
+     "field": "Environmental Science",
+     "keywords": [
+      "heavy metals",
+      "tissue distribution",
+      "common tern",
+      "age effects",
+      "chicks"
+     ]
+    },
+    {
+     "id": "W2122129906",
+     "year": 1999,
+     "title": "Pediatric Pain Relief in Trauma",
+     "topic": "Pediatric Pain Management Techniques",
+     "field": "Medicine",
+     "keywords": [
+      "pediatric pain",
+      "pediatric trauma",
+      "analgesia",
+      "opioid analgesics",
+      "long bone fractures"
+     ]
+    },
+    {
+     "id": "W2066029814",
+     "year": 1994,
+     "title": "Twelve months clinical experience with the Vicon clinical manager",
+     "topic": "Balance, Gait, and Falls Prevention",
+     "field": "Health Professions",
+     "keywords": [
+      "multiple sclerosis",
+      "postural control",
+      "balance disorders",
+      "approximate entropy",
+      "nonlinear analysis"
+     ]
+    },
+    {
+     "id": "W2168179235",
+     "year": 1986,
+     "title": "Technique that works",
+     "topic": "Sepsis Diagnosis and Treatment",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "fractal complexity",
+      "detrended fluctuation analysis",
+      "sepsis",
+      "septic shock"
+     ]
+    },
+    {
+     "id": "W2004910177",
+     "year": 1988,
+     "title": "Fractal Physiology And Nuclear Medicine Scans",
+     "topic": "Medical Imaging Techniques and Applications",
+     "field": "Medicine",
+     "keywords": [
+      "scintigraphy",
+      "liver scintigraphy",
+      "power spectrum",
+      "fractal dimension",
+      "liver parenchyma"
+     ]
+    },
+    {
+     "id": "W2152702278",
+     "year": 1996,
+     "title": "Age-related alterations in the fractal scaling of cardiac interbeat interval dynamics",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "aging",
+      "fractal scaling",
+      "heart rate variability",
+      "long-range correlations",
+      "detrended fluctuation analysis"
+     ]
+    },
+    {
+     "id": "W2074140397",
+     "year": 1994,
+     "title": "Greater signal regularity may indicate increased system isolation",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "signal regularity",
+      "approximate entropy",
+      "system isolation",
+      "biological time series",
+      "chaos"
+     ]
+    },
+    {
+     "id": "W2164088768",
+     "year": 1997,
+     "title": "Effect of age on long-term heart rate variability",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "aging",
+      "spectral power",
+      "fractal dimension",
+      "very low frequency"
+     ]
+    },
+    {
+     "id": "W1929967672",
+     "year": 1995,
+     "title": "On the fractal nature of heart rate variability in humans: effects of respiratory sinus arrhythmia",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "fractal analysis",
+      "respiratory sinus arrhythmia",
+      "tidal volume variability",
+      "RR interval"
+     ]
+    },
+    {
+     "id": "W2032024976",
+     "year": 1995,
+     "title": "Age-related changes in the ‘‘complexity’’ of cardiovascular dynamics: A potential marker of vulnerability to disease",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "cardiovascular aging",
+      "heart rate variability",
+      "blood pressure variability",
+      "nonlinear dynamics",
+      "approximate entropy"
+     ]
+    },
+    {
+     "id": "W200167883",
+     "year": 1995,
+     "title": "Chaos detection methods with application to heart rate variability",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "chaos detection",
+      "heart rate variability",
+      "nonlinear dynamics",
+      "chaos theory"
+     ]
+    },
+    {
+     "id": "W2083593706",
+     "year": 1996,
+     "title": "Fractal Physiology, by James B. Bassingthwaighte, Larry S. Liebovitch, and Bruce J. West and Nonlinear Dynamics and Chaos, by Steven H. Strogatz",
+     "topic": "Mathematical Dynamics and Fractals",
+     "field": "Mathematics",
+     "keywords": [
+      "nonlinear dynamics",
+      "chaos theory",
+      "fractals",
+      "biological systems"
+     ]
+    },
+    {
+     "id": "W2114950753",
+     "year": 1999,
+     "title": "Statistical physics and physiology: Monofractal and multifractal approaches",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate dynamics",
+      "multifractal analysis",
+      "detrended fluctuation analysis",
+      "wavelet analysis",
+      "nonequilibrium fluctuations"
+     ]
+    },
+    {
+     "id": "W2410747840",
+     "year": 1992,
+     "title": "Probing heart rate and blood pressure control mechanisms during graded levels of lower body negative pressure (LBNP).",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "lower body negative pressure",
+      "heart rate variability",
+      "systolic blood pressure variability",
+      "fractal dimension",
+      "cardiovascular deconditioning"
+     ]
+    },
+    {
+     "id": "W2324544904",
+     "year": 1992,
+     "title": "PSYCHOPHARMACOLOGY AND SUCCESSFUL CEREBRAL AGING",
+     "topic": "Dementia and Cognitive Impairment Research",
+     "field": "Medicine",
+     "keywords": [
+      "brain aging",
+      "theories of aging",
+      "dementia",
+      "cognitive decline",
+      "nootropic drugs"
+     ]
+    },
+    {
+     "id": "W1969573479",
+     "year": 1989,
+     "title": "Chronic Renal Failure: A Disorder of Adaptation",
+     "topic": "Chronic Kidney Disease and Diabetes",
+     "field": "Medicine",
+     "keywords": [
+      "chronic kidney disease",
+      "nephron loss",
+      "glomerular filtration rate",
+      "renal adaptation",
+      "compensatory renal hypertrophy"
+     ]
+    },
+    {
+     "id": "W2138126396",
+     "year": 1994,
+     "title": "Temporal heterogeneity of the blood flow velocity at the middle cerebral artery in the normal human characterized by fractal analysis",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "middle cerebral artery",
+      "blood flow velocity",
+      "temporal heterogeneity",
+      "fractal dimension",
+      "temporal correlation"
+     ]
+    },
+    {
+     "id": "W2408813598",
+     "year": 1994,
+     "title": "Effect of 28-day head-down bed rest with countermeasures on heart rate variability during LBNP.",
+     "topic": "Spaceflight effects on biology",
+     "field": "Medicine",
+     "keywords": [
+      "head-down bed rest",
+      "lower body negative pressure",
+      "resistance training",
+      "countermeasures",
+      "cardiovascular deconditioning"
+     ]
+    },
+    {
+     "id": "W4250266047",
+     "year": 1998,
+     "title": "Syndrome E",
+     "topic": "Psychopathy, Forensic Psychiatry, Sexual Offending",
+     "field": "Psychology",
+     "keywords": [
+      "Holocaust perpetrators",
+      "mass atrocities",
+      "perpetrator psychology",
+      "prefrontal cortex",
+      "antisocial behavior"
+     ]
+    },
+    {
+     "id": "W1906818985",
+     "year": 1994,
+     "title": "Sympathetic and parasympathetic indicators of heart rate control at altitude studied by spectral analysis",
+     "topic": "High Altitude and Hypoxia",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "high-altitude adaptation",
+      "heart rate variability",
+      "sympathetic nervous system",
+      "parasympathetic nervous system",
+      "propranolol"
+     ]
+    },
+    {
+     "id": "W1973772525",
+     "year": 1989,
+     "title": "Analysis of degenerate hopf bifurcations for a nonlinear model of calcium metabolism",
+     "topic": "Advanced Differential Equations and Dynamical Systems",
+     "field": "Mathematics",
+     "keywords": [
+      "degenerate Hopf bifurcation",
+      "calcium metabolism",
+      "calcium homeostasis",
+      "nonlinear dynamical systems",
+      "bone calcium metabolism"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"fractal physiology\" OR stemmed \"network physiology\" OR (stemmed \"Mackey-Glass\" AND (stemmed \"blood cell\" OR disease OR haematopoiesis OR hematopoiesis OR physiological OR respiration)) OR (stemmed \"detrended fluctuation analysis\" AND (EEG OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR stemmed \"stride interval\" OR gait OR heartbeat OR physiologic OR physiological)) OR (stemmed \"heart rate variability\" AND (stemmed \"approximate entropy\" OR stemmed \"detrended fluctuation\" OR stemmed \"multiscale entropy\" OR stemmed \"nonlinear dynamics\" OR stemmed \"sample entropy\" OR chaos OR chaotic OR fractal OR multifractal)) OR (stemmed \"loss of complexity\" AND (stemmed \"heart rate\" OR entropy OR fractal OR gait OR physiologic OR physiological OR variability) AND (ageing OR aging OR frailty OR senescence)) OR ((EEG OR stemmed \"blood pressure\" OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR gait OR heartbeat OR physiologic OR physiological) AND (stemmed \"approximate entropy\" OR stemmed \"multiscale entropy\" OR stemmed \"sample entropy\")) OR ((Glass OR Mackey OR stemmed \"control system\" OR stemmed \"control systems\" OR stemmed \"differential equation\" OR stemmed \"differential equations\" OR attractor OR attractors OR bifurcation OR bifurcations OR chaos OR chaotic OR nonlinear OR oscillation OR oscillations) AND (stemmed \"dynamical disease\" OR stemmed \"dynamical diseases\")) OR ((stemmed \"heart rate\" OR stemmed \"loss of complexity\" OR stemmed \"time series\" OR ageing OR aging OR entropy OR fractal OR frailty OR gait OR multifractal OR multiscale OR nonlinear OR variability) AND (stemmed \"physiologic complexity\" OR stemmed \"physiological complexity\")) OR ((stemmed \"nonlinear dynamics\" OR chaos OR chaotic OR fractal OR fractals OR multifractal) AND (ageing OR aging OR disease OR diseases OR health) AND (physiologic OR physiological)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W290460278",
+     "year": 2015,
+     "title": "Computational Neuroengineering Approaches to Characterise Cognitive Activity in EEG Data",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "EEG",
+      "cognitive activity",
+      "complex network analysis",
+      "brain networks",
+      "graph mining"
+     ]
+    },
+    {
+     "id": "W1991948263",
+     "year": 2012,
+     "title": "The influence of pathologies upon sensory perception and sensory coordination in children with developmental dyslexia and learning disorders: A unified theory of developmental dyslexia",
+     "topic": "Reading and Literacy Development",
+     "field": "Psychology",
+     "keywords": [
+      "developmental dyslexia",
+      "learning disabilities",
+      "autism spectrum disorder",
+      "sensory perception",
+      "phonological theory"
+     ]
+    },
+    {
+     "id": "W2137478377",
+     "year": 2001,
+     "title": "EEG complexity as a measure of depth of anesthesia for patients",
+     "topic": "Anesthesia and Sedative Agents",
+     "field": "Medicine",
+     "keywords": [
+      "depth of anesthesia",
+      "EEG complexity",
+      "Lempel-Ziv complexity",
+      "general anesthesia",
+      "sevoflurane"
+     ]
+    },
+    {
+     "id": "W4412087616",
+     "year": 2025,
+     "title": "Multidomain Connectivity as a Marker of HIIT-Induced Adaptation in Elite Youth Soccer Players: A Correlational Mapping Approach",
+     "topic": "Sports Performance and Training",
+     "field": "Medicine",
+     "keywords": [
+      "high-intensity interval training",
+      "youth football players",
+      "network physiology",
+      "cardiorespiratory fitness",
+      "brain-derived neurotrophic factor"
+     ]
+    },
+    {
+     "id": "W2592783107",
+     "year": 2017,
+     "title": "Asymmetric acceleration/deceleration dynamics in heart rate variability",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "serial correlation",
+      "detrended fluctuation analysis",
+      "Hurst exponent",
+      "congestive heart failure"
+     ]
+    },
+    {
+     "id": "W2792689897",
+     "year": 2018,
+     "title": "Understanding Irregularity Characteristics of Short-Term HRV Signals Using Sample Entropy Profile",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "sample entropy",
+      "heart rate variability",
+      "tolerance parameter",
+      "regularity analysis",
+      "arrhythmia classification"
+     ]
+    },
+    {
+     "id": "W7139255215",
+     "year": 2003,
+     "title": "Assessment of the impact of an alternating magnetic field on selected cardiac parameters : preliminary coverage",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "alternating magnetic field",
+      "heart rate variability",
+      "phonocardiography",
+      "electrocardiogram",
+      "fractal scaling exponent"
+     ]
+    },
+    {
+     "id": "W1846350432",
+     "year": 2012,
+     "title": "Cardiorespiratory synchronisation in infants during sleep",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "cardiorespiratory coupling",
+      "infants",
+      "sleep",
+      "sleep-disordered breathing",
+      "central sleep apnea"
+     ]
+    },
+    {
+     "id": "W4211022724",
+     "year": 2021,
+     "title": "A Local-Feedback-Global-Cascade Model for Hierarchical l Heart Rate Variability in Healthy Humans",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "hierarchy",
+      "defect dynamics",
+      "discrete scale invariance",
+      "cardiovascular dynamics"
+     ]
+    },
+    {
+     "id": "W2267653472",
+     "year": 2015,
+     "title": "Discriminating Multiple Emotional States from EEG Using a Data-Adaptive, Multiscale Information-Theoretic Approach",
+     "topic": "Emotion and Mood Recognition",
+     "field": "Psychology",
+     "keywords": [
+      "EEG",
+      "emotion recognition",
+      "signal complexity",
+      "multivariate empirical mode decomposition",
+      "multiscale analysis"
+     ]
+    },
+    {
+     "id": "W3194295827",
+     "year": 2021,
+     "title": "Heart Rate Variability in Adults with Sickle Cell Anemia During a Multitasking Field Test",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "sickle cell disease",
+      "heart rate variability",
+      "autonomic nervous system",
+      "parasympathetic activity",
+      "sympathovagal imbalance"
+     ]
+    },
+    {
+     "id": "W1983295923",
+     "year": 2007,
+     "title": "Multiscale Entropy under the Inverse Gaussian Distribution: Analytical Results",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "multiscale entropy",
+      "inverse Gaussian distribution",
+      "heavy-tailed distributions",
+      "1/f noise",
+      "time series complexity"
+     ]
+    },
+    {
+     "id": "W4308428060",
+     "year": 2022,
+     "title": "Sensitivity Estimations in Favor of Using Inter-fractal Angle in Detrended Fluctuation Analysis",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "detrended fluctuation analysis",
+      "respiratory signals",
+      "slow-paced breathing",
+      "posture"
+     ]
+    },
+    {
+     "id": "W4396954404",
+     "year": 2024,
+     "title": "Society of Critical Care Medicine Presidential Address–53rd Annual Congress, January 2024",
+     "topic": "Family and Patient Care in Intensive Care Units",
+     "field": "Health Professions",
+     "keywords": [
+      "Society of Critical Care Medicine",
+      "critical care nursing",
+      "career development",
+      "resource-limited settings",
+      "humanitarian programs"
+     ]
+    },
+    {
+     "id": "W1984272239",
+     "year": 2009,
+     "title": "A CLASSIFICATION METHOD OF DIFFERENT MOTOR IMAGERY TASKS BASED ON FRACTAL FEATURES FOR BRAIN-MACHINE INTERFACE",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "motor imagery classification",
+      "brain-computer interface",
+      "fractal dimension",
+      "detrended fluctuation analysis",
+      "EEG"
+     ]
+    },
+    {
+     "id": "W4406025631",
+     "year": 2025,
+     "title": "Comparison of Entropy Values in EEG of Patients with Juvenile Myoclonic Epilepsy and Healthy Individuals",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "juvenile myoclonic epilepsy",
+      "idiopathic generalized epilepsy",
+      "EEG background activity",
+      "approximate entropy",
+      "multiscale sample entropy"
+     ]
+    },
+    {
+     "id": "W2946667336",
+     "year": 2019,
+     "title": "Complexity-based classification of EEG signal in normal subjects and patients with epilepsy",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "EEG complexity",
+      "fractal analysis",
+      "epilepsy",
+      "seizure detection",
+      "approximate entropy"
+     ]
+    },
+    {
+     "id": "W2943909286",
+     "year": 2018,
+     "title": "Functional analysis of ADHD in children using nonlinear features of EEG signals",
+     "topic": "Attention Deficit Hyperactivity Disorder",
+     "field": "Medicine",
+     "keywords": [
+      "attention deficit hyperactivity disorder",
+      "largest Lyapunov exponent",
+      "approximate entropy",
+      "resting-state EEG",
+      "children"
+     ]
+    },
+    {
+     "id": "W2735439738",
+     "year": 2018,
+     "title": "A moving window approximate entropy in wavelet framework for automatic detection of the onset of epileptic seizures",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "approximate entropy",
+      "sliding window analysis",
+      "wavelet transform",
+      "EEG signals",
+      "epilepsy"
+     ]
+    },
+    {
+     "id": "W7140114646",
+     "year": 2026,
+     "title": "Designing a model to detect beta burst in EEG using nonlinear dynamic features based on machine learning",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "beta bursts",
+      "beta oscillations",
+      "fractal dimension",
+      "wavelet entropy",
+      "sample entropy"
+     ]
+    },
+    {
+     "id": "W3026024073",
+     "year": 2020,
+     "title": "The Crucible of War",
+     "topic": "Medical History and Innovations",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "COVID-19 pandemic",
+      "World War I",
+      "healthcare innovation",
+      "wartime medicine",
+      "triage"
+     ]
+    },
+    {
+     "id": "W4415298309",
+     "year": 2025,
+     "title": "BS02 Developing a human 3D self-organised microvascular model to understand the pathological effect of hyperglycaemia on blood-brain barrier integrity",
+     "topic": "Barrier Structure and Function Studies",
+     "field": "Neuroscience",
+     "keywords": [
+      "hyperglycemia",
+      "blood-brain barrier integrity",
+      "diabetes mellitus",
+      "microfluidics",
+      "endothelial cells"
+     ]
+    },
+    {
+     "id": "W2071366088",
+     "year": 2013,
+     "title": "Suppression of autonomic drive determined by nonlinear HRV analysis in therapeutic hypothermia after cardiac arrest",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "therapeutic hypothermia",
+      "cardiac arrest",
+      "sample entropy",
+      "Poincaré plot",
+      "LF/HF ratio"
+     ]
+    },
+    {
+     "id": "W1525195494",
+     "year": 2015,
+     "title": "Variations of high frequency parameter of heart rate variability following osteopathic manipulative treatment in healthy subjects compared to control group and sham therapy: randomized controlled trial",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "osteopathic manipulative treatment",
+      "heart rate variability",
+      "autonomic nervous system",
+      "parasympathetic activity",
+      "sympathetic activity"
+     ]
+    },
+    {
+     "id": "W2887545858",
+     "year": 2018,
+     "title": "Recognition and Feature Extraction of Motor Imagery EEG Signals Based on Complementary Ensemble Empirical Mode Decomposition",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "motor imagery",
+      "EEG classification",
+      "complementary ensemble empirical mode decomposition",
+      "feature extraction",
+      "Hilbert transform"
+     ]
+    }
+   ]
+  }
+ },
+ "((\"dynamical disease\" OR \"dynamical diseases\") AND (nonlinear OR bifurcation OR bifurcations OR chaos OR chaotic OR oscillation OR oscillations OR \"control system\" OR \"control systems\" OR \"differential equation\" OR \"differential equations\" OR attractor OR attractors OR Glass OR Mackey)) OR ((\"physiological control system\" OR \"physiological control systems\") AND (chaos OR chaotic OR bifurcation OR bifurcations OR oscillation OR oscillations OR \"nonlinear dynamics\")) OR ((\"physiological complexity\" OR \"physiologic complexity\") AND (aging OR ageing OR entropy OR fractal OR multifractal OR multiscale OR \"heart rate\" OR gait OR frailty OR nonlinear OR \"loss of complexity\" OR variability OR \"time series\")) OR \"fractal physiology\" OR \"network physiology\" OR (\"loss of complexity\" AND (aging OR ageing OR frailty OR senescence) AND (physiological OR physiologic OR \"heart rate\" OR gait OR entropy OR fractal OR variability)) OR ((fractal OR fractals OR multifractal OR \"nonlinear dynamics\" OR \"chaos theory\" OR \"deterministic chaos\" OR \"chaotic dynamics\") AND (physiological OR physiologic) AND (aging OR ageing OR disease OR diseases OR health)) OR (\"heart rate variability\" AND (fractal OR multifractal OR \"detrended fluctuation\" OR \"approximate entropy\" OR \"sample entropy\" OR \"multiscale entropy\" OR \"nonlinear dynamics\" OR chaos OR chaotic)) OR (\"detrended fluctuation analysis\" AND (heartbeat OR \"heart rate\" OR gait OR \"stride interval\" OR physiological OR physiologic OR EEG OR \"postural sway\")) OR ((\"multiscale entropy\" OR \"approximate entropy\" OR \"sample entropy\") AND (physiological OR physiologic OR \"heart rate\" OR heartbeat OR gait OR \"postural sway\" OR \"blood pressure\" OR EEG)) OR (\"Mackey-Glass\" AND (physiological OR hematopoiesis OR haematopoiesis OR \"blood cell\" OR respiration OR disease))": {
+  "to1979": {
+   "n": 13,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"fractal physiology\" OR stemmed \"network physiology\" OR (stemmed \"Mackey-Glass\" AND (stemmed \"blood cell\" OR disease OR haematopoiesis OR hematopoiesis OR physiological OR respiration)) OR (stemmed \"detrended fluctuation analysis\" AND (EEG OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR stemmed \"stride interval\" OR gait OR heartbeat OR physiologic OR physiological)) OR (stemmed \"heart rate variability\" AND (stemmed \"approximate entropy\" OR stemmed \"detrended fluctuation\" OR stemmed \"multiscale entropy\" OR stemmed \"nonlinear dynamics\" OR stemmed \"sample entropy\" OR chaos OR chaotic OR fractal OR multifractal)) OR (stemmed \"loss of complexity\" AND (stemmed \"heart rate\" OR entropy OR fractal OR gait OR physiologic OR physiological OR variability) AND (ageing OR aging OR frailty OR senescence)) OR ((EEG OR stemmed \"blood pressure\" OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR gait OR heartbeat OR physiologic OR physiological) AND (stemmed \"approximate entropy\" OR stemmed \"multiscale entropy\" OR stemmed \"sample entropy\")) OR ((Glass OR Mackey OR stemmed \"control system\" OR stemmed \"control systems\" OR stemmed \"differential equation\" OR stemmed \"differential equations\" OR attractor OR attractors OR bifurcation OR bifurcations OR chaos OR chaotic OR nonlinear OR oscillation OR oscillations) AND (stemmed \"dynamical disease\" OR stemmed \"dynamical diseases\")) OR ((stemmed \"chaos theory\" OR stemmed \"chaotic dynamics\" OR stemmed \"deterministic chaos\" OR stemmed \"nonlinear dynamics\" OR fractal OR fractals OR multifractal) AND (ageing OR aging OR disease OR diseases OR health) AND (physiologic OR physiological)) OR ((stemmed \"heart rate\" OR stemmed \"loss of complexity\" OR stemmed \"time series\" OR ageing OR aging OR entropy OR fractal OR frailty OR gait OR multifractal OR multiscale OR nonlinear OR variability) AND (stemmed \"physiologic complexity\" OR stemmed \"physiological complexity\")) OR ((stemmed \"nonlinear dynamics\" OR bifurcation OR bifurcations OR chaos OR chaotic OR oscillation OR oscillations) AND (stemmed \"physiological control system\" OR stemmed \"physiological control systems\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1549451595",
+     "year": 1960,
+     "title": "ELECTROLYTE METABOLISM AND ALDOSTERONE SECRETION IN BENIGN AND MALIGNANT HYPERTENSION",
+     "topic": "Hormonal Regulation and Hypertension",
+     "field": "Medicine",
+     "keywords": [
+      "benign hypertension",
+      "malignant hypertension",
+      "aldosterone secretion",
+      "electrolyte metabolism",
+      "sodium balance"
+     ]
+    },
+    {
+     "id": "W2287577100",
+     "year": 1977,
+     "title": null,
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "fuzzy entropy",
+      "approximate entropy",
+      "sample entropy",
+      "fuzzy set theory"
+     ]
+    },
+    {
+     "id": "W2031753087",
+     "year": 1968,
+     "title": "Fractional Brownian Motions, Fractional Noises and Applications",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "fractional Brownian motion",
+      "fractional noise",
+      "long-range dependence",
+      "Hurst exponent",
+      "self-similar processes"
+     ]
+    },
+    {
+     "id": "W2079721463",
+     "year": 1965,
+     "title": "The Association of Nocturnal Angina Pectoris with Dreaming",
+     "topic": "Heart rate and cardiovascular health",
+     "field": "Medicine",
+     "keywords": [
+      "dreams",
+      "sleep",
+      "chest pain",
+      "angina pectoris",
+      "sleep disorders"
+     ]
+    },
+    {
+     "id": "W2040373134",
+     "year": 1960,
+     "title": "Anaesthesia in the Fowl",
+     "topic": "Veterinary Pharmacology and Anesthesia",
+     "field": "Veterinary",
+     "keywords": [
+      "poultry",
+      "electroconvulsive therapy",
+      "seizure duration",
+      "sample entropy",
+      "EEG"
+     ]
+    },
+    {
+     "id": "W2137295153",
+     "year": 1969,
+     "title": "Non-Parametric Estimation of a Multivariate Probability Density",
+     "topic": "Probability and Statistical Research",
+     "field": "Mathematics",
+     "keywords": [
+      "nonparametric density estimation",
+      "kernel density estimation",
+      "Epanechnikov kernel",
+      "Parzen window",
+      "bivariate density estimation"
+     ]
+    },
+    {
+     "id": "W2030378442",
+     "year": 1966,
+     "title": "The Circus Movement (Entrapped Circuit Wave) Hypothesis and Atrial Flutter",
+     "topic": "Cardiac Arrhythmias and Treatments",
+     "field": "Medicine",
+     "keywords": [
+      "atrial flutter",
+      "cardiac arrhythmia mechanisms",
+      "scyphomedusae",
+      "nerve conduction",
+      "atrial fibrillation"
+     ]
+    },
+    {
+     "id": "W2050788534",
+     "year": 1958,
+     "title": "Myoelastic-Aerodynamic Theory of Voice Production",
+     "topic": "Voice and Speech Disorders",
+     "field": "Medicine",
+     "keywords": [
+      "phonation",
+      "vocal cords",
+      "larynx",
+      "aerodynamic forces",
+      "vocal fold mechanics"
+     ]
+    },
+    {
+     "id": "W2094631910",
+     "year": 1977,
+     "title": "Oscillation and Chaos in Physiological Control Systems",
+     "topic": "Chaos control and synchronization",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "physiological control systems",
+      "limit cycle oscillations",
+      "chaotic dynamics",
+      "aperiodic solutions",
+      "respiratory diseases"
+     ]
+    },
+    {
+     "id": "W2415283135",
+     "year": 1941,
+     "title": "The treatment of subacute bacterial endocarditis",
+     "topic": "Infective Endocarditis Diagnosis and Management",
+     "field": "Medicine",
+     "keywords": [
+      "subacute bacterial endocarditis",
+      "heart rate complexity",
+      "multiscale entropy",
+      "traumatic brain injury",
+      "torso injuries"
+     ]
+    },
+    {
+     "id": "W2036611761",
+     "year": 1979,
+     "title": "Periodic auto-immune hemolytic anemia: An induced dynamical disease",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "Hopf bifurcation",
+      "rabbit model"
+     ]
+    },
+    {
+     "id": "W2616526000",
+     "year": 1979,
+     "title": "Pattern generation in the lobster (Panulirus) stomatogastric ganglion",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "stomatogastric ganglion",
+      "pyloric network",
+      "motor pattern generation",
+      "pyloric dilator neuron",
+      "neuronal bursting"
+     ]
+    },
+    {
+     "id": "W2067288427",
+     "year": 1976,
+     "title": "Possible role of ionic changes in the appearance of arrhythmias",
+     "topic": "Cardiac electrophysiology and arrhythmias",
+     "field": "Medicine",
+     "keywords": [
+      "acute alcohol withdrawal",
+      "cardiac arrhythmias",
+      "QT interval variability",
+      "QT variability index",
+      "approximate entropy"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"fractal physiology\" OR stemmed \"network physiology\" OR (stemmed \"Mackey-Glass\" AND (stemmed \"blood cell\" OR disease OR haematopoiesis OR hematopoiesis OR physiological OR respiration)) OR (stemmed \"detrended fluctuation analysis\" AND (EEG OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR stemmed \"stride interval\" OR gait OR heartbeat OR physiologic OR physiological)) OR (stemmed \"heart rate variability\" AND (stemmed \"approximate entropy\" OR stemmed \"detrended fluctuation\" OR stemmed \"multiscale entropy\" OR stemmed \"nonlinear dynamics\" OR stemmed \"sample entropy\" OR chaos OR chaotic OR fractal OR multifractal)) OR (stemmed \"loss of complexity\" AND (stemmed \"heart rate\" OR entropy OR fractal OR gait OR physiologic OR physiological OR variability) AND (ageing OR aging OR frailty OR senescence)) OR ((EEG OR stemmed \"blood pressure\" OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR gait OR heartbeat OR physiologic OR physiological) AND (stemmed \"approximate entropy\" OR stemmed \"multiscale entropy\" OR stemmed \"sample entropy\")) OR ((Glass OR Mackey OR stemmed \"control system\" OR stemmed \"control systems\" OR stemmed \"differential equation\" OR stemmed \"differential equations\" OR attractor OR attractors OR bifurcation OR bifurcations OR chaos OR chaotic OR nonlinear OR oscillation OR oscillations) AND (stemmed \"dynamical disease\" OR stemmed \"dynamical diseases\")) OR ((stemmed \"chaos theory\" OR stemmed \"chaotic dynamics\" OR stemmed \"deterministic chaos\" OR stemmed \"nonlinear dynamics\" OR fractal OR fractals OR multifractal) AND (ageing OR aging OR disease OR diseases OR health) AND (physiologic OR physiological)) OR ((stemmed \"heart rate\" OR stemmed \"loss of complexity\" OR stemmed \"time series\" OR ageing OR aging OR entropy OR fractal OR frailty OR gait OR multifractal OR multiscale OR nonlinear OR variability) AND (stemmed \"physiologic complexity\" OR stemmed \"physiological complexity\")) OR ((stemmed \"nonlinear dynamics\" OR bifurcation OR bifurcations OR chaos OR chaotic OR oscillation OR oscillations) AND (stemmed \"physiological control system\" OR stemmed \"physiological control systems\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3091258282",
+     "year": 1997,
+     "title": "Extracting Fractal Components from Heart Rate Variability Signals",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "1/f spectra"
+     ]
+    },
+    {
+     "id": "W4300526857",
+     "year": 1997,
+     "title": "Study of the Lyapunov Exponents in Heart Rate Variability Signals",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "Lyapunov exponents",
+      "heart rate variability",
+      "nonlinear dynamics",
+      "chaos",
+      "autonomic nervous system"
+     ]
+    },
+    {
+     "id": "W2119260859",
+     "year": 1999,
+     "title": "Dynamic Behavior of Heart Rate in Ischemic Stroke",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "ischemic stroke",
+      "hemispheric stroke",
+      "brainstem infarction",
+      "medullary infarction"
+     ]
+    },
+    {
+     "id": "W2414174649",
+     "year": 1991,
+     "title": "Neuroimmune Networks: Physiology and Disease",
+     "topic": "Neuroinflammation and Neurodegeneration Mechanisms",
+     "field": "Neuroscience",
+     "keywords": [
+      "neuroimmune interactions",
+      "central nervous system",
+      "neuroinflammation",
+      "neuroimmune network",
+      "neuroimmunological diseases"
+     ]
+    },
+    {
+     "id": "W2066029814",
+     "year": 1994,
+     "title": "Twelve months clinical experience with the Vicon clinical manager",
+     "topic": "Balance, Gait, and Falls Prevention",
+     "field": "Health Professions",
+     "keywords": [
+      "multiple sclerosis",
+      "postural control",
+      "balance disorders",
+      "approximate entropy",
+      "nonlinear analysis"
+     ]
+    },
+    {
+     "id": "W2168179235",
+     "year": 1986,
+     "title": "Technique that works",
+     "topic": "Sepsis Diagnosis and Treatment",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "fractal complexity",
+      "detrended fluctuation analysis",
+      "sepsis",
+      "septic shock"
+     ]
+    },
+    {
+     "id": "W2004910177",
+     "year": 1988,
+     "title": "Fractal Physiology And Nuclear Medicine Scans",
+     "topic": "Medical Imaging Techniques and Applications",
+     "field": "Medicine",
+     "keywords": [
+      "scintigraphy",
+      "liver scintigraphy",
+      "power spectrum",
+      "fractal dimension",
+      "liver parenchyma"
+     ]
+    },
+    {
+     "id": "W2152702278",
+     "year": 1996,
+     "title": "Age-related alterations in the fractal scaling of cardiac interbeat interval dynamics",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "aging",
+      "fractal scaling",
+      "heart rate variability",
+      "long-range correlations",
+      "detrended fluctuation analysis"
+     ]
+    },
+    {
+     "id": "W2074140397",
+     "year": 1994,
+     "title": "Greater signal regularity may indicate increased system isolation",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "signal regularity",
+      "approximate entropy",
+      "system isolation",
+      "biological time series",
+      "chaos"
+     ]
+    },
+    {
+     "id": "W2164088768",
+     "year": 1997,
+     "title": "Effect of age on long-term heart rate variability",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "aging",
+      "spectral power",
+      "fractal dimension",
+      "very low frequency"
+     ]
+    },
+    {
+     "id": "W1929967672",
+     "year": 1995,
+     "title": "On the fractal nature of heart rate variability in humans: effects of respiratory sinus arrhythmia",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "fractal analysis",
+      "respiratory sinus arrhythmia",
+      "tidal volume variability",
+      "RR interval"
+     ]
+    },
+    {
+     "id": "W2032024976",
+     "year": 1995,
+     "title": "Age-related changes in the ‘‘complexity’’ of cardiovascular dynamics: A potential marker of vulnerability to disease",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "cardiovascular aging",
+      "heart rate variability",
+      "blood pressure variability",
+      "nonlinear dynamics",
+      "approximate entropy"
+     ]
+    },
+    {
+     "id": "W200167883",
+     "year": 1995,
+     "title": "Chaos detection methods with application to heart rate variability",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "chaos detection",
+      "heart rate variability",
+      "nonlinear dynamics",
+      "chaos theory"
+     ]
+    },
+    {
+     "id": "W2083593706",
+     "year": 1996,
+     "title": "Fractal Physiology, by James B. Bassingthwaighte, Larry S. Liebovitch, and Bruce J. West and Nonlinear Dynamics and Chaos, by Steven H. Strogatz",
+     "topic": "Mathematical Dynamics and Fractals",
+     "field": "Mathematics",
+     "keywords": [
+      "nonlinear dynamics",
+      "chaos theory",
+      "fractals",
+      "biological systems"
+     ]
+    },
+    {
+     "id": "W2114950753",
+     "year": 1999,
+     "title": "Statistical physics and physiology: Monofractal and multifractal approaches",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate dynamics",
+      "multifractal analysis",
+      "detrended fluctuation analysis",
+      "wavelet analysis",
+      "nonequilibrium fluctuations"
+     ]
+    },
+    {
+     "id": "W2410747840",
+     "year": 1992,
+     "title": "Probing heart rate and blood pressure control mechanisms during graded levels of lower body negative pressure (LBNP).",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "lower body negative pressure",
+      "heart rate variability",
+      "systolic blood pressure variability",
+      "fractal dimension",
+      "cardiovascular deconditioning"
+     ]
+    },
+    {
+     "id": "W2324544904",
+     "year": 1992,
+     "title": "PSYCHOPHARMACOLOGY AND SUCCESSFUL CEREBRAL AGING",
+     "topic": "Dementia and Cognitive Impairment Research",
+     "field": "Medicine",
+     "keywords": [
+      "brain aging",
+      "theories of aging",
+      "dementia",
+      "cognitive decline",
+      "nootropic drugs"
+     ]
+    },
+    {
+     "id": "W2138126396",
+     "year": 1994,
+     "title": "Temporal heterogeneity of the blood flow velocity at the middle cerebral artery in the normal human characterized by fractal analysis",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "middle cerebral artery",
+      "blood flow velocity",
+      "temporal heterogeneity",
+      "fractal dimension",
+      "temporal correlation"
+     ]
+    },
+    {
+     "id": "W2408813598",
+     "year": 1994,
+     "title": "Effect of 28-day head-down bed rest with countermeasures on heart rate variability during LBNP.",
+     "topic": "Spaceflight effects on biology",
+     "field": "Medicine",
+     "keywords": [
+      "head-down bed rest",
+      "lower body negative pressure",
+      "resistance training",
+      "countermeasures",
+      "cardiovascular deconditioning"
+     ]
+    },
+    {
+     "id": "W1906818985",
+     "year": 1994,
+     "title": "Sympathetic and parasympathetic indicators of heart rate control at altitude studied by spectral analysis",
+     "topic": "High Altitude and Hypoxia",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "high-altitude adaptation",
+      "heart rate variability",
+      "sympathetic nervous system",
+      "parasympathetic nervous system",
+      "propranolol"
+     ]
+    },
+    {
+     "id": "W1989116535",
+     "year": 1995,
+     "title": "Fractal dimension predicts arrhythmia recurrence in patients being treated for life-threatening ventricular arrhythmias",
+     "topic": "Cardiac electrophysiology and arrhythmias",
+     "field": "Medicine",
+     "keywords": [
+      "fractal dimension",
+      "ventricular arrhythmia recurrence",
+      "life-threatening ventricular arrhythmias",
+      "premature ventricular contractions",
+      "ventricular tachycardia"
+     ]
+    },
+    {
+     "id": "W2049619032",
+     "year": 1998,
+     "title": "RELIEF OF CHRONIC PAIN INCREASES HEART RATE VARIABILITY",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "chronic pain",
+      "analgesia",
+      "heart rate variability",
+      "caudal epidural injection",
+      "bupivacaine"
+     ]
+    },
+    {
+     "id": "W939724189",
+     "year": 1998,
+     "title": "Fractal Dimension Analysis of Heart Rate Variability with Left Ventricular Assist Device",
+     "topic": "Mechanical Circulatory Support Devices",
+     "field": "Engineering",
+     "keywords": [
+      "left ventricular assist device",
+      "heart rate variability",
+      "fractal dimension",
+      "hemodynamic stability",
+      "box-counting method"
+     ]
+    },
+    {
+     "id": "W38672948",
+     "year": 1999,
+     "title": "The Case of the Falling Man: Bergson and Chaos Theory",
+     "topic": "Philosophical and Theoretical Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Henri Bergson",
+      "Le Rire",
+      "laughter",
+      "chaos theory",
+      "philosophy of science"
+     ]
+    },
+    {
+     "id": "W2221831393",
+     "year": 1995,
+     "title": "Quantification of scaling exponents and crossover phenomena in nonstationary heartbeat time series",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "long-range correlations",
+      "scaling exponents",
+      "crossover phenomena",
+      "detrended fluctuation analysis"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"fractal physiology\" OR stemmed \"network physiology\" OR (stemmed \"Mackey-Glass\" AND (stemmed \"blood cell\" OR disease OR haematopoiesis OR hematopoiesis OR physiological OR respiration)) OR (stemmed \"detrended fluctuation analysis\" AND (EEG OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR stemmed \"stride interval\" OR gait OR heartbeat OR physiologic OR physiological)) OR (stemmed \"heart rate variability\" AND (stemmed \"approximate entropy\" OR stemmed \"detrended fluctuation\" OR stemmed \"multiscale entropy\" OR stemmed \"nonlinear dynamics\" OR stemmed \"sample entropy\" OR chaos OR chaotic OR fractal OR multifractal)) OR (stemmed \"loss of complexity\" AND (stemmed \"heart rate\" OR entropy OR fractal OR gait OR physiologic OR physiological OR variability) AND (ageing OR aging OR frailty OR senescence)) OR ((EEG OR stemmed \"blood pressure\" OR stemmed \"heart rate\" OR stemmed \"postural sway\" OR gait OR heartbeat OR physiologic OR physiological) AND (stemmed \"approximate entropy\" OR stemmed \"multiscale entropy\" OR stemmed \"sample entropy\")) OR ((Glass OR Mackey OR stemmed \"control system\" OR stemmed \"control systems\" OR stemmed \"differential equation\" OR stemmed \"differential equations\" OR attractor OR attractors OR bifurcation OR bifurcations OR chaos OR chaotic OR nonlinear OR oscillation OR oscillations) AND (stemmed \"dynamical disease\" OR stemmed \"dynamical diseases\")) OR ((stemmed \"chaos theory\" OR stemmed \"chaotic dynamics\" OR stemmed \"deterministic chaos\" OR stemmed \"nonlinear dynamics\" OR fractal OR fractals OR multifractal) AND (ageing OR aging OR disease OR diseases OR health) AND (physiologic OR physiological)) OR ((stemmed \"heart rate\" OR stemmed \"loss of complexity\" OR stemmed \"time series\" OR ageing OR aging OR entropy OR fractal OR frailty OR gait OR multifractal OR multiscale OR nonlinear OR variability) AND (stemmed \"physiologic complexity\" OR stemmed \"physiological complexity\")) OR ((stemmed \"nonlinear dynamics\" OR bifurcation OR bifurcations OR chaos OR chaotic OR oscillation OR oscillations) AND (stemmed \"physiological control system\" OR stemmed \"physiological control systems\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W290460278",
+     "year": 2015,
+     "title": "Computational Neuroengineering Approaches to Characterise Cognitive Activity in EEG Data",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "EEG",
+      "cognitive activity",
+      "complex network analysis",
+      "brain networks",
+      "graph mining"
+     ]
+    },
+    {
+     "id": "W1991948263",
+     "year": 2012,
+     "title": "The influence of pathologies upon sensory perception and sensory coordination in children with developmental dyslexia and learning disorders: A unified theory of developmental dyslexia",
+     "topic": "Reading and Literacy Development",
+     "field": "Psychology",
+     "keywords": [
+      "developmental dyslexia",
+      "learning disabilities",
+      "autism spectrum disorder",
+      "sensory perception",
+      "phonological theory"
+     ]
+    },
+    {
+     "id": "W2137478377",
+     "year": 2001,
+     "title": "EEG complexity as a measure of depth of anesthesia for patients",
+     "topic": "Anesthesia and Sedative Agents",
+     "field": "Medicine",
+     "keywords": [
+      "depth of anesthesia",
+      "EEG complexity",
+      "Lempel-Ziv complexity",
+      "general anesthesia",
+      "sevoflurane"
+     ]
+    },
+    {
+     "id": "W4412087616",
+     "year": 2025,
+     "title": "Multidomain Connectivity as a Marker of HIIT-Induced Adaptation in Elite Youth Soccer Players: A Correlational Mapping Approach",
+     "topic": "Sports Performance and Training",
+     "field": "Medicine",
+     "keywords": [
+      "high-intensity interval training",
+      "youth football players",
+      "network physiology",
+      "cardiorespiratory fitness",
+      "brain-derived neurotrophic factor"
+     ]
+    },
+    {
+     "id": "W2592783107",
+     "year": 2017,
+     "title": "Asymmetric acceleration/deceleration dynamics in heart rate variability",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "serial correlation",
+      "detrended fluctuation analysis",
+      "Hurst exponent",
+      "congestive heart failure"
+     ]
+    },
+    {
+     "id": "W2792689897",
+     "year": 2018,
+     "title": "Understanding Irregularity Characteristics of Short-Term HRV Signals Using Sample Entropy Profile",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "sample entropy",
+      "heart rate variability",
+      "tolerance parameter",
+      "regularity analysis",
+      "arrhythmia classification"
+     ]
+    },
+    {
+     "id": "W7139255215",
+     "year": 2003,
+     "title": "Assessment of the impact of an alternating magnetic field on selected cardiac parameters : preliminary coverage",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "alternating magnetic field",
+      "heart rate variability",
+      "phonocardiography",
+      "electrocardiogram",
+      "fractal scaling exponent"
+     ]
+    },
+    {
+     "id": "W1846350432",
+     "year": 2012,
+     "title": "Cardiorespiratory synchronisation in infants during sleep",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "cardiorespiratory coupling",
+      "infants",
+      "sleep",
+      "sleep-disordered breathing",
+      "central sleep apnea"
+     ]
+    },
+    {
+     "id": "W4211022724",
+     "year": 2021,
+     "title": "A Local-Feedback-Global-Cascade Model for Hierarchical l Heart Rate Variability in Healthy Humans",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "heart rate variability",
+      "hierarchy",
+      "defect dynamics",
+      "discrete scale invariance",
+      "cardiovascular dynamics"
+     ]
+    },
+    {
+     "id": "W2267653472",
+     "year": 2015,
+     "title": "Discriminating Multiple Emotional States from EEG Using a Data-Adaptive, Multiscale Information-Theoretic Approach",
+     "topic": "Emotion and Mood Recognition",
+     "field": "Psychology",
+     "keywords": [
+      "EEG",
+      "emotion recognition",
+      "signal complexity",
+      "multivariate empirical mode decomposition",
+      "multiscale analysis"
+     ]
+    },
+    {
+     "id": "W3194295827",
+     "year": 2021,
+     "title": "Heart Rate Variability in Adults with Sickle Cell Anemia During a Multitasking Field Test",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "sickle cell disease",
+      "heart rate variability",
+      "autonomic nervous system",
+      "parasympathetic activity",
+      "sympathovagal imbalance"
+     ]
+    },
+    {
+     "id": "W1983295923",
+     "year": 2007,
+     "title": "Multiscale Entropy under the Inverse Gaussian Distribution: Analytical Results",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "multiscale entropy",
+      "inverse Gaussian distribution",
+      "heavy-tailed distributions",
+      "1/f noise",
+      "time series complexity"
+     ]
+    },
+    {
+     "id": "W4308428060",
+     "year": 2022,
+     "title": "Sensitivity Estimations in Favor of Using Inter-fractal Angle in Detrended Fluctuation Analysis",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "detrended fluctuation analysis",
+      "respiratory signals",
+      "slow-paced breathing",
+      "posture"
+     ]
+    },
+    {
+     "id": "W1984272239",
+     "year": 2009,
+     "title": "A CLASSIFICATION METHOD OF DIFFERENT MOTOR IMAGERY TASKS BASED ON FRACTAL FEATURES FOR BRAIN-MACHINE INTERFACE",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "motor imagery classification",
+      "brain-computer interface",
+      "fractal dimension",
+      "detrended fluctuation analysis",
+      "EEG"
+     ]
+    },
+    {
+     "id": "W4406025631",
+     "year": 2025,
+     "title": "Comparison of Entropy Values in EEG of Patients with Juvenile Myoclonic Epilepsy and Healthy Individuals",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "juvenile myoclonic epilepsy",
+      "idiopathic generalized epilepsy",
+      "EEG background activity",
+      "approximate entropy",
+      "multiscale sample entropy"
+     ]
+    },
+    {
+     "id": "W2946667336",
+     "year": 2019,
+     "title": "Complexity-based classification of EEG signal in normal subjects and patients with epilepsy",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "EEG complexity",
+      "fractal analysis",
+      "epilepsy",
+      "seizure detection",
+      "approximate entropy"
+     ]
+    },
+    {
+     "id": "W2943909286",
+     "year": 2018,
+     "title": "Functional analysis of ADHD in children using nonlinear features of EEG signals",
+     "topic": "Attention Deficit Hyperactivity Disorder",
+     "field": "Medicine",
+     "keywords": [
+      "attention deficit hyperactivity disorder",
+      "largest Lyapunov exponent",
+      "approximate entropy",
+      "resting-state EEG",
+      "children"
+     ]
+    },
+    {
+     "id": "W2735439738",
+     "year": 2018,
+     "title": "A moving window approximate entropy in wavelet framework for automatic detection of the onset of epileptic seizures",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "approximate entropy",
+      "sliding window analysis",
+      "wavelet transform",
+      "EEG signals",
+      "epilepsy"
+     ]
+    },
+    {
+     "id": "W7140114646",
+     "year": 2026,
+     "title": "Designing a model to detect beta burst in EEG using nonlinear dynamic features based on machine learning",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "beta bursts",
+      "beta oscillations",
+      "fractal dimension",
+      "wavelet entropy",
+      "sample entropy"
+     ]
+    },
+    {
+     "id": "W4415298309",
+     "year": 2025,
+     "title": "BS02 Developing a human 3D self-organised microvascular model to understand the pathological effect of hyperglycaemia on blood-brain barrier integrity",
+     "topic": "Barrier Structure and Function Studies",
+     "field": "Neuroscience",
+     "keywords": [
+      "hyperglycemia",
+      "blood-brain barrier integrity",
+      "diabetes mellitus",
+      "microfluidics",
+      "endothelial cells"
+     ]
+    },
+    {
+     "id": "W2071366088",
+     "year": 2013,
+     "title": "Suppression of autonomic drive determined by nonlinear HRV analysis in therapeutic hypothermia after cardiac arrest",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "therapeutic hypothermia",
+      "cardiac arrest",
+      "sample entropy",
+      "Poincaré plot",
+      "LF/HF ratio"
+     ]
+    },
+    {
+     "id": "W1525195494",
+     "year": 2015,
+     "title": "Variations of high frequency parameter of heart rate variability following osteopathic manipulative treatment in healthy subjects compared to control group and sham therapy: randomized controlled trial",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "osteopathic manipulative treatment",
+      "heart rate variability",
+      "autonomic nervous system",
+      "parasympathetic activity",
+      "sympathetic activity"
+     ]
+    },
+    {
+     "id": "W2887545858",
+     "year": 2018,
+     "title": "Recognition and Feature Extraction of Motor Imagery EEG Signals Based on Complementary Ensemble Empirical Mode Decomposition",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "motor imagery",
+      "EEG classification",
+      "complementary ensemble empirical mode decomposition",
+      "feature extraction",
+      "Hilbert transform"
+     ]
+    },
+    {
+     "id": "W2282112474",
+     "year": 2013,
+     "title": "Continuous Glucose Monitoring and Tight Glycaemic Control in Critically Ill Patients",
+     "topic": "Hyperglycemia and glycemic control in critically ill and hospitalized patients",
+     "field": "Medicine",
+     "keywords": [
+      "continuous glucose monitoring",
+      "tight glycemic control",
+      "critically ill patients",
+      "hyperglycemia",
+      "hypoglycemia"
+     ]
+    },
+    {
+     "id": "W2094523611",
+     "year": 2009,
+     "title": "An Extra-Systole Arrhythmia Lowers the Scaling Exponent: DFA as a Beneficial Biomedical Tool",
+     "topic": "Heart Rate Variability and Autonomic Control",
+     "field": "Medicine",
+     "keywords": [
+      "detrended fluctuation analysis",
+      "scaling exponents",
+      "premature ventricular contractions",
+      "heart rate variability",
+      "cardiac alternans"
+     ]
+    }
+   ]
+  }
+ }
+}

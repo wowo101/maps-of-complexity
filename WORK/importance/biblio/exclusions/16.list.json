@@ -1,0 +1,72 @@
+{
+ "query": "\"Bayesian brain\" OR \"probabilistic population code\" OR \"probabilistic population codes\" OR \"Helmholtz machine\" OR (\"Bayesian observer\" AND (perception OR perceptual OR psychophysics)) OR ((\"cue integration\" OR \"cue combination\") AND (Bayesian OR optimal OR reliability OR \"maximum likelihood\" OR multisensory)) OR (Bayesian AND sensorimotor)",
+ "years": [
+  1992
+ ],
+ "works": [
+  {
+   "id": "W1756516444",
+   "year": 1992,
+   "title": "Linear discriminants and image quality",
+   "topic": "Image and Video Quality Assessment",
+   "subfield": "Computer Vision and Pattern Recognition",
+   "field": "Computer Science",
+   "top10": true,
+   "keywords": [
+    "image quality assessment",
+    "linear discriminant function",
+    "Hotelling observer",
+    "ideal observer",
+    "figure of merit"
+   ]
+  },
+  {
+   "id": "W2117863806",
+   "year": 1992,
+   "title": "Effect of random background inhomogeneity on observer detection performance",
+   "topic": "Visual perception and processing mechanisms",
+   "subfield": "Cognitive Neuroscience",
+   "field": "Neuroscience",
+   "top10": false,
+   "keywords": [
+    "signal detection",
+    "inhomogeneous background",
+    "human visual performance",
+    "ideal observer",
+    "Hotelling observer"
+   ]
+  },
+  {
+   "id": "W4321261938",
+   "year": 1992,
+   "title": "Efficiency of human observers relative to linear-discriminant models",
+   "topic": "Visual perception and processing mechanisms",
+   "subfield": "Cognitive Neuroscience",
+   "field": "Neuroscience",
+   "top10": false,
+   "keywords": [
+    "linear discriminant model",
+    "Hotelling observer",
+    "Bayesian ideal observer",
+    "detectability index",
+    "human visual performance"
+   ]
+  },
+  {
+   "id": "W4321262844",
+   "year": 1992,
+   "title": "Combining multiple cues to spatial location",
+   "topic": "Visual perception and processing mechanisms",
+   "subfield": "Cognitive Neuroscience",
+   "field": "Neuroscience",
+   "top10": false,
+   "keywords": [
+    "cue combination",
+    "depth perception",
+    "edge cues",
+    "cue reliability",
+    "cue weighting"
+   ]
+  }
+ ]
+}

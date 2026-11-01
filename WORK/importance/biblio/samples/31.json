@@ -1,0 +1,2132 @@
+{
+ "\"evolutionary game theory\" OR \"evolutionary game\" OR \"evolutionarily stable strategy\" OR \"evolutionarily stable strategies\" OR \"replicator dynamics\" OR \"evolution of cooperation\" OR \"hawk-dove\"": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"evolution of cooperation\" OR stemmed \"evolutionarily stable strategies\" OR stemmed \"evolutionarily stable strategy\" OR stemmed \"evolutionary game theory\" OR stemmed \"evolutionary game\" OR stemmed \"hawk-dove\" OR stemmed \"replicator dynamics\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2014359390",
+     "year": 1973,
+     "title": "Comparison of Wallace, Nixon, and Humphrey Supporters along Certain Demographic, Attitudinal, and Value-System Dimensions",
+     "topic": "Electoral Systems and Political Participation",
+     "field": "Social Sciences",
+     "keywords": [
+      "presidential candidates",
+      "voter attitudes",
+      "terminal values",
+      "Rokeach Value Survey",
+      "demographic factors"
+     ]
+    },
+    {
+     "id": "W2015676594",
+     "year": 1978,
+     "title": "Tree frog choruses: A mixed evolutionarily stable strategy?",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "tree frogs",
+      "mixed strategies",
+      "population diversity",
+      "environmental variability"
+     ]
+    },
+    {
+     "id": "W2018152301",
+     "year": 1977,
+     "title": "Stable equilibrium strategies and penalty functions in a game of attrition",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "animal conflict",
+      "penalty method",
+      "display time",
+      "cost function"
+     ]
+    },
+    {
+     "id": "W2028798910",
+     "year": 1978,
+     "title": "Evolutionary stable strategies and game dynamics",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "matrix games",
+      "game dynamics",
+      "reproductive rate",
+      "nonlinear differential equations"
+     ]
+    },
+    {
+     "id": "W2151883928",
+     "year": 1978,
+     "title": "In defence of models",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "game theory",
+      "population biology",
+      "genetic variation",
+      "population diversity"
+     ]
+    },
+    {
+     "id": "W2069178265",
+     "year": 1978,
+     "title": "Can America compete in the world auto market?",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "automobile market",
+      "bifurcation diagrams",
+      "design standards",
+      "replicator dynamics",
+      "market competition"
+     ]
+    },
+    {
+     "id": "W2047462653",
+     "year": 1974,
+     "title": "Random temporal variation in selection intensities: Case of large population size",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolution of cooperation",
+      "fixation probability",
+      "multiplayer games",
+      "social dilemmas",
+      "large population size"
+     ]
+    },
+    {
+     "id": "W2055618707",
+     "year": 1978,
+     "title": "A generalized war of attrition",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "war of attrition",
+      "animal conflict",
+      "evolutionarily stable strategy",
+      "contest duration",
+      "injuries"
+     ]
+    },
+    {
+     "id": "W2746139556",
+     "year": 1979,
+     "title": "",
+     "topic": "Action Observation and Synchronization",
+     "field": "Psychology",
+     "keywords": [
+      "language evolution",
+      "face-to-face communication",
+      "embodied interaction",
+      "multimodal interaction",
+      "evolutionarily stable strategy"
+     ]
+    },
+    {
+     "id": "W2037584321",
+     "year": 1978,
+     "title": "Random evolutionarily stable strategies",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "competitive equilibrium",
+      "Mendelian genetics",
+      "population dynamics",
+      "genetic dynamics"
+     ]
+    },
+    {
+     "id": "W2067156069",
+     "year": 1978,
+     "title": "On the indeterminacy of interest rates and wages with perfect foresight",
+     "topic": "Economic theories and models",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "perfect foresight",
+      "indeterminacy",
+      "interest rates",
+      "wages",
+      "market selection"
+     ]
+    },
+    {
+     "id": "W2160143828",
+     "year": 1977,
+     "title": "Some observations on the evolution of reproductive rate and competitive ability in flowering plants",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "flowering phenology",
+      "climate change",
+      "light competition",
+      "size-asymmetric competition",
+      "energy allocation"
+     ]
+    },
+    {
+     "id": "W2123497865",
+     "year": 1914,
+     "title": "(1) Proceedings of the Aristotelian Society (2) Encyclopædia of the Philosophical Sciences (3) Evolution by Cooperation (4) The Science of the Sciences (5) Probleme der Entwicklung des Geistes (6) Naturphilosophische Plaudereien",
+     "topic": "Philosophy, Science, and History",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "generalization",
+      "philosophy of science",
+      "natural philosophy",
+      "inductive method",
+      "Aristotelian Society"
+     ]
+    },
+    {
+     "id": "W4254822677",
+     "year": 1954,
+     "title": "Television eye is firewatcher",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "joint forest management",
+      "forest resource use",
+      "illegal logging",
+      "evolutionarily stable strategy",
+      "Nash equilibrium"
+     ]
+    },
+    {
+     "id": "W2076907514",
+     "year": 1978,
+     "title": "An evolutionary optimization principle",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "evolutionary optimization",
+      "density dependence",
+      "population size",
+      "differential equation model"
+     ]
+    },
+    {
+     "id": "W1987073414",
+     "year": 1978,
+     "title": "An evaluation of Maynard Smith's models of sexual strategies",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "sexual strategies",
+      "game theory",
+      "population biology",
+      "genetic variation"
+     ]
+    },
+    {
+     "id": "W2069380001",
+     "year": 1979,
+     "title": "Putting the diluting effect into inclusive fitness",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "inclusive fitness",
+      "replicator equation",
+      "evolutionary stability",
+      "Nash equilibrium",
+      "interior equilibria"
+     ]
+    },
+    {
+     "id": "W4247856602",
+     "year": 1975,
+     "title": "Editorial board",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolution of cooperation",
+      "social networks",
+      "gossip",
+      "indirect reciprocity",
+      "sanctioning"
+     ]
+    },
+    {
+     "id": "W1999663998",
+     "year": 1979,
+     "title": "Models of parent-offspring conflict. III. Intra-brood conflict",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "parent-offspring conflict",
+      "sibling competition",
+      "solicitation",
+      "evolutionarily stable strategy",
+      "resource allocation"
+     ]
+    },
+    {
+     "id": "W2105973197",
+     "year": 1974,
+     "title": "The theory of games and the evolution of animal conflicts",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "animal conflict",
+      "evolution of behavior",
+      "game theory",
+      "evolutionarily stable strategy",
+      "display devices"
+     ]
+    },
+    {
+     "id": "W7211501347",
+     "year": 1969,
+     "title": "UA12/2/1 College Heights Herald, Vol. 49, No. 9",
+     "topic": "Journalism and Media Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "homecoming queen",
+      "Nixon administration",
+      "Sigma Alpha Epsilon",
+      "Sigma Chi",
+      "intramural sports"
+     ]
+    },
+    {
+     "id": "W2053524321",
+     "year": 1979,
+     "title": "On evolutionarily stable strategies in populations with subpopulations having isolated strategy repertoires",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "subpopulations",
+      "mixed strategies",
+      "population structure"
+     ]
+    },
+    {
+     "id": "W2078475358",
+     "year": 1979,
+     "title": "An evolutionarily stable strategy approach to indiscriminate spite",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "spite",
+      "evolutionarily stable strategy",
+      "kin selection",
+      "relatedness",
+      "resource competition"
+     ]
+    },
+    {
+     "id": "W2028993519",
+     "year": 1978,
+     "title": "Cheating in evolutionary games",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "cheating strategies",
+      "evolutionary game theory",
+      "evolutionarily stable strategy",
+      "transient evolution",
+      "orthogenesis"
+     ]
+    },
+    {
+     "id": "W2037461446",
+     "year": 1978,
+     "title": "An ESS for the sex ratio in animals, with particular reference to the social hymenoptera",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "sex ratio",
+      "social Hymenoptera",
+      "investment rate",
+      "haplodiploidy"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"evolution of cooperation\" OR stemmed \"evolutionarily stable strategies\" OR stemmed \"evolutionarily stable strategy\" OR stemmed \"evolutionary game theory\" OR stemmed \"evolutionary game\" OR stemmed \"hawk-dove\" OR stemmed \"replicator dynamics\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2015490765",
+     "year": 1996,
+     "title": "Weibull, Jorgen W. Evolutionary Game Theory. Cambridge MA: MIT Press, 1995, 265 pp., $@@‐@@30.00",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionary game theory",
+      "game theory",
+      "evolution of cooperation",
+      "natural selection",
+      "animal behavior"
+     ]
+    },
+    {
+     "id": "W2900100643",
+     "year": 1990,
+     "title": "The Gulf Cooperation Council: trends, concepts and dynamics of international regional organization",
+     "topic": "Middle East and Rwanda Conflicts",
+     "field": "Social Sciences",
+     "keywords": [
+      "Gulf Cooperation Council",
+      "regionalism",
+      "regional integration",
+      "Arab unity",
+      "Gulf region"
+     ]
+    },
+    {
+     "id": "W2331491097",
+     "year": 1994,
+     "title": "A Differential Model for a 2x2-Evolutionary Game Dynamics",
+     "topic": "Game Theory and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "evolutionary game theory",
+      "differential games",
+      "non-zero-sum games",
+      "Nash equilibrium",
+      "feedback control"
+     ]
+    },
+    {
+     "id": "W2075050898",
+     "year": 1988,
+     "title": "A general principle for the allocation of limited resources",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "resource allocation",
+      "evolutionarily stable strategy",
+      "proportional allocation",
+      "packaging strategy",
+      "matching rules"
+     ]
+    },
+    {
+     "id": "W2029560952",
+     "year": 1993,
+     "title": "Emergent Constraints Condition the Action of Ultimate Causes",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "variable environments",
+      "local stability analysis",
+      "evolutionarily stable strategy",
+      "individual learning",
+      "blended learning"
+     ]
+    },
+    {
+     "id": "W2061628416",
+     "year": 1997,
+     "title": "Recognition and the evolution of distinctive signatures: when does it pay to reveal identity?",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "recognition",
+      "evolutionarily stable strategy",
+      "identity cues",
+      "kin recognition",
+      "social insect colonies"
+     ]
+    },
+    {
+     "id": "W2025754717",
+     "year": 1986,
+     "title": "Evolution of sex ratios in social hymenoptera: Consequences of finite brood size",
+     "topic": "Insect and Arachnid Ecology and Behavior",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "sex ratio",
+      "social Hymenoptera",
+      "local mate competition",
+      "evolutionarily stable strategy",
+      "inbreeding"
+     ]
+    },
+    {
+     "id": "W2070554977",
+     "year": 1994,
+     "title": "The Hawk?Dove game revisited: Effects of continuous variation in resource-holding potential on the frequency of escalation",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "hawk-dove game",
+      "resource holding potential",
+      "evolutionarily stable strategy",
+      "contest theory",
+      "gamma distribution"
+     ]
+    },
+    {
+     "id": "W2010194382",
+     "year": 1992,
+     "title": "Does frequency-dependent selection optimize fitness?",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "frequency-dependent selection",
+      "inclusive fitness",
+      "evolutionarily stable strategy",
+      "fitness maximization",
+      "game theory"
+     ]
+    },
+    {
+     "id": "W2024096286",
+     "year": 1988,
+     "title": "Bibliography on the Evolution of Cooperation",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolution of cooperation",
+      "cooperation",
+      "social evolution",
+      "game theory",
+      "prisoner's dilemma"
+     ]
+    },
+    {
+     "id": "W3121586333",
+     "year": 1997,
+     "title": "Dynamic stability in symmetric extensive form games",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "dynamic stability",
+      "replicator dynamics",
+      "local asymptotic stability",
+      "backward induction",
+      "evolutionary game theory"
+     ]
+    },
+    {
+     "id": "W2497104388",
+     "year": 1996,
+     "title": "Basic Dynamic Analysis",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "replicator dynamics",
+      "evolutionary game theory",
+      "Darwinian selection",
+      "stable outcomes",
+      "iterated prisoner's dilemma"
+     ]
+    },
+    {
+     "id": "W2146156449",
+     "year": 1985,
+     "title": "Of Hawks, Doves, and Owls: Michael Howard and Strategic Policy",
+     "topic": "International Relations and Foreign Policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "Michael Howard",
+      "strategic policy",
+      "international relations theory",
+      "strategic stability",
+      "causes of war"
+     ]
+    },
+    {
+     "id": "W2002040262",
+     "year": 1991,
+     "title": "On the relation between the instability of ESS in discrete dynamics and segregation distortion",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "segregation distortion",
+      "non-Mendelian segregation",
+      "evolutionary game dynamics",
+      "discrete dynamical systems"
+     ]
+    },
+    {
+     "id": "W2064744666",
+     "year": 1989,
+     "title": "A game model for the daily activity schedule of the male butterfly",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "daily activity schedule",
+      "game-theoretic model",
+      "mating success",
+      "capture efficiency",
+      "female emergence"
+     ]
+    },
+    {
+     "id": "W4249255405",
+     "year": 1989,
+     "title": "Editorial Board",
+     "topic": "Game Theory and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "rationalizability",
+      "limit points",
+      "strictly dominated strategies",
+      "selection dynamics",
+      "demographic change"
+     ]
+    },
+    {
+     "id": "W2071180013",
+     "year": 1985,
+     "title": "Agent Replication Dynamics in a Long Incubation Period Model of Mouse Scrapie",
+     "topic": "Prion Diseases and Protein Misfolding",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "long incubation period",
+      "intracerebral infection",
+      "peritoneal infection",
+      "spleen",
+      "brain"
+     ]
+    },
+    {
+     "id": "W2057333629",
+     "year": 1993,
+     "title": "Environmental Effects on Fitness-sets Shape and Evolutionarily Stable Strategies",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "life-history traits",
+      "environmental quality",
+      "resource levels",
+      "evolutionarily stable strategy",
+      "genetic variation"
+     ]
+    },
+    {
+     "id": "W43782677",
+     "year": 1998,
+     "title": "MODELLING NOISY PLAYERS. Part I: The Theoretical Framework",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionary game theory",
+      "imitation",
+      "social learning",
+      "risk aversion",
+      "expected payoff"
+     ]
+    },
+    {
+     "id": "W2316650537",
+     "year": 1994,
+     "title": "Aboriginal overkill",
+     "topic": "Wildlife Ecology and Conservation",
+     "field": "Environmental Science",
+     "keywords": [
+      "cooperative hunting",
+      "optimal foraging theory",
+      "European diseases",
+      "carnivore predation",
+      "fire ecology"
+     ]
+    },
+    {
+     "id": "W2020967439",
+     "year": 1993,
+     "title": "Assessment of expected performance and Zahavi's notion of signal",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "costly signaling",
+      "honest signaling",
+      "Zahavi",
+      "evolutionarily stable strategy",
+      "biological signals"
+     ]
+    },
+    {
+     "id": "W2009531738",
+     "year": 1981,
+     "title": "On the applicability of game theory to evolution: A response",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "game theory",
+      "population biology",
+      "genetic variation",
+      "population diversity"
+     ]
+    },
+    {
+     "id": "W2107973555",
+     "year": 1996,
+     "title": "Genetic versus phenotypic models of selection: can genetics be neglected in a long-term perspective?",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "long-term evolution",
+      "evolutionary game theory",
+      "genetic constraints",
+      "evolutionary stability",
+      "Nash equilibrium"
+     ]
+    },
+    {
+     "id": "W2747780404",
+     "year": 1998,
+     "title": "Enforcement and the Evolution of Cooperation",
+     "topic": "International Relations and Foreign Policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "enforcement",
+      "international cooperation",
+      "institutionalism",
+      "new institutionalism",
+      "prisoner's dilemma"
+     ]
+    },
+    {
+     "id": "W2032935672",
+     "year": 1988,
+     "title": "Cooperative societies in three- dimensional space: On the origins of aggregations, flocks, and schools, with special reference to dolphins and fish",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "cooperative behavior",
+      "animal aggregation",
+      "school education",
+      "flocking",
+      "evolution of cooperation"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"evolution of cooperation\" OR stemmed \"evolutionarily stable strategies\" OR stemmed \"evolutionarily stable strategy\" OR stemmed \"evolutionary game theory\" OR stemmed \"evolutionary game\" OR stemmed \"hawk-dove\" OR stemmed \"replicator dynamics\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4392386367",
+     "year": 2024,
+     "title": "Promoting the Sustainable Development of Power Construction Projects through Stakeholder Participant Mechanisms: An Evolutionary Game Analysis",
+     "topic": "Renewable energy and sustainable power systems",
+     "field": "Energy",
+     "keywords": [
+      "sustainable development",
+      "stakeholder engagement",
+      "evolutionary game theory",
+      "government regulation",
+      "power grid companies"
+     ]
+    },
+    {
+     "id": "W4394905283",
+     "year": 2000,
+     "title": "les fondements philosophiques du paradigme évolutionniste en économie",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "evolutionary economics",
+      "philosophy of economics",
+      "biological metaphors",
+      "evolutionary game theory",
+      "social cooperation"
+     ]
+    },
+    {
+     "id": "W4416626868",
+     "year": 2025,
+     "title": "Public adoption of open government data: A game theoretical approach",
+     "topic": "E-Government and Public Services",
+     "field": "Social Sciences",
+     "keywords": [
+      "open government data",
+      "public trust",
+      "trust repair",
+      "evolutionary game model",
+      "government-public interaction"
+     ]
+    },
+    {
+     "id": "W4255602665",
+     "year": 2012,
+     "title": "About the Authors",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "regret",
+      "purchase decision",
+      "price and availability",
+      "dynamic decision making",
+      "adversarial games"
+     ]
+    },
+    {
+     "id": "W2145879521",
+     "year": 2009,
+     "title": "On the Truly Noncooperative Game of Life on Earth: In Search of the Unity of Nature & Evolutionary Stable Strategy",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "non-cooperative game",
+      "evolutionarily stable strategy",
+      "sustainable economic development",
+      "long-term human survival",
+      "axioms"
+     ]
+    },
+    {
+     "id": "W7125500951",
+     "year": 2026,
+     "title": "Evolutionary Game Analysis of Discount Strategies and User Types on E-Commerce Platforms",
+     "topic": "Consumer Market Behavior and Pricing",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "discount policy",
+      "user types",
+      "e-commerce platforms",
+      "evolutionary game theory",
+      "price competition"
+     ]
+    },
+    {
+     "id": "W2791471005",
+     "year": 2018,
+     "title": "Stable Regulation of Cell Cycle Events in Mycobacteria: Insights From Inherently Heterogeneous Bacterial Populations",
+     "topic": "Bacterial Genetics and Biotechnology",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "mycobacteria",
+      "cell cycle regulation",
+      "cell size control",
+      "cell size homeostasis",
+      "asymmetric cell division"
+     ]
+    },
+    {
+     "id": "W7208274769",
+     "year": 2019,
+     "title": "Evolutionary Equilibrium Selection with Location Choices",
+     "topic": "Game Theory and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "2×2 games",
+      "location choice",
+      "matching rules",
+      "self-signaling",
+      "efficient equilibrium"
+     ]
+    },
+    {
+     "id": "W4249748968",
+     "year": 2007,
+     "title": "Cooperative Algorithm for Multi-agent Foraging Task Based on Modified Hawk-Dove Game",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "hawk-dove game",
+      "evolutionarily stable strategy",
+      "stochastic games",
+      "equilibrium selection",
+      "multi-agent systems"
+     ]
+    },
+    {
+     "id": "W2159404361",
+     "year": 2006,
+     "title": "Seed Dormancy and Delayed Flowering in Monocarpic Plants: Selective Interactions in a Stochastic Environment",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "seed dormancy",
+      "delayed flowering",
+      "monocarpic plants",
+      "integral projection models",
+      "evolutionarily stable strategy"
+     ]
+    },
+    {
+     "id": "W3128248201",
+     "year": 2021,
+     "title": "Analysis of China Underground Space Landscape Research Based on Data Visualization Technology",
+     "topic": "Underground infrastructure and sustainability",
+     "field": "Engineering",
+     "keywords": [
+      "underground space",
+      "landscape design",
+      "urban underground space",
+      "public space",
+      "research hotspots"
+     ]
+    },
+    {
+     "id": "W1987951788",
+     "year": 2013,
+     "title": "Price and Delivery Time Analyzing in Competition between an Electronic and a Traditional Supply Chain",
+     "topic": "Supply Chain and Inventory Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "supply chain competition",
+      "electronics supply chain",
+      "evolutionary game theory",
+      "duopoly",
+      "monopoly"
+     ]
+    },
+    {
+     "id": "W2142396174",
+     "year": 2010,
+     "title": "Social eavesdropping and the evolution of conditional cooperation and cheating strategies",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolution of cooperation",
+      "cheating",
+      "conditional cooperation",
+      "condition dependence",
+      "evolutionarily stable strategy"
+     ]
+    },
+    {
+     "id": "W4399060872",
+     "year": 2024,
+     "title": "Collective-risk social dilemma on the risk-driven dynamic networks",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "collective-risk social dilemma",
+      "evolution of cooperation",
+      "network reconfiguration",
+      "coevolution",
+      "synergistic effect"
+     ]
+    },
+    {
+     "id": "W2111951435",
+     "year": 2014,
+     "title": "Evolutionary Game Analysis of Co-opetition Relationship between Regional Logistics Nodes",
+     "topic": "Supply Chain and Inventory Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "coopetition",
+      "logistics networks",
+      "evolutionary game theory",
+      "replicator dynamics",
+      "evolutionarily stable strategy"
+     ]
+    },
+    {
+     "id": "W2093046436",
+     "year": 2009,
+     "title": "Convergence in the finite Cournot oligopoly with social and individual learning",
+     "topic": "Game Theory and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "Cournot competition",
+      "social learning",
+      "individual learning",
+      "evolutionary game theory",
+      "evolutionary stability"
+     ]
+    },
+    {
+     "id": "W2484892768",
+     "year": 2005,
+     "title": "Evolution and Learning",
+     "topic": "Game Theory and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "fictitious play",
+      "replicator dynamics",
+      "stochastic stability",
+      "stationary distribution",
+      "regret minimization"
+     ]
+    },
+    {
+     "id": "W2351668020",
+     "year": 2006,
+     "title": "The Evolutionary Game Analysis of the Euro-American Anti-Dumping Measures toward China",
+     "topic": "COVID-19, Geopolitics, Technology, Migration",
+     "field": "Social Sciences",
+     "keywords": [
+      "anti-dumping measures",
+      "protectionism",
+      "US-China trade relations",
+      "evolutionary game theory",
+      "asymmetric competition"
+     ]
+    },
+    {
+     "id": "W2288329894",
+     "year": 2003,
+     "title": "演化式賽局於投資策略之研究; A Study of Evolutionary Game on Investment Strategy",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionary game theory",
+      "investment strategy",
+      "investment behavior"
+     ]
+    },
+    {
+     "id": "W1987637609",
+     "year": 2011,
+     "title": "PCRC Evolutionary Game Method and Its Application in Multi-Objective Optimization Design",
+     "topic": "Advanced Multi-Objective Optimization Algorithms",
+     "field": "Computer Science",
+     "keywords": [
+      "multi-objective optimization",
+      "evolutionary game theory",
+      "design variables",
+      "fuzzy clustering",
+      "strategy space"
+     ]
+    },
+    {
+     "id": "W7124267358",
+     "year": 2023,
+     "title": "Modelling Agent Decision Making in Agent-based Simulation Analysis Using an Economic Technology Uptake Model",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "agent decision-making",
+      "agent-based modeling",
+      "technology adoption",
+      "reinforcement learning",
+      "evolutionary game theory"
+     ]
+    },
+    {
+     "id": "W2110540360",
+     "year": 2013,
+     "title": "Decision making: Fishing production and fishers in the Black Sea",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "overfishing",
+      "evolutionarily stable strategy",
+      "risk aversion",
+      "small-scale fisheries",
+      "expected utility theory"
+     ]
+    },
+    {
+     "id": "W4417098409",
+     "year": 2025,
+     "title": "Modeling multi-stakeholder coordination for emergency resource networks: An evolutionary game perspective",
+     "topic": "Facility Location and Emergency Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "multi-stakeholder coordination",
+      "emergency supply chain",
+      "evolutionary game model",
+      "natural disasters",
+      "urban emergency management"
+     ]
+    },
+    {
+     "id": "W1969941116",
+     "year": 2014,
+     "title": "Dynamic and static maintenance of epigenetic memory in pluripotent and somatic cells",
+     "topic": "Epigenetics and DNA Methylation",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "epigenetic memory",
+      "embryonic stem cells",
+      "somatic cells",
+      "epigenetic noise",
+      "epimutations"
+     ]
+    },
+    {
+     "id": "W4404344188",
+     "year": 2024,
+     "title": "Evolutionary dynamics with random payoff matrices",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionary game theory",
+      "uncertainty",
+      "randomness",
+      "environmental variability",
+      "incomplete information"
+     ]
+    }
+   ]
+  }
+ },
+ "\"evolutionary game theory\" OR \"evolutionary game\" OR \"evolutionarily stable strategy\" OR \"evolutionarily stable strategies\" OR (\"replicator dynamics\" AND (game OR strategy OR payoff)) OR (\"evolution of cooperation\" AND (game OR dilemma OR strategy OR reciprocity OR altruism)) OR (\"hawk-dove\" AND (game OR strategy OR strategies))": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"evolutionarily stable strategies\" OR stemmed \"evolutionarily stable strategy\" OR stemmed \"evolutionary game theory\" OR stemmed \"evolutionary game\" OR (stemmed \"evolution of cooperation\" AND (altruism OR dilemma OR game OR reciprocity OR strategy)) OR (stemmed \"hawk-dove\" AND (game OR strategies OR strategy)) OR (stemmed \"replicator dynamics\" AND (game OR payoff OR strategy)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2015676594",
+     "year": 1978,
+     "title": "Tree frog choruses: A mixed evolutionarily stable strategy?",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "tree frogs",
+      "mixed strategies",
+      "population diversity",
+      "environmental variability"
+     ]
+    },
+    {
+     "id": "W2018152301",
+     "year": 1977,
+     "title": "Stable equilibrium strategies and penalty functions in a game of attrition",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "animal conflict",
+      "penalty method",
+      "display time",
+      "cost function"
+     ]
+    },
+    {
+     "id": "W2028798910",
+     "year": 1978,
+     "title": "Evolutionary stable strategies and game dynamics",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "matrix games",
+      "game dynamics",
+      "reproductive rate",
+      "nonlinear differential equations"
+     ]
+    },
+    {
+     "id": "W2151883928",
+     "year": 1978,
+     "title": "In defence of models",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "game theory",
+      "population biology",
+      "genetic variation",
+      "population diversity"
+     ]
+    },
+    {
+     "id": "W2069178265",
+     "year": 1978,
+     "title": "Can America compete in the world auto market?",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "automobile market",
+      "bifurcation diagrams",
+      "design standards",
+      "replicator dynamics",
+      "market competition"
+     ]
+    },
+    {
+     "id": "W2047462653",
+     "year": 1974,
+     "title": "Random temporal variation in selection intensities: Case of large population size",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolution of cooperation",
+      "fixation probability",
+      "multiplayer games",
+      "social dilemmas",
+      "large population size"
+     ]
+    },
+    {
+     "id": "W2055618707",
+     "year": 1978,
+     "title": "A generalized war of attrition",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "war of attrition",
+      "animal conflict",
+      "evolutionarily stable strategy",
+      "contest duration",
+      "injuries"
+     ]
+    },
+    {
+     "id": "W2746139556",
+     "year": 1979,
+     "title": "",
+     "topic": "Action Observation and Synchronization",
+     "field": "Psychology",
+     "keywords": [
+      "language evolution",
+      "face-to-face communication",
+      "embodied interaction",
+      "multimodal interaction",
+      "evolutionarily stable strategy"
+     ]
+    },
+    {
+     "id": "W2037584321",
+     "year": 1978,
+     "title": "Random evolutionarily stable strategies",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "competitive equilibrium",
+      "Mendelian genetics",
+      "population dynamics",
+      "genetic dynamics"
+     ]
+    },
+    {
+     "id": "W2067156069",
+     "year": 1978,
+     "title": "On the indeterminacy of interest rates and wages with perfect foresight",
+     "topic": "Economic theories and models",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "perfect foresight",
+      "indeterminacy",
+      "interest rates",
+      "wages",
+      "market selection"
+     ]
+    },
+    {
+     "id": "W2160143828",
+     "year": 1977,
+     "title": "Some observations on the evolution of reproductive rate and competitive ability in flowering plants",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "flowering phenology",
+      "climate change",
+      "light competition",
+      "size-asymmetric competition",
+      "energy allocation"
+     ]
+    },
+    {
+     "id": "W4254822677",
+     "year": 1954,
+     "title": "Television eye is firewatcher",
+     "topic": "Conservation, Biodiversity, and Resource Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "joint forest management",
+      "forest resource use",
+      "illegal logging",
+      "evolutionarily stable strategy",
+      "Nash equilibrium"
+     ]
+    },
+    {
+     "id": "W2076907514",
+     "year": 1978,
+     "title": "An evolutionary optimization principle",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "evolutionary optimization",
+      "density dependence",
+      "population size",
+      "differential equation model"
+     ]
+    },
+    {
+     "id": "W1987073414",
+     "year": 1978,
+     "title": "An evaluation of Maynard Smith's models of sexual strategies",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "sexual strategies",
+      "game theory",
+      "population biology",
+      "genetic variation"
+     ]
+    },
+    {
+     "id": "W2069380001",
+     "year": 1979,
+     "title": "Putting the diluting effect into inclusive fitness",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "inclusive fitness",
+      "replicator equation",
+      "evolutionary stability",
+      "Nash equilibrium",
+      "interior equilibria"
+     ]
+    },
+    {
+     "id": "W4247856602",
+     "year": 1975,
+     "title": "Editorial board",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolution of cooperation",
+      "social networks",
+      "gossip",
+      "indirect reciprocity",
+      "sanctioning"
+     ]
+    },
+    {
+     "id": "W1999663998",
+     "year": 1979,
+     "title": "Models of parent-offspring conflict. III. Intra-brood conflict",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "parent-offspring conflict",
+      "sibling competition",
+      "solicitation",
+      "evolutionarily stable strategy",
+      "resource allocation"
+     ]
+    },
+    {
+     "id": "W2105973197",
+     "year": 1974,
+     "title": "The theory of games and the evolution of animal conflicts",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "animal conflict",
+      "evolution of behavior",
+      "game theory",
+      "evolutionarily stable strategy",
+      "display devices"
+     ]
+    },
+    {
+     "id": "W2053524321",
+     "year": 1979,
+     "title": "On evolutionarily stable strategies in populations with subpopulations having isolated strategy repertoires",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "subpopulations",
+      "mixed strategies",
+      "population structure"
+     ]
+    },
+    {
+     "id": "W2078475358",
+     "year": 1979,
+     "title": "An evolutionarily stable strategy approach to indiscriminate spite",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "spite",
+      "evolutionarily stable strategy",
+      "kin selection",
+      "relatedness",
+      "resource competition"
+     ]
+    },
+    {
+     "id": "W2028993519",
+     "year": 1978,
+     "title": "Cheating in evolutionary games",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "cheating strategies",
+      "evolutionary game theory",
+      "evolutionarily stable strategy",
+      "transient evolution",
+      "orthogenesis"
+     ]
+    },
+    {
+     "id": "W2037461446",
+     "year": 1978,
+     "title": "An ESS for the sex ratio in animals, with particular reference to the social hymenoptera",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "sex ratio",
+      "social Hymenoptera",
+      "investment rate",
+      "haplodiploidy"
+     ]
+    },
+    {
+     "id": "W2057316261",
+     "year": 1978,
+     "title": "Evolutionarily stable strategies and the evolution of life history strategies: I. Density dependent models",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "life history strategies",
+      "density dependence",
+      "invasion analysis",
+      "competitive stability"
+     ]
+    },
+    {
+     "id": "W4236187537",
+     "year": 1954,
+     "title": "Step function potentiometer for toraue amplification devices",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "torque enhancement"
+     ]
+    },
+    {
+     "id": "W2109927773",
+     "year": 1920,
+     "title": "Evolutionary game theory",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionary game theory",
+      "population biology",
+      "natural selection",
+      "Nash equilibrium",
+      "multiple equilibria"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"evolutionarily stable strategies\" OR stemmed \"evolutionarily stable strategy\" OR stemmed \"evolutionary game theory\" OR stemmed \"evolutionary game\" OR (stemmed \"evolution of cooperation\" AND (altruism OR dilemma OR game OR reciprocity OR strategy)) OR (stemmed \"hawk-dove\" AND (game OR strategies OR strategy)) OR (stemmed \"replicator dynamics\" AND (game OR payoff OR strategy)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2015490765",
+     "year": 1996,
+     "title": "Weibull, Jorgen W. Evolutionary Game Theory. Cambridge MA: MIT Press, 1995, 265 pp., $@@‐@@30.00",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionary game theory",
+      "game theory",
+      "evolution of cooperation",
+      "natural selection",
+      "animal behavior"
+     ]
+    },
+    {
+     "id": "W2331491097",
+     "year": 1994,
+     "title": "A Differential Model for a 2x2-Evolutionary Game Dynamics",
+     "topic": "Game Theory and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "evolutionary game theory",
+      "differential games",
+      "non-zero-sum games",
+      "Nash equilibrium",
+      "feedback control"
+     ]
+    },
+    {
+     "id": "W2075050898",
+     "year": 1988,
+     "title": "A general principle for the allocation of limited resources",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "resource allocation",
+      "evolutionarily stable strategy",
+      "proportional allocation",
+      "packaging strategy",
+      "matching rules"
+     ]
+    },
+    {
+     "id": "W2029560952",
+     "year": 1993,
+     "title": "Emergent Constraints Condition the Action of Ultimate Causes",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "variable environments",
+      "local stability analysis",
+      "evolutionarily stable strategy",
+      "individual learning",
+      "blended learning"
+     ]
+    },
+    {
+     "id": "W2061628416",
+     "year": 1997,
+     "title": "Recognition and the evolution of distinctive signatures: when does it pay to reveal identity?",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "recognition",
+      "evolutionarily stable strategy",
+      "identity cues",
+      "kin recognition",
+      "social insect colonies"
+     ]
+    },
+    {
+     "id": "W2025754717",
+     "year": 1986,
+     "title": "Evolution of sex ratios in social hymenoptera: Consequences of finite brood size",
+     "topic": "Insect and Arachnid Ecology and Behavior",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "sex ratio",
+      "social Hymenoptera",
+      "local mate competition",
+      "evolutionarily stable strategy",
+      "inbreeding"
+     ]
+    },
+    {
+     "id": "W2070554977",
+     "year": 1994,
+     "title": "The Hawk?Dove game revisited: Effects of continuous variation in resource-holding potential on the frequency of escalation",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "hawk-dove game",
+      "resource holding potential",
+      "evolutionarily stable strategy",
+      "contest theory",
+      "gamma distribution"
+     ]
+    },
+    {
+     "id": "W2010194382",
+     "year": 1992,
+     "title": "Does frequency-dependent selection optimize fitness?",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "frequency-dependent selection",
+      "inclusive fitness",
+      "evolutionarily stable strategy",
+      "fitness maximization",
+      "game theory"
+     ]
+    },
+    {
+     "id": "W3121586333",
+     "year": 1997,
+     "title": "Dynamic stability in symmetric extensive form games",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "dynamic stability",
+      "replicator dynamics",
+      "local asymptotic stability",
+      "backward induction",
+      "evolutionary game theory"
+     ]
+    },
+    {
+     "id": "W2497104388",
+     "year": 1996,
+     "title": "Basic Dynamic Analysis",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "replicator dynamics",
+      "evolutionary game theory",
+      "Darwinian selection",
+      "stable outcomes",
+      "iterated prisoner's dilemma"
+     ]
+    },
+    {
+     "id": "W2146156449",
+     "year": 1985,
+     "title": "Of Hawks, Doves, and Owls: Michael Howard and Strategic Policy",
+     "topic": "International Relations and Foreign Policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "Michael Howard",
+      "strategic policy",
+      "international relations theory",
+      "strategic stability",
+      "causes of war"
+     ]
+    },
+    {
+     "id": "W2002040262",
+     "year": 1991,
+     "title": "On the relation between the instability of ESS in discrete dynamics and segregation distortion",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "segregation distortion",
+      "non-Mendelian segregation",
+      "evolutionary game dynamics",
+      "discrete dynamical systems"
+     ]
+    },
+    {
+     "id": "W2064744666",
+     "year": 1989,
+     "title": "A game model for the daily activity schedule of the male butterfly",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "daily activity schedule",
+      "game-theoretic model",
+      "mating success",
+      "capture efficiency",
+      "female emergence"
+     ]
+    },
+    {
+     "id": "W4249255405",
+     "year": 1989,
+     "title": "Editorial Board",
+     "topic": "Game Theory and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "rationalizability",
+      "limit points",
+      "strictly dominated strategies",
+      "selection dynamics",
+      "demographic change"
+     ]
+    },
+    {
+     "id": "W2057333629",
+     "year": 1993,
+     "title": "Environmental Effects on Fitness-sets Shape and Evolutionarily Stable Strategies",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "life-history traits",
+      "environmental quality",
+      "resource levels",
+      "evolutionarily stable strategy",
+      "genetic variation"
+     ]
+    },
+    {
+     "id": "W43782677",
+     "year": 1998,
+     "title": "MODELLING NOISY PLAYERS. Part I: The Theoretical Framework",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionary game theory",
+      "imitation",
+      "social learning",
+      "risk aversion",
+      "expected payoff"
+     ]
+    },
+    {
+     "id": "W2316650537",
+     "year": 1994,
+     "title": "Aboriginal overkill",
+     "topic": "Wildlife Ecology and Conservation",
+     "field": "Environmental Science",
+     "keywords": [
+      "cooperative hunting",
+      "optimal foraging theory",
+      "European diseases",
+      "carnivore predation",
+      "fire ecology"
+     ]
+    },
+    {
+     "id": "W2020967439",
+     "year": 1993,
+     "title": "Assessment of expected performance and Zahavi's notion of signal",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "costly signaling",
+      "honest signaling",
+      "Zahavi",
+      "evolutionarily stable strategy",
+      "biological signals"
+     ]
+    },
+    {
+     "id": "W2009531738",
+     "year": 1981,
+     "title": "On the applicability of game theory to evolution: A response",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionarily stable strategy",
+      "game theory",
+      "population biology",
+      "genetic variation",
+      "population diversity"
+     ]
+    },
+    {
+     "id": "W2107973555",
+     "year": 1996,
+     "title": "Genetic versus phenotypic models of selection: can genetics be neglected in a long-term perspective?",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "long-term evolution",
+      "evolutionary game theory",
+      "genetic constraints",
+      "evolutionary stability",
+      "Nash equilibrium"
+     ]
+    },
+    {
+     "id": "W2747780404",
+     "year": 1998,
+     "title": "Enforcement and the Evolution of Cooperation",
+     "topic": "International Relations and Foreign Policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "enforcement",
+      "international cooperation",
+      "institutionalism",
+      "new institutionalism",
+      "prisoner's dilemma"
+     ]
+    },
+    {
+     "id": "W2032935672",
+     "year": 1988,
+     "title": "Cooperative societies in three- dimensional space: On the origins of aggregations, flocks, and schools, with special reference to dolphins and fish",
+     "topic": "Animal Behavior and Reproduction",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "cooperative behavior",
+      "animal aggregation",
+      "school education",
+      "flocking",
+      "evolution of cooperation"
+     ]
+    },
+    {
+     "id": "W2088173510",
+     "year": 1993,
+     "title": "A symbiogenetic theory for the origins of cnidocysts in Cnidaria",
+     "topic": "Marine Invertebrate Physiology and Ecology",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "symbiogenesis",
+      "nematocysts",
+      "Cnidaria",
+      "cnidoblasts",
+      "interstitial cells"
+     ]
+    },
+    {
+     "id": "W234061483",
+     "year": 1991,
+     "title": "The meaning of the sentence in its semantic and pragmatic aspects",
+     "topic": "Syntax, Semantics, Linguistic Variation",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "protein function prediction",
+      "Gene Ontology",
+      "evolutionary game theory",
+      "Nash equilibrium",
+      "replicator dynamics"
+     ]
+    },
+    {
+     "id": "W2115115827",
+     "year": 1999,
+     "title": "Competition Among Conventions",
+     "topic": "Game Theory and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "convention",
+      "coordination problems",
+      "evolutionary game theory",
+      "Nash equilibrium",
+      "Pareto optimality"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"evolutionarily stable strategies\" OR stemmed \"evolutionarily stable strategy\" OR stemmed \"evolutionary game theory\" OR stemmed \"evolutionary game\" OR (stemmed \"evolution of cooperation\" AND (altruism OR dilemma OR game OR reciprocity OR strategy)) OR (stemmed \"hawk-dove\" AND (game OR strategies OR strategy)) OR (stemmed \"replicator dynamics\" AND (game OR payoff OR strategy)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4392386367",
+     "year": 2024,
+     "title": "Promoting the Sustainable Development of Power Construction Projects through Stakeholder Participant Mechanisms: An Evolutionary Game Analysis",
+     "topic": "Renewable energy and sustainable power systems",
+     "field": "Energy",
+     "keywords": [
+      "sustainable development",
+      "stakeholder engagement",
+      "evolutionary game theory",
+      "government regulation",
+      "power grid companies"
+     ]
+    },
+    {
+     "id": "W4394905283",
+     "year": 2000,
+     "title": "les fondements philosophiques du paradigme évolutionniste en économie",
+     "topic": "Economic Theory and Institutions",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "evolutionary economics",
+      "philosophy of economics",
+      "biological metaphors",
+      "evolutionary game theory",
+      "social cooperation"
+     ]
+    },
+    {
+     "id": "W4416626868",
+     "year": 2025,
+     "title": "Public adoption of open government data: A game theoretical approach",
+     "topic": "E-Government and Public Services",
+     "field": "Social Sciences",
+     "keywords": [
+      "open government data",
+      "public trust",
+      "trust repair",
+      "evolutionary game model",
+      "government-public interaction"
+     ]
+    },
+    {
+     "id": "W4255602665",
+     "year": 2012,
+     "title": "About the Authors",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "regret",
+      "purchase decision",
+      "price and availability",
+      "dynamic decision making",
+      "adversarial games"
+     ]
+    },
+    {
+     "id": "W2145879521",
+     "year": 2009,
+     "title": "On the Truly Noncooperative Game of Life on Earth: In Search of the Unity of Nature & Evolutionary Stable Strategy",
+     "topic": "Sustainable Development and Environmental Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "non-cooperative game",
+      "evolutionarily stable strategy",
+      "sustainable economic development",
+      "long-term human survival",
+      "axioms"
+     ]
+    },
+    {
+     "id": "W7125500951",
+     "year": 2026,
+     "title": "Evolutionary Game Analysis of Discount Strategies and User Types on E-Commerce Platforms",
+     "topic": "Consumer Market Behavior and Pricing",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "discount policy",
+      "user types",
+      "e-commerce platforms",
+      "evolutionary game theory",
+      "price competition"
+     ]
+    },
+    {
+     "id": "W2791471005",
+     "year": 2018,
+     "title": "Stable Regulation of Cell Cycle Events in Mycobacteria: Insights From Inherently Heterogeneous Bacterial Populations",
+     "topic": "Bacterial Genetics and Biotechnology",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "mycobacteria",
+      "cell cycle regulation",
+      "cell size control",
+      "cell size homeostasis",
+      "asymmetric cell division"
+     ]
+    },
+    {
+     "id": "W7208274769",
+     "year": 2019,
+     "title": "Evolutionary Equilibrium Selection with Location Choices",
+     "topic": "Game Theory and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "2×2 games",
+      "location choice",
+      "matching rules",
+      "self-signaling",
+      "efficient equilibrium"
+     ]
+    },
+    {
+     "id": "W4249748968",
+     "year": 2007,
+     "title": "Cooperative Algorithm for Multi-agent Foraging Task Based on Modified Hawk-Dove Game",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "hawk-dove game",
+      "evolutionarily stable strategy",
+      "stochastic games",
+      "equilibrium selection",
+      "multi-agent systems"
+     ]
+    },
+    {
+     "id": "W2159404361",
+     "year": 2006,
+     "title": "Seed Dormancy and Delayed Flowering in Monocarpic Plants: Selective Interactions in a Stochastic Environment",
+     "topic": "Evolution and Genetic Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "seed dormancy",
+      "delayed flowering",
+      "monocarpic plants",
+      "integral projection models",
+      "evolutionarily stable strategy"
+     ]
+    },
+    {
+     "id": "W1987951788",
+     "year": 2013,
+     "title": "Price and Delivery Time Analyzing in Competition between an Electronic and a Traditional Supply Chain",
+     "topic": "Supply Chain and Inventory Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "supply chain competition",
+      "electronics supply chain",
+      "evolutionary game theory",
+      "duopoly",
+      "monopoly"
+     ]
+    },
+    {
+     "id": "W2142396174",
+     "year": 2010,
+     "title": "Social eavesdropping and the evolution of conditional cooperation and cheating strategies",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolution of cooperation",
+      "cheating",
+      "conditional cooperation",
+      "condition dependence",
+      "evolutionarily stable strategy"
+     ]
+    },
+    {
+     "id": "W4399060872",
+     "year": 2024,
+     "title": "Collective-risk social dilemma on the risk-driven dynamic networks",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "collective-risk social dilemma",
+      "evolution of cooperation",
+      "network reconfiguration",
+      "coevolution",
+      "synergistic effect"
+     ]
+    },
+    {
+     "id": "W2111951435",
+     "year": 2014,
+     "title": "Evolutionary Game Analysis of Co-opetition Relationship between Regional Logistics Nodes",
+     "topic": "Supply Chain and Inventory Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "coopetition",
+      "logistics networks",
+      "evolutionary game theory",
+      "replicator dynamics",
+      "evolutionarily stable strategy"
+     ]
+    },
+    {
+     "id": "W2093046436",
+     "year": 2009,
+     "title": "Convergence in the finite Cournot oligopoly with social and individual learning",
+     "topic": "Game Theory and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "Cournot competition",
+      "social learning",
+      "individual learning",
+      "evolutionary game theory",
+      "evolutionary stability"
+     ]
+    },
+    {
+     "id": "W2484892768",
+     "year": 2005,
+     "title": "Evolution and Learning",
+     "topic": "Game Theory and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "fictitious play",
+      "replicator dynamics",
+      "stochastic stability",
+      "stationary distribution",
+      "regret minimization"
+     ]
+    },
+    {
+     "id": "W2351668020",
+     "year": 2006,
+     "title": "The Evolutionary Game Analysis of the Euro-American Anti-Dumping Measures toward China",
+     "topic": "COVID-19, Geopolitics, Technology, Migration",
+     "field": "Social Sciences",
+     "keywords": [
+      "anti-dumping measures",
+      "protectionism",
+      "US-China trade relations",
+      "evolutionary game theory",
+      "asymmetric competition"
+     ]
+    },
+    {
+     "id": "W2288329894",
+     "year": 2003,
+     "title": "演化式賽局於投資策略之研究; A Study of Evolutionary Game on Investment Strategy",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionary game theory",
+      "investment strategy",
+      "investment behavior"
+     ]
+    },
+    {
+     "id": "W1987637609",
+     "year": 2011,
+     "title": "PCRC Evolutionary Game Method and Its Application in Multi-Objective Optimization Design",
+     "topic": "Advanced Multi-Objective Optimization Algorithms",
+     "field": "Computer Science",
+     "keywords": [
+      "multi-objective optimization",
+      "evolutionary game theory",
+      "design variables",
+      "fuzzy clustering",
+      "strategy space"
+     ]
+    },
+    {
+     "id": "W7124267358",
+     "year": 2023,
+     "title": "Modelling Agent Decision Making in Agent-based Simulation Analysis Using an Economic Technology Uptake Model",
+     "topic": "Multi-Agent Systems and Negotiation",
+     "field": "Computer Science",
+     "keywords": [
+      "agent decision-making",
+      "agent-based modeling",
+      "technology adoption",
+      "reinforcement learning",
+      "evolutionary game theory"
+     ]
+    },
+    {
+     "id": "W2110540360",
+     "year": 2013,
+     "title": "Decision making: Fishing production and fishers in the Black Sea",
+     "topic": "Marine and fisheries research",
+     "field": "Environmental Science",
+     "keywords": [
+      "overfishing",
+      "evolutionarily stable strategy",
+      "risk aversion",
+      "small-scale fisheries",
+      "expected utility theory"
+     ]
+    },
+    {
+     "id": "W4417098409",
+     "year": 2025,
+     "title": "Modeling multi-stakeholder coordination for emergency resource networks: An evolutionary game perspective",
+     "topic": "Facility Location and Emergency Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "multi-stakeholder coordination",
+      "emergency supply chain",
+      "evolutionary game model",
+      "natural disasters",
+      "urban emergency management"
+     ]
+    },
+    {
+     "id": "W4404344188",
+     "year": 2024,
+     "title": "Evolutionary dynamics with random payoff matrices",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "evolutionary game theory",
+      "uncertainty",
+      "randomness",
+      "environmental variability",
+      "incomplete information"
+     ]
+    },
+    {
+     "id": "W4210310202",
+     "year": 2022,
+     "title": "The Polymorphism of Producing Public Goods in an Evolutionary Volunteer's Dilemma Game",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "public goods",
+      "volunteer's dilemma",
+      "evolutionary game theory",
+      "asymmetric games",
+      "multiple equilibria"
+     ]
+    },
+    {
+     "id": "W2896598011",
+     "year": 2018,
+     "title": "Bimatrix games that include interaction times alter the evolutionary outcome: The Owner–Intruder game",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "bimatrix games",
+      "interaction time",
+      "hawk-dove game",
+      "Nash equilibrium stability",
+      "replicator dynamics"
+     ]
+    }
+   ]
+  }
+ }
+}

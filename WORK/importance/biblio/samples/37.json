@@ -1,0 +1,3065 @@
+{
+ "(\"operations research\" OR \"operational research\" OR \"planning-programming-budgeting\" OR (\"systems analysis\" AND (defense OR defence OR military OR RAND))) NOT (\"Department of Operations Research\" OR \"Journal of Operational Research\" OR \"Operational Research Society\" OR \"Operations Research Society\" OR \"Operations Research Center\" OR \"Operations Research Letters\")": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"operational research\" OR stemmed \"operations research\" OR stemmed \"planning-programming-budgeting\" OR (stemmed \"systems analysis\" AND (RAND OR defence OR defense OR military))) NOT (stemmed \"Department of Operations Research\" OR stemmed \"Journal of Operational Research\" OR stemmed \"Operational Research Society\" OR stemmed \"Operations Research Center\" OR stemmed \"Operations Research Letters\" OR stemmed \"Operations Research Society\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2737367279",
+     "year": 1964,
+     "title": "Closure to “Operations Research in Construction Planning”",
+     "topic": "Construction Project Management and Performance",
+     "field": "Decision Sciences",
+     "keywords": [
+      "operations research",
+      "construction planning"
+     ]
+    },
+    {
+     "id": "W4213248988",
+     "year": 1970,
+     "title": "Seventh International Symposium on Operations Research and Computer Applications in the Mineral Industries,Golden, Colorado,April 1968,Chairman Charles O. Frush. Colorado School of Mines Quarterly, 64 (3), 1969, viii + 393 p. (24 papers). Golden, Colorado. Price $10.00.",
+     "topic": "Mining Techniques and Economics",
+     "field": "Engineering",
+     "keywords": [
+      "operations research",
+      "computer applications",
+      "mining industry",
+      "optimization"
+     ]
+    },
+    {
+     "id": "W1483464228",
+     "year": 1979,
+     "title": "Application of the Simplex Algorithm to Image Restoration",
+     "topic": "Radio Astronomy Observations and Technology",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "image restoration",
+      "simplex algorithm",
+      "interferometry",
+      "undersampling",
+      "CLEAN algorithm"
+     ]
+    },
+    {
+     "id": "W4241070080",
+     "year": 1979,
+     "title": "Accounting and Operational Research -- Trunk or Tail?",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "accounting",
+      "operational research",
+      "management accounting"
+     ]
+    },
+    {
+     "id": "W2065993692",
+     "year": 1963,
+     "title": "Operations Research: Models for Production and Operations Management . Elwood S. Buffa. Wiley, New York, 1963. xii + 632 pp. Illus. $9.25.",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "production management",
+      "operations management",
+      "mathematical model",
+      "industrial management"
+     ]
+    },
+    {
+     "id": "W2028338317",
+     "year": 1957,
+     "title": "The Role of Operational Gaming in Operations Research",
+     "topic": "Game Theory and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "game theory",
+      "conflict situations",
+      "game solutions",
+      "sample size",
+      "competition effects"
+     ]
+    },
+    {
+     "id": "W600481370",
+     "year": 1978,
+     "title": "Operational Research for Managers",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operational research",
+      "decision-making",
+      "management science"
+     ]
+    },
+    {
+     "id": "W253168738",
+     "year": 1961,
+     "title": "FUTURE DEVELOPMENT OF OPERATIONS RESEARCH",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "decision theory",
+      "decentralized decision-making",
+      "decomposition principle",
+      "research program planning"
+     ]
+    },
+    {
+     "id": "W2112215068",
+     "year": 1979,
+     "title": "On the nature of problems in consulting practice",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "problem formulation",
+      "customer understanding",
+      "political complexity",
+      "policy challenges",
+      "problem-solving process"
+     ]
+    },
+    {
+     "id": "W1991612868",
+     "year": 1979,
+     "title": "The Language of Lot Size Revisited",
+     "topic": "Supply Chain and Inventory Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "lot size",
+      "economic order quantity",
+      "inventory model",
+      "terminology standardization",
+      "mathematical notation"
+     ]
+    },
+    {
+     "id": "W4254221387",
+     "year": 1978,
+     "title": "Book reviews",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "voluntary organisations",
+      "resource allocation",
+      "personal social services",
+      "policy planning",
+      "local government"
+     ]
+    },
+    {
+     "id": "W2118523209",
+     "year": 1970,
+     "title": "Targeted food supplementation through National Nutrition Program and pregnancy weight gain status in selected upazilas",
+     "topic": "Public Health and Nutrition",
+     "field": "Medicine",
+     "keywords": [
+      "national nutrition programs",
+      "gestational weight gain",
+      "chronic energy deficiency",
+      "maternal undernutrition",
+      "body mass index"
+     ]
+    },
+    {
+     "id": "W2164524925",
+     "year": 1966,
+     "title": "Problem-Solving Trends in Management Science",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "problem classification",
+      "production allocation",
+      "linear programming",
+      "Russell Ackoff"
+     ]
+    },
+    {
+     "id": "W2796102667",
+     "year": 1960,
+     "title": "Operations Research, Methods and Problems",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "optimization methods",
+      "optimization problems"
+     ]
+    },
+    {
+     "id": "W2051848298",
+     "year": 1966,
+     "title": "Dynamic Systems Analysis",
+     "topic": "Systems Engineering Methodologies and Applications",
+     "field": "Engineering",
+     "keywords": [
+      "dynamical systems analysis",
+      "command and control systems",
+      "military communications",
+      "transient response",
+      "steady-state response"
+     ]
+    },
+    {
+     "id": "W260007932",
+     "year": 1978,
+     "title": "Operational research for managers",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operational research",
+      "decision-making",
+      "management science"
+     ]
+    },
+    {
+     "id": "W2983180932",
+     "year": 1951,
+     "title": "The survey of fertilizer practice. An example of operational research in agriculture",
+     "topic": "Agricultural Science and Fertilization",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "fertilizer practices",
+      "agricultural research"
+     ]
+    },
+    {
+     "id": "W1999752543",
+     "year": 1973,
+     "title": "Pedestrian movement in crossing flows",
+     "topic": "Evacuation and Crowd Dynamics",
+     "field": "Engineering",
+     "keywords": [
+      "pedestrian movement",
+      "pedestrian conflicts",
+      "pedestrian flow rate",
+      "pedestrian speed",
+      "Victoria Station"
+     ]
+    },
+    {
+     "id": "W2028667426",
+     "year": 1973,
+     "title": "Computer based urban planning systems and the user interface",
+     "topic": "Decision Support System Applications",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "user interface design",
+      "urban planning decision-making",
+      "systems analysis",
+      "operations research",
+      "urban planning methodology"
+     ]
+    },
+    {
+     "id": "W2108037429",
+     "year": 1972,
+     "title": "The role of operational research in clinical chemistry",
+     "topic": "Healthcare Operations and Scheduling Optimization",
+     "field": "Health Professions",
+     "keywords": [
+      "operational research",
+      "clinical chemistry laboratory",
+      "laboratory simulation",
+      "laboratory efficiency",
+      "performance evaluation"
+     ]
+    },
+    {
+     "id": "W4251470392",
+     "year": 1961,
+     "title": "U.S. Operations Research Today",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "operations research practice"
+     ]
+    },
+    {
+     "id": "W2141321845",
+     "year": 1972,
+     "title": "Operational Research Education for Practitioners and Managers∗",
+     "topic": "Management and Marketing Education",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research education",
+      "history of operations research",
+      "practitioner needs",
+      "course curriculum development",
+      "management education"
+     ]
+    },
+    {
+     "id": "W4253698832",
+     "year": 1959,
+     "title": "REVIEWS",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "C. West Churchman"
+     ]
+    },
+    {
+     "id": "W2605569356",
+     "year": 1977,
+     "title": "Operations Research and Planning for Dharmpur",
+     "topic": "Facility Location and Emergency Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "infrastructure planning",
+      "road network design",
+      "facility location",
+      "computer graphics"
+     ]
+    },
+    {
+     "id": "W2075307541",
+     "year": 1975,
+     "title": "Resource management schemes",
+     "topic": "Resource-Constrained Project Scheduling",
+     "field": "Decision Sciences",
+     "keywords": [
+      "resource management",
+      "resource planning",
+      "integrated reporting",
+      "resource constraints",
+      "personnel strength"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"operational research\" OR stemmed \"operations research\" OR stemmed \"planning-programming-budgeting\" OR (stemmed \"systems analysis\" AND (RAND OR defence OR defense OR military))) NOT (stemmed \"Department of Operations Research\" OR stemmed \"Journal of Operational Research\" OR stemmed \"Operational Research Society\" OR stemmed \"Operations Research Center\" OR stemmed \"Operations Research Letters\" OR stemmed \"Operations Research Society\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1965047594",
+     "year": 1988,
+     "title": "Current practice of operational research/management science in South Africa",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operational research practice",
+      "management science",
+      "South Africa",
+      "mining industry",
+      "wildlife conservation"
+     ]
+    },
+    {
+     "id": "W2079499613",
+     "year": 1988,
+     "title": "Improving Infant and Child Survival Through Operational Research: A “Training the Trainers” Programme",
+     "topic": "Global Maternal and Child Health",
+     "field": "Medicine",
+     "keywords": [
+      "infant survival",
+      "child survival",
+      "trainer training",
+      "operational research",
+      "health professions education"
+     ]
+    },
+    {
+     "id": "W2001575957",
+     "year": 1996,
+     "title": "Intelligent systems in process engineering: a review",
+     "topic": "Fault Detection and Control Systems",
+     "field": "Engineering",
+     "keywords": [
+      "intelligent systems",
+      "process engineering",
+      "process diagnosis",
+      "process monitoring",
+      "intelligent control"
+     ]
+    },
+    {
+     "id": "W3025708254",
+     "year": 1982,
+     "title": "Teaching Policy Evaluation",
+     "topic": "Evaluation and Performance Assessment",
+     "field": "Decision Sciences",
+     "keywords": [
+      "policy evaluation",
+      "course design",
+      "program evaluation",
+      "assessment methods",
+      "statistical analysis"
+     ]
+    },
+    {
+     "id": "W2034845911",
+     "year": 1996,
+     "title": "Clipping service: ATR-based SAR image compression",
+     "topic": "Advanced SAR Imaging Techniques",
+     "field": "Engineering",
+     "keywords": [
+      "synthetic aperture radar",
+      "image compression",
+      "automatic target recognition",
+      "unmanned aerial vehicles",
+      "wide-area surveillance"
+     ]
+    },
+    {
+     "id": "W325663293",
+     "year": 1990,
+     "title": "Planning for AIDS or HIV Related Services in Greece: First Steps towards Operational Schemes",
+     "topic": "HIV/AIDS Research and Interventions",
+     "field": "Medicine",
+     "keywords": [
+      "AIDS",
+      "HIV",
+      "health planning",
+      "hospital resource utilization",
+      "hospital costs"
+     ]
+    },
+    {
+     "id": "W593564039",
+     "year": 1992,
+     "title": "Review the status of the Federal Insecticide, Fungicide, and Rodenticide Act, pesticide reregistration program, and the section 6(a)(2) submission process : joint hearing before the Subcommittee on Department Operations, Research, and Foreign Agriculture of the Committee on Agriculture and the Subcommittee on Environment, Energy, and Natural Resources of the Committee on Government Operations, House of Representatives, One Hundred Second Congress, first session, October 30, 1991",
+     "topic": "Agricultural safety and regulations",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "Federal Insecticide, Fungicide, and Rodenticide Act",
+      "pesticide reregistration",
+      "pesticide regulation",
+      "pesticide registration",
+      "pesticide safety"
+     ]
+    },
+    {
+     "id": "W2403029881",
+     "year": 1982,
+     "title": "Editorial: Some Recent Advances in The Theory, Computation, and Applications of Network Flow Models",
+     "topic": "Complexity and Algorithms in Graphs",
+     "field": "Computer Science",
+     "keywords": [
+      "network flow model",
+      "network flow theory"
+     ]
+    },
+    {
+     "id": "W21432792",
+     "year": 1998,
+     "title": "Development of a Satellite Beacon Receiving Station",
+     "topic": "Spacecraft Design and Technology",
+     "field": "Engineering",
+     "keywords": [
+      "low-cost ground station",
+      "spacecraft health monitoring",
+      "low-cost hardware design"
+     ]
+    },
+    {
+     "id": "W2139346168",
+     "year": 1998,
+     "title": "Lot-Sizing with Start-Up Times",
+     "topic": "Scheduling and Optimization Algorithms",
+     "field": "Engineering",
+     "keywords": [
+      "lot sizing",
+      "start-up time",
+      "sequence-independent setup times",
+      "multi-item lot sizing",
+      "column generation"
+     ]
+    },
+    {
+     "id": "W33299009",
+     "year": 1996,
+     "title": "An Overview of Computer Aided Decision Support",
+     "topic": "Decision Support System Applications",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "computer-aided decision support",
+      "decision-making",
+      "personal computers",
+      "spreadsheet software",
+      "information management"
+     ]
+    },
+    {
+     "id": "W4300019932",
+     "year": 1995,
+     "title": "Operations research for program planning and management",
+     "topic": "Research, Science, and Academia",
+     "field": "Decision Sciences",
+     "keywords": [
+      "operations research",
+      "program planning",
+      "program management",
+      "institutionalization",
+      "capacity building"
+     ]
+    },
+    {
+     "id": "W2484817985",
+     "year": 1982,
+     "title": "A computational study of the generalized network algorithms",
+     "topic": "Complexity and Algorithms in Graphs",
+     "field": "Computer Science",
+     "keywords": [
+      "network optimization",
+      "primal simplex method",
+      "network algorithms",
+      "pricing strategy",
+      "computational efficiency"
+     ]
+    },
+    {
+     "id": "W783328035",
+     "year": 1997,
+     "title": "Environomic Optimization of District Heating Network Systems with Both Centralized and Decentralized Heat Pumps.",
+     "topic": "Integrated Energy Systems Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "district heating",
+      "heat pumps",
+      "combined heat and power",
+      "system configuration optimization",
+      "genetic algorithm"
+     ]
+    },
+    {
+     "id": "W2042752794",
+     "year": 1993,
+     "title": "The professional challenge of balancing sustained wood production and ecosystem conservation in the native forests of south-eastern Australia",
+     "topic": "Forest Management and Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "native forest management",
+      "ecosystem conservation",
+      "forestry profession",
+      "community expectations",
+      "co-operative research"
+     ]
+    },
+    {
+     "id": "W2342288632",
+     "year": 1995,
+     "title": "Book Collection 1995 : Introduction to operations research / Frederick",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research"
+     ]
+    },
+    {
+     "id": "W1544481018",
+     "year": 1991,
+     "title": "Knowledge-Based System Analysis and Control Defense Switched Network Task Areas",
+     "topic": "Advanced Computational Techniques and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "expert systems",
+      "network management",
+      "event generation",
+      "common channel signaling",
+      "statistical monitoring"
+     ]
+    },
+    {
+     "id": "W1503337994",
+     "year": 1995,
+     "title": "Mapping combinatorial optimization problems onto neural networks",
+     "topic": "Neural Networks and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "combinatorial optimization",
+      "parallel computing",
+      "graph theory problems",
+      "VLSI placement",
+      "operations research"
+     ]
+    },
+    {
+     "id": "W2740715317",
+     "year": 1993,
+     "title": "The use of collaborative learning in the teaching of operational research to mathematics undergraduates",
+     "topic": "Mathematics Education and Pedagogy",
+     "field": "Mathematics",
+     "keywords": [
+      "cooperative learning",
+      "operational research",
+      "mathematics education",
+      "undergraduate mathematics teaching",
+      "undergraduate mathematics students"
+     ]
+    },
+    {
+     "id": "W2021469018",
+     "year": 1997,
+     "title": "A Modern Approach to Probability Theory",
+     "topic": "Probability and Statistical Research",
+     "field": "Mathematics",
+     "keywords": [
+      "probability theory",
+      "measure-theoretic probability"
+     ]
+    },
+    {
+     "id": "W2000827368",
+     "year": 1997,
+     "title": "Methods and applications of (max,+) linear algebra",
+     "topic": "Petri Nets in System Modeling",
+     "field": "Computer Science",
+     "keywords": [
+      "tropical semiring",
+      "systems of linear equations",
+      "discrete event systems",
+      "performance evaluation",
+      "Markov decision process"
+     ]
+    },
+    {
+     "id": "W7136161219",
+     "year": 1981,
+     "title": "A General Decision Model for Cost-Volume-Profit Analysis Under Uncertainty: A Comment.",
+     "topic": "Capital Investment and Risk Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "cost-volume-profit analysis",
+      "break-even point",
+      "demand uncertainty",
+      "production decisions",
+      "profit distribution"
+     ]
+    },
+    {
+     "id": "W2026142104",
+     "year": 1989,
+     "title": "The Implications of Cognitive-style Findings for Operational Research",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "cognitive style",
+      "management decision-making",
+      "management information systems",
+      "operational research",
+      "data presentation"
+     ]
+    },
+    {
+     "id": "W97521414",
+     "year": 1996,
+     "title": "The Planning and Scheduling of Production Systems",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "production planning",
+      "production scheduling",
+      "production systems",
+      "sustainable growth",
+      "quality of life"
+     ]
+    },
+    {
+     "id": "W2080735315",
+     "year": 1997,
+     "title": "Indo-Dutch Network Programme for Operational Research on the Control of Waterlogging and Salinization in Irrigated Agricultural Lands. Report of a Coordination Mission. Part II: Budget to Workplan 1998. November 1997",
+     "topic": "Irrigation Practices and Water Management",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "waterlogging control",
+      "salinization",
+      "irrigated land",
+      "operational research",
+      "research coordination"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"operational research\" OR stemmed \"operations research\" OR stemmed \"planning-programming-budgeting\" OR (stemmed \"systems analysis\" AND (RAND OR defence OR defense OR military))) NOT (stemmed \"Department of Operations Research\" OR stemmed \"Journal of Operational Research\" OR stemmed \"Operational Research Society\" OR stemmed \"Operations Research Center\" OR stemmed \"Operations Research Letters\" OR stemmed \"Operations Research Society\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1965958212",
+     "year": 2009,
+     "title": "Ranking of fuzzy numbers by a new metric",
+     "topic": "Fuzzy Systems and Optimization",
+     "field": "Mathematics",
+     "keywords": [
+      "fuzzy numbers",
+      "ranking of fuzzy numbers",
+      "metric distance",
+      "interval numbers",
+      "distance measures"
+     ]
+    },
+    {
+     "id": "W146195339",
+     "year": 2013,
+     "title": "Projekt RAiCe: Modulationsübertragungsfunktion der Panoramakameras",
+     "topic": "Image and Video Quality Assessment",
+     "field": "Computer Science",
+     "keywords": [
+      "modulation transfer function",
+      "panoramic camera",
+      "airport surveillance",
+      "video cameras",
+      "Nyquist frequency"
+     ]
+    },
+    {
+     "id": "W1568619910",
+     "year": 2008,
+     "title": "Developing a Conceptual Architecture for a Generalized Agent-based Modeling Environment (GAME)",
+     "topic": "Simulation Techniques and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "agent-based modeling",
+      "conceptual architecture",
+      "agent taxonomy",
+      "operations research and management science",
+      "model representation"
+     ]
+    },
+    {
+     "id": "W1972266209",
+     "year": 2011,
+     "title": "Modern heuristics for scheduling",
+     "topic": "Scheduling and Optimization Algorithms",
+     "field": "Engineering",
+     "keywords": [
+      "scheduling",
+      "heuristics",
+      "constructive algorithms",
+      "hybrid algorithm",
+      "rail freight"
+     ]
+    },
+    {
+     "id": "W2417757680",
+     "year": 2008,
+     "title": "Reducción de problemas de generación de horarios a SAT",
+     "topic": "Scheduling and Timetabling Solutions",
+     "field": "Decision Sciences",
+     "keywords": [
+      "timetabling",
+      "SAT encoding",
+      "propositional satisfiability",
+      "school scheduling",
+      "university timetabling"
+     ]
+    },
+    {
+     "id": "W2480940832",
+     "year": 2016,
+     "title": "Discrete choice models and operations research: a difficult combination",
+     "topic": "Economic and Environmental Valuation",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "discrete choice models",
+      "operations research",
+      "choice modeling",
+      "decision-making"
+     ]
+    },
+    {
+     "id": "W2023893768",
+     "year": 2008,
+     "title": "Efficient Employment of Non-Reactive Sensors",
+     "topic": "Military Defense Systems Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "target detection",
+      "sensor scheduling"
+     ]
+    },
+    {
+     "id": "W1486926197",
+     "year": 2010,
+     "title": "Effects of full transparency in supplier selection on subjectivity and bid quality",
+     "topic": "Multi-Criteria Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "supplier selection",
+      "transparency",
+      "subjectivity",
+      "requests for proposals",
+      "scoring methods"
+     ]
+    },
+    {
+     "id": "W4255602665",
+     "year": 2012,
+     "title": "About the Authors",
+     "topic": null,
+     "field": null,
+     "keywords": [
+      "regret",
+      "purchase decision",
+      "price and availability",
+      "dynamic decision making",
+      "adversarial games"
+     ]
+    },
+    {
+     "id": "W4405121351",
+     "year": 2021,
+     "title": "Application of R Programming in Solution and Sensitivity Analysis of Diet Problem of Indian Men",
+     "topic": "Optimization and Mathematical Programming",
+     "field": "Engineering",
+     "keywords": [
+      "diet problem",
+      "linear programming",
+      "R programming language",
+      "sensitivity analysis",
+      "nutrient requirements"
+     ]
+    },
+    {
+     "id": "W1546005656",
+     "year": 2011,
+     "title": "Neuro-Dynamic Programming and Reinforcement Learning for Optimal Energy Management of a Series Hydraulic Hybrid Vehicle Considering Engine Transient Emissions",
+     "topic": "Electric and Hybrid Vehicle Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "approximate dynamic programming",
+      "reinforcement learning",
+      "series hybrid electric vehicle",
+      "energy management",
+      "particulate emissions"
+     ]
+    },
+    {
+     "id": "W2792858710",
+     "year": 2017,
+     "title": "OPTIMIZATION IN NETWORKS: MODELING, ALGORITHMS AND APPLICATIONS",
+     "topic": "Complexity and Algorithms in Graphs",
+     "field": "Computer Science",
+     "keywords": [
+      "network optimization",
+      "network models",
+      "network flow",
+      "routing",
+      "facility location"
+     ]
+    },
+    {
+     "id": "W2071944611",
+     "year": 2003,
+     "title": "A contemporary analysis of road traffic crashes, fatalities and injuries in Trinidad and Tobago",
+     "topic": "Traffic and Road Safety",
+     "field": "Engineering",
+     "keywords": [
+      "road traffic crashes",
+      "traffic fatalities",
+      "road traffic injuries",
+      "pedestrian safety",
+      "urban traffic safety"
+     ]
+    },
+    {
+     "id": "W3093212826",
+     "year": 2020,
+     "title": "The Quadratic Multiknapsack Problem with Conflicts and Balance Constraints",
+     "topic": "Optimization and Packing Problems",
+     "field": "Engineering",
+     "keywords": [
+      "balance constraints",
+      "constraint programming",
+      "integer programming",
+      "fairness",
+      "combinatorial optimization"
+     ]
+    },
+    {
+     "id": "W7167505177",
+     "year": 2026,
+     "title": "3D Bin Packing Problem with Stackable Items (3DBPPsi) Benchmark Dataset",
+     "topic": "Optimization and Packing Problems",
+     "field": "Engineering",
+     "keywords": [
+      "heterogeneous fleet",
+      "vehicle selection",
+      "freight transport",
+      "loading density",
+      "benchmark instances"
+     ]
+    },
+    {
+     "id": "W1995850951",
+     "year": 2009,
+     "title": "A special combinatorial problem: pitch arrangement for pneumatic tires",
+     "topic": "Metaheuristic Optimization Algorithms Research",
+     "field": "Computer Science",
+     "keywords": [
+      "pneumatic tires",
+      "tabu search",
+      "combinatorial optimization",
+      "genetic algorithm comparison"
+     ]
+    },
+    {
+     "id": "W4412336669",
+     "year": 2013,
+     "title": "Sustainable Agrifood Production and Distribution through Innovative Technologies and Operational Research Applications",
+     "topic": "Agricultural economics and policies",
+     "field": "Social Sciences",
+     "keywords": [
+      "innovative technologies",
+      "operational research",
+      "food supply chain"
+     ]
+    },
+    {
+     "id": "W588120543",
+     "year": 2002,
+     "title": "Operations research proceedings 2001 : selected papers of the International Conference on Operations Research (OR 2001), Duisburg, September 3-5, 2001",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "optimization",
+      "decision-making"
+     ]
+    },
+    {
+     "id": "W2031035988",
+     "year": 2007,
+     "title": "Fuzzy facility location-allocation problem under the Hurwicz criterion",
+     "topic": "Facility Location and Emergency Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "Hurwicz criterion",
+      "fuzzy demand",
+      "demand uncertainty",
+      "hybrid intelligent algorithm",
+      "genetic algorithm"
+     ]
+    },
+    {
+     "id": "W2114570999",
+     "year": 2005,
+     "title": "Efficient primal-dual heuristic for a dynamic location problem",
+     "topic": "Facility Location and Emergency Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "dynamic facility location",
+      "facility closure",
+      "facility opening",
+      "upper and lower bounds",
+      "branch and bound"
+     ]
+    },
+    {
+     "id": "W4241075390",
+     "year": 2020,
+     "title": "New Algorithms for Secure Outsourcing of Large-Scale Systems of Linear Equations",
+     "topic": "Cryptography and Data Security",
+     "field": "Computer Science",
+     "keywords": [
+      "secure outsourcing",
+      "linear programming",
+      "homomorphic encryption",
+      "cloud computing",
+      "privacy-preserving computation"
+     ]
+    },
+    {
+     "id": "W2289284647",
+     "year": 2005,
+     "title": "Hygiene Behavior among Urban Poor in Indore:Reasons for Current Practices and Program Options",
+     "topic": "Child Nutrition and Water Access",
+     "field": "Nursing",
+     "keywords": [
+      "hygiene practices",
+      "urban slums",
+      "urban poor",
+      "hygiene promotion",
+      "child health"
+     ]
+    },
+    {
+     "id": "W2042228189",
+     "year": 2014,
+     "title": "Research on the Shortest Path Problem Based on Green Transportation",
+     "topic": "Vehicle Routing Optimization Methods",
+     "field": "Engineering",
+     "keywords": [
+      "shortest path",
+      "sustainable transport",
+      "Hebei Province",
+      "Shijiazhuang",
+      "prefecture-level cities"
+     ]
+    },
+    {
+     "id": "W639503770",
+     "year": 2000,
+     "title": "LOGISTICS AND OPERATIONS RESEARCH",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "logistics",
+      "operations research"
+     ]
+    },
+    {
+     "id": "W2786401909",
+     "year": 2018,
+     "title": "On Love and War: Reflections on the Abuse of Technical Rationality",
+     "topic": "War, Ethics, and Justification",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "technical rationality",
+      "American culture",
+      "marriage decline",
+      "divorce",
+      "cohabitation"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"operations research\" OR \"operational research\" OR \"planning-programming-budgeting\" OR (\"systems analysis\" AND (RAND OR McNamara))) NOT (\"Department of Operations Research\" OR \"Journal of Operational Research\" OR \"Operational Research Society\" OR \"Operations Research Society\" OR \"Operations Research Center\" OR \"Operations Research Letters\" OR \"Institute for Operations Research\" OR tuberculosis OR HIV OR malaria OR maternal OR hygiene OR nutrition OR \"Cross Ref\")": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"operational research\" OR stemmed \"operations research\" OR stemmed \"planning-programming-budgeting\" OR (stemmed \"systems analysis\" AND (McNamara OR RAND))) NOT (HIV OR stemmed \"Cross Ref\" OR stemmed \"Department of Operations Research\" OR stemmed \"Institute for Operations Research\" OR stemmed \"Journal of Operational Research\" OR stemmed \"Operational Research Society\" OR stemmed \"Operations Research Center\" OR stemmed \"Operations Research Letters\" OR stemmed \"Operations Research Society\" OR hygiene OR malaria OR maternal OR nutrition OR tuberculosis));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2737367279",
+     "year": 1964,
+     "title": "Closure to “Operations Research in Construction Planning”",
+     "topic": "Construction Project Management and Performance",
+     "field": "Decision Sciences",
+     "keywords": [
+      "operations research",
+      "construction planning"
+     ]
+    },
+    {
+     "id": "W4213248988",
+     "year": 1970,
+     "title": "Seventh International Symposium on Operations Research and Computer Applications in the Mineral Industries,Golden, Colorado,April 1968,Chairman Charles O. Frush. Colorado School of Mines Quarterly, 64 (3), 1969, viii + 393 p. (24 papers). Golden, Colorado. Price $10.00.",
+     "topic": "Mining Techniques and Economics",
+     "field": "Engineering",
+     "keywords": [
+      "operations research",
+      "computer applications",
+      "mining industry",
+      "optimization"
+     ]
+    },
+    {
+     "id": "W1483464228",
+     "year": 1979,
+     "title": "Application of the Simplex Algorithm to Image Restoration",
+     "topic": "Radio Astronomy Observations and Technology",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "image restoration",
+      "simplex algorithm",
+      "interferometry",
+      "undersampling",
+      "CLEAN algorithm"
+     ]
+    },
+    {
+     "id": "W4241070080",
+     "year": 1979,
+     "title": "Accounting and Operational Research -- Trunk or Tail?",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "accounting",
+      "operational research",
+      "management accounting"
+     ]
+    },
+    {
+     "id": "W2065993692",
+     "year": 1963,
+     "title": "Operations Research: Models for Production and Operations Management . Elwood S. Buffa. Wiley, New York, 1963. xii + 632 pp. Illus. $9.25.",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "production management",
+      "operations management",
+      "mathematical model",
+      "industrial management"
+     ]
+    },
+    {
+     "id": "W2028338317",
+     "year": 1957,
+     "title": "The Role of Operational Gaming in Operations Research",
+     "topic": "Game Theory and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "game theory",
+      "conflict situations",
+      "game solutions",
+      "sample size",
+      "competition effects"
+     ]
+    },
+    {
+     "id": "W600481370",
+     "year": 1978,
+     "title": "Operational Research for Managers",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operational research",
+      "decision-making",
+      "management science"
+     ]
+    },
+    {
+     "id": "W253168738",
+     "year": 1961,
+     "title": "FUTURE DEVELOPMENT OF OPERATIONS RESEARCH",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "decision theory",
+      "decentralized decision-making",
+      "decomposition principle",
+      "research program planning"
+     ]
+    },
+    {
+     "id": "W2112215068",
+     "year": 1979,
+     "title": "On the nature of problems in consulting practice",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "problem formulation",
+      "customer understanding",
+      "political complexity",
+      "policy challenges",
+      "problem-solving process"
+     ]
+    },
+    {
+     "id": "W1991612868",
+     "year": 1979,
+     "title": "The Language of Lot Size Revisited",
+     "topic": "Supply Chain and Inventory Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "lot size",
+      "economic order quantity",
+      "inventory model",
+      "terminology standardization",
+      "mathematical notation"
+     ]
+    },
+    {
+     "id": "W4254221387",
+     "year": 1978,
+     "title": "Book reviews",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "voluntary organisations",
+      "resource allocation",
+      "personal social services",
+      "policy planning",
+      "local government"
+     ]
+    },
+    {
+     "id": "W2164524925",
+     "year": 1966,
+     "title": "Problem-Solving Trends in Management Science",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "problem classification",
+      "production allocation",
+      "linear programming",
+      "Russell Ackoff"
+     ]
+    },
+    {
+     "id": "W2796102667",
+     "year": 1960,
+     "title": "Operations Research, Methods and Problems",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "optimization methods",
+      "optimization problems"
+     ]
+    },
+    {
+     "id": "W260007932",
+     "year": 1978,
+     "title": "Operational research for managers",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operational research",
+      "decision-making",
+      "management science"
+     ]
+    },
+    {
+     "id": "W2983180932",
+     "year": 1951,
+     "title": "The survey of fertilizer practice. An example of operational research in agriculture",
+     "topic": "Agricultural Science and Fertilization",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "fertilizer practices",
+      "agricultural research"
+     ]
+    },
+    {
+     "id": "W1999752543",
+     "year": 1973,
+     "title": "Pedestrian movement in crossing flows",
+     "topic": "Evacuation and Crowd Dynamics",
+     "field": "Engineering",
+     "keywords": [
+      "pedestrian movement",
+      "pedestrian conflicts",
+      "pedestrian flow rate",
+      "pedestrian speed",
+      "Victoria Station"
+     ]
+    },
+    {
+     "id": "W2028667426",
+     "year": 1973,
+     "title": "Computer based urban planning systems and the user interface",
+     "topic": "Decision Support System Applications",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "user interface design",
+      "urban planning decision-making",
+      "systems analysis",
+      "operations research",
+      "urban planning methodology"
+     ]
+    },
+    {
+     "id": "W2108037429",
+     "year": 1972,
+     "title": "The role of operational research in clinical chemistry",
+     "topic": "Healthcare Operations and Scheduling Optimization",
+     "field": "Health Professions",
+     "keywords": [
+      "operational research",
+      "clinical chemistry laboratory",
+      "laboratory simulation",
+      "laboratory efficiency",
+      "performance evaluation"
+     ]
+    },
+    {
+     "id": "W4251470392",
+     "year": 1961,
+     "title": "U.S. Operations Research Today",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "operations research practice"
+     ]
+    },
+    {
+     "id": "W2141321845",
+     "year": 1972,
+     "title": "Operational Research Education for Practitioners and Managers∗",
+     "topic": "Management and Marketing Education",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research education",
+      "history of operations research",
+      "practitioner needs",
+      "course curriculum development",
+      "management education"
+     ]
+    },
+    {
+     "id": "W4253698832",
+     "year": 1959,
+     "title": "REVIEWS",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "C. West Churchman"
+     ]
+    },
+    {
+     "id": "W2605569356",
+     "year": 1977,
+     "title": "Operations Research and Planning for Dharmpur",
+     "topic": "Facility Location and Emergency Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "infrastructure planning",
+      "road network design",
+      "facility location",
+      "computer graphics"
+     ]
+    },
+    {
+     "id": "W2075307541",
+     "year": 1975,
+     "title": "Resource management schemes",
+     "topic": "Resource-Constrained Project Scheduling",
+     "field": "Decision Sciences",
+     "keywords": [
+      "resource management",
+      "resource planning",
+      "integrated reporting",
+      "resource constraints",
+      "personnel strength"
+     ]
+    },
+    {
+     "id": "W80513662",
+     "year": 1969,
+     "title": "The Analysis of Effectiveness of Programs in Elementary and Secondary Education",
+     "topic": "Education and Public Policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "program budgeting",
+      "educational program effectiveness",
+      "primary education",
+      "secondary education",
+      "educational planning"
+     ]
+    },
+    {
+     "id": "W4241048578",
+     "year": 1976,
+     "title": "Abstracts",
+     "topic": "Management Theory and Practice",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "management studies",
+      "financial management",
+      "management accounting",
+      "control",
+      "marketing organization"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"operational research\" OR stemmed \"operations research\" OR stemmed \"planning-programming-budgeting\" OR (stemmed \"systems analysis\" AND (McNamara OR RAND))) NOT (HIV OR stemmed \"Cross Ref\" OR stemmed \"Department of Operations Research\" OR stemmed \"Institute for Operations Research\" OR stemmed \"Journal of Operational Research\" OR stemmed \"Operational Research Society\" OR stemmed \"Operations Research Center\" OR stemmed \"Operations Research Letters\" OR stemmed \"Operations Research Society\" OR hygiene OR malaria OR maternal OR nutrition OR tuberculosis));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1965047594",
+     "year": 1988,
+     "title": "Current practice of operational research/management science in South Africa",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operational research practice",
+      "management science",
+      "South Africa",
+      "mining industry",
+      "wildlife conservation"
+     ]
+    },
+    {
+     "id": "W2079499613",
+     "year": 1988,
+     "title": "Improving Infant and Child Survival Through Operational Research: A “Training the Trainers” Programme",
+     "topic": "Global Maternal and Child Health",
+     "field": "Medicine",
+     "keywords": [
+      "infant survival",
+      "child survival",
+      "trainer training",
+      "operational research",
+      "health professions education"
+     ]
+    },
+    {
+     "id": "W2001575957",
+     "year": 1996,
+     "title": "Intelligent systems in process engineering: a review",
+     "topic": "Fault Detection and Control Systems",
+     "field": "Engineering",
+     "keywords": [
+      "intelligent systems",
+      "process engineering",
+      "process diagnosis",
+      "process monitoring",
+      "intelligent control"
+     ]
+    },
+    {
+     "id": "W3025708254",
+     "year": 1982,
+     "title": "Teaching Policy Evaluation",
+     "topic": "Evaluation and Performance Assessment",
+     "field": "Decision Sciences",
+     "keywords": [
+      "policy evaluation",
+      "course design",
+      "program evaluation",
+      "assessment methods",
+      "statistical analysis"
+     ]
+    },
+    {
+     "id": "W593564039",
+     "year": 1992,
+     "title": "Review the status of the Federal Insecticide, Fungicide, and Rodenticide Act, pesticide reregistration program, and the section 6(a)(2) submission process : joint hearing before the Subcommittee on Department Operations, Research, and Foreign Agriculture of the Committee on Agriculture and the Subcommittee on Environment, Energy, and Natural Resources of the Committee on Government Operations, House of Representatives, One Hundred Second Congress, first session, October 30, 1991",
+     "topic": "Agricultural safety and regulations",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "Federal Insecticide, Fungicide, and Rodenticide Act",
+      "pesticide reregistration",
+      "pesticide regulation",
+      "pesticide registration",
+      "pesticide safety"
+     ]
+    },
+    {
+     "id": "W2403029881",
+     "year": 1982,
+     "title": "Editorial: Some Recent Advances in The Theory, Computation, and Applications of Network Flow Models",
+     "topic": "Complexity and Algorithms in Graphs",
+     "field": "Computer Science",
+     "keywords": [
+      "network flow model",
+      "network flow theory"
+     ]
+    },
+    {
+     "id": "W21432792",
+     "year": 1998,
+     "title": "Development of a Satellite Beacon Receiving Station",
+     "topic": "Spacecraft Design and Technology",
+     "field": "Engineering",
+     "keywords": [
+      "low-cost ground station",
+      "spacecraft health monitoring",
+      "low-cost hardware design"
+     ]
+    },
+    {
+     "id": "W2139346168",
+     "year": 1998,
+     "title": "Lot-Sizing with Start-Up Times",
+     "topic": "Scheduling and Optimization Algorithms",
+     "field": "Engineering",
+     "keywords": [
+      "lot sizing",
+      "start-up time",
+      "sequence-independent setup times",
+      "multi-item lot sizing",
+      "column generation"
+     ]
+    },
+    {
+     "id": "W33299009",
+     "year": 1996,
+     "title": "An Overview of Computer Aided Decision Support",
+     "topic": "Decision Support System Applications",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "computer-aided decision support",
+      "decision-making",
+      "personal computers",
+      "spreadsheet software",
+      "information management"
+     ]
+    },
+    {
+     "id": "W4300019932",
+     "year": 1995,
+     "title": "Operations research for program planning and management",
+     "topic": "Research, Science, and Academia",
+     "field": "Decision Sciences",
+     "keywords": [
+      "operations research",
+      "program planning",
+      "program management",
+      "institutionalization",
+      "capacity building"
+     ]
+    },
+    {
+     "id": "W2484817985",
+     "year": 1982,
+     "title": "A computational study of the generalized network algorithms",
+     "topic": "Complexity and Algorithms in Graphs",
+     "field": "Computer Science",
+     "keywords": [
+      "network optimization",
+      "primal simplex method",
+      "network algorithms",
+      "pricing strategy",
+      "computational efficiency"
+     ]
+    },
+    {
+     "id": "W783328035",
+     "year": 1997,
+     "title": "Environomic Optimization of District Heating Network Systems with Both Centralized and Decentralized Heat Pumps.",
+     "topic": "Integrated Energy Systems Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "district heating",
+      "heat pumps",
+      "combined heat and power",
+      "system configuration optimization",
+      "genetic algorithm"
+     ]
+    },
+    {
+     "id": "W2042752794",
+     "year": 1993,
+     "title": "The professional challenge of balancing sustained wood production and ecosystem conservation in the native forests of south-eastern Australia",
+     "topic": "Forest Management and Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "native forest management",
+      "ecosystem conservation",
+      "forestry profession",
+      "community expectations",
+      "co-operative research"
+     ]
+    },
+    {
+     "id": "W2342288632",
+     "year": 1995,
+     "title": "Book Collection 1995 : Introduction to operations research / Frederick",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research"
+     ]
+    },
+    {
+     "id": "W1503337994",
+     "year": 1995,
+     "title": "Mapping combinatorial optimization problems onto neural networks",
+     "topic": "Neural Networks and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "combinatorial optimization",
+      "parallel computing",
+      "graph theory problems",
+      "VLSI placement",
+      "operations research"
+     ]
+    },
+    {
+     "id": "W2740715317",
+     "year": 1993,
+     "title": "The use of collaborative learning in the teaching of operational research to mathematics undergraduates",
+     "topic": "Mathematics Education and Pedagogy",
+     "field": "Mathematics",
+     "keywords": [
+      "cooperative learning",
+      "operational research",
+      "mathematics education",
+      "undergraduate mathematics teaching",
+      "undergraduate mathematics students"
+     ]
+    },
+    {
+     "id": "W2021469018",
+     "year": 1997,
+     "title": "A Modern Approach to Probability Theory",
+     "topic": "Probability and Statistical Research",
+     "field": "Mathematics",
+     "keywords": [
+      "probability theory",
+      "measure-theoretic probability"
+     ]
+    },
+    {
+     "id": "W2000827368",
+     "year": 1997,
+     "title": "Methods and applications of (max,+) linear algebra",
+     "topic": "Petri Nets in System Modeling",
+     "field": "Computer Science",
+     "keywords": [
+      "tropical semiring",
+      "systems of linear equations",
+      "discrete event systems",
+      "performance evaluation",
+      "Markov decision process"
+     ]
+    },
+    {
+     "id": "W7136161219",
+     "year": 1981,
+     "title": "A General Decision Model for Cost-Volume-Profit Analysis Under Uncertainty: A Comment.",
+     "topic": "Capital Investment and Risk Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "cost-volume-profit analysis",
+      "break-even point",
+      "demand uncertainty",
+      "production decisions",
+      "profit distribution"
+     ]
+    },
+    {
+     "id": "W2026142104",
+     "year": 1989,
+     "title": "The Implications of Cognitive-style Findings for Operational Research",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "cognitive style",
+      "management decision-making",
+      "management information systems",
+      "operational research",
+      "data presentation"
+     ]
+    },
+    {
+     "id": "W97521414",
+     "year": 1996,
+     "title": "The Planning and Scheduling of Production Systems",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "production planning",
+      "production scheduling",
+      "production systems",
+      "sustainable growth",
+      "quality of life"
+     ]
+    },
+    {
+     "id": "W2080735315",
+     "year": 1997,
+     "title": "Indo-Dutch Network Programme for Operational Research on the Control of Waterlogging and Salinization in Irrigated Agricultural Lands. Report of a Coordination Mission. Part II: Budget to Workplan 1998. November 1997",
+     "topic": "Irrigation Practices and Water Management",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "waterlogging control",
+      "salinization",
+      "irrigated land",
+      "operational research",
+      "research coordination"
+     ]
+    },
+    {
+     "id": "W2315372311",
+     "year": 1996,
+     "title": "Military Operations Research: Responding to Change",
+     "topic": "Military Strategy and Technology",
+     "field": "Engineering",
+     "keywords": [
+      "organizational change"
+     ]
+    },
+    {
+     "id": "W2091688170",
+     "year": 1998,
+     "title": "The next generation of UK military satellite communication systems",
+     "topic": "Satellite Communication Systems",
+     "field": "Engineering",
+     "keywords": [
+      "military satellite communications",
+      "SKYNET",
+      "UK Ministry of Defence",
+      "dynamic loading",
+      "measures of effectiveness"
+     ]
+    },
+    {
+     "id": "W2112787791",
+     "year": 1989,
+     "title": "Career Planing and Management",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "career planning",
+      "career management",
+      "operations research applications",
+      "general management",
+      "human resource management"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"operational research\" OR stemmed \"operations research\" OR stemmed \"planning-programming-budgeting\" OR (stemmed \"systems analysis\" AND (McNamara OR RAND))) NOT (HIV OR stemmed \"Cross Ref\" OR stemmed \"Department of Operations Research\" OR stemmed \"Institute for Operations Research\" OR stemmed \"Journal of Operational Research\" OR stemmed \"Operational Research Society\" OR stemmed \"Operations Research Center\" OR stemmed \"Operations Research Letters\" OR stemmed \"Operations Research Society\" OR hygiene OR malaria OR maternal OR nutrition OR tuberculosis));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1965958212",
+     "year": 2009,
+     "title": "Ranking of fuzzy numbers by a new metric",
+     "topic": "Fuzzy Systems and Optimization",
+     "field": "Mathematics",
+     "keywords": [
+      "fuzzy numbers",
+      "ranking of fuzzy numbers",
+      "metric distance",
+      "interval numbers",
+      "distance measures"
+     ]
+    },
+    {
+     "id": "W146195339",
+     "year": 2013,
+     "title": "Projekt RAiCe: Modulationsübertragungsfunktion der Panoramakameras",
+     "topic": "Image and Video Quality Assessment",
+     "field": "Computer Science",
+     "keywords": [
+      "modulation transfer function",
+      "panoramic camera",
+      "airport surveillance",
+      "video cameras",
+      "Nyquist frequency"
+     ]
+    },
+    {
+     "id": "W1568619910",
+     "year": 2008,
+     "title": "Developing a Conceptual Architecture for a Generalized Agent-based Modeling Environment (GAME)",
+     "topic": "Simulation Techniques and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "agent-based modeling",
+      "conceptual architecture",
+      "agent taxonomy",
+      "operations research and management science",
+      "model representation"
+     ]
+    },
+    {
+     "id": "W1972266209",
+     "year": 2011,
+     "title": "Modern heuristics for scheduling",
+     "topic": "Scheduling and Optimization Algorithms",
+     "field": "Engineering",
+     "keywords": [
+      "scheduling",
+      "heuristics",
+      "constructive algorithms",
+      "hybrid algorithm",
+      "rail freight"
+     ]
+    },
+    {
+     "id": "W2417757680",
+     "year": 2008,
+     "title": "Reducción de problemas de generación de horarios a SAT",
+     "topic": "Scheduling and Timetabling Solutions",
+     "field": "Decision Sciences",
+     "keywords": [
+      "timetabling",
+      "SAT encoding",
+      "propositional satisfiability",
+      "school scheduling",
+      "university timetabling"
+     ]
+    },
+    {
+     "id": "W2480940832",
+     "year": 2016,
+     "title": "Discrete choice models and operations research: a difficult combination",
+     "topic": "Economic and Environmental Valuation",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "discrete choice models",
+      "operations research",
+      "choice modeling",
+      "decision-making"
+     ]
+    },
+    {
+     "id": "W2023893768",
+     "year": 2008,
+     "title": "Efficient Employment of Non-Reactive Sensors",
+     "topic": "Military Defense Systems Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "target detection",
+      "sensor scheduling"
+     ]
+    },
+    {
+     "id": "W1486926197",
+     "year": 2010,
+     "title": "Effects of full transparency in supplier selection on subjectivity and bid quality",
+     "topic": "Multi-Criteria Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "supplier selection",
+      "transparency",
+      "subjectivity",
+      "requests for proposals",
+      "scoring methods"
+     ]
+    },
+    {
+     "id": "W4405121351",
+     "year": 2021,
+     "title": "Application of R Programming in Solution and Sensitivity Analysis of Diet Problem of Indian Men",
+     "topic": "Optimization and Mathematical Programming",
+     "field": "Engineering",
+     "keywords": [
+      "diet problem",
+      "linear programming",
+      "R programming language",
+      "sensitivity analysis",
+      "nutrient requirements"
+     ]
+    },
+    {
+     "id": "W1546005656",
+     "year": 2011,
+     "title": "Neuro-Dynamic Programming and Reinforcement Learning for Optimal Energy Management of a Series Hydraulic Hybrid Vehicle Considering Engine Transient Emissions",
+     "topic": "Electric and Hybrid Vehicle Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "approximate dynamic programming",
+      "reinforcement learning",
+      "series hybrid electric vehicle",
+      "energy management",
+      "particulate emissions"
+     ]
+    },
+    {
+     "id": "W2792858710",
+     "year": 2017,
+     "title": "OPTIMIZATION IN NETWORKS: MODELING, ALGORITHMS AND APPLICATIONS",
+     "topic": "Complexity and Algorithms in Graphs",
+     "field": "Computer Science",
+     "keywords": [
+      "network optimization",
+      "network models",
+      "network flow",
+      "routing",
+      "facility location"
+     ]
+    },
+    {
+     "id": "W2071944611",
+     "year": 2003,
+     "title": "A contemporary analysis of road traffic crashes, fatalities and injuries in Trinidad and Tobago",
+     "topic": "Traffic and Road Safety",
+     "field": "Engineering",
+     "keywords": [
+      "road traffic crashes",
+      "traffic fatalities",
+      "road traffic injuries",
+      "pedestrian safety",
+      "urban traffic safety"
+     ]
+    },
+    {
+     "id": "W3093212826",
+     "year": 2020,
+     "title": "The Quadratic Multiknapsack Problem with Conflicts and Balance Constraints",
+     "topic": "Optimization and Packing Problems",
+     "field": "Engineering",
+     "keywords": [
+      "balance constraints",
+      "constraint programming",
+      "integer programming",
+      "fairness",
+      "combinatorial optimization"
+     ]
+    },
+    {
+     "id": "W7167505177",
+     "year": 2026,
+     "title": "3D Bin Packing Problem with Stackable Items (3DBPPsi) Benchmark Dataset",
+     "topic": "Optimization and Packing Problems",
+     "field": "Engineering",
+     "keywords": [
+      "heterogeneous fleet",
+      "vehicle selection",
+      "freight transport",
+      "loading density",
+      "benchmark instances"
+     ]
+    },
+    {
+     "id": "W1995850951",
+     "year": 2009,
+     "title": "A special combinatorial problem: pitch arrangement for pneumatic tires",
+     "topic": "Metaheuristic Optimization Algorithms Research",
+     "field": "Computer Science",
+     "keywords": [
+      "pneumatic tires",
+      "tabu search",
+      "combinatorial optimization",
+      "genetic algorithm comparison"
+     ]
+    },
+    {
+     "id": "W4412336669",
+     "year": 2013,
+     "title": "Sustainable Agrifood Production and Distribution through Innovative Technologies and Operational Research Applications",
+     "topic": "Agricultural economics and policies",
+     "field": "Social Sciences",
+     "keywords": [
+      "innovative technologies",
+      "operational research",
+      "food supply chain"
+     ]
+    },
+    {
+     "id": "W588120543",
+     "year": 2002,
+     "title": "Operations research proceedings 2001 : selected papers of the International Conference on Operations Research (OR 2001), Duisburg, September 3-5, 2001",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "optimization",
+      "decision-making"
+     ]
+    },
+    {
+     "id": "W2031035988",
+     "year": 2007,
+     "title": "Fuzzy facility location-allocation problem under the Hurwicz criterion",
+     "topic": "Facility Location and Emergency Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "Hurwicz criterion",
+      "fuzzy demand",
+      "demand uncertainty",
+      "hybrid intelligent algorithm",
+      "genetic algorithm"
+     ]
+    },
+    {
+     "id": "W2114570999",
+     "year": 2005,
+     "title": "Efficient primal-dual heuristic for a dynamic location problem",
+     "topic": "Facility Location and Emergency Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "dynamic facility location",
+      "facility closure",
+      "facility opening",
+      "upper and lower bounds",
+      "branch and bound"
+     ]
+    },
+    {
+     "id": "W4241075390",
+     "year": 2020,
+     "title": "New Algorithms for Secure Outsourcing of Large-Scale Systems of Linear Equations",
+     "topic": "Cryptography and Data Security",
+     "field": "Computer Science",
+     "keywords": [
+      "secure outsourcing",
+      "linear programming",
+      "homomorphic encryption",
+      "cloud computing",
+      "privacy-preserving computation"
+     ]
+    },
+    {
+     "id": "W2042228189",
+     "year": 2014,
+     "title": "Research on the Shortest Path Problem Based on Green Transportation",
+     "topic": "Vehicle Routing Optimization Methods",
+     "field": "Engineering",
+     "keywords": [
+      "shortest path",
+      "sustainable transport",
+      "Hebei Province",
+      "Shijiazhuang",
+      "prefecture-level cities"
+     ]
+    },
+    {
+     "id": "W639503770",
+     "year": 2000,
+     "title": "LOGISTICS AND OPERATIONS RESEARCH",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "logistics",
+      "operations research"
+     ]
+    },
+    {
+     "id": "W2786401909",
+     "year": 2018,
+     "title": "On Love and War: Reflections on the Abuse of Technical Rationality",
+     "topic": "War, Ethics, and Justification",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "technical rationality",
+      "American culture",
+      "marriage decline",
+      "divorce",
+      "cohabitation"
+     ]
+    },
+    {
+     "id": "W851606327",
+     "year": 2015,
+     "title": "The Quadratic Assignment Problem",
+     "topic": "Facility Location and Emergency Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "quadratic assignment problem",
+      "facility location",
+      "combinatorial optimization",
+      "exact algorithms",
+      "heuristic algorithms"
+     ]
+    },
+    {
+     "id": "W2099703409",
+     "year": 2012,
+     "title": "Using Mathematical Programming For Marketing Plan Optimization",
+     "topic": "Optimization and Mathematical Programming",
+     "field": "Engineering",
+     "keywords": [
+      "resource allocation",
+      "revenue maximization",
+      "multivariate testing",
+      "emerging markets",
+      "Asia"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"operations research\" OR \"operational research\" OR \"planning-programming-budgeting\" OR (\"systems analysis\" AND (McKean OR Hitch OR PPBS))) NOT (\"Department of Operations Research\" OR \"Journal of Operational Research\" OR \"Operational Research Society\" OR \"Operations Research Society\" OR \"Operations Research Center\" OR \"Operations Research Letters\" OR \"Institute for Operations Research\" OR \"operations research program\" OR \"operational research study\" OR \"family planning\" OR \"child survival\" OR tuberculosis OR HIV OR malaria OR maternal OR hygiene OR nutrition OR \"Cross Ref\")": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"operational research\" OR stemmed \"operations research\" OR stemmed \"planning-programming-budgeting\" OR (stemmed \"systems analysis\" AND (Hitch OR McKean OR PPBS))) NOT (HIV OR stemmed \"Cross Ref\" OR stemmed \"Department of Operations Research\" OR stemmed \"Institute for Operations Research\" OR stemmed \"Journal of Operational Research\" OR stemmed \"Operational Research Society\" OR stemmed \"Operations Research Center\" OR stemmed \"Operations Research Letters\" OR stemmed \"Operations Research Society\" OR stemmed \"child survival\" OR stemmed \"family planning\" OR stemmed \"operational research study\" OR stemmed \"operations research program\" OR hygiene OR malaria OR maternal OR nutrition OR tuberculosis));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2737367279",
+     "year": 1964,
+     "title": "Closure to “Operations Research in Construction Planning”",
+     "topic": "Construction Project Management and Performance",
+     "field": "Decision Sciences",
+     "keywords": [
+      "operations research",
+      "construction planning"
+     ]
+    },
+    {
+     "id": "W4213248988",
+     "year": 1970,
+     "title": "Seventh International Symposium on Operations Research and Computer Applications in the Mineral Industries,Golden, Colorado,April 1968,Chairman Charles O. Frush. Colorado School of Mines Quarterly, 64 (3), 1969, viii + 393 p. (24 papers). Golden, Colorado. Price $10.00.",
+     "topic": "Mining Techniques and Economics",
+     "field": "Engineering",
+     "keywords": [
+      "operations research",
+      "computer applications",
+      "mining industry",
+      "optimization"
+     ]
+    },
+    {
+     "id": "W1483464228",
+     "year": 1979,
+     "title": "Application of the Simplex Algorithm to Image Restoration",
+     "topic": "Radio Astronomy Observations and Technology",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "image restoration",
+      "simplex algorithm",
+      "interferometry",
+      "undersampling",
+      "CLEAN algorithm"
+     ]
+    },
+    {
+     "id": "W4241070080",
+     "year": 1979,
+     "title": "Accounting and Operational Research -- Trunk or Tail?",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "accounting",
+      "operational research",
+      "management accounting"
+     ]
+    },
+    {
+     "id": "W2065993692",
+     "year": 1963,
+     "title": "Operations Research: Models for Production and Operations Management . Elwood S. Buffa. Wiley, New York, 1963. xii + 632 pp. Illus. $9.25.",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "production management",
+      "operations management",
+      "mathematical model",
+      "industrial management"
+     ]
+    },
+    {
+     "id": "W2028338317",
+     "year": 1957,
+     "title": "The Role of Operational Gaming in Operations Research",
+     "topic": "Game Theory and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "game theory",
+      "conflict situations",
+      "game solutions",
+      "sample size",
+      "competition effects"
+     ]
+    },
+    {
+     "id": "W600481370",
+     "year": 1978,
+     "title": "Operational Research for Managers",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operational research",
+      "decision-making",
+      "management science"
+     ]
+    },
+    {
+     "id": "W253168738",
+     "year": 1961,
+     "title": "FUTURE DEVELOPMENT OF OPERATIONS RESEARCH",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "decision theory",
+      "decentralized decision-making",
+      "decomposition principle",
+      "research program planning"
+     ]
+    },
+    {
+     "id": "W2112215068",
+     "year": 1979,
+     "title": "On the nature of problems in consulting practice",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "problem formulation",
+      "customer understanding",
+      "political complexity",
+      "policy challenges",
+      "problem-solving process"
+     ]
+    },
+    {
+     "id": "W1991612868",
+     "year": 1979,
+     "title": "The Language of Lot Size Revisited",
+     "topic": "Supply Chain and Inventory Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "lot size",
+      "economic order quantity",
+      "inventory model",
+      "terminology standardization",
+      "mathematical notation"
+     ]
+    },
+    {
+     "id": "W4254221387",
+     "year": 1978,
+     "title": "Book reviews",
+     "topic": "Public Policy and Administration Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "voluntary organisations",
+      "resource allocation",
+      "personal social services",
+      "policy planning",
+      "local government"
+     ]
+    },
+    {
+     "id": "W2164524925",
+     "year": 1966,
+     "title": "Problem-Solving Trends in Management Science",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "problem classification",
+      "production allocation",
+      "linear programming",
+      "Russell Ackoff"
+     ]
+    },
+    {
+     "id": "W2796102667",
+     "year": 1960,
+     "title": "Operations Research, Methods and Problems",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "optimization methods",
+      "optimization problems"
+     ]
+    },
+    {
+     "id": "W260007932",
+     "year": 1978,
+     "title": "Operational research for managers",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operational research",
+      "decision-making",
+      "management science"
+     ]
+    },
+    {
+     "id": "W2983180932",
+     "year": 1951,
+     "title": "The survey of fertilizer practice. An example of operational research in agriculture",
+     "topic": "Agricultural Science and Fertilization",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "fertilizer practices",
+      "agricultural research"
+     ]
+    },
+    {
+     "id": "W1999752543",
+     "year": 1973,
+     "title": "Pedestrian movement in crossing flows",
+     "topic": "Evacuation and Crowd Dynamics",
+     "field": "Engineering",
+     "keywords": [
+      "pedestrian movement",
+      "pedestrian conflicts",
+      "pedestrian flow rate",
+      "pedestrian speed",
+      "Victoria Station"
+     ]
+    },
+    {
+     "id": "W2028667426",
+     "year": 1973,
+     "title": "Computer based urban planning systems and the user interface",
+     "topic": "Decision Support System Applications",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "user interface design",
+      "urban planning decision-making",
+      "systems analysis",
+      "operations research",
+      "urban planning methodology"
+     ]
+    },
+    {
+     "id": "W2108037429",
+     "year": 1972,
+     "title": "The role of operational research in clinical chemistry",
+     "topic": "Healthcare Operations and Scheduling Optimization",
+     "field": "Health Professions",
+     "keywords": [
+      "operational research",
+      "clinical chemistry laboratory",
+      "laboratory simulation",
+      "laboratory efficiency",
+      "performance evaluation"
+     ]
+    },
+    {
+     "id": "W4251470392",
+     "year": 1961,
+     "title": "U.S. Operations Research Today",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "operations research practice"
+     ]
+    },
+    {
+     "id": "W2141321845",
+     "year": 1972,
+     "title": "Operational Research Education for Practitioners and Managers∗",
+     "topic": "Management and Marketing Education",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research education",
+      "history of operations research",
+      "practitioner needs",
+      "course curriculum development",
+      "management education"
+     ]
+    },
+    {
+     "id": "W4253698832",
+     "year": 1959,
+     "title": "REVIEWS",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "C. West Churchman"
+     ]
+    },
+    {
+     "id": "W2605569356",
+     "year": 1977,
+     "title": "Operations Research and Planning for Dharmpur",
+     "topic": "Facility Location and Emergency Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "infrastructure planning",
+      "road network design",
+      "facility location",
+      "computer graphics"
+     ]
+    },
+    {
+     "id": "W2075307541",
+     "year": 1975,
+     "title": "Resource management schemes",
+     "topic": "Resource-Constrained Project Scheduling",
+     "field": "Decision Sciences",
+     "keywords": [
+      "resource management",
+      "resource planning",
+      "integrated reporting",
+      "resource constraints",
+      "personnel strength"
+     ]
+    },
+    {
+     "id": "W80513662",
+     "year": 1969,
+     "title": "The Analysis of Effectiveness of Programs in Elementary and Secondary Education",
+     "topic": "Education and Public Policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "program budgeting",
+      "educational program effectiveness",
+      "primary education",
+      "secondary education",
+      "educational planning"
+     ]
+    },
+    {
+     "id": "W4241048578",
+     "year": 1976,
+     "title": "Abstracts",
+     "topic": "Management Theory and Practice",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "management studies",
+      "financial management",
+      "management accounting",
+      "control",
+      "marketing organization"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"operational research\" OR stemmed \"operations research\" OR stemmed \"planning-programming-budgeting\" OR (stemmed \"systems analysis\" AND (Hitch OR McKean OR PPBS))) NOT (HIV OR stemmed \"Cross Ref\" OR stemmed \"Department of Operations Research\" OR stemmed \"Institute for Operations Research\" OR stemmed \"Journal of Operational Research\" OR stemmed \"Operational Research Society\" OR stemmed \"Operations Research Center\" OR stemmed \"Operations Research Letters\" OR stemmed \"Operations Research Society\" OR stemmed \"child survival\" OR stemmed \"family planning\" OR stemmed \"operational research study\" OR stemmed \"operations research program\" OR hygiene OR malaria OR maternal OR nutrition OR tuberculosis));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1965047594",
+     "year": 1988,
+     "title": "Current practice of operational research/management science in South Africa",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operational research practice",
+      "management science",
+      "South Africa",
+      "mining industry",
+      "wildlife conservation"
+     ]
+    },
+    {
+     "id": "W2001575957",
+     "year": 1996,
+     "title": "Intelligent systems in process engineering: a review",
+     "topic": "Fault Detection and Control Systems",
+     "field": "Engineering",
+     "keywords": [
+      "intelligent systems",
+      "process engineering",
+      "process diagnosis",
+      "process monitoring",
+      "intelligent control"
+     ]
+    },
+    {
+     "id": "W3025708254",
+     "year": 1982,
+     "title": "Teaching Policy Evaluation",
+     "topic": "Evaluation and Performance Assessment",
+     "field": "Decision Sciences",
+     "keywords": [
+      "policy evaluation",
+      "course design",
+      "program evaluation",
+      "assessment methods",
+      "statistical analysis"
+     ]
+    },
+    {
+     "id": "W593564039",
+     "year": 1992,
+     "title": "Review the status of the Federal Insecticide, Fungicide, and Rodenticide Act, pesticide reregistration program, and the section 6(a)(2) submission process : joint hearing before the Subcommittee on Department Operations, Research, and Foreign Agriculture of the Committee on Agriculture and the Subcommittee on Environment, Energy, and Natural Resources of the Committee on Government Operations, House of Representatives, One Hundred Second Congress, first session, October 30, 1991",
+     "topic": "Agricultural safety and regulations",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "Federal Insecticide, Fungicide, and Rodenticide Act",
+      "pesticide reregistration",
+      "pesticide regulation",
+      "pesticide registration",
+      "pesticide safety"
+     ]
+    },
+    {
+     "id": "W2403029881",
+     "year": 1982,
+     "title": "Editorial: Some Recent Advances in The Theory, Computation, and Applications of Network Flow Models",
+     "topic": "Complexity and Algorithms in Graphs",
+     "field": "Computer Science",
+     "keywords": [
+      "network flow model",
+      "network flow theory"
+     ]
+    },
+    {
+     "id": "W2139346168",
+     "year": 1998,
+     "title": "Lot-Sizing with Start-Up Times",
+     "topic": "Scheduling and Optimization Algorithms",
+     "field": "Engineering",
+     "keywords": [
+      "lot sizing",
+      "start-up time",
+      "sequence-independent setup times",
+      "multi-item lot sizing",
+      "column generation"
+     ]
+    },
+    {
+     "id": "W33299009",
+     "year": 1996,
+     "title": "An Overview of Computer Aided Decision Support",
+     "topic": "Decision Support System Applications",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "computer-aided decision support",
+      "decision-making",
+      "personal computers",
+      "spreadsheet software",
+      "information management"
+     ]
+    },
+    {
+     "id": "W2484817985",
+     "year": 1982,
+     "title": "A computational study of the generalized network algorithms",
+     "topic": "Complexity and Algorithms in Graphs",
+     "field": "Computer Science",
+     "keywords": [
+      "network optimization",
+      "primal simplex method",
+      "network algorithms",
+      "pricing strategy",
+      "computational efficiency"
+     ]
+    },
+    {
+     "id": "W783328035",
+     "year": 1997,
+     "title": "Environomic Optimization of District Heating Network Systems with Both Centralized and Decentralized Heat Pumps.",
+     "topic": "Integrated Energy Systems Optimization",
+     "field": "Engineering",
+     "keywords": [
+      "district heating",
+      "heat pumps",
+      "combined heat and power",
+      "system configuration optimization",
+      "genetic algorithm"
+     ]
+    },
+    {
+     "id": "W2042752794",
+     "year": 1993,
+     "title": "The professional challenge of balancing sustained wood production and ecosystem conservation in the native forests of south-eastern Australia",
+     "topic": "Forest Management and Policy",
+     "field": "Environmental Science",
+     "keywords": [
+      "native forest management",
+      "ecosystem conservation",
+      "forestry profession",
+      "community expectations",
+      "co-operative research"
+     ]
+    },
+    {
+     "id": "W2342288632",
+     "year": 1995,
+     "title": "Book Collection 1995 : Introduction to operations research / Frederick",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research"
+     ]
+    },
+    {
+     "id": "W1503337994",
+     "year": 1995,
+     "title": "Mapping combinatorial optimization problems onto neural networks",
+     "topic": "Neural Networks and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "combinatorial optimization",
+      "parallel computing",
+      "graph theory problems",
+      "VLSI placement",
+      "operations research"
+     ]
+    },
+    {
+     "id": "W2740715317",
+     "year": 1993,
+     "title": "The use of collaborative learning in the teaching of operational research to mathematics undergraduates",
+     "topic": "Mathematics Education and Pedagogy",
+     "field": "Mathematics",
+     "keywords": [
+      "cooperative learning",
+      "operational research",
+      "mathematics education",
+      "undergraduate mathematics teaching",
+      "undergraduate mathematics students"
+     ]
+    },
+    {
+     "id": "W2021469018",
+     "year": 1997,
+     "title": "A Modern Approach to Probability Theory",
+     "topic": "Probability and Statistical Research",
+     "field": "Mathematics",
+     "keywords": [
+      "probability theory",
+      "measure-theoretic probability"
+     ]
+    },
+    {
+     "id": "W2000827368",
+     "year": 1997,
+     "title": "Methods and applications of (max,+) linear algebra",
+     "topic": "Petri Nets in System Modeling",
+     "field": "Computer Science",
+     "keywords": [
+      "tropical semiring",
+      "systems of linear equations",
+      "discrete event systems",
+      "performance evaluation",
+      "Markov decision process"
+     ]
+    },
+    {
+     "id": "W7136161219",
+     "year": 1981,
+     "title": "A General Decision Model for Cost-Volume-Profit Analysis Under Uncertainty: A Comment.",
+     "topic": "Capital Investment and Risk Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "cost-volume-profit analysis",
+      "break-even point",
+      "demand uncertainty",
+      "production decisions",
+      "profit distribution"
+     ]
+    },
+    {
+     "id": "W2026142104",
+     "year": 1989,
+     "title": "The Implications of Cognitive-style Findings for Operational Research",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "cognitive style",
+      "management decision-making",
+      "management information systems",
+      "operational research",
+      "data presentation"
+     ]
+    },
+    {
+     "id": "W97521414",
+     "year": 1996,
+     "title": "The Planning and Scheduling of Production Systems",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "production planning",
+      "production scheduling",
+      "production systems",
+      "sustainable growth",
+      "quality of life"
+     ]
+    },
+    {
+     "id": "W2080735315",
+     "year": 1997,
+     "title": "Indo-Dutch Network Programme for Operational Research on the Control of Waterlogging and Salinization in Irrigated Agricultural Lands. Report of a Coordination Mission. Part II: Budget to Workplan 1998. November 1997",
+     "topic": "Irrigation Practices and Water Management",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "waterlogging control",
+      "salinization",
+      "irrigated land",
+      "operational research",
+      "research coordination"
+     ]
+    },
+    {
+     "id": "W2315372311",
+     "year": 1996,
+     "title": "Military Operations Research: Responding to Change",
+     "topic": "Military Strategy and Technology",
+     "field": "Engineering",
+     "keywords": [
+      "organizational change"
+     ]
+    },
+    {
+     "id": "W2112787791",
+     "year": 1989,
+     "title": "Career Planing and Management",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "career planning",
+      "career management",
+      "operations research applications",
+      "general management",
+      "human resource management"
+     ]
+    },
+    {
+     "id": "W1975666914",
+     "year": 1998,
+     "title": "Bridging the gap between clinicians and health managers",
+     "topic": "Health Services Management and Policy",
+     "field": "Health Professions",
+     "keywords": [
+      "health management",
+      "patient information systems",
+      "communication tools",
+      "health policy",
+      "health data management"
+     ]
+    },
+    {
+     "id": "W2145404477",
+     "year": 1998,
+     "title": "Feature Article—The World Wide Web: Opportunities for Operations Research and Management Science",
+     "topic": "Engineering and Information Technology",
+     "field": "Computer Science",
+     "keywords": [
+      "World Wide Web",
+      "operations research",
+      "management science",
+      "web application",
+      "distributed computing"
+     ]
+    },
+    {
+     "id": "W2119658667",
+     "year": 1992,
+     "title": "Review of the Uruguay round of multilateral trade negotiations under the General Agreement on Tariffs and Trade : hearing before the Subcommittee on Department Operations, Research, and Foreign Agriculture of the Committee on Agriculture, House of Representatives, One Hundred Second Congress, first session, February 28, 1991",
+     "topic": "World Trade Organization Law",
+     "field": "Social Sciences",
+     "keywords": [
+      "Uruguay Round",
+      "GATT",
+      "multilateral trade negotiations",
+      "agricultural trade",
+      "trade policy"
+     ]
+    },
+    {
+     "id": "W4254319726",
+     "year": 1984,
+     "title": "Contributors To This Issue",
+     "topic": null,
+     "field": null,
+     "keywords": []
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"operational research\" OR stemmed \"operations research\" OR stemmed \"planning-programming-budgeting\" OR (stemmed \"systems analysis\" AND (Hitch OR McKean OR PPBS))) NOT (HIV OR stemmed \"Cross Ref\" OR stemmed \"Department of Operations Research\" OR stemmed \"Institute for Operations Research\" OR stemmed \"Journal of Operational Research\" OR stemmed \"Operational Research Society\" OR stemmed \"Operations Research Center\" OR stemmed \"Operations Research Letters\" OR stemmed \"Operations Research Society\" OR stemmed \"child survival\" OR stemmed \"family planning\" OR stemmed \"operational research study\" OR stemmed \"operations research program\" OR hygiene OR malaria OR maternal OR nutrition OR tuberculosis));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1965958212",
+     "year": 2009,
+     "title": "Ranking of fuzzy numbers by a new metric",
+     "topic": "Fuzzy Systems and Optimization",
+     "field": "Mathematics",
+     "keywords": [
+      "fuzzy numbers",
+      "ranking of fuzzy numbers",
+      "metric distance",
+      "interval numbers",
+      "distance measures"
+     ]
+    },
+    {
+     "id": "W146195339",
+     "year": 2013,
+     "title": "Projekt RAiCe: Modulationsübertragungsfunktion der Panoramakameras",
+     "topic": "Image and Video Quality Assessment",
+     "field": "Computer Science",
+     "keywords": [
+      "modulation transfer function",
+      "panoramic camera",
+      "airport surveillance",
+      "video cameras",
+      "Nyquist frequency"
+     ]
+    },
+    {
+     "id": "W1568619910",
+     "year": 2008,
+     "title": "Developing a Conceptual Architecture for a Generalized Agent-based Modeling Environment (GAME)",
+     "topic": "Simulation Techniques and Applications",
+     "field": "Decision Sciences",
+     "keywords": [
+      "agent-based modeling",
+      "conceptual architecture",
+      "agent taxonomy",
+      "operations research and management science",
+      "model representation"
+     ]
+    },
+    {
+     "id": "W1972266209",
+     "year": 2011,
+     "title": "Modern heuristics for scheduling",
+     "topic": "Scheduling and Optimization Algorithms",
+     "field": "Engineering",
+     "keywords": [
+      "scheduling",
+      "heuristics",
+      "constructive algorithms",
+      "hybrid algorithm",
+      "rail freight"
+     ]
+    },
+    {
+     "id": "W2417757680",
+     "year": 2008,
+     "title": "Reducción de problemas de generación de horarios a SAT",
+     "topic": "Scheduling and Timetabling Solutions",
+     "field": "Decision Sciences",
+     "keywords": [
+      "timetabling",
+      "SAT encoding",
+      "propositional satisfiability",
+      "school scheduling",
+      "university timetabling"
+     ]
+    },
+    {
+     "id": "W2480940832",
+     "year": 2016,
+     "title": "Discrete choice models and operations research: a difficult combination",
+     "topic": "Economic and Environmental Valuation",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "discrete choice models",
+      "operations research",
+      "choice modeling",
+      "decision-making"
+     ]
+    },
+    {
+     "id": "W2023893768",
+     "year": 2008,
+     "title": "Efficient Employment of Non-Reactive Sensors",
+     "topic": "Military Defense Systems Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "target detection",
+      "sensor scheduling"
+     ]
+    },
+    {
+     "id": "W1486926197",
+     "year": 2010,
+     "title": "Effects of full transparency in supplier selection on subjectivity and bid quality",
+     "topic": "Multi-Criteria Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "supplier selection",
+      "transparency",
+      "subjectivity",
+      "requests for proposals",
+      "scoring methods"
+     ]
+    },
+    {
+     "id": "W4405121351",
+     "year": 2021,
+     "title": "Application of R Programming in Solution and Sensitivity Analysis of Diet Problem of Indian Men",
+     "topic": "Optimization and Mathematical Programming",
+     "field": "Engineering",
+     "keywords": [
+      "diet problem",
+      "linear programming",
+      "R programming language",
+      "sensitivity analysis",
+      "nutrient requirements"
+     ]
+    },
+    {
+     "id": "W1546005656",
+     "year": 2011,
+     "title": "Neuro-Dynamic Programming and Reinforcement Learning for Optimal Energy Management of a Series Hydraulic Hybrid Vehicle Considering Engine Transient Emissions",
+     "topic": "Electric and Hybrid Vehicle Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "approximate dynamic programming",
+      "reinforcement learning",
+      "series hybrid electric vehicle",
+      "energy management",
+      "particulate emissions"
+     ]
+    },
+    {
+     "id": "W2792858710",
+     "year": 2017,
+     "title": "OPTIMIZATION IN NETWORKS: MODELING, ALGORITHMS AND APPLICATIONS",
+     "topic": "Complexity and Algorithms in Graphs",
+     "field": "Computer Science",
+     "keywords": [
+      "network optimization",
+      "network models",
+      "network flow",
+      "routing",
+      "facility location"
+     ]
+    },
+    {
+     "id": "W2071944611",
+     "year": 2003,
+     "title": "A contemporary analysis of road traffic crashes, fatalities and injuries in Trinidad and Tobago",
+     "topic": "Traffic and Road Safety",
+     "field": "Engineering",
+     "keywords": [
+      "road traffic crashes",
+      "traffic fatalities",
+      "road traffic injuries",
+      "pedestrian safety",
+      "urban traffic safety"
+     ]
+    },
+    {
+     "id": "W3093212826",
+     "year": 2020,
+     "title": "The Quadratic Multiknapsack Problem with Conflicts and Balance Constraints",
+     "topic": "Optimization and Packing Problems",
+     "field": "Engineering",
+     "keywords": [
+      "balance constraints",
+      "constraint programming",
+      "integer programming",
+      "fairness",
+      "combinatorial optimization"
+     ]
+    },
+    {
+     "id": "W7167505177",
+     "year": 2026,
+     "title": "3D Bin Packing Problem with Stackable Items (3DBPPsi) Benchmark Dataset",
+     "topic": "Optimization and Packing Problems",
+     "field": "Engineering",
+     "keywords": [
+      "heterogeneous fleet",
+      "vehicle selection",
+      "freight transport",
+      "loading density",
+      "benchmark instances"
+     ]
+    },
+    {
+     "id": "W1995850951",
+     "year": 2009,
+     "title": "A special combinatorial problem: pitch arrangement for pneumatic tires",
+     "topic": "Metaheuristic Optimization Algorithms Research",
+     "field": "Computer Science",
+     "keywords": [
+      "pneumatic tires",
+      "tabu search",
+      "combinatorial optimization",
+      "genetic algorithm comparison"
+     ]
+    },
+    {
+     "id": "W4412336669",
+     "year": 2013,
+     "title": "Sustainable Agrifood Production and Distribution through Innovative Technologies and Operational Research Applications",
+     "topic": "Agricultural economics and policies",
+     "field": "Social Sciences",
+     "keywords": [
+      "innovative technologies",
+      "operational research",
+      "food supply chain"
+     ]
+    },
+    {
+     "id": "W588120543",
+     "year": 2002,
+     "title": "Operations research proceedings 2001 : selected papers of the International Conference on Operations Research (OR 2001), Duisburg, September 3-5, 2001",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "operations research",
+      "optimization",
+      "decision-making"
+     ]
+    },
+    {
+     "id": "W2031035988",
+     "year": 2007,
+     "title": "Fuzzy facility location-allocation problem under the Hurwicz criterion",
+     "topic": "Facility Location and Emergency Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "Hurwicz criterion",
+      "fuzzy demand",
+      "demand uncertainty",
+      "hybrid intelligent algorithm",
+      "genetic algorithm"
+     ]
+    },
+    {
+     "id": "W2114570999",
+     "year": 2005,
+     "title": "Efficient primal-dual heuristic for a dynamic location problem",
+     "topic": "Facility Location and Emergency Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "dynamic facility location",
+      "facility closure",
+      "facility opening",
+      "upper and lower bounds",
+      "branch and bound"
+     ]
+    },
+    {
+     "id": "W4241075390",
+     "year": 2020,
+     "title": "New Algorithms for Secure Outsourcing of Large-Scale Systems of Linear Equations",
+     "topic": "Cryptography and Data Security",
+     "field": "Computer Science",
+     "keywords": [
+      "secure outsourcing",
+      "linear programming",
+      "homomorphic encryption",
+      "cloud computing",
+      "privacy-preserving computation"
+     ]
+    },
+    {
+     "id": "W2042228189",
+     "year": 2014,
+     "title": "Research on the Shortest Path Problem Based on Green Transportation",
+     "topic": "Vehicle Routing Optimization Methods",
+     "field": "Engineering",
+     "keywords": [
+      "shortest path",
+      "sustainable transport",
+      "Hebei Province",
+      "Shijiazhuang",
+      "prefecture-level cities"
+     ]
+    },
+    {
+     "id": "W639503770",
+     "year": 2000,
+     "title": "LOGISTICS AND OPERATIONS RESEARCH",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "logistics",
+      "operations research"
+     ]
+    },
+    {
+     "id": "W851606327",
+     "year": 2015,
+     "title": "The Quadratic Assignment Problem",
+     "topic": "Facility Location and Emergency Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "quadratic assignment problem",
+      "facility location",
+      "combinatorial optimization",
+      "exact algorithms",
+      "heuristic algorithms"
+     ]
+    },
+    {
+     "id": "W2099703409",
+     "year": 2012,
+     "title": "Using Mathematical Programming For Marketing Plan Optimization",
+     "topic": "Optimization and Mathematical Programming",
+     "field": "Engineering",
+     "keywords": [
+      "resource allocation",
+      "revenue maximization",
+      "multivariate testing",
+      "emerging markets",
+      "Asia"
+     ]
+    },
+    {
+     "id": "W4238182030",
+     "year": 2017,
+     "title": "Women and Tourism",
+     "topic": "Gender, Education, and Development Issues",
+     "field": "Social Sciences",
+     "keywords": [
+      "gender and tourism",
+      "women in tourism",
+      "gender mainstreaming",
+      "tourism development projects",
+      "women's empowerment"
+     ]
+    }
+   ]
+  }
+ }
+}

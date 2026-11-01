@@ -1,0 +1,1012 @@
+{
+ "\"Bayesian brain\" OR \"probabilistic population code\" OR \"probabilistic population codes\" OR \"Helmholtz machine\" OR (\"Bayesian observer\" AND (perception OR perceptual OR psychophysics)) OR ((\"cue integration\" OR \"cue combination\") AND (Bayesian OR optimal OR reliability OR \"maximum likelihood\" OR multisensory)) OR (Bayesian AND sensorimotor)": {
+  "to1979": {
+   "count": 2,
+   "mode": "all",
+   "seed": null,
+   "n": 2,
+   "works": [
+    {
+     "id": "W1973494548",
+     "year": 1943,
+     "title": "Binocular and Uniocular Threshold of Vision",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "binocular vision",
+      "visual threshold",
+      "visual perception"
+     ]
+    },
+    {
+     "id": "W2046213080",
+     "year": 1933,
+     "title": "Visual acuity and sodium-vapor light",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "gravity estimation",
+      "verticality perception",
+      "visual acuity",
+      "vestibular perception",
+      "somatosensory perception"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "count": 14,
+   "mode": "all",
+   "seed": null,
+   "n": 14,
+   "works": [
+    {
+     "id": "W2026799324",
+     "year": 1995,
+     "title": "The Helmholtz Machine",
+     "topic": "Neural Networks and Applications",
+     "subfield": "Artificial Intelligence",
+     "field": "Computer Science",
+     "keywords": [
+      "Helmholtz machine",
+      "variational lower bound",
+      "combinatorial explosion",
+      "parameter estimation",
+      "top-down and bottom-up processing"
+     ]
+    },
+    {
+     "id": "W1994841627",
+     "year": 1996,
+     "title": "Varieties of Helmholtz Machine",
+     "topic": "Neural Networks and Applications",
+     "subfield": "Artificial Intelligence",
+     "field": "Computer Science",
+     "keywords": [
+      "Helmholtz machine",
+      "unsupervised learning",
+      "top-down connections",
+      "delta rule",
+      "cortical processing"
+     ]
+    },
+    {
+     "id": "W3022628558",
+     "year": 1999,
+     "title": "The Helmholtz Machine",
+     "topic": "Neural Networks and Applications",
+     "subfield": "Artificial Intelligence",
+     "field": "Computer Science",
+     "keywords": [
+      "Helmholtz machine",
+      "variational lower bound",
+      "combinatorial explosion",
+      "parameter estimation",
+      "statistical inference"
+     ]
+    },
+    {
+     "id": "W2164182318",
+     "year": 1995,
+     "title": "Measurement and modeling of depth cue combination: in defense of weak fusion",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "perturbation analysis"
+     ]
+    },
+    {
+     "id": "W1604979084",
+     "year": 1996,
+     "title": "Bayesian decision theory and psychophysics",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "Bayesian decision theory",
+      "visual perception",
+      "perceptual bias",
+      "cue integration",
+      "prior assumptions"
+     ]
+    },
+    {
+     "id": "W2155503592",
+     "year": 1998,
+     "title": "Observer biases in the 3D interpretation of line drawings",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "line drawing",
+      "surface shape perception",
+      "observer bias",
+      "Bayesian observer model",
+      "lines of curvature"
+     ]
+    },
+    {
+     "id": "W2067829201",
+     "year": 1993,
+     "title": "Model observers for assessment of image quality.",
+     "topic": "Image and Video Quality Assessment",
+     "subfield": "Computer Vision and Pattern Recognition",
+     "field": "Computer Science",
+     "keywords": [
+      "model observer",
+      "image quality assessment",
+      "weak signal detection",
+      "Hotelling observer",
+      "linear discriminant analysis"
+     ]
+    },
+    {
+     "id": "W1756516444",
+     "year": 1992,
+     "title": "Linear discriminants and image quality",
+     "topic": "Image and Video Quality Assessment",
+     "subfield": "Computer Vision and Pattern Recognition",
+     "field": "Computer Science",
+     "keywords": [
+      "image quality assessment",
+      "linear discriminant function",
+      "Hotelling observer",
+      "ideal observer",
+      "figure of merit"
+     ]
+    },
+    {
+     "id": "W2034813979",
+     "year": 1991,
+     "title": "Shape-from-X: psychophysics and computation",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "depth cue integration",
+      "surface representation",
+      "robust statistics"
+     ]
+    },
+    {
+     "id": "W2141299556",
+     "year": 1993,
+     "title": "A perturbation analysis of depth perception from combinations of texture and motion cues",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "depth perception",
+      "texture gradient",
+      "cue weighting",
+      "cue reliability",
+      "perturbation analysis"
+     ]
+    },
+    {
+     "id": "W2129759359",
+     "year": 1996,
+     "title": "Bayesian Unsupervised Learning of Higher Order Structure",
+     "topic": "Bayesian Modeling and Causal Inference",
+     "subfield": "Artificial Intelligence",
+     "field": "Computer Science",
+     "keywords": [
+      "layered architecture",
+      "Bayesian networks",
+      "Helmholtz machine",
+      "approximate inference",
+      "expectation-maximization algorithm"
+     ]
+    },
+    {
+     "id": "W2019781059",
+     "year": 1997,
+     "title": "Factor Analysis Using Delta-Rule Wake-Sleep Learning",
+     "topic": "Neural Networks and Applications",
+     "subfield": "Artificial Intelligence",
+     "field": "Computer Science",
+     "keywords": [
+      "factor analysis",
+      "delta rule",
+      "Helmholtz machine",
+      "recognition model",
+      "generative models"
+     ]
+    },
+    {
+     "id": "W2053462229",
+     "year": 1998,
+     "title": "Bayesian Kullback Ying–Yang dependence reduction theory",
+     "topic": "Blind Source Separation Techniques",
+     "subfield": "Signal Processing",
+     "field": "Computer Science",
+     "keywords": [
+      "independent component analysis",
+      "factor analysis",
+      "number of components selection",
+      "stochastic approximation",
+      "mean-field approximation"
+     ]
+    },
+    {
+     "id": "W1967465676",
+     "year": 1999,
+     "title": "The What and Why of Binding",
+     "topic": "Neural dynamics and brain function",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "binding",
+      "temporal binding",
+      "neuronal synchronization",
+      "classical neural networks",
+      "neural code"
+     ]
+    }
+   ]
+  },
+  "2000-2011": {
+   "count": 89,
+   "mode": "sample",
+   "seed": 20261012,
+   "n": 25,
+   "works": [
+    {
+     "id": "W1548678907",
+     "year": 2010,
+     "title": "Visual and vestibular cue integration for heading perception in extrastriate visual cortex",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "heading perception",
+      "vestibular cues",
+      "visual cues",
+      "extrastriate cortex",
+      "population decoding"
+     ]
+    },
+    {
+     "id": "W1500773368",
+     "year": 2003,
+     "title": "Modelling the perceptual development of phonological contrasts with Optimality Theory and the Gradual Learning Algorithm.",
+     "topic": "Phonetics and Phonology Research",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "phonological contrasts",
+      "speech perception",
+      "perceptual development",
+      "Optimality Theory",
+      "vowel duration"
+     ]
+    },
+    {
+     "id": "W1862341891",
+     "year": 2009,
+     "title": "Foundations for Tracing Intuition",
+     "topic": "Decision-Making and Behavioral Economics",
+     "subfield": "General Decision Sciences",
+     "field": "Decision Sciences",
+     "keywords": [
+      "intuition",
+      "dual-process models",
+      "cue integration",
+      "think-aloud",
+      "eye tracking"
+     ]
+    },
+    {
+     "id": "W1989277978",
+     "year": 2007,
+     "title": "Texture and object motion in slant discrimination: Failure of reliability-based weighting of cues may be evidence for strong fusion",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "cue weighting",
+      "perturbation analysis",
+      "depth perception"
+     ]
+    },
+    {
+     "id": "W2074685565",
+     "year": 2006,
+     "title": "Pre-Attentive and Attentive Detection of Humans in Wide-Field Scenes",
+     "topic": "Video Surveillance and Tracking Methods",
+     "subfield": "Computer Vision and Pattern Recognition",
+     "field": "Computer Science",
+     "keywords": [
+      "human detection",
+      "foveated vision",
+      "cue integration",
+      "peripheral vision",
+      "saccades"
+     ]
+    },
+    {
+     "id": "W2148646638",
+     "year": 2009,
+     "title": "Can reinforcement learning explain the development of causal inference in multisensory integration?",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "multisensory integration",
+      "causal inference",
+      "reinforcement learning",
+      "Bayesian inference",
+      "cue integration"
+     ]
+    },
+    {
+     "id": "W2120741941",
+     "year": 2011,
+     "title": "Computational Mechanisms of Sensorimotor Control",
+     "topic": "Motor Control and Adaptation",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "sensorimotor control",
+      "motor control",
+      "optimal feedback control",
+      "impedance control",
+      "predictive control"
+     ]
+    },
+    {
+     "id": "W2079686476",
+     "year": 2009,
+     "title": "Synaptic computation underlying probabilistic inference",
+     "topic": "Neural dynamics and brain function",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "probabilistic inference",
+      "Bayesian decision making",
+      "posterior probability",
+      "cue combination",
+      "base rate neglect"
+     ]
+    },
+    {
+     "id": "W2036401064",
+     "year": 2005,
+     "title": "Internal models in sensorimotor integration: perspectives from adaptive control theory",
+     "topic": "Motor Control and Adaptation",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "internal models",
+      "sensorimotor integration",
+      "adaptive control",
+      "impedance control",
+      "arm movement"
+     ]
+    },
+    {
+     "id": "W1964242670",
+     "year": 2011,
+     "title": "Binocular Disparity Tuning and Visual–Vestibular Congruency of Multisensory Neurons in Macaque Parietal Cortex",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "multisensory integration",
+      "heading perception",
+      "optical flow",
+      "ventral intraparietal area",
+      "parietal cortex"
+     ]
+    },
+    {
+     "id": "W2131831448",
+     "year": 2004,
+     "title": "Probabilistic Computation in Spiking Populations",
+     "topic": "Neural dynamics and brain function",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "probabilistic computing",
+      "spiking neurons",
+      "Bayesian inference",
+      "neuronal populations",
+      "sensorimotor integration"
+     ]
+    },
+    {
+     "id": "W2158627410",
+     "year": 2011,
+     "title": "An extended-HCT semantic description for visual place recognition",
+     "topic": "Advanced Image and Video Retrieval Techniques",
+     "subfield": "Computer Vision and Pattern Recognition",
+     "field": "Computer Science",
+     "keywords": [
+      "visual place recognition",
+      "semantic descriptors",
+      "color histogram",
+      "imaging features",
+      "cue integration"
+     ]
+    },
+    {
+     "id": "W2165881750",
+     "year": 2009,
+     "title": "Multi-modal Semantic Place Classification",
+     "topic": "Robotics and Sensor-Based Localization",
+     "subfield": "Aerospace Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "mobile robots",
+      "semantic mapping",
+      "topological maps",
+      "indoor environment",
+      "laser range data"
+     ]
+    },
+    {
+     "id": "W2417476499",
+     "year": 2008,
+     "title": "Neural correlates of multisensory cue integration in macaque MSTd",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "visual-vestibular integration",
+      "perceptual sensitivity",
+      "neural correlates",
+      "perceptual decision making",
+      "macaque"
+     ]
+    },
+    {
+     "id": "W2013652395",
+     "year": 2009,
+     "title": "Multisensory integration: psychophysics, neurophysiology, and computation",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "multisensory integration",
+      "self-motion perception",
+      "cue integration",
+      "Bayesian inference",
+      "cue reliability"
+     ]
+    },
+    {
+     "id": "W2098469993",
+     "year": 2008,
+     "title": "Structure Inference for Bayesian Multisensory Scene Understanding",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "Bayesian model selection",
+      "data segregation",
+      "data integration",
+      "unsupervised learning",
+      "multimodal cue integration"
+     ]
+    },
+    {
+     "id": "W2025402130",
+     "year": 2010,
+     "title": "Reconstruction of two-dimensional movement trajectories from selected magnetoencephalography cortical currents by combined sparse Bayesian methods",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "magnetoencephalography",
+      "brain-computer interface",
+      "sparse Bayesian inference",
+      "sparse regression",
+      "pointing movements"
+     ]
+    },
+    {
+     "id": "W2100259206",
+     "year": 2008,
+     "title": "Probabilistic Population Codes for Bayesian Decision Making",
+     "topic": "Neural dynamics and brain function",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "Bayesian decision making",
+      "evidence accumulation",
+      "action selection",
+      "attractor dynamics",
+      "linear integration"
+     ]
+    },
+    {
+     "id": "W2142412018",
+     "year": 2009,
+     "title": "Cues for Haptic Perception of Compliance",
+     "topic": "Tactile and Sensory Interactions",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "haptic perception",
+      "hardness perception",
+      "discrimination thresholds",
+      "Weber's law",
+      "cue combination"
+     ]
+    },
+    {
+     "id": "W2261885769",
+     "year": 2005,
+     "title": "Neuroeconomics: How Neuroscience Can Inform Economics",
+     "topic": "Decision-Making and Behavioral Economics",
+     "subfield": "General Decision Sciences",
+     "field": "Decision Sciences",
+     "keywords": [
+      "neuroeconomics",
+      "dual-process models",
+      "executive function",
+      "emotional decision-making",
+      "state-dependent preferences"
+     ]
+    },
+    {
+     "id": "W2122904188",
+     "year": 2008,
+     "title": "Multisensory Integration in Macaque Visual Cortex Depends on Cue Reliability",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "multisensory integration",
+      "cue reliability",
+      "visual-vestibular integration",
+      "self-motion perception",
+      "macaque visual cortex"
+     ]
+    },
+    {
+     "id": "W2119823327",
+     "year": 2004,
+     "title": "Learning to detect natural image boundaries using local brightness, color, and texture cues",
+     "topic": "Image Retrieval and Classification Techniques",
+     "subfield": "Computer Vision and Pattern Recognition",
+     "field": "Computer Science",
+     "keywords": [
+      "boundary detection",
+      "brightness cues",
+      "color cues",
+      "texture cues",
+      "cue combination"
+     ]
+    },
+    {
+     "id": "W1982160447",
+     "year": 2006,
+     "title": "Graphical Model based Cue Integration Strategy for Head Tracking",
+     "topic": "Video Surveillance and Tracking Methods",
+     "subfield": "Computer Vision and Pattern Recognition",
+     "field": "Computer Science",
+     "keywords": [
+      "head tracking",
+      "cue integration",
+      "probabilistic graphical models",
+      "multi-cue fusion"
+     ]
+    },
+    {
+     "id": "W2030226628",
+     "year": 2011,
+     "title": "Multisensory Calibration Is Independent of Cue Reliability",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "cue reliability",
+      "cue integration",
+      "visual-vestibular integration",
+      "optical flow",
+      "sensory adaptation"
+     ]
+    },
+    {
+     "id": "W2133877521",
+     "year": 2006,
+     "title": "Bayesian inference with probabilistic population codes",
+     "topic": "Neural dynamics and brain function",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "Bayesian inference",
+      "neural population codes",
+      "neural variability",
+      "shot noise",
+      "Bayes' theorem"
+     ]
+    }
+   ]
+  },
+  "2012-2024": {
+   "count": 234,
+   "mode": "sample",
+   "seed": 20261012,
+   "n": 25,
+   "works": [
+    {
+     "id": "W2137560425",
+     "year": 2014,
+     "title": "Rhythmic complexity and predictive coding: a novel approach to modeling rhythm and meter perception in music",
+     "topic": "Neuroscience and Music Perception",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "musical rhythm",
+      "rhythmic complexity",
+      "predictive coding",
+      "meter perception",
+      "rhythm perception"
+     ]
+    },
+    {
+     "id": "W2098695329",
+     "year": 2012,
+     "title": "A SOM-based model for multi-sensory integration in the superior colliculus",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "multisensory integration",
+      "superior colliculus",
+      "self-organizing maps",
+      "cue integration",
+      "unsupervised learning"
+     ]
+    },
+    {
+     "id": "W2405116830",
+     "year": 2016,
+     "title": "A social Bayesian brain: How social knowledge can shape visual perception",
+     "topic": "Embodied and Extended Cognition",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "social cognition",
+      "visual perception",
+      "stereotypes",
+      "affective states"
+     ]
+    },
+    {
+     "id": "W2199601787",
+     "year": 2016,
+     "title": "Why fish pain cannot and should not be ruled out",
+     "topic": "Philosophy and Theoretical Science",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "fish sentience",
+      "fish pain",
+      "consciousness",
+      "neural mechanisms of pain",
+      "precautionary principle"
+     ]
+    },
+    {
+     "id": "W1152894400",
+     "year": 2015,
+     "title": "Statistically Optimal Multisensory Cue Integration: A Practical Tutorial",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "maximum likelihood estimation",
+      "sensory reliability",
+      "experimental design",
+      "perceptual precision",
+      "multisensory perception"
+     ]
+    },
+    {
+     "id": "W2606577169",
+     "year": 2017,
+     "title": "Adaptive and maladaptive neural compensatory consequences of sensory deprivation—From a phantom percept perspective",
+     "topic": "Tactile and Sensory Interactions",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "sensory deprivation",
+      "phantom limb pain",
+      "neuroplasticity",
+      "adaptive plasticity",
+      "maladaptive plasticity"
+     ]
+    },
+    {
+     "id": "W4403635312",
+     "year": 2024,
+     "title": "Computational joint action: Dynamical models to understand the development of joint coordination",
+     "topic": "Action Observation and Synchronization",
+     "subfield": "Social Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "joint action",
+      "coordination development",
+      "dynamic modeling",
+      "Nash equilibrium",
+      "Bayesian estimation"
+     ]
+    },
+    {
+     "id": "W4394993690",
+     "year": 2024,
+     "title": "Chaotic neural dynamics facilitate probabilistic computations through sampling",
+     "topic": "Neural dynamics and brain function",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "recurrent neural networks",
+      "sampling-based inference",
+      "probabilistic computing",
+      "sensory cue integration",
+      "synaptic learning"
+     ]
+    },
+    {
+     "id": "W4229368144",
+     "year": 2022,
+     "title": "Prior Expectations in Visual Speed Perception Predict Encoding Characteristics of Neurons in Area MT",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "Bayesian observer model",
+      "efficient coding",
+      "prior expectations",
+      "area MT",
+      "neural tuning"
+     ]
+    },
+    {
+     "id": "W2923249668",
+     "year": 2019,
+     "title": "Suboptimal human multisensory cue combination",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "cross-modal perception",
+      "audiovisual integration",
+      "perceptual decision making"
+     ]
+    },
+    {
+     "id": "W2168986765",
+     "year": 2013,
+     "title": "Active touch for robust perception under position uncertainty",
+     "topic": "Tactile and Sensory Interactions",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "active touch",
+      "active perception",
+      "tactile sensing",
+      "surface texture discrimination",
+      "sensorimotor loop"
+     ]
+    },
+    {
+     "id": "W3200044554",
+     "year": 2021,
+     "title": "Precision and the Bayesian brain",
+     "topic": "Embodied and Extended Cognition",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "precision",
+      "Bayesian brain",
+      "prior knowledge",
+      "weight of evidence",
+      "information reliability"
+     ]
+    },
+    {
+     "id": "W2325295315",
+     "year": 2016,
+     "title": "Bayesian Sensorimotor Psychology",
+     "topic": "Embodied and Extended Cognition",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "mental representation",
+      "intentional realism",
+      "eliminativism",
+      "instrumentalism",
+      "intentionality"
+     ]
+    },
+    {
+     "id": "W3080124771",
+     "year": 2020,
+     "title": "The Bayesian brain in imbalance: Medial, lateral and descending pathways in tinnitus and pain: A perspective",
+     "topic": "Hearing, Cochlea, Tinnitus, Genetics",
+     "subfield": "Sensory Systems",
+     "field": "Neuroscience",
+     "keywords": [
+      "tinnitus",
+      "pain",
+      "Bayesian brain",
+      "pathophysiology",
+      "descending inhibition"
+     ]
+    },
+    {
+     "id": "W2562219403",
+     "year": 2016,
+     "title": "Discovering affordances through perception and manipulation",
+     "topic": "Embodied and Extended Cognition",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "affordances",
+      "perception and action",
+      "sensorimotor learning",
+      "Bayesian networks",
+      "robot perception"
+     ]
+    },
+    {
+     "id": "W3174405525",
+     "year": 2021,
+     "title": "Perceptual justification in the Bayesian brain: a foundherentist account",
+     "topic": "Epistemology, Ethics, and Metaphysics",
+     "subfield": "Philosophy",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "perceptual justification",
+      "predictive processing",
+      "Bayesian brain",
+      "foundationalism",
+      "coherentism"
+     ]
+    },
+    {
+     "id": "W1996844104",
+     "year": 2012,
+     "title": "A sensorimotor paradigm for Bayesian model selection",
+     "topic": "Motor Control and Adaptation",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "Bayesian model selection",
+      "sensorimotor control",
+      "virtual reality",
+      "probe trials",
+      "probabilistic heuristics"
+     ]
+    },
+    {
+     "id": "W4282933041",
+     "year": 2022,
+     "title": "Graded Variation in T1w/T2w Ratio during Adolescence: Measurement, Caveats, and Implications for Development of Cortical Myelin",
+     "topic": "Advanced Neuroimaging Techniques and Applications",
+     "subfield": "Radiology, Nuclear Medicine and Imaging",
+     "field": "Medicine",
+     "keywords": [
+      "cortical myelination",
+      "adolescence",
+      "T1w/T2w ratio",
+      "cortical microstructure",
+      "cortical development"
+     ]
+    },
+    {
+     "id": "W2979127491",
+     "year": 2019,
+     "title": "From action to abstraction: The sensorimotor grounding of metaphor in Parkinson's disease",
+     "topic": "Language, Metaphor, and Cognition",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "metaphor comprehension",
+      "Parkinson's disease",
+      "embodied cognition",
+      "sensorimotor grounding",
+      "action words"
+     ]
+    },
+    {
+     "id": "W1983682862",
+     "year": 2013,
+     "title": "Functional Specializations of the Ventral Intraparietal Area for Multisensory Heading Discrimination",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "ventral intraparietal area",
+      "multisensory integration",
+      "self-motion perception",
+      "vestibular cues",
+      "visual cues"
+     ]
+    },
+    {
+     "id": "W4280650394",
+     "year": 2022,
+     "title": "Aberrant causal inference and presence of a compensatory mechanism in autism spectrum disorder",
+     "topic": "Autism Spectrum Disorder Research",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "autism spectrum disorder",
+      "causal inference",
+      "audiovisual integration",
+      "multisensory perception",
+      "cue combination"
+     ]
+    },
+    {
+     "id": "W4226445136",
+     "year": 2022,
+     "title": "What Do Models of Visual Perception Tell Us about Visual Phenomenology?",
+     "topic": "Philosophy and Theoretical Science",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "visual perception",
+      "visual phenomenology",
+      "perceptual models",
+      "philosophy of perception",
+      "visual experience"
+     ]
+    },
+    {
+     "id": "W2999957226",
+     "year": 2020,
+     "title": "Frequency-dependent integration of auditory and vestibular cues for self-motion perception",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "self-motion perception",
+      "multisensory integration",
+      "frequency dependence",
+      "vestibular threshold",
+      "hearing threshold"
+     ]
+    },
+    {
+     "id": "W4383620148",
+     "year": 2023,
+     "title": "Analgesia for the Bayesian Brain: How Predictive Coding Offers Insights Into the Subjectivity of Pain",
+     "topic": "Pain Mechanisms and Treatments",
+     "subfield": "Physiology",
+     "field": "Medicine",
+     "keywords": [
+      "predictive coding",
+      "Bayesian brain",
+      "pain perception",
+      "analgesia",
+      "anesthesia"
+     ]
+    },
+    {
+     "id": "W4393066372",
+     "year": 2024,
+     "title": "The Bayesian Brain and Tinnitus",
+     "topic": "Hearing, Cochlea, Tinnitus, Genetics",
+     "subfield": "Sensory Systems",
+     "field": "Neuroscience",
+     "keywords": [
+      "tinnitus",
+      "Bayesian brain",
+      "predictive coding",
+      "active inference",
+      "perceptual inference"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "query": "(\"cellular automata\" OR \"cellular automaton\" OR \"self-reproducing automata\" OR \"lattice gas automata\" OR (\"game of life\" AND (Conway OR cellular OR automaton))) NOT (\"quantum-dot cellular automata\" OR \"quantum-dot cellular automaton\" OR \"quantum dot cellular automata\")",
+ "years": [
+  1958
+ ],
+ "works": [
+  {
+   "id": "W2078273130",
+   "year": 1958,
+   "title": "Automata of high complexity and methods of increasing their reliability by redundancy",
+   "topic": "semigroups and automata theory",
+   "subfield": "Computational Theory and Mathematics",
+   "field": "Computer Science",
+   "top10": true,
+   "keywords": [
+    "automata theory",
+    "Turing machines",
+    "limits of computation",
+    "self-reproducing automata",
+    "John von Neumann"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+// The page's one tooltip for works, shared by the river and the Lifecycles view: a work's full
+// citation, or a precursor's title, following the pointer.
+
+import { citationNode } from "./cite";
+import type { ViewWork } from "./types";
+
+// Elements whose tooltip is wired; wiring one again does nothing
+const tipped = new WeakSet<Element>();
+let tipNode: HTMLDivElement | null = null;
+function tipElement(): HTMLDivElement {
+  if (tipNode) return tipNode;
+  tipNode = document.createElement("div");
+  tipNode.className = "work-tip";
+  tipNode.hidden = true;
+  document.body.append(tipNode);
+  return tipNode;
+}
+
+function precursorNode(node: SVGElement): HTMLSpanElement {
+  const span = document.createElement("span");
+  span.className = "cite";
+  span.append(`Precursor of ${node.dataset.band} (${node.dataset.year}), ${node.dataset.title}`);
+  return span;
+}
+
+// A tooltip with the full citation, following the pointer over a work's mark, label or line, or
+// over a precursor's mark on the river, anywhere inside `root`
+export function wireTip(root: HTMLElement, works: Map<number, ViewWork>): void {
+  if (tipped.has(root)) return;
+  tipped.add(root);
+  const tip = tipElement();
+  let shown: number | null = null;
+  const workAt = (t: EventTarget | null) => (t as Element | null)?.closest<SVGElement>(".pwork, .pwork-links, .pancestor");
+  root.addEventListener("pointermove", (e) => {
+    const node = workAt(e.target);
+    if (!node) {
+      tip.hidden = true;
+      shown = null;
+      return;
+    }
+    // a work's citation, built once while the pointer stays on it, or for the river's mark of a
+    // work older than its programme, its title, year and programme (it is not in the works data)
+    if (node.classList.contains("pancestor")) {
+      tip.replaceChildren(precursorNode(node));
+      shown = null;
+    } else if (Number(node.dataset.id) !== shown) {
+      shown = Number(node.dataset.id);
+      tip.replaceChildren(citationNode(works.get(shown)!));
+    }
+    tip.hidden = false;
+    tip.style.left = `${e.clientX + 14}px`;
+    tip.style.top = `${e.clientY + 16}px`;
+  });
+  root.addEventListener("pointerleave", () => {
+    tip.hidden = true;
+    shown = null;
+  });
+}

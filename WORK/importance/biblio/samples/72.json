@@ -1,0 +1,3460 @@
+{
+ "\"sustainability transition\" OR \"sustainability transitions\" OR \"socio-technical transition\" OR \"socio-technical transitions\" OR \"sociotechnical transition\" OR \"sociotechnical transitions\" OR \"strategic niche management\" OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR (\"transition management\" AND (sustainability OR sustainable OR transitions OR \"transition arena\" OR Loorbach OR Rotmans OR \"system innovation\")) OR (\"multi-level perspective\" AND (transition OR transitions OR regime OR regimes OR niche OR niches)) OR ((\"technological innovation system\" OR \"technological innovation systems\") AND (transition OR transitions OR sustainability OR sustainable OR renewable OR \"system functions\"))": {
+  "to1979": {
+   "n": 17,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"socio-technical transition\" OR stemmed \"socio-technical transitions\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sociotechnical transition\" OR stemmed \"sociotechnical transitions\" OR stemmed \"strategic niche management\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR (stemmed \"multi-level perspective\" AND (niche OR niches OR regime OR regimes OR transition OR transitions)) OR (stemmed \"transition management\" AND (Loorbach OR Rotmans OR stemmed \"system innovation\" OR stemmed \"transition arena\" OR sustainability OR sustainable OR transitions)) OR ((stemmed \"system functions\" OR renewable OR sustainability OR sustainable OR transition OR transitions) AND (stemmed \"technological innovation system\" OR stemmed \"technological innovation systems\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4214644218",
+     "year": 1863,
+     "title": "Uninflammable stuffs",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "small and medium-sized enterprises",
+      "sustainability transitions",
+      "intermediaries",
+      "local government",
+      "non-governmental organizations"
+     ]
+    },
+    {
+     "id": "W4252181186",
+     "year": 1913,
+     "title": "Solar energy and its utilization",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "multi-level perspective",
+      "biogas technology adoption",
+      "technology diffusion",
+      "social niche",
+      "innovation process"
+     ]
+    },
+    {
+     "id": "W1993371725",
+     "year": 1871,
+     "title": "The graphical method",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "energy transition",
+      "research collaboration networks",
+      "publication trends",
+      "bibliometric analysis"
+     ]
+    },
+    {
+     "id": "W4297983773",
+     "year": 1892,
+     "title": "Practical Pathology. A Manual for Students and Practitioners",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "pathology",
+      "pathology education",
+      "pathology practice"
+     ]
+    },
+    {
+     "id": "W4246382089",
+     "year": 1976,
+     "title": "Declaration of Brussels on human well-being in cities",
+     "topic": "Urban Transport and Accessibility",
+     "field": "Social Sciences",
+     "keywords": [
+      "sustainable transport",
+      "smart mobility",
+      "urban mobility",
+      "multi-level perspective",
+      "mobility infrastructure"
+     ]
+    },
+    {
+     "id": "W159618092",
+     "year": 1977,
+     "title": "Transportation and the environment",
+     "topic": "transportation and logistics systems",
+     "field": "Social Sciences",
+     "keywords": [
+      "transport and environment",
+      "transport decarbonization",
+      "low-carbon transportation",
+      "CO2 emissions from transport",
+      "mobility"
+     ]
+    },
+    {
+     "id": "W2584101378",
+     "year": 1978,
+     "title": "Southern Africa",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "multi-level perspective",
+      "socio-technical systems",
+      "innovation transition",
+      "piped water supply",
+      "surface water"
+     ]
+    },
+    {
+     "id": "W1974177312",
+     "year": 1977,
+     "title": "Organizational Transitions: Managing Complex Change",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "organizational change",
+      "complex change",
+      "change management",
+      "demand systems",
+      "organizational dynamics"
+     ]
+    },
+    {
+     "id": "W4245953119",
+     "year": 1978,
+     "title": "The gloucestershire landscape",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "multi-level perspective",
+      "socio-technical systems",
+      "innovation types",
+      "technological transition",
+      "piped water supply"
+     ]
+    },
+    {
+     "id": "W242709182",
+     "year": 1978,
+     "title": "Transition Management in a Changing Environment.",
+     "topic": "Organizational Management and Change",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "transition management",
+      "organizational change",
+      "human resource management"
+     ]
+    },
+    {
+     "id": "W296297690",
+     "year": 1977,
+     "title": "Toward socialism and self reliance : Tanzania's striving for sustained transition projected",
+     "topic": "International Development and Aid",
+     "field": "Social Sciences",
+     "keywords": [
+      "socialism",
+      "self-reliance",
+      "economic transition",
+      "Tanzania",
+      "development strategy"
+     ]
+    },
+    {
+     "id": "W4205118496",
+     "year": 1977,
+     "title": "BOOK NOTES",
+     "topic": "African Studies and Ethnography",
+     "field": "Social Sciences",
+     "keywords": [
+      "South Africa",
+      "East African Community",
+      "economic integration",
+      "multinational corporations",
+      "Tanzania"
+     ]
+    },
+    {
+     "id": "W2074170175",
+     "year": 1964,
+     "title": "A modular ultrasonic cleaner",
+     "topic": "Healthcare Regulation",
+     "field": "Health Professions",
+     "keywords": [
+      "ultrasonic cleaner",
+      "modular design"
+     ]
+    },
+    {
+     "id": "W4255869656",
+     "year": 1973,
+     "title": "Report on NATO Colloquium on money, banking, and credit in the Soviet Union and Eastern Europe",
+     "topic": "Russia and Soviet political economy",
+     "field": "Social Sciences",
+     "keywords": [
+      "Soviet Union",
+      "Eastern Europe",
+      "socio-technical transitions",
+      "institutional work",
+      "seawater desalination"
+     ]
+    },
+    {
+     "id": "W2016629539",
+     "year": 1972,
+     "title": "National Goal Formation in a Time of Transition",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "discontinuous change",
+      "transition management",
+      "value differences",
+      "conceptual mapping",
+      "unstructured information"
+     ]
+    },
+    {
+     "id": "W4248653170",
+     "year": 1963,
+     "title": "A cylindro-parabolic solar cooker",
+     "topic": "Energy and Environment Impacts",
+     "field": "Environmental Science",
+     "keywords": [
+      "solar cookers",
+      "biogas",
+      "household biogas",
+      "multi-level perspective",
+      "systems mapping"
+     ]
+    },
+    {
+     "id": "W2105996563",
+     "year": 1971,
+     "title": "News from Eastern Europe",
+     "topic": "Rural development and sustainability",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "care farms",
+      "Netherlands",
+      "organizational ecology",
+      "social movement theory",
+      "multi-level perspective"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"socio-technical transition\" OR stemmed \"socio-technical transitions\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sociotechnical transition\" OR stemmed \"sociotechnical transitions\" OR stemmed \"strategic niche management\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR (stemmed \"multi-level perspective\" AND (niche OR niches OR regime OR regimes OR transition OR transitions)) OR (stemmed \"transition management\" AND (Loorbach OR Rotmans OR stemmed \"system innovation\" OR stemmed \"transition arena\" OR sustainability OR sustainable OR transitions)) OR ((stemmed \"system functions\" OR renewable OR sustainability OR sustainable OR transition OR transitions) AND (stemmed \"technological innovation system\" OR stemmed \"technological innovation systems\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2052865927",
+     "year": 1988,
+     "title": "Transition management-a structured perspective",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "transition management",
+      "organizational change",
+      "change management models",
+      "management structure",
+      "employee influence"
+     ]
+    },
+    {
+     "id": "W2401231471",
+     "year": 1993,
+     "title": "Achieving success: moving beyond the comfort level.",
+     "topic": "Dental Education, Practice, Research",
+     "field": "Health Professions",
+     "keywords": [
+      "dental practice management",
+      "practice growth",
+      "transition to practice",
+      "buy-in",
+      "clinical capacity"
+     ]
+    },
+    {
+     "id": "W2014703376",
+     "year": 1996,
+     "title": "Sustainable development and Girardian economics",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "bounded rationality",
+      "behavioral economics",
+      "social interaction",
+      "organizational learning"
+     ]
+    },
+    {
+     "id": "W1995622160",
+     "year": 1996,
+     "title": "Urban ecological footprints: Why cities cannot be sustainable—And why they are a key to sustainability",
+     "topic": "Water-Energy-Food Nexus Studies",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban ecological footprint",
+      "wastewater treatment plants",
+      "water-energy-carbon nexus",
+      "carbon neutrality",
+      "sustainable urban development"
+     ]
+    },
+    {
+     "id": "W2466321242",
+     "year": 1991,
+     "title": "Envisioning information",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "socio-technical transitions",
+      "institutional entrepreneurship",
+      "transition experiments",
+      "multi-level perspective",
+      "power relations"
+     ]
+    },
+    {
+     "id": "W636258470",
+     "year": 1993,
+     "title": "The political economy of the transition process in Eastern Europe : proceedings of the 13th Arne Ryde Symposium, Rungsted Kyst, 11-12 June 1992",
+     "topic": "Post-Communist Economic and Political Transition",
+     "field": "Social Sciences",
+     "keywords": [
+      "post-communist transition",
+      "political economy",
+      "economic liberalization",
+      "stabilization programs",
+      "output decline"
+     ]
+    },
+    {
+     "id": "W605817672",
+     "year": 1998,
+     "title": "Outsourcing IT - The Legal Aspects: Planning, Contracting, Managing and the Law",
+     "topic": "Outsourcing and Supply Chain Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "IT outsourcing",
+      "outsourcing contracts",
+      "supplier selection",
+      "public procurement",
+      "service level agreements"
+     ]
+    },
+    {
+     "id": "W1991708927",
+     "year": 1989,
+     "title": "Transition management—An analysis of strategic considerations for effective implementation",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "transition management",
+      "organizational change",
+      "change management",
+      "change implementation",
+      "top management commitment"
+     ]
+    },
+    {
+     "id": "W64953815",
+     "year": 1998,
+     "title": "Post-transition management of transboundary resources : the case of Cyprus.",
+     "topic": "Transboundary Water Resource Management",
+     "field": "Social Sciences",
+     "keywords": [
+      "transboundary resources",
+      "Cyprus",
+      "natural resource governance",
+      "transition management",
+      "water resources"
+     ]
+    },
+    {
+     "id": "W2062596795",
+     "year": 1997,
+     "title": "Shifting organizational paradigms: Transitional management",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "organizational change",
+      "organizational paradigms",
+      "globalization",
+      "competition",
+      "technological change"
+     ]
+    },
+    {
+     "id": "W2085018145",
+     "year": 1999,
+     "title": "Policy of economic transition in Kyrgyzstan",
+     "topic": "Post-Communist Economic and Political Transition",
+     "field": "Social Sciences",
+     "keywords": [
+      "economic transition",
+      "Kyrgyzstan",
+      "post-Soviet transition",
+      "Gorbachev reforms",
+      "privatization"
+     ]
+    },
+    {
+     "id": "W2147233604",
+     "year": 1997,
+     "title": "The past and future of constructive technology assessment",
+     "topic": "Technology Assessment and Management",
+     "field": "Engineering",
+     "keywords": [
+      "constructive technology assessment",
+      "technology assessment",
+      "strategic niche management",
+      "stakeholder dialogue"
+     ]
+    },
+    {
+     "id": "W2094953473",
+     "year": 1991,
+     "title": "Human Resource Strategies for Organizations in Transition.",
+     "topic": "Human Resource and Talent Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "organizational change",
+      "human resource management",
+      "employee commitment",
+      "organizational culture",
+      "organizational design"
+     ]
+    },
+    {
+     "id": "W7213389738",
+     "year": 1988,
+     "title": "SPONGE ACTIVITIES AS A TOOL FOR CLASSROOM TRANSITION MANAGEMENT",
+     "topic": "Behavioral and Psychological Studies",
+     "field": "Psychology",
+     "keywords": [
+      "classroom transitions",
+      "transition management",
+      "student misbehavior",
+      "elementary school students",
+      "classroom management"
+     ]
+    },
+    {
+     "id": "W2058869237",
+     "year": 1998,
+     "title": "Regime shifts to sustainability through processes of niche formation: The approach of strategic niche management",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "strategic niche management",
+      "tipping points",
+      "niche formation",
+      "environmental technology",
+      "technological regimes"
+     ]
+    },
+    {
+     "id": "W572162194",
+     "year": 1996,
+     "title": "Global scenario group : first meeting report . The sustainability transition : beyond conventional development",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "scenario planning",
+      "sustainable development"
+     ]
+    },
+    {
+     "id": "W2182153095",
+     "year": 1988,
+     "title": "The NASA information system life-cycle transition management within the software project",
+     "topic": "Software Engineering Techniques and Practices",
+     "field": "Computer Science",
+     "keywords": [
+      "software development lifecycle",
+      "software acquisition",
+      "software assurance",
+      "information system development",
+      "software project management"
+     ]
+    },
+    {
+     "id": "W633495315",
+     "year": 1994,
+     "title": "The postcommunist economic transformation : essays in honor of Gregory Grossman",
+     "topic": "Post-Communist Economic and Political Transition",
+     "field": "Social Sciences",
+     "keywords": [
+      "transition economies",
+      "privatization",
+      "enterprise theory",
+      "market regulation",
+      "transport infrastructure"
+     ]
+    },
+    {
+     "id": "W2203870537",
+     "year": 1995,
+     "title": "DRILLING FOR REALITY1",
+     "topic": "Oil Spill Detection and Mitigation",
+     "field": "Environmental Science",
+     "keywords": [
+      "oil spill response"
+     ]
+    },
+    {
+     "id": "W2198595158",
+     "year": 1992,
+     "title": "The challenge of transition: management of the NREN is a concept that brings complexity with no good models",
+     "topic": "ICT Impact and Policies",
+     "field": "Engineering",
+     "keywords": [
+      "national research and education networks",
+      "network governance",
+      "organizational change",
+      "research infrastructure management"
+     ]
+    },
+    {
+     "id": "W1980258213",
+     "year": 1992,
+     "title": "Corporate strategy, location of investments and competitiveness: The case of Trelleborg/Boliden by Bengt Löfkvist and Mati Sallert",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "business strategy",
+      "lead-acid batteries",
+      "lithium-ion batteries",
+      "electric vehicles"
+     ]
+    },
+    {
+     "id": "W2898255167",
+     "year": 1995,
+     "title": "DSM shareholder incentives: Current designs and economic theory",
+     "topic": "Energy Efficiency and Management",
+     "field": "Energy",
+     "keywords": [
+      "demand-side management",
+      "shareholder incentives",
+      "utility regulation",
+      "incentive design",
+      "hidden costs"
+     ]
+    },
+    {
+     "id": "W2736934559",
+     "year": 1999,
+     "title": "EVs as a Stepping Stone Towards a Sustainable Transportation Regime: Stimulating Renewal by Means of Strategic Niche Management",
+     "topic": "Electric Vehicles and Infrastructure",
+     "field": "Engineering",
+     "keywords": [
+      "electric vehicles",
+      "sustainable transport",
+      "strategic niche management",
+      "technology renewal",
+      "transport policy"
+     ]
+    },
+    {
+     "id": "W2737060942",
+     "year": 1998,
+     "title": "Integrating EVs in a Sustainable Transport System: Strategic niche management as a new policy-instrument. In: Rip A. (editor).",
+     "topic": "Electric Vehicles and Infrastructure",
+     "field": "Engineering",
+     "keywords": [
+      "electric vehicles",
+      "sustainable transport",
+      "strategic niche management",
+      "policy instruments",
+      "transport policy"
+     ]
+    },
+    {
+     "id": "W874532602",
+     "year": 1999,
+     "title": "MANAGING THE RESTRUCTURING OF TRANSIT ORGANIZATIONS",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "change management",
+      "transition management",
+      "leadership",
+      "organizational structure",
+      "flexible organizational structure"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"socio-technical transition\" OR stemmed \"socio-technical transitions\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sociotechnical transition\" OR stemmed \"sociotechnical transitions\" OR stemmed \"strategic niche management\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR (stemmed \"multi-level perspective\" AND (niche OR niches OR regime OR regimes OR transition OR transitions)) OR (stemmed \"transition management\" AND (Loorbach OR Rotmans OR stemmed \"system innovation\" OR stemmed \"transition arena\" OR sustainability OR sustainable OR transitions)) OR ((stemmed \"system functions\" OR renewable OR sustainability OR sustainable OR transition OR transitions) AND (stemmed \"technological innovation system\" OR stemmed \"technological innovation systems\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3109523784",
+     "year": 2020,
+     "title": "Transforming Society Through Pilot and Demonstration Projects",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "pilot project",
+      "energy transition",
+      "mobility transition",
+      "politics of innovation",
+      "democratic participation"
+     ]
+    },
+    {
+     "id": "W4382023783",
+     "year": 2023,
+     "title": "In the Margins of Stakeholder Engagement: Fringe Stakeholders’ Inclusion in Sustainability Transition Initiatives",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "stakeholder engagement",
+      "sustainability transitions",
+      "multi-stakeholder approach",
+      "urban sustainability",
+      "research design"
+     ]
+    },
+    {
+     "id": "W7216486284",
+     "year": 2026,
+     "title": "Experimental study of pre-transition combustion effects on low-total-temperature ejector-to-ramjet mode transition in a kerosene-fueled RBCC combustor",
+     "topic": "Combustion and flame dynamics",
+     "field": "Engineering",
+     "keywords": [
+      "rocket-based combined cycle",
+      "kerosene fuel",
+      "flame holding"
+     ]
+    },
+    {
+     "id": "W7128479355",
+     "year": 2026,
+     "title": "From policy to practice – a systematic review of ESG integration in Malaysia’s higher education sector for strategic sustainability transformation",
+     "topic": "Sustainability in Higher Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "ESG integration",
+      "higher education institutions",
+      "Malaysia",
+      "sustainability transformation",
+      "policy-practice gap"
+     ]
+    },
+    {
+     "id": "W7162524838",
+     "year": 2026,
+     "title": "Eco-evolución de la cooperación para los ODS: holobiontes, juegos con retroalimentación ambiental y gobernanza común",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "symbiogenesis",
+      "holobiont",
+      "microbiome",
+      "2030 Agenda for Sustainable Development",
+      "Sustainable Development Goals"
+     ]
+    },
+    {
+     "id": "W2166803071",
+     "year": 2020,
+     "title": "Less Meat Initiatives: An Initial Exploration of a Diet-focused Social Innovation in Transitions to a More Sustainable Regime of Meat Provisioning",
+     "topic": "Agriculture Sustainability and Environmental Impact",
+     "field": "Environmental Science",
+     "keywords": [
+      "meat consumption reduction",
+      "social innovation",
+      "socio-technical transitions",
+      "diet",
+      "sustainable food systems"
+     ]
+    },
+    {
+     "id": "W3174679928",
+     "year": 2019,
+     "title": "Understanding and measuring energy innovation",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "energy technology innovation",
+      "innovation systems",
+      "socio-technical transitions",
+      "multi-level perspective",
+      "innovation indicators"
+     ]
+    },
+    {
+     "id": "W3174530000",
+     "year": 2021,
+     "title": "Managing a just transition in urban contexts",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "just transition",
+      "transition management",
+      "urban sustainability",
+      "post-carbon society",
+      "equity and fairness"
+     ]
+    },
+    {
+     "id": "W4411848480",
+     "year": 2025,
+     "title": "Unveiling public perceptions of battery technology in autonomous vehicles via topic modeling of news articles",
+     "topic": "Electric Vehicles and Infrastructure",
+     "field": "Engineering",
+     "keywords": [
+      "autonomous vehicles",
+      "public perception",
+      "battery technology",
+      "news media coverage",
+      "electric vehicle batteries"
+     ]
+    },
+    {
+     "id": "W7161941598",
+     "year": 2026,
+     "title": "Development of Novel Chemical Methodologies for Sustainable Transition-Metal Free Photochemistry",
+     "topic": "Radical Photochemical Reactions",
+     "field": "Chemistry",
+     "keywords": [
+      "photoredox catalysis",
+      "triarylamine",
+      "nitroaromatic compounds",
+      "sodium sulfinates",
+      "visible light absorption"
+     ]
+    },
+    {
+     "id": "W7136068549",
+     "year": 2026,
+     "title": "Data for: THE STRATEGIC CONSUMER IN LIVE STREAMING COMMERCE: REDESIGNING INTERFACES AS DECISION SUPPORT SYSTEMS FOR SUSTAINABLE TRANSITIONS",
+     "topic": "Technology Adoption and User Behaviour",
+     "field": "Decision Sciences",
+     "keywords": [
+      "live streaming e-commerce",
+      "purchase decision",
+      "interface redesign",
+      "decision support system",
+      "sustainability transitions"
+     ]
+    },
+    {
+     "id": "W4244176812",
+     "year": 2017,
+     "title": "Perspectives on housing sustainability in low carbon cities",
+     "topic": "Sustainable Building Design and Assessment",
+     "field": "Engineering",
+     "keywords": [
+      "housing sustainability",
+      "low-carbon cities",
+      "urban sustainability",
+      "housing affordability",
+      "housing market"
+     ]
+    },
+    {
+     "id": "W4409669736",
+     "year": 2025,
+     "title": "Credit Risk Assessment From a Strategic Sustainability Perspective: The Case of the Nordic Banking Sector",
+     "topic": "Sustainable Finance and Green Bonds",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "credit risk assessment",
+      "corporate lending",
+      "sustainability transitions",
+      "Nordic banks",
+      "strategic sustainable development"
+     ]
+    },
+    {
+     "id": "W3118698617",
+     "year": 2021,
+     "title": "Tweets and transitions: Exploring Twitter-based political discourse regarding energy and electricity in Ontario, Canada",
+     "topic": "Social Media and Politics",
+     "field": "Social Sciences",
+     "keywords": [
+      "Twitter",
+      "political discourse",
+      "sustainability transitions",
+      "energy politics",
+      "electricity cost"
+     ]
+    },
+    {
+     "id": "W2293663779",
+     "year": 2016,
+     "title": "Ethiopia׳s emerging domestic biogas sector: Current status, bottlenecks and drivers",
+     "topic": "Bioeconomy and Sustainability Development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "biodigesters",
+      "Ethiopia",
+      "energy crisis",
+      "multi-level perspective",
+      "strategic niche management"
+     ]
+    },
+    {
+     "id": "W2905322151",
+     "year": 2018,
+     "title": "Toward Engendered-Sustainable Peace to End Patriarchal Violence",
+     "topic": "Gender, Security, and Conflict",
+     "field": "Social Sciences",
+     "keywords": [
+      "patriarchy",
+      "gender-based violence",
+      "natural resource exploitation",
+      "climate change",
+      "ecosystem destruction"
+     ]
+    },
+    {
+     "id": "W4246698497",
+     "year": 2017,
+     "title": "The two sides of functional cooperation with authoritarian regimes: a multi-level perspective on the conflict of objectives between political stability and democratic change",
+     "topic": "International Relations and Foreign Policy",
+     "field": "Social Sciences",
+     "keywords": [
+      "functional cooperation",
+      "authoritarian regimes",
+      "development cooperation",
+      "political stability",
+      "democratic change"
+     ]
+    },
+    {
+     "id": "W7165880889",
+     "year": 2026,
+     "title": "Towards Sustainable and Inclusive Palm Oil: A Systematic Review of Smallholder Integration in SDG-Aligned Supply Chains",
+     "topic": "Oil Palm Production and Sustainability",
+     "field": "Environmental Science",
+     "keywords": [
+      "palm oil supply chain",
+      "Sustainable Development Goals",
+      "supply chain governance",
+      "agricultural value chains",
+      "digital agriculture"
+     ]
+    },
+    {
+     "id": "W2727770895",
+     "year": 2017,
+     "title": "Benign mobility? Electric bicycles, sustainable transport consumption behaviour and socio-technical transitions in Nanjing, China",
+     "topic": "Urban Transport and Accessibility",
+     "field": "Social Sciences",
+     "keywords": [
+      "electric bicycles",
+      "sustainable transport",
+      "mode choice",
+      "socio-technical transitions",
+      "urban mobility"
+     ]
+    },
+    {
+     "id": "W4392613266",
+     "year": 2024,
+     "title": "Digital twins in sustainable transition: exploring the role of EU data governance",
+     "topic": "Digitalization, Law, and Regulation",
+     "field": "Social Sciences",
+     "keywords": [
+      "digital twin",
+      "data governance",
+      "EU data law",
+      "sustainability transitions",
+      "European Green Deal"
+     ]
+    },
+    {
+     "id": "W2905221466",
+     "year": 2013,
+     "title": "The development of parents in their first child‘s transition to primary school",
+     "topic": "Parental Involvement in Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "parental development",
+      "transition to primary school",
+      "firstborn children",
+      "transition theory",
+      "parental coping strategies"
+     ]
+    },
+    {
+     "id": "W7160710725",
+     "year": 2026,
+     "title": "Cultivating together: unearthing the transformative potential of community gardening as prefigurative collective action in Ljubljana",
+     "topic": "Urban Agriculture and Sustainability",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "community gardening",
+      "transformative social change",
+      "Ljubljana",
+      "institutional support",
+      "community capacity building"
+     ]
+    },
+    {
+     "id": "W3114252422",
+     "year": 2020,
+     "title": "Agricultural Hydroinformatics: A Blueprint for an Emerging Framework to Foster Water Management-Centric Sustainability Transitions in Farming Systems",
+     "topic": "Environmental Monitoring and Data Management",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "agricultural water management",
+      "water scarcity",
+      "socio-technical systems",
+      "integrated water resources management",
+      "conceptual framework"
+     ]
+    },
+    {
+     "id": "W4245908543",
+     "year": 2016,
+     "title": "Conclusion",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable energy transition",
+      "greenhouse gas emissions reduction",
+      "socio-technical transitions",
+      "think-aloud",
+      "thought experiments"
+     ]
+    },
+    {
+     "id": "W4416812289",
+     "year": 2025,
+     "title": "Conservatives, Progressives and Transformers: The Influence of Marketers' Biases on Sustainable Innovation",
+     "topic": "Environmental Sustainability in Business",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "sustainable innovation",
+      "marketing professionals",
+      "decision bias",
+      "behavioral strategies",
+      "innovation management"
+     ]
+    }
+   ]
+  }
+ },
+ "((\"sustainability transition\" OR \"sustainability transitions\") AND (socio-technical OR sociotechnical OR regime OR regimes OR niche OR niches OR \"multi-level perspective\" OR \"transition management\" OR \"transitions research\" OR \"transition studies\" OR \"innovation system\" OR \"innovation systems\" OR incumbent OR incumbents OR \"transition pathways\" OR \"system innovation\" OR \"grassroots innovation\" OR \"grassroots innovations\" OR Geels OR Loorbach)) OR \"socio-technical transition\" OR \"socio-technical transitions\" OR \"sociotechnical transition\" OR \"sociotechnical transitions\" OR \"strategic niche management\" OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR (\"transition management\" AND (\"transition arena\" OR \"transition arenas\" OR Loorbach OR Rotmans OR \"socio-technical\" OR sociotechnical OR \"system innovation\" OR \"societal transition\" OR \"societal transitions\" OR \"sustainability transition\" OR \"sustainability transitions\" OR niche OR niches OR frontrunners OR \"transition experiments\")) OR (\"multi-level perspective\" AND (socio-technical OR sociotechnical OR niche OR niches OR \"sustainability transition\" OR \"sustainability transitions\" OR Geels OR \"landscape pressure\" OR \"landscape pressures\" OR \"transition pathways\")) OR ((\"technological innovation system\" OR \"technological innovation systems\") AND (transition OR transitions OR sustainability OR renewable OR \"system functions\"))": {
+  "to1979": {
+   "n": 9,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"socio-technical transition\" OR stemmed \"socio-technical transitions\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sociotechnical transition\" OR stemmed \"sociotechnical transitions\" OR stemmed \"strategic niche management\" OR (stemmed \"multi-level perspective\" AND (Geels OR stemmed \"landscape pressure\" OR stemmed \"landscape pressures\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR stemmed \"transition pathways\" OR niche OR niches OR socio-technical OR sociotechnical)) OR (stemmed \"transition management\" AND (Loorbach OR Rotmans OR stemmed \"societal transition\" OR stemmed \"societal transitions\" OR stemmed \"socio-technical\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR stemmed \"system innovation\" OR stemmed \"transition arena\" OR stemmed \"transition arenas\" OR stemmed \"transition experiments\" OR frontrunners OR niche OR niches OR sociotechnical)) OR ((Geels OR Loorbach OR stemmed \"grassroots innovation\" OR stemmed \"grassroots innovations\" OR stemmed \"innovation system\" OR stemmed \"innovation systems\" OR stemmed \"multi-level perspective\" OR stemmed \"system innovation\" OR stemmed \"transition management\" OR stemmed \"transition pathways\" OR stemmed \"transition studies\" OR stemmed \"transitions research\" OR incumbent OR incumbents OR niche OR niches OR regime OR regimes OR socio-technical OR sociotechnical) AND (stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\")) OR ((stemmed \"system functions\" OR renewable OR sustainability OR transition OR transitions) AND (stemmed \"technological innovation system\" OR stemmed \"technological innovation systems\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4214644218",
+     "year": 1863,
+     "title": "Uninflammable stuffs",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "small and medium-sized enterprises",
+      "sustainability transitions",
+      "intermediaries",
+      "local government",
+      "non-governmental organizations"
+     ]
+    },
+    {
+     "id": "W4252181186",
+     "year": 1913,
+     "title": "Solar energy and its utilization",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "multi-level perspective",
+      "biogas technology adoption",
+      "technology diffusion",
+      "social niche",
+      "innovation process"
+     ]
+    },
+    {
+     "id": "W1993371725",
+     "year": 1871,
+     "title": "The graphical method",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "energy transition",
+      "research collaboration networks",
+      "publication trends",
+      "bibliometric analysis"
+     ]
+    },
+    {
+     "id": "W4297983773",
+     "year": 1892,
+     "title": "Practical Pathology. A Manual for Students and Practitioners",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "pathology",
+      "pathology education",
+      "pathology practice"
+     ]
+    },
+    {
+     "id": "W159618092",
+     "year": 1977,
+     "title": "Transportation and the environment",
+     "topic": "transportation and logistics systems",
+     "field": "Social Sciences",
+     "keywords": [
+      "transport and environment",
+      "transport decarbonization",
+      "low-carbon transportation",
+      "CO2 emissions from transport",
+      "mobility"
+     ]
+    },
+    {
+     "id": "W2584101378",
+     "year": 1978,
+     "title": "Southern Africa",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "multi-level perspective",
+      "socio-technical systems",
+      "innovation transition",
+      "piped water supply",
+      "surface water"
+     ]
+    },
+    {
+     "id": "W4245953119",
+     "year": 1978,
+     "title": "The gloucestershire landscape",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "multi-level perspective",
+      "socio-technical systems",
+      "innovation types",
+      "technological transition",
+      "piped water supply"
+     ]
+    },
+    {
+     "id": "W2074170175",
+     "year": 1964,
+     "title": "A modular ultrasonic cleaner",
+     "topic": "Healthcare Regulation",
+     "field": "Health Professions",
+     "keywords": [
+      "ultrasonic cleaner",
+      "modular design"
+     ]
+    },
+    {
+     "id": "W4255869656",
+     "year": 1973,
+     "title": "Report on NATO Colloquium on money, banking, and credit in the Soviet Union and Eastern Europe",
+     "topic": "Russia and Soviet political economy",
+     "field": "Social Sciences",
+     "keywords": [
+      "Soviet Union",
+      "Eastern Europe",
+      "socio-technical transitions",
+      "institutional work",
+      "seawater desalination"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"socio-technical transition\" OR stemmed \"socio-technical transitions\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sociotechnical transition\" OR stemmed \"sociotechnical transitions\" OR stemmed \"strategic niche management\" OR (stemmed \"multi-level perspective\" AND (Geels OR stemmed \"landscape pressure\" OR stemmed \"landscape pressures\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR stemmed \"transition pathways\" OR niche OR niches OR socio-technical OR sociotechnical)) OR (stemmed \"transition management\" AND (Loorbach OR Rotmans OR stemmed \"societal transition\" OR stemmed \"societal transitions\" OR stemmed \"socio-technical\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR stemmed \"system innovation\" OR stemmed \"transition arena\" OR stemmed \"transition arenas\" OR stemmed \"transition experiments\" OR frontrunners OR niche OR niches OR sociotechnical)) OR ((Geels OR Loorbach OR stemmed \"grassroots innovation\" OR stemmed \"grassroots innovations\" OR stemmed \"innovation system\" OR stemmed \"innovation systems\" OR stemmed \"multi-level perspective\" OR stemmed \"system innovation\" OR stemmed \"transition management\" OR stemmed \"transition pathways\" OR stemmed \"transition studies\" OR stemmed \"transitions research\" OR incumbent OR incumbents OR niche OR niches OR regime OR regimes OR socio-technical OR sociotechnical) AND (stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\")) OR ((stemmed \"system functions\" OR renewable OR sustainability OR transition OR transitions) AND (stemmed \"technological innovation system\" OR stemmed \"technological innovation systems\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2014703376",
+     "year": 1996,
+     "title": "Sustainable development and Girardian economics",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "bounded rationality",
+      "behavioral economics",
+      "social interaction",
+      "organizational learning"
+     ]
+    },
+    {
+     "id": "W2466321242",
+     "year": 1991,
+     "title": "Envisioning information",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "socio-technical transitions",
+      "institutional entrepreneurship",
+      "transition experiments",
+      "multi-level perspective",
+      "power relations"
+     ]
+    },
+    {
+     "id": "W636258470",
+     "year": 1993,
+     "title": "The political economy of the transition process in Eastern Europe : proceedings of the 13th Arne Ryde Symposium, Rungsted Kyst, 11-12 June 1992",
+     "topic": "Post-Communist Economic and Political Transition",
+     "field": "Social Sciences",
+     "keywords": [
+      "post-communist transition",
+      "political economy",
+      "economic liberalization",
+      "stabilization programs",
+      "output decline"
+     ]
+    },
+    {
+     "id": "W2147233604",
+     "year": 1997,
+     "title": "The past and future of constructive technology assessment",
+     "topic": "Technology Assessment and Management",
+     "field": "Engineering",
+     "keywords": [
+      "constructive technology assessment",
+      "technology assessment",
+      "strategic niche management",
+      "stakeholder dialogue"
+     ]
+    },
+    {
+     "id": "W2058869237",
+     "year": 1998,
+     "title": "Regime shifts to sustainability through processes of niche formation: The approach of strategic niche management",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "strategic niche management",
+      "tipping points",
+      "niche formation",
+      "environmental technology",
+      "technological regimes"
+     ]
+    },
+    {
+     "id": "W633495315",
+     "year": 1994,
+     "title": "The postcommunist economic transformation : essays in honor of Gregory Grossman",
+     "topic": "Post-Communist Economic and Political Transition",
+     "field": "Social Sciences",
+     "keywords": [
+      "transition economies",
+      "privatization",
+      "enterprise theory",
+      "market regulation",
+      "transport infrastructure"
+     ]
+    },
+    {
+     "id": "W1980258213",
+     "year": 1992,
+     "title": "Corporate strategy, location of investments and competitiveness: The case of Trelleborg/Boliden by Bengt Löfkvist and Mati Sallert",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "business strategy",
+      "lead-acid batteries",
+      "lithium-ion batteries",
+      "electric vehicles"
+     ]
+    },
+    {
+     "id": "W2736934559",
+     "year": 1999,
+     "title": "EVs as a Stepping Stone Towards a Sustainable Transportation Regime: Stimulating Renewal by Means of Strategic Niche Management",
+     "topic": "Electric Vehicles and Infrastructure",
+     "field": "Engineering",
+     "keywords": [
+      "electric vehicles",
+      "sustainable transport",
+      "strategic niche management",
+      "technology renewal",
+      "transport policy"
+     ]
+    },
+    {
+     "id": "W2737060942",
+     "year": 1998,
+     "title": "Integrating EVs in a Sustainable Transport System: Strategic niche management as a new policy-instrument. In: Rip A. (editor).",
+     "topic": "Electric Vehicles and Infrastructure",
+     "field": "Engineering",
+     "keywords": [
+      "electric vehicles",
+      "sustainable transport",
+      "strategic niche management",
+      "policy instruments",
+      "transport policy"
+     ]
+    },
+    {
+     "id": "W2027560654",
+     "year": 1994,
+     "title": "Territory, territoriality and the new industrial geography",
+     "topic": "Agricultural Innovations and Practices",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "territory",
+      "territoriality",
+      "technological innovation systems",
+      "agricultural innovation",
+      "territorial practices"
+     ]
+    },
+    {
+     "id": "W1567291220",
+     "year": 1996,
+     "title": "Food for the future: Conditions and contradictions of sustainability",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "animal welfare",
+      "egg industry",
+      "organic food",
+      "multi-level perspective"
+     ]
+    },
+    {
+     "id": "W257655684",
+     "year": 1993,
+     "title": "Spring fever — the changing World of Britain's Flora and Fauna",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological intensification",
+      "sustainable livestock production",
+      "natural grassland",
+      "sustainability transitions",
+      "co-innovation"
+     ]
+    },
+    {
+     "id": "W4240431444",
+     "year": 1996,
+     "title": "96/05086 Energy consumption in UK households: Impact of domestic electrical appliances",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "household energy consumption",
+      "household appliances",
+      "socio-technical transitions",
+      "multi-level perspective",
+      "system architecture"
+     ]
+    },
+    {
+     "id": "W2084416595",
+     "year": 1992,
+     "title": "Theories and Models of Technological Change: Semantics and Substance",
+     "topic": "Historical Studies and Socio-cultural Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "technological change",
+      "history of technology",
+      "strategic niche management",
+      "boundary-spanning roles",
+      "social construction of technology"
+     ]
+    },
+    {
+     "id": "W1996060306",
+     "year": 1986,
+     "title": "Extension of interstate 93 through Franconia Notch, New Hampshire",
+     "topic": "Management and Organizational Studies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "highway expansion",
+      "transport infrastructure",
+      "road construction",
+      "environmental impact assessment"
+     ]
+    },
+    {
+     "id": "W2002644915",
+     "year": 1988,
+     "title": "Implementation as mutual adaptation of technology and organization",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "digitalization",
+      "construction industry",
+      "megaprojects",
+      "technology adoption",
+      "incumbent firms"
+     ]
+    },
+    {
+     "id": "W1981112472",
+     "year": 1997,
+     "title": "The recycling of non-ferrous metals",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "non-ferrous metal recycling",
+      "technological innovation systems",
+      "industrial clusters",
+      "technology commercialization",
+      "smart grid"
+     ]
+    },
+    {
+     "id": "W3022130147",
+     "year": 1986,
+     "title": null,
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "multi-level perspective",
+      "socio-technical systems",
+      "innovation types",
+      "techno-economic paradigm",
+      "piped water"
+     ]
+    },
+    {
+     "id": "W2121096081",
+     "year": 1998,
+     "title": "Perspective of technological innovation and technology management in China",
+     "topic": "Innovation and Knowledge Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "technological innovation",
+      "technology management",
+      "Chinese enterprises",
+      "technology acquisition",
+      "technological learning"
+     ]
+    },
+    {
+     "id": "W1997068942",
+     "year": 1982,
+     "title": "Geothermal Resources: An Energy Alternative",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "geothermal resources",
+      "sustainability initiatives",
+      "multi-level perspective",
+      "urban scale",
+      "green university"
+     ]
+    },
+    {
+     "id": "W4252322510",
+     "year": 1992,
+     "title": "Publications received",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "socio-technical transitions",
+      "socio-technical regimes",
+      "methodological nationalism",
+      "institutional rationality",
+      "actor networks"
+     ]
+    },
+    {
+     "id": "W2050798996",
+     "year": 1986,
+     "title": "The energy balance in northeast asia",
+     "topic": "Wastewater Treatment and Reuse",
+     "field": "Environmental Science",
+     "keywords": [
+      "water reuse",
+      "water scarcity",
+      "arid regions",
+      "innovation systems",
+      "socio-technical regimes"
+     ]
+    },
+    {
+     "id": "W4300337677",
+     "year": 1986,
+     "title": "Exports of manufactures from developing countries",
+     "topic": "Wastewater Treatment and Reuse",
+     "field": "Environmental Science",
+     "keywords": [
+      "water reuse",
+      "arid regions",
+      "water scarcity",
+      "technological innovation systems",
+      "path dependence"
+     ]
+    },
+    {
+     "id": "W4242328447",
+     "year": 1989,
+     "title": "Editorial: Software survey section",
+     "topic": "Energy and Environment Impacts",
+     "field": "Environmental Science",
+     "keywords": [
+      "distributed photovoltaic generation",
+      "rural households",
+      "solar energy adoption",
+      "energy justice",
+      "energy poverty"
+     ]
+    },
+    {
+     "id": "W4254713377",
+     "year": 1999,
+     "title": "Forthcoming Meetings",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "local government",
+      "actor networks",
+      "inter-organizational collaboration",
+      "sustainable regional development",
+      "learning and innovation"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"socio-technical transition\" OR stemmed \"socio-technical transitions\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sociotechnical transition\" OR stemmed \"sociotechnical transitions\" OR stemmed \"strategic niche management\" OR (stemmed \"multi-level perspective\" AND (Geels OR stemmed \"landscape pressure\" OR stemmed \"landscape pressures\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR stemmed \"transition pathways\" OR niche OR niches OR socio-technical OR sociotechnical)) OR (stemmed \"transition management\" AND (Loorbach OR Rotmans OR stemmed \"societal transition\" OR stemmed \"societal transitions\" OR stemmed \"socio-technical\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR stemmed \"system innovation\" OR stemmed \"transition arena\" OR stemmed \"transition arenas\" OR stemmed \"transition experiments\" OR frontrunners OR niche OR niches OR sociotechnical)) OR ((Geels OR Loorbach OR stemmed \"grassroots innovation\" OR stemmed \"grassroots innovations\" OR stemmed \"innovation system\" OR stemmed \"innovation systems\" OR stemmed \"multi-level perspective\" OR stemmed \"system innovation\" OR stemmed \"transition management\" OR stemmed \"transition pathways\" OR stemmed \"transition studies\" OR stemmed \"transitions research\" OR incumbent OR incumbents OR niche OR niches OR regime OR regimes OR socio-technical OR sociotechnical) AND (stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\")) OR ((stemmed \"system functions\" OR renewable OR sustainability OR transition OR transitions) AND (stemmed \"technological innovation system\" OR stemmed \"technological innovation systems\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3109523784",
+     "year": 2020,
+     "title": "Transforming Society Through Pilot and Demonstration Projects",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "pilot project",
+      "energy transition",
+      "mobility transition",
+      "politics of innovation",
+      "democratic participation"
+     ]
+    },
+    {
+     "id": "W7162524838",
+     "year": 2026,
+     "title": "Eco-evolución de la cooperación para los ODS: holobiontes, juegos con retroalimentación ambiental y gobernanza común",
+     "topic": "Evolutionary Game Theory and Cooperation",
+     "field": "Social Sciences",
+     "keywords": [
+      "symbiogenesis",
+      "holobiont",
+      "microbiome",
+      "2030 Agenda for Sustainable Development",
+      "Sustainable Development Goals"
+     ]
+    },
+    {
+     "id": "W2166803071",
+     "year": 2020,
+     "title": "Less Meat Initiatives: An Initial Exploration of a Diet-focused Social Innovation in Transitions to a More Sustainable Regime of Meat Provisioning",
+     "topic": "Agriculture Sustainability and Environmental Impact",
+     "field": "Environmental Science",
+     "keywords": [
+      "meat consumption reduction",
+      "social innovation",
+      "socio-technical transitions",
+      "diet",
+      "sustainable food systems"
+     ]
+    },
+    {
+     "id": "W3174679928",
+     "year": 2019,
+     "title": "Understanding and measuring energy innovation",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "energy technology innovation",
+      "innovation systems",
+      "socio-technical transitions",
+      "multi-level perspective",
+      "innovation indicators"
+     ]
+    },
+    {
+     "id": "W3174530000",
+     "year": 2021,
+     "title": "Managing a just transition in urban contexts",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "just transition",
+      "transition management",
+      "urban sustainability",
+      "post-carbon society",
+      "equity and fairness"
+     ]
+    },
+    {
+     "id": "W4411848480",
+     "year": 2025,
+     "title": "Unveiling public perceptions of battery technology in autonomous vehicles via topic modeling of news articles",
+     "topic": "Electric Vehicles and Infrastructure",
+     "field": "Engineering",
+     "keywords": [
+      "autonomous vehicles",
+      "public perception",
+      "battery technology",
+      "news media coverage",
+      "electric vehicle batteries"
+     ]
+    },
+    {
+     "id": "W2293663779",
+     "year": 2016,
+     "title": "Ethiopia׳s emerging domestic biogas sector: Current status, bottlenecks and drivers",
+     "topic": "Bioeconomy and Sustainability Development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "biodigesters",
+      "Ethiopia",
+      "energy crisis",
+      "multi-level perspective",
+      "strategic niche management"
+     ]
+    },
+    {
+     "id": "W2727770895",
+     "year": 2017,
+     "title": "Benign mobility? Electric bicycles, sustainable transport consumption behaviour and socio-technical transitions in Nanjing, China",
+     "topic": "Urban Transport and Accessibility",
+     "field": "Social Sciences",
+     "keywords": [
+      "electric bicycles",
+      "sustainable transport",
+      "mode choice",
+      "socio-technical transitions",
+      "urban mobility"
+     ]
+    },
+    {
+     "id": "W3114252422",
+     "year": 2020,
+     "title": "Agricultural Hydroinformatics: A Blueprint for an Emerging Framework to Foster Water Management-Centric Sustainability Transitions in Farming Systems",
+     "topic": "Environmental Monitoring and Data Management",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "agricultural water management",
+      "water scarcity",
+      "socio-technical systems",
+      "integrated water resources management",
+      "conceptual framework"
+     ]
+    },
+    {
+     "id": "W4245908543",
+     "year": 2016,
+     "title": "Conclusion",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable energy transition",
+      "greenhouse gas emissions reduction",
+      "socio-technical transitions",
+      "think-aloud",
+      "thought experiments"
+     ]
+    },
+    {
+     "id": "W7144173471",
+     "year": 2026,
+     "title": "Transforming waste management: the impact of digital innovation on integrating informal sectors in Cape Town and Johannesburg smart cities",
+     "topic": "Municipal Solid Waste Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "waste management",
+      "informal waste pickers",
+      "digital innovation",
+      "smart cities",
+      "IoT sensors"
+     ]
+    },
+    {
+     "id": "W4322747729",
+     "year": 2023,
+     "title": "Towards SoS Evolution Management for Developing Smarter Cities: Social Significance and Approaches",
+     "topic": "Systems Engineering Methodologies and Applications",
+     "field": "Engineering",
+     "keywords": [
+      "systems of systems",
+      "socio-technical systems",
+      "transition management",
+      "social change",
+      "Sustainable Development Goals"
+     ]
+    },
+    {
+     "id": "W7165041882",
+     "year": 2026,
+     "title": "Low-carbon transition pathways in thai sugarcane agriculture: a scenario-based evaluation of cost-effective mitigation options",
+     "topic": "Climate Change Policy and Economics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "sugarcane cultivation",
+      "low-carbon transition",
+      "greenhouse gas emissions reduction",
+      "marginal abatement cost curves",
+      "climate-smart agriculture"
+     ]
+    },
+    {
+     "id": "W4403828192",
+     "year": 2024,
+     "title": "Global–local Driving Forces Of China’s Greening Of Industry",
+     "topic": "Energy, Environment, Economic Growth",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "industrial greening",
+      "coercive pressure",
+      "normative pressure",
+      "technology acquisition",
+      "sustainability transitions"
+     ]
+    },
+    {
+     "id": "W4413399778",
+     "year": 2025,
+     "title": "Healthcare providers’ perspectives on EHR systems for integrated care in Tanzanian primary healthcare",
+     "topic": "Electronic Health Records Systems",
+     "field": "Health Professions",
+     "keywords": [
+      "electronic health records",
+      "integrated care",
+      "primary care",
+      "healthcare provider perceptions",
+      "interoperability"
+     ]
+    },
+    {
+     "id": "W2119720490",
+     "year": 2005,
+     "title": "Niche Practices in the Upstream Petroleum Industry",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "niche theory",
+      "upstream oil and gas",
+      "deepwater oil and gas exploration",
+      "socio-technical regimes",
+      "industrial clusters"
+     ]
+    },
+    {
+     "id": "W7120822233",
+     "year": 2023,
+     "title": "Agricultural markets and technological options of vegetable producers in the central region of Rio Grande do Sul",
+     "topic": "Rural Development and Agriculture",
+     "field": "Environmental Science",
+     "keywords": [
+      "vegetable farmers",
+      "family farming",
+      "agri-food market",
+      "distribution channels",
+      "agricultural technology adoption"
+     ]
+    },
+    {
+     "id": "W3018885815",
+     "year": 2019,
+     "title": "Open schooling for sustainable cities and communities : an analytical framework for didactic research",
+     "topic": "Environmental and sustainability education",
+     "field": "Environmental Science",
+     "keywords": [
+      "open schooling",
+      "sustainability transitions",
+      "didactic research",
+      "John Dewey",
+      "problem situations"
+     ]
+    },
+    {
+     "id": "W2319195650",
+     "year": 2009,
+     "title": "Strategic decision making in infrastructure sectors : participatory foresight and strategic planning for sustainable sanitation",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "strategic decision-making",
+      "infrastructure sector",
+      "urban water management",
+      "sustainable sanitation",
+      "participatory foresight"
+     ]
+    },
+    {
+     "id": "W2037179169",
+     "year": 2013,
+     "title": "Housing and Society: Need for Progressive Sustainability Indicators for Societal Sustainability",
+     "topic": "Sustainable Building Design and Assessment",
+     "field": "Engineering",
+     "keywords": [
+      "sustainable housing",
+      "social sustainability",
+      "sustainability indicators",
+      "Code for Sustainable Homes",
+      "European Green Deal"
+     ]
+    },
+    {
+     "id": "W4387405455",
+     "year": 2023,
+     "title": "Detection of Phase Transitions in Discourse Networks of Sustainability Transitions",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "discourse network analysis",
+      "phase transitions",
+      "temporal dynamics",
+      "stability and change"
+     ]
+    },
+    {
+     "id": "W4253641557",
+     "year": 2006,
+     "title": "To obtain continuing medical education credit",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban governance",
+      "transition management",
+      "reflexive governance",
+      "multi-level governance",
+      "spatial scale"
+     ]
+    },
+    {
+     "id": "W3198583951",
+     "year": 2021,
+     "title": "Sustainable futures of agro-food? İzmir's sustainable agro-food transitions in the making",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable urban transformation",
+      "multi-level perspective",
+      "urban agriculture",
+      "local government policy",
+      "Izmir"
+     ]
+    },
+    {
+     "id": "W2482291875",
+     "year": 2015,
+     "title": "Challenging futures of biodiversity offsets and banking",
+     "topic": "Environmental Conservation and Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "biodiversity offsetting",
+      "environmental markets",
+      "biodiversity conservation",
+      "governance instruments",
+      "citizen participation"
+     ]
+    },
+    {
+     "id": "W7133322880",
+     "year": 2026,
+     "title": "Sustainable pathways for the energy system",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable energy transition",
+      "energy systems",
+      "multi-level perspective",
+      "technological innovation systems",
+      "niche innovation"
+     ]
+    }
+   ]
+  }
+ },
+ "((\"sustainability transition\" OR \"sustainability transitions\") AND (\"multi-level perspective\" OR \"transition management\" OR \"strategic niche management\" OR \"transitions research\" OR \"transition studies\" OR \"transitions literature\" OR \"innovation system\" OR \"innovation systems\" OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR \"socio-technical system\" OR \"socio-technical systems\" OR \"sociotechnical system\" OR \"sociotechnical systems\" OR niche OR niches OR \"grassroots innovation\" OR \"grassroots innovations\" OR Geels OR Loorbach OR Rotmans OR Schot OR STRN)) OR \"socio-technical transition\" OR \"socio-technical transitions\" OR \"sociotechnical transition\" OR \"sociotechnical transitions\" OR \"strategic niche management\" OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR (\"transition management\" AND (\"transition arena\" OR \"transition arenas\" OR Loorbach OR Rotmans OR \"socio-technical\" OR sociotechnical OR \"system innovation\" OR \"societal transition\" OR \"societal transitions\" OR \"sustainability transition\" OR \"sustainability transitions\" OR niche OR niches OR frontrunners OR \"transition experiments\")) OR (\"multi-level perspective\" AND (niche OR niches OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR \"sustainability transition\" OR \"sustainability transitions\" OR Geels OR \"landscape pressure\" OR \"landscape pressures\")) OR ((\"technological innovation system\" OR \"technological innovation systems\") AND (transition OR transitions OR sustainability OR renewable OR \"system functions\"))": {
+  "to1979": {
+   "n": 9,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"socio-technical transition\" OR stemmed \"socio-technical transitions\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sociotechnical transition\" OR stemmed \"sociotechnical transitions\" OR stemmed \"strategic niche management\" OR (stemmed \"multi-level perspective\" AND (Geels OR stemmed \"landscape pressure\" OR stemmed \"landscape pressures\" OR stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR niche OR niches)) OR (stemmed \"transition management\" AND (Loorbach OR Rotmans OR stemmed \"societal transition\" OR stemmed \"societal transitions\" OR stemmed \"socio-technical\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR stemmed \"system innovation\" OR stemmed \"transition arena\" OR stemmed \"transition arenas\" OR stemmed \"transition experiments\" OR frontrunners OR niche OR niches OR sociotechnical)) OR ((Geels OR Loorbach OR Rotmans OR STRN OR Schot OR stemmed \"grassroots innovation\" OR stemmed \"grassroots innovations\" OR stemmed \"innovation system\" OR stemmed \"innovation systems\" OR stemmed \"multi-level perspective\" OR stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"socio-technical system\" OR stemmed \"socio-technical systems\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sociotechnical system\" OR stemmed \"sociotechnical systems\" OR stemmed \"strategic niche management\" OR stemmed \"transition management\" OR stemmed \"transition studies\" OR stemmed \"transitions literature\" OR stemmed \"transitions research\" OR niche OR niches) AND (stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\")) OR ((stemmed \"system functions\" OR renewable OR sustainability OR transition OR transitions) AND (stemmed \"technological innovation system\" OR stemmed \"technological innovation systems\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4214644218",
+     "year": 1863,
+     "title": "Uninflammable stuffs",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "small and medium-sized enterprises",
+      "sustainability transitions",
+      "intermediaries",
+      "local government",
+      "non-governmental organizations"
+     ]
+    },
+    {
+     "id": "W4252181186",
+     "year": 1913,
+     "title": "Solar energy and its utilization",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "multi-level perspective",
+      "biogas technology adoption",
+      "technology diffusion",
+      "social niche",
+      "innovation process"
+     ]
+    },
+    {
+     "id": "W1993371725",
+     "year": 1871,
+     "title": "The graphical method",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "energy transition",
+      "research collaboration networks",
+      "publication trends",
+      "bibliometric analysis"
+     ]
+    },
+    {
+     "id": "W4297983773",
+     "year": 1892,
+     "title": "Practical Pathology. A Manual for Students and Practitioners",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "pathology",
+      "pathology education",
+      "pathology practice"
+     ]
+    },
+    {
+     "id": "W159618092",
+     "year": 1977,
+     "title": "Transportation and the environment",
+     "topic": "transportation and logistics systems",
+     "field": "Social Sciences",
+     "keywords": [
+      "transport and environment",
+      "transport decarbonization",
+      "low-carbon transportation",
+      "CO2 emissions from transport",
+      "mobility"
+     ]
+    },
+    {
+     "id": "W2584101378",
+     "year": 1978,
+     "title": "Southern Africa",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "multi-level perspective",
+      "socio-technical systems",
+      "innovation transition",
+      "piped water supply",
+      "surface water"
+     ]
+    },
+    {
+     "id": "W4245953119",
+     "year": 1978,
+     "title": "The gloucestershire landscape",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "multi-level perspective",
+      "socio-technical systems",
+      "innovation types",
+      "technological transition",
+      "piped water supply"
+     ]
+    },
+    {
+     "id": "W2074170175",
+     "year": 1964,
+     "title": "A modular ultrasonic cleaner",
+     "topic": "Healthcare Regulation",
+     "field": "Health Professions",
+     "keywords": [
+      "ultrasonic cleaner",
+      "modular design"
+     ]
+    },
+    {
+     "id": "W4255869656",
+     "year": 1973,
+     "title": "Report on NATO Colloquium on money, banking, and credit in the Soviet Union and Eastern Europe",
+     "topic": "Russia and Soviet political economy",
+     "field": "Social Sciences",
+     "keywords": [
+      "Soviet Union",
+      "Eastern Europe",
+      "socio-technical transitions",
+      "institutional work",
+      "seawater desalination"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"socio-technical transition\" OR stemmed \"socio-technical transitions\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sociotechnical transition\" OR stemmed \"sociotechnical transitions\" OR stemmed \"strategic niche management\" OR (stemmed \"multi-level perspective\" AND (Geels OR stemmed \"landscape pressure\" OR stemmed \"landscape pressures\" OR stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR niche OR niches)) OR (stemmed \"transition management\" AND (Loorbach OR Rotmans OR stemmed \"societal transition\" OR stemmed \"societal transitions\" OR stemmed \"socio-technical\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR stemmed \"system innovation\" OR stemmed \"transition arena\" OR stemmed \"transition arenas\" OR stemmed \"transition experiments\" OR frontrunners OR niche OR niches OR sociotechnical)) OR ((Geels OR Loorbach OR Rotmans OR STRN OR Schot OR stemmed \"grassroots innovation\" OR stemmed \"grassroots innovations\" OR stemmed \"innovation system\" OR stemmed \"innovation systems\" OR stemmed \"multi-level perspective\" OR stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"socio-technical system\" OR stemmed \"socio-technical systems\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sociotechnical system\" OR stemmed \"sociotechnical systems\" OR stemmed \"strategic niche management\" OR stemmed \"transition management\" OR stemmed \"transition studies\" OR stemmed \"transitions literature\" OR stemmed \"transitions research\" OR niche OR niches) AND (stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\")) OR ((stemmed \"system functions\" OR renewable OR sustainability OR transition OR transitions) AND (stemmed \"technological innovation system\" OR stemmed \"technological innovation systems\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2014703376",
+     "year": 1996,
+     "title": "Sustainable development and Girardian economics",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "bounded rationality",
+      "behavioral economics",
+      "social interaction",
+      "organizational learning"
+     ]
+    },
+    {
+     "id": "W2466321242",
+     "year": 1991,
+     "title": "Envisioning information",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "socio-technical transitions",
+      "institutional entrepreneurship",
+      "transition experiments",
+      "multi-level perspective",
+      "power relations"
+     ]
+    },
+    {
+     "id": "W2147233604",
+     "year": 1997,
+     "title": "The past and future of constructive technology assessment",
+     "topic": "Technology Assessment and Management",
+     "field": "Engineering",
+     "keywords": [
+      "constructive technology assessment",
+      "technology assessment",
+      "strategic niche management",
+      "stakeholder dialogue"
+     ]
+    },
+    {
+     "id": "W2058869237",
+     "year": 1998,
+     "title": "Regime shifts to sustainability through processes of niche formation: The approach of strategic niche management",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "strategic niche management",
+      "tipping points",
+      "niche formation",
+      "environmental technology",
+      "technological regimes"
+     ]
+    },
+    {
+     "id": "W2736934559",
+     "year": 1999,
+     "title": "EVs as a Stepping Stone Towards a Sustainable Transportation Regime: Stimulating Renewal by Means of Strategic Niche Management",
+     "topic": "Electric Vehicles and Infrastructure",
+     "field": "Engineering",
+     "keywords": [
+      "electric vehicles",
+      "sustainable transport",
+      "strategic niche management",
+      "technology renewal",
+      "transport policy"
+     ]
+    },
+    {
+     "id": "W2737060942",
+     "year": 1998,
+     "title": "Integrating EVs in a Sustainable Transport System: Strategic niche management as a new policy-instrument. In: Rip A. (editor).",
+     "topic": "Electric Vehicles and Infrastructure",
+     "field": "Engineering",
+     "keywords": [
+      "electric vehicles",
+      "sustainable transport",
+      "strategic niche management",
+      "policy instruments",
+      "transport policy"
+     ]
+    },
+    {
+     "id": "W2027560654",
+     "year": 1994,
+     "title": "Territory, territoriality and the new industrial geography",
+     "topic": "Agricultural Innovations and Practices",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "territory",
+      "territoriality",
+      "technological innovation systems",
+      "agricultural innovation",
+      "territorial practices"
+     ]
+    },
+    {
+     "id": "W1567291220",
+     "year": 1996,
+     "title": "Food for the future: Conditions and contradictions of sustainability",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "animal welfare",
+      "egg industry",
+      "organic food",
+      "multi-level perspective"
+     ]
+    },
+    {
+     "id": "W257655684",
+     "year": 1993,
+     "title": "Spring fever — the changing World of Britain's Flora and Fauna",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological intensification",
+      "sustainable livestock production",
+      "natural grassland",
+      "sustainability transitions",
+      "co-innovation"
+     ]
+    },
+    {
+     "id": "W4240431444",
+     "year": 1996,
+     "title": "96/05086 Energy consumption in UK households: Impact of domestic electrical appliances",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "household energy consumption",
+      "household appliances",
+      "socio-technical transitions",
+      "multi-level perspective",
+      "system architecture"
+     ]
+    },
+    {
+     "id": "W2084416595",
+     "year": 1992,
+     "title": "Theories and Models of Technological Change: Semantics and Substance",
+     "topic": "Historical Studies and Socio-cultural Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "technological change",
+      "history of technology",
+      "strategic niche management",
+      "boundary-spanning roles",
+      "social construction of technology"
+     ]
+    },
+    {
+     "id": "W1996060306",
+     "year": 1986,
+     "title": "Extension of interstate 93 through Franconia Notch, New Hampshire",
+     "topic": "Management and Organizational Studies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "highway expansion",
+      "transport infrastructure",
+      "road construction",
+      "environmental impact assessment"
+     ]
+    },
+    {
+     "id": "W2002644915",
+     "year": 1988,
+     "title": "Implementation as mutual adaptation of technology and organization",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "digitalization",
+      "construction industry",
+      "megaprojects",
+      "technology adoption",
+      "incumbent firms"
+     ]
+    },
+    {
+     "id": "W1981112472",
+     "year": 1997,
+     "title": "The recycling of non-ferrous metals",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "non-ferrous metal recycling",
+      "technological innovation systems",
+      "industrial clusters",
+      "technology commercialization",
+      "smart grid"
+     ]
+    },
+    {
+     "id": "W3022130147",
+     "year": 1986,
+     "title": null,
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "multi-level perspective",
+      "socio-technical systems",
+      "innovation types",
+      "techno-economic paradigm",
+      "piped water"
+     ]
+    },
+    {
+     "id": "W2121096081",
+     "year": 1998,
+     "title": "Perspective of technological innovation and technology management in China",
+     "topic": "Innovation and Knowledge Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "technological innovation",
+      "technology management",
+      "Chinese enterprises",
+      "technology acquisition",
+      "technological learning"
+     ]
+    },
+    {
+     "id": "W1997068942",
+     "year": 1982,
+     "title": "Geothermal Resources: An Energy Alternative",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "geothermal resources",
+      "sustainability initiatives",
+      "multi-level perspective",
+      "urban scale",
+      "green university"
+     ]
+    },
+    {
+     "id": "W4252322510",
+     "year": 1992,
+     "title": "Publications received",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "socio-technical transitions",
+      "socio-technical regimes",
+      "methodological nationalism",
+      "institutional rationality",
+      "actor networks"
+     ]
+    },
+    {
+     "id": "W2050798996",
+     "year": 1986,
+     "title": "The energy balance in northeast asia",
+     "topic": "Wastewater Treatment and Reuse",
+     "field": "Environmental Science",
+     "keywords": [
+      "water reuse",
+      "water scarcity",
+      "arid regions",
+      "innovation systems",
+      "socio-technical regimes"
+     ]
+    },
+    {
+     "id": "W4300337677",
+     "year": 1986,
+     "title": "Exports of manufactures from developing countries",
+     "topic": "Wastewater Treatment and Reuse",
+     "field": "Environmental Science",
+     "keywords": [
+      "water reuse",
+      "arid regions",
+      "water scarcity",
+      "technological innovation systems",
+      "path dependence"
+     ]
+    },
+    {
+     "id": "W4242328447",
+     "year": 1989,
+     "title": "Editorial: Software survey section",
+     "topic": "Energy and Environment Impacts",
+     "field": "Environmental Science",
+     "keywords": [
+      "distributed photovoltaic generation",
+      "rural households",
+      "solar energy adoption",
+      "energy justice",
+      "energy poverty"
+     ]
+    },
+    {
+     "id": "W4254713377",
+     "year": 1999,
+     "title": "Forthcoming Meetings",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "local government",
+      "actor networks",
+      "inter-organizational collaboration",
+      "sustainable regional development",
+      "learning and innovation"
+     ]
+    },
+    {
+     "id": "W4246862890",
+     "year": 1983,
+     "title": "Warehouse management",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "technology adoption",
+      "institutional environment",
+      "environmental load",
+      "animal welfare"
+     ]
+    },
+    {
+     "id": "W1591565312",
+     "year": 1994,
+     "title": "Strategies for shifting technological systems",
+     "topic": "Electric Vehicles and Infrastructure",
+     "field": "Engineering",
+     "keywords": [
+      "electric vehicles",
+      "technical systems",
+      "strategic niche management",
+      "technology policy",
+      "variation and selection"
+     ]
+    },
+    {
+     "id": "W1816017135",
+     "year": 1999,
+     "title": "Experimenting with sustainable transport innovations : a workbook for strategic niche management",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable transport",
+      "transport innovation",
+      "strategic niche management",
+      "innovation experiments",
+      "transport policy"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"socio-technical transition\" OR stemmed \"socio-technical transitions\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sociotechnical transition\" OR stemmed \"sociotechnical transitions\" OR stemmed \"strategic niche management\" OR (stemmed \"multi-level perspective\" AND (Geels OR stemmed \"landscape pressure\" OR stemmed \"landscape pressures\" OR stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR niche OR niches)) OR (stemmed \"transition management\" AND (Loorbach OR Rotmans OR stemmed \"societal transition\" OR stemmed \"societal transitions\" OR stemmed \"socio-technical\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR stemmed \"system innovation\" OR stemmed \"transition arena\" OR stemmed \"transition arenas\" OR stemmed \"transition experiments\" OR frontrunners OR niche OR niches OR sociotechnical)) OR ((Geels OR Loorbach OR Rotmans OR STRN OR Schot OR stemmed \"grassroots innovation\" OR stemmed \"grassroots innovations\" OR stemmed \"innovation system\" OR stemmed \"innovation systems\" OR stemmed \"multi-level perspective\" OR stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"socio-technical system\" OR stemmed \"socio-technical systems\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sociotechnical system\" OR stemmed \"sociotechnical systems\" OR stemmed \"strategic niche management\" OR stemmed \"transition management\" OR stemmed \"transition studies\" OR stemmed \"transitions literature\" OR stemmed \"transitions research\" OR niche OR niches) AND (stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\")) OR ((stemmed \"system functions\" OR renewable OR sustainability OR transition OR transitions) AND (stemmed \"technological innovation system\" OR stemmed \"technological innovation systems\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2166803071",
+     "year": 2020,
+     "title": "Less Meat Initiatives: An Initial Exploration of a Diet-focused Social Innovation in Transitions to a More Sustainable Regime of Meat Provisioning",
+     "topic": "Agriculture Sustainability and Environmental Impact",
+     "field": "Environmental Science",
+     "keywords": [
+      "meat consumption reduction",
+      "social innovation",
+      "socio-technical transitions",
+      "diet",
+      "sustainable food systems"
+     ]
+    },
+    {
+     "id": "W3174679928",
+     "year": 2019,
+     "title": "Understanding and measuring energy innovation",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "energy technology innovation",
+      "innovation systems",
+      "socio-technical transitions",
+      "multi-level perspective",
+      "innovation indicators"
+     ]
+    },
+    {
+     "id": "W3174530000",
+     "year": 2021,
+     "title": "Managing a just transition in urban contexts",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "just transition",
+      "transition management",
+      "urban sustainability",
+      "post-carbon society",
+      "equity and fairness"
+     ]
+    },
+    {
+     "id": "W4411848480",
+     "year": 2025,
+     "title": "Unveiling public perceptions of battery technology in autonomous vehicles via topic modeling of news articles",
+     "topic": "Electric Vehicles and Infrastructure",
+     "field": "Engineering",
+     "keywords": [
+      "autonomous vehicles",
+      "public perception",
+      "battery technology",
+      "news media coverage",
+      "electric vehicle batteries"
+     ]
+    },
+    {
+     "id": "W2293663779",
+     "year": 2016,
+     "title": "Ethiopia׳s emerging domestic biogas sector: Current status, bottlenecks and drivers",
+     "topic": "Bioeconomy and Sustainability Development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "biodigesters",
+      "Ethiopia",
+      "energy crisis",
+      "multi-level perspective",
+      "strategic niche management"
+     ]
+    },
+    {
+     "id": "W2727770895",
+     "year": 2017,
+     "title": "Benign mobility? Electric bicycles, sustainable transport consumption behaviour and socio-technical transitions in Nanjing, China",
+     "topic": "Urban Transport and Accessibility",
+     "field": "Social Sciences",
+     "keywords": [
+      "electric bicycles",
+      "sustainable transport",
+      "mode choice",
+      "socio-technical transitions",
+      "urban mobility"
+     ]
+    },
+    {
+     "id": "W4245908543",
+     "year": 2016,
+     "title": "Conclusion",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable energy transition",
+      "greenhouse gas emissions reduction",
+      "socio-technical transitions",
+      "think-aloud",
+      "thought experiments"
+     ]
+    },
+    {
+     "id": "W7144173471",
+     "year": 2026,
+     "title": "Transforming waste management: the impact of digital innovation on integrating informal sectors in Cape Town and Johannesburg smart cities",
+     "topic": "Municipal Solid Waste Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "waste management",
+      "informal waste pickers",
+      "digital innovation",
+      "smart cities",
+      "IoT sensors"
+     ]
+    },
+    {
+     "id": "W4322747729",
+     "year": 2023,
+     "title": "Towards SoS Evolution Management for Developing Smarter Cities: Social Significance and Approaches",
+     "topic": "Systems Engineering Methodologies and Applications",
+     "field": "Engineering",
+     "keywords": [
+      "systems of systems",
+      "socio-technical systems",
+      "transition management",
+      "social change",
+      "Sustainable Development Goals"
+     ]
+    },
+    {
+     "id": "W4403828192",
+     "year": 2024,
+     "title": "Global–local Driving Forces Of China’s Greening Of Industry",
+     "topic": "Energy, Environment, Economic Growth",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "industrial greening",
+      "coercive pressure",
+      "normative pressure",
+      "technology acquisition",
+      "sustainability transitions"
+     ]
+    },
+    {
+     "id": "W2119720490",
+     "year": 2005,
+     "title": "Niche Practices in the Upstream Petroleum Industry",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "niche theory",
+      "upstream oil and gas",
+      "deepwater oil and gas exploration",
+      "socio-technical regimes",
+      "industrial clusters"
+     ]
+    },
+    {
+     "id": "W7120822233",
+     "year": 2023,
+     "title": "Agricultural markets and technological options of vegetable producers in the central region of Rio Grande do Sul",
+     "topic": "Rural Development and Agriculture",
+     "field": "Environmental Science",
+     "keywords": [
+      "vegetable farmers",
+      "family farming",
+      "agri-food market",
+      "distribution channels",
+      "agricultural technology adoption"
+     ]
+    },
+    {
+     "id": "W3018885815",
+     "year": 2019,
+     "title": "Open schooling for sustainable cities and communities : an analytical framework for didactic research",
+     "topic": "Environmental and sustainability education",
+     "field": "Environmental Science",
+     "keywords": [
+      "open schooling",
+      "sustainability transitions",
+      "didactic research",
+      "John Dewey",
+      "problem situations"
+     ]
+    },
+    {
+     "id": "W2319195650",
+     "year": 2009,
+     "title": "Strategic decision making in infrastructure sectors : participatory foresight and strategic planning for sustainable sanitation",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "strategic decision-making",
+      "infrastructure sector",
+      "urban water management",
+      "sustainable sanitation",
+      "participatory foresight"
+     ]
+    },
+    {
+     "id": "W2037179169",
+     "year": 2013,
+     "title": "Housing and Society: Need for Progressive Sustainability Indicators for Societal Sustainability",
+     "topic": "Sustainable Building Design and Assessment",
+     "field": "Engineering",
+     "keywords": [
+      "sustainable housing",
+      "social sustainability",
+      "sustainability indicators",
+      "Code for Sustainable Homes",
+      "European Green Deal"
+     ]
+    },
+    {
+     "id": "W4387405455",
+     "year": 2023,
+     "title": "Detection of Phase Transitions in Discourse Networks of Sustainability Transitions",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "discourse network analysis",
+      "phase transitions",
+      "temporal dynamics",
+      "stability and change"
+     ]
+    },
+    {
+     "id": "W4253641557",
+     "year": 2006,
+     "title": "To obtain continuing medical education credit",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban governance",
+      "transition management",
+      "reflexive governance",
+      "multi-level governance",
+      "spatial scale"
+     ]
+    },
+    {
+     "id": "W3208942371",
+     "year": 2021,
+     "title": "Mixed feelings: A review and research agenda for emotions in sustainability transitions",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "emotions",
+      "sustainability transitions",
+      "low-carbon transition",
+      "energy transition",
+      "transport transition"
+     ]
+    },
+    {
+     "id": "W3198583951",
+     "year": 2021,
+     "title": "Sustainable futures of agro-food? İzmir's sustainable agro-food transitions in the making",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable urban transformation",
+      "multi-level perspective",
+      "urban agriculture",
+      "local government policy",
+      "Izmir"
+     ]
+    },
+    {
+     "id": "W2482291875",
+     "year": 2015,
+     "title": "Challenging futures of biodiversity offsets and banking",
+     "topic": "Environmental Conservation and Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "biodiversity offsetting",
+      "environmental markets",
+      "biodiversity conservation",
+      "governance instruments",
+      "citizen participation"
+     ]
+    },
+    {
+     "id": "W7133322880",
+     "year": 2026,
+     "title": "Sustainable pathways for the energy system",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable energy transition",
+      "energy systems",
+      "multi-level perspective",
+      "technological innovation systems",
+      "niche innovation"
+     ]
+    },
+    {
+     "id": "W2612769368",
+     "year": 2017,
+     "title": "Inclusive Innovation and Rapid Sociotechnical Transitions: The Case of Mobile Money in Kenya",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "mobile money",
+      "socio-technical transitions",
+      "inclusive innovation",
+      "financial inclusion",
+      "multi-level perspective"
+     ]
+    },
+    {
+     "id": "W1980714815",
+     "year": 2011,
+     "title": "Emerging innovation networks and the print-on-paper sociotechnical regime",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "e-books",
+      "socio-technical regimes",
+      "socio-technical transitions",
+      "innovation networks",
+      "niche"
+     ]
+    },
+    {
+     "id": "W7167575152",
+     "year": 2026,
+     "title": "From forests to buildings: developing a sustainable timber construction ecosystem in Thailand with lessons from Sweden",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "timber construction",
+      "socio-technical transitions",
+      "Thailand",
+      "Sweden",
+      "policy coordination"
+     ]
+    },
+    {
+     "id": "W3104954086",
+     "year": 2020,
+     "title": "Vehicle-to-Grid in the UK fleet market: An analysis of upscaling potential in a changing environment",
+     "topic": "Electric Vehicles and Infrastructure",
+     "field": "Engineering",
+     "keywords": [
+      "vehicle-to-grid",
+      "vehicle fleet",
+      "socio-technical transitions",
+      "electric vehicles",
+      "telematics"
+     ]
+    }
+   ]
+  }
+ },
+ "((\"sustainability transition\" OR \"sustainability transitions\") AND (\"multi-level perspective\" OR \"transition management\" OR \"strategic niche management\" OR \"transitions research\" OR \"transition studies\" OR \"transitions literature\" OR \"innovation system\" OR \"innovation systems\" OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR \"socio-technical system\" OR \"socio-technical systems\" OR \"sociotechnical system\" OR \"sociotechnical systems\" OR niche OR niches OR \"grassroots innovation\" OR \"grassroots innovations\" OR Geels OR Loorbach OR Rotmans OR Schot OR STRN)) OR \"socio-technical transition\" OR \"socio-technical transitions\" OR \"sociotechnical transition\" OR \"sociotechnical transitions\" OR \"strategic niche management\" OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR (\"transition management\" AND (\"transition arena\" OR \"transition arenas\" OR Loorbach OR Rotmans OR \"socio-technical\" OR sociotechnical OR \"system innovation\" OR \"societal transition\" OR \"societal transitions\" OR \"sustainability transition\" OR \"sustainability transitions\" OR niche OR niches OR frontrunners OR \"transition experiments\")) OR (\"multi-level perspective\" AND (niche OR niches OR \"socio-technical regime\" OR \"socio-technical regimes\" OR \"sociotechnical regime\" OR \"sociotechnical regimes\" OR \"sustainability transition\" OR \"sustainability transitions\" OR Geels OR \"landscape pressure\" OR \"landscape pressures\")) OR \"functions of innovation systems\" OR ((\"technological innovation system\" OR \"technological innovation systems\") AND (functions OR functional OR transition OR transitions OR sustainability OR renewable OR \"system functions\"))": {
+  "to1979": {
+   "n": 9,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"functions of innovation systems\" OR stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"socio-technical transition\" OR stemmed \"socio-technical transitions\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sociotechnical transition\" OR stemmed \"sociotechnical transitions\" OR stemmed \"strategic niche management\" OR (stemmed \"multi-level perspective\" AND (Geels OR stemmed \"landscape pressure\" OR stemmed \"landscape pressures\" OR stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR niche OR niches)) OR (stemmed \"transition management\" AND (Loorbach OR Rotmans OR stemmed \"societal transition\" OR stemmed \"societal transitions\" OR stemmed \"socio-technical\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR stemmed \"system innovation\" OR stemmed \"transition arena\" OR stemmed \"transition arenas\" OR stemmed \"transition experiments\" OR frontrunners OR niche OR niches OR sociotechnical)) OR ((Geels OR Loorbach OR Rotmans OR STRN OR Schot OR stemmed \"grassroots innovation\" OR stemmed \"grassroots innovations\" OR stemmed \"innovation system\" OR stemmed \"innovation systems\" OR stemmed \"multi-level perspective\" OR stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"socio-technical system\" OR stemmed \"socio-technical systems\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sociotechnical system\" OR stemmed \"sociotechnical systems\" OR stemmed \"strategic niche management\" OR stemmed \"transition management\" OR stemmed \"transition studies\" OR stemmed \"transitions literature\" OR stemmed \"transitions research\" OR niche OR niches) AND (stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\")) OR ((stemmed \"system functions\" OR functional OR functions OR renewable OR sustainability OR transition OR transitions) AND (stemmed \"technological innovation system\" OR stemmed \"technological innovation systems\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4214644218",
+     "year": 1863,
+     "title": "Uninflammable stuffs",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "small and medium-sized enterprises",
+      "sustainability transitions",
+      "intermediaries",
+      "local government",
+      "non-governmental organizations"
+     ]
+    },
+    {
+     "id": "W4252181186",
+     "year": 1913,
+     "title": "Solar energy and its utilization",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "multi-level perspective",
+      "biogas technology adoption",
+      "technology diffusion",
+      "social niche",
+      "innovation process"
+     ]
+    },
+    {
+     "id": "W1993371725",
+     "year": 1871,
+     "title": "The graphical method",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "energy transition",
+      "research collaboration networks",
+      "publication trends",
+      "bibliometric analysis"
+     ]
+    },
+    {
+     "id": "W4297983773",
+     "year": 1892,
+     "title": "Practical Pathology. A Manual for Students and Practitioners",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "pathology",
+      "pathology education",
+      "pathology practice"
+     ]
+    },
+    {
+     "id": "W159618092",
+     "year": 1977,
+     "title": "Transportation and the environment",
+     "topic": "transportation and logistics systems",
+     "field": "Social Sciences",
+     "keywords": [
+      "transport and environment",
+      "transport decarbonization",
+      "low-carbon transportation",
+      "CO2 emissions from transport",
+      "mobility"
+     ]
+    },
+    {
+     "id": "W2584101378",
+     "year": 1978,
+     "title": "Southern Africa",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "multi-level perspective",
+      "socio-technical systems",
+      "innovation transition",
+      "piped water supply",
+      "surface water"
+     ]
+    },
+    {
+     "id": "W4245953119",
+     "year": 1978,
+     "title": "The gloucestershire landscape",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "multi-level perspective",
+      "socio-technical systems",
+      "innovation types",
+      "technological transition",
+      "piped water supply"
+     ]
+    },
+    {
+     "id": "W2074170175",
+     "year": 1964,
+     "title": "A modular ultrasonic cleaner",
+     "topic": "Healthcare Regulation",
+     "field": "Health Professions",
+     "keywords": [
+      "ultrasonic cleaner",
+      "modular design"
+     ]
+    },
+    {
+     "id": "W4255869656",
+     "year": 1973,
+     "title": "Report on NATO Colloquium on money, banking, and credit in the Soviet Union and Eastern Europe",
+     "topic": "Russia and Soviet political economy",
+     "field": "Social Sciences",
+     "keywords": [
+      "Soviet Union",
+      "Eastern Europe",
+      "socio-technical transitions",
+      "institutional work",
+      "seawater desalination"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"functions of innovation systems\" OR stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"socio-technical transition\" OR stemmed \"socio-technical transitions\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sociotechnical transition\" OR stemmed \"sociotechnical transitions\" OR stemmed \"strategic niche management\" OR (stemmed \"multi-level perspective\" AND (Geels OR stemmed \"landscape pressure\" OR stemmed \"landscape pressures\" OR stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR niche OR niches)) OR (stemmed \"transition management\" AND (Loorbach OR Rotmans OR stemmed \"societal transition\" OR stemmed \"societal transitions\" OR stemmed \"socio-technical\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR stemmed \"system innovation\" OR stemmed \"transition arena\" OR stemmed \"transition arenas\" OR stemmed \"transition experiments\" OR frontrunners OR niche OR niches OR sociotechnical)) OR ((Geels OR Loorbach OR Rotmans OR STRN OR Schot OR stemmed \"grassroots innovation\" OR stemmed \"grassroots innovations\" OR stemmed \"innovation system\" OR stemmed \"innovation systems\" OR stemmed \"multi-level perspective\" OR stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"socio-technical system\" OR stemmed \"socio-technical systems\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sociotechnical system\" OR stemmed \"sociotechnical systems\" OR stemmed \"strategic niche management\" OR stemmed \"transition management\" OR stemmed \"transition studies\" OR stemmed \"transitions literature\" OR stemmed \"transitions research\" OR niche OR niches) AND (stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\")) OR ((stemmed \"system functions\" OR functional OR functions OR renewable OR sustainability OR transition OR transitions) AND (stemmed \"technological innovation system\" OR stemmed \"technological innovation systems\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2014703376",
+     "year": 1996,
+     "title": "Sustainable development and Girardian economics",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "bounded rationality",
+      "behavioral economics",
+      "social interaction",
+      "organizational learning"
+     ]
+    },
+    {
+     "id": "W2466321242",
+     "year": 1991,
+     "title": "Envisioning information",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "socio-technical transitions",
+      "institutional entrepreneurship",
+      "transition experiments",
+      "multi-level perspective",
+      "power relations"
+     ]
+    },
+    {
+     "id": "W2147233604",
+     "year": 1997,
+     "title": "The past and future of constructive technology assessment",
+     "topic": "Technology Assessment and Management",
+     "field": "Engineering",
+     "keywords": [
+      "constructive technology assessment",
+      "technology assessment",
+      "strategic niche management",
+      "stakeholder dialogue"
+     ]
+    },
+    {
+     "id": "W2058869237",
+     "year": 1998,
+     "title": "Regime shifts to sustainability through processes of niche formation: The approach of strategic niche management",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "strategic niche management",
+      "tipping points",
+      "niche formation",
+      "environmental technology",
+      "technological regimes"
+     ]
+    },
+    {
+     "id": "W2736934559",
+     "year": 1999,
+     "title": "EVs as a Stepping Stone Towards a Sustainable Transportation Regime: Stimulating Renewal by Means of Strategic Niche Management",
+     "topic": "Electric Vehicles and Infrastructure",
+     "field": "Engineering",
+     "keywords": [
+      "electric vehicles",
+      "sustainable transport",
+      "strategic niche management",
+      "technology renewal",
+      "transport policy"
+     ]
+    },
+    {
+     "id": "W2737060942",
+     "year": 1998,
+     "title": "Integrating EVs in a Sustainable Transport System: Strategic niche management as a new policy-instrument. In: Rip A. (editor).",
+     "topic": "Electric Vehicles and Infrastructure",
+     "field": "Engineering",
+     "keywords": [
+      "electric vehicles",
+      "sustainable transport",
+      "strategic niche management",
+      "policy instruments",
+      "transport policy"
+     ]
+    },
+    {
+     "id": "W2027560654",
+     "year": 1994,
+     "title": "Territory, territoriality and the new industrial geography",
+     "topic": "Agricultural Innovations and Practices",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "territory",
+      "territoriality",
+      "technological innovation systems",
+      "agricultural innovation",
+      "territorial practices"
+     ]
+    },
+    {
+     "id": "W1567291220",
+     "year": 1996,
+     "title": "Food for the future: Conditions and contradictions of sustainability",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "animal welfare",
+      "egg industry",
+      "organic food",
+      "multi-level perspective"
+     ]
+    },
+    {
+     "id": "W257655684",
+     "year": 1993,
+     "title": "Spring fever — the changing World of Britain's Flora and Fauna",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecological intensification",
+      "sustainable livestock production",
+      "natural grassland",
+      "sustainability transitions",
+      "co-innovation"
+     ]
+    },
+    {
+     "id": "W4240431444",
+     "year": 1996,
+     "title": "96/05086 Energy consumption in UK households: Impact of domestic electrical appliances",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "household energy consumption",
+      "household appliances",
+      "socio-technical transitions",
+      "multi-level perspective",
+      "system architecture"
+     ]
+    },
+    {
+     "id": "W2035184823",
+     "year": 1998,
+     "title": "Non-profit organizations and public education: a compendium of resources for physicians",
+     "topic": "Health and Medical Education",
+     "field": "Health Professions",
+     "keywords": [
+      "technological innovation systems",
+      "legitimacy",
+      "onshore wind energy",
+      "regional legitimacy",
+      "decision-makers"
+     ]
+    },
+    {
+     "id": "W2580511227",
+     "year": 1997,
+     "title": "\"Innovation and European competitiveness: Benchmarking as a tool for competitiveness\"",
+     "topic": "Global Trade and Competitiveness",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "benchmarking",
+      "European competitiveness",
+      "innovation policy",
+      "technology commercialization",
+      "innovation systems"
+     ]
+    },
+    {
+     "id": "W2084416595",
+     "year": 1992,
+     "title": "Theories and Models of Technological Change: Semantics and Substance",
+     "topic": "Historical Studies and Socio-cultural Analysis",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "technological change",
+      "history of technology",
+      "strategic niche management",
+      "boundary-spanning roles",
+      "social construction of technology"
+     ]
+    },
+    {
+     "id": "W1996060306",
+     "year": 1986,
+     "title": "Extension of interstate 93 through Franconia Notch, New Hampshire",
+     "topic": "Management and Organizational Studies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "highway expansion",
+      "transport infrastructure",
+      "road construction",
+      "environmental impact assessment"
+     ]
+    },
+    {
+     "id": "W2002644915",
+     "year": 1988,
+     "title": "Implementation as mutual adaptation of technology and organization",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "digitalization",
+      "construction industry",
+      "megaprojects",
+      "technology adoption",
+      "incumbent firms"
+     ]
+    },
+    {
+     "id": "W1981112472",
+     "year": 1997,
+     "title": "The recycling of non-ferrous metals",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "non-ferrous metal recycling",
+      "technological innovation systems",
+      "industrial clusters",
+      "technology commercialization",
+      "smart grid"
+     ]
+    },
+    {
+     "id": "W3022130147",
+     "year": 1986,
+     "title": null,
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "multi-level perspective",
+      "socio-technical systems",
+      "innovation types",
+      "techno-economic paradigm",
+      "piped water"
+     ]
+    },
+    {
+     "id": "W2121096081",
+     "year": 1998,
+     "title": "Perspective of technological innovation and technology management in China",
+     "topic": "Innovation and Knowledge Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "technological innovation",
+      "technology management",
+      "Chinese enterprises",
+      "technology acquisition",
+      "technological learning"
+     ]
+    },
+    {
+     "id": "W1997068942",
+     "year": 1982,
+     "title": "Geothermal Resources: An Energy Alternative",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "geothermal resources",
+      "sustainability initiatives",
+      "multi-level perspective",
+      "urban scale",
+      "green university"
+     ]
+    },
+    {
+     "id": "W4252322510",
+     "year": 1992,
+     "title": "Publications received",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "socio-technical transitions",
+      "socio-technical regimes",
+      "methodological nationalism",
+      "institutional rationality",
+      "actor networks"
+     ]
+    },
+    {
+     "id": "W2050798996",
+     "year": 1986,
+     "title": "The energy balance in northeast asia",
+     "topic": "Wastewater Treatment and Reuse",
+     "field": "Environmental Science",
+     "keywords": [
+      "water reuse",
+      "water scarcity",
+      "arid regions",
+      "innovation systems",
+      "socio-technical regimes"
+     ]
+    },
+    {
+     "id": "W4300337677",
+     "year": 1986,
+     "title": "Exports of manufactures from developing countries",
+     "topic": "Wastewater Treatment and Reuse",
+     "field": "Environmental Science",
+     "keywords": [
+      "water reuse",
+      "arid regions",
+      "water scarcity",
+      "technological innovation systems",
+      "path dependence"
+     ]
+    },
+    {
+     "id": "W4242328447",
+     "year": 1989,
+     "title": "Editorial: Software survey section",
+     "topic": "Energy and Environment Impacts",
+     "field": "Environmental Science",
+     "keywords": [
+      "distributed photovoltaic generation",
+      "rural households",
+      "solar energy adoption",
+      "energy justice",
+      "energy poverty"
+     ]
+    },
+    {
+     "id": "W4254713377",
+     "year": 1999,
+     "title": "Forthcoming Meetings",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "local government",
+      "actor networks",
+      "inter-organizational collaboration",
+      "sustainable regional development",
+      "learning and innovation"
+     ]
+    },
+    {
+     "id": "W4246862890",
+     "year": 1983,
+     "title": "Warehouse management",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "technology adoption",
+      "institutional environment",
+      "environmental load",
+      "animal welfare"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"functions of innovation systems\" OR stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"socio-technical transition\" OR stemmed \"socio-technical transitions\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sociotechnical transition\" OR stemmed \"sociotechnical transitions\" OR stemmed \"strategic niche management\" OR (stemmed \"multi-level perspective\" AND (Geels OR stemmed \"landscape pressure\" OR stemmed \"landscape pressures\" OR stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR niche OR niches)) OR (stemmed \"transition management\" AND (Loorbach OR Rotmans OR stemmed \"societal transition\" OR stemmed \"societal transitions\" OR stemmed \"socio-technical\" OR stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\" OR stemmed \"system innovation\" OR stemmed \"transition arena\" OR stemmed \"transition arenas\" OR stemmed \"transition experiments\" OR frontrunners OR niche OR niches OR sociotechnical)) OR ((Geels OR Loorbach OR Rotmans OR STRN OR Schot OR stemmed \"grassroots innovation\" OR stemmed \"grassroots innovations\" OR stemmed \"innovation system\" OR stemmed \"innovation systems\" OR stemmed \"multi-level perspective\" OR stemmed \"socio-technical regime\" OR stemmed \"socio-technical regimes\" OR stemmed \"socio-technical system\" OR stemmed \"socio-technical systems\" OR stemmed \"sociotechnical regime\" OR stemmed \"sociotechnical regimes\" OR stemmed \"sociotechnical system\" OR stemmed \"sociotechnical systems\" OR stemmed \"strategic niche management\" OR stemmed \"transition management\" OR stemmed \"transition studies\" OR stemmed \"transitions literature\" OR stemmed \"transitions research\" OR niche OR niches) AND (stemmed \"sustainability transition\" OR stemmed \"sustainability transitions\")) OR ((stemmed \"system functions\" OR functional OR functions OR renewable OR sustainability OR transition OR transitions) AND (stemmed \"technological innovation system\" OR stemmed \"technological innovation systems\")));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2166803071",
+     "year": 2020,
+     "title": "Less Meat Initiatives: An Initial Exploration of a Diet-focused Social Innovation in Transitions to a More Sustainable Regime of Meat Provisioning",
+     "topic": "Agriculture Sustainability and Environmental Impact",
+     "field": "Environmental Science",
+     "keywords": [
+      "meat consumption reduction",
+      "social innovation",
+      "socio-technical transitions",
+      "diet",
+      "sustainable food systems"
+     ]
+    },
+    {
+     "id": "W3174679928",
+     "year": 2019,
+     "title": "Understanding and measuring energy innovation",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "energy technology innovation",
+      "innovation systems",
+      "socio-technical transitions",
+      "multi-level perspective",
+      "innovation indicators"
+     ]
+    },
+    {
+     "id": "W3174530000",
+     "year": 2021,
+     "title": "Managing a just transition in urban contexts",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "just transition",
+      "transition management",
+      "urban sustainability",
+      "post-carbon society",
+      "equity and fairness"
+     ]
+    },
+    {
+     "id": "W4411848480",
+     "year": 2025,
+     "title": "Unveiling public perceptions of battery technology in autonomous vehicles via topic modeling of news articles",
+     "topic": "Electric Vehicles and Infrastructure",
+     "field": "Engineering",
+     "keywords": [
+      "autonomous vehicles",
+      "public perception",
+      "battery technology",
+      "news media coverage",
+      "electric vehicle batteries"
+     ]
+    },
+    {
+     "id": "W2293663779",
+     "year": 2016,
+     "title": "Ethiopia׳s emerging domestic biogas sector: Current status, bottlenecks and drivers",
+     "topic": "Bioeconomy and Sustainability Development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "biodigesters",
+      "Ethiopia",
+      "energy crisis",
+      "multi-level perspective",
+      "strategic niche management"
+     ]
+    },
+    {
+     "id": "W7128755293",
+     "year": 2026,
+     "title": "ІНСТИТУЦІЙНИЙ АСПЕКТ СТИМУЛЮВАННЯ АГРОІННОВАЦІЙ: МІЖНАРОДНИЙ ДОСВІД",
+     "topic": "Agriculture Market Analysis Ukraine",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "institutional support for innovation",
+      "innovation management",
+      "innovation systems",
+      "sustainable development",
+      "agricultural innovation"
+     ]
+    },
+    {
+     "id": "W2727770895",
+     "year": 2017,
+     "title": "Benign mobility? Electric bicycles, sustainable transport consumption behaviour and socio-technical transitions in Nanjing, China",
+     "topic": "Urban Transport and Accessibility",
+     "field": "Social Sciences",
+     "keywords": [
+      "electric bicycles",
+      "sustainable transport",
+      "mode choice",
+      "socio-technical transitions",
+      "urban mobility"
+     ]
+    },
+    {
+     "id": "W4245908543",
+     "year": 2016,
+     "title": "Conclusion",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable energy transition",
+      "greenhouse gas emissions reduction",
+      "socio-technical transitions",
+      "think-aloud",
+      "thought experiments"
+     ]
+    },
+    {
+     "id": "W7144173471",
+     "year": 2026,
+     "title": "Transforming waste management: the impact of digital innovation on integrating informal sectors in Cape Town and Johannesburg smart cities",
+     "topic": "Municipal Solid Waste Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "waste management",
+      "informal waste pickers",
+      "digital innovation",
+      "smart cities",
+      "IoT sensors"
+     ]
+    },
+    {
+     "id": "W4322747729",
+     "year": 2023,
+     "title": "Towards SoS Evolution Management for Developing Smarter Cities: Social Significance and Approaches",
+     "topic": "Systems Engineering Methodologies and Applications",
+     "field": "Engineering",
+     "keywords": [
+      "systems of systems",
+      "socio-technical systems",
+      "transition management",
+      "social change",
+      "Sustainable Development Goals"
+     ]
+    },
+    {
+     "id": "W2790149338",
+     "year": 2018,
+     "title": "Social Topography for Sustainable Innovation Policy: Putting Institutions, Social Networks and Cognitive Frames in Their Place",
+     "topic": "University-Industry-Government Innovation Models",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "social topography",
+      "regional innovation systems",
+      "innovation policy",
+      "institutions",
+      "social networks"
+     ]
+    },
+    {
+     "id": "W4403828192",
+     "year": 2024,
+     "title": "Global–local Driving Forces Of China’s Greening Of Industry",
+     "topic": "Energy, Environment, Economic Growth",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "industrial greening",
+      "coercive pressure",
+      "normative pressure",
+      "technology acquisition",
+      "sustainability transitions"
+     ]
+    },
+    {
+     "id": "W2119720490",
+     "year": 2005,
+     "title": "Niche Practices in the Upstream Petroleum Industry",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "niche theory",
+      "upstream oil and gas",
+      "deepwater oil and gas exploration",
+      "socio-technical regimes",
+      "industrial clusters"
+     ]
+    },
+    {
+     "id": "W7120822233",
+     "year": 2023,
+     "title": "Agricultural markets and technological options of vegetable producers in the central region of Rio Grande do Sul",
+     "topic": "Rural Development and Agriculture",
+     "field": "Environmental Science",
+     "keywords": [
+      "vegetable farmers",
+      "family farming",
+      "agri-food market",
+      "distribution channels",
+      "agricultural technology adoption"
+     ]
+    },
+    {
+     "id": "W3018885815",
+     "year": 2019,
+     "title": "Open schooling for sustainable cities and communities : an analytical framework for didactic research",
+     "topic": "Environmental and sustainability education",
+     "field": "Environmental Science",
+     "keywords": [
+      "open schooling",
+      "sustainability transitions",
+      "didactic research",
+      "John Dewey",
+      "problem situations"
+     ]
+    },
+    {
+     "id": "W2319195650",
+     "year": 2009,
+     "title": "Strategic decision making in infrastructure sectors : participatory foresight and strategic planning for sustainable sanitation",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "strategic decision-making",
+      "infrastructure sector",
+      "urban water management",
+      "sustainable sanitation",
+      "participatory foresight"
+     ]
+    },
+    {
+     "id": "W2037179169",
+     "year": 2013,
+     "title": "Housing and Society: Need for Progressive Sustainability Indicators for Societal Sustainability",
+     "topic": "Sustainable Building Design and Assessment",
+     "field": "Engineering",
+     "keywords": [
+      "sustainable housing",
+      "social sustainability",
+      "sustainability indicators",
+      "Code for Sustainable Homes",
+      "European Green Deal"
+     ]
+    },
+    {
+     "id": "W4387405455",
+     "year": 2023,
+     "title": "Detection of Phase Transitions in Discourse Networks of Sustainability Transitions",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainability transitions",
+      "discourse network analysis",
+      "phase transitions",
+      "temporal dynamics",
+      "stability and change"
+     ]
+    },
+    {
+     "id": "W4253641557",
+     "year": 2006,
+     "title": "To obtain continuing medical education credit",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban governance",
+      "transition management",
+      "reflexive governance",
+      "multi-level governance",
+      "spatial scale"
+     ]
+    },
+    {
+     "id": "W3208942371",
+     "year": 2021,
+     "title": "Mixed feelings: A review and research agenda for emotions in sustainability transitions",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "emotions",
+      "sustainability transitions",
+      "low-carbon transition",
+      "energy transition",
+      "transport transition"
+     ]
+    },
+    {
+     "id": "W3198583951",
+     "year": 2021,
+     "title": "Sustainable futures of agro-food? İzmir's sustainable agro-food transitions in the making",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable urban transformation",
+      "multi-level perspective",
+      "urban agriculture",
+      "local government policy",
+      "Izmir"
+     ]
+    },
+    {
+     "id": "W2482291875",
+     "year": 2015,
+     "title": "Challenging futures of biodiversity offsets and banking",
+     "topic": "Environmental Conservation and Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "biodiversity offsetting",
+      "environmental markets",
+      "biodiversity conservation",
+      "governance instruments",
+      "citizen participation"
+     ]
+    },
+    {
+     "id": "W7133322880",
+     "year": 2026,
+     "title": "Sustainable pathways for the energy system",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable energy transition",
+      "energy systems",
+      "multi-level perspective",
+      "technological innovation systems",
+      "niche innovation"
+     ]
+    },
+    {
+     "id": "W2612769368",
+     "year": 2017,
+     "title": "Inclusive Innovation and Rapid Sociotechnical Transitions: The Case of Mobile Money in Kenya",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "mobile money",
+      "socio-technical transitions",
+      "inclusive innovation",
+      "financial inclusion",
+      "multi-level perspective"
+     ]
+    },
+    {
+     "id": "W1980714815",
+     "year": 2011,
+     "title": "Emerging innovation networks and the print-on-paper sociotechnical regime",
+     "topic": "Sustainability and Climate Change Governance",
+     "field": "Environmental Science",
+     "keywords": [
+      "e-books",
+      "socio-technical regimes",
+      "socio-technical transitions",
+      "innovation networks",
+      "niche"
+     ]
+    }
+   ]
+  }
+ }
+}

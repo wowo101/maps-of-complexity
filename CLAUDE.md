@@ -1,0 +1,535 @@
+# CLAUDE.md
+
+Guidance for Claude Code working in this repository.
+
+## What this is
+
+Maps of Complexity, interactive maps of complexity paradigms in three views. The first, the
+river, draws the 50 research programmes as bands over time from measured uptake and
+generativity, with the stronger influences as strands; the second draws the programmes and their
+influences as a force-directed graph in three dimensions, with the disciplines and the people
+under Show (both off at first); the third,
+Lifecycles, gives each programme a panel of its uptake and generativity over time. Hovering
+previews a paradigm, selecting one fades the map by influence distance and opens a reading panel
+that walks the graph. Tabs above the map switch between the three, and the hash carries the view
+with the selection (`#p12` on the river, which a bare URL opens, `#network`, `#network/p12`,
+`#lifecycles/p12`, a person as `#network/q-reka-albert`; `#river/p12` and `#timeline/p12` open
+the river, `#3d` and `#graph`, the names the network view has carried, open it). A static site built with Astro, TypeScript, d3 v7 and, for
+the network view, three.js loaded on demand: the map, a method page (`/method/`), the river's
+two SVGs under `/river/`, and the data files served under `/data/`; the data are five JSON files
+under `src/data/`: paradigms, relationships, descriptions, people (with their affiliations to
+paradigms) and works (landmark papers, books and events), plus `importance.json`, the measured
+indices the river draws at build time, with the works per million of each programme's home
+fields that only the Lifecycles view draws (derived from `WORK/importance/`; served whole as
+`/data/importance.json`, and the four series the Lifecycles view reads as `/data/lifecycles.json`;
+the network view's layout is `/data/network.json`, and the works, people and Wikipedia titles the
+page fetches after its first view `/data/details.json`). The dataset holds 66 paradigms (50 programmes,
+16 disciplines) and 202 influences, in seven categories, in the category bar's order (`CATEGORIES`
+in `src/lib/config.ts`, by the earliest start of each family's programmes, which the Lifecycles
+view's columns follow): Dynamics & Self-Organisation (10), Cybernetics & Systems (10), Ecology & Earth
+Systems (9), Complex Systems (15), Symbiosis & Relational Ontologies (9), Mind & Cognition (9) and
+Social & Organisational Complexity (4); `docs/data-review.md` records the members and why. Published to Cloudflare Pages at
+https://maps-of-complexity.pages.dev/ on every push to `main`, once `pnpm check` and `pnpm test`
+pass (`.github/workflows/deploy.yml`, with the secrets `CLOUDFLARE_API_TOKEN` and
+`CLOUDFLARE_ACCOUNT_ID`; a pull request or a fork runs the check, the tests and the build and never
+deploys). The source is https://github.com/wowo101/maps-of-complexity. Readers know the first view as
+the Timeline; the code, the records and these notes call it the river.
+
+## Commands
+
+Node is pinned by mise (`mise install` once); pnpm by the `packageManager` field.
+
+```bash
+pnpm install
+pnpm dev                          # http://localhost:4321/
+pnpm build && pnpm preview        # production build, served from dist/
+pnpm check                        # astro check: type errors
+pnpm test                         # vitest
+pnpm screenshot [url] [out.png]   # Playwright capture with counts; --dark --zoom=N --scale=works --group=G --fit=F --lens=halo --width=N --height=N --latency=ms --kbps=N --clip=x,y,w,h; prints requests and the time to the first drawn frame
+pnpm verify [url]                 # Playwright DOM assertions on the three views, the switch and the theme
+pnpm river-index                  # src/data/importance.json from WORK/importance/composite/index.json
+pnpm river-solve [--reorder] [--perm=f] [--out=f]  # the river's layout into src/lib/river/pinned.json, keeping the band order while the programmes are the same; Python 3 with numpy and scipy, ~5 CPU-minutes (~7.5 with a fresh order)
+pnpm river-lanes [--perm=f] [--search [--from=f] [--seeds=…] [--legacy]]  # the river's band order scored on the lane objective, and the lane search run, without the QP; ~25 CPU-s an anneal
+pnpm palette                      # prints the dark palette derived from the light one
+node scripts/method-shots.mjs [url]  # the method page's screenshot details, both themes, as WebP in public/method/ (needs Python 3 with Pillow); retake after a visible change
+pnpm wikipedia                    # Wikipedia candidates for new names; queries Wikipedia, its User-Agent naming the site URL: ask first
+```
+
+## Verification
+
+- Data, layout or rendering changes are verified with `pnpm test`, `pnpm check` and a
+  screenshot you actually look at. The screenshot script follows the visible view, waits
+  for the network view's first frame and the river's and the Lifecycles view's arrival, prints
+  how many paradigms and connections were drawn and exits 1 on console errors or when nothing
+  was drawn; compare the counts with the dataset (the Lifecycles view draws the 50 programmes).
+  Screenshot every view (`#network`, `#river` and `#lifecycles` in the URL open the others;
+  `--scale=works` draws the Lifecycles view in works per million, `--fit=rows` in
+  one row per group, `--group=none` ungrouped, and `--width=900` narrows the
+  viewport) and, for a colour change, both
+  themes (`--dark` emulates a dark system scheme).
+- Interaction changes are verified by driving the page in Playwright and asserting on what
+  the DOM says, never by reading the code and reasoning about it. `pnpm verify` against a
+  running preview covers a bare URL opening the river, `#p12` and `#timeline/p12` selecting in
+  the river, the switch, the hash, selection across views, a hidden category hiding a programme
+  in every view, keyboard tabs, deep links, the works, people and titles fetched after the river and taken in on arrival, a person's link waiting for them, the category bar in one scrolling row and the map tools in two at 390 px, no panel naming the timeline, a programme's panel giving its years and no measured ranges, a pinch over the map head and the Lifecycles view cancelled and over the panel left to the browser, the Show flyout
+  (opening, Escape, outside press, Tab out) and its count of the current view's switches,
+  the disciplines switch (off at first, a link to a discipline turning it on) and the per-type influence switches in the network view, the network view (no two labels overlapping, chunk
+  load, a missing chunk reloading once and then not retried, no WebGL not retried, raycast hover found by a pointer sweep, orbit without selecting, wheel, button and
+  pinch zoom, the frame holding the nodes shown and refitting with the Show switches), the works and people layers (works on and people off by default, shown and hidden by their
+  switches, works falling with a hidden category, a selected person's programmes the river's
+  focus, a person hovered, selected and cleared with the switch), the river
+  (its tab and hash, where it opens: as wide as its area and centred vertically on a bare URL and at Fit, the whole river at its area's right edge zoomed out as far as it goes, at full size with a linked selection in
+  view, at its latest years on a 400 px screen; no fetch on a link to another view, a selection
+  made elsewhere in view on returning, full size scrolling both ways, Fit and zoom, ctrl+wheel, Safari's gesture events (synthetic; Playwright's WebKit is not run here) and pinch zoom, the
+  page scrolling on past its edge, the year axis in the sticky head and along the area's foot, lit strands over the bands in
+  their colours at rest, a selection's strands and weak lines easing into the bands they join, a
+  band and a strand pressed, a band reached by Tab, previewed on focus, selected by Enter and cleared by Escape, a band selected by one tap and by one click (the tap where the band's
+  own strands cover it once lit, and with another band selected the click too), a press in a gap within 6 px of a band selecting the nearest band and the hover there previewing it, a press farther off clearing the selection, a hover a gap gave cleared on leaving the river, a selected band cleared by a click where its strands cover it and its strand selected off its bands, the reading switch across a reload and a failed one, no influence
+  switches, a hidden category, the marks of older works fading with their band, works and events
+  drawn, labelled on selection clear of every band's name, mark and other label and written only when shown, hovered and switched off, drawn within 1.5 s of its arrival at a 4× CPU throttle, a deep link, the dark theme's label ink, a faded label's ink blended by its band's opacity, a failed fetch), the Lifecycles view
+  (its tab and hash, a panel per programme, by category in one column each and by first year with
+  nothing stored, wrapped in lines at 400 px, a stored choice winning over that, each
+  panel's label, the controls shown only there, the rule at the pointer's year in every panel and
+  the hovered one's readout against the data, also through a resize, a panel previewed, selected
+  by a press and by Enter, in place at its size and outlined as on hover with its works marked
+  below its baseline and their tooltip, cleared by Escape, a second press and a press off the
+  panels but not on the tools or the reading panel, the arrow keys reading a year, the works switch, the tab
+  order against the displayed order, the scale with the readout following it (relative to peak
+  every point linear; in works per million the option's label, every point of both lines on one
+  square-root axis, its top value printed, the quarter-height tick labelled a sixteenth of the
+  top, the readout's words and counts, before the first year too, the choice across a reload and
+  an old stored `absolute` reading as the default), each line one path at full opacity on both
+  scales, grouping and
+  sorting and their memory across a reload, a hidden category hiding and the search fading as the
+  river fades, the fit select (“Fit into”, only there, its three options, disabled ungrouped,
+  an older stored “In rows” read as rows once), in rows (one row per group, one
+  width fitted to the fullest row, a year's rule at one x down each column, Tab along the rows, a
+  selection by decade leaving every panel in place with its works apart in the narrow plot, the
+  choice across a reload, a hidden fullest category widening the rest, the rows scrolling
+  together below the minimum width), in columns (one column per group in group order, panels
+  top-down in sort order at one left, no headings by category and headings by decade, one width
+  from the number of columns, Tab down each column, a selection leaving every panel in place, a
+  hidden category widening the rest, the choice across a reload, the fitted sizes left alone by
+  hovers in another view), the lines' widths,
+  a programme selected on the river arriving open on the first visit and on a
+  return and a discipline opening nothing, a deep link, its ids, the keyboard's controls told, both lines at 3:1 or more on
+  every ground in both themes and generativity in its category's hue, a failed fetch), and the
+  theme (auto follows
+  the system, a choice sticks and survives a reload, a river band's gradient and the swatches
+  take the theme's palette, the network canvas recolours by the palette ratio, the median over a column of pixels inside a sphere). Headless
+  Chromium renders WebGL through SwiftShader, so the network checks take a few seconds longer.
+- The dataset is validated by the zod schema in `src/lib/model.ts` at load time and in
+  `tests/model.test.ts`. Invalid data breaks the page, so run the tests after editing JSON.
+
+## Gotchas
+
+- `astro check` needs TypeScript 6. The 7.x native compiler lacks the API it uses, so the
+  devDependency is pinned to 6.
+- `@playwright/test` is pinned to 1.63.0 (Chromium build 1243, Firefox build 1543); install its
+  browsers with `pnpm exec playwright install chromium firefox`, and check a newer release's
+  `browsers.json` before bumping the pin, which downloads about 170 MB of browsers. Reproduce a
+  reported interaction bug in Playwright's Firefox as well as in Chromium; a native trackpad pinch,
+  which Playwright cannot make, can be injected into a headless Firefox-based browser through
+  Marionette (`WORK/river/zen-pinch/zen_pinch_map.py`).
+- `astro preview` daemonises. Stop it with `pnpm exec astro preview stop`.
+- `astro build` uses its own Vite cache (`node_modules/.vite-build`, set in `astro.config.mjs`),
+  so a build beside a running dev server leaves the server's pre-bundled three.js alone. If
+  the network view in `pnpm dev` fails with 504 “Outdated Optimize Dep”, restart the dev server.
+- Astro's dev server and preview use port 4321.
+- The site lives at the root of its host. Asset URLs in `.astro` files go through
+  `import.meta.env.BASE_URL`, so a base path would need only `BASE` in `astro.config.mjs`.
+- `public/_headers` sets Cloudflare's response headers (hashed `/_astro/` assets cached for a
+  year), and `src/pages/404.astro` is the page for an unknown path: without a `404.html` Cloudflare
+  Pages answers every unknown path with the home page.
+- `end_year: null` means ongoing: `CONFIG.years.ongoing` stands in for its end, and the river
+  draws to the year after it.
+- A programme's end year follows the measured end of its generative phase (Wolfgang, 2026-10-20):
+  `WORK/importance/composite/ends.py`, run inside `composite.py`, reads it from the programme's core
+  top-decile rate alone (decline D, status, confidence, range, verdict under `derived.lifecycle.end`
+  in `index.json`; `lifecycle.decline` is D). A work is top-decile when its citations reach the pipeline's
+  own bar, the 90th percentile of its year and subfield over articles with a reference list, early years
+  estimated from the field's bar (corrected for its lean before 1990), books on the articles' bar, a book chapter or conference paper against its own type's bar, a non-English
+  work against its own language's bar, and a canon work counted in the canon alone (Wolfgang, 2026-10-22;
+  `WORK/importance/top-decile/README.md`, `WORK/importance/bar-check/README.md`,
+  `WORK/importance/languages/README.md`); the core share is each era's judged share, linear between the eras'
+  midpoints and resampled from its Jeffreys posterior; the end rule's thin floor is 1.05 such works a year. After a re-measurement run `composite.py`, then
+  `python3 -I WORK/importance/composite/ends.py` (it lists the end years that depart; `--write` sets
+  them in place), `pnpm river-index` and the re-solve. `tests/end-years.test.ts` reads the rule's choice
+  from `ends.py --json` (the rule lives there alone) and requires every end to be it, or to carry an `end_note`; three do:
+  Gaia Theory's and Complexity Economics', ongoing, and Second-order Cybernetics', 1985 (`docs/data-review.md`,
+  section 1).
+  An influence's year may not lie after its target's end, so a moved end can break the data.
+- A programme's start and peak follow their measured ranges (Wolfgang, 2026-10-21):
+  `WORK/importance/composite/dates.py`, run inside `composite.py`, leaves each canon work out in turn and
+  redraws the end rule's samples (the yearly counts and each era's core share), and stores the emergence and peak with their ranges under
+  `derived.lifecycle.dating` (`lifecycle.ranges` in `importance.json`, clipped to the start and to 2024,
+  the rules reading them unclipped, with the end rule's range where it ends the record; the method page
+  states the rules, and the panel gives only the record's years). A peak year
+  stays in its range or takes its nearest year; a start, the founding work, stays while the emergence range
+  begins within five years of it. After the composite, `python3 -I WORK/importance/composite/dates.py`
+  lists departures (`--write` sets them); `tests/start-peak-years.test.ts` requires a `start_note` or
+  `peak_note` on each departure and on no other (none now).
+- The measured canon is its own list, `WORK/importance/biblio/canon_research/`: `site-works.json`, the
+  site's papers and books of the day each canon was resolved, frozen, and the histories' sourced works in
+  `group-*.json`. The works the site shows (`src/data/works.json`) are chosen for the reader and never
+  enter the measurement, so adding or trimming one moves no index and no pin; `tests/canon.test.ts` runs the
+  canon's inputs, `canon.py` and the composite under an audit hook and fails if `works.json` is opened.
+  Adding a canon work is a re-measurement and a re-solve (`WORK/importance/composite/README.md`, “The canon”).
+- Retired code (an earlier bar timeline with its layout engine and judge, removed on 2026-10-19) and
+  the commit hashes, branch and tag names the records cite belong to the project's private development
+  history, which this repository does not carry.
+- A person's `bio` in `src/data/people.json` is two or three sentences (at most 80 words, no em dash
+  or promotional words; `tests/model.test.ts`) written fresh from the sources recorded in
+  `WORK/people/bios.json`, and `more` the page the panel's “More on …” link opens; the panel names a
+  person without a link and falls back to their Wikipedia article.
+- `src/data/wikipedia.json` maps every person and idea to its English Wikipedia article
+  title, or null where no article covers it as the paradigm means it; the panel links them.
+  `tests/model.test.ts` fails when a name has no entry. For new names, `pnpm -s wikipedia >
+  candidates.json` lists exact-title and search candidates with their descriptions; review
+  each against its paradigm (namesakes and generic articles are the traps) before adding it.
+- `docs/data-review.md` records the sourced rationale for every bounded end year, the
+  discipline/programme split and each relationship. Change the data and that file together.
+
+## The page
+
+- `src/layouts/Base.astro` holds the head, the colour-scheme switch, the masthead slot and
+  the footer (the copyright, its name linking the author's site, and the method page link); `src/pages/method.astro` is the method page (framing, approach, what every
+  map shows, the measurement, where measurement and judgement agree, the limits, then each map, with
+  screenshot details through `src/components/Shot.astro`; its headings live once, in `SECTIONS`, which the
+  contents list and every `<h2>` read, `tests/method.test.ts` holding them together) and
+  `src/pages/data/[file].json.ts` serves the data files.
+- `src/pages/index.astro` builds the data at build time (`buildViewData` in
+  `src/lib/view/data.ts`) and embeds its paradigms and relationships (`splitViewData`); the works,
+  people and Wikipedia titles are `/data/details.json`, which `later.ts` fetches once the first view
+  is drawn (sooner for a person's link, the Lifecycles view and the network) and writes into the
+  page's data in place, the panel and the river's work labels catching up on arrival (56 KiB
+  gzipped embedded, 79 KiB later);
+  `src/lib/view/` draws and drives them in the browser. `types.ts` declares the embedded
+  data, its lookups (`ViewContext`), `Drawing` and the `ZoomControl` every view's zoom
+  implements, `selection.ts` what can be selected and its hash tokens, `highlight.ts` turns
+  selection, hover and filter state into opacities and classes, `interact.ts` wires the river's
+  pointer, focus and keyboard events and holds the `MapHandlers` the network view reports through
+  too (a press activates what it went down on, moving under 5 px; a press on a work never clears its
+  band's selection; the hover leaves a mark 100 ms after the pointer, so a sweep does not fall back
+  to rest between bands; a work's line or a lifted strand over a band gives the point to the band, and
+  the background within 6 px above or below a band gives it to the nearest band), `details.ts` builds the
+  reading panel (`words.ts` holds how an influence reads, `cite.ts` a work's citation), `filters.ts` and `hash.ts` do what their names say, `display.ts` wires the Show
+  flyout and its Influences switch with one child switch per relationship type, `graph.ts` walks
+  lineages with distances, `layout3d.ts` and `space.ts` lay out and draw the network view,
+  `people3d.ts` draws people in the network view (behind a Show switch, off by default),
+  `tip.ts` is the works' tooltip the river and the Lifecycles view share, `river.ts` fetches and drives the
+  river, `lifecycles.ts` fetches the four series it reads and draws and drives the Lifecycles view (its
+  scales, sort keys, grouping, path data and the fitted panels' size are pure functions in `src/lib/lifecycles.ts`,
+  tested in `tests/lifecycles.test.ts`), `registry.ts` lists the views in tab order, the river first (each
+  one's hash name and aliases, tab label, announcement, Fit label, the element it draws into,
+  its loading and failure note, its head strip, its `mount` and its empty panel), from which
+  `index.astro` writes the tabs, tabpanels, notes and strips and the hash, the tabs and the
+  panel read; the registry is metadata only, every `mount` importing its view's module on
+  demand, so the build never evaluates view code (`tests/view/registry.test.ts`), `lazy.ts`
+  makes a view the first time it is shown, by the URL or its tab, with one failure policy,
+  `views.ts` is the tab switch, `theme.ts` the colour-scheme switch, and `page.ts` is the entry
+  point that holds the state.
+  `src/styles/main.css` sets tokens and page layout and imports the map, works, network, river,
+  Lifecycles and reading-panel CSS in `src/styles/view/`. `map.css` holds the contract every SVG view
+  shares with `interact.ts` (marks are `.pbar` and `.pconn` with a `data-id`; `.is-hidden` takes
+  no pointer), so each view styles its marks from nothing.
+- A new view touches: its entry in `registry.ts`; its module, exporting a `mount(env)` that
+  returns a `Drawing` (`env.surface`, the `div` to draw into, `env.strip` when the entry declares a
+  `strip`); its stylesheet in `src/styles/view/`, imported by `main.css`, for its surface and
+  strip; in `index.astro`, its kind added to the `views` of each Show switch it shares (the
+  `switches` list and `influenceViews`); and the per-view checks in `scripts/verify-views.mjs`
+  and `scripts/screenshot.mjs`. A switch of its own adds a `DisplayState` field, its initial
+  value and a `wireToggle` line in `page.ts`, and an entry in `switches`; a choice of readings
+  under Show is a fieldset of radios (`.display-choice`) with `data-views`, wired in `page.ts`
+  by `wireStoredRadios` (`display.ts`), which keeps it in local storage, as the Lifecycles
+  view's scale is (`lifecycles-scale`). The tabs, tabpanels,
+  loading note (`.view-note`, shown after 0.4 s), failure note and head strip come from the
+  entry.
+- Each Show switch, and each strip in the map head, names the views it belongs to in
+  `data-views` (`"river lifecycles"`); a rule `index.astro` writes from the registry hides it in
+  the others, and the Show button counts the switches off among the current view's (a group's
+  own switch, `data-group`, counts through its members). A switch in `switches` naming no view,
+  or a view the registry lacks, stops the build; markup naming an unknown view logs an error,
+  and a switch with no `data-views` shows and counts in every view.
+- The category bar and `.map-head` (the map tools and the views' head strips) are sticky; the
+  river's strip (`.river-axis-strip`) carries its year axis, which the river repeats in a strip along its area's foot
+  (`.river-axis-foot`, added by `river.ts` below the scrolling area). At 600 px and below the bar is one
+  row that scrolls sideways (`.categories-row`, its ends faded) and the map tools take two rows,
+  the search field's label left to screen readers (the end of `main.css`).
+- An influence's width in every view follows one curve of its strength
+  (`src/lib/influence-width.ts`: 0 at strength 3, 1 at 10, by the power 1.5): the network's
+  `edgeWidth` and the river's strand share both scale by it.
+  Strengths were judged on 2026-10-14 against citation reach renormalised on the background
+  (`WORK/importance/strength/judgements/README.md`).
+- SVG classes carry a `p` prefix (`pbar`, `pconn`, `paxis`); the names are the timeline's, kept
+  as a contract: `.pbar` marks a paradigm (a river band and its labels and thread, a Lifecycles
+  panel) and `.pconn` an influence (a river strand). The highlight holds a state per paradigm
+  (`paradigms`) and per influence (`influences`), whatever the view draws. A hover with nothing
+  selected sets everything outside the hovered group back to 0.7 (`HOVER_BACKDROP`); the river sets
+  it back to 0.4 (`riverHighlight`), writing only the properties that
+  changed. The highlight's opacities are never set in CSS: each view's `apply` writes them and the stylesheet
+  reads them, `--o` per band through `applyMarks` (`highlight.ts`) and per panel through
+  `applyPanels`, and per work's lines in `applyRiver` (`river.ts`); the river adds `--og` and
+  its fades' `--fa`, `--fm` and `--fb`, and the network view sets its materials and labels.
+- The river's lines and its axis strip mark the decades from `decadeTicks`
+  (`src/lib/river/decades.ts`).
+- Category colours live in `CONFIG.colors.categories` (light) and
+  `CONFIG.colors.categoriesDark`, both validated with the dataviz palette checker on all
+  pairs against their surface, since any band can sit beside any other. The dark palette is
+  the light one lifted uniformly in OKLCH lightness by `liftPalette` in `src/lib/palette.ts`;
+  `pnpm palette` prints it and `tests/palette.test.ts` fails if the pinned numbers drift
+  from the rule. Changing a light colour means re-deriving the dark one and
+  re-running the checker for both modes.
+- Colour reaches the page as custom properties: neutral tokens in `main.css` under `:root`
+  and `html[data-theme="dark"]` (repeated under a `prefers-color-scheme` media block for
+  the case where no script set the attribute), and `--bg` plus `--cat-N` and `--cat-N-ink` per
+  category emitted by `index.astro` from `CONFIG` for each theme. The river and Lifecycles SVGs and the panel reference those
+  properties, so a theme change repaints them without JavaScript; the network view reads the
+  numbers and recolours through `setTheme()`. The theme is resolved before first paint by
+  an inline head script from `localStorage` (`theme`) or the system scheme; the switch in
+  the masthead offers Auto, Light and Dark (`src/lib/view/theme.ts`).
+- Every view implements `Drawing` (`types.ts`): `apply(highlight)`, and where it needs them
+  `setDisplay` (the Show switches' `DisplayState`), `reveal` (bring a selection into sight),
+  `setTheme` and `zoom` (what the zoom buttons drive; they hide in a view drawn without one).
+  The river applies through
+  `applyMarks` onto its bands and writes its strands' opacities itself; the network view writes material opacity,
+  emissive and visibility. Every present drawing is applied, and given the display state, on
+  every change, so a hidden view is current when shown.
+- Every view's module is imported as a chunk when the view is first shown, by the URL or its
+  tab; a link to another view never fetches the river. The home page names the river's chunk and
+  its imports in `<link rel="modulepreload">` (the `preload-modules` integration in
+  `astro.config.mjs`, which reads the chunk names from the client bundle and stops the build when
+  it cannot find them), and an inline head script in `index.astro` preloads the stored reading's
+  SVG when the hash opens the river. A view that could not be made (`lazy.ts`) writes its note in its tabpanel: “could not
+  be loaded” with a reload button, or the reason a `ViewFailure` gives (the network's missing
+  WebGL). A chunk that cannot be fetched (`chunk`; a tab opened before a deploy asks for it
+  under its old name) reloads the page once, guarded in `sessionStorage` and keeping the hash;
+  after that the view is not tried again in the page, since Chromium keeps a failed dynamic
+  import for the page's life and never asks the server again (measured on Chromium 153). A
+  `ViewFailure` is final too; any other failure, such as the river's or the Lifecycles view's
+  fetch, is tried again the next time the tab opens. `pnpm verify` asserts each of the three.
+- The network view (`src/lib/view/space.ts`) is drawn in three dimensions.
+  Its layout is computed at build time by `src/lib/view/layout3d.ts` with d3-force-3d
+  (hand-written types in `src/types/`), seeded by `CONFIG.graph.seed`, rounded to a tenth of a
+  unit and served with the people's as `/data/network.json` (`buildNetworkLayout`), which the
+  view fetches beside its chunk, so the first load of the page carries none of it;
+  `tests/view/layout3d.test.ts` pins determinism, the cube bounds, the rounding and core
+  separation. The cube (`CONFIG.graph.bound`, 600) is wide enough that 2.7 % of the people (16 of 601) sit on
+  its faces and no paradigm at its bound; `tests/view/layout3d.test.ts` fails past 5 % or with a paradigm
+  on a face, when it is to grow. Programmes are spheres sized by peak significance. A discipline is a large
+  balloon at 18 percent opacity around a small solid core (`disciplineCoreRadius`, a
+  little wider than its influences), which its influences leave from; the layout keeps
+  `disciplineCollideRadius` clear around the centre. Links from a discipline are short
+  (`disciplineLinkDistance`) and the repulsion settles the programmes it fed just outside
+  its surface. The balloon is drawn last, writes no depth, is picked only where nothing
+  solid is under the pointer, and does not occlude labels. A label hides behind a solid sphere,
+  and on each render gives way on screen: in order of rank (the selection's and the hover's, then
+  those lit, then programmes before disciplines, by size) each keeps its place below its sphere,
+  moves above it, or hides where both meet a label placed before it (44 of 50 show at 1280 × 800);
+  while the view moves a label keeps its place with 3 px of overlap and changes only after wanting
+  the change three frames running, settling when the orbit ends, and fades out over 0.15 s, so an
+  orbit makes no label flicker (verify counts reversals within six frames);
+  people's names, ranked below the paradigms', keep their place or hide.
+  The scene renders on demand only, never in a loop. The
+  camera aims at the centre of the nodes shown (the programmes, and the disciplines and the people
+  while their switches are on) from the nearest distance at which each lies inside the frame with
+  `cameraMargin` to spare for the labels; a change of those switches refits it, moving the camera
+  unless the reader has moved it since, and Fit returns to it. Hover and
+  activation are raycasts reported through the same `MapHandlers` as the river; a press
+  that travels over 4 px is an orbit. The dolly runs from a tenth of the programmes' frame to twice
+  the whole layout's (`dollyRange`); a pinch never reaches the page (ctrl+wheel is cancelled on the
+  container even mid-orbit, and Safari's gesture events dolly by their scale). A selection's direct
+  neighbours stand at 0.86 here (`NEIGHBOUR_OPACITY`), where the other views draw them at 0.68. The container is `#space` and carries
+  `data-ready="true"` after the first frame and `data-paradigms-shown` and `data-edges-shown`, the
+  counts of drawn paradigms and influences, after each apply. No element id may equal a hash token.
+- The river (`src/lib/river/`) is drawn at build time: `renderRiver` turns the pinned solve
+  (`src/lib/river/pinned.json`) and the measured indices (`src/data/importance.json`) into
+  geometry, `riverSvg` writes it with colours only as `var(--cat-N)` and `var(--bg)` (so a theme
+  change repaints it; a gradient's stops of its own category carry only their share, `--m`, of
+  the gradient's `--c`, which `river.css` mixes, so the page needs that stylesheet), and `src/pages/timeline/[lens].svg.ts` (at `/timeline/`) serves the two readings, shape and
+  shade (`shade`, the default) and core and halo (`halo`), cached under
+  `node_modules/.cache/complexity-paradigms`. Each reading has two budgets: under 100 KiB gzipped
+  (`tests/river/svg.test.ts`; Cloudflare Pages serves it gzipped or in Brotli, shape and shade 92.3 KiB at 50
+  programmes) and drawn within 1.5 s of its arrival at a 4× CPU throttle (`pnpm verify`; 0.9 s
+  now). In both readings a band is as high as the
+  programme's uptake on its S-curve (`heights.ts`); shape and shade shades it by generativity over
+  its own peak, and core and halo draws the band as a pale halo with a solid core whose share of
+  its height is min(1, (T/U) / 0.25) (`RIVER.core`, linear so the programmes' differences show in full;
+  Wolfgang, 2026-10-22), T/U the core top-decile over all matched works per million of the home
+  fields (`coreShare`: none where both are 0, the whole band where only T counts). The solve, the
+  pin check, the strands' shares and the gap audit read the same band (`heights.band`), so the
+  gaps are sized for what is drawn; the audit counts a gap only where both bands are drawn (a
+  body ends at its last solved centre while its height tapers on). `src/lib/view/river.ts` fetches the reading the
+  first time the River tab opens (the choice is kept in `localStorage`, `river-lens`; the readings
+  and the key are in `src/lib/river/lens.ts`), inserts it into `#river-area`, whose full size is
+  2340 × 1700, scrolling both ways (ctrl+wheel, which a trackpad pinch sends in Chromium and Firefox, Safari's gesture events, and a two-finger
+  pinch zoom about the pointer, up to eight times full size), and opens it, on its first `reveal`, as wide as the area and centred vertically (Fit returns there, and keeps it as the area resizes); the zoom goes down to the whole river in the area (the smaller of its width's and its height's ratio, the height less the SVG's margins), which keeps to the area's right edge (`margin-left: auto` in river.css; the axes follow it);
+  at full size with the selection's band start or strand in view when the URL names one; and on a
+  screen 600 px wide or less (`NARROW`, `src/lib/view/display.ts`) at full size scrolled to its latest years. A scroll the
+  code makes goes through the zoom's `scrollTo`, which keeps the position the area restores when
+  its tab opens again; draws its year axis in the sticky
+  map head (`.river-axis-strip`) and along the area's foot (`.river-axis-foot`), both moved with the
+  area's horizontal scroll, and applies the
+  highlight to every `.pbar` and `.pconn` element with an id (a band's thread and labels and a
+  strand's copies beneath and over other bands carry it too); the strands it lights move into the
+  SVG's `plift` group, over the bands and cores and under every label (a point on a lifted strand
+  that lies on one of its own bands is that band's, for hover and press, `interact.ts`), in the colours they have at rest (which their
+  bands have where they join them), and back when no longer lit. In shape and shade
+  a strand crossing another band is drawn over it or beneath it, decided once per crossing, so it
+  never threads through a band (`src/lib/river/layering.ts`): over when the strand is more intense
+  than the band (OKLab distance from the light surface, by `OVER_MARGIN`) over more than half the
+  area where they overlap. A copy of the strand (`pover`) over the bodies is masked by the whole of
+  each band it crosses over (outline `river-ob-N` and windows `river-ow-N`) and hidden while the
+  strand is lit; crossing strands are drawn weakest first; the labels lie in groups of their own
+  (`plabels`) over the copies, opaque, their ink blended into the surface by the band's `--o`
+  (river.css), so a faded label reads as it did inside its faded band. An ancestral thread eases on
+  a smoothstep in intensity into its band's colour at its start and ends where the body takes it
+  over (a founded band's body holds it from where its founders' stubs begin, each once past every
+  band it crosses on its way in, closed with the founders' radius, so the front never fills the
+  gutter round a crossing), so it never shows
+  through the body; with the halo a threaded band's core fades in over two years. Works and events are marks inside their band at their year (`src/lib/river/works.ts`): on the
+  centreline with the halo, off it towards the programmes they also shaped in shape and shade,
+  clear of every label and of each other (on the band's edge, a mark's width along it, or just
+  outside it where a label fills a thin band). A selection shows the labels of its bands' works (a band's, an
+  influence's two, a person's), each right or left of its mark, at its height or up to three lines
+  off, clear of every band's name, every mark and event line and every other work label, on any
+  band; the few with no clear place (six in each reading) show on hover alone. The SVG carries only where each label goes (`data-l`); the page writes the label from the
+  works (`/data/details.json`) when it is first shown. The Show switch “Works and events” covers the
+  river too. Influences drawn as no strand (below strength 6, with no room to leave their source,
+  or between neighbours too close for them to cross the gap, never clear of either) are thin lines
+  in the strands' colours (`pweak`), shown only while lit, from their source's border to their
+  target's, each end on the side facing the other band (read where the line arrives) and leaving
+  along that band's edge, so no line runs more than half a pixel inside a band
+  (`tests/river/works.test.ts`); each is drawn through a fade mask like a strand's, at its bands'
+  opacity where it leaves and enters them. With the halo the
+  strands run over the halos and under the cores and labels, drawn solid in the colours they show
+  over the surface. Every strand is drawn through a fade mask
+  (`river-f-N`) that eases from its bands' opacity at its ends to its own in between, so a strand
+  the highlight fades leaves a lit band without dropping off at its edge. Every id in the river
+  SVG starts with `river-`, so no element of another view can answer the river's `url(#…)`
+  references. `node scripts/river-gaps.mjs [url]`, against
+  a running preview, compares screenshots with and without each strand at rest and with every
+  band selected, in both readings (about half an hour), and exits 1 where a strand vanishes in
+  the open or drops off next to a base; a strand beneath a band at least as intense is faint by design. The layout is pinned to what the solve
+  read (`solveInputs` and `checkPinned` in `src/lib/river/pinned.ts`): a programme added,
+  removed or redated, any dated influence between programmes added, removed or changed in its
+  strength, type or year (the weak ones too, which the solve reads for kin, links and regions),
+  or changed measured indices (any part of `importance.json` but `U` and `T`, the works per million, which only the Lifecycles view reads) stop the build with a message naming `pnpm river-solve`; a peak, a
+  significance or an undated influence does not, so strength re-judgements are batched before a
+  solve. The solve needs Python 3 with numpy and scipy and takes about five minutes. It settles the
+  band order first (`planRiver` in `scripts/river/solve.ts`): the pinned one while the programmes
+  are the same (`keptOrder`), a given one with `--perm=file`, or, when a programme is added or
+  removed or with `--reorder`, the lane search's, started from a braid (an order per decade)
+  seeded by the pinned band order with each new programme after its strongest partner, several
+  on one partner strongest link first, then by id (`seedOrder` in `scripts/river/order.ts`), so a fresh order is searched from near the pinned
+  one. The braid that times the strands' splits is then annealed from the order drawn, a founder's
+  first flight growing with its distance from its target in it, so a re-solve of unchanged data
+  reproduces the pin and a `--perm` solve depends on the data and that order alone
+  (`tests/river/solve-plan.test.ts`, on short anneals). `--out=file` writes
+  the solve elsewhere than the page's pin, and `renderRiver(lens, model, pinned)` draws such a
+  solve. The pinned order is the lane search's with the earliness weight (`SOLVE.early`; Wolfgang,
+  2026-11-01; lane cost 12 500, `WORK/river/early-sources/` compares it with the order before). Two
+  influences of strength 6 and up have no room for a strand and are thin lines: Chaos Theory's
+  founder 235 into Dynamical Disease & Physiological Complexity, two years after its own start, and
+  Resilience Thinking → Planetary Boundaries & Tipping Points (106), neighbours too close to cross.
+  Strands leaving one source towards the same side nest (`reflight`): one that crosses more trunks
+  leaves before one that crosses fewer whose flight it overlaps. A band is at
+  least `floor` units thick (1.6) from emergence to its end; with 50 bands the scale is about 6.3 px a
+  unit, so the floor clears the smallest label (9.5 px), which the audit checks.
+  A fresh order comes from the lane search in `scripts/river/lanes.ts`, which anneals one order
+  for all time on the lane objective (strands, hubs, regions, kin, and Evolution pairs at 30 per
+  point per band between; a strand's charge per band between its ends is its strength times its
+  earliness, 3 at its target's start and for every founder, falling to 1 ten years after the start,
+  `SOLVE.early`, which the pinned order predates). A fifth of its steps move a block: a run of up to six bands past the
+  run after it, or a fragment of bands linked by strands or Evolution next to a partner. The
+  Evolution charge rises from 0.02 of its weight to all of it over the first 60 % of each run.
+  It keeps the best of four seeds and is deterministic (`LANE_SEARCH` in
+  `scripts/river/solve.ts`). Without the block moves and the ramp, an Evolution-linked block stays
+  wherever it starts. `pnpm river-lanes` scores an order on that objective and runs the search
+  without the QP, caching the braid's start by the solve's inputs, the pinned order and the earliness weight (`lanesKey`). On the 40 programmes of 2026-10-18 its best seed reached 7852–7889 from each of three starts (single
+  seeds 7852–8350), against 9252 for the hand-moved order it replaced and 8230–9084 for the
+  one-band search. `WORK/river/early-sources/index.html` draws the order before the earliness weight beside
+  the pinned one. `tests/river/` pins the audit (no gap below 4 px, every band
+  labelled) as a snapshot; a layout change is looked at in the browser, then accepted with
+  `vitest -u`. The design record is in `WORK/river/`. `pnpm river-index` derives
+  `importance.json` through the schema in `src/lib/river/importance.ts` (every series one value
+  per year), and `tests/river/importance.test.ts` requires the committed file to equal that
+  derivation. The indices depend on a programme's start year alone among its fields, and record it
+  as `lifecycle.seed`; a start year edited since the measurement stops the build, naming
+  `WORK/importance/composite/composite.py` and `pnpm river-index`, then the re-solve. The
+  ranges read the end year too, outside the pin: an end range only where the end rule ends the record
+  (`ends.choose`), which `tests/end-years.test.ts` checks against the committed file.
+  `composite.py` corrects the abstract drift by each programme's own abstract coverage, scaling only
+  its matches outside titles (`WORK/importance/drift/own-coverage.md`), and reads its seven common
+  scales from `WORK/importance/composite/scale.json`, pinned on the 50 programmes of 2026-10-22 with top-decile
+  work counted on the pipeline's own bar (Wolfgang), so adding or removing a programme moves no other programme's dates; every run compares the live means
+  with the pin and warns past 10 %, where `tests/composite-scale.test.ts` fails too. A re-pin
+  (`composite.py --pin`) is a decision: re-read every programme's dates with it
+  (`docs/data-review.md`, section 1).
+- The Lifecycles view (`src/lib/view/lifecycles.ts`, a chunk) reads `/data/lifecycles.json`
+  (`lifecyclesFile` in `src/lib/lifecycles.ts`: I, G, U and T at eight significant figures, at
+  which every readout and sort key equals the full values', served on one line by
+  `src/pages/data/[file].json.ts`), which the page fetches with the view's chunk in an idle moment
+  once its first view is drawn and the details are in (`warmLifecycles` in `page.ts`, the shared
+  promise in `prefetch.ts`; the head script preloads it on a link that opens the view), and draws
+  without waiting for the details, marking a selected panel's works when they arrive; it draws
+  into `#lifecycles-area` a panel per programme with measured indices, by category in one column
+  each and by first year unless the selects in the map tools say otherwise (`lifecycles-group`,
+  `lifecycles-fit` and `lifecycles-sort` in local storage; the first of `GROUPS`, `FITS` and `SORTS`
+  in `src/lib/lifecycles.ts` is the default, but `lines` on a screen 600 px wide or less, `NARROW` in
+  `src/lib/view/display.ts`); the disciplines have none and are not drawn. Grouped,
+  the “Fit into” select (`lifecycles-fit`: `columns`, the default, `lines`, a wrapped grid, or `rows`; disabled
+  ungrouped; an older page's `lifecycles-rows` set to true reads as `rows` once and is removed)
+  sets each group in one row, or one column, of panels of one width: the fullest shown row, or
+  the shown columns side by side, filling the area (`rowSize` and `columnSize`: 80 to 300 px,
+  scrolling sideways together below the minimum); in columns by category the headings are hidden
+  in CSS (the category bar names the columns), staying the groups' labels. A selected programme's
+  panel keeps its place and size in every fit, outlined as on hover (`.is-selected`,
+  `aria-pressed`), and marks its works in the row below its baseline in place of the year labels;
+  a click in the area on no panel clears the selection. The lines are 1.5 px in a wrapped panel
+  and 1.25 px in a fitted one.
+  The scale under Show (`lifecycles-scale`: `peak`, the default, or `works`; any other stored
+  value, an older page's `absolute` or `field`, reads as the default) draws uptake and
+  generativity (I and G), each relative to its own maximum, or, as “Works per million in its
+  fields”, all matched works (U, solid) and core top-decile works (T, dashed) per million works of
+  the programme's home fields, on one square-root axis per panel (`worksHeight`) topped by the
+  larger of U's and T's maxima up to `last` (`worksTop`), whose value the plot prints, with a dotted tick at a quarter
+  of the height labelled with its value, a sixteenth of the top (`worksAt`); relative to peak
+  stays linear. Each line is one path at full opacity over its whole span. The readout gives percentages,
+  or “works” and “core top works” as counts (`worksText`: whole numbers from 10, one decimal from 1,
+  two significant figures below), before the first year too. I and G are each over their own mean and have no common unit, so no view draws
+  them on one axis. Each plot is an SVG drawn in pixels at its own size
+  and redrawn by a `ResizeObserver`, so a fitted panel's strokes and text never stretch. Uptake is solid in `--cat-N`, generativity dashed in `--cat-N-ink`,
+  the category's second ink (`categoryTokens` in `src/lib/palette.ts`): the fill darkened (each
+  channel at 0.7) in the light theme, and in the dark one, where that darkened fill
+  sinks into the surface (1.9–3.1:1), the fill lifted by `INK_LIFT` in OKLCH lightness, hue kept. Panels take no background of their own
+  (hover and selection only outline them), so both lines sit on the surface or the peak band, which
+  steps away from the lines; `pnpm verify` requires 3:1 for both on every ground. A search fades a
+  panel through the `--o` that `applyPanels` in `highlight.ts` writes. The view needs two things the highlight carries for it: the selection itself
+  (`Highlight.selected`; a selected person's or influence's paradigms are `focus` too, and select
+  no panel) and `ParadigmState.off`, a hidden category, which hides a panel, beside `hidden`, which
+  the search sets too and which only fades it. Every id in the view starts with `lifecycles-`.
+  The design record is in `WORK/small-multiples/`.
+- three is pinned to 0.186.0: pnpm's minimum release age refuses a release published in
+  the last days, which 0.186.1 was when this was added.
+- `src/data/descriptions.json` is drafted content; `src/data/CONTENT-DRAFT.md` lists the
+  claims still to check at the source. `tests/model.test.ts` requires a summary and a
+  description for every paradigm, and no entry for a paradigm the data no longer has.
+- In descriptions, relationship `year_note`s and the notes of people and works, a book's
+  title is wrapped in asterisks (`*Cybernetics*`), which the panel sets in italics (`prose()`
+  in `details.ts`; a work's note is a native tooltip, which drops the marks); a paper's title
+  goes in curly quotes. `tests/model.test.ts` fails on a malformed mark, and on an
+  author written as "et al." (list every author; the citation shortens long lists).
+
+## Conventions
+
+- British English in prose and comments. Identifiers keep the API vocabulary they mirror
+  (`color`).
+- Comments state what the code does now, one line where possible; no JSDoc parameter
+  lists, no history.
+- Documentation and records (`docs/`, `WORK/`, data notes) keep historical detail only where it is
+  essential: the evidence a current value rests on, or a dead end worth a warning. How a value
+  used to be, earlier dates, superseded rounds and who changed what when go; git keeps them.
+- Commits: `area: imperative summary`, staged by path. Pushing to `main` deploys.
+- Claude may merge into `main` and push it, given Wolfgang's explicit consent to that deploy:
+  a push to `main` publishes the site, so each one needs his yes. Other branches push freely.

@@ -1,0 +1,2221 @@
+{
+ "((\"urban scaling\" AND (superlinear OR sublinear OR \"power law\" OR \"power-law\" OR Bettencourt OR \"population size\" OR allometry OR allometric)) OR ((\"scaling law\" OR \"scaling laws\" OR \"scaling relation\" OR \"scaling relations\") AND (cities OR urban) AND (\"city size\" OR \"population size\" OR superlinear OR sublinear)) OR \"fractal cities\" OR \"fractal city\" OR (\"urban form\" AND fractal) OR (\"science of cities\" AND (scaling OR complexity OR Batty OR Bettencourt)) OR \"complexity theories of cities\" OR \"complexity theory of cities\" OR \"cities as complex systems\" OR \"city as a complex system\" OR \"self-organizing cities\" OR \"self-organising cities\" OR (\"urban complexity\" AND (Batty OR Portugali OR \"complexity theory\" OR \"complexity theories\" OR \"self-organization\" OR \"self-organisation\" OR fractal))) NOT (\"cellular automata\" OR \"cellular automaton\")": {
+  "to1979": {
+   "n": 3,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"cities as complex systems\" OR stemmed \"city as a complex system\" OR stemmed \"complexity theories of cities\" OR stemmed \"complexity theory of cities\" OR stemmed \"fractal cities\" OR stemmed \"fractal city\" OR stemmed \"self-organising cities\" OR stemmed \"self-organizing cities\" OR (stemmed \"science of cities\" AND (Batty OR Bettencourt OR complexity OR scaling)) OR (stemmed \"urban complexity\" AND (Batty OR Portugali OR stemmed \"complexity theories\" OR stemmed \"complexity theory\" OR stemmed \"self-organisation\" OR stemmed \"self-organization\" OR fractal)) OR (stemmed \"urban form\" AND fractal) OR (stemmed \"urban scaling\" AND (Bettencourt OR stemmed \"population size\" OR stemmed \"power law\" OR stemmed \"power-law\" OR allometric OR allometry OR sublinear OR superlinear)) OR ((stemmed \"city size\" OR stemmed \"population size\" OR sublinear OR superlinear) AND (stemmed \"scaling law\" OR stemmed \"scaling laws\" OR stemmed \"scaling relation\" OR stemmed \"scaling relations\") AND (cities OR urban))) NOT (stemmed \"cellular automata\" OR stemmed \"cellular automaton\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4238989399",
+     "year": 1978,
+     "title": "RECENT PUBLICATIONS",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "regional geography",
+      "fractals",
+      "coastal development",
+      "geomorphology",
+      "environmental choice"
+     ]
+    },
+    {
+     "id": "W2504611442",
+     "year": 1974,
+     "title": "Inter-urban Differences in the Quality of Life",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban scale",
+      "quality of life",
+      "urban population size",
+      "urban density",
+      "economic quality of life"
+     ]
+    },
+    {
+     "id": "W2139475054",
+     "year": 1977,
+     "title": "Urban Development in Australia: A Descriptive Analysis",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban development",
+      "urban expansion",
+      "real estate market",
+      "land allocation",
+      "urban adaptation"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"cities as complex systems\" OR stemmed \"city as a complex system\" OR stemmed \"complexity theories of cities\" OR stemmed \"complexity theory of cities\" OR stemmed \"fractal cities\" OR stemmed \"fractal city\" OR stemmed \"self-organising cities\" OR stemmed \"self-organizing cities\" OR (stemmed \"science of cities\" AND (Batty OR Bettencourt OR complexity OR scaling)) OR (stemmed \"urban complexity\" AND (Batty OR Portugali OR stemmed \"complexity theories\" OR stemmed \"complexity theory\" OR stemmed \"self-organisation\" OR stemmed \"self-organization\" OR fractal)) OR (stemmed \"urban form\" AND fractal) OR (stemmed \"urban scaling\" AND (Bettencourt OR stemmed \"population size\" OR stemmed \"power law\" OR stemmed \"power-law\" OR allometric OR allometry OR sublinear OR superlinear)) OR ((stemmed \"city size\" OR stemmed \"population size\" OR sublinear OR superlinear) AND (stemmed \"scaling law\" OR stemmed \"scaling laws\" OR stemmed \"scaling relation\" OR stemmed \"scaling relations\") AND (cities OR urban))) NOT (stemmed \"cellular automata\" OR stemmed \"cellular automaton\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2087299305",
+     "year": 1982,
+     "title": "The Problem of Managing Labor Resources in A Large City",
+     "topic": "Labor Market and Education",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "labor resource management",
+      "large cities",
+      "urban economy",
+      "technology adoption",
+      "manpower utilization"
+     ]
+    },
+    {
+     "id": "W2022543896",
+     "year": 1989,
+     "title": "Urban Growth and Form: Scaling, Fractal Geometry, and Diffusion-Limited Aggregation",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban expansion",
+      "urban form",
+      "diffusion-limited aggregation",
+      "fractal dimension",
+      "scaling"
+     ]
+    },
+    {
+     "id": "W2909730495",
+     "year": 1983,
+     "title": "Review: The Architecture of the City, a Scientific Autobiography, Arcades: The History of a Building Type, Computer Graphics and Environmental Planning, the Fractal Geometry of Nature, Professionals and Urban Form, Vision: A Computational Investigation into the Human Representation and Processing of Visual Information",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban form",
+      "architectural history",
+      "arcades",
+      "fractal geometry",
+      "computer graphics"
+     ]
+    },
+    {
+     "id": "W4248274630",
+     "year": 1997,
+     "title": "Book reviews",
+     "topic": "Urban Planning and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "postcolonialism",
+      "urban planning",
+      "urban policy",
+      "industrial land development",
+      "retail planning"
+     ]
+    },
+    {
+     "id": "W2047630307",
+     "year": 1997,
+     "title": "Experiments with Settlement Aggregation Models",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban form",
+      "movement system",
+      "informal settlements",
+      "low-income housing",
+      "urban development simulation"
+     ]
+    },
+    {
+     "id": "W2003874116",
+     "year": 1996,
+     "title": "The search for the sustainable city in 20th century urban planning",
+     "topic": "Urban Planning and Landscape Design",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable cities",
+      "urban sustainability",
+      "compact city",
+      "urban form",
+      "garden city movement"
+     ]
+    },
+    {
+     "id": "W7132522369",
+     "year": 1997,
+     "title": "The fractal city",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal geometry",
+      "urban form",
+      "urban morphology",
+      "fractal dimension"
+     ]
+    },
+    {
+     "id": "W2049846818",
+     "year": 1996,
+     "title": "Preliminary Evidence for a Theory of the Fractal City",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal cities",
+      "urban form",
+      "fractal dimension",
+      "housing development",
+      "scaling laws"
+     ]
+    },
+    {
+     "id": "W1489825438",
+     "year": 1997,
+     "title": "Self-organization of complex structures : from individual to collective dynamics",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organization",
+      "complex structure",
+      "collective dynamics",
+      "chaos",
+      "open systems"
+     ]
+    },
+    {
+     "id": "W1550973645",
+     "year": 1991,
+     "title": "Causes and consequences of the changing urban form",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban form",
+      "land use intensity",
+      "Alonso model",
+      "monocentricity",
+      "Chinese metropolises"
+     ]
+    },
+    {
+     "id": "W1997707067",
+     "year": 1983,
+     "title": "Determinants of Neighborhood Satisfaction: A Metropolitan-Level Analysis",
+     "topic": "Place Attachment and Urban Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "neighborhood satisfaction",
+      "quality of life",
+      "neighborhood composition",
+      "resource constraints",
+      "local conditions"
+     ]
+    },
+    {
+     "id": "W2316608741",
+     "year": 1996,
+     "title": "Fractal Cities: A Geometry of Form and Function",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal geometry",
+      "urban form",
+      "urban functions",
+      "urban morphology",
+      "fractal dimension"
+     ]
+    },
+    {
+     "id": "W3036097161",
+     "year": 1996,
+     "title": "Modeling fractal cities using the correlated percolation model.",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal cities",
+      "correlated percolation",
+      "urban expansion",
+      "fractal dimension",
+      "urban morphology"
+     ]
+    },
+    {
+     "id": "W2126544481",
+     "year": 1997,
+     "title": "Listening for a change: Oral testimony and development",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban attractiveness",
+      "urban attraction",
+      "urban flows",
+      "urban design"
+     ]
+    },
+    {
+     "id": "W1982862724",
+     "year": 1986,
+     "title": "Regional and urban population size weights in Saudi Arabia, 1962?1974",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "population weights",
+      "regional population distribution",
+      "urban population concentration",
+      "rank-size rule",
+      "urbanization"
+     ]
+    },
+    {
+     "id": "W135267192",
+     "year": 1998,
+     "title": "Towards a Semiotic Theory of the City and the Territory as a Landscape",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "complex systems",
+      "self-organization",
+      "chaos theory",
+      "evolutionary theory"
+     ]
+    },
+    {
+     "id": "W1595682329",
+     "year": 1993,
+     "title": "Fractal geometry and urban morphology",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal geometry",
+      "urban morphology",
+      "urban expansion",
+      "urban systems",
+      "spatial diffusion"
+     ]
+    },
+    {
+     "id": "W1604819170",
+     "year": 1995,
+     "title": "Internal vs. external spatial information and cultural emergence in a self-organizing city",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "cultural emergence",
+      "geospatial data",
+      "spatial mobility",
+      "urban dynamics",
+      "cultural groups"
+     ]
+    },
+    {
+     "id": "W2072771568",
+     "year": 1994,
+     "title": "Nonlinearities, interdependent dynamics and interacting scales; Progress in urban and transportation analysis",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban expansion",
+      "space filling",
+      "Boltzmann equation",
+      "logistic map",
+      "logistic equation"
+     ]
+    },
+    {
+     "id": "W1966600220",
+     "year": 1992,
+     "title": "Do Green Belts Change the Shape of Urban Areas? A Preliminary Analysis of the Settlement Geography of South East England",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "green belt policy",
+      "urban form",
+      "allometric relationships",
+      "urban field",
+      "built-up areas"
+     ]
+    },
+    {
+     "id": "W2734385002",
+     "year": 1997,
+     "title": "The fractal city",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractals",
+      "urban form",
+      "urban geometry",
+      "fractal dimension",
+      "urban morphology"
+     ]
+    },
+    {
+     "id": "W2620822285",
+     "year": 1995,
+     "title": "Urban Systems and Global Change",
+     "topic": "Urban Planning and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "urban systems",
+      "global change",
+      "sustainable urban development",
+      "urban metabolism",
+      "fractal cities"
+     ]
+    },
+    {
+     "id": "W2060417164",
+     "year": 1991,
+     "title": "Generating Urban Forms from Diffusive Growth",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "diffusion-limited aggregation",
+      "urban form",
+      "fractal dimension",
+      "potential theory",
+      "power law"
+     ]
+    },
+    {
+     "id": "W1974752225",
+     "year": 1995,
+     "title": "Book Review: \"Fractals of fractal Cities: A Geometry of form and function by Michael Batty and Paul Longley\"",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban form",
+      "urban functions",
+      "fractal cities",
+      "urban geometry",
+      "urban morphology"
+     ]
+    },
+    {
+     "id": "W2297732349",
+     "year": 1995,
+     "title": "Batty, Michael and Longley, Paul, \"Fractal Cities: A Geometry of Form and Function\" (Book Review)",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal cities",
+      "urban form",
+      "urban functions",
+      "fractal geometry",
+      "urban morphology"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"cities as complex systems\" OR stemmed \"city as a complex system\" OR stemmed \"complexity theories of cities\" OR stemmed \"complexity theory of cities\" OR stemmed \"fractal cities\" OR stemmed \"fractal city\" OR stemmed \"self-organising cities\" OR stemmed \"self-organizing cities\" OR (stemmed \"science of cities\" AND (Batty OR Bettencourt OR complexity OR scaling)) OR (stemmed \"urban complexity\" AND (Batty OR Portugali OR stemmed \"complexity theories\" OR stemmed \"complexity theory\" OR stemmed \"self-organisation\" OR stemmed \"self-organization\" OR fractal)) OR (stemmed \"urban form\" AND fractal) OR (stemmed \"urban scaling\" AND (Bettencourt OR stemmed \"population size\" OR stemmed \"power law\" OR stemmed \"power-law\" OR allometric OR allometry OR sublinear OR superlinear)) OR ((stemmed \"city size\" OR stemmed \"population size\" OR sublinear OR superlinear) AND (stemmed \"scaling law\" OR stemmed \"scaling laws\" OR stemmed \"scaling relation\" OR stemmed \"scaling relations\") AND (cities OR urban))) NOT (stemmed \"cellular automata\" OR stemmed \"cellular automaton\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7137752854",
+     "year": 2024,
+     "title": "Chapter Empirical overview of urban scaling",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban scaling",
+      "city size",
+      "urban expansion",
+      "urban indicators",
+      "crime"
+     ]
+    },
+    {
+     "id": "W7204927414",
+     "year": 2026,
+     "title": "[Factors Decomposition and Carbon Reduction Potential of Domestic Waste Carbon Emission in the Yangtze River Economic Belt at the Urban Scale].",
+     "topic": "Municipal Solid Waste Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "carbon reduction potential",
+      "urban solid waste disposal",
+      "landfill emissions",
+      "waste incineration",
+      "waste recycling"
+     ]
+    },
+    {
+     "id": "W4360871151",
+     "year": 2023,
+     "title": "Predicting urban food consumption patterns using power law scaling",
+     "topic": "Economics of Agriculture and Food Markets",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban food consumption",
+      "power-law scaling",
+      "urbanization",
+      "population size",
+      "meat consumption"
+     ]
+    },
+    {
+     "id": "W4230245158",
+     "year": 2018,
+     "title": "INTRODUCTION TO VOLUME 16, ISSUE 1 : 2018",
+     "topic": "Climate Change and Sustainable Development",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable cities",
+      "urban resilience",
+      "climate change adaptation",
+      "climate change mitigation",
+      "urbanization"
+     ]
+    },
+    {
+     "id": "W4393903792",
+     "year": 2022,
+     "title": "Informal collaboration: building a smart city through self-organized stakeholders",
+     "topic": "Smart Cities and Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "smart cities",
+      "informal collaboration",
+      "self-organization",
+      "stakeholder collaboration",
+      "bottom-up processes"
+     ]
+    },
+    {
+     "id": "W4388452454",
+     "year": 2023,
+     "title": "Enhancing economic competitiveness analysis through machine learning: Exploring complex urban features",
+     "topic": "Economic Development and Regional Competitiveness",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "regional disparities",
+      "convolutional neural networks",
+      "DCGAN",
+      "data augmentation",
+      "small sample size"
+     ]
+    },
+    {
+     "id": "W7161715397",
+     "year": 2026,
+     "title": "Euclidean–Fractal Measures of Spatial–Temporal Urban Form and Growth with Data Fusion: The Case of Charlotte and Its Environs, USA",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban form",
+      "urban expansion",
+      "fractal geometry",
+      "Euclidean geometry",
+      "spatio-temporal analysis"
+     ]
+    },
+    {
+     "id": "W4396851578",
+     "year": 2024,
+     "title": "Quantitative analysis of human-water system coevolution incorporating community perceptions: A case study of Wuhan City, China",
+     "topic": "Water Resources and Sustainability",
+     "field": "Environmental Science",
+     "keywords": [
+      "community perceptions",
+      "community sensitivity",
+      "urban water management",
+      "urbanization",
+      "water environment degradation"
+     ]
+    },
+    {
+     "id": "W2278080717",
+     "year": 2014,
+     "title": "Quality of life and population size: Causal evidence with historical mines",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "quality of life",
+      "population size",
+      "urban scale",
+      "mineral resources",
+      "congestion effects"
+     ]
+    },
+    {
+     "id": "W3043631994",
+     "year": 2020,
+     "title": "A self-integration testbed for decentralized socio-technical systems",
+     "topic": "Blockchain Technology Applications and Security",
+     "field": "Computer Science",
+     "keywords": [
+      "Internet of Things",
+      "testbed architecture",
+      "self-integration",
+      "autonomous agents",
+      "smart cities"
+     ]
+    },
+    {
+     "id": "W4402666797",
+     "year": 2024,
+     "title": "Are larger or denser cities more emission efficient? Exploring the nexus between urban household carbon emission, population size and density",
+     "topic": "Energy, Environment, Economic Growth",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "household carbon emissions",
+      "urban population size",
+      "urban population density",
+      "emission efficiency",
+      "urbanization and climate change"
+     ]
+    },
+    {
+     "id": "W4400287283",
+     "year": 2024,
+     "title": "Evaluation of Drug Adherence in Older Adults With Polypharmac",
+     "topic": "Medication Adherence and Compliance",
+     "field": "Medicine",
+     "keywords": [
+      "medication adherence",
+      "polypharmacy",
+      "older adults",
+      "adverse drug reactions",
+      "chronic disease"
+     ]
+    },
+    {
+     "id": "W2345359589",
+     "year": 2016,
+     "title": "Ecological Curio‐City",
+     "topic": "Land Use and Ecosystem Services",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban ecology",
+      "urbanization",
+      "urban biodiversity",
+      "urban sustainability",
+      "New York City"
+     ]
+    },
+    {
+     "id": "W256275909",
+     "year": 2005,
+     "title": "Cities in (White) Flight: Space, Difference and Complexity in Latcrit Theory",
+     "topic": "Urban Planning and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "white flight",
+      "suburbanization",
+      "Latino Critical Theory",
+      "decentralization",
+      "decentering"
+     ]
+    },
+    {
+     "id": "W4313372428",
+     "year": 2022,
+     "title": "No “Prêt à Porter” but a Multi-scalar Perspective of “Smart Cities”",
+     "topic": "Smart Cities and Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "smart cities",
+      "scale effects",
+      "urban archetypes",
+      "urban hierarchy",
+      "path dependence"
+     ]
+    },
+    {
+     "id": "W2215272925",
+     "year": 2000,
+     "title": "Internal Complexity and Socio-spatial Segregation of Groups in a Self-Organizing City",
+     "topic": "Urban, Neighborhood, and Segregation Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "socio-spatial segregation",
+      "internal complexity",
+      "cultural groups",
+      "urban mosaic",
+      "social pluralism"
+     ]
+    },
+    {
+     "id": "W2018385580",
+     "year": 2013,
+     "title": "Study on Large Stadium Space Layout Planning",
+     "topic": "Urban Planning and Landscape Design",
+     "field": "Environmental Science",
+     "keywords": [
+      "sports facility construction",
+      "urban development",
+      "stadium management",
+      "sustainable development",
+      "urban subsystems"
+     ]
+    },
+    {
+     "id": "W4380080968",
+     "year": 2023,
+     "title": "Ecosystem Services for the City as a Complex System: A Methodological Proposal",
+     "topic": "Land Use and Ecosystem Services",
+     "field": "Environmental Science",
+     "keywords": [
+      "ecosystem services",
+      "urban systems",
+      "complex systems",
+      "urban subsystems",
+      "urban planning"
+     ]
+    },
+    {
+     "id": "W2766056783",
+     "year": 2017,
+     "title": "Exploring, Evaluating and Visualising Spatial Complexity of Urban Sites",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "spatial complexity",
+      "urban sites",
+      "urban design",
+      "complexity theory",
+      "assessment instruments"
+     ]
+    },
+    {
+     "id": "W4402997321",
+     "year": 2024,
+     "title": "Promoting urban-rural landscape sustainability through geodesign",
+     "topic": "Urban Planning and Landscape Design",
+     "field": "Environmental Science",
+     "keywords": [
+      "geodesign",
+      "urban and rural landscapes",
+      "landscape sustainability",
+      "urbanization",
+      "urban ecology"
+     ]
+    },
+    {
+     "id": "W2964018660",
+     "year": 2019,
+     "title": "Urban Scaling and the Dynamics of Cities",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban scaling",
+      "superlinear scaling",
+      "sublinear scaling",
+      "agglomeration economies",
+      "economies of scale"
+     ]
+    },
+    {
+     "id": "W4391783949",
+     "year": 2024,
+     "title": "Allometry of Housing Price in Urban Scaling. House Price and Settlement Sizes",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "housing prices",
+      "urban scaling",
+      "city size",
+      "population size",
+      "per capita income"
+     ]
+    },
+    {
+     "id": "W4401932726",
+     "year": 2024,
+     "title": "Extraction of the essential elements for urban systems modelling – A word-to-vector approach",
+     "topic": "Smart Cities and Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "urban complexity",
+      "urban sustainability",
+      "urban models",
+      "Word2Vec",
+      "text analysis"
+     ]
+    },
+    {
+     "id": "W4414594166",
+     "year": 2025,
+     "title": "A Comparative Evaluation of General Systems Theory, Complexity Theory, and Complex Adaptive Systems in Addressing Urban Challenges",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "general systems theory",
+      "complexity theory",
+      "complex adaptive systems",
+      "urban systems",
+      "urban complexity"
+     ]
+    },
+    {
+     "id": "W3121207003",
+     "year": 2021,
+     "title": "The Fractal Geometry of Turkey’s Urban Transportation Networks",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban transportation networks",
+      "fractal dimension",
+      "box-counting dimension",
+      "network complexity",
+      "Turkish cities"
+     ]
+    }
+   ]
+  }
+ },
+ "((\"urban scaling\" AND (superlinear OR sublinear OR \"power law\" OR \"power-law\" OR Bettencourt OR allometry OR allometric OR \"scaling exponent\" OR \"scaling exponents\")) OR ((\"scaling law\" OR \"scaling laws\" OR \"scaling relation\" OR \"scaling relations\") AND (cities OR urban) AND (\"city size\" OR superlinear OR sublinear)) OR \"fractal cities\" OR \"fractal city\" OR (\"urban form\" AND fractal) OR (\"science of cities\" AND (scaling OR complexity OR Batty OR Bettencourt)) OR \"complexity theories of cities\" OR \"complexity theory of cities\" OR ((\"cities as complex systems\" OR \"city as a complex system\" OR \"urban complexity\") AND (Batty OR Portugali OR Bettencourt OR scaling OR fractal OR \"self-organization\" OR \"self-organisation\" OR \"complexity theory\" OR \"complexity theories\" OR emergence)) OR \"self-organizing cities\" OR \"self-organising cities\" OR \"self-organizing city\" OR \"self-organising city\") NOT (\"cellular automata\" OR \"cellular automaton\")": {
+  "to1979": {
+   "n": 1,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"complexity theories of cities\" OR stemmed \"complexity theory of cities\" OR stemmed \"fractal cities\" OR stemmed \"fractal city\" OR stemmed \"self-organising cities\" OR stemmed \"self-organising city\" OR stemmed \"self-organizing cities\" OR stemmed \"self-organizing city\" OR (stemmed \"science of cities\" AND (Batty OR Bettencourt OR complexity OR scaling)) OR (stemmed \"urban form\" AND fractal) OR (stemmed \"urban scaling\" AND (Bettencourt OR stemmed \"power law\" OR stemmed \"power-law\" OR stemmed \"scaling exponent\" OR stemmed \"scaling exponents\" OR allometric OR allometry OR sublinear OR superlinear)) OR ((Batty OR Bettencourt OR Portugali OR stemmed \"complexity theories\" OR stemmed \"complexity theory\" OR stemmed \"self-organisation\" OR stemmed \"self-organization\" OR emergence OR fractal OR scaling) AND (stemmed \"cities as complex systems\" OR stemmed \"city as a complex system\" OR stemmed \"urban complexity\")) OR ((stemmed \"city size\" OR sublinear OR superlinear) AND (stemmed \"scaling law\" OR stemmed \"scaling laws\" OR stemmed \"scaling relation\" OR stemmed \"scaling relations\") AND (cities OR urban))) NOT (stemmed \"cellular automata\" OR stemmed \"cellular automaton\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4238989399",
+     "year": 1978,
+     "title": "RECENT PUBLICATIONS",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "regional geography",
+      "fractals",
+      "coastal development",
+      "geomorphology",
+      "environmental choice"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"complexity theories of cities\" OR stemmed \"complexity theory of cities\" OR stemmed \"fractal cities\" OR stemmed \"fractal city\" OR stemmed \"self-organising cities\" OR stemmed \"self-organising city\" OR stemmed \"self-organizing cities\" OR stemmed \"self-organizing city\" OR (stemmed \"science of cities\" AND (Batty OR Bettencourt OR complexity OR scaling)) OR (stemmed \"urban form\" AND fractal) OR (stemmed \"urban scaling\" AND (Bettencourt OR stemmed \"power law\" OR stemmed \"power-law\" OR stemmed \"scaling exponent\" OR stemmed \"scaling exponents\" OR allometric OR allometry OR sublinear OR superlinear)) OR ((Batty OR Bettencourt OR Portugali OR stemmed \"complexity theories\" OR stemmed \"complexity theory\" OR stemmed \"self-organisation\" OR stemmed \"self-organization\" OR emergence OR fractal OR scaling) AND (stemmed \"cities as complex systems\" OR stemmed \"city as a complex system\" OR stemmed \"urban complexity\")) OR ((stemmed \"city size\" OR sublinear OR superlinear) AND (stemmed \"scaling law\" OR stemmed \"scaling laws\" OR stemmed \"scaling relation\" OR stemmed \"scaling relations\") AND (cities OR urban))) NOT (stemmed \"cellular automata\" OR stemmed \"cellular automaton\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2022543896",
+     "year": 1989,
+     "title": "Urban Growth and Form: Scaling, Fractal Geometry, and Diffusion-Limited Aggregation",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban expansion",
+      "urban form",
+      "diffusion-limited aggregation",
+      "fractal dimension",
+      "scaling"
+     ]
+    },
+    {
+     "id": "W2909730495",
+     "year": 1983,
+     "title": "Review: The Architecture of the City, a Scientific Autobiography, Arcades: The History of a Building Type, Computer Graphics and Environmental Planning, the Fractal Geometry of Nature, Professionals and Urban Form, Vision: A Computational Investigation into the Human Representation and Processing of Visual Information",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban form",
+      "architectural history",
+      "arcades",
+      "fractal geometry",
+      "computer graphics"
+     ]
+    },
+    {
+     "id": "W4248274630",
+     "year": 1997,
+     "title": "Book reviews",
+     "topic": "Urban Planning and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "postcolonialism",
+      "urban planning",
+      "urban policy",
+      "industrial land development",
+      "retail planning"
+     ]
+    },
+    {
+     "id": "W2047630307",
+     "year": 1997,
+     "title": "Experiments with Settlement Aggregation Models",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban form",
+      "movement system",
+      "informal settlements",
+      "low-income housing",
+      "urban development simulation"
+     ]
+    },
+    {
+     "id": "W2003874116",
+     "year": 1996,
+     "title": "The search for the sustainable city in 20th century urban planning",
+     "topic": "Urban Planning and Landscape Design",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable cities",
+      "urban sustainability",
+      "compact city",
+      "urban form",
+      "garden city movement"
+     ]
+    },
+    {
+     "id": "W7132522369",
+     "year": 1997,
+     "title": "The fractal city",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal geometry",
+      "urban form",
+      "urban morphology",
+      "fractal dimension"
+     ]
+    },
+    {
+     "id": "W2049846818",
+     "year": 1996,
+     "title": "Preliminary Evidence for a Theory of the Fractal City",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal cities",
+      "urban form",
+      "fractal dimension",
+      "housing development",
+      "scaling laws"
+     ]
+    },
+    {
+     "id": "W1489825438",
+     "year": 1997,
+     "title": "Self-organization of complex structures : from individual to collective dynamics",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organization",
+      "complex structure",
+      "collective dynamics",
+      "chaos",
+      "open systems"
+     ]
+    },
+    {
+     "id": "W1550973645",
+     "year": 1991,
+     "title": "Causes and consequences of the changing urban form",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban form",
+      "land use intensity",
+      "Alonso model",
+      "monocentricity",
+      "Chinese metropolises"
+     ]
+    },
+    {
+     "id": "W2316608741",
+     "year": 1996,
+     "title": "Fractal Cities: A Geometry of Form and Function",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal geometry",
+      "urban form",
+      "urban functions",
+      "urban morphology",
+      "fractal dimension"
+     ]
+    },
+    {
+     "id": "W3036097161",
+     "year": 1996,
+     "title": "Modeling fractal cities using the correlated percolation model.",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal cities",
+      "correlated percolation",
+      "urban expansion",
+      "fractal dimension",
+      "urban morphology"
+     ]
+    },
+    {
+     "id": "W2126544481",
+     "year": 1997,
+     "title": "Listening for a change: Oral testimony and development",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban attractiveness",
+      "urban attraction",
+      "urban flows",
+      "urban design"
+     ]
+    },
+    {
+     "id": "W135267192",
+     "year": 1998,
+     "title": "Towards a Semiotic Theory of the City and the Territory as a Landscape",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "complex systems",
+      "self-organization",
+      "chaos theory",
+      "evolutionary theory"
+     ]
+    },
+    {
+     "id": "W1595682329",
+     "year": 1993,
+     "title": "Fractal geometry and urban morphology",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal geometry",
+      "urban morphology",
+      "urban expansion",
+      "urban systems",
+      "spatial diffusion"
+     ]
+    },
+    {
+     "id": "W1604819170",
+     "year": 1995,
+     "title": "Internal vs. external spatial information and cultural emergence in a self-organizing city",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "cultural emergence",
+      "geospatial data",
+      "spatial mobility",
+      "urban dynamics",
+      "cultural groups"
+     ]
+    },
+    {
+     "id": "W2072771568",
+     "year": 1994,
+     "title": "Nonlinearities, interdependent dynamics and interacting scales; Progress in urban and transportation analysis",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban expansion",
+      "space filling",
+      "Boltzmann equation",
+      "logistic map",
+      "logistic equation"
+     ]
+    },
+    {
+     "id": "W2734385002",
+     "year": 1997,
+     "title": "The fractal city",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractals",
+      "urban form",
+      "urban geometry",
+      "fractal dimension",
+      "urban morphology"
+     ]
+    },
+    {
+     "id": "W2620822285",
+     "year": 1995,
+     "title": "Urban Systems and Global Change",
+     "topic": "Urban Planning and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "urban systems",
+      "global change",
+      "sustainable urban development",
+      "urban metabolism",
+      "fractal cities"
+     ]
+    },
+    {
+     "id": "W2060417164",
+     "year": 1991,
+     "title": "Generating Urban Forms from Diffusive Growth",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "diffusion-limited aggregation",
+      "urban form",
+      "fractal dimension",
+      "potential theory",
+      "power law"
+     ]
+    },
+    {
+     "id": "W1974752225",
+     "year": 1995,
+     "title": "Book Review: \"Fractals of fractal Cities: A Geometry of form and function by Michael Batty and Paul Longley\"",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban form",
+      "urban functions",
+      "fractal cities",
+      "urban geometry",
+      "urban morphology"
+     ]
+    },
+    {
+     "id": "W2297732349",
+     "year": 1995,
+     "title": "Batty, Michael and Longley, Paul, \"Fractal Cities: A Geometry of Form and Function\" (Book Review)",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal cities",
+      "urban form",
+      "urban functions",
+      "fractal geometry",
+      "urban morphology"
+     ]
+    },
+    {
+     "id": "W2126465904",
+     "year": 1987,
+     "title": "Fractal-Based Description of Urban Form",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal dimension",
+      "urban form",
+      "urban boundaries",
+      "self-similarity",
+      "irregular curves"
+     ]
+    },
+    {
+     "id": "W2151059346",
+     "year": 1989,
+     "title": "DIFFUSION‐LIMITED AGGREGATION AND THE FRACTAL NATURE OF URBAN GROWTH",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "diffusion-limited aggregation",
+      "urban expansion",
+      "urban form",
+      "fractal growth",
+      "rural-urban migration"
+     ]
+    },
+    {
+     "id": "W2037331576",
+     "year": 1995,
+     "title": "Morphology from Imagery: Detecting and Measuring the Density of Urban Land Use",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban morphology",
+      "urban land use",
+      "land use density",
+      "urban form",
+      "remote sensing image classification"
+     ]
+    },
+    {
+     "id": "W2356447523",
+     "year": 1987,
+     "title": "SOME TECHNICAL ASPECTS OF A THREE-STATION ARRAY FOR OBSERVATION OF THE IONOSPHERIC DISTURBANCES",
+     "topic": "Ionosphere and magnetosphere dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "ionospheric disturbances",
+      "Doppler shift",
+      "Faraday rotation",
+      "multipath effects",
+      "ionospheric irregularities"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"complexity theories of cities\" OR stemmed \"complexity theory of cities\" OR stemmed \"fractal cities\" OR stemmed \"fractal city\" OR stemmed \"self-organising cities\" OR stemmed \"self-organising city\" OR stemmed \"self-organizing cities\" OR stemmed \"self-organizing city\" OR (stemmed \"science of cities\" AND (Batty OR Bettencourt OR complexity OR scaling)) OR (stemmed \"urban form\" AND fractal) OR (stemmed \"urban scaling\" AND (Bettencourt OR stemmed \"power law\" OR stemmed \"power-law\" OR stemmed \"scaling exponent\" OR stemmed \"scaling exponents\" OR allometric OR allometry OR sublinear OR superlinear)) OR ((Batty OR Bettencourt OR Portugali OR stemmed \"complexity theories\" OR stemmed \"complexity theory\" OR stemmed \"self-organisation\" OR stemmed \"self-organization\" OR emergence OR fractal OR scaling) AND (stemmed \"cities as complex systems\" OR stemmed \"city as a complex system\" OR stemmed \"urban complexity\")) OR ((stemmed \"city size\" OR sublinear OR superlinear) AND (stemmed \"scaling law\" OR stemmed \"scaling laws\" OR stemmed \"scaling relation\" OR stemmed \"scaling relations\") AND (cities OR urban))) NOT (stemmed \"cellular automata\" OR stemmed \"cellular automaton\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7137752854",
+     "year": 2024,
+     "title": "Chapter Empirical overview of urban scaling",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban scaling",
+      "city size",
+      "urban expansion",
+      "urban indicators",
+      "crime"
+     ]
+    },
+    {
+     "id": "W4414653948",
+     "year": 2025,
+     "title": "Unveiling local dynamics of Chinese cities: A multidimensional scale-adjusted analysis",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban scaling",
+      "Chinese cities",
+      "regional disparities",
+      "urban development",
+      "economic growth"
+     ]
+    },
+    {
+     "id": "W4360871151",
+     "year": 2023,
+     "title": "Predicting urban food consumption patterns using power law scaling",
+     "topic": "Economics of Agriculture and Food Markets",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban food consumption",
+      "power-law scaling",
+      "urbanization",
+      "population size",
+      "meat consumption"
+     ]
+    },
+    {
+     "id": "W4393903792",
+     "year": 2022,
+     "title": "Informal collaboration: building a smart city through self-organized stakeholders",
+     "topic": "Smart Cities and Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "smart cities",
+      "informal collaboration",
+      "self-organization",
+      "stakeholder collaboration",
+      "bottom-up processes"
+     ]
+    },
+    {
+     "id": "W7161715397",
+     "year": 2026,
+     "title": "Euclidean–Fractal Measures of Spatial–Temporal Urban Form and Growth with Data Fusion: The Case of Charlotte and Its Environs, USA",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban form",
+      "urban expansion",
+      "fractal geometry",
+      "Euclidean geometry",
+      "spatio-temporal analysis"
+     ]
+    },
+    {
+     "id": "W3043631994",
+     "year": 2020,
+     "title": "A self-integration testbed for decentralized socio-technical systems",
+     "topic": "Blockchain Technology Applications and Security",
+     "field": "Computer Science",
+     "keywords": [
+      "Internet of Things",
+      "testbed architecture",
+      "self-integration",
+      "autonomous agents",
+      "smart cities"
+     ]
+    },
+    {
+     "id": "W4410828041",
+     "year": 2025,
+     "title": "PRIESTOROVÉ DÁTA V URBANISTICKEJ PRAXI",
+     "topic": "Geographic Information Systems Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "geographic information systems",
+      "geospatial data",
+      "urban planning",
+      "spatial planning",
+      "digitalization of planning"
+     ]
+    },
+    {
+     "id": "W4400287283",
+     "year": 2024,
+     "title": "Evaluation of Drug Adherence in Older Adults With Polypharmac",
+     "topic": "Medication Adherence and Compliance",
+     "field": "Medicine",
+     "keywords": [
+      "medication adherence",
+      "polypharmacy",
+      "older adults",
+      "adverse drug reactions",
+      "chronic disease"
+     ]
+    },
+    {
+     "id": "W2345359589",
+     "year": 2016,
+     "title": "Ecological Curio‐City",
+     "topic": "Land Use and Ecosystem Services",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban ecology",
+      "urbanization",
+      "urban biodiversity",
+      "urban sustainability",
+      "New York City"
+     ]
+    },
+    {
+     "id": "W256275909",
+     "year": 2005,
+     "title": "Cities in (White) Flight: Space, Difference and Complexity in Latcrit Theory",
+     "topic": "Urban Planning and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "white flight",
+      "suburbanization",
+      "Latino Critical Theory",
+      "decentralization",
+      "decentering"
+     ]
+    },
+    {
+     "id": "W4313372428",
+     "year": 2022,
+     "title": "No “Prêt à Porter” but a Multi-scalar Perspective of “Smart Cities”",
+     "topic": "Smart Cities and Technologies",
+     "field": "Engineering",
+     "keywords": [
+      "smart cities",
+      "scale effects",
+      "urban archetypes",
+      "urban hierarchy",
+      "path dependence"
+     ]
+    },
+    {
+     "id": "W2215272925",
+     "year": 2000,
+     "title": "Internal Complexity and Socio-spatial Segregation of Groups in a Self-Organizing City",
+     "topic": "Urban, Neighborhood, and Segregation Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "socio-spatial segregation",
+      "internal complexity",
+      "cultural groups",
+      "urban mosaic",
+      "social pluralism"
+     ]
+    },
+    {
+     "id": "W2766056783",
+     "year": 2017,
+     "title": "Exploring, Evaluating and Visualising Spatial Complexity of Urban Sites",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "spatial complexity",
+      "urban sites",
+      "urban design",
+      "complexity theory",
+      "assessment instruments"
+     ]
+    },
+    {
+     "id": "W4402997321",
+     "year": 2024,
+     "title": "Promoting urban-rural landscape sustainability through geodesign",
+     "topic": "Urban Planning and Landscape Design",
+     "field": "Environmental Science",
+     "keywords": [
+      "geodesign",
+      "urban and rural landscapes",
+      "landscape sustainability",
+      "urbanization",
+      "urban ecology"
+     ]
+    },
+    {
+     "id": "W2964018660",
+     "year": 2019,
+     "title": "Urban Scaling and the Dynamics of Cities",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban scaling",
+      "superlinear scaling",
+      "sublinear scaling",
+      "agglomeration economies",
+      "economies of scale"
+     ]
+    },
+    {
+     "id": "W4391783949",
+     "year": 2024,
+     "title": "Allometry of Housing Price in Urban Scaling. House Price and Settlement Sizes",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "housing prices",
+      "urban scaling",
+      "city size",
+      "population size",
+      "per capita income"
+     ]
+    },
+    {
+     "id": "W4207087857",
+     "year": 2020,
+     "title": "Crisis management as an evolutive and adaptable infrastructure",
+     "topic": "Disaster Management and Resilience",
+     "field": "Social Sciences",
+     "keywords": [
+      "crisis management",
+      "socio-technical infrastructure",
+      "urban complexity",
+      "interdependence",
+      "centralized coordination"
+     ]
+    },
+    {
+     "id": "W4414594166",
+     "year": 2025,
+     "title": "A Comparative Evaluation of General Systems Theory, Complexity Theory, and Complex Adaptive Systems in Addressing Urban Challenges",
+     "topic": "Chaos, Complexity, and Education",
+     "field": "Computer Science",
+     "keywords": [
+      "general systems theory",
+      "complexity theory",
+      "complex adaptive systems",
+      "urban systems",
+      "urban complexity"
+     ]
+    },
+    {
+     "id": "W3121207003",
+     "year": 2021,
+     "title": "The Fractal Geometry of Turkey’s Urban Transportation Networks",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban transportation networks",
+      "fractal dimension",
+      "box-counting dimension",
+      "network complexity",
+      "Turkish cities"
+     ]
+    },
+    {
+     "id": "W2725525241",
+     "year": 2017,
+     "title": "The role of city size and urban form in the surface urban heat island",
+     "topic": "Urban Heat Island Mitigation",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban heat island",
+      "city size",
+      "urban form",
+      "fractal dimension",
+      "anisometry"
+     ]
+    },
+    {
+     "id": "W2803048634",
+     "year": 2018,
+     "title": "An Evolutionary Theory of Urban Systems",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban systems",
+      "evolutionary theory",
+      "complex systems",
+      "self-organization",
+      "coevolution"
+     ]
+    },
+    {
+     "id": "W2888460616",
+     "year": 2018,
+     "title": "Large cities get more for less: Water footprint efficiency across the US",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban scaling",
+      "sublinear scaling",
+      "agglomeration economies",
+      "green water",
+      "urban productivity"
+     ]
+    },
+    {
+     "id": "W4312825948",
+     "year": 2022,
+     "title": "Saudi Arabia’s City Ranking Index (SACRI) methodology executed: Preliminary findings",
+     "topic": "Quality of Life Measurement",
+     "field": "Social Sciences",
+     "keywords": [
+      "Saudi Arabia",
+      "city rankings",
+      "urban livability",
+      "urban competitiveness",
+      "environmental sustainability"
+     ]
+    },
+    {
+     "id": "W4414834864",
+     "year": 2023,
+     "title": "Forking Rooms, Fractal Cities: Filmic Experience of Non-3D Space Represented with Point Cloud",
+     "topic": "Architecture and Computational Design",
+     "field": "Engineering",
+     "keywords": [
+      "point clouds",
+      "film space",
+      "fractal cities",
+      "spatial representation",
+      "virtual reality"
+     ]
+    },
+    {
+     "id": "W2514686173",
+     "year": 2016,
+     "title": "Relating urban scaling, fundamental allometry, and density scaling",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban scaling",
+      "density scaling",
+      "scaling exponents",
+      "phase diagram",
+      "urban expansion"
+     ]
+    }
+   ]
+  }
+ },
+ "((\"urban scaling\" AND (superlinear OR sublinear OR \"power law\" OR \"power-law\" OR Bettencourt OR allometry OR allometric OR \"scaling exponent\" OR \"scaling exponents\")) OR ((\"scaling law\" OR \"scaling laws\" OR \"scaling relation\" OR \"scaling relations\") AND (cities OR urban) AND (\"city size\" OR superlinear OR sublinear)) OR \"fractal cities\" OR \"fractal city\" OR (\"urban form\" AND fractal) OR (\"urban morphology\" AND fractal) OR (\"science of cities\" AND (scaling OR complexity OR Batty OR Bettencourt)) OR \"complexity theories of cities\" OR \"complexity theory of cities\" OR ((\"cities as complex systems\" OR \"city as a complex system\" OR \"urban complexity\") AND (Batty OR Portugali OR Bettencourt)) OR \"self-organizing cities\" OR \"self-organising cities\" OR \"self-organizing city\" OR \"self-organising city\") NOT (\"cellular automata\" OR \"cellular automaton\" OR \"smart city\" OR \"smart cities\")": {
+  "to1979": {
+   "n": 1,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"complexity theories of cities\" OR stemmed \"complexity theory of cities\" OR stemmed \"fractal cities\" OR stemmed \"fractal city\" OR stemmed \"self-organising cities\" OR stemmed \"self-organising city\" OR stemmed \"self-organizing cities\" OR stemmed \"self-organizing city\" OR (stemmed \"science of cities\" AND (Batty OR Bettencourt OR complexity OR scaling)) OR (stemmed \"urban form\" AND fractal) OR (stemmed \"urban morphology\" AND fractal) OR (stemmed \"urban scaling\" AND (Bettencourt OR stemmed \"power law\" OR stemmed \"power-law\" OR stemmed \"scaling exponent\" OR stemmed \"scaling exponents\" OR allometric OR allometry OR sublinear OR superlinear)) OR ((Batty OR Bettencourt OR Portugali) AND (stemmed \"cities as complex systems\" OR stemmed \"city as a complex system\" OR stemmed \"urban complexity\")) OR ((stemmed \"city size\" OR sublinear OR superlinear) AND (stemmed \"scaling law\" OR stemmed \"scaling laws\" OR stemmed \"scaling relation\" OR stemmed \"scaling relations\") AND (cities OR urban))) NOT (stemmed \"cellular automata\" OR stemmed \"cellular automaton\" OR stemmed \"smart cities\" OR stemmed \"smart city\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4238989399",
+     "year": 1978,
+     "title": "RECENT PUBLICATIONS",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "regional geography",
+      "fractals",
+      "coastal development",
+      "geomorphology",
+      "environmental choice"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"complexity theories of cities\" OR stemmed \"complexity theory of cities\" OR stemmed \"fractal cities\" OR stemmed \"fractal city\" OR stemmed \"self-organising cities\" OR stemmed \"self-organising city\" OR stemmed \"self-organizing cities\" OR stemmed \"self-organizing city\" OR (stemmed \"science of cities\" AND (Batty OR Bettencourt OR complexity OR scaling)) OR (stemmed \"urban form\" AND fractal) OR (stemmed \"urban morphology\" AND fractal) OR (stemmed \"urban scaling\" AND (Bettencourt OR stemmed \"power law\" OR stemmed \"power-law\" OR stemmed \"scaling exponent\" OR stemmed \"scaling exponents\" OR allometric OR allometry OR sublinear OR superlinear)) OR ((Batty OR Bettencourt OR Portugali) AND (stemmed \"cities as complex systems\" OR stemmed \"city as a complex system\" OR stemmed \"urban complexity\")) OR ((stemmed \"city size\" OR sublinear OR superlinear) AND (stemmed \"scaling law\" OR stemmed \"scaling laws\" OR stemmed \"scaling relation\" OR stemmed \"scaling relations\") AND (cities OR urban))) NOT (stemmed \"cellular automata\" OR stemmed \"cellular automaton\" OR stemmed \"smart cities\" OR stemmed \"smart city\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2320116734",
+     "year": 1995,
+     "title": "Models of Interurban Systems Considered from the“Self-organization”Viewpoint and their Applications",
+     "topic": "Historical Geography and Geographical Thought",
+     "field": "Social Sciences",
+     "keywords": [
+      "self-organization",
+      "synergetics",
+      "dissipative structures",
+      "catastrophe theory",
+      "chaos theory"
+     ]
+    },
+    {
+     "id": "W2022543896",
+     "year": 1989,
+     "title": "Urban Growth and Form: Scaling, Fractal Geometry, and Diffusion-Limited Aggregation",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban expansion",
+      "urban form",
+      "diffusion-limited aggregation",
+      "fractal dimension",
+      "scaling"
+     ]
+    },
+    {
+     "id": "W2909730495",
+     "year": 1983,
+     "title": "Review: The Architecture of the City, a Scientific Autobiography, Arcades: The History of a Building Type, Computer Graphics and Environmental Planning, the Fractal Geometry of Nature, Professionals and Urban Form, Vision: A Computational Investigation into the Human Representation and Processing of Visual Information",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban form",
+      "architectural history",
+      "arcades",
+      "fractal geometry",
+      "computer graphics"
+     ]
+    },
+    {
+     "id": "W4248274630",
+     "year": 1997,
+     "title": "Book reviews",
+     "topic": "Urban Planning and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "postcolonialism",
+      "urban planning",
+      "urban policy",
+      "industrial land development",
+      "retail planning"
+     ]
+    },
+    {
+     "id": "W2047630307",
+     "year": 1997,
+     "title": "Experiments with Settlement Aggregation Models",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban form",
+      "movement system",
+      "informal settlements",
+      "low-income housing",
+      "urban development simulation"
+     ]
+    },
+    {
+     "id": "W2003874116",
+     "year": 1996,
+     "title": "The search for the sustainable city in 20th century urban planning",
+     "topic": "Urban Planning and Landscape Design",
+     "field": "Environmental Science",
+     "keywords": [
+      "sustainable cities",
+      "urban sustainability",
+      "compact city",
+      "urban form",
+      "garden city movement"
+     ]
+    },
+    {
+     "id": "W7132522369",
+     "year": 1997,
+     "title": "The fractal city",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal geometry",
+      "urban form",
+      "urban morphology",
+      "fractal dimension"
+     ]
+    },
+    {
+     "id": "W2049846818",
+     "year": 1996,
+     "title": "Preliminary Evidence for a Theory of the Fractal City",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal cities",
+      "urban form",
+      "fractal dimension",
+      "housing development",
+      "scaling laws"
+     ]
+    },
+    {
+     "id": "W1489825438",
+     "year": 1997,
+     "title": "Self-organization of complex structures : from individual to collective dynamics",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organization",
+      "complex structure",
+      "collective dynamics",
+      "chaos",
+      "open systems"
+     ]
+    },
+    {
+     "id": "W1550973645",
+     "year": 1991,
+     "title": "Causes and consequences of the changing urban form",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban form",
+      "land use intensity",
+      "Alonso model",
+      "monocentricity",
+      "Chinese metropolises"
+     ]
+    },
+    {
+     "id": "W2316608741",
+     "year": 1996,
+     "title": "Fractal Cities: A Geometry of Form and Function",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal geometry",
+      "urban form",
+      "urban functions",
+      "urban morphology",
+      "fractal dimension"
+     ]
+    },
+    {
+     "id": "W3036097161",
+     "year": 1996,
+     "title": "Modeling fractal cities using the correlated percolation model.",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal cities",
+      "correlated percolation",
+      "urban expansion",
+      "fractal dimension",
+      "urban morphology"
+     ]
+    },
+    {
+     "id": "W2126544481",
+     "year": 1997,
+     "title": "Listening for a change: Oral testimony and development",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban attractiveness",
+      "urban attraction",
+      "urban flows",
+      "urban design"
+     ]
+    },
+    {
+     "id": "W1595682329",
+     "year": 1993,
+     "title": "Fractal geometry and urban morphology",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal geometry",
+      "urban morphology",
+      "urban expansion",
+      "urban systems",
+      "spatial diffusion"
+     ]
+    },
+    {
+     "id": "W1604819170",
+     "year": 1995,
+     "title": "Internal vs. external spatial information and cultural emergence in a self-organizing city",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "cultural emergence",
+      "geospatial data",
+      "spatial mobility",
+      "urban dynamics",
+      "cultural groups"
+     ]
+    },
+    {
+     "id": "W2072771568",
+     "year": 1994,
+     "title": "Nonlinearities, interdependent dynamics and interacting scales; Progress in urban and transportation analysis",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban expansion",
+      "space filling",
+      "Boltzmann equation",
+      "logistic map",
+      "logistic equation"
+     ]
+    },
+    {
+     "id": "W2734385002",
+     "year": 1997,
+     "title": "The fractal city",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractals",
+      "urban form",
+      "urban geometry",
+      "fractal dimension",
+      "urban morphology"
+     ]
+    },
+    {
+     "id": "W2620822285",
+     "year": 1995,
+     "title": "Urban Systems and Global Change",
+     "topic": "Urban Planning and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "urban systems",
+      "global change",
+      "sustainable urban development",
+      "urban metabolism",
+      "fractal cities"
+     ]
+    },
+    {
+     "id": "W2060417164",
+     "year": 1991,
+     "title": "Generating Urban Forms from Diffusive Growth",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "diffusion-limited aggregation",
+      "urban form",
+      "fractal dimension",
+      "potential theory",
+      "power law"
+     ]
+    },
+    {
+     "id": "W1974752225",
+     "year": 1995,
+     "title": "Book Review: \"Fractals of fractal Cities: A Geometry of form and function by Michael Batty and Paul Longley\"",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban form",
+      "urban functions",
+      "fractal cities",
+      "urban geometry",
+      "urban morphology"
+     ]
+    },
+    {
+     "id": "W4285026165",
+     "year": 1999,
+     "title": "A three-dimensional fractal approach of urban morphology, fomalisation and application",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban morphology",
+      "fractal geometry",
+      "urban form"
+     ]
+    },
+    {
+     "id": "W2297732349",
+     "year": 1995,
+     "title": "Batty, Michael and Longley, Paul, \"Fractal Cities: A Geometry of Form and Function\" (Book Review)",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal cities",
+      "urban form",
+      "urban functions",
+      "fractal geometry",
+      "urban morphology"
+     ]
+    },
+    {
+     "id": "W2126465904",
+     "year": 1987,
+     "title": "Fractal-Based Description of Urban Form",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal dimension",
+      "urban form",
+      "urban boundaries",
+      "self-similarity",
+      "irregular curves"
+     ]
+    },
+    {
+     "id": "W2151059346",
+     "year": 1989,
+     "title": "DIFFUSION‐LIMITED AGGREGATION AND THE FRACTAL NATURE OF URBAN GROWTH",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "diffusion-limited aggregation",
+      "urban expansion",
+      "urban form",
+      "fractal growth",
+      "rural-urban migration"
+     ]
+    },
+    {
+     "id": "W2037331576",
+     "year": 1995,
+     "title": "Morphology from Imagery: Detecting and Measuring the Density of Urban Land Use",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban morphology",
+      "urban land use",
+      "land use density",
+      "urban form",
+      "remote sensing image classification"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"complexity theories of cities\" OR stemmed \"complexity theory of cities\" OR stemmed \"fractal cities\" OR stemmed \"fractal city\" OR stemmed \"self-organising cities\" OR stemmed \"self-organising city\" OR stemmed \"self-organizing cities\" OR stemmed \"self-organizing city\" OR (stemmed \"science of cities\" AND (Batty OR Bettencourt OR complexity OR scaling)) OR (stemmed \"urban form\" AND fractal) OR (stemmed \"urban morphology\" AND fractal) OR (stemmed \"urban scaling\" AND (Bettencourt OR stemmed \"power law\" OR stemmed \"power-law\" OR stemmed \"scaling exponent\" OR stemmed \"scaling exponents\" OR allometric OR allometry OR sublinear OR superlinear)) OR ((Batty OR Bettencourt OR Portugali) AND (stemmed \"cities as complex systems\" OR stemmed \"city as a complex system\" OR stemmed \"urban complexity\")) OR ((stemmed \"city size\" OR sublinear OR superlinear) AND (stemmed \"scaling law\" OR stemmed \"scaling laws\" OR stemmed \"scaling relation\" OR stemmed \"scaling relations\") AND (cities OR urban))) NOT (stemmed \"cellular automata\" OR stemmed \"cellular automaton\" OR stemmed \"smart cities\" OR stemmed \"smart city\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7137752854",
+     "year": 2024,
+     "title": "Chapter Empirical overview of urban scaling",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban scaling",
+      "city size",
+      "urban expansion",
+      "urban indicators",
+      "crime"
+     ]
+    },
+    {
+     "id": "W4414653948",
+     "year": 2025,
+     "title": "Unveiling local dynamics of Chinese cities: A multidimensional scale-adjusted analysis",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban scaling",
+      "Chinese cities",
+      "regional disparities",
+      "urban development",
+      "economic growth"
+     ]
+    },
+    {
+     "id": "W4360871151",
+     "year": 2023,
+     "title": "Predicting urban food consumption patterns using power law scaling",
+     "topic": "Economics of Agriculture and Food Markets",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban food consumption",
+      "power-law scaling",
+      "urbanization",
+      "population size",
+      "meat consumption"
+     ]
+    },
+    {
+     "id": "W7161715397",
+     "year": 2026,
+     "title": "Euclidean–Fractal Measures of Spatial–Temporal Urban Form and Growth with Data Fusion: The Case of Charlotte and Its Environs, USA",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban form",
+      "urban expansion",
+      "fractal geometry",
+      "Euclidean geometry",
+      "spatio-temporal analysis"
+     ]
+    },
+    {
+     "id": "W4303983674",
+     "year": 2022,
+     "title": "The multi-scale structural complexity of urban morphology in China",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban morphology",
+      "fractal geometry",
+      "urban systems",
+      "urban vitality",
+      "urban infrastructure"
+     ]
+    },
+    {
+     "id": "W4400287283",
+     "year": 2024,
+     "title": "Evaluation of Drug Adherence in Older Adults With Polypharmac",
+     "topic": "Medication Adherence and Compliance",
+     "field": "Medicine",
+     "keywords": [
+      "medication adherence",
+      "polypharmacy",
+      "older adults",
+      "adverse drug reactions",
+      "chronic disease"
+     ]
+    },
+    {
+     "id": "W2345359589",
+     "year": 2016,
+     "title": "Ecological Curio‐City",
+     "topic": "Land Use and Ecosystem Services",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban ecology",
+      "urbanization",
+      "urban biodiversity",
+      "urban sustainability",
+      "New York City"
+     ]
+    },
+    {
+     "id": "W2811288671",
+     "year": 2018,
+     "title": "Urban morphology and landscape structure effect on land surface temperature: Evidence from Shiraz, a semi-arid city",
+     "topic": "Urban Heat Island Mitigation",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban morphology",
+      "land surface temperature",
+      "urban heat island",
+      "landscape structure",
+      "landscape metrics"
+     ]
+    },
+    {
+     "id": "W256275909",
+     "year": 2005,
+     "title": "Cities in (White) Flight: Space, Difference and Complexity in Latcrit Theory",
+     "topic": "Urban Planning and Governance",
+     "field": "Social Sciences",
+     "keywords": [
+      "white flight",
+      "suburbanization",
+      "Latino Critical Theory",
+      "decentralization",
+      "decentering"
+     ]
+    },
+    {
+     "id": "W2215272925",
+     "year": 2000,
+     "title": "Internal Complexity and Socio-spatial Segregation of Groups in a Self-Organizing City",
+     "topic": "Urban, Neighborhood, and Segregation Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "socio-spatial segregation",
+      "internal complexity",
+      "cultural groups",
+      "urban mosaic",
+      "social pluralism"
+     ]
+    },
+    {
+     "id": "W2766056783",
+     "year": 2017,
+     "title": "Exploring, Evaluating and Visualising Spatial Complexity of Urban Sites",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "spatial complexity",
+      "urban sites",
+      "urban design",
+      "complexity theory",
+      "assessment instruments"
+     ]
+    },
+    {
+     "id": "W4402997321",
+     "year": 2024,
+     "title": "Promoting urban-rural landscape sustainability through geodesign",
+     "topic": "Urban Planning and Landscape Design",
+     "field": "Environmental Science",
+     "keywords": [
+      "geodesign",
+      "urban and rural landscapes",
+      "landscape sustainability",
+      "urbanization",
+      "urban ecology"
+     ]
+    },
+    {
+     "id": "W4385348194",
+     "year": 2023,
+     "title": "Characterizing the Spatio-Temporal Variations of Urban Growth with Multifractal Spectra",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban expansion",
+      "multifractal spectrum",
+      "spatiotemporal variation",
+      "urban morphology",
+      "fractal characteristics"
+     ]
+    },
+    {
+     "id": "W2964018660",
+     "year": 2019,
+     "title": "Urban Scaling and the Dynamics of Cities",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban scaling",
+      "superlinear scaling",
+      "sublinear scaling",
+      "agglomeration economies",
+      "economies of scale"
+     ]
+    },
+    {
+     "id": "W4391783949",
+     "year": 2024,
+     "title": "Allometry of Housing Price in Urban Scaling. House Price and Settlement Sizes",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "housing prices",
+      "urban scaling",
+      "city size",
+      "population size",
+      "per capita income"
+     ]
+    },
+    {
+     "id": "W3121207003",
+     "year": 2021,
+     "title": "The Fractal Geometry of Turkey’s Urban Transportation Networks",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "urban transportation networks",
+      "fractal dimension",
+      "box-counting dimension",
+      "network complexity",
+      "Turkish cities"
+     ]
+    },
+    {
+     "id": "W2725525241",
+     "year": 2017,
+     "title": "The role of city size and urban form in the surface urban heat island",
+     "topic": "Urban Heat Island Mitigation",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban heat island",
+      "city size",
+      "urban form",
+      "fractal dimension",
+      "anisometry"
+     ]
+    },
+    {
+     "id": "W2053294283",
+     "year": 2008,
+     "title": "Fractal features of urban morphology and simulation of urban boundary",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal dimension",
+      "urban morphology",
+      "urban expansion",
+      "land use",
+      "residential areas"
+     ]
+    },
+    {
+     "id": "W2742938030",
+     "year": 2014,
+     "title": "The Fractal Dimension as Alternative Theoretical Tool to Examine and Develop Urban Patterns",
+     "topic": "Urban Design and Spatial Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "fractal dimension",
+      "urban patterns",
+      "vernacular urbanism",
+      "Korça",
+      "self-similarity"
+     ]
+    },
+    {
+     "id": "W2888460616",
+     "year": 2018,
+     "title": "Large cities get more for less: Water footprint efficiency across the US",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "urban scaling",
+      "sublinear scaling",
+      "agglomeration economies",
+      "green water",
+      "urban productivity"
+     ]
+    },
+    {
+     "id": "W4414834864",
+     "year": 2023,
+     "title": "Forking Rooms, Fractal Cities: Filmic Experience of Non-3D Space Represented with Point Cloud",
+     "topic": "Architecture and Computational Design",
+     "field": "Engineering",
+     "keywords": [
+      "point clouds",
+      "film space",
+      "fractal cities",
+      "spatial representation",
+      "virtual reality"
+     ]
+    },
+    {
+     "id": "W2514686173",
+     "year": 2016,
+     "title": "Relating urban scaling, fundamental allometry, and density scaling",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "urban scaling",
+      "density scaling",
+      "scaling exponents",
+      "phase diagram",
+      "urban expansion"
+     ]
+    },
+    {
+     "id": "W7203704113",
+     "year": 2026,
+     "title": "THE TRUE SOLUTIONS TO THE 2026 FIELDS MEDAL PROBLEMS",
+     "topic": "Advanced Mathematical Theories and Applications",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Hilbert's sixth problem",
+      "N-K Sciences",
+      "divine axioms",
+      "N-K Universal Computer",
+      "deterministic solutions"
+     ]
+    },
+    {
+     "id": "W7214605600",
+     "year": 2026,
+     "title": "Beyond Population: Migration Flows as a Complement to Agglomeration in Urban Economic Scaling",
+     "topic": "Regional Economics and Spatial Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "migration flows",
+      "agglomeration",
+      "population",
+      "urban expansion"
+     ]
+    },
+    {
+     "id": "W2012415594",
+     "year": 2015,
+     "title": "Energy and material flows of megacities",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "megacities",
+      "material flow",
+      "scaling laws",
+      "electricity consumption",
+      "urban form"
+     ]
+    }
+   ]
+  }
+ }
+}

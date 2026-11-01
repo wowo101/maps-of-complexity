@@ -1,0 +1,2052 @@
+{
+ "\"cellular automata\" OR \"cellular automaton\" OR \"self-reproducing automata\" OR \"lattice gas automata\" OR (\"game of life\" AND (Conway OR cellular OR automaton))": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"cellular automata\" OR stemmed \"cellular automaton\" OR stemmed \"lattice gas automata\" OR stemmed \"self-reproducing automata\" OR (stemmed \"game of life\" AND (Conway OR automaton OR cellular)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1944944714",
+     "year": 1978,
+     "title": "On Some Dynamical Properties of Finite Cellular Automaton",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "global function",
+      "bijectivity",
+      "dynamic characteristics"
+     ]
+    },
+    {
+     "id": "W2066390752",
+     "year": 1970,
+     "title": "Land Use Change Prediction In Dhaka City Using Gis Aided Markov Chain Modeling",
+     "topic": "Remote Sensing and Land Use",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "land use change",
+      "Dhaka",
+      "land use and land cover change",
+      "unplanned urbanization",
+      "future land use scenarios"
+     ]
+    },
+    {
+     "id": "W2030378442",
+     "year": 1966,
+     "title": "The Circus Movement (Entrapped Circuit Wave) Hypothesis and Atrial Flutter",
+     "topic": "Cardiac Arrhythmias and Treatments",
+     "field": "Medicine",
+     "keywords": [
+      "atrial flutter",
+      "cardiac arrhythmia mechanisms",
+      "scyphomedusae",
+      "nerve conduction",
+      "atrial fibrillation"
+     ]
+    },
+    {
+     "id": "W2091618015",
+     "year": 1976,
+     "title": "Cellular automata synchronization",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "network synchronization",
+      "flower graph",
+      "synchronization time",
+      "lower bounds"
+     ]
+    },
+    {
+     "id": "W2073893562",
+     "year": 1975,
+     "title": "Logic, biology and automata-some historical reflections",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "automata theory",
+      "inductive logic",
+      "formal languages",
+      "Leibniz",
+      "Charles Sanders Peirce"
+     ]
+    },
+    {
+     "id": "W2997854913",
+     "year": 1976,
+     "title": "Cellular automata synchronization",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "network synchronization",
+      "flower graph",
+      "synchronization time",
+      "lower bounds"
+     ]
+    },
+    {
+     "id": "W1999850487",
+     "year": 1973,
+     "title": "Realization of mappings by cellular automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "mapping"
+     ]
+    },
+    {
+     "id": "W2397614691",
+     "year": 1968,
+     "title": "Self-reproducing automata.",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "self-reproducing automata",
+      "self-replication",
+      "automata theory",
+      "automata construction",
+      "systems science"
+     ]
+    },
+    {
+     "id": "W98270948",
+     "year": 1977,
+     "title": "Cellular Automata Mechanics.",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata"
+     ]
+    },
+    {
+     "id": "W1973323047",
+     "year": 1970,
+     "title": "Patterns and algorithms",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "quadratic lattices",
+      "production rules",
+      "algebraic structures",
+      "periodic patterns",
+      "cellular automata"
+     ]
+    },
+    {
+     "id": "W2037160344",
+     "year": 1977,
+     "title": "Stable states of probabilistic cellular automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "probabilistic cellular automata",
+      "steady state",
+      "steady state stability",
+      "trees",
+      "countable graphs"
+     ]
+    },
+    {
+     "id": "W4235247621",
+     "year": 1976,
+     "title": "Crystal Symmetry",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "crystal symmetry",
+      "cellular automata",
+      "crystal growth",
+      "reproduction",
+      "evolution"
+     ]
+    },
+    {
+     "id": "W2165908895",
+     "year": 1972,
+     "title": "Essays on Cellular Automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata"
+     ]
+    },
+    {
+     "id": "W1985877122",
+     "year": 1970,
+     "title": "Cellular automata and formal languages",
+     "topic": "semigroups and automata theory",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "formal languages",
+      "linear bounded automata",
+      "context-free languages",
+      "computational complexity"
+     ]
+    },
+    {
+     "id": "W7132512721",
+     "year": 1976,
+     "title": "The parallelism principle: speeding up the cellular automata synchronization",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "firing squad synchronization problem",
+      "synchronization time",
+      "symmetry"
+     ]
+    },
+    {
+     "id": "W1975631682",
+     "year": 1976,
+     "title": "ON A SIMPLE COMBINATORIAL STRUCTURE SUFFICIENT FOR SYBLYING NONTRIVIAL SELF-REPRODUCTION",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "self-replication",
+      "self-organization",
+      "cellular automata",
+      "John von Neumann",
+      "formal systems"
+     ]
+    },
+    {
+     "id": "W2095121214",
+     "year": 1966,
+     "title": "The Floating Random Walk and Its Application to Monte Carlo Solutions of Heat Equations",
+     "topic": "Markov Chains and Monte Carlo Methods",
+     "field": "Mathematics",
+     "keywords": [
+      "heat equation",
+      "Monte Carlo methods",
+      "random walks",
+      "boundary value problems",
+      "numerical solution of partial differential equations"
+     ]
+    },
+    {
+     "id": "W564958102",
+     "year": 1978,
+     "title": "LEARNING RECOGNITION SYSTEM BY CELLULAR AUTOMATON ARRAY",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "pattern recognition",
+      "associative memory",
+      "artificial neural networks"
+     ]
+    },
+    {
+     "id": "W1965735436",
+     "year": 1976,
+     "title": "“Real-time” equivalence of cellular automata and linear-bounded automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "linear bounded automata",
+      "computational equivalence",
+      "real-time simulation",
+      "one-dimensional cellular automata",
+      "simulation complexity"
+     ]
+    },
+    {
+     "id": "W2050542055",
+     "year": 1975,
+     "title": "On the ergodic theory of cellular automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "ergodic theory",
+      "measure-preserving transformations",
+      "ergodicity",
+      "probability spaces"
+     ]
+    },
+    {
+     "id": "W1975368934",
+     "year": 1973,
+     "title": "The constructibility of a configuration in a cellular automaton",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "quiescence",
+      "undecidability",
+      "decidability"
+     ]
+    },
+    {
+     "id": "W4231482925",
+     "year": 1975,
+     "title": "Confusion in the Garden of Eden",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "finite configurations"
+     ]
+    },
+    {
+     "id": "W2402828287",
+     "year": 1977,
+     "title": "A new application is proposed for yon Neumann cellular automata, in which automata are placed in the cells of the space, simulating the behavior of real biological cells, in particular, muscular ones.",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "muscle cells"
+     ]
+    },
+    {
+     "id": "W3164087905",
+     "year": 1964,
+     "title": "UNIVERSALITY IN THE VON NEUMANN CELLULAR MODEL",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "universality",
+      "self-replication",
+      "universal constructions",
+      "universal computation",
+      "self-replicating machines"
+     ]
+    },
+    {
+     "id": "W1690029337",
+     "year": 1971,
+     "title": "INFORMATION PROCESSING AND TRANSMISSION IN CELLULAR AUTOMATA",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "information processing",
+      "information transmission",
+      "discrete dynamical systems",
+      "collective behavior"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"cellular automata\" OR stemmed \"cellular automaton\" OR stemmed \"lattice gas automata\" OR stemmed \"self-reproducing automata\" OR (stemmed \"game of life\" AND (Conway OR automaton OR cellular)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2485768697",
+     "year": 1998,
+     "title": "Appendix B: Minimum cost maximum length cellular automata for n = 100",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "m-sequences",
+      "minimum cost",
+      "de Bruijn sequences"
+     ]
+    },
+    {
+     "id": "W23514015",
+     "year": 1993,
+     "title": "Ecological Interactions in Patchy Environments: From Patch-Occupancy Models to Cellular Automata",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "cellular automata",
+      "patch occupancy model",
+      "spatially explicit population model",
+      "competition model",
+      "reaction-diffusion systems"
+     ]
+    },
+    {
+     "id": "W7135910852",
+     "year": 1997,
+     "title": "Phase Transitions in an Elementary Probabilistic Cellular Automaton",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "probabilistic cellular automata",
+      "phase transitions",
+      "elementary cellular automata",
+      "stochastic dynamics"
+     ]
+    },
+    {
+     "id": "W180695524",
+     "year": 1999,
+     "title": "A Method for Designing a Deterministic Test Pattern Generator Based on Cellular Automata",
+     "topic": "VLSI and Analog Circuit Testing",
+     "field": "Computer Science",
+     "keywords": [
+      "test pattern generator",
+      "cellular automata",
+      "built-in self-test",
+      "test time reduction",
+      "matrix representation"
+     ]
+    },
+    {
+     "id": "W2073675506",
+     "year": 1999,
+     "title": "Structure of the Invertible CA Transformations Group",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "automorphism groups",
+      "group structure",
+      "semidirect products",
+      "cyclic groups"
+     ]
+    },
+    {
+     "id": "W2150747856",
+     "year": 1997,
+     "title": "Automaticity of double sequences generated by one-dimensional linear cellular automata",
+     "topic": "semigroups and automata theory",
+     "field": "Computer Science",
+     "keywords": [
+      "double sequences",
+      "linear cellular automata",
+      "one-dimensional cellular automata",
+      "automaticity"
+     ]
+    },
+    {
+     "id": "W2066586653",
+     "year": 1996,
+     "title": "Qualitative process modeling of cell-cell-pathogen interactions in the immune system",
+     "topic": "Artificial Immune Systems Applications",
+     "field": "Engineering",
+     "keywords": [
+      "qualitative process theory",
+      "immune system",
+      "primary immune response",
+      "bacterial infection",
+      "viral infection"
+     ]
+    },
+    {
+     "id": "W2287131063",
+     "year": 1988,
+     "title": "USE OF THE LATTICE BOLTZMANN TO SIMULATE LATTICE-GAS AUTOMATA",
+     "topic": "Lattice Boltzmann Simulation Studies",
+     "field": "Engineering",
+     "keywords": [
+      "lattice Boltzmann method",
+      "lattice gas automata",
+      "hydrodynamic modeling",
+      "kinetic theory of gases"
+     ]
+    },
+    {
+     "id": "W818044014",
+     "year": 1996,
+     "title": "Cellular automata and mesoscopic scales",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "mesoscopic scale",
+      "mesoscale modeling"
+     ]
+    },
+    {
+     "id": "W29127030",
+     "year": 1997,
+     "title": "Additive Cellular Automata: Theory and Applications",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "additive cellular automata",
+      "cellular automata",
+      "linear cellular automata",
+      "finite fields",
+      "linear feedback shift registers"
+     ]
+    },
+    {
+     "id": "W2078559078",
+     "year": 1995,
+     "title": "DYNAMICS FOR A FUNDAMENTAL PROBLEM OF BIOLOGICAL INFORMATION PROCESSING",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "asynchronous cellular automata",
+      "biological information processing",
+      "global dynamics",
+      "attractors",
+      "entropy reduction"
+     ]
+    },
+    {
+     "id": "W968305593",
+     "year": 1996,
+     "title": "Multilayered cellular automata in modeling biological systems",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "reaction-diffusion processes",
+      "mathematical biology"
+     ]
+    },
+    {
+     "id": "W2249490572",
+     "year": 1999,
+     "title": "Some Properties of Maximum Length Cellular Automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "m-sequences",
+      "linear feedback shift registers",
+      "finite fields",
+      "primitive polynomials"
+     ]
+    },
+    {
+     "id": "W2001385603",
+     "year": 1981,
+     "title": "Synchronous to asynchronous transformation of polyautomata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "asynchronous cellular automata",
+      "parallel computing",
+      "asynchronous computation"
+     ]
+    },
+    {
+     "id": "W2081238271",
+     "year": 1996,
+     "title": "Microscopic theory for long-range spatial correlations in lattice gas automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "lattice gas automata",
+      "long-range spatial correlations",
+      "power-law decay",
+      "collision rules",
+      "conserved densities"
+     ]
+    },
+    {
+     "id": "W1988412343",
+     "year": 1996,
+     "title": "A Simple Model of Recurrent Epidemics",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "recurrent epidemics",
+      "cellular automata",
+      "disease spreading",
+      "temporal oscillations",
+      "steady state"
+     ]
+    },
+    {
+     "id": "W2112592056",
+     "year": 1999,
+     "title": "Numerical simulation of macroscopic traffic equations",
+     "topic": "Traffic control and management",
+     "field": "Engineering",
+     "keywords": [
+      "macroscopic traffic flow",
+      "traffic simulation",
+      "partial differential equations",
+      "explicit finite difference method",
+      "numerical stability"
+     ]
+    },
+    {
+     "id": "W3088358729",
+     "year": 1997,
+     "title": "Structure and Dynamics of Cellular Automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "cellular automata dynamics"
+     ]
+    },
+    {
+     "id": "W136975655",
+     "year": 1991,
+     "title": "Randomized Automata for Isotropic Modelling of two- and Three-Dimensional Waves And Spatiotemporal Chaos in Excitable Media",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "excitable media",
+      "wave propagation",
+      "spatiotemporal chaos",
+      "two-dimensional waves"
+     ]
+    },
+    {
+     "id": "W1985364421",
+     "year": 1999,
+     "title": "Comparison of a cellular automata network and an individual-based model for the simulation of forest dynamics",
+     "topic": "Forest ecology and management",
+     "field": "Environmental Science",
+     "keywords": [
+      "forest dynamics",
+      "agent-based modeling",
+      "spatialization",
+      "model comparison",
+      "spatiotemporal dynamics"
+     ]
+    },
+    {
+     "id": "W1998240989",
+     "year": 1995,
+     "title": "Critical edge between frozen extinction and chaotic life",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "Game of Life",
+      "cellular automata",
+      "critical behavior",
+      "irreversible phase transition",
+      "dynamical exponent"
+     ]
+    },
+    {
+     "id": "W2781848108",
+     "year": 1990,
+     "title": "Applications of nonlinear dynamics to information processing",
+     "topic": "Chaos control and synchronization",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "nonlinear time series",
+      "chaotic systems",
+      "noise reduction",
+      "chaotic maps",
+      "one-dimensional cellular automata"
+     ]
+    },
+    {
+     "id": "W2056191405",
+     "year": 1999,
+     "title": "Analysis of earthquakes based on a dissipative cellular-automata model",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "earthquake modeling",
+      "cellular automata",
+      "dissipative systems",
+      "strain energy dissipation",
+      "critical phenomena"
+     ]
+    },
+    {
+     "id": "W1800646744",
+     "year": 1997,
+     "title": "Designing evolware by cellular programming",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "non-uniform cellular automata",
+      "coevolution",
+      "ubiquitous computing",
+      "synchronization"
+     ]
+    },
+    {
+     "id": "W2093234790",
+     "year": 1989,
+     "title": "Extension of cellular automata to neural computation: theory and applications",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "neural computation",
+      "Hopfield neural network",
+      "pattern recognition"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"cellular automata\" OR stemmed \"cellular automaton\" OR stemmed \"lattice gas automata\" OR stemmed \"self-reproducing automata\" OR (stemmed \"game of life\" AND (Conway OR automaton OR cellular)));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2086559315",
+     "year": 2007,
+     "title": "Cellular automata modeling of fire spread in built-up areas—A tool to aid community-based planning for disaster mitigation",
+     "topic": "Fire dynamics and safety research",
+     "field": "Engineering",
+     "keywords": [
+      "fire spread modeling",
+      "cellular automata",
+      "built-up areas",
+      "community-based planning",
+      "disaster mitigation"
+     ]
+    },
+    {
+     "id": "W2375702221",
+     "year": 2006,
+     "title": "Brittle analysis of electric power system based on self-organized criticality theory",
+     "topic": "Power System Optimization and Stability",
+     "field": "Engineering",
+     "keywords": [
+      "self-organized criticality",
+      "cellular automata",
+      "loading conditions",
+      "power system stability",
+      "small perturbations"
+     ]
+    },
+    {
+     "id": "W3097922715",
+     "year": 2020,
+     "title": "Three-dimensional rotation-symmetric number-conserving cellular automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "rotational symmetry",
+      "particle number conservation",
+      "von Neumann neighborhood",
+      "three-dimensional cellular automata"
+     ]
+    },
+    {
+     "id": "W2354202508",
+     "year": 2012,
+     "title": "Modeling Passengers' Orderly and Disorderly Boarding Behavior in a Transit System",
+     "topic": "Traffic control and management",
+     "field": "Engineering",
+     "keywords": [
+      "cellular automata model",
+      "traffic jam formation",
+      "bus stop location",
+      "passenger distribution"
+     ]
+    },
+    {
+     "id": "W2078942416",
+     "year": 2012,
+     "title": "A Study on Sequence Generation Powers of Small Cellular Automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "sequence generation"
+     ]
+    },
+    {
+     "id": "W7203733898",
+     "year": 2026,
+     "title": "久那斗 Kunato Core Ver.5.0.0: Ontological Admission, Typed Representation Transport, and Effective-Structure Validation",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "ontological commitment",
+      "empirical adequacy",
+      "model identifiability",
+      "inverse problems",
+      "coarse-graining"
+     ]
+    },
+    {
+     "id": "W1409426132",
+     "year": 2014,
+     "title": "Gaps on the flow of the simplified path-preference cellular automaton model",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "RNA polymerase II",
+      "transcription",
+      "traffic flow modeling",
+      "exact analysis",
+      "phase shift"
+     ]
+    },
+    {
+     "id": "W628232976",
+     "year": 2012,
+     "title": "Geospatial Techniques in Urban Planning",
+     "topic": "3D Modeling in Geospatial Applications",
+     "field": "Engineering",
+     "keywords": [
+      "geotechnologies",
+      "urban planning",
+      "geographic information systems",
+      "virtual reality",
+      "cellular automata"
+     ]
+    },
+    {
+     "id": "W273334921",
+     "year": 2010,
+     "title": "A pin-on-disc study of automotive disc brake materials focusing on airborne wear particles",
+     "topic": "Brake Systems and Friction Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "disc brakes",
+      "brake pad materials",
+      "field testing",
+      "finite element wear simulation",
+      "cellular automata model"
+     ]
+    },
+    {
+     "id": "W7207659575",
+     "year": 2026,
+     "title": "A Review of Meltpool Dynamics and Grain Evolution in Inconel Alloys Produced by Laser Powder Bed Fusion",
+     "topic": "Additive Manufacturing Materials and Processes",
+     "field": "Engineering",
+     "keywords": [
+      "laser powder bed fusion",
+      "Inconel 625",
+      "Inconel 718",
+      "Inconel 738",
+      "melt pool dynamics"
+     ]
+    },
+    {
+     "id": "W7220345943",
+     "year": 2024,
+     "title": "DESIGN OF EFFICIENT BCD ADDERS IN QUANTUM-DOT CELLULAR AUTOMATA USING VERILOG",
+     "topic": "Quantum-Dot Cellular Automata",
+     "field": "Computer Science",
+     "keywords": [
+      "BCD adder",
+      "quantum-dot cellular automata",
+      "binary-coded decimal",
+      "Verilog",
+      "digital circuit design"
+     ]
+    },
+    {
+     "id": "W2506054223",
+     "year": 2004,
+     "title": "The Argument against Physicalism",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "physicalism",
+      "logical consequence",
+      "cellular automata",
+      "Conway's Game of Life",
+      "mind-body problem"
+     ]
+    },
+    {
+     "id": "W4393241411",
+     "year": 2024,
+     "title": "What Is Artificial Life Today, and Where Should It Go?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "concept of life",
+      "digital evolution",
+      "philosophy of biology"
+     ]
+    },
+    {
+     "id": "W2749826286",
+     "year": 2017,
+     "title": "Effect of Temperature and Fluid Flow on Dendrite Growth During Solidification of Al-3 Wt Pct Cu Alloy by the Two-Dimensional Cellular Automaton Method",
+     "topic": "Solidification and crystal growth phenomena",
+     "field": "Materials Science",
+     "keywords": [
+      "dendritic growth",
+      "Al-Cu alloy",
+      "solidification",
+      "cellular automata",
+      "fluid flow"
+     ]
+    },
+    {
+     "id": "W1966871771",
+     "year": 2013,
+     "title": "Design and simulation of novel adder/subtractors on quantum-dot cellular automata: Radical departure from Boolean logic circuits",
+     "topic": "Quantum-Dot Cellular Automata",
+     "field": "Computer Science",
+     "keywords": [
+      "quantum-dot cellular automata",
+      "decimal arithmetic",
+      "decimal to binary conversion",
+      "error detection",
+      "delay elements"
+     ]
+    },
+    {
+     "id": "W1968508709",
+     "year": 2005,
+     "title": "Cellular automata models of road traffic",
+     "topic": "Traffic control and management",
+     "field": "Engineering",
+     "keywords": [
+      "microscopic traffic models",
+      "cellular automata",
+      "time-space diagram",
+      "phase space diagrams",
+      "multi-lane traffic"
+     ]
+    },
+    {
+     "id": "W2103879953",
+     "year": 2004,
+     "title": "Split Current Quantum-Dot Cellular Automata—Modeling and Simulation",
+     "topic": "Quantum-Dot Cellular Automata",
+     "field": "Computer Science",
+     "keywords": [
+      "quantum-dot cellular automata",
+      "resonant tunneling",
+      "quantum wells",
+      "current polarization",
+      "clocking"
+     ]
+    },
+    {
+     "id": "W1614782141",
+     "year": 2014,
+     "title": "Experimental Analysis of Two-Dimensional Pedestrian Flow in Front of the Bottleneck",
+     "topic": "Evacuation and Crowd Dynamics",
+     "field": "Engineering",
+     "keywords": [
+      "pedestrian flow",
+      "bottlenecks",
+      "phase transitions",
+      "crowd behavior",
+      "crowd evacuation"
+     ]
+    },
+    {
+     "id": "W2120878098",
+     "year": 2004,
+     "title": "Simulating wildfire spreading processes in a spatially heterogeneous landscapes using an improved cellular automaton model",
+     "topic": "Fire effects on ecosystems",
+     "field": "Environmental Science",
+     "keywords": [
+      "cellular automata model",
+      "hexagonal tessellation",
+      "wildfire management",
+      "fire spread simulation",
+      "Gansu Province"
+     ]
+    },
+    {
+     "id": "W4410616587",
+     "year": 2025,
+     "title": "Optimal simulation of future restoration and protection spatial for mangroves and assessment of disaster prevention and mitigation functions with SDG13.1",
+     "topic": "Coastal wetland ecosystem dynamics",
+     "field": "Environmental Science",
+     "keywords": [
+      "mangroves",
+      "mangrove restoration",
+      "mangrove conservation",
+      "disaster risk reduction",
+      "artificial neural networks"
+     ]
+    },
+    {
+     "id": "W2171293163",
+     "year": 2016,
+     "title": "Multi-scale integrated cellular modelling for the study of urban change phenomena",
+     "topic": "Land Use and Ecosystem Services",
+     "field": "Environmental Science",
+     "keywords": [
+      "land use change",
+      "urban transformation",
+      "accessibility (transport and spatial geography)",
+      "multiscale modeling",
+      "neighbourhood definition"
+     ]
+    },
+    {
+     "id": "W2581199119",
+     "year": 2017,
+     "title": "Strengths and Limitations of Cellular-Automata Models and SOTL for the Realistic Representing of Traffic Flow",
+     "topic": "Traffic control and management",
+     "field": "Engineering",
+     "keywords": [
+      "cellular automata model",
+      "traffic flow modeling",
+      "heavy traffic",
+      "traffic control systems",
+      "road planning"
+     ]
+    },
+    {
+     "id": "W4220716679",
+     "year": 2022,
+     "title": "Simulating Future LUCC by Coupling Climate Change and Human Effects Based on Multi-Phase Remote Sensing Data",
+     "topic": "Land Use and Ecosystem Services",
+     "field": "Environmental Science",
+     "keywords": [
+      "land use and land cover change",
+      "future land use simulation",
+      "subtropical forest",
+      "forest dynamics",
+      "climate change impacts"
+     ]
+    },
+    {
+     "id": "W4378072715",
+     "year": 2023,
+     "title": "EINCASM: Emergent Intelligence in Neural Cellular Automaton Slime Molds",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "emergent intelligence",
+      "slime molds",
+      "neural cellular automata",
+      "NEAT",
+      "evolutionary robotics"
+     ]
+    },
+    {
+     "id": "W2040077556",
+     "year": 2009,
+     "title": "A simple linearization of the self-shrinking generator by means of cellular automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "self-shrinking generator",
+      "cellular automata",
+      "linearization",
+      "keystream generation",
+      "stream ciphers"
+     ]
+    }
+   ]
+  }
+ },
+ "(\"cellular automata\" OR \"cellular automaton\" OR \"self-reproducing automata\" OR \"lattice gas automata\" OR (\"game of life\" AND (Conway OR cellular OR automaton))) NOT (\"quantum-dot cellular automata\" OR \"quantum-dot cellular automaton\" OR \"quantum dot cellular automata\")": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has ((stemmed \"cellular automata\" OR stemmed \"cellular automaton\" OR stemmed \"lattice gas automata\" OR stemmed \"self-reproducing automata\" OR (stemmed \"game of life\" AND (Conway OR automaton OR cellular))) NOT (stemmed \"quantum dot cellular automata\" OR stemmed \"quantum-dot cellular automata\" OR stemmed \"quantum-dot cellular automaton\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1944944714",
+     "year": 1978,
+     "title": "On Some Dynamical Properties of Finite Cellular Automaton",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "global function",
+      "bijectivity",
+      "dynamic characteristics"
+     ]
+    },
+    {
+     "id": "W2066390752",
+     "year": 1970,
+     "title": "Land Use Change Prediction In Dhaka City Using Gis Aided Markov Chain Modeling",
+     "topic": "Remote Sensing and Land Use",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "land use change",
+      "Dhaka",
+      "land use and land cover change",
+      "unplanned urbanization",
+      "future land use scenarios"
+     ]
+    },
+    {
+     "id": "W2030378442",
+     "year": 1966,
+     "title": "The Circus Movement (Entrapped Circuit Wave) Hypothesis and Atrial Flutter",
+     "topic": "Cardiac Arrhythmias and Treatments",
+     "field": "Medicine",
+     "keywords": [
+      "atrial flutter",
+      "cardiac arrhythmia mechanisms",
+      "scyphomedusae",
+      "nerve conduction",
+      "atrial fibrillation"
+     ]
+    },
+    {
+     "id": "W2091618015",
+     "year": 1976,
+     "title": "Cellular automata synchronization",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "network synchronization",
+      "flower graph",
+      "synchronization time",
+      "lower bounds"
+     ]
+    },
+    {
+     "id": "W2073893562",
+     "year": 1975,
+     "title": "Logic, biology and automata-some historical reflections",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "automata theory",
+      "inductive logic",
+      "formal languages",
+      "Leibniz",
+      "Charles Sanders Peirce"
+     ]
+    },
+    {
+     "id": "W2997854913",
+     "year": 1976,
+     "title": "Cellular automata synchronization",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "network synchronization",
+      "flower graph",
+      "synchronization time",
+      "lower bounds"
+     ]
+    },
+    {
+     "id": "W1999850487",
+     "year": 1973,
+     "title": "Realization of mappings by cellular automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "mapping"
+     ]
+    },
+    {
+     "id": "W2397614691",
+     "year": 1968,
+     "title": "Self-reproducing automata.",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "self-reproducing automata",
+      "self-replication",
+      "automata theory",
+      "automata construction",
+      "systems science"
+     ]
+    },
+    {
+     "id": "W98270948",
+     "year": 1977,
+     "title": "Cellular Automata Mechanics.",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata"
+     ]
+    },
+    {
+     "id": "W1973323047",
+     "year": 1970,
+     "title": "Patterns and algorithms",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "quadratic lattices",
+      "production rules",
+      "algebraic structures",
+      "periodic patterns",
+      "cellular automata"
+     ]
+    },
+    {
+     "id": "W2037160344",
+     "year": 1977,
+     "title": "Stable states of probabilistic cellular automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "probabilistic cellular automata",
+      "steady state",
+      "steady state stability",
+      "trees",
+      "countable graphs"
+     ]
+    },
+    {
+     "id": "W4235247621",
+     "year": 1976,
+     "title": "Crystal Symmetry",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "crystal symmetry",
+      "cellular automata",
+      "crystal growth",
+      "reproduction",
+      "evolution"
+     ]
+    },
+    {
+     "id": "W2165908895",
+     "year": 1972,
+     "title": "Essays on Cellular Automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata"
+     ]
+    },
+    {
+     "id": "W1985877122",
+     "year": 1970,
+     "title": "Cellular automata and formal languages",
+     "topic": "semigroups and automata theory",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "formal languages",
+      "linear bounded automata",
+      "context-free languages",
+      "computational complexity"
+     ]
+    },
+    {
+     "id": "W7132512721",
+     "year": 1976,
+     "title": "The parallelism principle: speeding up the cellular automata synchronization",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "firing squad synchronization problem",
+      "synchronization time",
+      "symmetry"
+     ]
+    },
+    {
+     "id": "W1975631682",
+     "year": 1976,
+     "title": "ON A SIMPLE COMBINATORIAL STRUCTURE SUFFICIENT FOR SYBLYING NONTRIVIAL SELF-REPRODUCTION",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "self-replication",
+      "self-organization",
+      "cellular automata",
+      "John von Neumann",
+      "formal systems"
+     ]
+    },
+    {
+     "id": "W2095121214",
+     "year": 1966,
+     "title": "The Floating Random Walk and Its Application to Monte Carlo Solutions of Heat Equations",
+     "topic": "Markov Chains and Monte Carlo Methods",
+     "field": "Mathematics",
+     "keywords": [
+      "heat equation",
+      "Monte Carlo methods",
+      "random walks",
+      "boundary value problems",
+      "numerical solution of partial differential equations"
+     ]
+    },
+    {
+     "id": "W564958102",
+     "year": 1978,
+     "title": "LEARNING RECOGNITION SYSTEM BY CELLULAR AUTOMATON ARRAY",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "pattern recognition",
+      "associative memory",
+      "artificial neural networks"
+     ]
+    },
+    {
+     "id": "W1965735436",
+     "year": 1976,
+     "title": "“Real-time” equivalence of cellular automata and linear-bounded automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "linear bounded automata",
+      "computational equivalence",
+      "real-time simulation",
+      "one-dimensional cellular automata",
+      "simulation complexity"
+     ]
+    },
+    {
+     "id": "W2050542055",
+     "year": 1975,
+     "title": "On the ergodic theory of cellular automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "ergodic theory",
+      "measure-preserving transformations",
+      "ergodicity",
+      "probability spaces"
+     ]
+    },
+    {
+     "id": "W1975368934",
+     "year": 1973,
+     "title": "The constructibility of a configuration in a cellular automaton",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "quiescence",
+      "undecidability",
+      "decidability"
+     ]
+    },
+    {
+     "id": "W4231482925",
+     "year": 1975,
+     "title": "Confusion in the Garden of Eden",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "finite configurations"
+     ]
+    },
+    {
+     "id": "W2402828287",
+     "year": 1977,
+     "title": "A new application is proposed for yon Neumann cellular automata, in which automata are placed in the cells of the space, simulating the behavior of real biological cells, in particular, muscular ones.",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "muscle cells"
+     ]
+    },
+    {
+     "id": "W3164087905",
+     "year": 1964,
+     "title": "UNIVERSALITY IN THE VON NEUMANN CELLULAR MODEL",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "universality",
+      "self-replication",
+      "universal constructions",
+      "universal computation",
+      "self-replicating machines"
+     ]
+    },
+    {
+     "id": "W1690029337",
+     "year": 1971,
+     "title": "INFORMATION PROCESSING AND TRANSMISSION IN CELLULAR AUTOMATA",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "information processing",
+      "information transmission",
+      "discrete dynamical systems",
+      "collective behavior"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has ((stemmed \"cellular automata\" OR stemmed \"cellular automaton\" OR stemmed \"lattice gas automata\" OR stemmed \"self-reproducing automata\" OR (stemmed \"game of life\" AND (Conway OR automaton OR cellular))) NOT (stemmed \"quantum dot cellular automata\" OR stemmed \"quantum-dot cellular automata\" OR stemmed \"quantum-dot cellular automaton\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2485768697",
+     "year": 1998,
+     "title": "Appendix B: Minimum cost maximum length cellular automata for n = 100",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "m-sequences",
+      "minimum cost",
+      "de Bruijn sequences"
+     ]
+    },
+    {
+     "id": "W23514015",
+     "year": 1993,
+     "title": "Ecological Interactions in Patchy Environments: From Patch-Occupancy Models to Cellular Automata",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "cellular automata",
+      "patch occupancy model",
+      "spatially explicit population model",
+      "competition model",
+      "reaction-diffusion systems"
+     ]
+    },
+    {
+     "id": "W7135910852",
+     "year": 1997,
+     "title": "Phase Transitions in an Elementary Probabilistic Cellular Automaton",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "probabilistic cellular automata",
+      "phase transitions",
+      "elementary cellular automata",
+      "stochastic dynamics"
+     ]
+    },
+    {
+     "id": "W180695524",
+     "year": 1999,
+     "title": "A Method for Designing a Deterministic Test Pattern Generator Based on Cellular Automata",
+     "topic": "VLSI and Analog Circuit Testing",
+     "field": "Computer Science",
+     "keywords": [
+      "test pattern generator",
+      "cellular automata",
+      "built-in self-test",
+      "test time reduction",
+      "matrix representation"
+     ]
+    },
+    {
+     "id": "W2073675506",
+     "year": 1999,
+     "title": "Structure of the Invertible CA Transformations Group",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "automorphism groups",
+      "group structure",
+      "semidirect products",
+      "cyclic groups"
+     ]
+    },
+    {
+     "id": "W2150747856",
+     "year": 1997,
+     "title": "Automaticity of double sequences generated by one-dimensional linear cellular automata",
+     "topic": "semigroups and automata theory",
+     "field": "Computer Science",
+     "keywords": [
+      "double sequences",
+      "linear cellular automata",
+      "one-dimensional cellular automata",
+      "automaticity"
+     ]
+    },
+    {
+     "id": "W2066586653",
+     "year": 1996,
+     "title": "Qualitative process modeling of cell-cell-pathogen interactions in the immune system",
+     "topic": "Artificial Immune Systems Applications",
+     "field": "Engineering",
+     "keywords": [
+      "qualitative process theory",
+      "immune system",
+      "primary immune response",
+      "bacterial infection",
+      "viral infection"
+     ]
+    },
+    {
+     "id": "W2287131063",
+     "year": 1988,
+     "title": "USE OF THE LATTICE BOLTZMANN TO SIMULATE LATTICE-GAS AUTOMATA",
+     "topic": "Lattice Boltzmann Simulation Studies",
+     "field": "Engineering",
+     "keywords": [
+      "lattice Boltzmann method",
+      "lattice gas automata",
+      "hydrodynamic modeling",
+      "kinetic theory of gases"
+     ]
+    },
+    {
+     "id": "W818044014",
+     "year": 1996,
+     "title": "Cellular automata and mesoscopic scales",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "mesoscopic scale",
+      "mesoscale modeling"
+     ]
+    },
+    {
+     "id": "W29127030",
+     "year": 1997,
+     "title": "Additive Cellular Automata: Theory and Applications",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "additive cellular automata",
+      "cellular automata",
+      "linear cellular automata",
+      "finite fields",
+      "linear feedback shift registers"
+     ]
+    },
+    {
+     "id": "W2078559078",
+     "year": 1995,
+     "title": "DYNAMICS FOR A FUNDAMENTAL PROBLEM OF BIOLOGICAL INFORMATION PROCESSING",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "asynchronous cellular automata",
+      "biological information processing",
+      "global dynamics",
+      "attractors",
+      "entropy reduction"
+     ]
+    },
+    {
+     "id": "W968305593",
+     "year": 1996,
+     "title": "Multilayered cellular automata in modeling biological systems",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "reaction-diffusion processes",
+      "mathematical biology"
+     ]
+    },
+    {
+     "id": "W2249490572",
+     "year": 1999,
+     "title": "Some Properties of Maximum Length Cellular Automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "m-sequences",
+      "linear feedback shift registers",
+      "finite fields",
+      "primitive polynomials"
+     ]
+    },
+    {
+     "id": "W2001385603",
+     "year": 1981,
+     "title": "Synchronous to asynchronous transformation of polyautomata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "asynchronous cellular automata",
+      "parallel computing",
+      "asynchronous computation"
+     ]
+    },
+    {
+     "id": "W2081238271",
+     "year": 1996,
+     "title": "Microscopic theory for long-range spatial correlations in lattice gas automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "lattice gas automata",
+      "long-range spatial correlations",
+      "power-law decay",
+      "collision rules",
+      "conserved densities"
+     ]
+    },
+    {
+     "id": "W1988412343",
+     "year": 1996,
+     "title": "A Simple Model of Recurrent Epidemics",
+     "topic": "Mathematical and Theoretical Epidemiology and Ecology Models",
+     "field": "Medicine",
+     "keywords": [
+      "recurrent epidemics",
+      "cellular automata",
+      "disease spreading",
+      "temporal oscillations",
+      "steady state"
+     ]
+    },
+    {
+     "id": "W2112592056",
+     "year": 1999,
+     "title": "Numerical simulation of macroscopic traffic equations",
+     "topic": "Traffic control and management",
+     "field": "Engineering",
+     "keywords": [
+      "macroscopic traffic flow",
+      "traffic simulation",
+      "partial differential equations",
+      "explicit finite difference method",
+      "numerical stability"
+     ]
+    },
+    {
+     "id": "W3088358729",
+     "year": 1997,
+     "title": "Structure and Dynamics of Cellular Automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "cellular automata dynamics"
+     ]
+    },
+    {
+     "id": "W136975655",
+     "year": 1991,
+     "title": "Randomized Automata for Isotropic Modelling of two- and Three-Dimensional Waves And Spatiotemporal Chaos in Excitable Media",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "excitable media",
+      "wave propagation",
+      "spatiotemporal chaos",
+      "two-dimensional waves"
+     ]
+    },
+    {
+     "id": "W1985364421",
+     "year": 1999,
+     "title": "Comparison of a cellular automata network and an individual-based model for the simulation of forest dynamics",
+     "topic": "Forest ecology and management",
+     "field": "Environmental Science",
+     "keywords": [
+      "forest dynamics",
+      "agent-based modeling",
+      "spatialization",
+      "model comparison",
+      "spatiotemporal dynamics"
+     ]
+    },
+    {
+     "id": "W1998240989",
+     "year": 1995,
+     "title": "Critical edge between frozen extinction and chaotic life",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "Game of Life",
+      "cellular automata",
+      "critical behavior",
+      "irreversible phase transition",
+      "dynamical exponent"
+     ]
+    },
+    {
+     "id": "W2781848108",
+     "year": 1990,
+     "title": "Applications of nonlinear dynamics to information processing",
+     "topic": "Chaos control and synchronization",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "nonlinear time series",
+      "chaotic systems",
+      "noise reduction",
+      "chaotic maps",
+      "one-dimensional cellular automata"
+     ]
+    },
+    {
+     "id": "W2056191405",
+     "year": 1999,
+     "title": "Analysis of earthquakes based on a dissipative cellular-automata model",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "earthquake modeling",
+      "cellular automata",
+      "dissipative systems",
+      "strain energy dissipation",
+      "critical phenomena"
+     ]
+    },
+    {
+     "id": "W1800646744",
+     "year": 1997,
+     "title": "Designing evolware by cellular programming",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "non-uniform cellular automata",
+      "coevolution",
+      "ubiquitous computing",
+      "synchronization"
+     ]
+    },
+    {
+     "id": "W2093234790",
+     "year": 1989,
+     "title": "Extension of cellular automata to neural computation: theory and applications",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "neural computation",
+      "Hopfield neural network",
+      "pattern recognition"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has ((stemmed \"cellular automata\" OR stemmed \"cellular automaton\" OR stemmed \"lattice gas automata\" OR stemmed \"self-reproducing automata\" OR (stemmed \"game of life\" AND (Conway OR automaton OR cellular))) NOT (stemmed \"quantum dot cellular automata\" OR stemmed \"quantum-dot cellular automata\" OR stemmed \"quantum-dot cellular automaton\"));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2086559315",
+     "year": 2007,
+     "title": "Cellular automata modeling of fire spread in built-up areas—A tool to aid community-based planning for disaster mitigation",
+     "topic": "Fire dynamics and safety research",
+     "field": "Engineering",
+     "keywords": [
+      "fire spread modeling",
+      "cellular automata",
+      "built-up areas",
+      "community-based planning",
+      "disaster mitigation"
+     ]
+    },
+    {
+     "id": "W2375702221",
+     "year": 2006,
+     "title": "Brittle analysis of electric power system based on self-organized criticality theory",
+     "topic": "Power System Optimization and Stability",
+     "field": "Engineering",
+     "keywords": [
+      "self-organized criticality",
+      "cellular automata",
+      "loading conditions",
+      "power system stability",
+      "small perturbations"
+     ]
+    },
+    {
+     "id": "W3097922715",
+     "year": 2020,
+     "title": "Three-dimensional rotation-symmetric number-conserving cellular automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "rotational symmetry",
+      "particle number conservation",
+      "von Neumann neighborhood",
+      "three-dimensional cellular automata"
+     ]
+    },
+    {
+     "id": "W2354202508",
+     "year": 2012,
+     "title": "Modeling Passengers' Orderly and Disorderly Boarding Behavior in a Transit System",
+     "topic": "Traffic control and management",
+     "field": "Engineering",
+     "keywords": [
+      "cellular automata model",
+      "traffic jam formation",
+      "bus stop location",
+      "passenger distribution"
+     ]
+    },
+    {
+     "id": "W2078942416",
+     "year": 2012,
+     "title": "A Study on Sequence Generation Powers of Small Cellular Automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "sequence generation"
+     ]
+    },
+    {
+     "id": "W7203733898",
+     "year": 2026,
+     "title": "久那斗 Kunato Core Ver.5.0.0: Ontological Admission, Typed Representation Transport, and Effective-Structure Validation",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "ontological commitment",
+      "empirical adequacy",
+      "model identifiability",
+      "inverse problems",
+      "coarse-graining"
+     ]
+    },
+    {
+     "id": "W1409426132",
+     "year": 2014,
+     "title": "Gaps on the flow of the simplified path-preference cellular automaton model",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "RNA polymerase II",
+      "transcription",
+      "traffic flow modeling",
+      "exact analysis",
+      "phase shift"
+     ]
+    },
+    {
+     "id": "W628232976",
+     "year": 2012,
+     "title": "Geospatial Techniques in Urban Planning",
+     "topic": "3D Modeling in Geospatial Applications",
+     "field": "Engineering",
+     "keywords": [
+      "geotechnologies",
+      "urban planning",
+      "geographic information systems",
+      "virtual reality",
+      "cellular automata"
+     ]
+    },
+    {
+     "id": "W273334921",
+     "year": 2010,
+     "title": "A pin-on-disc study of automotive disc brake materials focusing on airborne wear particles",
+     "topic": "Brake Systems and Friction Analysis",
+     "field": "Engineering",
+     "keywords": [
+      "disc brakes",
+      "brake pad materials",
+      "field testing",
+      "finite element wear simulation",
+      "cellular automata model"
+     ]
+    },
+    {
+     "id": "W7207659575",
+     "year": 2026,
+     "title": "A Review of Meltpool Dynamics and Grain Evolution in Inconel Alloys Produced by Laser Powder Bed Fusion",
+     "topic": "Additive Manufacturing Materials and Processes",
+     "field": "Engineering",
+     "keywords": [
+      "laser powder bed fusion",
+      "Inconel 625",
+      "Inconel 718",
+      "Inconel 738",
+      "melt pool dynamics"
+     ]
+    },
+    {
+     "id": "W2506054223",
+     "year": 2004,
+     "title": "The Argument against Physicalism",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "physicalism",
+      "logical consequence",
+      "cellular automata",
+      "Conway's Game of Life",
+      "mind-body problem"
+     ]
+    },
+    {
+     "id": "W4393241411",
+     "year": 2024,
+     "title": "What Is Artificial Life Today, and Where Should It Go?",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "concept of life",
+      "digital evolution",
+      "philosophy of biology"
+     ]
+    },
+    {
+     "id": "W2749826286",
+     "year": 2017,
+     "title": "Effect of Temperature and Fluid Flow on Dendrite Growth During Solidification of Al-3 Wt Pct Cu Alloy by the Two-Dimensional Cellular Automaton Method",
+     "topic": "Solidification and crystal growth phenomena",
+     "field": "Materials Science",
+     "keywords": [
+      "dendritic growth",
+      "Al-Cu alloy",
+      "solidification",
+      "cellular automata",
+      "fluid flow"
+     ]
+    },
+    {
+     "id": "W1968508709",
+     "year": 2005,
+     "title": "Cellular automata models of road traffic",
+     "topic": "Traffic control and management",
+     "field": "Engineering",
+     "keywords": [
+      "microscopic traffic models",
+      "cellular automata",
+      "time-space diagram",
+      "phase space diagrams",
+      "multi-lane traffic"
+     ]
+    },
+    {
+     "id": "W1614782141",
+     "year": 2014,
+     "title": "Experimental Analysis of Two-Dimensional Pedestrian Flow in Front of the Bottleneck",
+     "topic": "Evacuation and Crowd Dynamics",
+     "field": "Engineering",
+     "keywords": [
+      "pedestrian flow",
+      "bottlenecks",
+      "phase transitions",
+      "crowd behavior",
+      "crowd evacuation"
+     ]
+    },
+    {
+     "id": "W2120878098",
+     "year": 2004,
+     "title": "Simulating wildfire spreading processes in a spatially heterogeneous landscapes using an improved cellular automaton model",
+     "topic": "Fire effects on ecosystems",
+     "field": "Environmental Science",
+     "keywords": [
+      "cellular automata model",
+      "hexagonal tessellation",
+      "wildfire management",
+      "fire spread simulation",
+      "Gansu Province"
+     ]
+    },
+    {
+     "id": "W4410616587",
+     "year": 2025,
+     "title": "Optimal simulation of future restoration and protection spatial for mangroves and assessment of disaster prevention and mitigation functions with SDG13.1",
+     "topic": "Coastal wetland ecosystem dynamics",
+     "field": "Environmental Science",
+     "keywords": [
+      "mangroves",
+      "mangrove restoration",
+      "mangrove conservation",
+      "disaster risk reduction",
+      "artificial neural networks"
+     ]
+    },
+    {
+     "id": "W2171293163",
+     "year": 2016,
+     "title": "Multi-scale integrated cellular modelling for the study of urban change phenomena",
+     "topic": "Land Use and Ecosystem Services",
+     "field": "Environmental Science",
+     "keywords": [
+      "land use change",
+      "urban transformation",
+      "accessibility (transport and spatial geography)",
+      "multiscale modeling",
+      "neighbourhood definition"
+     ]
+    },
+    {
+     "id": "W2581199119",
+     "year": 2017,
+     "title": "Strengths and Limitations of Cellular-Automata Models and SOTL for the Realistic Representing of Traffic Flow",
+     "topic": "Traffic control and management",
+     "field": "Engineering",
+     "keywords": [
+      "cellular automata model",
+      "traffic flow modeling",
+      "heavy traffic",
+      "traffic control systems",
+      "road planning"
+     ]
+    },
+    {
+     "id": "W4220716679",
+     "year": 2022,
+     "title": "Simulating Future LUCC by Coupling Climate Change and Human Effects Based on Multi-Phase Remote Sensing Data",
+     "topic": "Land Use and Ecosystem Services",
+     "field": "Environmental Science",
+     "keywords": [
+      "land use and land cover change",
+      "future land use simulation",
+      "subtropical forest",
+      "forest dynamics",
+      "climate change impacts"
+     ]
+    },
+    {
+     "id": "W4378072715",
+     "year": 2023,
+     "title": "EINCASM: Emergent Intelligence in Neural Cellular Automaton Slime Molds",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "emergent intelligence",
+      "slime molds",
+      "neural cellular automata",
+      "NEAT",
+      "evolutionary robotics"
+     ]
+    },
+    {
+     "id": "W2040077556",
+     "year": 2009,
+     "title": "A simple linearization of the self-shrinking generator by means of cellular automata",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "self-shrinking generator",
+      "cellular automata",
+      "linearization",
+      "keystream generation",
+      "stream ciphers"
+     ]
+    },
+    {
+     "id": "W4308264970",
+     "year": 2022,
+     "title": "Prediksi Perubahan Tutupan Lahan di Kecamatan Sirimau, Kota Ambon Menggunakan Celular Automata- Markov Chain",
+     "topic": "Land Use and Ecosystem Services",
+     "field": "Environmental Science",
+     "keywords": [
+      "land cover change",
+      "land cover prediction",
+      "cellular automata-Markov model",
+      "Ambon City",
+      "residential land expansion"
+     ]
+    },
+    {
+     "id": "W2975217522",
+     "year": 2019,
+     "title": "Cellular automaton modelling for the deflection of columnar grains of high-carbon steel with melt flow",
+     "topic": "Solidification and crystal growth phenomena",
+     "field": "Materials Science",
+     "keywords": [
+      "high-carbon steel",
+      "melt flow",
+      "grain growth",
+      "melt undercooling",
+      "flow velocity"
+     ]
+    },
+    {
+     "id": "W1998203827",
+     "year": 2004,
+     "title": "Cellular Automata Approach to Durability Analysis of Concrete Structures in Aggressive Environments",
+     "topic": "Concrete Corrosion and Durability",
+     "field": "Engineering",
+     "keywords": [
+      "concrete durability",
+      "aggressive environments",
+      "cellular automata",
+      "mass diffusion",
+      "material degradation"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,3211 @@
+{
+ "institutions": [
+  {
+   "name": "Biological Computer Laboratory (BCL), University of Illinois",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 1,
+     "share": 0.5
+    },
+    {
+     "id": 13,
+     "share": 0.5
+    }
+   ],
+   "founded": 1958,
+   "closed": 1976,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Biological_Computer_Laboratory",
+    "https://ece.illinois.edu/news/2472"
+   ],
+   "confidence": "high",
+   "note": "Founded 1 Jan 1958 by Heinz von Foerster. Closing year varies by source: Wikipedia 1974 (funding), ECE Illinois 1975 (closed after von Foerster's retirement in 1975); the Mueller & Mueller history is subtitled 1958-1976. 1976 used. Shares: first-order cybernetics (bionics, self-organising systems conferences) and the birthplace of second-order cybernetics from the late 1960s."
+  },
+  {
+   "name": "American Society for Cybernetics (ASC)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 1,
+     "share": 0.4
+    },
+    {
+     "id": 13,
+     "share": 0.6
+    }
+   ],
+   "founded": 1964,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/American_Society_for_Cybernetics",
+    "https://asc-cybernetics.org/foundations/timeline.htm"
+   ],
+   "confidence": "high",
+   "note": "Founded 1964 in Washington DC, McCulloch first president. Annual symposia from 1967 (Mead's 'Cybernetics of Cybernetics' at the first). Share weighted to second-order cybernetics because from the late 1960s/1970s the ASC became its home (von Foerster, Pask, Glanville)."
+  },
+  {
+   "name": "Ratio Club",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 1,
+     "share": 1.0
+    }
+   ],
+   "founded": 1949,
+   "closed": 1958,
+   "country": "GB",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ratio_Club"
+   ],
+   "confidence": "high",
+   "note": "Informal British dining club of cyberneticians (Ashby, Grey Walter, Turing, MacKay, Uttley), 1949-1958. Kind 'society' is the nearest fit."
+  },
+  {
+   "name": "Cybernetics Society (UK)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 1,
+     "share": 1.0
+    }
+   ],
+   "founded": 1968,
+   "closed": null,
+   "country": "GB",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://cybsoc.org/",
+    "https://en.wikipedia.org/wiki/Cybernetics_Society"
+   ],
+   "confidence": "high",
+   "note": "Founded 1968 at King's College London. Kybernetes its official journal since 2010; publishes Enacting Cybernetics from 2023."
+  },
+  {
+   "name": "International Association for Cybernetics (Association Internationale de Cybernetique), Namur",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 1,
+     "share": 1.0
+    }
+   ],
+   "founded": 1957,
+   "closed": 1998,
+   "country": "BE",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://pespmc1.vub.ac.be/IAC.html",
+    "https://en.wikipedia.org/wiki/First_International_Congress_on_Cybernetics"
+   ],
+   "confidence": "medium",
+   "note": "Incorporated 6 Jan 1957 after the First International Congress on Cybernetics (Namur, June 1956); ran the Namur congresses (14 by 1994) and the review Cybernetica. Closing year is NOT a verified dissolution: 1998 is the last activity seen (a 15th Namur congress announced in Kybernetes 1998); later activity unverified."
+  },
+  {
+   "name": "World Organisation of Systems and Cybernetics (WOSC)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 1,
+     "share": 0.5
+    },
+    {
+     "id": 4,
+     "share": 0.25
+    },
+    {
+     "id": 5,
+     "share": 0.25
+    }
+   ],
+   "founded": 1969,
+   "closed": null,
+   "country": "GB",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.asvsa.org/world-organizations-of-systems-and-cybernetics/",
+    "https://www.emerald.com/insight/content/doi/10.1108/k.2001.06730iaa.001/full/html"
+   ],
+   "confidence": "medium",
+   "note": "Founded 1969 by John Rose, first as the World Organisation of General Systems; triennial congresses (19th in 2024); Kybernetes its house journal. Shares: cybernetics first, general systems by origin."
+  },
+  {
+   "name": "Austrian Society for Cybernetic Studies (OSGK)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 1,
+     "share": 0.7
+    },
+    {
+     "id": 4,
+     "share": 0.3
+    }
+   ],
+   "founded": 1969,
+   "closed": null,
+   "country": "AT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.ofai.at/10th_anniversary/index",
+    "https://osgk.ac.at/emcsr/emprevious.html"
+   ],
+   "confidence": "medium",
+   "note": "Founded 1969 in Vienna (OFAI anniversary page); organised the biennial EMCSR 1972-2010; its research institute OFAI (from 1984) turned to artificial intelligence."
+  },
+  {
+   "name": "European Meetings on Cybernetics and Systems Research (EMCSR)",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 1,
+     "share": 0.4
+    },
+    {
+     "id": 4,
+     "share": 0.3
+    },
+    {
+     "id": 5,
+     "share": 0.3
+    }
+   ],
+   "founded": 1972,
+   "closed": null,
+   "country": "AT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://osgk.ac.at/emcsr/emprevious.html",
+    "https://www.bcsss.org/2011/european-meetings-on-cybernetics-and-systems-research-emcsr-to-be-organised-by-the-bertalanffy-center/"
+   ],
+   "confidence": "high",
+   "note": "Biennial in Vienna 1972-2010 under OSGK (Trappl), 20 meetings; organised by the Bertalanffy Center from 2012 ('emcsr avantgarde' from 2016)."
+  },
+  {
+   "name": "Glushkov Institute of Cybernetics, Kyiv",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 1,
+     "share": 1.0
+    }
+   ],
+   "founded": 1962,
+   "closed": null,
+   "country": "UA",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.encyclopediaofukraine.com/pages%5CI%5CN%5CInstituteofCyberneticsoftheNationalAcademyofSciencesofUkraine.htm"
+   ],
+   "confidence": "medium",
+   "note": "Institute of Cybernetics of the Ukrainian Academy of Sciences, 1962, succeeding the Computing Center (1957); Glushkov director 1962-82. Soviet 'kibernetika' was mainly computing, control and systems analysis, so its fit to the Wiener-Macy programme is loose; consider a lower weight."
+  },
+  {
+   "name": "Max Planck Institute for Biological Cybernetics, Tuebingen",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 1,
+     "share": 1.0
+    }
+   ],
+   "founded": 1958,
+   "closed": null,
+   "country": "DE",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.kyb.tuebingen.mpg.de/60587/history",
+    "https://en.wikipedia.org/wiki/Max_Planck_Institute_for_Biological_Cybernetics"
+   ],
+   "confidence": "low",
+   "note": "Cybernetics Research Group (Reichardt, Hassenstein) at the MPI for Biology 1958; independent institute 1968. Dedicated to biological cybernetics in the Reichardt era (systems analysis of insect vision); later generations moved to cognitive neuroscience, fMRI and computational neuroscience. The refocus year could not be verified, so closed is null; recommend counting it only to the end of the founding directors' era or dropping it."
+  },
+  {
+   "name": "Kybernetik (journal), renamed Biological Cybernetics 1975",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 1,
+     "share": 1.0
+    }
+   ],
+   "founded": 1961,
+   "closed": 1975,
+   "country": "DE",
+   "issn": "0023-5946",
+   "publisher": "Springer",
+   "sources": [
+    "https://api.crossref.org/journals/0023-5946"
+   ],
+   "confidence": "medium",
+   "note": "Springer journal of cybernetics 1961-1974 (Crossref); renamed Biological Cybernetics (ISSN 0340-1200) in 1975 and refocused on computational neuroscience, so closed at the rename."
+  },
+  {
+   "name": "Journal of Cybernetics / Cybernetics and Systems",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 1,
+     "share": 0.6
+    },
+    {
+     "id": 4,
+     "share": 0.4
+    }
+   ],
+   "founded": 1971,
+   "closed": null,
+   "country": "US",
+   "issn": "0196-9722",
+   "publisher": "Taylor & Francis",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cybernetics_and_Systems",
+    "https://api.crossref.org/journals/0196-9722",
+    "https://api.crossref.org/journals/0022-0280"
+   ],
+   "confidence": "high",
+   "note": "Established 1971 as Journal of Cybernetics (ISSN 0022-0280), renamed Cybernetics and Systems in 1980 (Crossref: 1971-1980, then 1980-)."
+  },
+  {
+   "name": "Kybernetes",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 1,
+     "share": 0.6
+    },
+    {
+     "id": 4,
+     "share": 0.2
+    },
+    {
+     "id": 5,
+     "share": 0.2
+    }
+   ],
+   "founded": 1971,
+   "closed": null,
+   "country": "GB",
+   "issn": "0368-492X",
+   "publisher": "Emerald",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kybernetes",
+    "https://www.emerald.com/insight/content/doi/10.1108/k.2001.06730iaa.001/full/html",
+    "https://api.crossref.org/journals/0368-492X"
+   ],
+   "confidence": "high",
+   "note": "Founded by John Rose; the 2001 editorial dates volume 1 to 1971, Wikipedia and Crossref to 1972. Journal of WOSC and (since 2010) of the Cybernetics Society."
+  },
+  {
+   "name": "Kibernetika / Cybernetics and Systems Analysis",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 1,
+     "share": 1.0
+    }
+   ],
+   "founded": 1965,
+   "closed": null,
+   "country": "UA",
+   "issn": "1060-0396",
+   "publisher": "Springer (translation)",
+   "sources": [
+    "https://www.encyclopediaofukraine.com/pages%5CI%5CN%5CInstituteofCyberneticsoftheNationalAcademyofSciencesofUkraine.htm",
+    "https://api.crossref.org/journals/1060-0396"
+   ],
+   "confidence": "medium",
+   "note": "Published by the Glushkov Institute from 1965 (as Kibernetika); English translation Cybernetics (ISSN 0011-4235, 1965-1991), then Cybernetics and Systems Analysis. Same loose fit as the institute."
+  },
+  {
+   "name": "Cybernetics & Human Knowing",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 13,
+     "share": 0.7
+    },
+    {
+     "id": 29,
+     "share": 0.3
+    }
+   ],
+   "founded": 1992,
+   "closed": null,
+   "country": "DK",
+   "issn": "0907-0877",
+   "publisher": "Imprint Academic",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cybernetics_and_Human_Knowing",
+    "https://chkjournal.com/"
+   ],
+   "confidence": "high",
+   "note": "'A Journal of Second Order Cybernetics, Autopoiesis & Cybersemiotics', established 1992 (Soren Brier). Carries an ASC column since its first issue. Share to 29 (Autopoiesis & Enactivism, part 2) by its subtitle."
+  },
+  {
+   "name": "Constructivist Foundations",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 13,
+     "share": 0.5
+    },
+    {
+     "id": 29,
+     "share": 0.5
+    }
+   ],
+   "founded": 2005,
+   "closed": null,
+   "country": "BE",
+   "issn": "1782-348X",
+   "publisher": "Alexander Riegler (self-published, Brussels)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Constructivist_Foundations"
+   ],
+   "confidence": "high",
+   "note": "Inaugural issue presented at the 2005 ASC meeting; radical constructivism, second-order cybernetics, enactivism and autopoiesis. Shares split with 29 (part 2)."
+  },
+  {
+   "name": "Heinz von Foerster Conferences, Vienna",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 13,
+     "share": 1.0
+    }
+   ],
+   "founded": 2003,
+   "closed": 2011,
+   "country": "AT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://hvfoerster.univie.ac.at/congress/"
+   ],
+   "confidence": "medium",
+   "note": "Biennial international congresses of the Heinz von Foerster Gesellschaft at the University of Vienna: 2003, 2005, 2007, 2009, 2011 (5th, centenary, with the ASC). Closed is the last edition verified, not a documented end."
+  },
+  {
+   "name": "Society for General Systems Research (SGSR)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 4,
+     "share": 1.0
+    }
+   ],
+   "founded": 1954,
+   "closed": 1988,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.isss.org/history/",
+    "https://en.wikipedia.org/wiki/International_Society_for_the_Systems_Sciences",
+    "https://asc-cybernetics.org/foundations/timeline.htm"
+   ],
+   "confidence": "high",
+   "note": "Conceived 1954 at CASBS Stanford (Bertalanffy, Boulding, Rapoport, Gerard), founding meeting Berkeley Dec 1954 as Society for the Advancement of General Systems Theory; SGSR from 1955/56, AAAS affiliate 1956; International SGSR 1986; renamed ISSS 1988 (closed here, continued as the next entry)."
+  },
+  {
+   "name": "International Society for the Systems Sciences (ISSS)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 5,
+     "share": 0.6
+    },
+    {
+     "id": 4,
+     "share": 0.4
+    }
+   ],
+   "founded": 1988,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.isss.org/history/"
+   ],
+   "confidence": "high",
+   "note": "Renamed from (I)SGSR in 1988 to reflect a broader scope; annual meetings continue. Shares: systems thinking and practice now dominate; general systems by lineage."
+  },
+  {
+   "name": "General Systems (Yearbook of the SGSR)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 4,
+     "share": 1.0
+    }
+   ],
+   "founded": 1956,
+   "closed": 1988,
+   "country": "US",
+   "issn": "0072-0798",
+   "publisher": "Society for General Systems Research",
+   "sources": [
+    "https://en.wikipedia.org/wiki/General_Systems"
+   ],
+   "confidence": "high",
+   "note": "Annual volumes 1-32, 1956-1987 (editors Bertalanffy, Rapoport); thereafter a special issue of Systems Research / SRBS. Closed 1988 as an independent serial."
+  },
+  {
+   "name": "Behavioral Science (journal)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 4,
+     "share": 1.0
+    }
+   ],
+   "founded": 1956,
+   "closed": 1997,
+   "country": "US",
+   "issn": "0005-7940",
+   "publisher": "Mental Health Research Institute / Wiley",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Systems_Research_and_Behavioral_Science",
+    "https://api.crossref.org/journals/0005-7940",
+    "https://en.wikipedia.org/wiki/James_Grier_Miller"
+   ],
+   "confidence": "medium",
+   "note": "Founded by J. G. Miller at the Mental Health Research Institute, Michigan, Jan 1956; journal of the SGSR from 1973 and the ISSS from 1989 (library records via search); merged with Systems Research in 1996/97. Its scope was behavioural science broadly with a general-systems (living systems) core, hence medium."
+  },
+  {
+   "name": "Systems Research / Systems Research and Behavioral Science",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 4,
+     "share": 0.4
+    },
+    {
+     "id": 5,
+     "share": 0.6
+    }
+   ],
+   "founded": 1984,
+   "closed": null,
+   "country": "GB",
+   "issn": "1092-7026",
+   "publisher": "Wiley",
+   "sources": [
+    "https://api.crossref.org/journals/0731-7239",
+    "https://api.crossref.org/journals/1092-7026",
+    "https://en.wikipedia.org/wiki/Systems_Research_and_Behavioral_Science"
+   ],
+   "confidence": "high",
+   "note": "Systems Research 1984-1996 (Crossref; Wikipedia's 1974 is contradicted by the volume numbering, vol. 14 = 1997); merged with Behavioral Science into SRBS from 1997; ISSS journal. ISSN given is SRBS print."
+  },
+  {
+   "name": "International Journal of General Systems",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 4,
+     "share": 1.0
+    }
+   ],
+   "founded": 1974,
+   "closed": null,
+   "country": "GB",
+   "issn": "0308-1079",
+   "publisher": "Taylor & Francis",
+   "sources": [
+    "https://api.crossref.org/journals/0308-1079",
+    "https://coco.binghamton.edu/Systems%20Science%20History.pdf"
+   ],
+   "confidence": "high",
+   "note": "Founded and edited by George Klir from 1974."
+  },
+  {
+   "name": "Mental Health Research Institute, University of Michigan (general-systems era)",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 4,
+     "share": 1.0
+    }
+   ],
+   "founded": 1955,
+   "closed": 1967,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/James_Grier_Miller",
+    "https://en.wikipedia.org/wiki/International_Society_for_the_Systems_Sciences"
+   ],
+   "confidence": "medium",
+   "note": "Founded 1955 by J. G. Miller with Gerard and Rapoport; the SGSR began work there in 1955/56 and Behavioral Science was its journal. Closed at the end of Miller's directorship (1967) as a general-systems centre; the institute continued in neuroscience and was later renamed. The 1967 cut is a judgement, not a documented refocus."
+  },
+  {
+   "name": "International Federation for Systems Research (IFSR)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 4,
+     "share": 0.5
+    },
+    {
+     "id": 5,
+     "share": 0.3
+    },
+    {
+     "id": 1,
+     "share": 0.2
+    }
+   ],
+   "founded": 1980,
+   "closed": null,
+   "country": "AT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.ifsr.org/about/",
+    "https://asc-cybernetics.org/foundations/timeline.htm"
+   ],
+   "confidence": "high",
+   "note": "Federation of systems and cybernetics societies, founded 12 March 1980; Klir first president 1980-84; biannual IFSR Conversations in Austria."
+  },
+  {
+   "name": "Bertalanffy Center for the Study of Systems Science (BCSSS), Vienna",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 4,
+     "share": 0.6
+    },
+    {
+     "id": 5,
+     "share": 0.4
+    }
+   ],
+   "founded": 2004,
+   "closed": null,
+   "country": "AT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.bcsss.org/bertalanffy-archive-for-systems-research-cybernetics/"
+   ],
+   "confidence": "high",
+   "note": "Founded 2004 around the purchase of Bertalanffy's papers; archive opened 2005; organises EMCSR from 2012."
+  },
+  {
+   "name": "Department of Systems Science, SUNY Binghamton",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 4,
+     "share": 1.0
+    }
+   ],
+   "founded": 1976,
+   "closed": 1994,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://coco.binghamton.edu/Systems%20Science%20History.pdf"
+   ],
+   "confidence": "medium",
+   "note": "School of Advanced Technology 1967/68 had a general-systems concentration from 1969 (Klir); departmentalised 1976 with Klir as chair; merged with industrial engineering into SSIE in 1994 (closed here). Source is a personal historical presentation, not an official record."
+  },
+  {
+   "name": "Systems Science PhD Program, Portland State University",
+   "kind": "programme",
+   "programmes": [
+    {
+     "id": 4,
+     "share": 0.6
+    },
+    {
+     "id": 5,
+     "share": 0.4
+    }
+   ],
+   "founded": 1970,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://pdxscholar.library.pdx.edu/sysc_fac/16"
+   ],
+   "confidence": "low",
+   "note": "Launched 1970 as one of PSU's first three doctoral programmes according to the 2014 article 'Four Decades of Systems Science Teaching and Research' (Systems 2:77); the fetched abstract confirms only the four decades, the full text (MDPI) was blocked."
+  },
+  {
+   "name": "Department of Systems Engineering / Department of Systems, Lancaster University",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 5,
+     "share": 1.0
+    }
+   ],
+   "founded": 1965,
+   "closed": 1999,
+   "country": "GB",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gwilym_Jenkins",
+    "https://en.wikipedia.org/wiki/Peter_Checkland",
+    "https://www.fenews.co.uk/fe-voices/a-life-in-systems/"
+   ],
+   "confidence": "medium",
+   "note": "Postgraduate department under Gwilym Jenkins (professor of systems engineering from 1965); Checkland joined 1969 and led the thirty-year action-research programme that produced soft systems methodology. Later the Department of Systems and Information Management. 1999 = 1969 + thirty years is a derived close, not a documented one."
+  },
+  {
+   "name": "Journal of Systems Engineering / Journal of Applied Systems Analysis (Lancaster)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 5,
+     "share": 1.0
+    }
+   ],
+   "founded": 1969,
+   "closed": 1991,
+   "country": "GB",
+   "issn": "0308-9541",
+   "publisher": "Department of Systems, University of Lancaster",
+   "sources": [
+    "https://katalog.bibliothek.kit.edu/bib/109395"
+   ],
+   "confidence": "high",
+   "note": "Department journal: Journal of Systems Engineering 1969-1976, Journal of Applied Systems Analysis vols 5-18, 1976-1991; continued by the European Journal of Information Systems (a refocus, so closed 1991)."
+  },
+  {
+   "name": "Centre for Systems Studies, University of Hull",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 5,
+     "share": 1.0
+    }
+   ],
+   "founded": 1992,
+   "closed": null,
+   "country": "GB",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.systemspractice.org/announcements/30th-anniversary-celebration-hull-centre-systems-studies",
+    "https://en.wikipedia.org/wiki/Gerald_Midgley"
+   ],
+   "confidence": "medium",
+   "note": "Home of critical systems thinking (Jackson, Flood, Midgley); 30th anniversary celebrated Sept 2022, so founded c. 1992 (inferred)."
+  },
+  {
+   "name": "United Kingdom Systems Society (UKSS)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 5,
+     "share": 1.0
+    }
+   ],
+   "founded": 1978,
+   "closed": null,
+   "country": "GB",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://shop.lexisnexis.at/critical-issues-in-systems-theory-and-practice-9780306451003.html",
+    "https://systemsforum.org/"
+   ],
+   "confidence": "medium",
+   "note": "Formed 1978 from the Barford Group (Aston, City, Lancaster, Open University); first conference Hull 1988; active in 2026 (journal Systemist, conferences)."
+  },
+  {
+   "name": "Systems Practice / Systemic Practice and Action Research",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 5,
+     "share": 1.0
+    }
+   ],
+   "founded": 1988,
+   "closed": null,
+   "country": "US",
+   "issn": "1094-429X",
+   "publisher": "Springer",
+   "sources": [
+    "https://api.crossref.org/journals/0894-9859",
+    "https://api.crossref.org/journals/1094-429X"
+   ],
+   "confidence": "high",
+   "note": "Systems Practice 1988-1997, renamed Systemic Practice and Action Research 1998 (Crossref year ranges); the soft/critical systems journal (Flood founding editor)."
+  },
+  {
+   "name": "MIT Center for Organizational Learning",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 5,
+     "share": 1.0
+    }
+   ],
+   "founded": 1991,
+   "closed": 1997,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Society_for_Organizational_Learning"
+   ],
+   "confidence": "medium",
+   "note": "Senge's centre at MIT Sloan, replaced by SoL in 1997; the 1991 start is from SoL's own account as quoted by SourceWatch (page blocked to the fetcher), so medium."
+  },
+  {
+   "name": "Society for Organizational Learning (SoL)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 5,
+     "share": 1.0
+    }
+   ],
+   "founded": 1997,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Society_for_Organizational_Learning"
+   ],
+   "confidence": "medium",
+   "note": "Founded April 1997 by Senge to continue the MIT centre; national SoL communities; published Reflections 1999-2016."
+  },
+  {
+   "name": "MIT System Dynamics Group",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 6,
+     "share": 1.0
+    }
+   ],
+   "founded": 1956,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/System_dynamics",
+    "https://www.systemdynamics.org/history/"
+   ],
+   "confidence": "medium",
+   "note": "Forrester joined MIT Sloan in 1956 and began industrial dynamics there; the field celebrated its 50th anniversary in 2007. The group's formal founding year is not stated in either source."
+  },
+  {
+   "name": "System Dynamics Society",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 6,
+     "share": 1.0
+    }
+   ],
+   "founded": 1983,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.systemdynamics.org/history/",
+    "https://en.wikipedia.org/wiki/System_Dynamics_Society"
+   ],
+   "confidence": "high",
+   "note": "Created by resolution at the July 1983 conference at Chestnut Hill (Forrester first president); members recall 1982 or 1983, incorporation Nov 1985."
+  },
+  {
+   "name": "International System Dynamics Conference",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 6,
+     "share": 1.0
+    }
+   ],
+   "founded": 1976,
+   "closed": null,
+   "country": "INT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.systemdynamics.org/history/",
+    "https://proceedings.systemdynamics.org/1976/proceed/index.html"
+   ],
+   "confidence": "medium",
+   "note": "First international SD conference Geilo, Norway, 1976 (Randers); Toulouse 1975 (Lebel) also claimed as first SD-only meeting; annual under the Society from 1983."
+  },
+  {
+   "name": "System Dynamics Review",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 6,
+     "share": 1.0
+    }
+   ],
+   "founded": 1985,
+   "closed": null,
+   "country": "GB",
+   "issn": "0883-7066",
+   "publisher": "Wiley",
+   "sources": [
+    "https://api.crossref.org/journals/0883-7066"
+   ],
+   "confidence": "high",
+   "note": "Journal of the System Dynamics Society, first volume 1985 (Crossref)."
+  },
+  {
+   "name": "System Dynamics Group, University of Bergen",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 6,
+     "share": 1.0
+    }
+   ],
+   "founded": 1971,
+   "closed": null,
+   "country": "NO",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://systemdynamics.org/from-bergen-to-global-uibs-system-dynamics-group/"
+   ],
+   "confidence": "high",
+   "note": "Founded 1971 by Svein Nordbotten; now in the Department of Geography."
+  },
+  {
+   "name": "International Master's and PhD programme in System Dynamics, Bergen",
+   "kind": "programme",
+   "programmes": [
+    {
+     "id": 6,
+     "share": 1.0
+    }
+   ],
+   "founded": 1995,
+   "closed": null,
+   "country": "NO",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://systemdynamics.org/from-bergen-to-global-uibs-system-dynamics-group/"
+   ],
+   "confidence": "high",
+   "note": "First students autumn 1995."
+  },
+  {
+   "name": "European Master in System Dynamics (EMSD, Erasmus Mundus)",
+   "kind": "programme",
+   "programmes": [
+    {
+     "id": 6,
+     "share": 1.0
+    }
+   ],
+   "founded": 2010,
+   "closed": null,
+   "country": "EU",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://systemdynamics.org/from-bergen-to-global-uibs-system-dynamics-group/"
+   ],
+   "confidence": "high",
+   "note": "Joint Erasmus Mundus master launched 2010 by Bergen with Radboud, Palermo and Lisbon."
+  },
+  {
+   "name": "Department of Social Relations, Harvard",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 14,
+     "share": 1.0
+    }
+   ],
+   "founded": 1946,
+   "closed": 1972,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harvard_Department_of_Social_Relations"
+   ],
+   "confidence": "low",
+   "note": "Interdisciplinary department (sociology, anthropology, psychology) 1946 to about 1972, chaired by Parsons for its first decade and the institutional base of his theory of action and social system. Not dedicated to social systems theory as such; included as Parsons' institutional home, low weight advised."
+  },
+  {
+   "name": "Soziale Systeme. Zeitschrift fuer soziologische Theorie",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 14,
+     "share": 1.0
+    }
+   ],
+   "founded": 1995,
+   "closed": 2024,
+   "country": "DE",
+   "issn": "0948-423X",
+   "publisher": "Leske + Budrich; Lucius & Lucius; De Gruyter",
+   "sources": [
+    "https://de.wikipedia.org/wiki/Soziale_Systeme_(Zeitschrift)",
+    "https://api.crossref.org/journals/0948-423X"
+   ],
+   "confidence": "high",
+   "note": "Luhmannian systems theory journal, 1995 to vol. 29 (2024); possible continuation in English as Social Systems."
+  },
+  {
+   "name": "Niklas Luhmann - Theorie als Passion (Nachlass edition, Bielefeld)",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 14,
+     "share": 1.0
+    }
+   ],
+   "founded": 2015,
+   "closed": null,
+   "country": "DE",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://idw-online.de/de/news610971",
+    "https://www.uni-bielefeld.de/fakultaeten/soziologie/forschung/luhmann-archiv/"
+   ],
+   "confidence": "medium",
+   "note": "Academy-programme project approved Oct 2014, running 16 years from 2015 (to 2030); editing the Zettelkasten and the posthumous writings. A long-term edition project rather than a research institute; consider weight 1."
+  },
+  {
+   "name": "ISA Research Committee on Sociocybernetics (RC51)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 14,
+     "share": 0.4
+    },
+    {
+     "id": 13,
+     "share": 0.4
+    },
+    {
+     "id": 4,
+     "share": 0.2
+    }
+   ],
+   "founded": 1980,
+   "closed": null,
+   "country": "INT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://sociocybernetics.org/about"
+   ],
+   "confidence": "high",
+   "note": "ISA ad hoc group 1980 (Parra-Luna), thematic/working group, revived 1995 (Geyer), Research Committee 1998. Draws on general systems theory, first- and second-order cybernetics and Luhmann's sociology."
+  },
+  {
+   "name": "Journal of Sociocybernetics",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 14,
+     "share": 0.4
+    },
+    {
+     "id": 13,
+     "share": 0.4
+    },
+    {
+     "id": 4,
+     "share": 0.2
+    }
+   ],
+   "founded": 2000,
+   "closed": null,
+   "country": "INT",
+   "issn": "1607-8667",
+   "publisher": "ISA RC51",
+   "sources": [
+    "https://papiro.unizar.es/ojs/index.php/rc51-jos/about"
+   ],
+   "confidence": "high",
+   "note": "Organ of ISA RC51 since vol. 1 (2000)."
+  },
+  {
+   "name": "Luhmann Conference, Inter-University Centre Dubrovnik",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 14,
+     "share": 1.0
+    }
+   ],
+   "founded": 2007,
+   "closed": null,
+   "country": "HR",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://iuc.hr/programme/516",
+    "https://derroth.com/category/dubrovnik/"
+   ],
+   "confidence": "medium",
+   "note": "Social-systems-theory conference at the IUC Dubrovnik in 2007, 2009 and 2011 ('Luhmann in Action'), later annual (Next Society Institute, KSU, from 2020); 2025 at Cambridge, 2026 in Dubrovnik. Continuity 2011-2020 not verified."
+  },
+  {
+   "name": "Antisubmarine Warfare Operations Research Group (ASWORG) / Operations Evaluation Group (OEG)",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 37,
+     "share": 1.0
+    }
+   ],
+   "founded": 1942,
+   "closed": 1962,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.cna.org/about-us/history"
+   ],
+   "confidence": "high",
+   "note": "Formed March/April 1942 under Philip Morse; renamed OEG 1945; merged in 1962 into the Center for Naval Analyses, which broadened beyond operations research (closed here)."
+  },
+  {
+   "name": "RAND Corporation",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 37,
+     "share": 1.0
+    }
+   ],
+   "founded": 1948,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/RAND_Corporation"
+   ],
+   "confidence": "medium",
+   "note": "Project RAND from Dec 1945, incorporated 14 May 1948; the home of systems analysis (Hitch, McKean, Quade). Later a general policy think tank; no documented refocus year, so closed is null, which overstates the programme after the 1970s. Consider closing at 1975 with the dataset or weighting down."
+  },
+  {
+   "name": "Operational Research Club / Operational Research Society (UK)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 37,
+     "share": 1.0
+    }
+   ],
+   "founded": 1948,
+   "closed": null,
+   "country": "GB",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Operational_Research_Society"
+   ],
+   "confidence": "high",
+   "note": "Operational Research Club April 1948, OR Society 1953."
+  },
+  {
+   "name": "Operations Research Society of America (ORSA)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 37,
+     "share": 1.0
+    }
+   ],
+   "founded": 1952,
+   "closed": 1995,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.newswise.com/articles/respected-journal-celebrates-50th-year"
+   ],
+   "confidence": "high",
+   "note": "Formed 26 May 1952 at Arden House; merged with TIMS into INFORMS on 1 Jan 1995."
+  },
+  {
+   "name": "The Institute of Management Sciences (TIMS)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 37,
+     "share": 1.0
+    }
+   ],
+   "founded": 1953,
+   "closed": 1995,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.newswise.com/articles/respected-journal-celebrates-50th-year"
+   ],
+   "confidence": "high",
+   "note": "Founded 1953; merged with ORSA into INFORMS 1995."
+  },
+  {
+   "name": "INFORMS (Institute for Operations Research and the Management Sciences)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 37,
+     "share": 1.0
+    }
+   ],
+   "founded": 1995,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.newswise.com/articles/respected-journal-celebrates-50th-year"
+   ],
+   "confidence": "high",
+   "note": "Merger of ORSA and TIMS, 1 Jan 1995. The field is fully alive institutionally, which the dataset's 1975 end (a paradigm judgement) does not reflect; see discrepancies."
+  },
+  {
+   "name": "International Federation of Operational Research Societies (IFORS)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 37,
+     "share": 1.0
+    }
+   ],
+   "founded": 1959,
+   "closed": null,
+   "country": "INT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/International_Federation_of_Operational_Research_Societies"
+   ],
+   "confidence": "high",
+   "note": "Founded 1959 by three national societies; its first conference (Oxford 1957) preceded it."
+  },
+  {
+   "name": "IFORS International Conferences on Operational Research",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 37,
+     "share": 1.0
+    }
+   ],
+   "founded": 1957,
+   "closed": null,
+   "country": "INT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/International_Federation_of_Operational_Research_Societies"
+   ],
+   "confidence": "medium",
+   "note": "First at Oxford 1957, then periodic (triennial) IFORS conferences; frequency not stated in the fetched source."
+  },
+  {
+   "name": "Association of European Operational Research Societies (EURO) and EURO conferences",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 37,
+     "share": 1.0
+    }
+   ],
+   "founded": 1975,
+   "closed": null,
+   "country": "EU",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Association_of_European_Operational_Research_Societies"
+   ],
+   "confidence": "high",
+   "note": "Established 1975; EURO I Brussels, 27 Jan 1975."
+  },
+  {
+   "name": "MIT Operations Research Center",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 37,
+     "share": 1.0
+    }
+   ],
+   "founded": 1953,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://orc.mit.edu/about/history"
+   ],
+   "confidence": "high",
+   "note": "Established 1953 by Philip Morse."
+  },
+  {
+   "name": "Office of the Assistant Secretary of Defense (Systems Analysis)",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 37,
+     "share": 1.0
+    }
+   ],
+   "founded": 1965,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Director_of_Cost_Assessment_and_Program_Evaluation"
+   ],
+   "confidence": "medium",
+   "note": "McNamara's systems-analysis office; Enthoven first assistant secretary 1965-69 (Hitch's programming and systems analysis from 1961 under the Comptroller). Later Program Analysis & Evaluation, abolished 2009 and succeeded by CAPE; year of the PA&E renaming unverified, so closed is null."
+  },
+  {
+   "name": "International Institute for Applied Systems Analysis (IIASA)",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 37,
+     "share": 0.7
+    },
+    {
+     "id": 5,
+     "share": 0.3
+    }
+   ],
+   "founded": 1972,
+   "closed": null,
+   "country": "AT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/International_Institute_for_Applied_Systems_Analysis"
+   ],
+   "confidence": "high",
+   "note": "Charter signed 4 Oct 1972 in London by the USSR, the US and ten other countries; first scientists 1973; applied systems analysis for policy. Shares: systems analysis by name and method; systems thinking for its later global-problems work."
+  },
+  {
+   "name": "Operations Research (journal)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 37,
+     "share": 1.0
+    }
+   ],
+   "founded": 1952,
+   "closed": null,
+   "country": "US",
+   "issn": "0030-364X",
+   "publisher": "INFORMS",
+   "sources": [
+    "https://www.newswise.com/articles/respected-journal-celebrates-50th-year",
+    "https://api.crossref.org/journals/0030-364X"
+   ],
+   "confidence": "high",
+   "note": "ORSA journal from Nov 1952 (Crossref DOIs from 1956)."
+  },
+  {
+   "name": "Management Science (journal)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 37,
+     "share": 1.0
+    }
+   ],
+   "founded": 1954,
+   "closed": null,
+   "country": "US",
+   "issn": "0025-1909",
+   "publisher": "INFORMS",
+   "sources": [
+    "https://api.crossref.org/journals/0025-1909"
+   ],
+   "confidence": "high",
+   "note": "TIMS journal from 1954 (Crossref)."
+  },
+  {
+   "name": "Operational Research Quarterly / Journal of the Operational Research Society",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 37,
+     "share": 1.0
+    }
+   ],
+   "founded": 1950,
+   "closed": null,
+   "country": "GB",
+   "issn": "0160-5682",
+   "publisher": "Taylor & Francis",
+   "sources": [
+    "https://api.crossref.org/journals/0160-5682"
+   ],
+   "confidence": "high",
+   "note": "Operational Research Quarterly from 1950, renamed JORS 1978 (Crossref ranges 1950-1952, 1970-1977, JORS from 1978)."
+  },
+  {
+   "name": "Naval Research Logistics Quarterly / Naval Research Logistics",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 37,
+     "share": 1.0
+    }
+   ],
+   "founded": 1954,
+   "closed": null,
+   "country": "US",
+   "issn": "0894-069X",
+   "publisher": "Wiley",
+   "sources": [
+    "https://api.crossref.org/journals/0028-1441",
+    "https://api.crossref.org/journals/0894-069X"
+   ],
+   "confidence": "high",
+   "note": "NRLQ 1954-1986, Naval Research Logistics from 1987 (Crossref)."
+  },
+  {
+   "name": "European Journal of Operational Research",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 37,
+     "share": 1.0
+    }
+   ],
+   "founded": 1977,
+   "closed": null,
+   "country": "NL",
+   "issn": "0377-2217",
+   "publisher": "Elsevier",
+   "sources": [
+    "https://api.crossref.org/journals/0377-2217"
+   ],
+   "confidence": "high",
+   "note": "From 1977 (Crossref); EURO journal."
+  },
+  {
+   "name": "Santa Fe Institute (SFI)",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 7,
+     "share": 0.35
+    },
+    {
+     "id": 9,
+     "share": 0.3
+    },
+    {
+     "id": 33,
+     "share": 0.15
+    },
+    {
+     "id": 10,
+     "share": 0.1
+    },
+    {
+     "id": 27,
+     "share": 0.05
+    },
+    {
+     "id": 11,
+     "share": 0.05
+    }
+   ],
+   "founded": 1984,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Santa_Fe_Institute",
+    "https://www.sfipress.org/chapter-24-afterword-my-part-in-an-origin-storythe-founding-of-the-santa-fe-institute"
+   ],
+   "confidence": "high",
+   "note": "Founded 1984 (as the Rio Grande Institute) by Cowan, Pines, Gell-Mann and other Los Alamos scientists; founding workshops from 5-6 Oct 1984. Shares: complexity science as the institute's own banner; complex adaptive systems its stated central focus (Holland, Gell-Mann); economics programme from 1987-88 (Arthur, Arrow, Anderson); network work from the late 1990s; small shares to Artificial Life (27) and Agent-Based Modelling (11), part 2's programmes."
+  },
+  {
+   "name": "SFI Complex Systems Summer School",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 7,
+     "share": 0.6
+    },
+    {
+     "id": 9,
+     "share": 0.4
+    }
+   ],
+   "founded": 1988,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://katalog.bibliothek.kit.edu/bib/17384",
+    "https://en.wikipedia.org/wiki/Santa_Fe_Institute"
+   ],
+   "confidence": "high",
+   "note": "First school June-July 1988 in Santa Fe (Stein ed., Lectures in the Sciences of Complexity, 1989, SFI Studies vol. 1); annual since, SFI's longest-running education programme."
+  },
+  {
+   "name": "New England Complex Systems Institute (NECSI)",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 7,
+     "share": 1.0
+    }
+   ],
+   "founded": 1996,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/New_England_Complex_Systems_Institute"
+   ],
+   "confidence": "high",
+   "note": "Founded 1996 by faculty from MIT, Harvard, Brandeis and others; Bar-Yam founding president."
+  },
+  {
+   "name": "International Conference on Complex Systems (ICCS, NECSI)",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 7,
+     "share": 1.0
+    }
+   ],
+   "founded": 1997,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://necsi.edu/iccs-1997",
+    "https://en.wikipedia.org/wiki/New_England_Complex_Systems_Institute"
+   ],
+   "confidence": "medium",
+   "note": "First ICCS Sept 1997 (Boston area); occasional thereafter (8th in 2011 per Wikipedia); later editions not verified."
+  },
+  {
+   "name": "Complex Systems Society (CSS)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 7,
+     "share": 1.0
+    }
+   ],
+   "founded": 2004,
+   "closed": null,
+   "country": "INT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://cssociety.org/about"
+   ],
+   "confidence": "high",
+   "note": "Launched 7 Dec 2004 at the European Conference on Complex Systems, ISI Foundation, Turin; international from 2006 (ECCS06 Oxford)."
+  },
+  {
+   "name": "Conference on Complex Systems (ECCS/CCS)",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 7,
+     "share": 1.0
+    }
+   ],
+   "founded": 2004,
+   "closed": null,
+   "country": "INT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://cssociety.org/about"
+   ],
+   "confidence": "high",
+   "note": "Annual since 2004 (European Conference on Complex Systems, renamed CCS); outside Europe from 2015."
+  },
+  {
+   "name": "Center for Complex Systems Research (CCSR), University of Illinois",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 7,
+     "share": 1.0
+    }
+   ],
+   "founded": 1986,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.complexityexplorer.org/explore/resources/16-center-for-complex-systems-research",
+    "https://writings.stephenwolfram.com/?p=20748"
+   ],
+   "confidence": "medium",
+   "note": "Founded by Wolfram; began operations summer 1986; later led by Packard and E. Atlee Jackson. Current status not verified."
+  },
+  {
+   "name": "Complex Systems (journal)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 7,
+     "share": 0.6
+    },
+    {
+     "id": 26,
+     "share": 0.4
+    }
+   ],
+   "founded": 1987,
+   "closed": null,
+   "country": "US",
+   "issn": "0891-2513",
+   "publisher": "Complex Systems Publications",
+   "sources": [
+    "https://www.complex-systems.com/about/",
+    "https://writings.stephenwolfram.com/?p=20748"
+   ],
+   "confidence": "high",
+   "note": "Founded by Wolfram; operations from summer 1986, first volume 1987. Share to Cellular Automata (26, part 2) by its early content."
+  },
+  {
+   "name": "Complexity (journal)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 7,
+     "share": 0.7
+    },
+    {
+     "id": 9,
+     "share": 0.3
+    }
+   ],
+   "founded": 1995,
+   "closed": null,
+   "country": "US",
+   "issn": "1076-2787",
+   "publisher": "Wiley / Hindawi",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Complexity_(journal)",
+    "https://api.crossref.org/journals/1076-2787"
+   ],
+   "confidence": "high",
+   "note": "Founded 1995 (Wiley; Hindawi from 2017)."
+  },
+  {
+   "name": "Advances in Complex Systems",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 7,
+     "share": 0.7
+    },
+    {
+     "id": 10,
+     "share": 0.3
+    }
+   ],
+   "founded": 1998,
+   "closed": null,
+   "country": "SG",
+   "issn": "0219-5259",
+   "publisher": "World Scientific",
+   "sources": [
+    "https://api.crossref.org/journals/0219-5259"
+   ],
+   "confidence": "high",
+   "note": "From 1998 (Crossref)."
+  },
+  {
+   "name": "Journal of Physics: Complexity",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 7,
+     "share": 0.6
+    },
+    {
+     "id": 10,
+     "share": 0.4
+    }
+   ],
+   "founded": 2020,
+   "closed": null,
+   "country": "GB",
+   "issn": "2632-072X",
+   "publisher": "IOP Publishing",
+   "sources": [
+    "https://api.crossref.org/journals/2632-072X"
+   ],
+   "confidence": "high",
+   "note": "First articles 2020 (Crossref)."
+  },
+  {
+   "name": "Max Planck Institute for the Physics of Complex Systems, Dresden",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 7,
+     "share": 0.4
+    },
+    {
+     "id": 8,
+     "share": 0.3
+    },
+    {
+     "id": 22,
+     "share": 0.3
+    }
+   ],
+   "founded": 1993,
+   "closed": null,
+   "country": "DE",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.mpg.de/20777132/30-years-max-planck-society-saxony"
+   ],
+   "confidence": "medium",
+   "note": "Started work 1993 (Stuttgart, Dresden from 1994). Theoretical physics: condensed matter, finite systems, biological physics, nonlinear dynamics; shares are a judgement, its name overstates dedication to complexity science."
+  },
+  {
+   "name": "Complexity Science Hub Vienna (CSH)",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 7,
+     "share": 0.6
+    },
+    {
+     "id": 10,
+     "share": 0.2
+    },
+    {
+     "id": 33,
+     "share": 0.2
+    }
+   ],
+   "founded": 2016,
+   "closed": null,
+   "country": "AT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://csh.ac.at/about/"
+   ],
+   "confidence": "high",
+   "note": "Independent science since 2016."
+  },
+  {
+   "name": "Institut des Systemes Complexes de Paris Ile-de-France (ISC-PIF)",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 7,
+     "share": 1.0
+    }
+   ],
+   "founded": 2005,
+   "closed": null,
+   "country": "FR",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://iscpif.fr/"
+   ],
+   "confidence": "high",
+   "note": "Created 2005 (own site; CNRS UAR 3611); 20th anniversary 2025."
+  },
+  {
+   "name": "Institut Rhonalpin des Systemes Complexes (IXXI), Lyon",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 7,
+     "share": 1.0
+    }
+   ],
+   "founded": 2006,
+   "closed": null,
+   "country": "FR",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.ixxi.fr/"
+   ],
+   "confidence": "medium",
+   "note": "Twentieth anniversary colloquium Nov 2026, so founded c. 2006 (inferred)."
+  },
+  {
+   "name": "Center for the Study of Complex Systems (CSCS), University of Michigan",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 9,
+     "share": 0.6
+    },
+    {
+     "id": 7,
+     "share": 0.4
+    }
+   ],
+   "founded": 1999,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://prod.lsa.umich.edu/cscs/about-us/history.html"
+   ],
+   "confidence": "high",
+   "note": "Formal centre 1999 (Office of the VP for Research; LSA from 2005), growing out of the BACH group (Burks, Axelrod, Cohen, Holland) that met from the 1980s and an informal programme of the late 1980s."
+  },
+  {
+   "name": "Northwestern Institute on Complex Systems (NICO)",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 7,
+     "share": 0.7
+    },
+    {
+     "id": 10,
+     "share": 0.3
+    }
+   ],
+   "founded": 2004,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.nico.northwestern.edu/about/index.html"
+   ],
+   "confidence": "high",
+   "note": "Founded 2004 (Ottino co-founder)."
+  },
+  {
+   "name": "Bristol Centre for Complexity Sciences (BCCS)",
+   "kind": "programme",
+   "programmes": [
+    {
+     "id": 7,
+     "share": 1.0
+    }
+   ],
+   "founded": 2006,
+   "closed": null,
+   "country": "GB",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.bristol.ac.uk/news/2011/7591.html"
+   ],
+   "confidence": "medium",
+   "note": "EPSRC doctoral training centre founded 2006, first students Oct 2007, renewed 2011. Whether it still recruits was not verified."
+  },
+  {
+   "name": "Centre for Complexity Science, University of Warwick",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 7,
+     "share": 1.0
+    }
+   ],
+   "founded": 2007,
+   "closed": null,
+   "country": "GB",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://warwick.ac.uk/fac/cross_fac/complexity/about"
+   ],
+   "confidence": "medium",
+   "note": "Complexity Complex 2005; DTC and RCUK fellows merged into the Centre Nov 2007 (first students Sept 2007). The Centre no longer recruits students (page revised 2023) and the event archive stops in 2018-19, so it may be dormant."
+  },
+  {
+   "name": "Center for Nonlinear Studies (CNLS), Los Alamos",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 8,
+     "share": 0.6
+    },
+    {
+     "id": 17,
+     "share": 0.2
+    },
+    {
+     "id": 7,
+     "share": 0.2
+    }
+   ],
+   "founded": 1980,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://cnls-www.lanl.gov/external/History.php"
+   ],
+   "confidence": "high",
+   "note": "Created 1980 (first director Alwyn Scott 1981-85); annual conferences incl. Order in Chaos (1982), Evolution, Games and Learning (1985), Artificial Life (1987). Solitons, chaos and pattern formation first, later soft matter, networks and quantum science."
+  },
+  {
+   "name": "Institute for Nonlinear Science, UC San Diego",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 8,
+     "share": 1.0
+    }
+   ],
+   "founded": 1986,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://datascience.ucsd.edu/people/henry-abarbanel/"
+   ],
+   "confidence": "medium",
+   "note": "Abarbanel founding director 1986-2007; formally established by the UC Regents Jan 1986 after about two years informally (Project in Nonlinear Science from 1984, per search results). Current status unverified."
+  },
+  {
+   "name": "Dynamics Days (Europe, US)",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 8,
+     "share": 1.0
+    }
+   ],
+   "founded": 1980,
+   "closed": null,
+   "country": "INT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://abdn.elsevierpure.com/en/activities/dynamics-days-latin-america-and-the-caribbean-2018/",
+    "https://sites.google.com/view/ddayseurope"
+   ],
+   "confidence": "high",
+   "note": "Held regularly in Europe since 1980 and in the US since 1982; Asia-Pacific (1999), Latin America (2010) later. Nonlinear dynamics broadly."
+  },
+  {
+   "name": "Society for Chaos Theory in Psychology & Life Sciences (SCTPLS)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 8,
+     "share": 1.0
+    }
+   ],
+   "founded": 1991,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.societyforchaostheory.org/"
+   ],
+   "confidence": "high",
+   "note": "Since 1991."
+  },
+  {
+   "name": "Nonlinear Dynamics, Psychology, and Life Sciences",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 8,
+     "share": 1.0
+    }
+   ],
+   "founded": 1997,
+   "closed": null,
+   "country": "US",
+   "issn": "1090-0578",
+   "publisher": "SCTPLS (Kluwer 1997-2003)",
+   "sources": [
+    "https://api.crossref.org/journals/1090-0578"
+   ],
+   "confidence": "medium",
+   "note": "SCTPLS journal from 1997 (Crossref DOIs 1997-2003 only, Kluwer; later self-published by SCTPLS)."
+  },
+  {
+   "name": "Physica D: Nonlinear Phenomena",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 8,
+     "share": 0.6
+    },
+    {
+     "id": 17,
+     "share": 0.4
+    }
+   ],
+   "founded": 1980,
+   "closed": null,
+   "country": "NL",
+   "issn": "0167-2789",
+   "publisher": "Elsevier",
+   "sources": [
+    "https://api.crossref.org/journals/0167-2789"
+   ],
+   "confidence": "high",
+   "note": "From 1980 (Crossref); also published CNLS conference proceedings (Order in Chaos, Physica 7D)."
+  },
+  {
+   "name": "Nonlinearity",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 8,
+     "share": 1.0
+    }
+   ],
+   "founded": 1988,
+   "closed": null,
+   "country": "GB",
+   "issn": "0951-7715",
+   "publisher": "IOP Publishing",
+   "sources": [
+    "https://api.crossref.org/journals/0951-7715"
+   ],
+   "confidence": "high",
+   "note": "From 1988 (Crossref)."
+  },
+  {
+   "name": "International Journal of Bifurcation and Chaos",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 8,
+     "share": 1.0
+    }
+   ],
+   "founded": 1991,
+   "closed": null,
+   "country": "SG",
+   "issn": "0218-1274",
+   "publisher": "World Scientific",
+   "sources": [
+    "https://api.crossref.org/journals/0218-1274"
+   ],
+   "confidence": "high",
+   "note": "From 1991 (Crossref)."
+  },
+  {
+   "name": "Chaos: An Interdisciplinary Journal of Nonlinear Science",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 8,
+     "share": 1.0
+    }
+   ],
+   "founded": 1991,
+   "closed": null,
+   "country": "US",
+   "issn": "1054-1500",
+   "publisher": "AIP",
+   "sources": [
+    "https://api.crossref.org/journals/1054-1500"
+   ],
+   "confidence": "high",
+   "note": "From 1991 (Crossref)."
+  },
+  {
+   "name": "Chaos, Solitons & Fractals",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 8,
+     "share": 1.0
+    }
+   ],
+   "founded": 1991,
+   "closed": null,
+   "country": "GB",
+   "issn": "0960-0779",
+   "publisher": "Elsevier",
+   "sources": [
+    "https://api.crossref.org/journals/0960-0779"
+   ],
+   "confidence": "high",
+   "note": "From 1991 (Crossref)."
+  },
+  {
+   "name": "Fractals",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 8,
+     "share": 1.0
+    }
+   ],
+   "founded": 1993,
+   "closed": null,
+   "country": "SG",
+   "issn": "0218-348X",
+   "publisher": "World Scientific",
+   "sources": [
+    "https://api.crossref.org/journals/0218-348X"
+   ],
+   "confidence": "high",
+   "note": "From 1993 (Crossref); fractal geometry is part of node 8."
+  },
+  {
+   "name": "Center for Statistical Mechanics (later Ilya Prigogine Center for Studies in Statistical Mechanics and Complex Systems), UT Austin",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 17,
+     "share": 1.0
+    }
+   ],
+   "founded": 1967,
+   "closed": 2006,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.utphysicshistory.net/CenterforStatMechAndThermody.html"
+   ],
+   "confidence": "medium",
+   "note": "Founded 1967 by Prigogine; renamed for him; became the Center for Complex Quantum Systems (Reichl co-director from 2006), so closed 2006 as a self-organisation centre. Prigogine's Brussels group (ULB) is not listed: no founding date could be verified."
+  },
+  {
+   "name": "International Symposia on Synergetics, Schloss Elmau",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 17,
+     "share": 1.0
+    }
+   ],
+   "founded": 1972,
+   "closed": 1990,
+   "country": "DE",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.exlibris.ch/de/buecher-buch/english-books/synergetics/id/9783642667862/"
+   ],
+   "confidence": "low",
+   "note": "Haken's symposia: first at Elmau 30 Apr - 6 May 1972 (proceedings Teubner 1973), Erice summer school 1974, Elmau workshop 1977, then near-annual Elmau symposia in the Springer Series in Synergetics through 1990 (1983, 1985, 1987, 1988, 1989, 1990 per catalogue records seen in search). Only 1972 and 1977 were checked on a fetched page; 1990 is the last edition seen, not a documented end."
+  },
+  {
+   "name": "Springer Series in Synergetics (book series)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 17,
+     "share": 0.7
+    },
+    {
+     "id": 8,
+     "share": 0.3
+    }
+   ],
+   "founded": 1977,
+   "closed": null,
+   "country": "DE",
+   "issn": null,
+   "publisher": "Springer",
+   "sources": [
+    "https://www.exlibris.ch/de/buecher-buch/english-books/synergetics/id/9783642667862/"
+   ],
+   "confidence": "medium",
+   "note": "Haken's book series from 1977 (Synergetics, vol. 2 there); a monograph and proceedings series rather than a journal; ISSN not verified. Still published."
+  },
+  {
+   "name": "Center for Complex Systems and Brain Sciences, Florida Atlantic University",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 17,
+     "share": 0.5
+    },
+    {
+     "id": 53,
+     "share": 0.3
+    },
+    {
+     "id": 7,
+     "share": 0.2
+    }
+   ],
+   "founded": 1985,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://ccs.fau.edu/about/index.php"
+   ],
+   "confidence": "high",
+   "note": "Founded 1985 by J. A. Scott Kelso (coordination dynamics, the HKB line). Share to Dynamic Systems Approach to Development (53, part 2)."
+  },
+  {
+   "name": "Journal of Non-Equilibrium Thermodynamics",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 17,
+     "share": 1.0
+    }
+   ],
+   "founded": 1976,
+   "closed": null,
+   "country": "DE",
+   "issn": "0340-0204",
+   "publisher": "De Gruyter",
+   "sources": [
+    "https://api.crossref.org/journals/0340-0204"
+   ],
+   "confidence": "medium",
+   "note": "From 1976 (Crossref). Non-equilibrium thermodynamics broadly, the Brussels school's field; dedication to self-organisation is partial."
+  },
+  {
+   "name": "Phase Transitions (journal)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 22,
+     "share": 1.0
+    }
+   ],
+   "founded": 1979,
+   "closed": null,
+   "country": "GB",
+   "issn": "0141-1594",
+   "publisher": "Taylor & Francis",
+   "sources": [
+    "https://api.crossref.org/journals/0141-1594"
+   ],
+   "confidence": "high",
+   "note": "From 1979 (Crossref)."
+  },
+  {
+   "name": "Phase Transitions and Critical Phenomena (Domb-Green / Domb-Lebowitz series)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 22,
+     "share": 1.0
+    }
+   ],
+   "founded": 1972,
+   "closed": 2001,
+   "country": "GB",
+   "issn": "1062-7901",
+   "publisher": "Academic Press",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Phase_Transitions_and_Critical_Phenomena"
+   ],
+   "confidence": "high",
+   "note": "Twenty-volume review series 1972-2001 (Domb & Green vols 1-6, Domb & Lebowitz 7-20); a serial of review volumes rather than a journal."
+  },
+  {
+   "name": "Program for Evolutionary Dynamics, Harvard",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 31,
+     "share": 1.0
+    }
+   ],
+   "founded": 2003,
+   "closed": 2021,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.boston.com/news/local-news/2019/09/12/harvard-says-it-received-9-million-from-jeffrey-epstein",
+    "https://www.harvardmagazine.com/index%2ephp/2021/03/martin-nowak-sanctioned-for-jeffrey-epstein-involvement"
+   ],
+   "confidence": "high",
+   "note": "Established 2003 (Nowak); closure announced 25 March 2021 over the director's Epstein ties."
+  },
+  {
+   "name": "International Conference on Genetic Algorithms (ICGA)",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 9,
+     "share": 1.0
+    }
+   ],
+   "founded": 1985,
+   "closed": 1997,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://sig.sigevo.org/ICGAs"
+   ],
+   "confidence": "medium",
+   "note": "Biennial, 1985 Pittsburgh to the 7th and last at East Lansing (1997 by the biennial count; the year is not on the fetched page); then merged into GECCO, which is broader evolutionary computation and not listed. Genetic algorithms and classifier systems are Holland's core CAS concepts."
+  },
+  {
+   "name": "Complex Adaptive Systems Modeling (journal)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 9,
+     "share": 1.0
+    }
+   ],
+   "founded": 2013,
+   "closed": 2020,
+   "country": "GB",
+   "issn": "2194-3206",
+   "publisher": "Springer (BioMed Central)",
+   "sources": [
+    "https://api.crossref.org/journals/2194-3206"
+   ],
+   "confidence": "medium",
+   "note": "DOIs 2013-2020 (Crossref); apparently discontinued."
+  },
+  {
+   "name": "Workshop on Economics with Heterogeneous Interacting Agents (WEHIA)",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 33,
+     "share": 1.0
+    }
+   ],
+   "founded": 1996,
+   "closed": null,
+   "country": "INT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://shop.lexisnexis.at/the-complex-dynamics-of-economic-interaction-9783540404972.html",
+    "https://subsite.icu.ac.jp/ssri/en/the-23rd-annual-workshop-on-economic-science-with-heterogeneous-interacting-agents-wehia-2018.html"
+   ],
+   "confidence": "high",
+   "note": "First held 1996 at Ancona; annual (23rd in 2018); organised by the ESHIA society (founded 2006 per a conference page seen in search, not fetched)."
+  },
+  {
+   "name": "Journal of Economic Interaction and Coordination",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 33,
+     "share": 1.0
+    }
+   ],
+   "founded": 2006,
+   "closed": null,
+   "country": "DE",
+   "issn": "1860-711X",
+   "publisher": "Springer",
+   "sources": [
+    "https://api.crossref.org/journals/1860-711X"
+   ],
+   "confidence": "high",
+   "note": "From 2006 (Crossref); journal of the ESHIA community, agent-based and interaction economics."
+  },
+  {
+   "name": "Econophysics Colloquium",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 33,
+     "share": 1.0
+    }
+   ],
+   "founded": 2005,
+   "closed": null,
+   "country": "INT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Econophysics"
+   ],
+   "confidence": "medium",
+   "note": "First in Canberra 2005, annual since."
+  },
+  {
+   "name": "Complexity Economics programme, INET Oxford",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 33,
+     "share": 1.0
+    }
+   ],
+   "founded": 2012,
+   "closed": null,
+   "country": "GB",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.inet.ox.ac.uk/about",
+    "https://www.inet.ox.ac.uk/people/j-doyne-farmer"
+   ],
+   "confidence": "low",
+   "note": "INET Oxford founded 2012; Farmer directs its Complexity Economics programme. INET as a whole is broader (new economic thinking); the programme's own start year is not stated (Farmer arrived from SFI in autumn 2012, per a search result)."
+  },
+  {
+   "name": "NetSci conference series",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 10,
+     "share": 1.0
+    }
+   ],
+   "founded": 2006,
+   "closed": null,
+   "country": "INT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://netscisociety.net/netsci-conferences/"
+   ],
+   "confidence": "high",
+   "note": "Annual since 2006 (Bloomington); organised by the Network Science Society, whose own founding year could not be verified (it is therefore not listed separately)."
+  },
+  {
+   "name": "Network Science (journal)",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 10,
+     "share": 1.0
+    }
+   ],
+   "founded": 2013,
+   "closed": null,
+   "country": "GB",
+   "issn": "2050-1242",
+   "publisher": "Cambridge University Press",
+   "sources": [
+    "https://api.crossref.org/journals/2050-1242"
+   ],
+   "confidence": "high",
+   "note": "From 2013 (Crossref)."
+  },
+  {
+   "name": "Journal of Complex Networks",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 10,
+     "share": 1.0
+    }
+   ],
+   "founded": 2013,
+   "closed": null,
+   "country": "GB",
+   "issn": "2051-1310",
+   "publisher": "Oxford University Press",
+   "sources": [
+    "https://api.crossref.org/journals/2051-1310"
+   ],
+   "confidence": "high",
+   "note": "From 2013 (Crossref)."
+  },
+  {
+   "name": "Applied Network Science",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 10,
+     "share": 1.0
+    }
+   ],
+   "founded": 2016,
+   "closed": null,
+   "country": "DE",
+   "issn": "2364-8228",
+   "publisher": "Springer",
+   "sources": [
+    "https://api.crossref.org/journals/2364-8228"
+   ],
+   "confidence": "high",
+   "note": "From 2016 (Crossref)."
+  },
+  {
+   "name": "Center for Complex Network Research (CCNR), Notre Dame then Northeastern",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 10,
+     "share": 1.0
+    }
+   ],
+   "founded": 2004,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://www.ae-info.org/ae/User/Barabasi_Albert-Laszlo/CV"
+   ],
+   "confidence": "medium",
+   "note": "Barabasi directed it at Notre Dame 2004-2007 and at Northeastern from 2007; the founding year is taken from the start of his directorship in his CV."
+  },
+  {
+   "name": "Network Science Institute, Northeastern University",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 10,
+     "share": 1.0
+    }
+   ],
+   "founded": 2015,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://news.northeastern.edu/2015/11/06/world-renowned-scholars-launch-northeasterns-network-science-institute/"
+   ],
+   "confidence": "high",
+   "note": "Launched 4 Nov 2015 (Vespignani)."
+  },
+  {
+   "name": "PhD in Network Science, Northeastern University",
+   "kind": "programme",
+   "programmes": [
+    {
+     "id": 10,
+     "share": 1.0
+    }
+   ],
+   "founded": 2013,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://news.northeastern.edu/2013/07/09/network-science-phd"
+   ],
+   "confidence": "high",
+   "note": "First US interdisciplinary doctorate in network science, from autumn 2013."
+  },
+  {
+   "name": "Workshop in Political Theory and Policy Analysis (Ostrom Workshop), Indiana University",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 52,
+     "share": 1.0
+    }
+   ],
+   "founded": 1973,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://ostromworkshop.indiana.edu/about/ostroms-history"
+   ],
+   "confidence": "high",
+   "note": "Founded 1973 by Vincent and Elinor Ostrom; renamed for them in 2012; 50th anniversary Jan 2023."
+  },
+  {
+   "name": "International Association for the Study of the Commons (IASC; IASCP 1989-2006)",
+   "kind": "society",
+   "programmes": [
+    {
+     "id": 52,
+     "share": 1.0
+    }
+   ],
+   "founded": 1989,
+   "closed": null,
+   "country": "INT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://iasc-commons.org/?p=799",
+    "https://ostromworkshop.indiana.edu/about/ostroms-history/iasc-professional/index.html",
+    "https://en.wikipedia.org/wiki/International_Association_for_the_Study_of_the_Commons"
+   ],
+   "confidence": "high",
+   "note": "Common Property Network 1984, Common Property Digest 1986; IASCP founded 1989 (Ostrom first president); renamed IASC 2006."
+  },
+  {
+   "name": "IASC global (biennial) conferences",
+   "kind": "conference_series",
+   "programmes": [
+    {
+     "id": 52,
+     "share": 1.0
+    }
+   ],
+   "founded": 1990,
+   "closed": null,
+   "country": "INT",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://ostromworkshop.indiana.edu/about/ostroms-history/iasc-professional/index.html"
+   ],
+   "confidence": "high",
+   "note": "First Biennial Conference 1990 ('Designing Sustainability on the Commons'); thematic conferences from 2012."
+  },
+  {
+   "name": "International Journal of the Commons",
+   "kind": "journal",
+   "programmes": [
+    {
+     "id": 52,
+     "share": 1.0
+    }
+   ],
+   "founded": 2007,
+   "closed": null,
+   "country": "NL",
+   "issn": "1875-0281",
+   "publisher": "Ubiquity Press (formerly Igitur)",
+   "sources": [
+    "https://api.crossref.org/journals/1875-0281"
+   ],
+   "confidence": "high",
+   "note": "IASC journal from 2007 (Crossref)."
+  },
+  {
+   "name": "Center for the Study of Institutional Diversity / Center for Behavior, Institutions and the Environment, ASU",
+   "kind": "institute",
+   "programmes": [
+    {
+     "id": 52,
+     "share": 1.0
+    }
+   ],
+   "founded": 2006,
+   "closed": null,
+   "country": "US",
+   "issn": null,
+   "publisher": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marco_Janssen"
+   ],
+   "confidence": "medium",
+   "note": "Ostrom founding director; Janssen associate director from 2006, director from 2010; renamed CBIE 2015. 2006 is the earliest documented year."
+  }
+ ],
+ "events": [
+  {
+   "name": "Macy Foundation Cerebral Inhibition Meeting, New York",
+   "kind": "conference",
+   "year": 1942,
+   "end_year": null,
+   "constitutive": true,
+   "constitutive_source": "https://asc-cybernetics.org/foundations/timeline.htm",
+   "programmes": [
+    1
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Macy_conferences",
+    "https://asc-cybernetics.org/foundations/timeline.htm"
+   ],
+   "confidence": "high",
+   "note": "13-15 May 1942; Rosenblueth presented the purpose-and-feedback argument that preceded the cybernetics conferences. The ASC timeline lists it as the first Macy meeting of the cybernetic line; constitutive as the seed of the series."
+  },
+  {
+   "name": "Macy Conferences on Cybernetics (Circular Causal and Feedback Mechanisms in Biological and Social Systems)",
+   "kind": "conference",
+   "year": 1946,
+   "end_year": 1953,
+   "constitutive": true,
+   "constitutive_source": "https://asc-cybernetics.org/foundations/history.htm",
+   "programmes": [
+    1,
+    13
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Macy_conferences",
+    "https://asc-cybernetics.org/foundations/timeline.htm"
+   ],
+   "confidence": "high",
+   "note": "Ten meetings, 8-9 March 1946 to 22-24 April 1953. The ASC's history says cybernetics coalesced around feedback at this series of conferences. Share to 13 because von Foerster, Mead and Bateson carried the circle into second-order cybernetics (works.json note). Recorded as an event with end_year, not as a conference series, to avoid double counting."
+  },
+  {
+   "name": "First International Congress on Cybernetics, Namur",
+   "kind": "conference",
+   "year": 1956,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    1
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/First_International_Congress_on_Cybernetics",
+    "https://pespmc1.vub.ac.be/IAC.html"
+   ],
+   "confidence": "high",
+   "note": "26-29 June 1956; led to the International Association for Cybernetics (1957) and the Namur congress series."
+  },
+  {
+   "name": "Principles of Self-Organization conference, University of Illinois",
+   "kind": "conference",
+   "year": 1960,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    1,
+    17
+   ],
+   "sources": [
+    "https://asc-cybernetics.org/foundations/timeline.htm"
+   ],
+   "confidence": "medium",
+   "note": "BCL-hosted symposium (von Foerster & Zopf eds, 1962), listed on the ASC timeline. Share to 17 is a judgement: the cybernetic self-organisation line predates the Brussels/Stuttgart programme."
+  },
+  {
+   "name": "First Annual Symposium of the American Society for Cybernetics, 'Purposive Systems' (Mead, 'Cybernetics of Cybernetics')",
+   "kind": "symposium",
+   "year": 1967,
+   "end_year": null,
+   "constitutive": true,
+   "constitutive_source": "https://en.wikipedia.org/wiki/American_Society_for_Cybernetics",
+   "programmes": [
+    13,
+    1
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/American_Society_for_Cybernetics"
+   ],
+   "confidence": "high",
+   "note": "26-27 Oct 1967, National Bureau of Standards, Gaithersburg; Mead's keynote, published under von Foerster's title 'Cybernetics of Cybernetics' (1968), named the second-order approach (descriptions.json, node 13)."
+  },
+  {
+   "name": "Founding meeting of the Society for the Advancement of General Systems Theory (AAAS, Berkeley)",
+   "kind": "conference",
+   "year": 1954,
+   "end_year": null,
+   "constitutive": true,
+   "constitutive_source": "https://www.isss.org/history/",
+   "programmes": [
+    4
+   ],
+   "sources": [
+    "https://www.isss.org/history/",
+    "https://asc-cybernetics.org/foundations/timeline.htm"
+   ],
+   "confidence": "high",
+   "note": "Conceived at CASBS Stanford in 1954; founding meeting of about seventy people in Berkeley in December 1954 under AAAS auspices."
+  },
+  {
+   "name": "Club of Rome meeting and Forrester's WORLD1/WORLD2 models",
+   "kind": "workshop",
+   "year": 1970,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    6
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/System_dynamics"
+   ],
+   "confidence": "low",
+   "note": "Wikipedia (System dynamics) says the 1970 WORLD1/WORLD2 models followed a Club of Rome meeting, leading to World Dynamics (1971) and The Limits to Growth (1972). Place and exact date of the meeting not verified."
+  },
+  {
+   "name": "Conference on Instability and Dissipative Structures, Brussels",
+   "kind": "conference",
+   "year": 1973,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    17,
+    8
+   ],
+   "sources": [
+    "https://chaosbk.physics.gatech.edu/library/aubin-dahanPubl.pdf"
+   ],
+   "confidence": "high",
+   "note": "Aubin & Dahan Dalmedico (Historia Mathematica 29, 2002): in 1973 the hydrodynamicists, critical-phenomena physicists, the Orsay group and Prigogine's Brussels school came into formal contact here (Prigogine & Rice eds, 1975)."
+  },
+  {
+   "name": "Transformations ponctuelles et applications, Toulouse",
+   "kind": "conference",
+   "year": 1973,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    8
+   ],
+   "sources": [
+    "https://chaosbk.physics.gatech.edu/library/aubin-dahanPubl.pdf"
+   ],
+   "confidence": "high",
+   "note": "September 1973, organised by Christian Mira (CNRS); recurrences and nonlinear maps, with Ford, Henon, Chirikov (Aubin & Dahan 2002, section 3.3)."
+  },
+  {
+   "name": "NATO ASI 'Fluctuations, Instabilities, and Phase Transitions', Geilo",
+   "kind": "summer_school",
+   "year": 1975,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    8,
+    22,
+    17
+   ],
+   "sources": [
+    "https://chaosbk.physics.gatech.edu/library/aubin-dahanPubl.pdf"
+   ],
+   "confidence": "high",
+   "note": "April 1975, Geilo, Norway (Riste ed.); one of four 1975 meetings at which Ruelle-Takens strange attractors were discussed (Aubin & Dahan 2002)."
+  },
+  {
+   "name": "Gordon Research Conference on dynamical instabilities and fluctuations, Tilton NH",
+   "kind": "conference",
+   "year": 1976,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    8
+   ],
+   "sources": [
+    "https://chaosbk.physics.gatech.edu/library/aubin-dahanPubl.pdf"
+   ],
+   "confidence": "high",
+   "note": "19-24 July 1976, convened by P. C. Martin and Gollub; in Aubin & Dahan's account it prefigured the 1977 New York meeting."
+  },
+  {
+   "name": "Como conference on stochastic behaviour in classical and quantum Hamiltonian systems",
+   "kind": "conference",
+   "year": 1977,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    8
+   ],
+   "sources": [
+    "https://chaosbk.physics.gatech.edu/library/aubin-dahanPubl.pdf"
+   ],
+   "confidence": "medium",
+   "note": "Summer 1977, organised by Joseph Ford and Giulio Casati; Aubin & Dahan call it 'another momentous conference' (footnote 23). A Springer blurb calls it the first international conference on chaos in classical dynamical systems (search result, not fetched)."
+  },
+  {
+   "name": "New York Academy of Sciences conference 'Bifurcation Theory and Applications in Scientific Disciplines'",
+   "kind": "conference",
+   "year": 1977,
+   "end_year": null,
+   "constitutive": true,
+   "constitutive_source": "https://chaosbk.physics.gatech.edu/library/aubin-dahanPubl.pdf",
+   "programmes": [
+    8,
+    17
+   ],
+   "sources": [
+    "https://chaosbk.physics.gatech.edu/library/aubin-dahanPubl.pdf"
+   ],
+   "confidence": "high",
+   "note": "31 Oct - 4 Nov 1977, organised by Gurel and Roessler (Annals NYAS 316, 1979). Aubin & Dahan Dalmedico 2002 treat it as the symbolic peak of the 1970s convergence and reconfiguration that formed chaos ('a special moment in the history of chaos'); Haken's and Prigogine's schools attended, hence 17."
+  },
+  {
+   "name": "Order in Chaos, second annual CNLS conference, Los Alamos",
+   "kind": "conference",
+   "year": 1982,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    8
+   ],
+   "sources": [
+    "https://cnls-www.lanl.gov/external/History.php"
+   ],
+   "confidence": "high",
+   "note": "24-28 May 1982; proceedings in Physica 7D (1983)."
+  },
+  {
+   "name": "Lorenz's presentation at the International Symposium on Numerical Weather Prediction, Tokyo",
+   "kind": "symposium",
+   "year": 1960,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    8
+   ],
+   "sources": [
+    "https://chaosbk.physics.gatech.edu/library/aubin-dahanPubl.pdf"
+   ],
+   "confidence": "medium",
+   "note": "Aubin & Dahan call the 1960 Tokyo symposium, where Lorenz presented his nonperiodic 12-equation model, 'a turning point for the community' (meteorologists), so constitutive is left false for chaos as a programme."
+  },
+  {
+   "name": "Van der Waals centenary meeting, Amsterdam (the Kramers vote)",
+   "kind": "conference",
+   "year": 1937,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    22
+   ],
+   "sources": [
+    "https://arxiv.org/pdf/0906.0653"
+   ],
+   "confidence": "medium",
+   "note": "Kadanoff 2009 (arXiv:0906.0653), quoting Cohen on Uhlenbeck: the 1937 meeting could not agree whether the partition function yields a sharp phase transition and Kramers put it to a vote."
+  },
+  {
+   "name": "Conference on Phenomena in the Neighborhood of Critical Points, National Bureau of Standards, Washington",
+   "kind": "conference",
+   "year": 1965,
+   "end_year": null,
+   "constitutive": true,
+   "constitutive_source": "https://arxiv.org/pdf/0906.0653",
+   "programmes": [
+    22
+   ],
+   "sources": [
+    "https://arxiv.org/pdf/0906.0653"
+   ],
+   "confidence": "high",
+   "note": "5-8 April 1965 (Green & Sengers eds, NBS Misc. Publ. 273, 1966). Kadanoff 2009 says the need for a new synthesis was emphasised there; a review seen in search calls it a crucial event that inaugurated the modern field."
+  },
+  {
+   "name": "Battelle Seattle conference 'Structural stability, the theory of catastrophes, and applications in the sciences'",
+   "kind": "conference",
+   "year": 1975,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    24
+   ],
+   "sources": [
+    "https://ci.nii.ac.jp/ncid/BA03872959?l=en"
+   ],
+   "confidence": "high",
+   "note": "April 1975 (21-25 per a catalogue seen in search); proceedings ed. P. Hilton, Lecture Notes in Mathematics 525 (1976)."
+  },
+  {
+   "name": "ICTP workshop 'Self-Organized Criticality and Phase Transitions in Driven Systems', Trieste",
+   "kind": "workshop",
+   "year": 2000,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    28,
+    22
+   ],
+   "sources": [
+    "https://indico.ictp.it/event/a01248/material/0/0.txt"
+   ],
+   "confidence": "high",
+   "note": "1-4 March 2000; directors Dhar, Stella, Vespignani."
+  },
+  {
+   "name": "Space Science Reviews special issue on self-organised criticality ('25 Years of SOC')",
+   "kind": "special_issue",
+   "year": 2016,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    28
+   ],
+   "sources": [
+    "https://researchonline.lse.ac.uk/id/eprint/64434/"
+   ],
+   "confidence": "high",
+   "note": "Space Sci. Rev. 198(1), 2016, opened by Watkins et al.; the dataset reads it as a closing survey (data-review section 1)."
+  },
+  {
+   "name": "Santa Fe Institute founding workshops ('Emerging Syntheses in Science')",
+   "kind": "workshop",
+   "year": 1984,
+   "end_year": 1985,
+   "constitutive": true,
+   "constitutive_source": "https://www.sfipress.org/chapter-24-afterword-my-part-in-an-origin-storythe-founding-of-the-santa-fe-institute",
+   "programmes": [
+    7,
+    9
+   ],
+   "sources": [
+    "https://www.sfipress.org/chapter-24-afterword-my-part-in-an-origin-storythe-founding-of-the-santa-fe-institute",
+    "https://writings.stephenwolfram.com/?p=20748"
+   ],
+   "confidence": "high",
+   "note": "First workshop 5-6 Oct 1984, further ones following; proceedings Pines (ed.) 1988, SFI's first book. Named by the operationalisation itself as constitutive."
+  },
+  {
+   "name": "Evolutionary Paths of the Global Economy workshop, Santa Fe Institute",
+   "kind": "workshop",
+   "year": 1987,
+   "end_year": null,
+   "constitutive": true,
+   "constitutive_source": "https://www.networklawreview.org/?p=13691",
+   "programmes": [
+    33
+   ],
+   "sources": [
+    "https://www.networklawreview.org/?p=13691"
+   ],
+   "confidence": "high",
+   "note": "Ten-day meeting convened by Arrow and Anderson (Sept 1987 per catalogue records); Arthur says it led SFI to set up its first research programme, the Economy as an Evolving Complex System, from August 1988."
+  },
+  {
+   "name": "Statistical physics conference in Kolkata where 'econophysics' was coined",
+   "kind": "conference",
+   "year": 1995,
+   "end_year": null,
+   "constitutive": true,
+   "constitutive_source": "https://en.wikipedia.org/wiki/Econophysics",
+   "programmes": [
+    33
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Econophysics"
+   ],
+   "confidence": "medium",
+   "note": "Stanley coined the term at the conference organised by Chakrabarti; proceedings Physica A 1996. Constitutive for the econophysics strand of node 33 only."
+  },
+  {
+   "name": "First econophysics meeting, Budapest",
+   "kind": "conference",
+   "year": 1998,
+   "end_year": null,
+   "constitutive": false,
+   "constitutive_source": null,
+   "programmes": [
+    33
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Econophysics"
+   ],
+   "confidence": "medium",
+   "note": "Organised by Kertesz and Kondor; the Palermo workshop on econophysics followed the same year."
+  },
+  {
+   "name": "Conference on Common Property Resource Management, Annapolis",
+   "kind": "conference",
+   "year": 1985,
+   "end_year": null,
+   "constitutive": true,
+   "constitutive_source": "https://scholars.duke.edu/person/mamckean",
+   "programmes": [
+    52
+   ],
+   "sources": [
+    "https://portals.iucn.org/library/node/14355",
+    "https://scholars.duke.edu/person/mamckean"
+   ],
+   "confidence": "high",
+   "note": "21-26 April 1985, NRC Panel on Common Property Resource Management (proceedings National Academy Press 1986). McKean's profile ties the conference to building the initial common-property network that became the IASCP (1989); the dataset's data-review says the same."
+  }
+ ],
+ "discrepancies": [
+  {
+   "programme": 37,
+   "field": "end_year",
+   "dataset": 1975,
+   "evidence": "Every OR and systems-analysis institution recorded here is still active: INFORMS (1995, from ORSA 1952 and TIMS 1953), the OR Society (1948), IFORS (1959), EURO (1975), IIASA (1972), the MIT ORC (1953) and five journals, two of them (EJOR 1977) founded after the dataset's end. The 1975 end is a paradigm judgement (Ackoff 1979) that institutional stock will not reproduce; N will keep the bar alive to 2026 unless the composite treats OR's institutions as the discipline rather than the programme.",
+   "sources": [
+    "https://www.newswise.com/articles/respected-journal-celebrates-50th-year",
+    "https://en.wikipedia.org/wiki/Association_of_European_Operational_Research_Societies",
+    "https://en.wikipedia.org/wiki/International_Institute_for_Applied_Systems_Analysis"
+   ]
+  },
+  {
+   "programme": 1,
+   "field": "peak",
+   "dataset": [
+    1946,
+    1960
+   ],
+   "evidence": "Dedicated cybernetics institutions were founded mostly 1956-1972 (Namur congress 1956 and association 1957, BCL 1958, Kybernetik 1961, Glushkov Institute 1962, ASC 1964, Cybernetics Society 1968, WOSC and OSGK 1969, Journal of Cybernetics and Kybernetes 1971, EMCSR 1972). The institutional stock peaks a decade after the dataset's intellectual peak, as expected of a lagging indicator; N alone would push the peak to about 1965-1975.",
+   "sources": [
+    "https://asc-cybernetics.org/foundations/timeline.htm",
+    "https://pespmc1.vub.ac.be/IAC.html",
+    "https://cybsoc.org/"
+   ]
+  },
+  {
+   "programme": 1,
+   "field": "end_year",
+   "dataset": 1980,
+   "evidence": "The ASC, the Cybernetics Society, WOSC, Kybernetes and Cybernetics and Systems are all active in 2026, but from the 1970s they serve mainly second-order and management cybernetics. With fixed shares N will keep Cybernetics high after 1980; the shares should arguably shift to 13 after about 1975.",
+   "sources": [
+    "https://cybsoc.org/",
+    "https://en.wikipedia.org/wiki/American_Society_for_Cybernetics"
+   ]
+  },
+  {
+   "programme": 13,
+   "field": "end_year",
+   "dataset": 2000,
+   "evidence": "Cybernetics & Human Knowing (1992-), Constructivist Foundations (2005-), the Heinz von Foerster conferences (2003-2011), ISA RC51 (Research Committee 1998) and its Journal of Sociocybernetics (2000-) show continued institutional activity after 2000. The dataset's reading (journals that curate rather than extend) is a judgement about generativity that N does not test.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Constructivist_Foundations",
+    "https://hvfoerster.univie.ac.at/congress/",
+    "https://sociocybernetics.org/about"
+   ]
+  },
+  {
+   "programme": 14,
+   "field": "end_year",
+   "dataset": 2000,
+   "evidence": "Soziale Systeme ran 1995-2024, the Luhmann Nachlass edition runs 2015-2030, and a Luhmann conference has met in Dubrovnik since 2007 (annually by the 2020s). Institutionally the school is active to 2026; the dataset's end rests on the generativity criterion.",
+   "sources": [
+    "https://de.wikipedia.org/wiki/Soziale_Systeme_(Zeitschrift)",
+    "https://idw-online.de/de/news610971",
+    "https://iuc.hr/programme/516"
+   ]
+  },
+  {
+   "programme": 6,
+   "field": "peak",
+   "dataset": [
+    1961,
+    1975
+   ],
+   "evidence": "System dynamics institutionalised late: Bergen group 1971, international conferences from 1976, the Society 1983, System Dynamics Review 1985, Bergen master and PhD 1995, European Master 2010. The only dedicated institution in the dataset's peak window is the MIT group (1956). N rises steadily to 2026.",
+   "sources": [
+    "https://systemdynamics.org/from-bergen-to-global-uibs-system-dynamics-group/",
+    "https://www.systemdynamics.org/history/"
+   ]
+  },
+  {
+   "programme": 8,
+   "field": "peak",
+   "dataset": [
+    1975,
+    1990
+   ],
+   "evidence": "Chaos journals were all founded 1980-1993 (Physica D 1980, Nonlinearity 1988, Chaos, IJBC and Chaos Solitons & Fractals 1991, Fractals 1993), as were CNLS (1980), Dynamics Days (1980/82), UCSD INLS (1986) and SCTPLS (1991). Institutional peak about 1985-2000, later than the dataset's peak.",
+   "sources": [
+    "https://cnls-www.lanl.gov/external/History.php",
+    "https://abdn.elsevierpure.com/en/activities/dynamics-days-latin-america-and-the-caribbean-2018/"
+   ]
+  },
+  {
+   "programme": 8,
+   "field": "end_year",
+   "dataset": 2000,
+   "evidence": "All the chaos journals and Dynamics Days are active in 2026 (now 'nonlinear science' broadly). Fixed shares will keep node 8 high after 2000; consider whether those journals belong to the Dynamical Systems discipline (20) after about 2000.",
+   "sources": [
+    "https://api.crossref.org/journals/1054-1500",
+    "https://sites.google.com/view/ddayseurope"
+   ]
+  },
+  {
+   "programme": 7,
+   "field": "start_year",
+   "dataset": 1972,
+   "evidence": "No dedicated complexity-science institution before the Santa Fe Institute (1984) and CCSR Illinois (1986); the 1972 start marks Anderson's paper. A 12-year lead of the dataset over the institutional record.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Santa_Fe_Institute",
+    "https://www.complexityexplorer.org/explore/resources/16-center-for-complex-systems-research"
+   ]
+  },
+  {
+   "programme": 7,
+   "field": "peak",
+   "dataset": [
+    1984,
+    2000
+   ],
+   "evidence": "Institutions kept being founded after 2000: Complex Systems Society and CCS (2004), NICO (2004), ISC-PIF (2005), IXXI (c. 2006), Bristol (2006) and Warwick (2007) doctoral centres, CSH Vienna (2016), Journal of Physics: Complexity (2020). The institutional stock peaks around 2005-2020, not by 2000.",
+   "sources": [
+    "https://cssociety.org/about",
+    "https://iscpif.fr/",
+    "https://csh.ac.at/about/"
+   ]
+  },
+  {
+   "programme": 10,
+   "field": "peak",
+   "dataset": [
+    2001,
+    2012
+   ],
+   "evidence": "Network-science institutions date from 2004-2016 (CCNR 2004, NetSci 2006, Network Science and Journal of Complex Networks 2013, Northeastern PhD 2013, Network Science Institute 2015, Applied Network Science 2016). Institutional stock still rising after 2012.",
+   "sources": [
+    "https://netscisociety.net/netsci-conferences/",
+    "https://news.northeastern.edu/2015/11/06/world-renowned-scholars-launch-northeasterns-network-science-institute/"
+   ]
+  },
+  {
+   "programme": 52,
+   "field": "start_year",
+   "dataset": 1961,
+   "evidence": "The first dedicated institution is the Bloomington Workshop (1973), then the Common Property Network (1984) and IASCP (1989). The 1961 start marks the polycentricity paper; institutional emergence is 12-28 years later.",
+   "sources": [
+    "https://ostromworkshop.indiana.edu/about/ostroms-history",
+    "https://iasc-commons.org/?p=799"
+   ]
+  }
+ ]
+}

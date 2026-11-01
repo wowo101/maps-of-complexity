@@ -1,0 +1,1036 @@
+{
+ "biosemiotics OR biosemiotic OR biosemiotician OR biosemioticians OR zoosemiotics OR zoosemiotic OR phytosemiotics OR ecosemiotics OR ecosemiotic OR \"code biology\" OR \"semantic biology\" OR (\"organic codes\" AND Barbieri) OR \"semiotic freedom\" OR \"semiotic scaffolding\" OR (Umwelt AND semiotic AND Uexküll)": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"code biology\" OR stemmed \"semantic biology\" OR stemmed \"semiotic freedom\" OR stemmed \"semiotic scaffolding\" OR biosemiotic OR biosemiotician OR biosemioticians OR biosemiotics OR ecosemiotic OR ecosemiotics OR phytosemiotics OR zoosemiotic OR zoosemiotics OR (Barbieri AND stemmed \"organic codes\") OR (Uexküll AND Umwelt AND semiotic));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W628399363",
+     "year": 1974,
+     "title": "Perspectives in Zoosemiotics",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "zoosemiotics",
+      "animal communication",
+      "animal language",
+      "animal cognition"
+     ]
+    },
+    {
+     "id": "W2129069833",
+     "year": 1970,
+     "title": "Review: Marcello Barbieri (ed.) (2007) Introduction to Biosemiotics. The new biological synthesis. Dordrecht: Springer",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biosemiotics",
+      "philosophy of biology",
+      "semiotics"
+     ]
+    },
+    {
+     "id": "W2020787761",
+     "year": 1974,
+     "title": "Thomas A. Sebeok, Perspectives in Zoosemiotics. The Hague: Mouton, 1972. Pp. 188. - Robert A. Hinde (ed.), Non-verbal communication. Cambridge: University Press, 1972. Pp. xiii + 443.",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "zoosemiotics",
+      "nonverbal communication",
+      "animal communication",
+      "animal behavior",
+      "animal language"
+     ]
+    },
+    {
+     "id": "W1890502856",
+     "year": 1970,
+     "title": "Biocommunication of Unicellular and Multicellular Organisms",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biocommunication",
+      "biosemiotics",
+      "chemical communication",
+      "unicellular organisms",
+      "multicellular organisms"
+     ]
+    },
+    {
+     "id": "W2465011511",
+     "year": 1977,
+     "title": "The body mind problem from the viewpoint of psychoanalysis and of biosemiotic.",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "mind-body problem",
+      "psychoanalysis",
+      "biosemiotics",
+      "semiotics of the body"
+     ]
+    },
+    {
+     "id": "W2068295833",
+     "year": 1965,
+     "title": "Zoosemiotics: Juncture of Semiotics and the Biological Study of Behavior:Animal Communication. By Hubert Frings and Mable Frings. Blaisdell (Ginn), New York, 1964. 216 pp. $2.50.",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "zoosemiotics",
+      "animal communication",
+      "semiotics",
+      "animal behavior"
+     ]
+    },
+    {
+     "id": "W2936324173",
+     "year": 1974,
+     "title": "ZOOSEMIOTICS: ETHOLOGY AND THE THEORY OF SIGNS",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "zoosemiotics",
+      "animal behavior",
+      "ethology",
+      "semiotics",
+      "animal communication"
+     ]
+    },
+    {
+     "id": "W2031195267",
+     "year": 1968,
+     "title": "A selected and annotated guide to the literature of zoosemiotics and its background",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "zoosemiotics",
+      "animal communication",
+      "animal language",
+      "animal behavior",
+      "animal cognition"
+     ]
+    },
+    {
+     "id": "W2048731865",
+     "year": 1973,
+     "title": "Biosemiotic analysis of the body‐mind relation",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "biosemiotics",
+      "mind-body problem",
+      "semiotics of the body",
+      "philosophy of mind"
+     ]
+    },
+    {
+     "id": "W563454878",
+     "year": 1975,
+     "title": "Zoosemiotics",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "zoosemiotics",
+      "animal communication",
+      "animal language",
+      "animal cognition",
+      "human-animal relations"
+     ]
+    },
+    {
+     "id": "W4252566993",
+     "year": 1968,
+     "title": "\"Zoosemiotics\"",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "zoosemiotics",
+      "animal communication",
+      "animal language"
+     ]
+    },
+    {
+     "id": "W2494746676",
+     "year": 1969,
+     "title": "8 TIME, SPACE, AND HIERARCHY IN ZOOSEMIOTICS",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "zoosemiotics",
+      "animal communication",
+      "time",
+      "space",
+      "hierarchy"
+     ]
+    },
+    {
+     "id": "W1495145860",
+     "year": 1970,
+     "title": "Biosemiotics, Bioinformatics, and Responsibility: Ambivalent Consequences of the Deciphering of the Human Genome for Society and Science",
+     "topic": "Bioethics and Human Rights Issues",
+     "field": "Computer Science",
+     "keywords": [
+      "biosemiotics",
+      "bioinformatics",
+      "human genome sequencing",
+      "genetic code",
+      "genetic research ethics"
+     ]
+    },
+    {
+     "id": "W1694184899",
+     "year": 1974,
+     "title": "Linguistics: Perspectives in Zoosemiotics. THOMAS A. SEBEOK",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "zoosemiotics",
+      "animal communication",
+      "animal language",
+      "animal behavior",
+      "animal cognition"
+     ]
+    },
+    {
+     "id": "W2503212313",
+     "year": 1977,
+     "title": "Biosemiotic Interpretations of Perceptual-Motor Processes and Their Involvement in Higher Cognitive Functions",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "biosemiotics",
+      "higher mental functions",
+      "perception",
+      "motor control"
+     ]
+    },
+    {
+     "id": "W2150258569",
+     "year": 1970,
+     "title": "From Biosphere to Semiosphere to Social Lifeworlds. Biology as an Understanding Social Science",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biosemiotics",
+      "semiotics",
+      "lifeworld",
+      "reductionism",
+      "vitalism"
+     ]
+    },
+    {
+     "id": "W2326464660",
+     "year": 1973,
+     "title": "Perspectives in Zoosemiotics Thomas A. Sebeok",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "zoosemiotics",
+      "animal communication",
+      "animal language",
+      "animal behavior",
+      "animal cognition"
+     ]
+    },
+    {
+     "id": "W196432713",
+     "year": 1979,
+     "title": "The Beagle record",
+     "topic": "Phenomenology and Existential Philosophy",
+     "field": "Psychology",
+     "keywords": [
+      "phenomenology",
+      "scientism",
+      "reductionism",
+      "Merleau-Ponty",
+      "Charles Sanders Peirce"
+     ]
+    },
+    {
+     "id": "W1601413807",
+     "year": 1970,
+     "title": "Information in Plant Life and Development: A Biosemiotic Approach",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "plant development",
+      "biosemiotics",
+      "plant knowledge",
+      "plant signaling",
+      "L-systems"
+     ]
+    },
+    {
+     "id": "W3137452077",
+     "year": 1979,
+     "title": "Zoosemiotic Components of Human Communication",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "zoosemiotics",
+      "human communication",
+      "animal communication",
+      "semiotics"
+     ]
+    },
+    {
+     "id": "W4250108127",
+     "year": 1975,
+     "title": "Zoosemiotics: At the Intersection of Nature and Culture",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "zoosemiotics",
+      "animal communication",
+      "human-animal relations",
+      "nature and culture",
+      "animal language"
+     ]
+    },
+    {
+     "id": "W1488979290",
+     "year": 1970,
+     "title": "Topological Aspects of Biosemiotics",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biosemiotics",
+      "topology",
+      "compactness",
+      "completeness",
+      "orbit spaces"
+     ]
+    },
+    {
+     "id": "W1904634843",
+     "year": 1970,
+     "title": "Affordances are Signs",
+     "topic": "Whitehead's Philosophy and Applications",
+     "field": "Environmental Science",
+     "keywords": [
+      "affordances",
+      "Charles Sanders Peirce",
+      "Alfred North Whitehead",
+      "biosemiotics",
+      "reductionism"
+     ]
+    },
+    {
+     "id": "W1957783705",
+     "year": 1970,
+     "title": "The Cybersemiotic Model of Communication: An Evolutionary View on the Threshold between Semiosis and Informational Exchange",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybersemiotics",
+      "semiosis",
+      "biosemiotics",
+      "autopoiesis",
+      "second-order cybernetics"
+     ]
+    },
+    {
+     "id": "W2029712061",
+     "year": 1965,
+     "title": "Mimicry and the Evolution of Animal Communication",
+     "topic": "Animal Vocal Communication and Behavior",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "mimicry",
+      "animal communication",
+      "evolution of communication",
+      "signal evolution"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"code biology\" OR stemmed \"semantic biology\" OR stemmed \"semiotic freedom\" OR stemmed \"semiotic scaffolding\" OR biosemiotic OR biosemiotician OR biosemioticians OR biosemiotics OR ecosemiotic OR ecosemiotics OR phytosemiotics OR zoosemiotic OR zoosemiotics OR (Barbieri AND stemmed \"organic codes\") OR (Uexküll AND Umwelt AND semiotic));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W2027518473",
+     "year": 1999,
+     "title": "Biosemiotics and the foundation of cybersemiotics: Reconceptualizing the insights of ethology, second-order cybernetics, and Peirce’s semiotics in biosemiotics to create a non-Cartesian information science",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biosemiotics",
+      "cybersemiotics",
+      "ethology",
+      "second-order cybernetics",
+      "Charles Sanders Peirce"
+     ]
+    },
+    {
+     "id": "W2305213996",
+     "year": 1997,
+     "title": "Ecosemiotics and the Creation of Metaphor",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "ecosemiotics",
+      "metaphor",
+      "environmental communication"
+     ]
+    },
+    {
+     "id": "W2021063356",
+     "year": 1998,
+     "title": "Beobachtungsstudien im Rahmen eines naturheilkundlichen Klinikverbunds",
+     "topic": "Complementary and Alternative Medicine Studies",
+     "field": "Medicine",
+     "keywords": [
+      "placebo effect",
+      "biosemiotics",
+      "semiotics",
+      "non-specific effects",
+      "complementary therapy"
+     ]
+    },
+    {
+     "id": "W2002762631",
+     "year": 1992,
+     "title": "Biosemiotics ?a paradigm of biology",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biosemiotics",
+      "semiotics",
+      "signals",
+      "deterministic chaos",
+      "interdisciplinary biology"
+     ]
+    },
+    {
+     "id": "W2023730779",
+     "year": 1997,
+     "title": "Patterns of Life: Intertwining Identity and Cognition",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "sensemaking",
+      "autonomy and heteronomy",
+      "social norms",
+      "prosthetics",
+      "amputees"
+     ]
+    },
+    {
+     "id": "W2051503116",
+     "year": 1999,
+     "title": "Biosemiotics and formal ontology",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biosemiotics",
+      "formal ontology",
+      "philosophy of biology",
+      "semiotics"
+     ]
+    },
+    {
+     "id": "W2993411539",
+     "year": 1998,
+     "title": "The monster code: biology and the computer sciences.",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "computational biology",
+      "interdisciplinary research"
+     ]
+    },
+    {
+     "id": "W78063597",
+     "year": 1994,
+     "title": "The computational notion of life",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "artificial life",
+      "concept of life",
+      "autopoiesis",
+      "biosemiotics",
+      "semiotics"
+     ]
+    },
+    {
+     "id": "W3034766250",
+     "year": 1992,
+     "title": "The Semiotic Web 1991: Biosemiotics",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biosemiotics",
+      "semiotics",
+      "biological systems"
+     ]
+    },
+    {
+     "id": "W2148973357",
+     "year": 1999,
+     "title": "Money and the Semiotics of Ecosystem Dissolution",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "money",
+      "semiotics",
+      "ecosemiotics",
+      "human ecology",
+      "Cartesian dualism"
+     ]
+    },
+    {
+     "id": "W2811004639",
+     "year": 1997,
+     "title": "Biosemiótica. Un paradigma emergente en Biología: (Biosemiotics. An Emerging Paradigm in Biology)",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biosemiotics",
+      "semiotics",
+      "philosophy of biology",
+      "biological information",
+      "biological systems"
+     ]
+    },
+    {
+     "id": "W2078325089",
+     "year": 1999,
+     "title": "Literary biosemiotics and the postmodern ecology of John Clare",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "John Clare",
+      "landscape ecology",
+      "nature and language",
+      "personification",
+      "irony"
+     ]
+    },
+    {
+     "id": "W17260244",
+     "year": 1998,
+     "title": "Cybersemiotics: A suggestion for a transdisciplinary framework for description of observing, anticipatory and meaning producing systems",
+     "topic": "Cybernetics and Technology in Society",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cybersemiotics",
+      "semiosis",
+      "signification",
+      "second-order cybernetics",
+      "autopoiesis"
+     ]
+    },
+    {
+     "id": "W4230633099",
+     "year": 1992,
+     "title": "Biosemiotics: A Functional-Evolutionary Approach to the Analysis of the Sense of Information",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biosemiotics",
+      "information",
+      "information evolution",
+      "semiotics"
+     ]
+    },
+    {
+     "id": "W1995205548",
+     "year": 1999,
+     "title": "Towards biosemiotics with Yuri Lotman",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biosemiotics",
+      "Yuri Lotman",
+      "semiotics of life"
+     ]
+    },
+    {
+     "id": "W4256320162",
+     "year": 1990,
+     "title": "Zoosemiotics, Ethology, and Semiogenesis",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "zoosemiotics",
+      "ethology",
+      "animal communication",
+      "animal behavior",
+      "animal language"
+     ]
+    },
+    {
+     "id": "W4230431211",
+     "year": 1992,
+     "title": "Phytosemiotics Revisited",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "plant communication",
+      "plant signaling",
+      "plant hormones",
+      "plant-plant communication"
+     ]
+    },
+    {
+     "id": "W1982397150",
+     "year": 1999,
+     "title": "Editor’s note: Towards a prehistory of biosemiotics",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biosemiotics"
+     ]
+    },
+    {
+     "id": "W167949490",
+     "year": 1988,
+     "title": "Possible contribution of biosemiotics to the problem of communication among lymphocyts",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biosemiotics",
+      "semiotics",
+      "immunology terminology",
+      "memory cells",
+      "antigen recognition"
+     ]
+    },
+    {
+     "id": "W1533571226",
+     "year": 1990,
+     "title": "Basics of semiotics",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "semiotics",
+      "signs",
+      "semiosis",
+      "literary semiotics",
+      "zoosemiotics"
+     ]
+    },
+    {
+     "id": "W3196952874",
+     "year": 1992,
+     "title": "On the Specificity of Musculoskeletal Symptoms: A Biosemiotic Excursion",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "musculoskeletal symptoms",
+      "biosemiotics",
+      "symptom specificity",
+      "mind-body problem"
+     ]
+    },
+    {
+     "id": "W1530004676",
+     "year": 1997,
+     "title": "Semiotics in landscape design",
+     "topic": "Landscape and Cultural Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "semiotics",
+      "landscape design",
+      "signs",
+      "semiosphere",
+      "Umwelt"
+     ]
+    },
+    {
+     "id": "W1982375023",
+     "year": 1995,
+     "title": "Semantic control systems",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "control theory",
+      "cybernetics",
+      "semiotics",
+      "metasystem",
+      "negative feedback"
+     ]
+    },
+    {
+     "id": "W1539075894",
+     "year": 1992,
+     "title": "Biosemiotics: The Semiotic Web 1991",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biosemiotics",
+      "semiotics"
+     ]
+    },
+    {
+     "id": "W2011816797",
+     "year": 1999,
+     "title": "Biosemiotics in the twentieth century: A view from biology",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biosemiotics",
+      "mathematical biology",
+      "cybernetics",
+      "concept of information",
+      "meaning"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"code biology\" OR stemmed \"semantic biology\" OR stemmed \"semiotic freedom\" OR stemmed \"semiotic scaffolding\" OR biosemiotic OR biosemiotician OR biosemioticians OR biosemiotics OR ecosemiotic OR ecosemiotics OR phytosemiotics OR zoosemiotic OR zoosemiotics OR (Barbieri AND stemmed \"organic codes\") OR (Uexküll AND Umwelt AND semiotic));\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7215037999",
+     "year": 2026,
+     "title": "Murray Stein’s Route 66 to Code Biology",
+     "topic": "Jungian Analytical Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "Jungian psychology",
+      "individuation",
+      "evolution",
+      "archetypes",
+      "neural code"
+     ]
+    },
+    {
+     "id": "W1807588093",
+     "year": 2007,
+     "title": "From the meaning of embodiment to the embodiment of meaning",
+     "topic": "Phenomenology and Existential Philosophy",
+     "field": "Psychology",
+     "keywords": [
+      "embodiment",
+      "phenomenology of the body",
+      "semiotics",
+      "signs",
+      "image schemas"
+     ]
+    },
+    {
+     "id": "W2438149403",
+     "year": 2017,
+     "title": "Is visual culture a by-product of the repression of nonverbal communication?",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "nonverbal communication",
+      "repression",
+      "visual culture",
+      "linguistic imperialism",
+      "speech therapy"
+     ]
+    },
+    {
+     "id": "W3040226092",
+     "year": 2020,
+     "title": "Philosophy as communication theory",
+     "topic": "Phenomenology and Existential Philosophy",
+     "field": "Psychology",
+     "keywords": [
+      "communication theory",
+      "ontology of communication",
+      "relationality",
+      "intersubjectivity",
+      "process philosophy"
+     ]
+    },
+    {
+     "id": "W7165150672",
+     "year": 2026,
+     "title": "What Is It Like to Be a Swan?",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biosemiotics",
+      "Indigenous epistemologies",
+      "Robin Wall Kimmerer",
+      "Marisol de la Cadena",
+      "cosmopolitics"
+     ]
+    },
+    {
+     "id": "W2108521138",
+     "year": 2012,
+     "title": "CONTINUIDADES Y DIFERENCIAS EN ANIMALES Y HUMANOS: UNA PERSPECTIVA FENOMENOLÓGICA DESDE EDMUND HUSSERL Y JAKOB VON UEXKÜLL",
+     "topic": "Phenomenology and Existential Philosophy",
+     "field": "Psychology",
+     "keywords": [
+      "Jakob von Uexküll",
+      "phenomenology",
+      "Umwelt",
+      "animal consciousness",
+      "human-animal distinction"
+     ]
+    },
+    {
+     "id": "W4415525748",
+     "year": 2025,
+     "title": "Examining trust and agency in emotionalized AI through a 4E and biosemiotic lens: a case study of AI companionship in Japan",
+     "topic": "Social Robot Interaction and HRI",
+     "field": "Psychology",
+     "keywords": [
+      "AI companions",
+      "trust in AI",
+      "intimacy",
+      "4E cognition",
+      "biosemiotics"
+     ]
+    },
+    {
+     "id": "W2318916863",
+     "year": 2012,
+     "title": "“Polanyian Biosemiotics and the From-Via-To Dimensions of Meaning”",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Karl Polanyi",
+      "biosemiotics",
+      "meaning",
+      "semiotics",
+      "philosophy of biology"
+     ]
+    },
+    {
+     "id": "W2582224308",
+     "year": 2016,
+     "title": "Bioenergy Economy: A Biosemiotic Model of Care",
+     "topic": "Bioeconomy and Sustainability Development",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "biosemiotics",
+      "care"
+     ]
+    },
+    {
+     "id": "W7124715659",
+     "year": 2026,
+     "title": "Humanistic Medicine",
+     "topic": "Medicine, History, and Philosophy",
+     "field": "Medicine",
+     "keywords": [
+      "humanistic medicine",
+      "narrative medicine",
+      "patient-centered medicine",
+      "person-centered medicine",
+      "personalized medicine"
+     ]
+    },
+    {
+     "id": "W2906841666",
+     "year": 2017,
+     "title": "A Terminological and Conceptual Intermezzo",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Thomas A. Sebeok",
+      "musement",
+      "biosemiotics",
+      "semiosis",
+      "nonverbal communication"
+     ]
+    },
+    {
+     "id": "W4411988514",
+     "year": 2025,
+     "title": "Biophotonic Holography: Light as the Semiotic Foundation of Biological Information Processing",
+     "topic": "Biofield Effects and Biophysics",
+     "field": "Medicine",
+     "keywords": [
+      "quantum coherence in biological systems",
+      "biological information processing",
+      "quantum biology",
+      "biosemiotics",
+      "distributed computing"
+     ]
+    },
+    {
+     "id": "W96060558",
+     "year": 2009,
+     "title": "From Animal to Man: Thought and Language",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "biosemiotics",
+      "René Thom",
+      "Thomas A. Sebeok",
+      "Thomism",
+      "semiotics"
+     ]
+    },
+    {
+     "id": "W2723202245",
+     "year": 2017,
+     "title": "Human Distributed Cognition from an Organism-in-Its-Environment Perspective",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "distributed cognition",
+      "human cognition",
+      "organism-environment interaction",
+      "ontogeny"
+     ]
+    },
+    {
+     "id": "W2009212662",
+     "year": 2010,
+     "title": "Steps to a Semiotics of Being",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Umwelt",
+      "ecosemiotics",
+      "zoosemiotics",
+      "semioethics",
+      "existential semiotics"
+     ]
+    },
+    {
+     "id": "W7107942186",
+     "year": 2024,
+     "title": "Plant Consciousness? A Biosemiotic and Embodied Cognition Approach_License: CC BY 4.0",
+     "topic": "Plant and Biological Electrophysiology Studies",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "plant consciousness",
+      "biosemiotics",
+      "embodied cognition",
+      "plant cognition"
+     ]
+    },
+    {
+     "id": "W3006329697",
+     "year": 2020,
+     "title": "A strawberry, an animal cry and a human subject: Where existential semiotics, biosemiotics and relational metaphysics seem to meet one another",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "existential semiotics",
+      "biosemiotics",
+      "relational metaphysics",
+      "Yuri Lotman",
+      "Greimas"
+     ]
+    },
+    {
+     "id": "W1506888295",
+     "year": 2003,
+     "title": "Evolution and Learning: The Baldwin Effect Reconsidered",
+     "topic": "Philosophy and History of Science",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Baldwin effect",
+      "learned behavior",
+      "evolution of the mind",
+      "niche construction",
+      "developmental systems theory"
+     ]
+    },
+    {
+     "id": "W4386518931",
+     "year": 2023,
+     "title": "A mixed-method study of medical students’ perceptions of social accountability in medical education. Comparing the roles of equity identities, empathies, and curriculum regulation.",
+     "topic": "Innovations in Medical Education",
+     "field": "Medicine",
+     "keywords": [
+      "social accountability",
+      "medical students",
+      "empathy",
+      "intersectionality",
+      "curriculum regulation"
+     ]
+    },
+    {
+     "id": "W4405281623",
+     "year": 2024,
+     "title": "Валерий Савчук – исследователь компьютерных игр",
+     "topic": "Digital Games and Media",
+     "field": "Social Sciences",
+     "keywords": [
+      "online presence",
+      "embodiment",
+      "digital environment",
+      "visual ecology",
+      "biopolitics"
+     ]
+    },
+    {
+     "id": "W4412809633",
+     "year": 2025,
+     "title": "Interpreted Landscapes: An Ecosemiotic Reading of Gianni Celati’s Verso la foce",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Gianni Celati",
+      "ecosemiotics",
+      "landscape",
+      "perception",
+      "seeing and hearing"
+     ]
+    },
+    {
+     "id": "W2733201264",
+     "year": 2009,
+     "title": "Translating Jakob von Uexküll — Reframing Umweltlehre as biosemiotics",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "Jakob von Uexküll",
+      "biosemiotics",
+      "translation of scientific terms",
+      "Thomas A. Sebeok",
+      "semiotics"
+     ]
+    },
+    {
+     "id": "W4408892005",
+     "year": 2025,
+     "title": "Conclusion and Postscript",
+     "topic": "Ecocriticism and Environmental Literature",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "cultural ecology",
+      "Julian Steward",
+      "ecocriticism",
+      "biosemiotics",
+      "cultural linguistics"
+     ]
+    },
+    {
+     "id": "W2991151511",
+     "year": 2010,
+     "title": "A Critical Companion to Zoosemiotics:: People, Paths, Ideas",
+     "topic": "Semiotics and Representation Studies",
+     "field": "Arts and Humanities",
+     "keywords": [
+      "zoosemiotics",
+      "animal communication",
+      "animal language",
+      "animal cognition",
+      "human-animal relations"
+     ]
+    },
+    {
+     "id": "W4409780775",
+     "year": 2025,
+     "title": "The Evolution of Music: Human and Non-Human",
+     "topic": "Language and cultural evolution",
+     "field": "Social Sciences",
+     "keywords": [
+      "origins of music",
+      "sexual selection",
+      "natural selection",
+      "adaptationism",
+      "exaptation"
+     ]
+    }
+   ]
+  }
+ }
+}

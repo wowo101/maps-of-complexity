@@ -1,0 +1,87 @@
+/* The Lifecycles view: groups of panels on the page's surface, each a programme's name, its years
+   (or, under the pointer, a year's two values) and its plot, drawn by lifecycles.ts in pixels. The
+   lines take the category's colours through --lc-i (its fill) and --lc-g (its second ink, the peak
+   colour in the light theme and the fill lifted in the dark one), set per panel. Both lines are only
+   ever drawn on the surface or on the peak band, which steps away from the lines' colours (lighter
+   in the light theme, darker in the dark one), so neither falls below its contrast on the surface. */
+
+:root { --lc-band: #ffffff; }
+html[data-theme="dark"] { --lc-band: rgba(0, 0, 0, 0.5); }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) { --lc-band: rgba(0, 0, 0, 0.5); }
+}
+
+/* the three selects in the map tools, shown only in this view; the fit only while grouped */
+.lifecycles-order { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.lifecycles-order label { display: flex; align-items: center; gap: 6px; }
+.lifecycles-order select { padding: 4px 6px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--bg-2); color: var(--fg); font: inherit; cursor: pointer; }
+.lifecycles-order select:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.lifecycles-order select:disabled { color: var(--fg-3); cursor: default; }
+.lifecycles-fit:has(select:disabled) { color: var(--fg-3); }
+
+.lifecycles { padding: 6px 16px 40px var(--inset); font-family: var(--sans); }
+.lc-group { margin-top: 18px; }
+.lc-group[hidden] { display: none; }
+.lc-heading { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--line); font-size: 13px; font-weight: 600; color: var(--fg-2); }
+.lc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 4px 12px; }
+
+/* A panel is outlined on hover and, the same way, while selected, keeping its place and size and
+   its ground left as the surface; a search that leaves it out fades it by the --o the highlight
+   writes */
+.lc-panel { position: relative; min-width: 0; margin: 0 -9px; padding: 8px 9px 6px; border: 1px solid transparent; border-radius: 8px; cursor: pointer; opacity: var(--o, 1); transition: opacity 0.2s; scroll-margin: calc(var(--sticky-top, 0px) + 64px) 0 16px; }
+.lc-panel[hidden] { display: none; }
+.lc-panel:hover, .lc-panel.is-selected { border-color: var(--line-2); }
+.lc-panel:focus { outline: none; }
+.lc-panel:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.lc-name { margin: 0; overflow: hidden; font-size: 13px; font-weight: 600; font-variation-settings: "wdth" 90; line-height: 1.3; color: var(--fg); white-space: nowrap; text-overflow: ellipsis; }
+.lc-meta { margin: 1px 0 4px; font-size: 11.5px; line-height: 1.35; color: var(--fg-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.lc-readout { color: var(--fg-2); }
+.lc-readout b { margin-right: 4px; font-weight: 600; color: var(--fg); }
+.lc-readout[hidden], .lc-years[hidden] { display: none; }
+/* the two lines' keys before their values */
+.lc-k { display: inline-block; width: 11px; margin: 0 4px 0 6px; vertical-align: middle; border-top: 2px solid var(--lc-i); }
+.lc-k-g { border-top: 2px dashed var(--lc-g); }
+
+.lc-plot { display: block; width: 100%; height: 88px; overflow: visible; }
+.lc-peak { fill: var(--lc-band); }
+.lc-year { stroke: var(--line); stroke-width: 1; }
+.lc-base { stroke: var(--line-2); stroke-width: 1; }
+.lc-tick { stroke: var(--fg-2); stroke-width: 1.5; }
+.lc-label { font-size: 10px; fill: var(--fg-3); text-anchor: middle; }
+/* the lines: 1.5 px in a wrapped panel, 1.25 in a fitted one */
+.lc-g, .lc-i { fill: none; stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+.lifecycles.is-fitted .lc-grid .lc-g, .lifecycles.is-fitted .lc-grid .lc-i { stroke-width: 1.25; }
+.lc-g { stroke: var(--lc-g); stroke-dasharray: 4 3; stroke-linecap: butt; }
+.lc-i { stroke: var(--lc-i); }
+.lc-rule { stroke: var(--fg-2); stroke-width: 1; pointer-events: none; }
+/* in works per million, the square-root axis's top and the tick at a quarter of its height: each
+   a dotted line, the quarter's fainter, and its value, small, at the left */
+.lc-topline { stroke: var(--line-2); stroke-width: 1; stroke-dasharray: 1 2; }
+.lc-tickline { stroke: var(--line); stroke-width: 1; stroke-dasharray: 1 2; }
+.lc-top, .lc-tickvalue { font-size: 9.5px; fill: var(--fg-3); font-variant-numeric: tabular-nums; paint-order: stroke; stroke: var(--bg); stroke-width: 3px; stroke-linejoin: round; }
+
+/* Fitted into rows or columns, every panel's plot is --lc-w by --lc-h (lifecycles.ts fits them to
+   the fullest row, or to the --lc-n columns side by side), the groups scrolling sideways together
+   when the minimum width overflows the area (--lc-avail wide, the groups --lc-span). In rows each
+   group is one row, its heading staying put as they scroll */
+.lifecycles.is-fitted { overflow-x: auto; }
+.lifecycles.is-fitted .lc-grid .lc-plot { height: var(--lc-h); }
+.lifecycles.is-fitted .lc-grid .lc-w { display: none; }
+.lifecycles.is-fitted .lc-grid .lc-k { width: 8px; margin: 0 3px 0 4px; }
+.lifecycles.in-rows .lc-group { width: var(--lc-span); }
+.lifecycles.in-rows .lc-heading { position: sticky; left: 0; width: var(--lc-avail); }
+.lifecycles.in-rows .lc-grid { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: var(--lc-w); justify-content: start; }
+/* In columns each group is one column, its heading at the top, the headings sharing one row; by
+   category no heading is drawn, since the category bar above names them in the same order and the
+   panels carry their colours */
+.lifecycles.in-columns { display: grid; grid-template-columns: repeat(var(--lc-n), var(--lc-w)); grid-template-rows: auto 1fr; column-gap: 12px; justify-content: start; align-items: start; }
+.lifecycles.in-columns .lc-group:not([hidden]) { grid-row: 1 / span 2; display: grid; grid-template-rows: subgrid; min-width: 0; }
+.lifecycles.in-columns[data-group="category"] .lc-heading { display: none; }
+.lifecycles.in-columns .lc-heading { align-self: end; align-items: flex-start; }
+.lifecycles.in-columns .lc-heading .swatch { margin-top: 3px; flex: none; }
+.lifecycles.in-columns .lc-grid { grid-template-columns: var(--lc-w); align-self: start; }
+
+/* works and events, as in the river (works.css), with a wider target for the pointer */
+.lifecycles.works-on .pwork, .lifecycles.works-on .pwork-spans { display: inline; }
+.lifecycles .pwork { cursor: default; }
+.lifecycles .lc-hit { fill: transparent; }

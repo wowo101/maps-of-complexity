@@ -1,0 +1,1080 @@
+{
+ "programme": "63",
+ "query_version": 1,
+ "query": "(\"ecological economics\" OR \"ecological economist\" OR \"ecological economists\" OR \"steady-state economy\" OR \"steady-state economics\" OR \"uneconomic growth\" OR \"biophysical economics\" OR (\"entropy law\" AND Georgescu-Roegen) OR (bioeconomics AND Georgescu-Roegen) OR (\"strong sustainability\" AND \"natural capital\")) NOT (emergy OR \"internet web services\" OR \"comprehensive dictionary brings together\")",
+ "terms": "degrowth OR \"de-growth\" OR décroissance",
+ "missed_query": "(degrowth OR \"de-growth\" OR décroissance) NOT ((\"ecological economics\" OR \"ecological economist\" OR \"ecological economists\" OR \"steady-state economy\" OR \"steady-state economics\" OR \"uneconomic growth\" OR \"biophysical economics\" OR (\"entropy law\" AND Georgescu-Roegen) OR (bioeconomics AND Georgescu-Roegen) OR (\"strong sustainability\" AND \"natural capital\")) OR (emergy OR \"internet web services\" OR \"comprehensive dictionary brings together\"))",
+ "counts": {
+  "terms": 9582,
+  "overlap": 263
+ },
+ "years": {
+  "terms_all": {
+   "2025": 954,
+   "2024": 748,
+   "2026": 714,
+   "2023": 661,
+   "2021": 567,
+   "2022": 546,
+   "2020": 527,
+   "2017": 459,
+   "2019": 459,
+   "2018": 449,
+   "2016": 354,
+   "2015": 323,
+   "2014": 264,
+   "2013": 246,
+   "2012": 243,
+   "2011": 174,
+   "2010": 158,
+   "2009": 125,
+   "2008": 120,
+   "2007": 108,
+   "2005": 88,
+   "2006": 83,
+   "2004": 63,
+   "1994": 49,
+   "2001": 46,
+   "2003": 46,
+   "1997": 39,
+   "1999": 38,
+   "2000": 34,
+   "2002": 34,
+   "1968": 33,
+   "1998": 33,
+   "1991": 28,
+   "1971": 27,
+   "1990": 26,
+   "1984": 25,
+   "1982": 24,
+   "1989": 24,
+   "1967": 23,
+   "1974": 23,
+   "1981": 22,
+   "1992": 22,
+   "1972": 21,
+   "1986": 21,
+   "1995": 21,
+   "1978": 20,
+   "1987": 20,
+   "1988": 20,
+   "1993": 20,
+   "1975": 19,
+   "1973": 18,
+   "1977": 18,
+   "1983": 18,
+   "1996": 18,
+   "1969": 17,
+   "1979": 17,
+   "1985": 17,
+   "1964": 16,
+   "1976": 16,
+   "1970": 15,
+   "1963": 13,
+   "1980": 13,
+   "1965": 12,
+   "1966": 12,
+   "1956": 8,
+   "1961": 8,
+   "1962": 8,
+   "1953": 6,
+   "1929": 5,
+   "1934": 5,
+   "1932": 4,
+   "1937": 4,
+   "1951": 4,
+   "1959": 4,
+   "1960": 4,
+   "1920": 3,
+   "1926": 3,
+   "1930": 3,
+   "1935": 3,
+   "1936": 3,
+   "1939": 3,
+   "1947": 3,
+   "1955": 3,
+   "1958": 3,
+   "1933": 2,
+   "1938": 2,
+   "1940": 2,
+   "1949": 2,
+   "1950": 2,
+   "1952": 2,
+   "1954": 2,
+   "1859": 1,
+   "1861": 1,
+   "1877": 1,
+   "1887": 1,
+   "1902": 1,
+   "1903": 1,
+   "1904": 1,
+   "1906": 1,
+   "1908": 1,
+   "1919": 1,
+   "1923": 1,
+   "1924": 1,
+   "1925": 1,
+   "1927": 1,
+   "1931": 1,
+   "1941": 1,
+   "1945": 1,
+   "1946": 1
+  },
+  "terms_top10": {
+   "2025": 178,
+   "2024": 161,
+   "2023": 131,
+   "2019": 109,
+   "2021": 109,
+   "2020": 108,
+   "2022": 100,
+   "2017": 90,
+   "2026": 79,
+   "2018": 69,
+   "2016": 57,
+   "2012": 45,
+   "2015": 42,
+   "2013": 41,
+   "2011": 39,
+   "2014": 34,
+   "2009": 19,
+   "2010": 19,
+   "2008": 10,
+   "2007": 9,
+   "1997": 8,
+   "2006": 8,
+   "2004": 7,
+   "1968": 6,
+   "1974": 6,
+   "2000": 6,
+   "2005": 6,
+   "1972": 5,
+   "1994": 5,
+   "2001": 5,
+   "2003": 5,
+   "1967": 4,
+   "1973": 4,
+   "1990": 4,
+   "1999": 4,
+   "2002": 4,
+   "1962": 3,
+   "1964": 3,
+   "1971": 3,
+   "1975": 3,
+   "1977": 3,
+   "1981": 3,
+   "1987": 3,
+   "1992": 3,
+   "1998": 3,
+   "1950": 2,
+   "1963": 2,
+   "1965": 2,
+   "1970": 2,
+   "1978": 2,
+   "1979": 2,
+   "1982": 2,
+   "1984": 2,
+   "1989": 2,
+   "1991": 2,
+   "1995": 2,
+   "1931": 1,
+   "1934": 1,
+   "1938": 1,
+   "1939": 1,
+   "1946": 1,
+   "1951": 1,
+   "1960": 1,
+   "1961": 1,
+   "1966": 1,
+   "1969": 1,
+   "1980": 1,
+   "1983": 1,
+   "1988": 1,
+   "1996": 1
+  },
+  "missed_all": {
+   "2025": 920,
+   "2024": 730,
+   "2026": 693,
+   "2023": 637,
+   "2021": 547,
+   "2022": 521,
+   "2020": 512,
+   "2017": 450,
+   "2019": 442,
+   "2018": 435,
+   "2016": 342,
+   "2015": 307,
+   "2014": 258,
+   "2013": 241,
+   "2012": 233,
+   "2011": 170,
+   "2010": 153,
+   "2009": 122,
+   "2008": 117,
+   "2007": 108,
+   "2005": 88,
+   "2006": 83,
+   "2004": 63,
+   "1994": 49,
+   "2001": 46,
+   "2003": 46,
+   "1997": 39,
+   "1999": 38,
+   "2000": 34,
+   "2002": 34,
+   "1968": 33,
+   "1998": 33,
+   "1991": 28,
+   "1971": 27,
+   "1990": 26,
+   "1984": 25,
+   "1989": 24,
+   "1967": 23,
+   "1974": 23,
+   "1981": 22,
+   "1992": 22,
+   "1972": 21,
+   "1982": 21,
+   "1978": 20,
+   "1986": 20,
+   "1988": 20,
+   "1993": 20,
+   "1995": 20,
+   "1975": 19,
+   "1987": 19,
+   "1973": 18,
+   "1977": 18,
+   "1983": 18,
+   "1996": 18,
+   "1969": 17,
+   "1979": 17,
+   "1985": 17,
+   "1964": 16,
+   "1976": 16,
+   "1970": 15,
+   "1963": 13,
+   "1980": 13,
+   "1965": 12,
+   "1966": 12,
+   "1956": 8,
+   "1961": 8,
+   "1962": 8,
+   "1953": 6,
+   "1929": 5,
+   "1934": 5,
+   "1932": 4,
+   "1937": 4,
+   "1951": 4,
+   "1959": 4,
+   "1960": 4,
+   "1920": 3,
+   "1926": 3,
+   "1930": 3,
+   "1935": 3,
+   "1936": 3,
+   "1939": 3,
+   "1947": 3,
+   "1955": 3,
+   "1958": 3,
+   "1933": 2,
+   "1938": 2,
+   "1940": 2,
+   "1949": 2,
+   "1950": 2,
+   "1952": 2,
+   "1954": 2,
+   "1859": 1,
+   "1861": 1,
+   "1877": 1,
+   "1887": 1,
+   "1902": 1,
+   "1903": 1,
+   "1904": 1,
+   "1906": 1,
+   "1908": 1,
+   "1919": 1,
+   "1923": 1,
+   "1924": 1,
+   "1925": 1,
+   "1927": 1,
+   "1931": 1,
+   "1941": 1,
+   "1945": 1,
+   "1946": 1
+  },
+  "missed_top10": {
+   "2025": 171,
+   "2024": 155,
+   "2023": 127,
+   "2019": 103,
+   "2021": 102,
+   "2020": 98,
+   "2022": 95,
+   "2017": 85,
+   "2026": 74,
+   "2018": 65,
+   "2016": 51,
+   "2012": 40,
+   "2013": 39,
+   "2011": 37,
+   "2015": 34,
+   "2014": 32,
+   "2009": 17,
+   "2010": 16,
+   "2008": 10,
+   "2007": 9,
+   "1997": 8,
+   "2006": 8,
+   "2004": 7,
+   "1968": 6,
+   "1974": 6,
+   "2000": 6,
+   "2005": 6,
+   "1972": 5,
+   "1994": 5,
+   "2001": 5,
+   "2003": 5,
+   "1967": 4,
+   "1973": 4,
+   "1990": 4,
+   "1999": 4,
+   "2002": 4,
+   "1962": 3,
+   "1964": 3,
+   "1971": 3,
+   "1975": 3,
+   "1977": 3,
+   "1981": 3,
+   "1987": 3,
+   "1992": 3,
+   "1998": 3,
+   "1950": 2,
+   "1963": 2,
+   "1965": 2,
+   "1970": 2,
+   "1978": 2,
+   "1979": 2,
+   "1982": 2,
+   "1984": 2,
+   "1989": 2,
+   "1991": 2,
+   "1931": 1,
+   "1934": 1,
+   "1938": 1,
+   "1939": 1,
+   "1946": 1,
+   "1951": 1,
+   "1960": 1,
+   "1961": 1,
+   "1966": 1,
+   "1969": 1,
+   "1980": 1,
+   "1983": 1,
+   "1988": 1,
+   "1995": 1,
+   "1996": 1
+  }
+ },
+ "samples": {
+  "missed_all": [
+   {
+    "id": "W4393136973",
+    "year": 2023,
+    "title": "U - Statistics and non parametric statistics for dependent data",
+    "topic": "Probability and Statistical Research",
+    "field": "Mathematics",
+    "keywords": [
+     "correlated data",
+     "central limit theorem",
+     "Wasserstein distance",
+     "alpha-mixing",
+     "adaptive density estimation"
+    ]
+   },
+   {
+    "id": "W4321180794",
+    "year": 2023,
+    "title": "Degrowth-oriented organisational value creation: A systematic literature review of case studies",
+    "topic": "Sustainability and Innovation in Business",
+    "field": "Business, Management and Accounting",
+    "keywords": [
+     "degrowth",
+     "stakeholder value",
+     "organizational change",
+     "socio-economic change",
+     "theoretical propositions"
+    ]
+   },
+   {
+    "id": "W4413616663",
+    "year": 2016,
+    "title": "Time for degrowth: to save the planet, we must shrink the economy",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "degrowth",
+     "planetary sustainability",
+     "ecological limits",
+     "economic growth critique",
+     "climate change"
+    ]
+   },
+   {
+    "id": "W3215350556",
+    "year": 2020,
+    "title": "Degrowth Dilemmas: Analysing the discourse of movement advocates in the debate on growth",
+    "topic": "Social Sciences and Humanities",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "degrowth movement",
+     "movement discourse",
+     "framing",
+     "collective identity"
+    ]
+   },
+   {
+    "id": "W2982285045",
+    "year": 2019,
+    "title": "Incomplete Ecological Futures",
+    "topic": "Sustainable Development and Environmental Management",
+    "field": "Environmental Science",
+    "keywords": [
+     "scenario planning",
+     "environmental politics",
+     "environmental Kuznets curve",
+     "degrowth",
+     "ecomodernism"
+    ]
+   },
+   {
+    "id": "W4396499108",
+    "year": 2021,
+    "title": "Living the Good Life in a Non-Growth World — The Talk Version",
+    "topic": "Economic and Social Issues",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "hierarchy",
+     "good life",
+     "social hierarchy",
+     "equitable society"
+    ]
+   },
+   {
+    "id": "W4386255732",
+    "year": 2023,
+    "title": "Fair vs. fake touristic degrowth",
+    "topic": "Diverse Aspects of Tourism Research",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "overtourism",
+     "mass tourism",
+     "quality tourism",
+     "socio-environmental justice"
+    ]
+   },
+   {
+    "id": "W2750777459",
+    "year": 2017,
+    "title": "Curso de Growth Hacking en Madrid",
+    "topic": "Digital Marketing and Social Media",
+    "field": "Social Sciences",
+    "keywords": [
+     "growth hacking",
+     "business growth",
+     "digital marketing"
+    ]
+   },
+   {
+    "id": "W4313678889",
+    "year": 2022,
+    "title": "Limits to green growth",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "green growth",
+     "limits to growth",
+     "creative destruction",
+     "environmental constraints",
+     "physical limits"
+    ]
+   },
+   {
+    "id": "W7147618579",
+    "year": 2016,
+    "title": "Membranes PBI pour pile à combustible haute température",
+    "topic": "Fuel Cells and Related Materials",
+    "field": "Engineering",
+    "keywords": [
+     "polybenzimidazole membranes",
+     "high-temperature proton exchange membranes",
+     "phosphoric acid doping",
+     "membrane fabrication",
+     "thermoreversible gelation"
+    ]
+   },
+   {
+    "id": "W4390728913",
+    "year": 2023,
+    "title": "La ciudad participativa. Formas de trabajo colaborativo aplicadas a la planificación urbana : los casos de las ciudades menguantes americanas: Baltimore, Detroit y Filadelfia",
+    "topic": "Urbanization and City Planning",
+    "field": "Social Sciences",
+    "keywords": [
+     "collaborative planning",
+     "participatory planning",
+     "urban depopulation",
+     "urban decline",
+     "citizen participation"
+    ]
+   },
+   {
+    "id": "W2081295219",
+    "year": 1999,
+    "title": "Surface strain during homoepitaxy: growth and ion ablation of CdTe",
+    "topic": "Advanced Semiconductor Detectors and Materials",
+    "field": "Engineering",
+    "keywords": [
+     "CdTe",
+     "homoepitaxy",
+     "surface strain",
+     "surface reconstruction",
+     "2D islands"
+    ]
+   },
+   {
+    "id": "W4237775253",
+    "year": 1994,
+    "title": "Residual stress concentration and its effects on fatigue limit and short crack growth He, J.W., Hu, N.A. and Zhang, D.Q. Acta. Metall. Sinica (China) (Sept. 1992) 28 (9), A404–A408",
+    "topic": "Fatigue and fracture mechanics",
+    "field": "Engineering",
+    "keywords": [
+     "residual stress",
+     "fatigue limit",
+     "short crack growth",
+     "aluminum-lithium alloys",
+     "low-temperature toughness"
+    ]
+   },
+   {
+    "id": "W4404329139",
+    "year": 2024,
+    "title": "The cost of heating",
+    "topic": "Climate Change Policy and Economics",
+    "field": "Economics, Econometrics and Finance",
+    "keywords": [
+     "climate change",
+     "economic development",
+     "democracy",
+     "democratic backsliding",
+     "economic recession"
+    ]
+   },
+   {
+    "id": "W7147625812",
+    "year": 2015,
+    "title": "Structures ordonnées dans les systèmes avec des interactions à longue portée",
+    "topic": "Acoustic Wave Phenomena Research",
+    "field": "Engineering",
+    "keywords": [
+     "long-range interactions",
+     "ordered structures",
+     "metamaterials",
+     "self-assembly",
+     "electrostatic interactions"
+    ]
+   },
+   {
+    "id": "W7204294046",
+    "year": 2022,
+    "title": "Wide load housemoving",
+    "topic": "Architecture, Modernity, and Design",
+    "field": "Engineering",
+    "keywords": [
+     "house moving",
+     "degrowth",
+     "building reuse",
+     "northern Sweden",
+     "development"
+    ]
+   },
+   {
+    "id": "W836085430",
+    "year": 2002,
+    "title": "Spectroscopie des noyaux legers deficients en neutrons: etude des noyaux 21Mg, 25Si et 26P; approche systematique du phenomene de l'asymetrie miroir; conception d'un detecteur a gaz pour l'etude de la radioactivite 2 protons",
+    "topic": "Nuclear physics research studies",
+    "field": "Physics and Astronomy",
+    "keywords": [
+     "neutron-deficient nuclei",
+     "light nuclei",
+     "mirror asymmetry",
+     "nuclear decay modes",
+     "nuclear structure models"
+    ]
+   },
+   {
+    "id": "W2599888074",
+    "year": 1998,
+    "title": "Décroissance rapide de la distribution $f^&lgr;$",
+    "topic": "Mathematical and Theoretical Analysis",
+    "field": "Mathematics",
+    "keywords": [
+     "holomorphic mappings",
+     "characteristic variety",
+     "D-modules",
+     "holomorphic forms",
+     "several complex variables"
+    ]
+   },
+   {
+    "id": "W2126156702",
+    "year": 2013,
+    "title": "Towards Degrowth: Alternate Logics in Fostering Sustainability",
+    "topic": "Environmental Sustainability in Business",
+    "field": "Business, Management and Accounting",
+    "keywords": [
+     "degrowth",
+     "sustainable business management",
+     "growth imperative",
+     "capitalism",
+     "resource consumption"
+    ]
+   },
+   {
+    "id": "W1819753418",
+    "year": 1992,
+    "title": "Mutaciόn industrial en la Argentina: complejo electrόnico o conjunto de enclaves? Un analísis a traves del comercio exterior",
+    "topic": "Economic Theory and Policy",
+    "field": "Economics, Econometrics and Finance",
+    "keywords": [
+     "industrial clusters",
+     "industrial enclaves",
+     "exports",
+     "import substitution",
+     "industrial restructuring"
+    ]
+   },
+   {
+    "id": "W796126227",
+    "year": 2012,
+    "title": "Cardio-pulmonary adaptations to prolonged bed rest in humans",
+    "topic": "Spaceflight effects on biology",
+    "field": "Medicine",
+    "keywords": [
+     "prolonged bed rest",
+     "disuse",
+     "VO2max",
+     "cardiorespiratory adaptation",
+     "autonomic cardiovascular regulation"
+    ]
+   },
+   {
+    "id": "W4213337712",
+    "year": 2022,
+    "title": "Toward Degrowth: Worker Power, Surveillance Abolition, and Climate Justice at Amazon",
+    "topic": "Digital Economy and Work Transformation",
+    "field": "Social Sciences",
+    "keywords": [
+     "Amazon",
+     "degrowth",
+     "workers' power",
+     "climate justice",
+     "diesel exhaust"
+    ]
+   },
+   {
+    "id": "W2135528576",
+    "year": 1998,
+    "title": "Gut repletion during diel vertical migration in the benthopelagic crustacean Eurydice truncata Norman, 1868 (Isopoda, Cirolanidae)",
+    "topic": "Marine Biology and Ecology Research",
+    "field": "Earth and Planetary Sciences",
+    "keywords": [
+     "diel vertical migration",
+     "gut contents",
+     "neuston",
+     "Cirolanidae",
+     "feeding activity"
+    ]
+   },
+   {
+    "id": "W4232645339",
+    "year": 2018,
+    "title": "4. Literaturverzeichnis",
+    "topic": "Social Policy and Reform Studies",
+    "field": "Social Sciences",
+    "keywords": [
+     "Hartz IV",
+     "structural violence",
+     "recognition",
+     "love of neighbor",
+     "justice"
+    ]
+   },
+   {
+    "id": "W2332044410",
+    "year": 2015,
+    "title": "P318 Étude de l’élimination de la metformine accumulée: le raisonnement selon la demi-vie plasmatique (courte) est faux !",
+    "topic": "Pharmacogenetics and Drug Metabolism",
+    "field": "Pharmacology, Toxicology and Pharmaceutics",
+    "keywords": [
+     "plasma half-life",
+     "dialysis",
+     "drug elimination kinetics",
+     "lactic acidosis",
+     "drug dosing"
+    ]
+   }
+  ],
+  "missed_top10": [
+   {
+    "id": "W4321180794",
+    "year": 2023,
+    "title": "Degrowth-oriented organisational value creation: A systematic literature review of case studies",
+    "topic": "Sustainability and Innovation in Business",
+    "field": "Business, Management and Accounting",
+    "keywords": [
+     "degrowth",
+     "stakeholder value",
+     "organizational change",
+     "socio-economic change",
+     "theoretical propositions"
+    ]
+   },
+   {
+    "id": "W4386255732",
+    "year": 2023,
+    "title": "Fair vs. fake touristic degrowth",
+    "topic": "Diverse Aspects of Tourism Research",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "overtourism",
+     "mass tourism",
+     "quality tourism",
+     "socio-environmental justice"
+    ]
+   },
+   {
+    "id": "W4213337712",
+    "year": 2022,
+    "title": "Toward Degrowth: Worker Power, Surveillance Abolition, and Climate Justice at Amazon",
+    "topic": "Digital Economy and Work Transformation",
+    "field": "Social Sciences",
+    "keywords": [
+     "Amazon",
+     "degrowth",
+     "workers' power",
+     "climate justice",
+     "diesel exhaust"
+    ]
+   },
+   {
+    "id": "W4206698259",
+    "year": 2022,
+    "title": "The social construction of disaster: Economic anthropological perspectives on the COVID ‐19 pandemic",
+    "topic": "Disaster Management and Resilience",
+    "field": "Social Sciences",
+    "keywords": [
+     "COVID-19 pandemic",
+     "neoliberalism",
+     "development ideology",
+     "risk construction",
+     "vulnerability"
+    ]
+   },
+   {
+    "id": "W2106875999",
+    "year": 2013,
+    "title": "‘Weak’ or ‘Strong’ Sustainable Consumption? Efficiency, Degrowth, and the 10 Year Framework of Programmes",
+    "topic": "Sustainable Development and Environmental Management",
+    "field": "Environmental Science",
+    "keywords": [
+     "sustainable consumption",
+     "degrowth",
+     "production and consumption",
+     "efficiency",
+     "technological innovation"
+    ]
+   },
+   {
+    "id": "W1975352979",
+    "year": 2014,
+    "title": "Green growth, degrowth, and the commons",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "green growth",
+     "degrowth",
+     "commons",
+     "common-pool resources",
+     "public goods"
+    ]
+   },
+   {
+    "id": "W2906434832",
+    "year": 2018,
+    "title": "Housing for degrowth narratives",
+    "topic": "Collaborative and Sustainable Housing Initiatives",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "housing",
+     "shrinking cities",
+     "housing renovation",
+     "shared housing"
+    ]
+   },
+   {
+    "id": "W4399971924",
+    "year": 2024,
+    "title": "Towards a General Theory of Sustainable Development: Using a Sustainability Window Approach to Explore All Possible Scenario Paths of Economic Growth and Degrowth",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "sustainable development",
+     "economic growth",
+     "degrowth",
+     "environmental sustainability",
+     "social sustainability"
+    ]
+   },
+   {
+    "id": "W2494320020",
+    "year": 2016,
+    "title": "Socially sustainable economic degrowth",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "degrowth",
+     "social sustainability",
+     "sustainable development"
+    ]
+   },
+   {
+    "id": "W4229002670",
+    "year": 2022,
+    "title": "Circular economy, circular regenerative processes, agrowth and placemaking for tourism future",
+    "topic": "Diverse Aspects of Tourism Research",
+    "field": "Social Sciences",
+    "keywords": [
+     "circular economy",
+     "place-making",
+     "tourism",
+     "Anthropocene",
+     "oikonomia"
+    ]
+   },
+   {
+    "id": "W4234373658",
+    "year": 2020,
+    "title": "Green economy",
+    "topic": "Sustainable Development and Environmental Management",
+    "field": "Environmental Science",
+    "keywords": [
+     "green economy",
+     "degrowth",
+     "economic growth",
+     "renewable energy",
+     "energy efficiency"
+    ]
+   },
+   {
+    "id": "W1994022748",
+    "year": 2009,
+    "title": "Decay estimates for nonlocal problems via energy methods",
+    "topic": "Nonlinear Partial Differential Equations",
+    "field": "Mathematics",
+    "keywords": [
+     "nonlocal diffusion",
+     "asymptotic decay",
+     "energy method",
+     "decay rate",
+     "nonlocal p-Laplacian"
+    ]
+   },
+   {
+    "id": "W4393378562",
+    "year": 2024,
+    "title": "Degrowth Implementation in Fashion Brands: A Multi-case Study",
+    "topic": "Environmental Sustainability in Business",
+    "field": "Business, Management and Accounting",
+    "keywords": [
+     "degrowth",
+     "fashion brands",
+     "sustainable fashion",
+     "organizational values",
+     "corporate sustainability"
+    ]
+   },
+   {
+    "id": "W2115418775",
+    "year": 2009,
+    "title": "Why are we growth-addicted? The hard way towards degrowth in the involutionary western development path",
+    "topic": "Political Economy and Marxism",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "capitalism",
+     "economic rationality",
+     "economic crisis"
+    ]
+   },
+   {
+    "id": "W2950057185",
+    "year": 2019,
+    "title": "Capitalism, Socialism and the Challenge of Degrowth: Introduction to the Symposium",
+    "topic": "Political Economy and Marxism",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "throughput",
+     "limits to growth",
+     "ecosocialism",
+     "ecofeminism"
+    ]
+   },
+   {
+    "id": "W3125857497",
+    "year": 2016,
+    "title": "Growth and function: a viral research program for next organisations",
+    "topic": "Economic and Social Issues",
+    "field": "Social Sciences",
+    "keywords": [
+     "anti-capitalism",
+     "degrowth",
+     "economic growth",
+     "organizational decision-making",
+     "functional differentiation"
+    ]
+   },
+   {
+    "id": "W4412469700",
+    "year": 2023,
+    "title": "Exploring the Ecologies of Music and Sound",
+    "topic": "Diverse Musicological Studies",
+    "field": "Arts and Humanities",
+    "keywords": [
+     "acoustic ecology",
+     "Félix Guattari",
+     "ecosophy",
+     "artivism",
+     "contemporary music"
+    ]
+   },
+   {
+    "id": "W2100774640",
+    "year": 2011,
+    "title": "Long-range self-avoiding walk converges to α-stable processes",
+    "topic": "Stochastic processes and statistical mechanics",
+    "field": "Mathematics",
+    "keywords": [
+     "self-avoiding walks",
+     "alpha-stable processes",
+     "Lévy processes",
+     "Brownian motion",
+     "scaling limits"
+    ]
+   },
+   {
+    "id": "W4297004960",
+    "year": 2022,
+    "title": "What about the City? Towards an Urban Post-Growth Research Agenda",
+    "topic": "Urban Planning and Governance",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "cities",
+     "urban systems",
+     "urban space",
+     "urban scale"
+    ]
+   },
+   {
+    "id": "W4211085733",
+    "year": 2019,
+    "title": "Anticipating Degrowth",
+    "topic": "Political Economy and Marxism",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "Marxist critique of capitalism",
+     "technological progress",
+     "unequal exchange",
+     "surplus production"
+    ]
+   },
+   {
+    "id": "W2316665830",
+    "year": 2014,
+    "title": "Population growth and re-urbanization in Spanish inner cities : The role of internal migration and residential mobility",
+    "topic": "Urbanization and City Planning",
+    "field": "Social Sciences",
+    "keywords": [
+     "reurbanization",
+     "urban population growth",
+     "internal migration",
+     "residential mobility",
+     "suburbanization"
+    ]
+   },
+   {
+    "id": "W2111691260",
+    "year": 2014,
+    "title": "A green economy?",
+    "topic": "Economic and Social Issues",
+    "field": "Social Sciences",
+    "keywords": [
+     "green economy",
+     "economic growth",
+     "Faust",
+     "Binswanger",
+     "alchemy"
+    ]
+   },
+   {
+    "id": "W3214115391",
+    "year": 2021,
+    "title": "Scientists' warning against the society of waste",
+    "topic": "Sustainability and Ecological Systems Analysis",
+    "field": "Environmental Science",
+    "keywords": [
+     "waste",
+     "natural resource consumption",
+     "industrial metabolism",
+     "overconsumption",
+     "non-renewable resources"
+    ]
+   },
+   {
+    "id": "W4313527780",
+    "year": 2023,
+    "title": "Digital degrowth: toward radically sustainable education technology",
+    "topic": "Digital Education and Society",
+    "field": "Computer Science",
+    "keywords": [
+     "degrowth",
+     "educational technology",
+     "green computing",
+     "conviviality",
+     "commoning"
+    ]
+   },
+   {
+    "id": "W4405414258",
+    "year": 2024,
+    "title": "Is climate change the problem? A feminist analysis of climate change discourses in Spain and Catalonia",
+    "topic": "Social Sciences and Humanities",
+    "field": "Social Sciences",
+    "keywords": [
+     "climate change discourse",
+     "climate policy",
+     "feminist political ecology",
+     "degrowth",
+     "ecofeminism"
+    ]
+   }
+  ]
+ }
+}

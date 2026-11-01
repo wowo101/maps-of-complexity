@@ -1,0 +1,602 @@
+{
+ "((\"symptom network\" OR \"symptom networks\" OR \"network psychometrics\" OR \"psychological network\" OR \"psychological networks\" OR \"network approach to psychopathology\" OR \"network theory of mental disorders\" OR \"network perspective on psychopathology\" OR \"bridge symptom\" OR \"bridge symptoms\" OR ((\"network approach\" OR \"network perspective\" OR \"network model\" OR \"network models\" OR \"network theory\" OR \"causal network\" OR \"causal networks\" OR \"causal system\" OR \"causal systems\") AND (psychopathology OR comorbidity OR \"mental disorder\" OR \"mental disorders\" OR \"psychiatric disorder\" OR \"psychiatric disorders\") AND (symptom OR symptoms)) OR (\"network analysis\" AND (symptom OR symptoms) AND (psychopathology OR depression OR depressive OR anxiety OR PTSD OR posttraumatic OR \"post-traumatic\" OR psychosis OR psychotic OR schizophrenia OR \"mental disorder\" OR \"mental disorders\" OR \"mental health\")) OR (\"critical slowing down\" AND (depression OR depressive OR mood OR psychopathology OR \"mental disorder\" OR \"mental disorders\")) OR (\"Ising model\" AND (symptoms OR psychopathology OR psychological))) NOT (\"functional connectivity\" OR fMRI OR \"resting-state\" OR \"resting state\" OR connectome OR EEG OR \"brain network\" OR \"brain networks\" OR \"default mode\" OR \"co-expression\" OR coexpression OR WGCNA OR \"network pharmacology\" OR \"protein-protein\"))": {
+  "to1979": {
+   "count": 2,
+   "mode": "all",
+   "seed": null,
+   "n": 2,
+   "works": [
+    {
+     "id": "W2308215143",
+     "year": 1975,
+     "title": "Sexualization and Premarital Sexual Behavior",
+     "topic": "Adolescent Sexual and Reproductive Health",
+     "subfield": "General Health Professions",
+     "field": "Health Professions",
+     "keywords": [
+      "sexual socialization",
+      "sexualization",
+      "premarital sex",
+      "sex education",
+      "erotic material"
+     ]
+    },
+    {
+     "id": "W2026029143",
+     "year": 1976,
+     "title": "Perceived Sex Knowledge, Exposure to Eroticism, and Premarital Sexual Behavior: the Impact of Dating",
+     "topic": "Adolescent Sexual and Reproductive Health",
+     "subfield": "General Health Professions",
+     "field": "Health Professions",
+     "keywords": [
+      "premarital sex",
+      "dating",
+      "university students",
+      "sexual development",
+      "intimacy"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "count": 2,
+   "mode": "all",
+   "seed": null,
+   "n": 2,
+   "works": [
+    {
+     "id": "W2061023249",
+     "year": 1989,
+     "title": "Theoretical and Methodological Issues in the Identification of the Social Networks of Spouses",
+     "topic": "Attachment and Relationship Dynamics",
+     "subfield": "Social Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "social networks",
+      "spouses",
+      "psychological networks",
+      "interactive networks",
+      "network identification"
+     ]
+    },
+    {
+     "id": "W1977009706",
+     "year": 1999,
+     "title": "Timeliness and Quality of Care for Elderly Patients With Acute Myocardial Infarction Under Health Maintenance Organization vs Fee-for-Service Insurance",
+     "topic": "Acute Myocardial Infarction Research",
+     "subfield": "Cardiology and Cardiovascular Medicine",
+     "field": "Medicine",
+     "keywords": [
+      "acute myocardial infarction",
+      "health maintenance organizations",
+      "fee-for-service insurance",
+      "Medicare",
+      "elderly patients"
+     ]
+    }
+   ]
+  },
+  "2000-2011": {
+   "count": 9,
+   "mode": "all",
+   "seed": null,
+   "n": 9,
+   "works": [
+    {
+     "id": "W2127514208",
+     "year": 2010,
+     "title": "Comorbidity: A network perspective",
+     "topic": "Mental Health Research Topics",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "comorbidities",
+      "symptom networks",
+      "latent variable models",
+      "major depressive disorder",
+      "generalized anxiety disorder"
+     ]
+    },
+    {
+     "id": "W1990284246",
+     "year": 2011,
+     "title": "Is Depression Contagious? A Test of Alternative Peer Socialization Mechanisms of Depressive Symptoms in Adolescent Peer Networks",
+     "topic": "Child and Adolescent Psychosocial and Emotional Development",
+     "subfield": "Clinical Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "adolescent depression",
+      "depressive symptoms",
+      "peer contagion",
+      "peer socialization",
+      "peer selection"
+     ]
+    },
+    {
+     "id": "W2168157616",
+     "year": 2011,
+     "title": "The Small World of Psychopathology",
+     "topic": "Mental Health Research Topics",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "psychiatric comorbidity",
+      "symptom networks",
+      "small-world networks",
+      "clustering",
+      "path length"
+     ]
+    },
+    {
+     "id": "W2119393512",
+     "year": 2010,
+     "title": "Early Adolescent Depressive Symptoms: Prediction from Clique Isolation, Loneliness, and Perceived Social Acceptance",
+     "topic": "Child and Adolescent Psychosocial and Emotional Development",
+     "subfield": "Clinical Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "depressive symptoms",
+      "loneliness",
+      "perceived social acceptance",
+      "early adolescence",
+      "peer rejection"
+     ]
+    },
+    {
+     "id": "W2163175619",
+     "year": 2011,
+     "title": "The pathoplasticity of dysphoric episodes: differential impact of stressful life events on the pattern of depressive symptom inter-correlations",
+     "topic": "Mental Health Research Topics",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "life events",
+      "depressive symptoms",
+      "common cause hypothesis",
+      "tetrachoric correlation",
+      "twins"
+     ]
+    },
+    {
+     "id": "W2064794182",
+     "year": 2008,
+     "title": "Psychometric perspectives on diagnostic systems",
+     "topic": "Mental Health Research Topics",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "diagnostic systems",
+      "DSM-IV",
+      "constructivist approach",
+      "latent class models",
+      "dimensional models"
+     ]
+    },
+    {
+     "id": "W2101247622",
+     "year": 2011,
+     "title": "Transdiagnostic Networks",
+     "topic": "Mental Health Research Topics",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "transdiagnostic mechanisms",
+      "symptom networks",
+      "generalized anxiety disorder",
+      "major depressive disorder",
+      "multifinality"
+     ]
+    },
+    {
+     "id": "W2008127860",
+     "year": 2010,
+     "title": "DETECTING FRACTAL/MULTIFRACTAL AND ASYMMETRIC PROPERTIES IN AN ARTIFICIAL QUOTE-DRIVEN FINANCIAL MARKET",
+     "topic": "Complex Systems and Time Series Analysis",
+     "subfield": "Economics and Econometrics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "fractal market hypothesis",
+      "multifractal analysis",
+      "quote-driven markets",
+      "artificial financial market",
+      "Ising model analogy"
+     ]
+    },
+    {
+     "id": "W2127641025",
+     "year": 2006,
+     "title": "Dose–effect relationships between manganese exposure and neurological, neuropsychological and pulmonary function in confined space bridge welders",
+     "topic": "Heavy Metal Exposure and Toxicity",
+     "subfield": "Health, Toxicology and Mutagenesis",
+     "field": "Environmental Science",
+     "keywords": [
+      "manganese exposure",
+      "welders",
+      "welding fumes",
+      "dose-response relationship",
+      "cumulative exposure index"
+     ]
+    }
+   ]
+  },
+  "2012-2024": {
+   "count": 1123,
+   "mode": "sample",
+   "seed": 20261012,
+   "n": 25,
+   "works": [
+    {
+     "id": "W3081653418",
+     "year": 2020,
+     "title": "Anhedonia is central for the association between quality of life, metacognition, sleep, and affective symptoms in generalized anxiety disorder: A complex network analysis",
+     "topic": "Mental Health Research Topics",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "anhedonia",
+      "generalized anxiety disorder",
+      "quality of life",
+      "sleep disorders",
+      "metacognition"
+     ]
+    },
+    {
+     "id": "W2788513991",
+     "year": 2018,
+     "title": "Interplay Among Psychopathologic Variables, Personal Resources, Context-Related Factors, and Real-life Functioning in Individuals With Schizophrenia",
+     "topic": "Schizophrenia research and treatment",
+     "subfield": "Psychiatry and Mental health",
+     "field": "Medicine",
+     "keywords": [
+      "schizophrenia",
+      "functional capacity",
+      "daily living skills",
+      "social cognition",
+      "neurocognitive function"
+     ]
+    },
+    {
+     "id": "W4366217346",
+     "year": 2023,
+     "title": "Network analysis of the relationships between problematic smartphone use and anxiety, and depression in a sample of Chinese college students",
+     "topic": "Impact of Technology on Adolescents",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "smartphone addiction",
+      "anxiety",
+      "depression",
+      "university students",
+      "withdrawal"
+     ]
+    },
+    {
+     "id": "W4404741518",
+     "year": 2024,
+     "title": "Network analysis of stress and stigma symptoms and their associations with quality of life among Chinese female infertility patients",
+     "topic": "Reproductive Health and Technologies",
+     "subfield": "Reproductive Medicine",
+     "field": "Medicine",
+     "keywords": [
+      "female infertility",
+      "infertility-related stress",
+      "infertility stigma",
+      "quality of life",
+      "relationship problems"
+     ]
+    },
+    {
+     "id": "W3168000265",
+     "year": 2021,
+     "title": "An Answer to “So What?” Implications of Network Theory for Research and Practice",
+     "topic": "Mental Health Research Topics",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "anxiety disorders",
+      "medical model of mental illness",
+      "cognitive behavioral therapy",
+      "mental health research",
+      "clinical practice implications"
+     ]
+    },
+    {
+     "id": "W4401554660",
+     "year": 2024,
+     "title": "Investigating the structure of disordered eating symptoms in adult men: A network analysis",
+     "topic": "Eating Disorders and Behaviors",
+     "subfield": "Clinical Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "disordered eating",
+      "men",
+      "orthorexia nervosa",
+      "avoidant/restrictive food intake disorder",
+      "body image"
+     ]
+    },
+    {
+     "id": "W3123393188",
+     "year": 2021,
+     "title": "Posttraumatic stress or posttraumatic growth? Using network analysis to explore the relationships between coping styles and trauma outcomes",
+     "topic": "Posttraumatic Stress Disorder Research",
+     "subfield": "Clinical Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "post-traumatic stress disorder",
+      "posttraumatic growth",
+      "coping styles",
+      "earthquake survivors",
+      "bereavement"
+     ]
+    },
+    {
+     "id": "W4376121250",
+     "year": 2023,
+     "title": "Oppositional Defiant Disorder Symptoms and Multi-level Family Factors in Chinese Migrant Children: A Network Perspective",
+     "topic": "Child and Adolescent Psychosocial and Emotional Development",
+     "subfield": "Clinical Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "oppositional defiant disorder",
+      "migrant children",
+      "family factors",
+      "family cohesion",
+      "parent-child conflict"
+     ]
+    },
+    {
+     "id": "W4392023581",
+     "year": 2024,
+     "title": "Interplay between childhood trauma, bodily self-disturbances, and clinical phenomena in schizophrenia spectrum disorders: A network analysis",
+     "topic": "Schizophrenia research and treatment",
+     "subfield": "Psychiatry and Mental health",
+     "field": "Medicine",
+     "keywords": [
+      "childhood trauma"
+     ]
+    },
+    {
+     "id": "W2991282301",
+     "year": 2019,
+     "title": "Depressive Symptom Network Associated With Comorbid Anxiety in Late-Life Depression",
+     "topic": "Mental Health Research Topics",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "geriatric depression",
+      "anxiety comorbidity",
+      "symptom centrality",
+      "vegetative symptoms",
+      "suicidal ideation"
+     ]
+    },
+    {
+     "id": "W4398247152",
+     "year": 2024,
+     "title": "Understanding symptom profiles of depression with the PHQ-9 in a community sample using network analysis",
+     "topic": "Mental Health Research Topics",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "depression",
+      "depressive symptom profiles",
+      "PHQ-9",
+      "symptom networks",
+      "symptom heterogeneity"
+     ]
+    },
+    {
+     "id": "W2744450355",
+     "year": 2017,
+     "title": "A network analysis investigation of the cognitive-behavioral theory of eating disorders",
+     "topic": "Eating Disorders and Behaviors",
+     "subfield": "Clinical Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "eating disorders",
+      "transdiagnostic model",
+      "cognitive-behavioral theory",
+      "symptom networks",
+      "network connectivity"
+     ]
+    },
+    {
+     "id": "W2318519311",
+     "year": 2016,
+     "title": "Mapping the manuals of madness: Comparing the ICD-10 and DSM-IV-TR using a network approach",
+     "topic": "Mental Health Research Topics",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "ICD-10",
+      "DSM-IV-TR",
+      "psychiatric classification",
+      "diagnostic criteria",
+      "symptom networks"
+     ]
+    },
+    {
+     "id": "W3136870097",
+     "year": 2021,
+     "title": "Person-specific networks in psychopathology: Past, present, and future",
+     "topic": "Mental Health Research Topics",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "major depressive disorder",
+      "psychopathology",
+      "vector autoregression",
+      "symptom interactions",
+      "time series"
+     ]
+    },
+    {
+     "id": "W2993846703",
+     "year": 2019,
+     "title": "Specificity of psychopathology across levels of severity: a transdiagnostic network analysis",
+     "topic": "Mental Health Research Topics",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "psychopathology severity",
+      "attention deficit hyperactivity disorder",
+      "comorbid depression and anxiety",
+      "community detection",
+      "TRAILS cohort"
+     ]
+    },
+    {
+     "id": "W4389397753",
+     "year": 2023,
+     "title": "Examination of race‐based traumatic stress symptom networks in Black adults in the United States: A network analysis",
+     "topic": "Racial and Ethnic Identity Research",
+     "subfield": "Sociology and Political Science",
+     "field": "Social Sciences",
+     "keywords": [
+      "racial trauma",
+      "Black people",
+      "racism",
+      "racial discrimination",
+      "depression"
+     ]
+    },
+    {
+     "id": "W4281564600",
+     "year": 2022,
+     "title": "Support for the three-factor model of narcissism and its personality underpinnings through the lens of the network psychometrics.",
+     "topic": "Personality Traits and Psychology",
+     "subfield": "Clinical Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "narcissism",
+      "pathological narcissism",
+      "narcissistic personality",
+      "network psychometrics",
+      "circumplex model"
+     ]
+    },
+    {
+     "id": "W4404428015",
+     "year": 2024,
+     "title": "Network analysis: An overview for mental health research",
+     "topic": "Mental Health Research Topics",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "network analysis",
+      "psychopathology",
+      "dynamic networks",
+      "Bayesian networks",
+      "causal inference"
+     ]
+    },
+    {
+     "id": "W4296538541",
+     "year": 2022,
+     "title": "Comparing PTSD symptom networks in type I vs. type II trauma survivors",
+     "topic": "Posttraumatic Stress Disorder Research",
+     "subfield": "Clinical Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "post-traumatic stress disorder",
+      "PTSD symptom networks",
+      "trauma type",
+      "flashbacks",
+      "intrusive memories"
+     ]
+    },
+    {
+     "id": "W4280525189",
+     "year": 2022,
+     "title": "Loneliness in Kenyan adolescents: Socio-cultural factors and network association with depression and anxiety symptoms",
+     "topic": "Child and Adolescent Psychosocial and Emotional Development",
+     "subfield": "Clinical Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "loneliness",
+      "adolescents",
+      "depression",
+      "anxiety",
+      "sociocultural factors"
+     ]
+    },
+    {
+     "id": "W4361224521",
+     "year": 2023,
+     "title": "Network analysis of ecological momentary assessment identifies frustration as a central node in irritability",
+     "topic": "Mental Health Research Topics",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "irritability",
+      "frustration",
+      "youth",
+      "anxiety symptoms",
+      "mood symptoms"
+     ]
+    },
+    {
+     "id": "W4397001857",
+     "year": 2024,
+     "title": "Body listening in the link between symptoms and self-care management in cardiovascular disease: A cross-sectional correlational descriptive study",
+     "topic": "Psychosomatic Disorders and Their Treatments",
+     "subfield": "Psychiatry and Mental health",
+     "field": "Medicine",
+     "keywords": [
+      "interoceptive awareness",
+      "body listening",
+      "self-care management",
+      "cardiovascular disease",
+      "symptom response"
+     ]
+    },
+    {
+     "id": "W2521552644",
+     "year": 2016,
+     "title": "An n=1 Clinical Network Analysis of Symptoms and Treatment in Psychosis",
+     "topic": "Mental Health Research Topics",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "psychosis",
+      "symptom networks",
+      "ecological momentary assessment",
+      "paranoia",
+      "auditory verbal hallucinations"
+     ]
+    },
+    {
+     "id": "W4307156384",
+     "year": 2022,
+     "title": "Mapping network connectivity between internet addiction and residual depressive symptoms in patients with depression",
+     "topic": "Mental Health Research Topics",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "internet addiction",
+      "residual depressive symptoms",
+      "depression",
+      "recurrent depression",
+      "symptom network structure"
+     ]
+    },
+    {
+     "id": "W3004296858",
+     "year": 2020,
+     "title": "Bereavement or breakup: Differences in networks of depression",
+     "topic": "Mental Health Research Topics",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "bereavement",
+      "marital separation",
+      "loneliness",
+      "depressive symptoms",
+      "older adults"
+     ]
+    }
+   ]
+  }
+ }
+}

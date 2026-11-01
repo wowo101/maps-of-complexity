@@ -1,0 +1,717 @@
+{
+ "programme": "63",
+ "query_version": 1,
+ "query": "(\"ecological economics\" OR \"ecological economist\" OR \"ecological economists\" OR \"steady-state economy\" OR \"steady-state economics\" OR \"uneconomic growth\" OR \"biophysical economics\" OR (\"entropy law\" AND Georgescu-Roegen) OR (bioeconomics AND Georgescu-Roegen) OR (\"strong sustainability\" AND \"natural capital\")) NOT (emergy OR \"internet web services\" OR \"comprehensive dictionary brings together\")",
+ "terms": "(\"post-growth\" AND (economy OR economic OR economics OR society OR degrowth)) OR \"postgrowth economy\" OR \"postgrowth society\" OR \"prosperity without growth\" OR \"ecological macroeconomics\"",
+ "missed_query": "((\"post-growth\" AND (economy OR economic OR economics OR society OR degrowth)) OR \"postgrowth economy\" OR \"postgrowth society\" OR \"prosperity without growth\" OR \"ecological macroeconomics\") NOT ((\"ecological economics\" OR \"ecological economist\" OR \"ecological economists\" OR \"steady-state economy\" OR \"steady-state economics\" OR \"uneconomic growth\" OR \"biophysical economics\" OR (\"entropy law\" AND Georgescu-Roegen) OR (bioeconomics AND Georgescu-Roegen) OR (\"strong sustainability\" AND \"natural capital\")) OR (emergy OR \"internet web services\" OR \"comprehensive dictionary brings together\"))",
+ "counts": {
+  "terms": 1399,
+  "overlap": 119
+ },
+ "samples": {
+  "missed_all": [
+   {
+    "id": "W4321180794",
+    "year": 2023,
+    "title": "Degrowth-oriented organisational value creation: A systematic literature review of case studies",
+    "topic": "Sustainability and Innovation in Business",
+    "field": "Business, Management and Accounting",
+    "keywords": [
+     "degrowth",
+     "stakeholder value",
+     "organizational change",
+     "socio-economic change",
+     "theoretical propositions"
+    ]
+   },
+   {
+    "id": "W3215350556",
+    "year": 2020,
+    "title": "Degrowth Dilemmas: Analysing the discourse of movement advocates in the debate on growth",
+    "topic": "Social Sciences and Humanities",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "degrowth movement",
+     "movement discourse",
+     "framing",
+     "collective identity"
+    ]
+   },
+   {
+    "id": "W3174928332",
+    "year": 2020,
+    "title": "Who is afraid of post-growth",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "post-growth",
+     "good life",
+     "common good",
+     "economic growth",
+     "economic power"
+    ]
+   },
+   {
+    "id": "W3155744708",
+    "year": 2021,
+    "title": "Open Access: The state in the transformation to a sustainable postgrowth economy",
+    "topic": "Sustainability and Climate Change Governance",
+    "field": "Environmental Science",
+    "keywords": [
+     "open access",
+     "sustainable economy",
+     "role of the state",
+     "economic transformation",
+     "degrowth"
+    ]
+   },
+   {
+    "id": "W4396682150",
+    "year": 2024,
+    "title": "Teaching Entrepreneurship for Sustainability – a Review of Educational Tools",
+    "topic": "Sustainability in Higher Education",
+    "field": "Social Sciences",
+    "keywords": [
+     "sustainable entrepreneurship",
+     "entrepreneurship education",
+     "sustainability education",
+     "teaching aids",
+     "entrepreneurial competence"
+    ]
+   },
+   {
+    "id": "W4321851705",
+    "year": 2023,
+    "title": "An Introduction to the Economics of Optimal Growth Pathways and the Health of Natural and Ecological Resources",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "optimal growth",
+     "natural resource management",
+     "Hotelling rule",
+     "open access fisheries",
+     "Solow growth model"
+    ]
+   },
+   {
+    "id": "W3203752021",
+    "year": 2021,
+    "title": "Circular Economy",
+    "topic": "Sustainable Supply Chain Management",
+    "field": "Business, Management and Accounting",
+    "keywords": [
+     "circular economy",
+     "post-growth",
+     "zero waste",
+     "sustainable growth",
+     "capitalism"
+    ]
+   },
+   {
+    "id": "W4303411299",
+    "year": 2022,
+    "title": "Alternative Theories of Economic Growth",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "degrowth",
+     "zero growth",
+     "green growth",
+     "post-growth",
+     "consumption economics"
+    ]
+   },
+   {
+    "id": "W2964990219",
+    "year": 2019,
+    "title": "Planning in and for a post-growth and post-carbon economy",
+    "topic": "Urban Planning and Governance",
+    "field": "Social Sciences",
+    "keywords": [
+     "post-carbon economy",
+     "economic growth",
+     "just transition",
+     "low-carbon economy",
+     "urban regeneration"
+    ]
+   },
+   {
+    "id": "W4387257707",
+    "year": 2023,
+    "title": "Thorstein Bunde Veblen",
+    "topic": "Economic Theory and Institutions",
+    "field": "Economics, Econometrics and Finance",
+    "keywords": [
+     "Thorstein Veblen",
+     "evolutionary economics",
+     "entrepreneurship",
+     "technological change",
+     "technostructure"
+    ]
+   },
+   {
+    "id": "W2795141155",
+    "year": 2018,
+    "title": "WEALTH OR WASTE",
+    "topic": "Housing Market and Economics",
+    "field": "Economics, Econometrics and Finance",
+    "keywords": [
+     "vacant properties",
+     "post-growth society",
+     "housing wealth",
+     "rental income",
+     "multi-family housing"
+    ]
+   },
+   {
+    "id": "W2086880654",
+    "year": 2013,
+    "title": "Post-Keynesian and Kaleckian thoughts on ecological macroeconomics",
+    "topic": "Economic Theory and Policy",
+    "field": "Economics, Econometrics and Finance",
+    "keywords": [
+     "ecological macroeconomics",
+     "post-Keynesian economics",
+     "Kaleckian economics",
+     "demand-driven growth",
+     "investment"
+    ]
+   },
+   {
+    "id": "W4390370689",
+    "year": 2012,
+    "title": "Économie politique des migrations , Paris, La Découverte, Regards croisés sur l'économie n°8, 2010, 224 pages",
+    "topic": "Migration and Labor Dynamics",
+    "field": "Social Sciences",
+    "keywords": [
+     "political economy of migration",
+     "degrowth",
+     "sustainable development",
+     "economic growth",
+     "creative destruction"
+    ]
+   },
+   {
+    "id": "W4297004960",
+    "year": 2022,
+    "title": "What about the City? Towards an Urban Post-Growth Research Agenda",
+    "topic": "Urban Planning and Governance",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "cities",
+     "urban systems",
+     "urban space",
+     "urban scale"
+    ]
+   },
+   {
+    "id": "W2620832604",
+    "year": 2017,
+    "title": "Postgrowth and Wellbeing: Challenges to Sustainable Welfare",
+    "topic": "Economic and Social Issues",
+    "field": "Social Sciences",
+    "keywords": [
+     "post-growth",
+     "human well-being",
+     "sustainable welfare",
+     "economic growth",
+     "market capitalism"
+    ]
+   },
+   {
+    "id": "W1174697448",
+    "year": 2014,
+    "title": "Ilmiö, instituutio ja ideologia : 2000-luvun talouskasvukritiikin teemat",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "economic growth critique",
+     "degrowth",
+     "alternative economic systems",
+     "Serge Latouche",
+     "emancipation"
+    ]
+   },
+   {
+    "id": "W4404862272",
+    "year": 2024,
+    "title": "The myth of entrepreneurship as a tool: Reorienting business venturing as a goal in itself in a post-growth society",
+    "topic": "Entrepreneurship Studies and Influences",
+    "field": "Business, Management and Accounting",
+    "keywords": [
+     "entrepreneurship",
+     "post-growth society",
+     "economic growth",
+     "business venturing",
+     "sustainability"
+    ]
+   },
+   {
+    "id": "W4385303740",
+    "year": 2023,
+    "title": "The Transformations of Contemporary Capitalism",
+    "topic": "Political Economy and Marxism",
+    "field": "Social Sciences",
+    "keywords": [
+     "creative destruction",
+     "end of history",
+     "post-capitalism",
+     "technofeudalism",
+     "Marxist theory of capitalism"
+    ]
+   },
+   {
+    "id": "W4392160705",
+    "year": 2023,
+    "title": "From an unequal society to ecosocial welfare",
+    "topic": "Social Policy and Reform Studies",
+    "field": "Social Sciences",
+    "keywords": [
+     "social inequality",
+     "financialization",
+     "environmental crisis",
+     "climate change",
+     "North-South inequality"
+    ]
+   },
+   {
+    "id": "W1601966674",
+    "year": 2014,
+    "title": "Does slow growth increase inequality? Some reflections on Picketty's 'fundamental' laws of capitalism.",
+    "topic": "Economic Theory and Policy",
+    "field": "Economics, Econometrics and Finance",
+    "keywords": [
+     "slow growth",
+     "income inequality",
+     "Thomas Piketty",
+     "degrowth",
+     "net savings"
+    ]
+   },
+   {
+    "id": "W4401588550",
+    "year": 2024,
+    "title": "A World without Growth, a Society of Values. Review: Tim Jackson, \"Post Growth. Life after Capitalism\" (Polish edition)",
+    "topic": "Economic and Social Issues",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "post-growth",
+     "capitalism",
+     "economic growth",
+     "alternative economic models"
+    ]
+   },
+   {
+    "id": "W2965100929",
+    "year": 2018,
+    "title": "The Sharing Cosmopolis. Prosperity without Growth",
+    "topic": "Sharing Economy and Platforms",
+    "field": "Business, Management and Accounting",
+    "keywords": [
+     "sharing economy",
+     "sharing cities",
+     "degrowth",
+     "urban commons",
+     "public realm"
+    ]
+   },
+   {
+    "id": "W4394872397",
+    "year": 2024,
+    "title": "Concepts: radical humanism, post-growth, neosocialism?",
+    "topic": "Political Economy and Marxism",
+    "field": "Social Sciences",
+    "keywords": [
+     "socialism",
+     "post-growth",
+     "radical humanism",
+     "Stalinism",
+     "collapse of state socialism"
+    ]
+   },
+   {
+    "id": "W4390583711",
+    "year": 2023,
+    "title": "Analysis of Determinants Influencing Acceptance of the Post-growth Approach: Focusing on Comparing Environmental Protection and Economic Growth",
+    "topic": "Sustainable Development and Environmental Management",
+    "field": "Environmental Science",
+    "keywords": [
+     "post-growth",
+     "environmental values",
+     "economic insecurity",
+     "social capital",
+     "national economic situation"
+    ]
+   },
+   {
+    "id": "W4401790338",
+    "year": 2024,
+    "title": "Labour Law Utopias",
+    "topic": "Legal and Labor Studies",
+    "field": "Business, Management and Accounting",
+    "keywords": [
+     "post-growth",
+     "labor law",
+     "economic growth critique",
+     "productivity",
+     "alternative economic models"
+    ]
+   }
+  ],
+  "missed_top10": [
+   {
+    "id": "W4321180794",
+    "year": 2023,
+    "title": "Degrowth-oriented organisational value creation: A systematic literature review of case studies",
+    "topic": "Sustainability and Innovation in Business",
+    "field": "Business, Management and Accounting",
+    "keywords": [
+     "degrowth",
+     "stakeholder value",
+     "organizational change",
+     "socio-economic change",
+     "theoretical propositions"
+    ]
+   },
+   {
+    "id": "W4396682150",
+    "year": 2024,
+    "title": "Teaching Entrepreneurship for Sustainability – a Review of Educational Tools",
+    "topic": "Sustainability in Higher Education",
+    "field": "Social Sciences",
+    "keywords": [
+     "sustainable entrepreneurship",
+     "entrepreneurship education",
+     "sustainability education",
+     "teaching aids",
+     "entrepreneurial competence"
+    ]
+   },
+   {
+    "id": "W2964990219",
+    "year": 2019,
+    "title": "Planning in and for a post-growth and post-carbon economy",
+    "topic": "Urban Planning and Governance",
+    "field": "Social Sciences",
+    "keywords": [
+     "post-carbon economy",
+     "economic growth",
+     "just transition",
+     "low-carbon economy",
+     "urban regeneration"
+    ]
+   },
+   {
+    "id": "W2086880654",
+    "year": 2013,
+    "title": "Post-Keynesian and Kaleckian thoughts on ecological macroeconomics",
+    "topic": "Economic Theory and Policy",
+    "field": "Economics, Econometrics and Finance",
+    "keywords": [
+     "ecological macroeconomics",
+     "post-Keynesian economics",
+     "Kaleckian economics",
+     "demand-driven growth",
+     "investment"
+    ]
+   },
+   {
+    "id": "W4297004960",
+    "year": 2022,
+    "title": "What about the City? Towards an Urban Post-Growth Research Agenda",
+    "topic": "Urban Planning and Governance",
+    "field": "Social Sciences",
+    "keywords": [
+     "degrowth",
+     "cities",
+     "urban systems",
+     "urban space",
+     "urban scale"
+    ]
+   },
+   {
+    "id": "W2620832604",
+    "year": 2017,
+    "title": "Postgrowth and Wellbeing: Challenges to Sustainable Welfare",
+    "topic": "Economic and Social Issues",
+    "field": "Social Sciences",
+    "keywords": [
+     "post-growth",
+     "human well-being",
+     "sustainable welfare",
+     "economic growth",
+     "market capitalism"
+    ]
+   },
+   {
+    "id": "W4404862272",
+    "year": 2024,
+    "title": "The myth of entrepreneurship as a tool: Reorienting business venturing as a goal in itself in a post-growth society",
+    "topic": "Entrepreneurship Studies and Influences",
+    "field": "Business, Management and Accounting",
+    "keywords": [
+     "entrepreneurship",
+     "post-growth society",
+     "economic growth",
+     "business venturing",
+     "sustainability"
+    ]
+   },
+   {
+    "id": "W4401790338",
+    "year": 2024,
+    "title": "Labour Law Utopias",
+    "topic": "Legal and Labor Studies",
+    "field": "Business, Management and Accounting",
+    "keywords": [
+     "post-growth",
+     "labor law",
+     "economic growth critique",
+     "productivity",
+     "alternative economic models"
+    ]
+   },
+   {
+    "id": "W3044934391",
+    "year": 2020,
+    "title": "Climate Action via Just Transitions Across the Island of Ireland: Labour, Land and the Low-Carbon Transition",
+    "topic": "Sustainable Development and Policies",
+    "field": "Environmental Science",
+    "keywords": [
+     "just transition",
+     "low-carbon transition",
+     "green jobs",
+     "trade unions",
+     "unionization"
+    ]
+   },
+   {
+    "id": "W2059689537",
+    "year": 2015,
+    "title": "An overview of local credit systems and their implications for post-growth",
+    "topic": "Social and Economic Solidarity",
+    "field": "Social Sciences",
+    "keywords": [
+     "post-growth economy",
+     "mutual credit",
+     "social credit",
+     "microcredit",
+     "credit unions"
+    ]
+   },
+   {
+    "id": "W1757598573",
+    "year": 2015,
+    "title": "Economic growth as phenomenon, institution and ideology: a qualitative content analysis of the 21st century growth critique",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "degrowth",
+     "economic growth critique",
+     "economic growth",
+     "Serge Latouche",
+     "growth society"
+    ]
+   },
+   {
+    "id": "W3119216893",
+    "year": 2021,
+    "title": "The reshaping of political representation in post-growth capitalism: A paradigmatic analysis of green and right-wing populist parties",
+    "topic": "Populism, Right-Wing Movements",
+    "field": "Social Sciences",
+    "keywords": [
+     "political representation",
+     "Green Party",
+     "right-wing populism",
+     "secular stagnation",
+     "economic growth"
+    ]
+   },
+   {
+    "id": "W2237998951",
+    "year": 2015,
+    "title": "A Holistic Approach to Comprehending the Complexity of the Post-growth Era: The Emerging Profile",
+    "topic": "Sustainable Development and Environmental Management",
+    "field": "Environmental Science",
+    "keywords": [
+     "post-growth",
+     "limits to growth",
+     "global economy",
+     "population growth",
+     "natural resource depletion"
+    ]
+   },
+   {
+    "id": "W4405641035",
+    "year": 2024,
+    "title": "A Background History of the Sustainable Development Goals",
+    "topic": "Sustainable Development and Environmental Management",
+    "field": "Environmental Science",
+    "keywords": [
+     "Sustainable Development Goals",
+     "history of sustainable development",
+     "concept of development",
+     "sustainability",
+     "United Nations"
+    ]
+   },
+   {
+    "id": "W4392099502",
+    "year": 2024,
+    "title": "Can a “doughnut” economic framework be useful to monitor the blue economy success? A fisheries example",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "Doughnut Economics",
+     "blue economy",
+     "purse seine fishing",
+     "sustainable fisheries",
+     "ecological overshoot"
+    ]
+   },
+   {
+    "id": "W4239957411",
+    "year": 2012,
+    "title": "The Politics of Actually Existing Unsustainability",
+    "topic": "Economic and Social Issues",
+    "field": "Social Sciences",
+    "keywords": [
+     "unsustainability",
+     "eudaimonia",
+     "capitalism",
+     "economic growth",
+     "neoclassical economics"
+    ]
+   },
+   {
+    "id": "W4376134218",
+    "year": 2023,
+    "title": "Prosperity Beyond Growth: An Emerging Agenda for European Cities",
+    "topic": "Urban Planning and Governance",
+    "field": "Social Sciences",
+    "keywords": [
+     "post-growth",
+     "European cities",
+     "urban policy",
+     "degrowth",
+     "circular economy"
+    ]
+   },
+   {
+    "id": "W3087293280",
+    "year": 2020,
+    "title": "What structural change is needed for a post-growth economy: A framework of analysis and empirical evidence",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "post-growth economy",
+     "structural change",
+     "economic sectors",
+     "industry classification",
+     "energy intensity"
+    ]
+   },
+   {
+    "id": "W2775901242",
+    "year": 2017,
+    "title": "Caring Masculinities – gesellschaftliche Transformationspotentiale fürsorglicher Männlichkeiten?",
+    "topic": "Gender Roles and Identity Studies",
+    "field": "Social Sciences",
+    "keywords": [
+     "caring masculinities",
+     "masculinity",
+     "post-growth society",
+     "androcentrism",
+     "subjectivity"
+    ]
+   },
+   {
+    "id": "W30311420",
+    "year": 2014,
+    "title": "The New Exclusionary Zoning",
+    "topic": "Urban Planning and Governance",
+    "field": "Social Sciences",
+    "keywords": [
+     "exclusionary zoning",
+     "housing affordability",
+     "land use regulation",
+     "urban development control",
+     "suburbanization"
+    ]
+   },
+   {
+    "id": "W2986496923",
+    "year": 2019,
+    "title": "Invent Your Own Fashion Economy: Post-Growth Cultures",
+    "topic": "Cultural and Historical Studies",
+    "field": "Arts and Humanities",
+    "keywords": [
+     "sustainable fashion",
+     "alternative economy",
+     "design tools",
+     "social movements",
+     "participatory design"
+    ]
+   },
+   {
+    "id": "W4404331720",
+    "year": 2024,
+    "title": "Nurturing Digitally Mediated Post-Growth Work Economies",
+    "topic": "Digital Economy and Work Transformation",
+    "field": "Social Sciences",
+    "keywords": [
+     "post-growth",
+     "computer-supported cooperative work",
+     "human-computer interaction",
+     "digital work",
+     "care work"
+    ]
+   },
+   {
+    "id": "W2986614899",
+    "year": 2019,
+    "title": "Macroeconomic modelling under energy constraints: Global low carbon transition scenarios",
+    "topic": "Climate Change Policy and Economics",
+    "field": "Economics, Econometrics and Finance",
+    "keywords": [
+     "energy constraints",
+     "low-carbon transition",
+     "macroeconomic modeling",
+     "integrated assessment models",
+     "system dynamics"
+    ]
+   },
+   {
+    "id": "W583863856",
+    "year": 2012,
+    "title": "Liberation from excess; The road to a post-growth economy",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "post-growth economy",
+     "economic growth",
+     "degrowth",
+     "sustainability",
+     "resource consumption"
+    ]
+   },
+   {
+    "id": "W4387771968",
+    "year": 2023,
+    "title": "Post-Growth, Degrowth, the Doughnut, and Circular Economy: A Short Guide for Policymakers",
+    "topic": "Sustainable Development and Environmental Policy",
+    "field": "Environmental Science",
+    "keywords": [
+     "post-growth",
+     "degrowth",
+     "Doughnut Economics",
+     "circular economy",
+     "wellbeing economy"
+    ]
+   }
+  ]
+ }
+}

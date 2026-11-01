@@ -1,0 +1,921 @@
+{
+ "(\"operations research\" OR \"operational research\" OR \"planning-programming-budgeting\" OR (\"systems analysis\" AND (McKean OR Hitch OR PPBS))) NOT (\"Department of Operations Research\" OR \"Journal of Operational Research\" OR \"Operational Research Society\" OR \"Operations Research Society\" OR \"Operations Research Center\" OR \"Operations Research Letters\" OR \"Institute for Operations Research\" OR \"operations research program\" OR \"operational research study\" OR \"family planning\" OR \"child survival\" OR tuberculosis OR HIV OR malaria OR maternal OR hygiene OR nutrition OR \"Cross Ref\")": {
+  "start": 1937,
+  "window_end": 1949,
+  "matched": 58,
+  "decades": {
+   "1800": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W2591982040",
+      "year": 1800,
+      "title": "APPLICATION OF OPERATIONAL RESEARCH TO TRANSPORT PROBLEMS.",
+      "topic": "Vehicle Routing Optimization Methods",
+      "subfield": "Industrial and Manufacturing Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "operational research",
+       "transport problems",
+       "transportation problem",
+       "linear programming"
+      ]
+     }
+    ]
+   },
+   "1840": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W4238579307",
+      "year": 1847,
+      "title": "Railway profits",
+      "topic": "transportation and logistics systems",
+      "subfield": "Transportation",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "multimodal freight transportation",
+       "transport optimization",
+       "railways",
+       "intermodal transport",
+       "international trade"
+      ]
+     }
+    ]
+   },
+   "1890": {
+    "count": 6,
+    "mode": "all",
+    "n": 6,
+    "works": [
+     {
+      "id": "W2797600120",
+      "year": 1899,
+      "title": "Police and computer technology- The expectations and the results",
+      "topic": "Policing Practices and Perceptions",
+      "subfield": "Political Science and International Relations",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "crime statistics",
+       "delinquency",
+       "President's Commission on Law Enforcement and Administration of Justice",
+       "crime control",
+       "operations research"
+      ]
+     },
+     {
+      "id": "W2464067939",
+      "year": 1899,
+      "title": "Stock Maintenance By Telephone-One Step Towards Integrated Manufacturing Control in a Multi-Shop Manufacturing Complex",
+      "topic": "Supply Chain and Inventory Management",
+      "subfield": "Management Information Systems",
+      "field": "Business, Management and Accounting",
+      "top10": false,
+      "keywords": [
+       "inventory management",
+       "operations research"
+      ]
+     },
+     {
+      "id": "W2576009211",
+      "year": 1899,
+      "title": "A Graph Manipulator for on-Line Network Picture Processing",
+      "topic": "Data Visualization and Analytics",
+      "subfield": "Computer Vision and Pattern Recognition",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "graph manipulation",
+       "interactive graphics",
+       "systems analysis",
+       "network diagrams",
+       "precedence constraints"
+      ]
+     },
+     {
+      "id": "W2568089638",
+      "year": 1899,
+      "title": "The Role of the University in Computers, Data Processing, and Related Fields",
+      "topic": "Information Systems Education and Curriculum Development",
+      "subfield": "Information Systems",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "data processing education",
+       "operations research education",
+       "computer science curriculum",
+       "computer hardware",
+       "university research funding"
+      ]
+     },
+     {
+      "id": "W2984744046",
+      "year": 1899,
+      "title": "An undergraduate/graduate program in information systems",
+      "topic": "Information Systems Education and Curriculum Development",
+      "subfield": "Information Systems",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "information systems education",
+       "information system analysis",
+       "information system implementation",
+       "information system design",
+       "curriculum objectives"
+      ]
+     },
+     {
+      "id": "W2564130629",
+      "year": 1899,
+      "title": "Human Decision Making Under Uncertainty and Risk, Computer-Based Experiments and a Heuristic Simulation Program",
+      "topic": "Decision-Making and Behavioral Economics",
+      "subfield": "General Decision Sciences",
+      "field": "Decision Sciences",
+      "top10": false,
+      "keywords": [
+       "human decision-making",
+       "decision making under uncertainty",
+       "risk",
+       "computer-based experiments",
+       "normative decision theory"
+      ]
+     }
+    ]
+   },
+   "1900": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W2917295475",
+      "year": 1900,
+      "title": "Proceedings of the Stated Meeting held Wednesday, February 21, 1900",
+      "topic": "Complexity and Algorithms in Graphs",
+      "subfield": "Computational Theory and Mathematics",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "textile technology",
+       "bobbin",
+       "maximum clique problem",
+       "shortest path algorithms",
+       "branch and bound"
+      ]
+     }
+    ]
+   },
+   "1910": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W4250047577",
+      "year": 1914,
+      "title": "Three-phase towing locomotives for the Panama Canal",
+      "topic": "Simulation Techniques and Applications",
+      "subfield": "Management Science and Operations Research",
+      "field": "Decision Sciences",
+      "top10": false,
+      "keywords": [
+       "Panama Canal",
+       "ship towing",
+       "tugboats",
+       "inland navigation"
+      ]
+     }
+    ]
+   },
+   "1930": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W3161528609",
+      "year": 1932,
+      "title": "Interview with Percy Wadsley Harpham",
+      "topic": "History of Computing Technologies",
+      "subfield": "Computer Science Applications",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "computer industry",
+       "software development",
+       "packet-switched networks",
+       "chemical engineering",
+       "operations research"
+      ]
+     }
+    ]
+   },
+   "1940": {
+    "count": 47,
+    "mode": "all",
+    "n": 46,
+    "works": [
+     {
+      "id": "W4206739821",
+      "year": 1946,
+      "title": "METHODS OF OPERATIONS RESEARCH",
+      "topic": "Management and Optimization Techniques",
+      "subfield": "Strategy and Management",
+      "field": "Business, Management and Accounting",
+      "top10": false,
+      "keywords": [
+       "operations research methods"
+      ]
+     },
+     {
+      "id": "W4256504537",
+      "year": 1945,
+      "title": "Announcements",
+      "topic": null,
+      "subfield": null,
+      "field": null,
+      "top10": false,
+      "keywords": [
+       "Air Ministry",
+       "Royal Observatory",
+       "Admiralty"
+      ]
+     },
+     {
+      "id": "W2030947458",
+      "year": 1945,
+      "title": "Detection of Birds by Radar",
+      "topic": "Radar Systems and Signal Processing",
+      "subfield": "Aerospace Engineering",
+      "field": "Engineering",
+      "top10": true,
+      "keywords": [
+       "gannets",
+       "Sula bassana",
+       "bird migration",
+       "radar meteorology"
+      ]
+     },
+     {
+      "id": "W4237193388",
+      "year": 1945,
+      "title": "Announcements",
+      "topic": null,
+      "subfield": null,
+      "field": null,
+      "top10": false,
+      "keywords": [
+       "Association of Scientific Workers"
+      ]
+     },
+     {
+      "id": "W4254662959",
+      "year": 1946,
+      "title": "Bronze Star Medal Awarded to Dr. Lauriston S. Taylor",
+      "topic": "World Wars: History, Literature, and Impact",
+      "subfield": "Political Science and International Relations",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "World War II",
+       "Army Air Forces",
+       "operations research",
+       "military decorations"
+      ]
+     },
+     {
+      "id": "W1968584371",
+      "year": 1942,
+      "title": "PHYSICISTS AFTER THE WAR*",
+      "topic": "Twentieth Century Scientific Developments",
+      "subfield": "History and Philosophy of Science",
+      "field": "Arts and Humanities",
+      "top10": false,
+      "keywords": [
+       "physicists",
+       "World War II",
+       "scientific instruments",
+       "aircraft detection",
+       "submarine detection"
+      ]
+     },
+     {
+      "id": "W4231951794",
+      "year": 1945,
+      "title": "Adam Hilger Ltd.: Research and Development",
+      "topic": "Research, Science, and Academia",
+      "subfield": "Information Systems and Management",
+      "field": "Decision Sciences",
+      "top10": false,
+      "keywords": [
+       "research and development",
+       "science advisers",
+       "spectroscopy",
+       "atomic spectra",
+       "Raman scattering"
+      ]
+     },
+     {
+      "id": "W4249538985",
+      "year": 1944,
+      "title": "Scientific Personnel in the Aircraft Industry",
+      "topic": "World Wars: History, Literature, and Impact",
+      "subfield": "Political Science and International Relations",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "scientific personnel",
+       "technical staff",
+       "aircraft industry",
+       "aircraft manufacturing",
+       "aeronautical engineering"
+      ]
+     },
+     {
+      "id": "W307347773",
+      "year": 1944,
+      "title": "TOWARDS A GENERAL THEORY OF SYSTEMS. MODELS OF SUBSYSTEMS.",
+      "topic": "Complex Systems and Decision Making",
+      "subfield": "Management Science and Operations Research",
+      "field": "Decision Sciences",
+      "top10": false,
+      "keywords": [
+       "general systems theory",
+       "operations research models",
+       "iterative optimization",
+       "multiple decision makers",
+       "partial difference equations"
+      ]
+     },
+     {
+      "id": "W4243081822",
+      "year": 1946,
+      "title": "Botany in New Zealand: Dr. V. J. Chapman",
+      "topic": "Botany and Plant Ecology Studies",
+      "subfield": "Plant Science",
+      "field": "Agricultural and Biological Sciences",
+      "top10": false,
+      "keywords": [
+       "botanists",
+       "seaweed",
+       "forest ecology",
+       "kauri forest",
+       "salt marshes"
+      ]
+     },
+     {
+      "id": "W4256260584",
+      "year": 1946,
+      "title": "Radar Observation of the Giacobinid Meteors",
+      "topic": "Astro and Planetary Science",
+      "subfield": "Astronomy and Astrophysics",
+      "field": "Physics and Astronomy",
+      "top10": false,
+      "keywords": [
+       "E-region ionosphere",
+       "radar meteor detection",
+       "meteor radiants",
+       "meteoroid streams"
+      ]
+     },
+     {
+      "id": "W2001534705",
+      "year": 1947,
+      "title": "THE EFFICIENCY OF UNIVERSITIES",
+      "topic": "Higher Education Governance and Development",
+      "subfield": "Political Science and International Relations",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "university efficiency",
+       "productivity measurement",
+       "academic workload",
+       "ancillary staff",
+       "performance standards"
+      ]
+     },
+     {
+      "id": "W2014530350",
+      "year": 1947,
+      "title": "PPBS IN HIGHER EDUCATION PLANNING AND MANAGEMENT: PART I, AN OVERVIEW",
+      "topic": "Higher Education Governance and Development",
+      "subfield": "Political Science and International Relations",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "planning-programming-budgeting system",
+       "higher education planning",
+       "university administration",
+       "resource allocation",
+       "education policy analysis"
+      ]
+     },
+     {
+      "id": "W2093141081",
+      "year": 1947,
+      "title": "The Nature and Development of Operations Research",
+      "topic": "Management and Optimization Techniques",
+      "subfield": "Strategy and Management",
+      "field": "Business, Management and Accounting",
+      "top10": true,
+      "keywords": [
+       "operations research",
+       "history of operations research",
+       "management science"
+      ]
+     },
+     {
+      "id": "W2430884133",
+      "year": 1947,
+      "title": "Operational Research in War and Peace",
+      "topic": "Military Defense Systems Analysis",
+      "subfield": "Aerospace Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "operational research",
+       "military operations research",
+       "peace",
+       "war",
+       "British Association"
+      ]
+     },
+     {
+      "id": "W4205750806",
+      "year": 1947,
+      "title": "Committee on Industrial Productivity",
+      "topic": "Research, Science, and Academia",
+      "subfield": "Information Systems and Management",
+      "field": "Decision Sciences",
+      "top10": false,
+      "keywords": [
+       "industrial productivity",
+       "science policy",
+       "natural science research",
+       "social science research",
+       "operational research"
+      ]
+     },
+     {
+      "id": "W4248316464",
+      "year": 1947,
+      "title": "Tube both heats and cools air",
+      "topic": "Construction Project Management and Performance",
+      "subfield": "Management Science and Operations Research",
+      "field": "Decision Sciences",
+      "top10": false,
+      "keywords": [
+       "data mining",
+       "metaheuristic optimization",
+       "transportation network optimization",
+       "geographic information systems",
+       "sustainable construction management"
+      ]
+     },
+     {
+      "id": "W2072883736",
+      "year": 1948,
+      "title": "Science at War",
+      "topic": "World Wars: History, Literature, and Impact",
+      "subfield": "Political Science and International Relations",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "radar",
+       "operational research",
+       "atomic bomb",
+       "naval science",
+       "British science"
+      ]
+     },
+     {
+      "id": "W2086723132",
+      "year": 1948,
+      "title": "Operations Research-A Scientific Basis for Executive Decisions",
+      "topic": "Management and Optimization Techniques",
+      "subfield": "Strategy and Management",
+      "field": "Business, Management and Accounting",
+      "top10": true,
+      "keywords": [
+       "operations research",
+       "executive decision-making",
+       "management science",
+       "scientific decision-making"
+      ]
+     },
+     {
+      "id": "W2120965607",
+      "year": 1948,
+      "title": "Mathematical problems in operations research",
+      "topic": "Complexity and Algorithms in Graphs",
+      "subfield": "Computational Theory and Mathematics",
+      "field": "Computer Science",
+      "top10": false,
+      "keywords": [
+       "mathematical programming",
+       "optimization",
+       "operations research"
+      ]
+     },
+     {
+      "id": "W2124941957",
+      "year": 1948,
+      "title": "Operational Research into the Air Traffic Problem",
+      "topic": "Air Traffic Management and Optimization",
+      "subfield": "Aerospace Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "air traffic management",
+       "operational research",
+       "air traffic flow",
+       "civil aviation",
+       "traffic flow optimization"
+      ]
+     },
+     {
+      "id": "W2326869079",
+      "year": 1948,
+      "title": "Canadian Chemistry",
+      "topic": "Research, Science, and Academia",
+      "subfield": "Information Systems and Management",
+      "field": "Decision Sciences",
+      "top10": false,
+      "keywords": [
+       "research and development laboratories",
+       "electric utilities",
+       "operational research",
+       "chemical engineering",
+       "Chemical Institute of Canada"
+      ]
+     },
+     {
+      "id": "W2412834636",
+      "year": 1948,
+      "title": "Operational Research in the Research Associations",
+      "topic": "Management and Optimization Techniques",
+      "subfield": "Strategy and Management",
+      "field": "Business, Management and Accounting",
+      "top10": false,
+      "keywords": [
+       "operational research",
+       "research associations",
+       "co-operative research",
+       "industrial research",
+       "research organization"
+      ]
+     },
+     {
+      "id": "W4213290083",
+      "year": 1948,
+      "title": "Present and Future of Operational Research",
+      "topic": "Management and Optimization Techniques",
+      "subfield": "Strategy and Management",
+      "field": "Business, Management and Accounting",
+      "top10": false,
+      "keywords": [
+       "operational research",
+       "traffic problems",
+       "railway traffic",
+       "road traffic",
+       "scientific method"
+      ]
+     },
+     {
+      "id": "W4233649845",
+      "year": 1948,
+      "title": "Methods of Operational Research",
+      "topic": "Military Defense Systems Analysis",
+      "subfield": "Aerospace Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "operational research",
+       "statistical analysis",
+       "variable correlation",
+       "causal inference",
+       "decision-making"
+      ]
+     },
+     {
+      "id": "W4240091310",
+      "year": 1948,
+      "title": "Operational Research",
+      "topic": "Management and Optimization Techniques",
+      "subfield": "Strategy and Management",
+      "field": "Business, Management and Accounting",
+      "top10": false,
+      "keywords": [
+       "operational research",
+       "scientific research",
+       "U-boat warfare",
+       "military operations",
+       "executive decision-making"
+      ]
+     },
+     {
+      "id": "W4245332345",
+      "year": 1948,
+      "title": "Operational Research",
+      "topic": "Management and Optimization Techniques",
+      "subfield": "Strategy and Management",
+      "field": "Business, Management and Accounting",
+      "top10": true,
+      "keywords": [
+       "operational research",
+       "military operations",
+       "industrial applications",
+       "cost accounting",
+       "quality control"
+      ]
+     },
+     {
+      "id": "W4245896306",
+      "year": 1948,
+      "title": "Deputy Scientific Adviser to Army Council : Prof. F. J. M. Stratton, O.B.E., F.R.S",
+      "topic": "Research, Science, and Academia",
+      "subfield": "Information Systems and Management",
+      "field": "Decision Sciences",
+      "top10": false,
+      "keywords": [
+       "War Office",
+       "operational research",
+       "military science",
+       "retirement",
+       "Territorial Army"
+      ]
+     },
+     {
+      "id": "W4247339557",
+      "year": 1948,
+      "title": "Peacetime Implications of Operations Research",
+      "topic": "Management and Optimization Techniques",
+      "subfield": "Strategy and Management",
+      "field": "Business, Management and Accounting",
+      "top10": true,
+      "keywords": [
+       "operations research"
+      ]
+     },
+     {
+      "id": "W4250379770",
+      "year": 1948,
+      "title": "Operational Research Club",
+      "topic": "Management and Optimization Techniques",
+      "subfield": "Strategy and Management",
+      "field": "Business, Management and Accounting",
+      "top10": false,
+      "keywords": [
+       "operational research",
+       "Royal Society",
+       "road traffic",
+       "fertilizer use",
+       "defense services"
+      ]
+     },
+     {
+      "id": "W4250627799",
+      "year": 1948,
+      "title": "Operational Research",
+      "topic": "Management and Optimization Techniques",
+      "subfield": "Strategy and Management",
+      "field": "Business, Management and Accounting",
+      "top10": false,
+      "keywords": [
+       "operational research",
+       "statistical analysis",
+       "open problems"
+      ]
+     },
+     {
+      "id": "W4251978463",
+      "year": 1948,
+      "title": "England",
+      "topic": "Twentieth Century Scientific Developments",
+      "subfield": "History and Philosophy of Science",
+      "field": "Arts and Humanities",
+      "top10": true,
+      "keywords": [
+       "college physics",
+       "physics education"
+      ]
+     },
+     {
+      "id": "W4252713105",
+      "year": 1948,
+      "title": "Operations Research",
+      "topic": "Military Defense Systems Analysis",
+      "subfield": "Aerospace Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "operations research",
+       "military research",
+       "weapons development",
+       "military strategy",
+       "military tactics"
+      ]
+     },
+     {
+      "id": "W4253268336",
+      "year": 1948,
+      "title": "Operational Research",
+      "topic": "Statistical Methods and Applications",
+      "subfield": "Statistics and Probability",
+      "field": "Mathematics",
+      "top10": false,
+      "keywords": [
+       "operational research",
+       "statistical analysis",
+       "survey data analysis",
+       "multivariate analysis",
+       "data classification"
+      ]
+     },
+     {
+      "id": "W4254223954",
+      "year": 1948,
+      "title": "Messel Medal Winner Outlines Organization of British Research",
+      "topic": "Research, Science, and Academia",
+      "subfield": "Information Systems and Management",
+      "field": "Decision Sciences",
+      "top10": false,
+      "keywords": [
+       "research organization",
+       "basic research",
+       "operational research",
+       "technology policy",
+       "military technology"
+      ]
+     },
+     {
+      "id": "W4256244119",
+      "year": 1948,
+      "title": "Hope Professorship of Zoology at Oxford : Dr. G. C. Varley",
+      "topic": "Entomological Studies and Ecology",
+      "subfield": "Ecology, Evolution, Behavior and Systematics",
+      "field": "Agricultural and Biological Sciences",
+      "top10": false,
+      "keywords": [
+       "University of Oxford",
+       "entomology",
+       "insect population ecology",
+       "faculty appointments"
+      ]
+     },
+     {
+      "id": "W4300940954",
+      "year": 1948,
+      "title": "Operational research.",
+      "topic": "Healthcare Operations and Scheduling Optimization",
+      "subfield": "Emergency Medical Services",
+      "field": "Health Professions",
+      "top10": false,
+      "keywords": [
+       "operational research"
+      ]
+     },
+     {
+      "id": "W4301848223",
+      "year": 1948,
+      "title": "Operational research.",
+      "topic": "Healthcare Operations and Scheduling Optimization",
+      "subfield": "Emergency Medical Services",
+      "field": "Health Professions",
+      "top10": false,
+      "keywords": [
+       "operational research"
+      ]
+     },
+     {
+      "id": "W2337821259",
+      "year": 1949,
+      "title": "Operational Research into Air Traffic Control",
+      "topic": "Air Traffic Management and Optimization",
+      "subfield": "Aerospace Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "air traffic control",
+       "operational research",
+       "airport congestion",
+       "instrument flying",
+       "civil aviation"
+      ]
+     },
+     {
+      "id": "W2409877625",
+      "year": 1949,
+      "title": "Operational research in German agriculture.",
+      "topic": "Agricultural economics and policies",
+      "subfield": "Safety Research",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "operational research",
+       "agricultural research",
+       "German agriculture",
+       "farm management"
+      ]
+     },
+     {
+      "id": "W4234120689",
+      "year": 1949,
+      "title": "Scientific Civil Service : Promotion of Individual Research Workers",
+      "topic": "Research, Science, and Academia",
+      "subfield": "Information Systems and Management",
+      "field": "Decision Sciences",
+      "top10": false,
+      "keywords": [
+       "scientific appointments",
+       "radar research",
+       "ballistics",
+       "helminths",
+       "aerodynamics"
+      ]
+     },
+     {
+      "id": "W4235700366",
+      "year": 1949,
+      "title": "Wool Industries Research Association : Mr. B. H. Wilsdon",
+      "topic": "Biographical and Historical Analysis",
+      "subfield": "History",
+      "field": "Arts and Humanities",
+      "top10": false,
+      "keywords": [
+       "partition chromatography"
+      ]
+     },
+     {
+      "id": "W4240557245",
+      "year": 1949,
+      "title": "Committee on Industrial Productivity",
+      "topic": "Political and Economic history of UK and US",
+      "subfield": "Political Science and International Relations",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "industrial productivity",
+       "government advisory bodies",
+       "operational research",
+       "economic planning",
+       "scientific advice to government"
+      ]
+     },
+     {
+      "id": "W4244604594",
+      "year": 1949,
+      "title": "Operational Research: Meetings at Manchester",
+      "topic": "Management and Optimization Techniques",
+      "subfield": "Strategy and Management",
+      "field": "Business, Management and Accounting",
+      "top10": false,
+      "keywords": [
+       "operational research",
+       "research meetings",
+       "industrial management"
+      ]
+     },
+     {
+      "id": "W4247819799",
+      "year": 1949,
+      "title": "A Summary of Operational Research in the Naval Air Training Command",
+      "topic": "Military Defense Systems Analysis",
+      "subfield": "Aerospace Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "operational research",
+       "military operations research",
+       "air force training"
+      ]
+     },
+     {
+      "id": "W4249786883",
+      "year": 1949,
+      "title": "Operational Research in Industry",
+      "topic": "Management and Optimization Techniques",
+      "subfield": "Strategy and Management",
+      "field": "Business, Management and Accounting",
+      "top10": false,
+      "keywords": [
+       "operational research",
+       "industrial productivity",
+       "public policy",
+       "Herbert Morrison",
+       "scientific management"
+      ]
+     }
+    ]
+   }
+  },
+  "complete": true
+ }
+}

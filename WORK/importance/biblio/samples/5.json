@@ -1,0 +1,1039 @@
+{
+ "\"systems thinking\" OR \"soft systems methodology\" OR \"critical systems thinking\" OR \"critical systems heuristics\"": {
+  "to1979": {
+   "n": 25,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"critical systems heuristics\" OR stemmed \"critical systems thinking\" OR stemmed \"soft systems methodology\" OR stemmed \"systems thinking\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W3029454901",
+     "year": 1971,
+     "title": "Aerospace Can Help Solve The Ground Transportation Problem",
+     "topic": "Systems Engineering Methodologies and Applications",
+     "field": "Engineering",
+     "keywords": [
+      "land transport",
+      "aerospace technology transfer",
+      "systems engineering",
+      "vehicle dynamics",
+      "automotive structures"
+     ]
+    },
+    {
+     "id": "W1620479424",
+     "year": 1975,
+     "title": "An Introduction to General Systems Thinking",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "general systems theory",
+      "systems thinking",
+      "systems science"
+     ]
+    },
+    {
+     "id": "W3023448671",
+     "year": 1976,
+     "title": "An Introduction to General Systems Thinking.",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "general systems theory",
+      "systems thinking"
+     ]
+    },
+    {
+     "id": "W2004900408",
+     "year": 1975,
+     "title": "Reply to Mitroff's “On Putting Holism in MS”",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "holism",
+      "systems thinking",
+      "methodological pragmatism",
+      "management science"
+     ]
+    },
+    {
+     "id": "W2323092673",
+     "year": 1975,
+     "title": "Large-Scale Simulation Models in Population and Development: What Use to Planners?",
+     "topic": "demographic modeling and climate adaptation",
+     "field": "Decision Sciences",
+     "keywords": [
+      "large-scale simulation models",
+      "population and development",
+      "development planning",
+      "policy analysis",
+      "fertility decline"
+     ]
+    },
+    {
+     "id": "W4243031499",
+     "year": 1970,
+     "title": "Editorial",
+     "topic": "Sustainability and Ecological Systems Analysis",
+     "field": "Environmental Science",
+     "keywords": [
+      "material flow analysis",
+      "Brazilian economy",
+      "society-environment relationship",
+      "biological information",
+      "genetic information"
+     ]
+    },
+    {
+     "id": "W2073568604",
+     "year": 1973,
+     "title": "A theoretical basis for participatory planning",
+     "topic": "Local Governance and Planning",
+     "field": "Social Sciences",
+     "keywords": [
+      "participatory planning",
+      "citizen participation",
+      "planning organization",
+      "hierarchy",
+      "legitimacy"
+     ]
+    },
+    {
+     "id": "W2047660311",
+     "year": 1977,
+     "title": "A systems analysis data sheet for friction and wear tests and an outline for simulative testing",
+     "topic": "Tribology and Lubrication Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "systems analysis",
+      "systems thinking",
+      "tribology",
+      "friction",
+      "data sheets"
+     ]
+    },
+    {
+     "id": "W2327499624",
+     "year": 1974,
+     "title": "Landwirtschaft geht neue Wege",
+     "topic": "Agricultural Innovations and Practices",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "conservation agriculture",
+      "systems thinking",
+      "disadoption",
+      "conventional tillage",
+      "farmer perceptions"
+     ]
+    },
+    {
+     "id": "W1603345999",
+     "year": 1976,
+     "title": "RESEARCH ANALYSIS OF FACTORS AFFECTING TRANSPORTATION OF COAL BY RAIL AND SLURRY PIPELINE. VOLUME II. APPENDIX",
+     "topic": "Transport and Economic Policies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "coal transportation",
+      "slurry pipelines",
+      "railways",
+      "unit trains",
+      "alternative transport modes"
+     ]
+    },
+    {
+     "id": "W3022356118",
+     "year": 1958,
+     "title": "Dynamic programming",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "dynamic programming",
+      "risk",
+      "uncertainty",
+      "systems thinking",
+      "system boundaries"
+     ]
+    },
+    {
+     "id": "W1987852326",
+     "year": 1978,
+     "title": "Some considerations for improving federal modeling",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "systems thinking",
+      "system modeling",
+      "model validity",
+      "model documentation",
+      "model compatibility"
+     ]
+    },
+    {
+     "id": "W2061185197",
+     "year": 1976,
+     "title": "MANAGEMENT CONTROL: SYSTEMS THINKING APPLIED TO THE DEVELOPMENT OF A FRAMEWORK FOR EMPIRICAL STUDIES",
+     "topic": "Accounting and Organizational Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "management control",
+      "systems thinking",
+      "management control systems",
+      "research framework development"
+     ]
+    },
+    {
+     "id": "W3156195036",
+     "year": 1970,
+     "title": "Model Strategi Pengembangan Sumber Daya Manusia Nelayan Pengolah Hasil Tangkapan Di Pesisir Pantai Selatan Cilacap Jawa Tengah dalam Menghadapi Persaingan Pasar Global",
+     "topic": "Coastal Management and Development",
+     "field": "Environmental Science",
+     "keywords": [
+      "human resource development",
+      "fishermen",
+      "fish processing",
+      "strategic model",
+      "soft systems methodology"
+     ]
+    },
+    {
+     "id": "W1986052870",
+     "year": 1977,
+     "title": "Individualized foreign language instruction and systems thinking: Symbiosis and synergism",
+     "topic": "Foreign Language Teaching Methods",
+     "field": "Social Sciences",
+     "keywords": [
+      "systems thinking",
+      "video library",
+      "open access libraries",
+      "language learning materials",
+      "resource matching"
+     ]
+    },
+    {
+     "id": "W590998588",
+     "year": 1977,
+     "title": "Track structure systems",
+     "topic": "Railway Engineering and Dynamics",
+     "field": "Engineering",
+     "keywords": [
+      "railway track structure",
+      "systems thinking",
+      "track deformation",
+      "superelevation",
+      "axle load"
+     ]
+    },
+    {
+     "id": "W1558692053",
+     "year": 1972,
+     "title": "Planning the Distribution System",
+     "topic": "Logistics and Transportation Systems",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "distribution system design",
+      "mission analysis",
+      "systems thinking",
+      "management methods",
+      "planning models"
+     ]
+    },
+    {
+     "id": "W2241298030",
+     "year": 1974,
+     "title": "The Importance of Total Systems Thinking in Order to Bring Automotive Electronics to a Production State",
+     "topic": "Systems Engineering Methodologies and Applications",
+     "field": "Engineering",
+     "keywords": [
+      "automotive electronics",
+      "production readiness",
+      "systems engineering",
+      "automotive electronics manufacturing"
+     ]
+    },
+    {
+     "id": "W2998779438",
+     "year": 1979,
+     "title": "Some thoughts on systems in management",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "systems approach",
+      "systems thinking",
+      "management planning",
+      "decision-making",
+      "reductionism"
+     ]
+    },
+    {
+     "id": "W2602229794",
+     "year": 1975,
+     "title": "An Experiential-Cognitive Methodology in the First Course in Management: Some Preliminary Results",
+     "topic": "Management and Marketing Education",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "management principles course",
+      "experiential learning",
+      "cognitive learning",
+      "management education",
+      "systems thinking"
+     ]
+    },
+    {
+     "id": "W2101709240",
+     "year": 1978,
+     "title": "Teaching Dynamic Feedback Systems Thinking: An Elementary View",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "systems thinking",
+      "causal loop diagrams",
+      "primary education",
+      "children",
+      "social studies curriculum"
+     ]
+    },
+    {
+     "id": "W2205973140",
+     "year": 1970,
+     "title": "Enhancing The Soft Systems MethodologyWith Risk Management Techniques",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "soft systems methodology",
+      "risk management",
+      "requirements analysis",
+      "systems analysis"
+     ]
+    },
+    {
+     "id": "W1504683178",
+     "year": 1970,
+     "title": "Philosophical and Ethical Foundations of Systems Thinking",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "systems thinking",
+      "general systems theory",
+      "Ludwig von Bertalanffy",
+      "philosophy of systems",
+      "systems science"
+     ]
+    },
+    {
+     "id": "W2315450053",
+     "year": 1979,
+     "title": "An introduction to general systems thinking",
+     "topic": "Perfectionism, Procrastination, Anxiety Studies",
+     "field": "Psychology",
+     "keywords": [
+      "procrastination",
+      "absorption",
+      "mood regulation",
+      "state anxiety",
+      "cognitive failure"
+     ]
+    },
+    {
+     "id": "W2620228732",
+     "year": 1979,
+     "title": "A speculative systems model of the dynamic interaction among students, faculty and administration in the community college, with particular reference to intrinsic motivation and the teacher-administrator interface",
+     "topic": "Higher Education Research Studies",
+     "field": "Social Sciences",
+     "keywords": [
+      "community colleges",
+      "intrinsic motivation",
+      "system model",
+      "internal control",
+      "open systems theory"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"critical systems heuristics\" OR stemmed \"critical systems thinking\" OR stemmed \"soft systems methodology\" OR stemmed \"systems thinking\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4248003693",
+     "year": 1995,
+     "title": "System(s) Engineering",
+     "topic": "Systems Engineering Methodologies and Applications",
+     "field": "Engineering",
+     "keywords": [
+      "systems engineering",
+      "systems thinking",
+      "systems practice",
+      "innovation",
+      "failure investigation"
+     ]
+    },
+    {
+     "id": "W2433143683",
+     "year": 1990,
+     "title": "A Systemic View of Spirituality: God and Twelve Step Programs as Resources in Family Therapy",
+     "topic": "Religion, Spirituality, and Psychology",
+     "field": "Social Sciences",
+     "keywords": [
+      "spirituality",
+      "family therapy",
+      "12-step programs",
+      "Alcoholics Anonymous",
+      "systems thinking"
+     ]
+    },
+    {
+     "id": "W4205188686",
+     "year": 1982,
+     "title": "Systems thinking, systems practice",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "systems thinking",
+      "systems practice"
+     ]
+    },
+    {
+     "id": "W2137663970",
+     "year": 1991,
+     "title": "An emerging organizational structure: A study of levels and information needs",
+     "topic": "Information Technology Governance and Strategy",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "organizational structure",
+      "hierarchical levels",
+      "information needs",
+      "intelligence support",
+      "decision support"
+     ]
+    },
+    {
+     "id": "W4244031906",
+     "year": 1985,
+     "title": "Conference Viewpoints: Invited Reviews",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "systems thinking",
+      "systems analysis",
+      "systems approach"
+     ]
+    },
+    {
+     "id": "W2033277913",
+     "year": 1992,
+     "title": "Eleven theses of general systems theory (GST)",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "general systems theory",
+      "systems thinking",
+      "theory development",
+      "philosophy of systems"
+     ]
+    },
+    {
+     "id": "W2071226232",
+     "year": 1998,
+     "title": "Hands-on instruction across the miles: Using a web tutorial to teach the literature review research process",
+     "topic": "Library Science and Information Literacy",
+     "field": "Social Sciences",
+     "keywords": [
+      "library instruction",
+      "distance learners",
+      "systems thinking",
+      "library research process",
+      "instructional design"
+     ]
+    },
+    {
+     "id": "W156400393",
+     "year": 1994,
+     "title": "The Learning Alliance: Systems Thinking in Human Resource Development. First Edition. The Jossey-Bass Management Series.",
+     "topic": "Organizational Learning and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "systems thinking",
+      "human resource development",
+      "learning organization",
+      "organizational learning"
+     ]
+    },
+    {
+     "id": "W115464858",
+     "year": 1995,
+     "title": "Improving the accessibility of modelling for management learning : a systems thinking approach using ithink",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "systems thinking",
+      "managerial learning",
+      "system modeling",
+      "management education"
+     ]
+    },
+    {
+     "id": "W2060347823",
+     "year": 1988,
+     "title": "The problem-solving system: Another problem-content system",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "problem-solving systems",
+      "problem situations",
+      "soft systems methodology",
+      "problem-solving behavior",
+      "analyst's role"
+     ]
+    },
+    {
+     "id": "W142368098",
+     "year": 1989,
+     "title": "Exploring the Impact of Power in the Systems Development Process — A Three-Dimensional View",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "power",
+      "system development process",
+      "soft systems thinking",
+      "systems engineering",
+      "systems theory"
+     ]
+    },
+    {
+     "id": "W2060595311",
+     "year": 1995,
+     "title": "Simulation modelling for resource allocation and planning in the health sector",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "simulation modelling",
+      "healthcare resource planning",
+      "healthcare resource allocation",
+      "health sector",
+      "soft systems methodology"
+     ]
+    },
+    {
+     "id": "W2110924434",
+     "year": 1996,
+     "title": "A typology of power supporting intervention",
+     "topic": "Management and Organizational Studies",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "power",
+      "abuse of power",
+      "organizational design",
+      "process design",
+      "diversity management"
+     ]
+    },
+    {
+     "id": "W582606261",
+     "year": 1990,
+     "title": "Management of information systems technology",
+     "topic": "Information Technology Governance and Strategy",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "information systems management",
+      "strategic planning",
+      "information modeling",
+      "organizational change",
+      "information system model"
+     ]
+    },
+    {
+     "id": "W65041982",
+     "year": 1996,
+     "title": "System analysis: Developing tools for the future",
+     "topic": "Systems Engineering Methodologies and Applications",
+     "field": "Engineering",
+     "keywords": [
+      "Hanford Reservation",
+      "cost modeling",
+      "graphical simulation",
+      "systems thinking",
+      "performance testing"
+     ]
+    },
+    {
+     "id": "W1549750272",
+     "year": 1995,
+     "title": "THE COMMENTARIES: A SUMMARY",
+     "topic": "Organizational Downsizing and Restructuring",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "hospital downsizing",
+      "business process reengineering",
+      "organizational restructuring",
+      "integrated health system",
+      "labor cost reduction"
+     ]
+    },
+    {
+     "id": "W4296897409",
+     "year": 1999,
+     "title": "Uma abordagem sistêmica para diagnósticos em manutenção industrial",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "industrial maintenance",
+      "maintenance management",
+      "systems thinking",
+      "maintenance planning",
+      "maintenance control"
+     ]
+    },
+    {
+     "id": "W146419062",
+     "year": 1997,
+     "title": "Systems thinking and practice for alley cropping research",
+     "topic": "Agroforestry and silvopastoral systems",
+     "field": "Agricultural and Biological Sciences",
+     "keywords": [
+      "alley cropping",
+      "alder",
+      "Robinia pseudoacacia",
+      "green manure",
+      "sweet corn"
+     ]
+    },
+    {
+     "id": "W1994168299",
+     "year": 1989,
+     "title": "Beyond anthropology: society and the other",
+     "topic": "Anthropological Studies and Insights",
+     "field": "Social Sciences",
+     "keywords": [
+      "self and other",
+      "difference",
+      "European worldview",
+      "conceptual history",
+      "Foucauldian analysis"
+     ]
+    },
+    {
+     "id": "W2015529566",
+     "year": 1986,
+     "title": "Systems Thinking in Action",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "systems thinking"
+     ]
+    },
+    {
+     "id": "W2292790672",
+     "year": 1996,
+     "title": "Investigating the effects of variety on the piston rod manufacturing process at Gabriel SA (Pty) Ltd",
+     "topic": "Management and Optimization Techniques",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "variety management",
+      "manufacturing operations"
+     ]
+    },
+    {
+     "id": "W2084125002",
+     "year": 1998,
+     "title": "Information Systems Provision: The Contribution of Soft Systems Methodology",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "soft systems methodology",
+      "information system design",
+      "information systems strategy",
+      "client empowerment"
+     ]
+    },
+    {
+     "id": "W2067860876",
+     "year": 1995,
+     "title": "Systems Thinking in the Classroom",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "systems thinking",
+      "classroom teaching",
+      "systems thinking education",
+      "teaching methods"
+     ]
+    },
+    {
+     "id": "W2214844691",
+     "year": 1997,
+     "title": "Effective social system design : using the systems approach for organisational development",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "social system design",
+      "organizational development"
+     ]
+    },
+    {
+     "id": "W2322727452",
+     "year": 1994,
+     "title": "The CLER Model",
+     "topic": "Organizational Change and Leadership",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "organizational change",
+      "change planning",
+      "change implementation",
+      "institutional environment",
+      "organizational culture"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"critical systems heuristics\" OR stemmed \"critical systems thinking\" OR stemmed \"soft systems methodology\" OR stemmed \"systems thinking\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W7204839637",
+     "year": 2026,
+     "title": "From Displacement to Service: A Pharmacist’s Reflections on Medication Education in Rural Northern Iraq",
+     "topic": "Pharmacy and Medical Practices",
+     "field": "Pharmacology, Toxicology and Pharmaceutics",
+     "keywords": [
+      "medication education",
+      "internally displaced persons",
+      "cultural humility",
+      "trust building",
+      "continuity of care"
+     ]
+    },
+    {
+     "id": "W1920159030",
+     "year": 2008,
+     "title": "Leveraging paradox in systems engineering: Discovering wisdom",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "paradox",
+      "systems engineering",
+      "systems of systems",
+      "systems thinking",
+      "policy communities"
+     ]
+    },
+    {
+     "id": "W7160179909",
+     "year": 2026,
+     "title": "Human Capital and Sustainable Transportation Strategic Alignment in Public Sector Enterprises",
+     "topic": "Public Administration in Developing Nations",
+     "field": "Social Sciences",
+     "keywords": [
+      "human capital",
+      "sustainable transport",
+      "public enterprises",
+      "strategic alignment",
+      "human capital development"
+     ]
+    },
+    {
+     "id": "W867021040",
+     "year": 2015,
+     "title": "Proceedings of the 1st Scandinavian Workshop on the Engineering of Systems-of-Systems (SWESoS 2015)",
+     "topic": "Systems Engineering Methodologies and Applications",
+     "field": "Engineering",
+     "keywords": [
+      "systems of systems",
+      "constituent systems",
+      "emergent properties",
+      "interoperability",
+      "dependability"
+     ]
+    },
+    {
+     "id": "W4380265712",
+     "year": 2023,
+     "title": "Aligning, Integrating, and Synthesizing Leadership Development Education at the U.S. Air Force Academy: A Small Success Story",
+     "topic": "Education, Leadership, and Health Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "curriculum integration",
+      "United States Air Force Academy",
+      "systems thinking",
+      "strategic alignment",
+      "military education"
+     ]
+    },
+    {
+     "id": "W7167887657",
+     "year": 2026,
+     "title": "NEXT-GENERATION MANUFACTURING SYSTEMS: SMART TECHNOLOGIES, SUSTAINABILITY, AND INDUSTRIAL INNOVATION",
+     "topic": "Digital Transformation in Industry",
+     "field": "Engineering",
+     "keywords": [
+      "smart manufacturing",
+      "sustainable manufacturing",
+      "industrial innovation",
+      "artificial intelligence in manufacturing",
+      "Internet of Things"
+     ]
+    },
+    {
+     "id": "W7115986419",
+     "year": 2024,
+     "title": "Why Is This Book (Elements and Relations) Different From All Other Books?",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "systems theory",
+      "systems thinking",
+      "scientific metaphysics",
+      "non-reductionism",
+      "theory of everything"
+     ]
+    },
+    {
+     "id": "W2737054181",
+     "year": 2017,
+     "title": "Green Supply Chain Management in the Malaysian Automotive Industry: A Systems Thinking Perspective",
+     "topic": "Sustainable Supply Chain Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "green supply chain management",
+      "automotive industry",
+      "Malaysian automotive industry",
+      "systems thinking",
+      "corporate environmental governance"
+     ]
+    },
+    {
+     "id": "W2139842552",
+     "year": 2007,
+     "title": "Adopting Soft System Methodology for Improving Learning Organisation",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "soft systems methodology",
+      "learning organization",
+      "action learning",
+      "organizational change",
+      "change programs"
+     ]
+    },
+    {
+     "id": "W4406334797",
+     "year": 2025,
+     "title": "Advancing Sustainable Infrastructure Management: Insights from System Dynamics",
+     "topic": "Sustainable Building Design and Assessment",
+     "field": "Engineering",
+     "keywords": [
+      "sustainable infrastructure management",
+      "infrastructure life cycle",
+      "system dynamics modeling",
+      "life cycle assessment",
+      "building information modeling"
+     ]
+    },
+    {
+     "id": "W2242623427",
+     "year": 2012,
+     "title": "«Проектное мышление» это не о размышлениях, а о действиях",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "design thinking",
+      "systems thinking"
+     ]
+    },
+    {
+     "id": "W7204639411",
+     "year": 2026,
+     "title": "HIOF - The Postman and the Package III — Paper 3: Cross-Series Position and Consciousness",
+     "topic": "Philosophy and Theoretical Science",
+     "field": "Psychology",
+     "keywords": [
+      "receptors",
+      "consciousness",
+      "information transmission",
+      "spontaneous symmetry breaking",
+      "direction setting"
+     ]
+    },
+    {
+     "id": "W3081618957",
+     "year": 2020,
+     "title": "A systems thinking approach to early career teacher attrition in Dutch secondary education",
+     "topic": "Teacher Professional Development and Motivation",
+     "field": "Social Sciences",
+     "keywords": [
+      "teacher attrition",
+      "novice teachers",
+      "systems thinking",
+      "secondary education",
+      "teacher retention"
+     ]
+    },
+    {
+     "id": "W4391877987",
+     "year": 2024,
+     "title": "A Systematic Analysis of Systems Approach and Flood Risk Management Research: Trends, Gaps, and Opportunities",
+     "topic": "Flood Risk Assessment and Management",
+     "field": "Environmental Science",
+     "keywords": [
+      "flood risk management",
+      "systems thinking",
+      "systems approach",
+      "research trends",
+      "research gaps"
+     ]
+    },
+    {
+     "id": "W4309689743",
+     "year": 2022,
+     "title": "A First Inventory of Investigational Concerns for Prognostic Systems Thinking based on an Extended Conceptual Framework",
+     "topic": "Systems Engineering Methodologies and Applications",
+     "field": "Engineering",
+     "keywords": [
+      "systems thinking",
+      "conceptual framework",
+      "semantic networks",
+      "engineered systems",
+      "system boundaries"
+     ]
+    },
+    {
+     "id": "W4400427922",
+     "year": 2024,
+     "title": "Education about planetary health and sustainable healthcare: A national Delphi panel assessment of its integration into health professions education in South Africa",
+     "topic": "Innovations in Medical Education",
+     "field": "Medicine",
+     "keywords": [
+      "planetary health",
+      "health professions education",
+      "curriculum integration",
+      "learning objectives",
+      "barriers to curriculum integration"
+     ]
+    },
+    {
+     "id": "W2415035623",
+     "year": 2016,
+     "title": "Rethinking health systems strengthening: key systems thinking tools and strategies for transformational change",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "health system strengthening",
+      "systems thinking",
+      "transformative change",
+      "health care system",
+      "health policy"
+     ]
+    },
+    {
+     "id": "W4387253635",
+     "year": 2023,
+     "title": "The Management Thought of Louis R. Pondy",
+     "topic": "Management Theory and Practice",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "open systems theory",
+      "organizational conflict",
+      "conflict theory",
+      "systems thinking",
+      "Gregory Bateson"
+     ]
+    },
+    {
+     "id": "W3011617932",
+     "year": 2020,
+     "title": "Bias and decision making – an overview systems explanation",
+     "topic": "Decision-Making and Behavioral Economics",
+     "field": "Decision Sciences",
+     "keywords": [
+      "decision-making",
+      "bias",
+      "systems thinking",
+      "bias sources"
+     ]
+    },
+    {
+     "id": "W4362698415",
+     "year": 2023,
+     "title": "Tettre kész ügyfélmegértés.",
+     "topic": "Service and Product Innovation",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "design thinking",
+      "value proposition design",
+      "customer needs",
+      "personalized services",
+      "customer segmentation"
+     ]
+    },
+    {
+     "id": "W4411632954",
+     "year": 2025,
+     "title": "Advancing Atrial Fibrillation Care in Australia",
+     "topic": "Atrial Fibrillation Management and Outcomes",
+     "field": "Medicine",
+     "keywords": [
+      "atrial fibrillation",
+      "stroke prevention",
+      "barriers to care",
+      "fragmented communication",
+      "Medicare funding"
+     ]
+    },
+    {
+     "id": "W2007134952",
+     "year": 2003,
+     "title": "Identification of normative sources for systems thinking: an inquiry into religious ground‐motives for systems thinking paradigms",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "normative foundations",
+      "C. West Churchman",
+      "soft systems thinking",
+      "critical systems thinking",
+      "moral theory"
+     ]
+    },
+    {
+     "id": "W3083411988",
+     "year": 2018,
+     "title": "A Systems Thinking Approach to Understanding Chinese Foreign Policy",
+     "topic": "Complex Systems and Decision Making",
+     "field": "Decision Sciences",
+     "keywords": [
+      "Chinese foreign policy",
+      "systems thinking",
+      "causal loop diagrams",
+      "foreign policy decision-making",
+      "feedback loops"
+     ]
+    },
+    {
+     "id": "W4395078167",
+     "year": 2024,
+     "title": "If There is Waste, There is a System: Understanding Victoria's Circular Economy Transition from a Systems Thinking Perspective",
+     "topic": "Sustainable Supply Chain Management",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "circular economy transition",
+      "systems thinking",
+      "causal loop diagrams",
+      "resource recovery",
+      "recycling sector"
+     ]
+    },
+    {
+     "id": "W7135860220",
+     "year": 2014,
+     "title": "Dynacorp Prototype of managerial board game for teaching of system thinking",
+     "topic": "Educational Games and Gamification",
+     "field": "Psychology",
+     "keywords": [
+      "board games",
+      "systems thinking",
+      "information management education",
+      "game design",
+      "game mechanics"
+     ]
+    }
+   ]
+  }
+ }
+}

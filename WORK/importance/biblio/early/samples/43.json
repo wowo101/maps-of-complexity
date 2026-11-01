@@ -1,0 +1,962 @@
+{
+ "((\"planetary boundaries\" AND (Rockström OR \"safe operating space\" OR \"Earth system\" OR transgress OR transgressed OR transgression OR doughnut OR \"control variable\" OR \"control variables\" OR Anthropocene OR \"biophysical limits\")) OR \"positive tipping points\" OR (\"tipping cascade\" AND (climate OR \"Earth system\" OR \"tipping point\" OR \"tipping element\")) OR (\"tipping cascades\" AND (climate OR \"Earth system\" OR \"tipping point\" OR \"tipping element\")) OR (\"tipping element\" AND (climate OR \"Earth system\" OR ecosystem OR Lenton)) OR (\"tipping elements\" AND (climate OR \"Earth system\" OR ecosystem OR Lenton)) OR (\"safe operating space\" AND (planetary OR humanity OR Earth OR boundaries OR sustainability)) OR (Anthropocene AND (\"Earth system\" OR \"tipping point\" OR \"Great Acceleration\"))) NOT (\"boundary layer\" OR \"boundary condition\" OR atmospheric OR magnetopause OR magnetosphere OR ionosphere OR PBL OR crack OR fracture OR blade OR rotor OR compressor)": {
+  "start": 2000,
+  "window_end": 2009,
+  "matched": 58,
+  "decades": {
+   "1910": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W4238294788",
+      "year": 1918,
+      "title": "Salute the Flag",
+      "topic": "Environmental law and policy",
+      "subfield": "Law",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "international environmental law",
+       "Anthropocene",
+       "socio-environmental problems",
+       "legal reform"
+      ]
+     }
+    ]
+   },
+   "1940": {
+    "count": 1,
+    "mode": "all",
+    "n": 1,
+    "works": [
+     {
+      "id": "W2139023337",
+      "year": 1948,
+      "title": "A Cytochemical Study of the Feulgen Nucleal Reaction",
+      "topic": "Biological Stains and Phytochemicals",
+      "subfield": "Pharmacology",
+      "field": "Medicine",
+      "top10": true,
+      "keywords": [
+       "Feulgen reaction",
+       "DNA staining",
+       "nucleic acid quantification"
+      ]
+     }
+    ]
+   },
+   "1970": {
+    "count": 2,
+    "mode": "all",
+    "n": 2,
+    "works": [
+     {
+      "id": "W3011337413",
+      "year": 1970,
+      "title": "On Practising Sustainability Science: Challenges in Teaching and Research: Editorial Note",
+      "topic": "Sustainability in Higher Education",
+      "subfield": "Education",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "sustainability science",
+       "sustainability education",
+       "planetary boundaries",
+       "biodiversity loss",
+       "Global South"
+      ]
+     },
+     {
+      "id": "W1583633152",
+      "year": 1976,
+      "title": "Anthropology and contemporary human problems",
+      "topic": "Environmental, Ecological, and Cultural Studies",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "environmental crisis",
+       "cultural evolution",
+       "cultural transmission",
+       "tribal society",
+       "2008 financial crisis"
+      ]
+     }
+    ]
+   },
+   "1980": {
+    "count": 3,
+    "mode": "all",
+    "n": 3,
+    "works": [
+     {
+      "id": "W4245310357",
+      "year": 1989,
+      "title": "Editorial: Software survey section",
+      "topic": "Environmental law and policy",
+      "subfield": "Law",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "Anthropocene",
+       "rights of nature",
+       "legal personality",
+       "socio-environmental justice",
+       "legal recognition of nature"
+      ]
+     },
+     {
+      "id": "W4254738226",
+      "year": 1985,
+      "title": "Iron oxide steam reforming catalyst",
+      "topic": "Catalysts for Methane Reforming",
+      "subfield": "Catalysis",
+      "field": "Chemical Engineering",
+      "top10": false,
+      "keywords": [
+       "iron oxide catalysts",
+       "steam reforming",
+       "CO2 hydrogenation",
+       "methanol synthesis",
+       "planetary boundaries"
+      ]
+     },
+     {
+      "id": "W242864881",
+      "year": 1980,
+      "title": "Progress in water technology, vol. 4. Marine, municipal and industrial wastewater disposal",
+      "topic": "Environmental and Analytical Chemistry Studies",
+      "subfield": "Water Science and Technology",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "Anthropocene",
+       "neobiota",
+       "anthropogenic deposits",
+       "pollutants",
+       "emission trends"
+      ]
+     }
+    ]
+   },
+   "1990": {
+    "count": 4,
+    "mode": "all",
+    "n": 4,
+    "works": [
+     {
+      "id": "W1992141407",
+      "year": 1994,
+      "title": "Global warming: Failed forecasts and politicized science",
+      "topic": "Environmental Impact and Sustainability",
+      "subfield": "Environmental Engineering",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "science-based targets",
+       "greenhouse gas emissions reduction",
+       "environmental impact assessment",
+       "scenario analysis",
+       "product families"
+      ]
+     },
+     {
+      "id": "W3155045391",
+      "year": 1993,
+      "title": "Physiological and anatomical evidence for a magnocellular defect in developmental dyslexia",
+      "topic": "Reading and Literacy Development",
+      "subfield": "Developmental and Educational Psychology",
+      "field": "Psychology",
+      "top10": false,
+      "keywords": [
+       "developmental dyslexia",
+       "magnocellular pathway",
+       "visual processing",
+       "reading disorders",
+       "visual evoked potentials"
+      ]
+     },
+     {
+      "id": "W4244458781",
+      "year": 1994,
+      "title": "The case of a broken cohesive chain",
+      "topic": "Geology and Paleoclimatology Research",
+      "subfield": "Atmospheric Science",
+      "field": "Earth and Planetary Sciences",
+      "top10": false,
+      "keywords": [
+       "Anthropocene",
+       "Holocene",
+       "GSSP",
+       "Quaternary stratigraphy",
+       "anthropogenic environmental change"
+      ]
+     },
+     {
+      "id": "W1988796715",
+      "year": 1996,
+      "title": "Biodeterioration of stone: a comparison between (sub-)tropical and moderate climate zones",
+      "topic": "Building materials and conservation",
+      "subfield": "Earth-Surface Processes",
+      "field": "Earth and Planetary Sciences",
+      "top10": false,
+      "keywords": [
+       "stone biodeterioration",
+       "rock weathering",
+       "tropical and subtropical climates",
+       "critical zone",
+       "soil structure"
+      ]
+     }
+    ]
+   },
+   "2000": {
+    "count": 47,
+    "mode": "all",
+    "n": 47,
+    "works": [
+     {
+      "id": "W2105414963",
+      "year": 2009,
+      "title": "Planetary Boundaries: Exploring the Safe Operating Space for Humanity",
+      "topic": "Sustainability and Climate Change Governance",
+      "subfield": "Global and Planetary Change",
+      "field": "Environmental Science",
+      "top10": true,
+      "keywords": [
+       "planetary boundaries",
+       "safe operating space",
+       "Earth system resilience",
+       "sustainability",
+       "anthropogenic impacts"
+      ]
+     },
+     {
+      "id": "W2096885696",
+      "year": 2009,
+      "title": "A safe operating space for humanity",
+      "topic": "Ecosystem dynamics and resilience",
+      "subfield": "Global and Planetary Change",
+      "field": "Environmental Science",
+      "top10": true,
+      "keywords": [
+       "planetary boundaries",
+       "safe operating space",
+       "environmental change",
+       "human activities",
+       "environmental constraints"
+      ]
+     },
+     {
+      "id": "W7126730857",
+      "year": 2009,
+      "title": "Planetary Boundaries: Exploring the Safe Operating Space for Humanity",
+      "topic": "Sustainability and Climate Change Governance",
+      "subfield": "Global and Planetary Change",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "planetary boundaries",
+       "safe operating space",
+       "sustainability",
+       "Earth system resilience",
+       "human well-being"
+      ]
+     },
+     {
+      "id": "W2054423803",
+      "year": 2009,
+      "title": "Transgressing Planetary Boundaries",
+      "topic": "Earth Systems and Cosmic Evolution",
+      "subfield": "Atmospheric Science",
+      "field": "Earth and Planetary Sciences",
+      "top10": false,
+      "keywords": [
+       "planetary boundaries",
+       "transgression",
+       "environmental tipping points"
+      ]
+     },
+     {
+      "id": "W2073141004",
+      "year": 2008,
+      "title": "Tipping elements in the Earth's climate system",
+      "topic": "Ecosystem dynamics and resilience",
+      "subfield": "Global and Planetary Change",
+      "field": "Environmental Science",
+      "top10": true,
+      "keywords": [
+       "tipping elements",
+       "tipping points",
+       "Earth system tipping points",
+       "critical threshold",
+       "anthropogenic forcing"
+      ]
+     },
+     {
+      "id": "W4249623324",
+      "year": 2009,
+      "title": "Planetary boundaries",
+      "topic": "Ecosystem dynamics and resilience",
+      "subfield": "Global and Planetary Change",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "planetary boundaries",
+       "safe operating space",
+       "Earth system processes",
+       "environmental change",
+       "Earth system resilience"
+      ]
+     },
+     {
+      "id": "W2049358805",
+      "year": 2009,
+      "title": "Tipping elements in the Earth System",
+      "topic": "Ecosystem dynamics and resilience",
+      "subfield": "Global and Planetary Change",
+      "field": "Environmental Science",
+      "top10": true,
+      "keywords": [
+       "tipping elements",
+       "Earth system",
+       "climate tipping points",
+       "Holocene climate",
+       "global economy"
+      ]
+     },
+     {
+      "id": "W615522657",
+      "year": 2006,
+      "title": "Earth System Science in the Anthropocene",
+      "topic": "Climate Change and Environmental Impact",
+      "subfield": "Global and Planetary Change",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "Anthropocene",
+       "global change",
+       "Earth system science",
+       "sustainability science",
+       "human security"
+      ]
+     },
+     {
+      "id": "W2098292003",
+      "year": 2003,
+      "title": "Global analysis of river systems: from Earth system controls to Anthropocene syndromes",
+      "topic": "Integrated Water Resources Management",
+      "subfield": "Water Science and Technology",
+      "field": "Environmental Science",
+      "top10": true,
+      "keywords": [
+       "river systems",
+       "Anthropocene",
+       "Earth system dynamics",
+       "Holocene",
+       "flood regulation"
+      ]
+     },
+     {
+      "id": "W2309581454",
+      "year": 2004,
+      "title": "Group Report: Earth System Dynamics in the Anthropocene",
+      "topic": "Earth Systems and Cosmic Evolution",
+      "subfield": "Atmospheric Science",
+      "field": "Earth and Planetary Sciences",
+      "top10": false,
+      "keywords": [
+       "Earth system dynamics",
+       "Anthropocene",
+       "climate sensitivity",
+       "technological fix",
+       "technology substitution"
+      ]
+     },
+     {
+      "id": "W112221441",
+      "year": 2006,
+      "title": "Managing Global Change: Earth System Science in the Anthropocene",
+      "topic": "Earth Systems and Cosmic Evolution",
+      "subfield": "Atmospheric Science",
+      "field": "Earth and Planetary Sciences",
+      "top10": false,
+      "keywords": [
+       "global change",
+       "Earth system science",
+       "Anthropocene",
+       "environmental management"
+      ]
+     },
+     {
+      "id": "W2346324885",
+      "year": 2004,
+      "title": "Assessing and Simulating the Altered Functioning of the Earth System in the Anthropocene",
+      "topic": "Earth Systems and Cosmic Evolution",
+      "subfield": "Atmospheric Science",
+      "field": "Earth and Planetary Sciences",
+      "top10": false,
+      "keywords": [
+       "Anthropocene",
+       "Earth system models",
+       "model complexity",
+       "model hierarchy",
+       "regional climate projections"
+      ]
+     },
+     {
+      "id": "W4211016800",
+      "year": 2005,
+      "title": "The Anthropocene Era: How Humans are Changing the Earth System",
+      "topic": "Earth Systems and Cosmic Evolution",
+      "subfield": "Atmospheric Science",
+      "field": "Earth and Planetary Sciences",
+      "top10": false,
+      "keywords": [
+       "Anthropocene",
+       "human impact on Earth systems",
+       "global change",
+       "human-nature relationship",
+       "Earth system dynamics"
+      ]
+     },
+     {
+      "id": "W2984358809",
+      "year": 2008,
+      "title": "Stages of the Anthropocene: Assessing the Human Impact on the Earth System",
+      "topic": "Geology and Paleoclimatology Research",
+      "subfield": "Atmospheric Science",
+      "field": "Earth and Planetary Sciences",
+      "top10": false,
+      "keywords": [
+       "Anthropocene",
+       "human impact on Earth systems",
+       "human-nature relationship",
+       "global change"
+      ]
+     },
+     {
+      "id": "W2538375117",
+      "year": 2004,
+      "title": "Assessing and Simulating the Altered Functioning of the Earth System in the Anthropocene",
+      "topic": "Earth Systems and Cosmic Evolution",
+      "subfield": "Atmospheric Science",
+      "field": "Earth and Planetary Sciences",
+      "top10": false,
+      "keywords": [
+       "Anthropocene"
+      ]
+     },
+     {
+      "id": "W628759475",
+      "year": 2008,
+      "title": "Earth System governmentality. Critical notes on science in the Anthropocene.",
+      "topic": "Foucault, Power, and Ethics",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "Anthropocene",
+       "environmental governance",
+       "Earth system science"
+      ]
+     },
+     {
+      "id": "W4242093246",
+      "year": 2008,
+      "title": "Faculty Opinions recommendation of Tipping elements in the Earth's climate system.",
+      "topic": "Ecosystem dynamics and resilience",
+      "subfield": "Global and Planetary Change",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "tipping points",
+       "climate system",
+       "climate change"
+      ]
+     },
+     {
+      "id": "W1684472600",
+      "year": 2008,
+      "title": "Earth System governmentality",
+      "topic": "Foucault, Power, and Ethics",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "Earth system science",
+       "governmentality",
+       "Michel Foucault",
+       "Anthropocene",
+       "International Geophysical Year"
+      ]
+     },
+     {
+      "id": "W2503608645",
+      "year": 2005,
+      "title": "Coastal Fluxes in the Anthropocene",
+      "topic": "Coastal and Marine Dynamics",
+      "subfield": "Earth-Surface Processes",
+      "field": "Earth and Planetary Sciences",
+      "top10": true,
+      "keywords": [
+       "coastal areas",
+       "Anthropocene",
+       "global change",
+       "ecosystem services",
+       "human welfare"
+      ]
+     },
+     {
+      "id": "W3151061284",
+      "year": 2003,
+      "title": "GLOBAL ANALYSIS OF RIVER SYSTEMS: FROM EARTH SYSTEM CONTROLS TO ANTHROPOCENE SYNDROMES",
+      "topic": "Hydrology and Sediment Transport Processes",
+      "subfield": "Ecology",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "river systems",
+       "Anthropocene",
+       "river ecosystems",
+       "anthropogenic impacts on rivers"
+      ]
+     },
+     {
+      "id": "W2088607947",
+      "year": 2007,
+      "title": "History for the Anthropocene",
+      "topic": "Diverse Historical and Scientific Studies",
+      "subfield": "History and Philosophy of Science",
+      "field": "Arts and Humanities",
+      "top10": true,
+      "keywords": [
+       "Anthropocene",
+       "world history",
+       "historiography of science",
+       "UNESCO",
+       "global warming"
+      ]
+     },
+     {
+      "id": "W3192263123",
+      "year": 2009,
+      "title": "Geosciences in the Anthropocene: better managing the nexuses between the Earth System compartments and the Anthroposhere. Examples of COST- funded research activities",
+      "topic": "Earth Systems and Cosmic Evolution",
+      "subfield": "Atmospheric Science",
+      "field": "Earth and Planetary Sciences",
+      "top10": false,
+      "keywords": [
+       "Anthropocene",
+       "anthroposphere",
+       "Earth system science",
+       "human-nature relationship"
+      ]
+     },
+     {
+      "id": "W2104277299",
+      "year": 2007,
+      "title": "Anthropocene Geopolitics: Globalisation, Empire, Environment and Critique",
+      "topic": "Historical Geography and Geographical Thought",
+      "subfield": "Geography, Planning and Development",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "Anthropocene",
+       "geopolitics",
+       "globalization",
+       "imperialism",
+       "war on terror"
+      ]
+     },
+     {
+      "id": "W3091469267",
+      "year": 2008,
+      "title": "Stratigraphy of the Anthropocene",
+      "topic": "Paleontology and Stratigraphy of Fossils",
+      "subfield": "Paleontology",
+      "field": "Earth and Planetary Sciences",
+      "top10": false,
+      "keywords": [
+       "Anthropocene",
+       "stratigraphy",
+       "lithostratigraphy",
+       "chemostratigraphy",
+       "biostratigraphy"
+      ]
+     },
+     {
+      "id": "W2148457960",
+      "year": 2008,
+      "title": "Educating engineers in the anthropocene",
+      "topic": "Engineering Education and Curriculum Development",
+      "subfield": "Media Technology",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "engineering education",
+       "Anthropocene",
+       "engineering curriculum",
+       "interdisciplinary teaching"
+      ]
+     },
+     {
+      "id": "W274171995",
+      "year": 2005,
+      "title": "Review: Earth System Analysis for Sustainability",
+      "topic": "Earth Systems and Cosmic Evolution",
+      "subfield": "Atmospheric Science",
+      "field": "Earth and Planetary Sciences",
+      "top10": false,
+      "keywords": [
+       "sustainability",
+       "Anthropocene",
+       "astrobiology",
+       "Eurocentrism",
+       "Wissenschaft"
+      ]
+     },
+     {
+      "id": "W1955667237",
+      "year": 2008,
+      "title": "The second Copernican revolution in the Anthropocene: an overview",
+      "topic": "Earth Systems and Cosmic Evolution",
+      "subfield": "Atmospheric Science",
+      "field": "Earth and Planetary Sciences",
+      "top10": false,
+      "keywords": [
+       "Anthropocene",
+       "Earth system science",
+       "environmental ethics",
+       "Hans Jonas",
+       "sustainability"
+      ]
+     },
+     {
+      "id": "W2017919208",
+      "year": 2004,
+      "title": "Infrastructure in the Anthropocene: Example of Information and Communication Technology",
+      "topic": "Systems Engineering Methodologies and Applications",
+      "subfield": "Control and Systems Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "Anthropocene",
+       "information and communication technologies",
+       "infrastructure",
+       "emergent behavior",
+       "smart infrastructure"
+      ]
+     },
+     {
+      "id": "W1023058297",
+      "year": 2005,
+      "title": "The Anthropocene: changing aquatic environments and ecosystems",
+      "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+      "subfield": "Environmental Chemistry",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "Anthropocene",
+       "aquatic ecosystems",
+       "lakes",
+       "rivers",
+       "ocean"
+      ]
+     },
+     {
+      "id": "W2148808471",
+      "year": 2008,
+      "title": "Using GENIE to study a tipping point in the climate system",
+      "topic": "Climate variability and models",
+      "subfield": "Global and Planetary Change",
+      "field": "Environmental Science",
+      "top10": true,
+      "keywords": [
+       "climate tipping points",
+       "Atlantic thermohaline circulation",
+       "hysteresis",
+       "bifurcation",
+       "early warning"
+      ]
+     },
+     {
+      "id": "W1994002679",
+      "year": 2008,
+      "title": "On avoiding dangerous anthropogenic interference with the climate system: Formidable challenges ahead",
+      "topic": "Climate variability and models",
+      "subfield": "Global and Planetary Change",
+      "field": "Environmental Science",
+      "top10": true,
+      "keywords": [
+       "committed warming",
+       "greenhouse gas concentrations",
+       "climate sensitivity",
+       "greenhouse forcing",
+       "climate tipping points"
+      ]
+     },
+     {
+      "id": "W1973548622",
+      "year": 2009,
+      "title": "Reducing abrupt climate change risk using the Montreal Protocol and other regulatory actions to complement cuts in CO 2 emissions",
+      "topic": "Climate Change Policy and Economics",
+      "subfield": "Economics and Econometrics",
+      "field": "Economics, Econometrics and Finance",
+      "top10": true,
+      "keywords": [
+       "abrupt climate change",
+       "Montreal Protocol",
+       "hydrofluorocarbons",
+       "short-lived climate pollutants",
+       "black carbon"
+      ]
+     },
+     {
+      "id": "W580478318",
+      "year": 2009,
+      "title": "Security and Environmental Change",
+      "topic": "Environmental, Ecological, and Cultural Studies",
+      "subfield": "Sociology and Political Science",
+      "field": "Social Sciences",
+      "top10": true,
+      "keywords": [
+       "environmental security",
+       "ecological security",
+       "environmental change",
+       "Anthropocene",
+       "Malthusianism"
+      ]
+     },
+     {
+      "id": "W2008851100",
+      "year": 2009,
+      "title": "A safe space",
+      "topic": "Sustainability and Climate Change Governance",
+      "subfield": "Global and Planetary Change",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "planetary boundaries",
+       "global sustainability",
+       "Copenhagen climate negotiations",
+       "climate change",
+       "biodiversity loss"
+      ]
+     },
+     {
+      "id": "W144554105",
+      "year": 2006,
+      "title": "International Institutions and the Carbon Regime",
+      "topic": "International Environmental Law and Policies",
+      "subfield": "Management, Monitoring, Policy and Law",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "international institutions",
+       "climate governance",
+       "carbon pricing",
+       "climate policy",
+       "Anthropocene"
+      ]
+     },
+     {
+      "id": "W1749120592",
+      "year": 2005,
+      "title": "The Coastal Zone — a Domain of Global Interactions",
+      "topic": "Coastal and Marine Dynamics",
+      "subfield": "Earth-Surface Processes",
+      "field": "Earth and Planetary Sciences",
+      "top10": true,
+      "keywords": [
+       "coastal areas",
+       "global change",
+       "material fluxes",
+       "biogeochemical processes",
+       "Anthropocene"
+      ]
+     },
+     {
+      "id": "W4248295754",
+      "year": 2000,
+      "title": "Index",
+      "topic": "Geology and Paleoclimatology Research",
+      "subfield": "Atmospheric Science",
+      "field": "Earth and Planetary Sciences",
+      "top10": false,
+      "keywords": [
+       "Anthropocene",
+       "Holocene",
+       "Quaternary stratigraphy",
+       "GSSP",
+       "anthropogenic environmental change"
+      ]
+     },
+     {
+      "id": "W145618194",
+      "year": 2007,
+      "title": "Origin and Evolution of Coccolithophores: From Coastal Hunters to Oceanic Farmers",
+      "topic": "Protist diversity and phylogeny",
+      "subfield": "Molecular Biology",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "top10": true,
+      "keywords": [
+       "coccolithophores",
+       "haplodiploidy",
+       "Mg/Ca ratio",
+       "phylogenetic relationships",
+       "Prymnesiophyceae"
+      ]
+     },
+     {
+      "id": "W1987747111",
+      "year": 2009,
+      "title": "Coral reef science and the new commons",
+      "topic": "Coral and Marine Ecosystems Studies",
+      "subfield": "Ecology",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "Anthropocene",
+       "commons",
+       "science and society",
+       "ecosystem functioning",
+       "tragedy of the commons"
+      ]
+     },
+     {
+      "id": "W115914119",
+      "year": 2002,
+      "title": "Regional Studies and Global Change",
+      "topic": "Land Use and Ecosystem Services",
+      "subfield": "Global and Planetary Change",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "regional studies",
+       "global change",
+       "Anthropocene",
+       "Earth system science",
+       "anthropogenic environmental change"
+      ]
+     },
+     {
+      "id": "W2093888430",
+      "year": 2006,
+      "title": "The 2006 Binghamton Geomorphology Symposium on The Human Role in Changing Fluvial Systems",
+      "topic": "Hydrology and Sediment Transport Processes",
+      "subfield": "Ecology",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "geomorphological processes",
+       "Anthropocene",
+       "history of geomorphology",
+       "landform evolution",
+       "landscape evolution"
+      ]
+     },
+     {
+      "id": "W2006964252",
+      "year": 2005,
+      "title": "Biogeochemical processes in soils and ecosystems: From landscape to molecular scale",
+      "topic": "Soil Carbon and Nitrogen Dynamics",
+      "subfield": "Soil Science",
+      "field": "Agricultural and Biological Sciences",
+      "top10": false,
+      "keywords": [
+       "soil biogeochemistry",
+       "soil surface chemistry",
+       "microbial diversity",
+       "global change",
+       "Anthropocene"
+      ]
+     },
+     {
+      "id": "W3102828323",
+      "year": 2006,
+      "title": "Anthropogenic Stressors in Estuaries",
+      "topic": "Marine and Coastal Ecosystems",
+      "subfield": "Ecology",
+      "field": "Environmental Science",
+      "top10": false,
+      "keywords": [
+       "anthropogenic pressure",
+       "estuaries",
+       "Anthropocene",
+       "invasive species",
+       "Potamocorbula amurensis"
+      ]
+     },
+     {
+      "id": "W2889941716",
+      "year": 2000,
+      "title": "Removing Dams, Constructing Science: Watershed Restoration Through A Socio-Eco-Technical Systems Lens",
+      "topic": "Water Governance and Infrastructure",
+      "subfield": "Political Science and International Relations",
+      "field": "Social Sciences",
+      "top10": false,
+      "keywords": [
+       "dam removal",
+       "river restoration",
+       "watershed restoration",
+       "infrastructure networks",
+       "human-nature relationship"
+      ]
+     },
+     {
+      "id": "W1995540600",
+      "year": 2009,
+      "title": "Guest Editors’ Introduction. Land Degradation and Rehabilitation in Ecologically Fragile Areas: Research Status and Perspectives",
+      "topic": "Soil erosion and sediment transport",
+      "subfield": "Soil Science",
+      "field": "Agricultural and Biological Sciences",
+      "top10": false,
+      "keywords": [
+       "land degradation",
+       "land rehabilitation",
+       "desertification",
+       "arid regions",
+       "ecologically fragile areas"
+      ]
+     },
+     {
+      "id": "W2036593956",
+      "year": 2009,
+      "title": "Water for Agriculture: Global Change and Geographic Perspectives on Research Challenges for the Future",
+      "topic": "Water resources management and optimization",
+      "subfield": "Ocean Engineering",
+      "field": "Engineering",
+      "top10": false,
+      "keywords": [
+       "agricultural water use",
+       "global change",
+       "water availability",
+       "water quality",
+       "water institutions"
+      ]
+     },
+     {
+      "id": "W2061232619",
+      "year": 2009,
+      "title": "Complexity and Industrial Ecology",
+      "topic": "Sustainable Industrial Ecology",
+      "subfield": "Industrial and Manufacturing Engineering",
+      "field": "Engineering",
+      "top10": true,
+      "keywords": [
+       "industrial ecology",
+       "complexity theory",
+       "complexity science",
+       "sustainability",
+       "industrial systems"
+      ]
+     }
+    ]
+   }
+  },
+  "complete": true
+ }
+}

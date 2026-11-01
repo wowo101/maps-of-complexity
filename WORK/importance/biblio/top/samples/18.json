@@ -1,0 +1,1732 @@
+{
+ "(\"predictive processing\" AND (\"prediction error\" OR Friston OR Clark OR Hohwy OR \"generative model\" OR \"free energy\" OR \"active inference\" OR hierarchical OR \"Bayesian brain\")) OR (\"prediction error minimization\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR (\"prediction error minimisation\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR \"interoceptive inference\" OR ((\"predictive coding\" AND (cortex OR cortical OR perception OR brain)) NOT (\"image compression\" OR \"image coding\" OR \"video coding\" OR codec OR \"speech coding\" OR cDNA OR \"coding sequence\" OR \"linear predictive\"))": {
+  "to1979": {
+   "count": 1,
+   "mode": "all",
+   "seed": null,
+   "n": 1,
+   "works": [
+    {
+     "id": "W2093228350",
+     "year": 1979,
+     "title": "Adaptive noise spectral shaping and entropy coding in predictive coding of speech",
+     "topic": "Speech and Audio Processing",
+     "subfield": "Signal Processing",
+     "field": "Computer Science",
+     "keywords": [
+      "adaptive predictive coding",
+      "speech coding",
+      "entropy coding",
+      "variable-length codes",
+      "granular noise"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "count": 5,
+   "mode": "all",
+   "seed": null,
+   "n": 5,
+   "works": [
+    {
+     "id": "W2119885245",
+     "year": 1999,
+     "title": "Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "visual cortex",
+      "hierarchical neural model",
+      "simple cell receptive fields"
+     ]
+    },
+    {
+     "id": "W1966580327",
+     "year": 1999,
+     "title": "Predicting process quality from structural quality in preschool programs: a cross-country comparison",
+     "topic": "Early Childhood Education and Development",
+     "subfield": "Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "preschool programs",
+      "structural quality",
+      "process quality",
+      "classroom quality",
+      "caregiver interaction"
+     ]
+    },
+    {
+     "id": "W2104792070",
+     "year": 1993,
+     "title": "The Optimal Currency Hedging Policy with Biased Forward Rates",
+     "topic": "Risk Management in Financial Firms",
+     "subfield": "Accounting",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "currency hedging",
+      "hedging policy",
+      "exchange rate risk",
+      "optimal hedging"
+     ]
+    },
+    {
+     "id": "W2921739217",
+     "year": 1990,
+     "title": "Geology and economics of platinum-group metals in Australia",
+     "topic": "Mining Techniques and Economics",
+     "subfield": "Control and Systems Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "platinum group metals",
+      "mineral deposits",
+      "economic geology",
+      "Australia"
+     ]
+    },
+    {
+     "id": "W1556342938",
+     "year": 1994,
+     "title": "Motion Analysis for Image Sequence Coding",
+     "topic": "Video Coding and Compression Technologies",
+     "subfield": "Signal Processing",
+     "field": "Computer Science",
+     "keywords": [
+      "image sequence coding",
+      "motion analysis",
+      "optical flow",
+      "motion compensation",
+      "predictive coding"
+     ]
+    }
+   ]
+  },
+  "2000-2011": {
+   "count": 61,
+   "mode": "sample",
+   "seed": 20261012,
+   "n": 25,
+   "works": [
+    {
+     "id": "W2077086984",
+     "year": 2011,
+     "title": "Transitions in neural oscillations reflect prediction errors generated in audiovisual speech",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "predictive coding",
+      "prediction error",
+      "audiovisual speech",
+      "multisensory integration",
+      "neural oscillations"
+     ]
+    },
+    {
+     "id": "W2153277122",
+     "year": 2007,
+     "title": "The Effect of Prior Visual Information on Recognition of Speech and Sounds",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "cross-modal priming",
+      "speech recognition (audiology)",
+      "sound recognition",
+      "superior temporal sulcus",
+      "angular gyrus"
+     ]
+    },
+    {
+     "id": "W1992597527",
+     "year": 2008,
+     "title": "Improving the performance of predictive process modeling for large datasets",
+     "topic": "Spatial and Panel Data Analysis",
+     "subfield": "Economics and Econometrics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "geospatial big data",
+      "kriging",
+      "knot placement",
+      "spatio-temporal modeling",
+      "computational scalability"
+     ]
+    },
+    {
+     "id": "W2104049715",
+     "year": 2009,
+     "title": "The mismatch negativity: A review of underlying mechanisms",
+     "topic": "Neuroscience and Music Perception",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "mismatch negativity",
+      "rule violation detection",
+      "auditory event-related potentials",
+      "adaptation hypothesis",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W1920248858",
+     "year": 2010,
+     "title": "What is simulated in the action observation network when we observe actions?",
+     "topic": "Action Observation and Synchronization",
+     "subfield": "Social Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "action observation",
+      "action observation network",
+      "mirror neurons",
+      "intention inference",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W2120868124",
+     "year": 2010,
+     "title": "Simulating the Future of Actions in the Human Corticospinal System",
+     "topic": "Action Observation and Synchronization",
+     "subfield": "Social Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "motor facilitation",
+      "action prediction",
+      "implied motion",
+      "motor simulation",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W2090808068",
+     "year": 2011,
+     "title": "Evidence for a hierarchy of predictions and prediction errors in human cortex",
+     "topic": "Neuroscience and Music Perception",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "hierarchical predictive coding",
+      "prediction error",
+      "mismatch negativity",
+      "auditory novelty",
+      "cortical hierarchy"
+     ]
+    },
+    {
+     "id": "W2121184995",
+     "year": 2011,
+     "title": "The thing that should not be: predictive coding and the uncanny valley in perceiving human and humanoid robot actions",
+     "topic": "Action Observation and Synchronization",
+     "subfield": "Social Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "predictive coding",
+      "uncanny valley",
+      "action perception",
+      "humanoid robots",
+      "Android"
+     ]
+    },
+    {
+     "id": "W2146538941",
+     "year": 2002,
+     "title": "Shape perception reduces activity in human primary visual cortex",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "shape perception",
+      "primary visual cortex",
+      "lateral occipital complex",
+      "visual grouping",
+      "object processing"
+     ]
+    },
+    {
+     "id": "W1967294159",
+     "year": 2000,
+     "title": "A FORENSIC PSYCHOLOGY MODEL OF RISK ASSESSMENT FOR CHILD CUSTODY RELOCATION LAW",
+     "topic": "Child Welfare and Adoption",
+     "subfield": "Safety Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "risk assessment",
+      "forensic psychology",
+      "child adjustment",
+      "emotional distress",
+      "family stability"
+     ]
+    },
+    {
+     "id": "W2113800594",
+     "year": 2011,
+     "title": "Ongoing Brain Activity Fluctuations Directly Account for Intertrial and Indirectly for Intersubject Variability in Stroop Task Performance",
+     "topic": "Neural and Behavioral Psychology Studies",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "trial-to-trial variability",
+      "interindividual variability",
+      "Stroop task",
+      "cognitive control",
+      "selective attention"
+     ]
+    },
+    {
+     "id": "W2045405291",
+     "year": 2009,
+     "title": "Hierarchical models facilitate spatial analysis of large data sets: a case study on invasive plant species in the northeastern United States",
+     "topic": "Species Distribution and Climate Change",
+     "subfield": "Ecological Modeling",
+     "field": "Environmental Science",
+     "keywords": [
+      "Bayesian hierarchical model",
+      "invasive plants",
+      "Celastrus orbiculatus",
+      "species distribution modeling",
+      "computational efficiency"
+     ]
+    },
+    {
+     "id": "W2036174942",
+     "year": 2006,
+     "title": "Predictive Codes for Forthcoming Perception in the Frontal Cortex",
+     "topic": "Face Recognition and Perception",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "perceptual ambiguity",
+      "medial frontal cortex",
+      "face perception",
+      "top-down connectivity"
+     ]
+    },
+    {
+     "id": "W2125055052",
+     "year": 2008,
+     "title": "A Dual Role for Prediction Error in Associative Learning",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "prediction error",
+      "associative learning",
+      "incidental learning",
+      "surprise",
+      "Rescorla-Wagner model"
+     ]
+    },
+    {
+     "id": "W2097404011",
+     "year": 2011,
+     "title": "The influence of visual training on predicting complex action sequences",
+     "topic": "Action Observation and Synchronization",
+     "subfield": "Social Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "action observation",
+      "action prediction",
+      "action observation network",
+      "visual training",
+      "motion prediction"
+     ]
+    },
+    {
+     "id": "W2070647937",
+     "year": 2011,
+     "title": "Covariance approximation for large multivariate spatial data sets with an application to multiple climate model errors",
+     "topic": "Spatial and Panel Data Analysis",
+     "subfield": "Economics and Econometrics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "covariance approximation",
+      "multivariate spatial data",
+      "Bayesian hierarchical model",
+      "sparse covariance matrices",
+      "block-diagonal covariance"
+     ]
+    },
+    {
+     "id": "W2133209274",
+     "year": 2009,
+     "title": "Effects of timing and movement uncertainty implicate the temporo-parietal junction in the prediction of forthcoming motor actions",
+     "topic": "Neural and Behavioral Psychology Studies",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "temporoparietal junction",
+      "temporal uncertainty",
+      "response uncertainty",
+      "predictability"
+     ]
+    },
+    {
+     "id": "W2080155113",
+     "year": 2006,
+     "title": "Repetition effects to sounds: evidence for predictive coding in the auditory system",
+     "topic": "Neuroscience and Music Perception",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "repetition suppression",
+      "predictive coding",
+      "auditory system",
+      "sound repetition",
+      "auditory cortex"
+     ]
+    },
+    {
+     "id": "W2125382937",
+     "year": 2011,
+     "title": "Bayesian modeling for large spatial datasets",
+     "topic": "Spatial and Panel Data Analysis",
+     "subfield": "Economics and Econometrics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "Bayesian hierarchical model",
+      "computational efficiency",
+      "Markov chain Monte Carlo",
+      "geocoded data",
+      "spatial statistics"
+     ]
+    },
+    {
+     "id": "W2023859432",
+     "year": 2011,
+     "title": "Simulation during observation of human actions – Theories, empirical studies, applications",
+     "topic": "Action Observation and Synchronization",
+     "subfield": "Social Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "action observation",
+      "mirror neuron system",
+      "motor resonance",
+      "predictive coding",
+      "prediction error"
+     ]
+    },
+    {
+     "id": "W2097780816",
+     "year": 2008,
+     "title": "Ongoing Activity Fluctuations in hMT+ Bias the Perception of Coherent Visual Motion",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "baseline activity",
+      "coherent motion perception",
+      "hMT+",
+      "subliminal stimuli",
+      "pre-stimulus activity"
+     ]
+    },
+    {
+     "id": "W2132960888",
+     "year": 2007,
+     "title": "Predictive coding: an account of the mirror neuron system",
+     "topic": "Action Observation and Synchronization",
+     "subfield": "Social Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "mirror neuron system",
+      "predictive coding",
+      "action observation",
+      "intention understanding",
+      "empirical Bayes"
+     ]
+    },
+    {
+     "id": "W2132226631",
+     "year": 2004,
+     "title": "Perceptual grouping and the interactions between visual cortical areas",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "perceptual grouping",
+      "object recognition",
+      "lateral occipital cortex",
+      "primary visual cortex",
+      "cortical feedback"
+     ]
+    },
+    {
+     "id": "W2096962395",
+     "year": 2010,
+     "title": "Attention, Uncertainty, and Free-Energy",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "free energy principle",
+      "Bayesian inference",
+      "uncertainty",
+      "predictive coding",
+      "evidence accumulation"
+     ]
+    },
+    {
+     "id": "W2143634233",
+     "year": 2009,
+     "title": "Bayesian Wombling for Spatial Point Processes",
+     "topic": "Spatial and Panel Data Analysis",
+     "subfield": "Economics and Econometrics",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "spatial point processes",
+      "boundary analysis",
+      "spatial random effects",
+      "hierarchical models",
+      "spatial covariates"
+     ]
+    }
+   ]
+  },
+  "2012-2024": {
+   "count": 684,
+   "mode": "sample",
+   "seed": 20261012,
+   "n": 25,
+   "works": [
+    {
+     "id": "W2086387392",
+     "year": 2014,
+     "title": "Mismatch negativity indexes illness-specific impairments of cortical plasticity in schizophrenia: A comparison with bipolar disorder and Alzheimer's disease",
+     "topic": "Schizophrenia research and treatment",
+     "subfield": "Psychiatry and Mental health",
+     "field": "Medicine",
+     "keywords": [
+      "mismatch negativity",
+      "schizophrenia",
+      "cortical plasticity",
+      "memory impairment",
+      "NMDA receptor"
+     ]
+    },
+    {
+     "id": "W2137560425",
+     "year": 2014,
+     "title": "Rhythmic complexity and predictive coding: a novel approach to modeling rhythm and meter perception in music",
+     "topic": "Neuroscience and Music Perception",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "musical rhythm",
+      "rhythmic complexity",
+      "predictive coding",
+      "meter perception",
+      "rhythm perception"
+     ]
+    },
+    {
+     "id": "W2943959060",
+     "year": 2019,
+     "title": "The unfolding argument: Why IIT and other causal structure theories cannot explain consciousness",
+     "topic": "Philosophy and Theoretical Science",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "consciousness",
+      "information integration theory",
+      "recurrent processing theory",
+      "causal structure",
+      "computational complexity"
+     ]
+    },
+    {
+     "id": "W4403471282",
+     "year": 2024,
+     "title": "Neurophysiological principles underlying predictive coding during dynamic perception-action integration",
+     "topic": "Neural dynamics and brain function",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "perception-action integration",
+      "predictability",
+      "theta activity",
+      "insula"
+     ]
+    },
+    {
+     "id": "W2111900560",
+     "year": 2014,
+     "title": "Toward a computational framework for cognitive biology: Unifying approaches from cognitive neuroscience and comparative cognition",
+     "topic": "Embodied and Extended Cognition",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "cognitive biology",
+      "predictive coding",
+      "theory of computation",
+      "formal language theory",
+      "comparative cognition"
+     ]
+    },
+    {
+     "id": "W1992987050",
+     "year": 2014,
+     "title": "The functional anatomy of schizophrenia: A dynamic causal modeling study of predictive coding",
+     "topic": "Schizophrenia research and treatment",
+     "subfield": "Psychiatry and Mental health",
+     "field": "Medicine",
+     "keywords": [
+      "schizophrenia",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W2899121958",
+     "year": 2018,
+     "title": "Towards a Unifying Cognitive, Neurophysiological, and Computational Neuroscience Account of Schizophrenia",
+     "topic": "Schizophrenia research and treatment",
+     "subfield": "Psychiatry and Mental health",
+     "field": "Medicine",
+     "keywords": [
+      "schizophrenia",
+      "psychosis"
+     ]
+    },
+    {
+     "id": "W2610429044",
+     "year": 2017,
+     "title": "Visual Hallucinations Are Characterized by Impaired Sensory Evidence Accumulation: Insights From Hierarchical Drift Diffusion Modeling in Parkinson’s Disease",
+     "topic": "Hallucinations in medical conditions",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "visual hallucinations",
+      "Parkinson's disease",
+      "sensory evidence accumulation",
+      "hierarchical drift diffusion model",
+      "perceptual decision making"
+     ]
+    },
+    {
+     "id": "W2081402846",
+     "year": 2014,
+     "title": "Contrast gain control and horizontal interactions in V1: A DCM study",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "contrast gain control",
+      "primary visual cortex",
+      "horizontal connectivity",
+      "dynamic causal modeling",
+      "neural field models"
+     ]
+    },
+    {
+     "id": "W4380028606",
+     "year": 2023,
+     "title": "When Cash Is King—An Accounts Receivables App Accommodating Different Use Situations",
+     "topic": "Working Capital and Financial Performance",
+     "subfield": "Accounting",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "receivables collection",
+      "mobile application design",
+      "order-to-cash process",
+      "collection management",
+      "process automation"
+     ]
+    },
+    {
+     "id": "W3205508925",
+     "year": 2021,
+     "title": "An examination of active inference in autistic adults using immersive virtual reality",
+     "topic": "Autism Spectrum Disorder Research",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "active inference",
+      "autism spectrum disorder",
+      "immersive virtual reality",
+      "prior expectations",
+      "environmental volatility"
+     ]
+    },
+    {
+     "id": "W4394823974",
+     "year": 2024,
+     "title": "Cellular mechanisms of cooperative context-sensitive predictive inference",
+     "topic": "Neural dynamics and brain function",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "prediction error minimization",
+      "pyramidal neurons",
+      "basal dendrites",
+      "apical dendrites",
+      "neocortex"
+     ]
+    },
+    {
+     "id": "W2955223004",
+     "year": 2021,
+     "title": "Representation Wars: Enacting an Armistice Through Active Inference",
+     "topic": "Embodied and Extended Cognition",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "active inference",
+      "representationalism",
+      "predictive processing",
+      "enactive theory",
+      "representational theory of mind"
+     ]
+    },
+    {
+     "id": "W2765412958",
+     "year": 2017,
+     "title": "The feeling of grip: novelty, error dynamics, and the predictive brain",
+     "topic": "Embodied and Extended Cognition",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "free energy principle",
+      "prediction error",
+      "novelty seeking",
+      "curiosity",
+      "valence"
+     ]
+    },
+    {
+     "id": "W3114361105",
+     "year": 2020,
+     "title": "Cloze enough? Hemodynamic effects of predictive processing during natural reading",
+     "topic": "Reading and Literacy Development",
+     "subfield": "Developmental and Educational Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "predictive processing",
+      "natural reading",
+      "belief updating",
+      "cloze probability",
+      "semantic congruence"
+     ]
+    },
+    {
+     "id": "W2343320647",
+     "year": 2016,
+     "title": "Predictive coding as a model of cognition",
+     "topic": "Embodied and Extended Cognition",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "cognitive modeling",
+      "categorization",
+      "abstract knowledge",
+      "conceptual knowledge"
+     ]
+    },
+    {
+     "id": "W4304692347",
+     "year": 2022,
+     "title": "Active tactile discrimination is coupled with and modulated by the cardiac cycle",
+     "topic": "Tactile and Sensory Interactions",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "cardiac cycle",
+      "tactile discrimination",
+      "active sensing",
+      "electrocardiogram",
+      "systole"
+     ]
+    },
+    {
+     "id": "W1969600797",
+     "year": 2013,
+     "title": "Impaired Global, and Compensatory Local, Biological Motion Processing in People with High Levels of Autistic Traits",
+     "topic": "Autism Spectrum Disorder Research",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "biological motion perception",
+      "autism spectrum disorder",
+      "autistic traits",
+      "global-local processing",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W2995318065",
+     "year": 2020,
+     "title": "Extended active inference: Constructing predictive cognition beyond skulls",
+     "topic": "Embodied and Extended Cognition",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "extended mind",
+      "predictive processing",
+      "active inference",
+      "generative models",
+      "causal models"
+     ]
+    },
+    {
+     "id": "W2763321637",
+     "year": 2017,
+     "title": "Selective inhibition of distracting input",
+     "topic": "Neural and Behavioral Psychology Studies",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "distractor suppression",
+      "selective attention",
+      "top-down control",
+      "predictive coding",
+      "statistical learning"
+     ]
+    },
+    {
+     "id": "W2166649625",
+     "year": 2015,
+     "title": "Hierarchical Organization of Frontotemporal Networks for the Prediction of Stimuli across Multiple Dimensions",
+     "topic": "Neuroscience and Music Perception",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "fronto-temporal network",
+      "hierarchy",
+      "prediction error",
+      "auditory cortex"
+     ]
+    },
+    {
+     "id": "W4392352529",
+     "year": 2024,
+     "title": "Predictive Processing: A Circuit Approach to Psychosis",
+     "topic": "Schizophrenia research and treatment",
+     "subfield": "Psychiatry and Mental health",
+     "field": "Medicine",
+     "keywords": [
+      "predictive processing",
+      "psychosis",
+      "schizophrenia",
+      "neural circuits",
+      "cortical circuits"
+     ]
+    },
+    {
+     "id": "W2016034937",
+     "year": 2014,
+     "title": "Decoding Sound and Imagery Content in Early Visual Cortex",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "early visual cortex",
+      "auditory imagery",
+      "auditory perception",
+      "top-down feedback",
+      "multisensory integration"
+     ]
+    },
+    {
+     "id": "W2340025202",
+     "year": 2016,
+     "title": "Early effects of previous experience on conscious perception",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "prior knowledge",
+      "conscious perception",
+      "predictive coding",
+      "top-down effects",
+      "occipital cortex"
+     ]
+    },
+    {
+     "id": "W3187714349",
+     "year": 2021,
+     "title": "Recurrent dynamics in the cerebral cortex: Integration of sensory evidence with stored knowledge",
+     "topic": "Neural dynamics and brain function",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "recurrent dynamics",
+      "cerebral cortex",
+      "predictive coding",
+      "sensory evidence",
+      "prior knowledge"
+     ]
+    }
+   ]
+  }
+ },
+ "((\"predictive processing\" AND (\"prediction error\" OR Friston OR Clark OR Hohwy OR \"generative model\" OR \"free energy\" OR \"active inference\" OR hierarchical OR \"Bayesian brain\")) NOT (kriging OR geostatistical OR geostatistics OR \"spatial data\" OR \"spatial datasets\" OR \"point processes\" OR \"spatial process\")) OR (\"prediction error minimization\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR (\"prediction error minimisation\" AND (brain OR perception OR cognition OR Friston OR Hohwy)) OR \"interoceptive inference\" OR ((\"predictive coding\" AND (cortex OR cortical OR perception OR brain)) NOT (\"image compression\" OR \"image coding\" OR \"video coding\" OR codec OR \"speech coding\" OR cDNA OR \"coding sequence\" OR \"linear predictive\"))": {
+  "to1979": {
+   "count": 1,
+   "mode": "all",
+   "seed": null,
+   "n": 1,
+   "works": [
+    {
+     "id": "W2093228350",
+     "year": 1979,
+     "title": "Adaptive noise spectral shaping and entropy coding in predictive coding of speech",
+     "topic": "Speech and Audio Processing",
+     "subfield": "Signal Processing",
+     "field": "Computer Science",
+     "keywords": [
+      "adaptive predictive coding",
+      "speech coding",
+      "entropy coding",
+      "variable-length codes",
+      "granular noise"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "count": 5,
+   "mode": "all",
+   "seed": null,
+   "n": 5,
+   "works": [
+    {
+     "id": "W2119885245",
+     "year": 1999,
+     "title": "Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "visual cortex",
+      "hierarchical neural model",
+      "simple cell receptive fields"
+     ]
+    },
+    {
+     "id": "W1966580327",
+     "year": 1999,
+     "title": "Predicting process quality from structural quality in preschool programs: a cross-country comparison",
+     "topic": "Early Childhood Education and Development",
+     "subfield": "Education",
+     "field": "Social Sciences",
+     "keywords": [
+      "preschool programs",
+      "structural quality",
+      "process quality",
+      "classroom quality",
+      "caregiver interaction"
+     ]
+    },
+    {
+     "id": "W2104792070",
+     "year": 1993,
+     "title": "The Optimal Currency Hedging Policy with Biased Forward Rates",
+     "topic": "Risk Management in Financial Firms",
+     "subfield": "Accounting",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "currency hedging",
+      "hedging policy",
+      "exchange rate risk",
+      "optimal hedging"
+     ]
+    },
+    {
+     "id": "W2921739217",
+     "year": 1990,
+     "title": "Geology and economics of platinum-group metals in Australia",
+     "topic": "Mining Techniques and Economics",
+     "subfield": "Control and Systems Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "platinum group metals",
+      "mineral deposits",
+      "economic geology",
+      "Australia"
+     ]
+    },
+    {
+     "id": "W1556342938",
+     "year": 1994,
+     "title": "Motion Analysis for Image Sequence Coding",
+     "topic": "Video Coding and Compression Technologies",
+     "subfield": "Signal Processing",
+     "field": "Computer Science",
+     "keywords": [
+      "image sequence coding",
+      "motion analysis",
+      "optical flow",
+      "motion compensation",
+      "predictive coding"
+     ]
+    }
+   ]
+  },
+  "2000-2011": {
+   "count": 52,
+   "mode": "sample",
+   "seed": 20261012,
+   "n": 25,
+   "works": [
+    {
+     "id": "W2077086984",
+     "year": 2011,
+     "title": "Transitions in neural oscillations reflect prediction errors generated in audiovisual speech",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "predictive coding",
+      "prediction error",
+      "audiovisual speech",
+      "multisensory integration",
+      "neural oscillations"
+     ]
+    },
+    {
+     "id": "W2153277122",
+     "year": 2007,
+     "title": "The Effect of Prior Visual Information on Recognition of Speech and Sounds",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "cross-modal priming",
+      "speech recognition (audiology)",
+      "sound recognition",
+      "superior temporal sulcus",
+      "angular gyrus"
+     ]
+    },
+    {
+     "id": "W2104049715",
+     "year": 2009,
+     "title": "The mismatch negativity: A review of underlying mechanisms",
+     "topic": "Neuroscience and Music Perception",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "mismatch negativity",
+      "rule violation detection",
+      "auditory event-related potentials",
+      "adaptation hypothesis",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W1920248858",
+     "year": 2010,
+     "title": "What is simulated in the action observation network when we observe actions?",
+     "topic": "Action Observation and Synchronization",
+     "subfield": "Social Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "action observation",
+      "action observation network",
+      "mirror neurons",
+      "intention inference",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W2120868124",
+     "year": 2010,
+     "title": "Simulating the Future of Actions in the Human Corticospinal System",
+     "topic": "Action Observation and Synchronization",
+     "subfield": "Social Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "motor facilitation",
+      "action prediction",
+      "implied motion",
+      "motor simulation",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W2090808068",
+     "year": 2011,
+     "title": "Evidence for a hierarchy of predictions and prediction errors in human cortex",
+     "topic": "Neuroscience and Music Perception",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "hierarchical predictive coding",
+      "prediction error",
+      "mismatch negativity",
+      "auditory novelty",
+      "cortical hierarchy"
+     ]
+    },
+    {
+     "id": "W2121184995",
+     "year": 2011,
+     "title": "The thing that should not be: predictive coding and the uncanny valley in perceiving human and humanoid robot actions",
+     "topic": "Action Observation and Synchronization",
+     "subfield": "Social Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "predictive coding",
+      "uncanny valley",
+      "action perception",
+      "humanoid robots",
+      "Android"
+     ]
+    },
+    {
+     "id": "W2146538941",
+     "year": 2002,
+     "title": "Shape perception reduces activity in human primary visual cortex",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "shape perception",
+      "primary visual cortex",
+      "lateral occipital complex",
+      "visual grouping",
+      "object processing"
+     ]
+    },
+    {
+     "id": "W1967294159",
+     "year": 2000,
+     "title": "A FORENSIC PSYCHOLOGY MODEL OF RISK ASSESSMENT FOR CHILD CUSTODY RELOCATION LAW",
+     "topic": "Child Welfare and Adoption",
+     "subfield": "Safety Research",
+     "field": "Social Sciences",
+     "keywords": [
+      "risk assessment",
+      "forensic psychology",
+      "child adjustment",
+      "emotional distress",
+      "family stability"
+     ]
+    },
+    {
+     "id": "W2113800594",
+     "year": 2011,
+     "title": "Ongoing Brain Activity Fluctuations Directly Account for Intertrial and Indirectly for Intersubject Variability in Stroop Task Performance",
+     "topic": "Neural and Behavioral Psychology Studies",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "trial-to-trial variability",
+      "interindividual variability",
+      "Stroop task",
+      "cognitive control",
+      "selective attention"
+     ]
+    },
+    {
+     "id": "W2036174942",
+     "year": 2006,
+     "title": "Predictive Codes for Forthcoming Perception in the Frontal Cortex",
+     "topic": "Face Recognition and Perception",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "perceptual ambiguity",
+      "medial frontal cortex",
+      "face perception",
+      "top-down connectivity"
+     ]
+    },
+    {
+     "id": "W2125055052",
+     "year": 2008,
+     "title": "A Dual Role for Prediction Error in Associative Learning",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "prediction error",
+      "associative learning",
+      "incidental learning",
+      "surprise",
+      "Rescorla-Wagner model"
+     ]
+    },
+    {
+     "id": "W2097404011",
+     "year": 2011,
+     "title": "The influence of visual training on predicting complex action sequences",
+     "topic": "Action Observation and Synchronization",
+     "subfield": "Social Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "action observation",
+      "action prediction",
+      "action observation network",
+      "visual training",
+      "motion prediction"
+     ]
+    },
+    {
+     "id": "W2133209274",
+     "year": 2009,
+     "title": "Effects of timing and movement uncertainty implicate the temporo-parietal junction in the prediction of forthcoming motor actions",
+     "topic": "Neural and Behavioral Psychology Studies",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "temporoparietal junction",
+      "temporal uncertainty",
+      "response uncertainty",
+      "predictability"
+     ]
+    },
+    {
+     "id": "W2080155113",
+     "year": 2006,
+     "title": "Repetition effects to sounds: evidence for predictive coding in the auditory system",
+     "topic": "Neuroscience and Music Perception",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "repetition suppression",
+      "predictive coding",
+      "auditory system",
+      "sound repetition",
+      "auditory cortex"
+     ]
+    },
+    {
+     "id": "W2023859432",
+     "year": 2011,
+     "title": "Simulation during observation of human actions – Theories, empirical studies, applications",
+     "topic": "Action Observation and Synchronization",
+     "subfield": "Social Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "action observation",
+      "mirror neuron system",
+      "motor resonance",
+      "predictive coding",
+      "prediction error"
+     ]
+    },
+    {
+     "id": "W2097780816",
+     "year": 2008,
+     "title": "Ongoing Activity Fluctuations in hMT+ Bias the Perception of Coherent Visual Motion",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "baseline activity",
+      "coherent motion perception",
+      "hMT+",
+      "subliminal stimuli",
+      "pre-stimulus activity"
+     ]
+    },
+    {
+     "id": "W2132960888",
+     "year": 2007,
+     "title": "Predictive coding: an account of the mirror neuron system",
+     "topic": "Action Observation and Synchronization",
+     "subfield": "Social Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "mirror neuron system",
+      "predictive coding",
+      "action observation",
+      "intention understanding",
+      "empirical Bayes"
+     ]
+    },
+    {
+     "id": "W2132226631",
+     "year": 2004,
+     "title": "Perceptual grouping and the interactions between visual cortical areas",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "perceptual grouping",
+      "object recognition",
+      "lateral occipital cortex",
+      "primary visual cortex",
+      "cortical feedback"
+     ]
+    },
+    {
+     "id": "W2096962395",
+     "year": 2010,
+     "title": "Attention, Uncertainty, and Free-Energy",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "free energy principle",
+      "Bayesian inference",
+      "uncertainty",
+      "predictive coding",
+      "evidence accumulation"
+     ]
+    },
+    {
+     "id": "W2030043122",
+     "year": 2008,
+     "title": "The functional anatomy of the MMN: A DCM study of the roving paradigm",
+     "topic": "Neuroscience and Music Perception",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "mismatch negativity",
+      "dynamic causal modeling",
+      "predictive coding",
+      "repetition suppression",
+      "adaptation hypothesis"
+     ]
+    },
+    {
+     "id": "W2037314147",
+     "year": 2008,
+     "title": "Deadband-based offline-coding of haptic media",
+     "topic": "Teleoperation and Haptic Systems",
+     "subfield": "Mechanical Engineering",
+     "field": "Engineering",
+     "keywords": [
+      "perceptual coding",
+      "dead band",
+      "just noticeable difference",
+      "lossy compression",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W1966897368",
+     "year": 2010,
+     "title": "Predictive Coding as a Model of Response Properties in Cortical Area V1",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "primary visual cortex",
+      "receptive field properties",
+      "orientation tuning",
+      "spatial frequency tuning"
+     ]
+    },
+    {
+     "id": "W1971580074",
+     "year": 2011,
+     "title": "Evidence from auditory and visual event-related potential (ERP) studies of deviance detection (MMN and vMMN) linking predictive coding theories and perceptual object representations",
+     "topic": "Neuroscience and Music Perception",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "deviance detection",
+      "mismatch negativity",
+      "visual mismatch negativity",
+      "prediction error"
+     ]
+    },
+    {
+     "id": "W2119252679",
+     "year": 2011,
+     "title": "Putting Reward in Art: A Tentative Prediction Error Account of Visual Art",
+     "topic": "Aesthetic Perception and Analysis",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "prediction error",
+      "visual arts",
+      "aesthetic experience",
+      "art appreciation"
+     ]
+    }
+   ]
+  },
+  "2012-2024": {
+   "count": 670,
+   "mode": "sample",
+   "seed": 20261012,
+   "n": 25,
+   "works": [
+    {
+     "id": "W2086387392",
+     "year": 2014,
+     "title": "Mismatch negativity indexes illness-specific impairments of cortical plasticity in schizophrenia: A comparison with bipolar disorder and Alzheimer's disease",
+     "topic": "Schizophrenia research and treatment",
+     "subfield": "Psychiatry and Mental health",
+     "field": "Medicine",
+     "keywords": [
+      "mismatch negativity",
+      "schizophrenia",
+      "cortical plasticity",
+      "memory impairment",
+      "NMDA receptor"
+     ]
+    },
+    {
+     "id": "W2137560425",
+     "year": 2014,
+     "title": "Rhythmic complexity and predictive coding: a novel approach to modeling rhythm and meter perception in music",
+     "topic": "Neuroscience and Music Perception",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "musical rhythm",
+      "rhythmic complexity",
+      "predictive coding",
+      "meter perception",
+      "rhythm perception"
+     ]
+    },
+    {
+     "id": "W2943959060",
+     "year": 2019,
+     "title": "The unfolding argument: Why IIT and other causal structure theories cannot explain consciousness",
+     "topic": "Philosophy and Theoretical Science",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "consciousness",
+      "information integration theory",
+      "recurrent processing theory",
+      "causal structure",
+      "computational complexity"
+     ]
+    },
+    {
+     "id": "W4403471282",
+     "year": 2024,
+     "title": "Neurophysiological principles underlying predictive coding during dynamic perception-action integration",
+     "topic": "Neural dynamics and brain function",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "perception-action integration",
+      "predictability",
+      "theta activity",
+      "insula"
+     ]
+    },
+    {
+     "id": "W2111900560",
+     "year": 2014,
+     "title": "Toward a computational framework for cognitive biology: Unifying approaches from cognitive neuroscience and comparative cognition",
+     "topic": "Embodied and Extended Cognition",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "cognitive biology",
+      "predictive coding",
+      "theory of computation",
+      "formal language theory",
+      "comparative cognition"
+     ]
+    },
+    {
+     "id": "W1992987050",
+     "year": 2014,
+     "title": "The functional anatomy of schizophrenia: A dynamic causal modeling study of predictive coding",
+     "topic": "Schizophrenia research and treatment",
+     "subfield": "Psychiatry and Mental health",
+     "field": "Medicine",
+     "keywords": [
+      "schizophrenia",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W2899121958",
+     "year": 2018,
+     "title": "Towards a Unifying Cognitive, Neurophysiological, and Computational Neuroscience Account of Schizophrenia",
+     "topic": "Schizophrenia research and treatment",
+     "subfield": "Psychiatry and Mental health",
+     "field": "Medicine",
+     "keywords": [
+      "schizophrenia",
+      "psychosis"
+     ]
+    },
+    {
+     "id": "W2610429044",
+     "year": 2017,
+     "title": "Visual Hallucinations Are Characterized by Impaired Sensory Evidence Accumulation: Insights From Hierarchical Drift Diffusion Modeling in Parkinson’s Disease",
+     "topic": "Hallucinations in medical conditions",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "visual hallucinations",
+      "Parkinson's disease",
+      "sensory evidence accumulation",
+      "hierarchical drift diffusion model",
+      "perceptual decision making"
+     ]
+    },
+    {
+     "id": "W2081402846",
+     "year": 2014,
+     "title": "Contrast gain control and horizontal interactions in V1: A DCM study",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "contrast gain control",
+      "primary visual cortex",
+      "horizontal connectivity",
+      "dynamic causal modeling",
+      "neural field models"
+     ]
+    },
+    {
+     "id": "W4380028606",
+     "year": 2023,
+     "title": "When Cash Is King—An Accounts Receivables App Accommodating Different Use Situations",
+     "topic": "Working Capital and Financial Performance",
+     "subfield": "Accounting",
+     "field": "Business, Management and Accounting",
+     "keywords": [
+      "receivables collection",
+      "mobile application design",
+      "order-to-cash process",
+      "collection management",
+      "process automation"
+     ]
+    },
+    {
+     "id": "W3205508925",
+     "year": 2021,
+     "title": "An examination of active inference in autistic adults using immersive virtual reality",
+     "topic": "Autism Spectrum Disorder Research",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "active inference",
+      "autism spectrum disorder",
+      "immersive virtual reality",
+      "prior expectations",
+      "environmental volatility"
+     ]
+    },
+    {
+     "id": "W4394823974",
+     "year": 2024,
+     "title": "Cellular mechanisms of cooperative context-sensitive predictive inference",
+     "topic": "Neural dynamics and brain function",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "prediction error minimization",
+      "pyramidal neurons",
+      "basal dendrites",
+      "apical dendrites",
+      "neocortex"
+     ]
+    },
+    {
+     "id": "W2955223004",
+     "year": 2021,
+     "title": "Representation Wars: Enacting an Armistice Through Active Inference",
+     "topic": "Embodied and Extended Cognition",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "active inference",
+      "representationalism",
+      "predictive processing",
+      "enactive theory",
+      "representational theory of mind"
+     ]
+    },
+    {
+     "id": "W2765412958",
+     "year": 2017,
+     "title": "The feeling of grip: novelty, error dynamics, and the predictive brain",
+     "topic": "Embodied and Extended Cognition",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "free energy principle",
+      "prediction error",
+      "novelty seeking",
+      "curiosity",
+      "valence"
+     ]
+    },
+    {
+     "id": "W3114361105",
+     "year": 2020,
+     "title": "Cloze enough? Hemodynamic effects of predictive processing during natural reading",
+     "topic": "Reading and Literacy Development",
+     "subfield": "Developmental and Educational Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "predictive processing",
+      "natural reading",
+      "belief updating",
+      "cloze probability",
+      "semantic congruence"
+     ]
+    },
+    {
+     "id": "W2343320647",
+     "year": 2016,
+     "title": "Predictive coding as a model of cognition",
+     "topic": "Embodied and Extended Cognition",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "cognitive modeling",
+      "categorization",
+      "abstract knowledge",
+      "conceptual knowledge"
+     ]
+    },
+    {
+     "id": "W4304692347",
+     "year": 2022,
+     "title": "Active tactile discrimination is coupled with and modulated by the cardiac cycle",
+     "topic": "Tactile and Sensory Interactions",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "cardiac cycle",
+      "tactile discrimination",
+      "active sensing",
+      "electrocardiogram",
+      "systole"
+     ]
+    },
+    {
+     "id": "W1969600797",
+     "year": 2013,
+     "title": "Impaired Global, and Compensatory Local, Biological Motion Processing in People with High Levels of Autistic Traits",
+     "topic": "Autism Spectrum Disorder Research",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "biological motion perception",
+      "autism spectrum disorder",
+      "autistic traits",
+      "global-local processing",
+      "predictive coding"
+     ]
+    },
+    {
+     "id": "W2995318065",
+     "year": 2020,
+     "title": "Extended active inference: Constructing predictive cognition beyond skulls",
+     "topic": "Embodied and Extended Cognition",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "extended mind",
+      "predictive processing",
+      "active inference",
+      "generative models",
+      "causal models"
+     ]
+    },
+    {
+     "id": "W2763321637",
+     "year": 2017,
+     "title": "Selective inhibition of distracting input",
+     "topic": "Neural and Behavioral Psychology Studies",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "distractor suppression",
+      "selective attention",
+      "top-down control",
+      "predictive coding",
+      "statistical learning"
+     ]
+    },
+    {
+     "id": "W2166649625",
+     "year": 2015,
+     "title": "Hierarchical Organization of Frontotemporal Networks for the Prediction of Stimuli across Multiple Dimensions",
+     "topic": "Neuroscience and Music Perception",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "predictive coding",
+      "fronto-temporal network",
+      "hierarchy",
+      "prediction error",
+      "auditory cortex"
+     ]
+    },
+    {
+     "id": "W4392352529",
+     "year": 2024,
+     "title": "Predictive Processing: A Circuit Approach to Psychosis",
+     "topic": "Schizophrenia research and treatment",
+     "subfield": "Psychiatry and Mental health",
+     "field": "Medicine",
+     "keywords": [
+      "predictive processing",
+      "psychosis",
+      "schizophrenia",
+      "neural circuits",
+      "cortical circuits"
+     ]
+    },
+    {
+     "id": "W2016034937",
+     "year": 2014,
+     "title": "Decoding Sound and Imagery Content in Early Visual Cortex",
+     "topic": "Multisensory perception and integration",
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "keywords": [
+      "early visual cortex",
+      "auditory imagery",
+      "auditory perception",
+      "top-down feedback",
+      "multisensory integration"
+     ]
+    },
+    {
+     "id": "W2340025202",
+     "year": 2016,
+     "title": "Early effects of previous experience on conscious perception",
+     "topic": "Visual perception and processing mechanisms",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "prior knowledge",
+      "conscious perception",
+      "predictive coding",
+      "top-down effects",
+      "occipital cortex"
+     ]
+    },
+    {
+     "id": "W3187714349",
+     "year": 2021,
+     "title": "Recurrent dynamics in the cerebral cortex: Integration of sensory evidence with stored knowledge",
+     "topic": "Neural dynamics and brain function",
+     "subfield": "Cognitive Neuroscience",
+     "field": "Neuroscience",
+     "keywords": [
+      "recurrent dynamics",
+      "cerebral cortex",
+      "predictive coding",
+      "sensory evidence",
+      "prior knowledge"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "id": 204,
+  "source": "Population Ecology",
+  "target": "Resilience Thinking",
+  "type": "Evolution",
+  "current_strength": null,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 7,
+  "decision": {
+   "strength": 7,
+   "direction": "keep",
+   "type": "Evolution"
+  },
+  "reasoning": "Source a discipline, so no M. N 7: Holling 1973, the founding paper, defines resilience on the dynamics of populations – about two thirds of its 37 references in OpenAlex are population ecology: predator–prey and host–parasite theory and experiments (Nicholson & Bailey 1935; Huffaker, Shea & Herman 1963; Rosenzweig 1971; May 1972), Holling's own predation and functional-response papers (1961, 1965, 1966), fish stock and recruitment (Ricker 1954, 1963) and spruce budworm outbreaks (Morris 1963) – and Holling, a population ecologist, carried his predator–prey work on under the question of persistence, which makes the type Evolution. The lasting social-ecological literature owes it less than the founding act, so 7, not 8; the domains of attraction come from Dynamical Systems (110, 8), where the record already cites Holling 1973 for them. Resilience Thinking's seventh source, allowed since the cap rose to seven on 2026-10-19; 133 stays.",
+  "references": [
+   {"cite": "Holling 1973, “Resilience and Stability of Ecological Systems”, Annu. Rev. Ecol. Syst. 4:1 (reference list read in OpenAlex, W2011303397)", "doi_or_url": "https://doi.org/10.1146/annurev.es.04.110173.000245"}
+  ],
+  "confidence": "high",
+  "flags": ["seventh source of Resilience Thinking"],
+  "year": 1973,
+  "transmitting_work": "Holling 1973, Annu. Rev. Ecol. Syst. 4:1"
+ },
+ {
+  "id": 205,
+  "source": "Information Theory",
+  "target": "Complexity Science",
+  "type": "Foundation",
+  "current_strength": null,
+  "measured": null,
+  "reverse_measured": null,
+  "narrative": 6,
+  "decision": {
+   "strength": 6,
+   "direction": "keep",
+   "type": "Foundation"
+  },
+  "reasoning": "Source a discipline, so no M. N 6: the Santa Fe Institute's workshop Complexity, Entropy and the Physics of Information (St John's College, Santa Fe, 29 May – 2 June 1989; Zurek (ed.) 1990) gathered the measures of complexity built on Shannon entropy and algorithmic information – Bennett's “How to Define Complexity in Physics, and Why”, Crutchfield & Young's “Computation at the Onset of Chaos”, Lloyd's “Valuable Information”, Zurek on algorithmic information and physical entropy – and reworked them, hence Foundation. The measures are one strand of the programme (its key concept “Complexity measures”), not its core: Kauffman's landscapes, the edge of chaos and scaling owe them little. So 6, level with the other foundations from neighbouring fields (17, 44, 157) and below Chaos Theory (5, 7). Complexity Science's seventh source, allowed since the cap rose to seven on 2026-10-19.",
+  "references": [
+   {"cite": "Zurek (ed.) 1990, Complexity, Entropy and the Physics of Information, Addison-Wesley, Redwood City (Santa Fe Institute Studies in the Sciences of Complexity, Proceedings vol. 8; Library of Congress record LCCN 90000643, read through Open Library)", "doi_or_url": "https://doi.org/10.1201/9780429502880"},
+   {"cite": "The book's description at Routledge: a meeting held 29 May to 2 June 1989 at St. John's College in Santa Fe under the auspices of the Santa Fe Institute", "doi_or_url": "https://www.routledge.com/Complexity-Entropy-And-The-Physics-Of-Information/Zurek/p/book/9780201515060"},
+   {"cite": "SFI Press, the two-volume reissue (2023), table of contents", "doi_or_url": "https://www.sfipress.org/books/complexity-entropy-and-the-physics-of-information"}
+  ],
+  "confidence": "medium",
+  "flags": ["seventh source of Complexity Science"],
+  "year": 1989,
+  "transmitting_work": "Zurek (ed.) 1990, from the SFI workshop of May–June 1989"
+ }
+]

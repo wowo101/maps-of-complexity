@@ -1,0 +1,54 @@
+{
+ "query": "(\"chaos theory\" OR \"deterministic chaos\" OR \"chaotic dynamics\" OR \"strange attractor\" OR \"chaotic attractor\" OR \"Lyapunov exponent\" OR \"period-doubling bifurcation\" OR \"period-doubling route\") NOT \"Cross Ref\"",
+ "years": [
+  1973,
+  1974
+ ],
+ "works": [
+  {
+   "id": "W2065613532",
+   "year": 1973,
+   "title": "Coefficient indicators of stability of Lyapunov exponents of two-dimensional linear systems",
+   "topic": "Mathematical Dynamics and Fractals",
+   "subfield": "Mathematical Physics",
+   "field": "Mathematics",
+   "top10": false,
+   "keywords": [
+    "Lyapunov exponents",
+    "two-dimensional linear systems"
+   ]
+  },
+  {
+   "id": "W4238819907",
+   "year": 1973,
+   "title": "Conference reports",
+   "topic": "Marine and fisheries research",
+   "subfield": "Global and Planetary Change",
+   "field": "Environmental Science",
+   "top10": false,
+   "keywords": [
+    "fish behavior",
+    "trawl gear",
+    "optomotor response",
+    "haddock",
+    "saithe"
+   ]
+  },
+  {
+   "id": "W4229988606",
+   "year": 1974,
+   "title": "The Cybernetic Theory of Decision",
+   "topic": "International Relations and Foreign Policy",
+   "subfield": "Political Science and International Relations",
+   "field": "Social Sciences",
+   "top10": true,
+   "keywords": [
+    "deterrence",
+    "international security policy",
+    "adaptive logic",
+    "human decision-making",
+    "cognitive psychology"
+   ]
+  }
+ ]
+}

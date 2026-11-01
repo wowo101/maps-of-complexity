@@ -1,0 +1,19 @@
+---
+// A screenshot detail on the method page, in the light and the dark theme (public/method/, written
+// by scripts/method-shots.mjs at twice its CSS size); the page's theme shows one (main.css), and the
+// hidden one is not fetched, since both load lazily
+interface Props {
+    name: string;
+    alt: string;
+    width: number;
+    height: number;
+}
+const { name, alt, width, height } = Astro.props;
+const src = (theme: string) => `${import.meta.env.BASE_URL.replace(/\/$/, "")}/method/${name}-${theme}.webp`;
+---
+
+<figure class="method-shot">
+    <img src={src("light")} alt={alt} width={width} height={height} class="shot-light" loading="lazy" decoding="async" />
+    <img src={src("dark")} alt={alt} width={width} height={height} class="shot-dark" loading="lazy" decoding="async" />
+    <figcaption><slot /></figcaption>
+</figure>

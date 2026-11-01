@@ -1,0 +1,314 @@
+{
+ "query": "((\"urban scaling\" AND (superlinear OR sublinear OR \"power law\" OR \"power-law\" OR Bettencourt OR allometry OR allometric OR \"scaling exponent\" OR \"scaling exponents\")) OR ((\"scaling law\" OR \"scaling laws\" OR \"scaling relation\" OR \"scaling relations\") AND (cities OR urban) AND (\"city size\" OR superlinear OR sublinear)) OR \"fractal cities\" OR \"fractal city\" OR (\"urban form\" AND fractal) OR (\"urban morphology\" AND fractal) OR (\"science of cities\" AND (scaling OR complexity OR Batty OR Bettencourt)) OR \"complexity theories of cities\" OR \"complexity theory of cities\" OR ((\"cities as complex systems\" OR \"city as a complex system\" OR \"urban complexity\") AND (Batty OR Portugali OR Bettencourt)) OR \"self-organizing cities\" OR \"self-organising cities\" OR \"self-organizing city\" OR \"self-organising city\") NOT (\"cellular automata\" OR \"cellular automaton\" OR \"smart city\" OR \"smart cities\")",
+ "years": [
+  1925,
+  1926,
+  1927,
+  1928,
+  1929,
+  1930,
+  1931,
+  1932,
+  1933,
+  1934,
+  1935,
+  1936,
+  1937,
+  1938,
+  1939,
+  1940,
+  1941,
+  1942,
+  1943,
+  1944,
+  1945,
+  1946,
+  1947,
+  1948,
+  1949,
+  1950,
+  1951,
+  1952,
+  1953,
+  1954,
+  1955,
+  1956,
+  1957,
+  1958,
+  1959,
+  1960,
+  1961,
+  1962,
+  1963,
+  1964,
+  1965,
+  1966,
+  1967,
+  1968,
+  1969,
+  1970,
+  1971,
+  1972,
+  1973,
+  1974,
+  1975,
+  1976,
+  1977,
+  1978,
+  1979,
+  1980,
+  1981,
+  1982,
+  1983,
+  1984,
+  1985,
+  1986,
+  1987,
+  1988,
+  1989,
+  1990,
+  1991,
+  1992,
+  1993
+ ],
+ "works": [
+  {
+   "id": "W2799847938",
+   "year": 1969,
+   "title": "El espacio de articulación urbana-rural de Buenos Aires en el siglo XIX",
+   "top10": false,
+   "matched": false
+  },
+  {
+   "id": "W4238989399",
+   "year": 1978,
+   "title": "RECENT PUBLICATIONS",
+   "topic": "Historical Geography and Geographical Thought",
+   "subfield": "Geography, Planning and Development",
+   "field": "Social Sciences",
+   "top10": false,
+   "keywords": [
+    "regional geography",
+    "fractals",
+    "coastal development",
+    "geomorphology",
+    "environmental choice"
+   ]
+  },
+  {
+   "id": "W2909730495",
+   "year": 1983,
+   "title": "Review: The Architecture of the City, a Scientific Autobiography, Arcades: The History of a Building Type, Computer Graphics and Environmental Planning, the Fractal Geometry of Nature, Professionals and Urban Form, Vision: A Computational Investigation into the Human Representation and Processing of Visual Information",
+   "topic": "Urban Design and Spatial Analysis",
+   "subfield": "Building and Construction",
+   "field": "Engineering",
+   "top10": false,
+   "keywords": [
+    "urban form",
+    "architectural history",
+    "arcades",
+    "fractal geometry",
+    "computer graphics"
+   ]
+  },
+  {
+   "id": "W2126465904",
+   "year": 1987,
+   "title": "Fractal-Based Description of Urban Form",
+   "topic": "Urban Design and Spatial Analysis",
+   "subfield": "Building and Construction",
+   "field": "Engineering",
+   "top10": true,
+   "keywords": [
+    "fractal dimension",
+    "urban form",
+    "urban boundaries",
+    "self-similarity",
+    "irregular curves"
+   ]
+  },
+  {
+   "id": "W2356447523",
+   "year": 1987,
+   "title": "SOME TECHNICAL ASPECTS OF A THREE-STATION ARRAY FOR OBSERVATION OF THE IONOSPHERIC DISTURBANCES",
+   "topic": "Ionosphere and magnetosphere dynamics",
+   "subfield": "Astronomy and Astrophysics",
+   "field": "Physics and Astronomy",
+   "top10": false,
+   "keywords": [
+    "ionospheric disturbances",
+    "Doppler shift",
+    "Faraday rotation",
+    "multipath effects",
+    "ionospheric irregularities"
+   ]
+  },
+  {
+   "id": "W4378605173",
+   "year": 1988,
+   "title": "City Lights: The Establishment of the First Swedish Gasworks by Arne Kaijser",
+   "topic": "Historical Studies and Socio-cultural Analysis",
+   "subfield": "History and Philosophy of Science",
+   "field": "Arts and Humanities",
+   "top10": false,
+   "keywords": [
+    "gas lighting",
+    "urban gas supply",
+    "Stockholm",
+    "Gothenburg",
+    "Norrköping"
+   ]
+  },
+  {
+   "id": "W2022543896",
+   "year": 1989,
+   "title": "Urban Growth and Form: Scaling, Fractal Geometry, and Diffusion-Limited Aggregation",
+   "topic": "Urban Design and Spatial Analysis",
+   "subfield": "Building and Construction",
+   "field": "Engineering",
+   "top10": true,
+   "keywords": [
+    "urban expansion",
+    "urban form",
+    "diffusion-limited aggregation",
+    "fractal dimension",
+    "scaling"
+   ]
+  },
+  {
+   "id": "W2151059346",
+   "year": 1989,
+   "title": "DIFFUSION‐LIMITED AGGREGATION AND THE FRACTAL NATURE OF URBAN GROWTH",
+   "topic": "Urban Design and Spatial Analysis",
+   "subfield": "Building and Construction",
+   "field": "Engineering",
+   "top10": true,
+   "keywords": [
+    "diffusion-limited aggregation",
+    "urban expansion",
+    "urban form",
+    "fractal growth",
+    "rural-urban migration"
+   ]
+  },
+  {
+   "id": "W1550973645",
+   "year": 1991,
+   "title": "Causes and consequences of the changing urban form",
+   "topic": "Regional Economics and Spatial Analysis",
+   "subfield": "Economics and Econometrics",
+   "field": "Economics, Econometrics and Finance",
+   "top10": true,
+   "keywords": [
+    "urban form",
+    "land use intensity",
+    "Alonso model",
+    "monocentricity",
+    "Chinese metropolises"
+   ]
+  },
+  {
+   "id": "W2059046831",
+   "year": 1991,
+   "title": "Fractals et structure des réseaux urbains d'assainissement eau pluviale",
+   "topic": "Urban Stormwater Management Solutions",
+   "subfield": "Environmental Engineering",
+   "field": "Environmental Science",
+   "top10": false,
+   "keywords": [
+    "fractals",
+    "fractal dimension",
+    "urban drainage networks",
+    "rainwater runoff",
+    "urban sanitation"
+   ]
+  },
+  {
+   "id": "W2060417164",
+   "year": 1991,
+   "title": "Generating Urban Forms from Diffusive Growth",
+   "topic": "Urban Design and Spatial Analysis",
+   "subfield": "Building and Construction",
+   "field": "Engineering",
+   "top10": true,
+   "keywords": [
+    "diffusion-limited aggregation",
+    "urban form",
+    "fractal dimension",
+    "potential theory",
+    "power law"
+   ]
+  },
+  {
+   "id": "W2089422350",
+   "year": 1991,
+   "title": "The Size, Shape and Dimension of Urban Settlements",
+   "topic": "Urban Design and Spatial Analysis",
+   "subfield": "Building and Construction",
+   "field": "Engineering",
+   "top10": true,
+   "keywords": [
+    "urban form",
+    "urban expansion",
+    "scale theory",
+    "allometry",
+    "fractal growth"
+   ]
+  },
+  {
+   "id": "W2101669779",
+   "year": 1992,
+   "title": "Form Follows Function: Reformulating Urban Population Density Functions",
+   "topic": "Urban Design and Spatial Analysis",
+   "subfield": "Building and Construction",
+   "field": "Engineering",
+   "top10": true,
+   "keywords": [
+    "urban population density",
+    "negative exponential function",
+    "fractal geometry",
+    "fractal dimension",
+    "self-similarity"
+   ]
+  },
+  {
+   "id": "W1595682329",
+   "year": 1993,
+   "title": "Fractal geometry and urban morphology",
+   "topic": "Urban Design and Spatial Analysis",
+   "subfield": "Building and Construction",
+   "field": "Engineering",
+   "top10": false,
+   "keywords": [
+    "fractal geometry",
+    "urban morphology",
+    "urban expansion",
+    "urban systems",
+    "spatial diffusion"
+   ]
+  },
+  {
+   "id": "W2139728325",
+   "year": 1993,
+   "title": "Complex Dynamics and Fractal Urban Form",
+   "topic": "Urban Design and Spatial Analysis",
+   "subfield": "Building and Construction",
+   "field": "Engineering",
+   "top10": true,
+   "keywords": [
+    "urban form",
+    "fractal geometry",
+    "complex dynamics",
+    "urban complexity",
+    "evolvability"
+   ]
+  },
+  {
+   "id": "W3103017816",
+   "year": 1993,
+   "title": "L'analyse fractale des zones métropolitaines: un aperçu méthodologique",
+   "top10": false,
+   "matched": false
+  }
+ ]
+}

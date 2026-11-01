@@ -1,0 +1,819 @@
+{
+ "\"self-organized criticality\" OR \"self-organised criticality\" OR \"sandpile model\" OR \"Bak-Sneppen\" OR \"neuronal avalanches\" OR \"critical brain hypothesis\"": {
+  "to1979": {
+   "n": 7,
+   "oql": "get works where published before 1980\n  and title-abstract has (stemmed \"Bak-Sneppen\" OR stemmed \"critical brain hypothesis\" OR stemmed \"neuronal avalanches\" OR stemmed \"sandpile model\" OR stemmed \"self-organised criticality\" OR stemmed \"self-organized criticality\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W4242767123",
+     "year": 1861,
+     "title": "Aluminum bronze",
+     "topic": "Metallic Glasses and Amorphous Alloys",
+     "field": "Engineering",
+     "keywords": [
+      "amorphous alloys",
+      "devitrification",
+      "cold rolling",
+      "shear bands",
+      "fragility index"
+     ]
+    },
+    {
+     "id": "W4252613559",
+     "year": 1884,
+     "title": "Celestial photography",
+     "topic": "Solar and Space Plasma Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organized criticality",
+      "solar flares",
+      "magnetic reconnection",
+      "scale-free networks",
+      "avalanches"
+     ]
+    },
+    {
+     "id": "W2027172229",
+     "year": 1973,
+     "title": "Bending deformation in metallic glasses",
+     "topic": "Metallic Glasses and Amorphous Alloys",
+     "field": "Engineering",
+     "keywords": [
+      "bulk metallic glasses",
+      "plastic bending",
+      "shear banding",
+      "serrated flow",
+      "self-organized criticality"
+     ]
+    },
+    {
+     "id": "W2277364438",
+     "year": 1970,
+     "title": "Cellular Automata Show The Way To SaferEngineering Decisions",
+     "topic": "Cellular Automata and Applications",
+     "field": "Computer Science",
+     "keywords": [
+      "cellular automata",
+      "earthquake sequence",
+      "self-organized criticality",
+      "strong chaos",
+      "weak chaos"
+     ]
+    },
+    {
+     "id": "W1544798991",
+     "year": 1972,
+     "title": "Utilization of scientific data bases at LLL using the ''MASTER CONTROL'' computer program.",
+     "topic": "Scientific Computing and Data Management",
+     "field": "Decision Sciences",
+     "keywords": [
+      "carbon materials",
+      "coke",
+      "graphite",
+      "oxidation resistance",
+      "anisotropy"
+     ]
+    },
+    {
+     "id": "W2087726143",
+     "year": 1966,
+     "title": "An Occupancy Discipline and Applications",
+     "topic": "Stochastic processes and statistical mechanics",
+     "field": "Mathematics",
+     "keywords": [
+      "parking functions",
+      "linear probing",
+      "stretched exponential decay",
+      "parking spaces",
+      "partition lattice"
+     ]
+    },
+    {
+     "id": "W2221103710",
+     "year": 1971,
+     "title": "Internal Friction at Low Frequencies Due to Dislocations: Applications to Metals and Rock Mechanics",
+     "topic": "Microstructure and mechanical properties",
+     "field": "Materials Science",
+     "keywords": [
+      "internal friction",
+      "1/f noise",
+      "dislocations",
+      "dislocation networks",
+      "relaxation dynamics"
+     ]
+    }
+   ]
+  },
+  "1980-1999": {
+   "n": 25,
+   "oql": "get works where published from 1980 through 1999\n  and title-abstract has (stemmed \"Bak-Sneppen\" OR stemmed \"critical brain hypothesis\" OR stemmed \"neuronal avalanches\" OR stemmed \"sandpile model\" OR stemmed \"self-organised criticality\" OR stemmed \"self-organized criticality\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1621892158",
+     "year": 1993,
+     "title": "Self-organized criticality in He4 with a heat current",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organized criticality",
+      "superfluid helium-4",
+      "heat current",
+      "singular diffusion",
+      "boundary conditions"
+     ]
+    },
+    {
+     "id": "W2103284451",
+     "year": 1997,
+     "title": "Plasticity and avalanche behaviour in microfracturing phenomena",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "microfracture",
+      "self-organized criticality",
+      "power-law statistics",
+      "acoustic emission",
+      "plasticity"
+     ]
+    },
+    {
+     "id": "W1752423028",
+     "year": 1999,
+     "title": "Extremal Optimization: Methods derived from Co-Evolution",
+     "topic": "Metaheuristic Optimization Algorithms Research",
+     "field": "Computer Science",
+     "keywords": [
+      "extremal optimization",
+      "coevolution",
+      "self-organized criticality",
+      "Bak-Sneppen model",
+      "hard optimization problems"
+     ]
+    },
+    {
+     "id": "W2118737549",
+     "year": 1998,
+     "title": "Self-organized criticality in an isotropically driven model approaching equilibrium",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organized criticality",
+      "stick-slip dynamics",
+      "spring-block model",
+      "coarsening",
+      "boundary conditions"
+     ]
+    },
+    {
+     "id": "W985156132",
+     "year": 1998,
+     "title": "Self-Organized Criticality",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organized criticality",
+      "complex systems",
+      "multibody systems",
+      "computer model",
+      "mathematical formalism"
+     ]
+    },
+    {
+     "id": "W2069647879",
+     "year": 1999,
+     "title": "Exactly solvable sandpile with fractal avalanching",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "sandpile model",
+      "exactly solvable models",
+      "scale-free behavior",
+      "nowhere differentiable functions",
+      "power-law statistics"
+     ]
+    },
+    {
+     "id": "W2266187934",
+     "year": 1995,
+     "title": "Theory of self-organized critical transport in tokamak plasmas",
+     "topic": "Magnetic confinement fusion research",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organized criticality",
+      "ion temperature gradient instability",
+      "tokamak plasma",
+      "nonlocal transport",
+      "thermal diffusivity"
+     ]
+    },
+    {
+     "id": "W1998008486",
+     "year": 1998,
+     "title": "Evidence for self-organized criticality in the Bean critical state in superconductors",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organized criticality",
+      "type-II superconductors",
+      "magnetization dynamics",
+      "critical phenomena",
+      "high-temperature superconductivity"
+     ]
+    },
+    {
+     "id": "W2065568491",
+     "year": 1993,
+     "title": "Comment on ‘‘Self-organized criticality in a continuous, nonconservative cellular automaton modeling earthquakes’’",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organized criticality",
+      "cellular automata",
+      "non-conservative systems",
+      "earthquake modeling",
+      "Olami-Feder-Christensen model"
+     ]
+    },
+    {
+     "id": "W2312739082",
+     "year": 1996,
+     "title": "Self-Organized Critical Structure of Oceanic Breaking Waves",
+     "topic": "Ocean Waves and Remote Sensing",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "self-organized criticality",
+      "ocean waves",
+      "wave breaking",
+      "wave energy dissipation",
+      "fractal structure"
+     ]
+    },
+    {
+     "id": "W4255472274",
+     "year": 1998,
+     "title": "Self-Organized Criticality, Multi-Fractal Spectra, and Intermittent Merging of Coherent Structures in the Magnetotail",
+     "topic": "Ionosphere and magnetosphere dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organized criticality",
+      "intermittent turbulence",
+      "coherent structures",
+      "Alfvén waves",
+      "plasma resonance"
+     ]
+    },
+    {
+     "id": "W139091179",
+     "year": 1995,
+     "title": "Minimal SOC: Intermittency in growth and evolution",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organized criticality",
+      "intermittency",
+      "nonequilibrium systems",
+      "interfacial dynamics",
+      "long-range correlations"
+     ]
+    },
+    {
+     "id": "W1655772981",
+     "year": 1999,
+     "title": "Possible Self-Organised Criticality and Dynamical Clustering of Traffic flow in Open Systems",
+     "topic": "Traffic control and management",
+     "field": "Engineering",
+     "keywords": [
+      "traffic flow",
+      "self-organized criticality",
+      "open systems",
+      "cellular automata model",
+      "dynamic clustering"
+     ]
+    },
+    {
+     "id": "W1990771981",
+     "year": 1998,
+     "title": "Driving, Conservation, and Absorbing States in Sandpiles",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organized criticality",
+      "absorbing phase transition",
+      "critical exponents",
+      "upper critical dimension",
+      "field theory"
+     ]
+    },
+    {
+     "id": "W2080213473",
+     "year": 1993,
+     "title": "N-dimensional Abelian sandpile model with nearest-neighbor toppling",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Abelian sandpile model",
+      "determinants",
+      "self-organized criticality",
+      "thermodynamic limit",
+      "site percolation"
+     ]
+    },
+    {
+     "id": "W2003940788",
+     "year": 1996,
+     "title": "Tracer Dispersion in a Self-Organized Critical System",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organized criticality",
+      "granular materials",
+      "tracer dispersion",
+      "transit time distribution",
+      "power-law decay"
+     ]
+    },
+    {
+     "id": "W2327349878",
+     "year": 1996,
+     "title": "Points of Contact between Complexity and Precision. Science of Complexity-Chaos, Complex Adaptive Systems and Self-organized Criticality.",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "complexity",
+      "chaos theory",
+      "complex adaptive systems",
+      "self-organized criticality",
+      "precision engineering"
+     ]
+    },
+    {
+     "id": "W3000347911",
+     "year": 1993,
+     "title": "One-dimensional sandpile model with stochastic slide",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "sandpile model",
+      "one-dimensional sandpile",
+      "self-organized criticality",
+      "universality",
+      "scaling behavior"
+     ]
+    },
+    {
+     "id": "W2044279459",
+     "year": 1991,
+     "title": "Avalanches and the distribution of solar flares",
+     "topic": "Solar and Space Plasma Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "solar flares",
+      "self-organized criticality",
+      "magnetic reconnection",
+      "avalanches",
+      "solar corona"
+     ]
+    },
+    {
+     "id": "W2054612317",
+     "year": 1991,
+     "title": "Mean-field self-organized criticality",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organized criticality",
+      "directed percolation",
+      "mean-field model",
+      "critical points",
+      "solvable models"
+     ]
+    },
+    {
+     "id": "W1973644771",
+     "year": 1998,
+     "title": "The pulled Frenkel-Kontorova chain",
+     "topic": "Mathematical Dynamics and Fractals",
+     "field": "Mathematics",
+     "keywords": [
+      "Frenkel-Kontorova model",
+      "elastic chains",
+      "singularly perturbed systems",
+      "dissipative dynamics",
+      "adiabatic limit"
+     ]
+    },
+    {
+     "id": "W2017809445",
+     "year": 1991,
+     "title": "Self-Organized Criticality",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organized criticality",
+      "critical state",
+      "complex systems",
+      "earthquakes",
+      "economic markets"
+     ]
+    },
+    {
+     "id": "W2055174106",
+     "year": 1994,
+     "title": "Power laws without parameter tuning: An alternative to self-organized criticality",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "power law",
+      "self-organized criticality",
+      "parameter tuning",
+      "critical phenomena",
+      "scale invariance"
+     ]
+    },
+    {
+     "id": "W151459107",
+     "year": 1993,
+     "title": "A Statistical Study of Flares as Self-Organized Critical Phenomena",
+     "topic": "Solar and Space Plasma Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "solar flares",
+      "power-law distribution",
+      "solar cycle",
+      "solar activity statistics"
+     ]
+    },
+    {
+     "id": "W1856173814",
+     "year": 1996,
+     "title": "What can the final state particles in diffractive lepton-nucleon scattering tell us?",
+     "topic": "Quantum Chromodynamics and Particle Interactions",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "hadronization",
+      "intermittency",
+      "factorial moments",
+      "diffractive structure function",
+      "power-law distribution"
+     ]
+    }
+   ]
+  },
+  "2000-2026": {
+   "n": 25,
+   "oql": "get works where published from 2000 through 2026\n  and title-abstract has (stemmed \"Bak-Sneppen\" OR stemmed \"critical brain hypothesis\" OR stemmed \"neuronal avalanches\" OR stemmed \"sandpile model\" OR stemmed \"self-organised criticality\" OR stemmed \"self-organized criticality\");\nthen, sample 25 of those works with seed 20261012",
+   "works": [
+    {
+     "id": "W1124998092",
+     "year": 2015,
+     "title": "Computational Complexity of the Avalanche Problem on One Dimensional Kadanoff Sandpiles",
+     "topic": "Complexity and Algorithms in Graphs",
+     "field": "Computer Science",
+     "keywords": [
+      "one-dimensional sandpile",
+      "computational complexity",
+      "NC algorithms",
+      "#P-completeness",
+      "parallel algorithms"
+     ]
+    },
+    {
+     "id": "W2375702221",
+     "year": 2006,
+     "title": "Brittle analysis of electric power system based on self-organized criticality theory",
+     "topic": "Power System Optimization and Stability",
+     "field": "Engineering",
+     "keywords": [
+      "self-organized criticality",
+      "cellular automata",
+      "loading conditions",
+      "power system stability",
+      "small perturbations"
+     ]
+    },
+    {
+     "id": "W566000129",
+     "year": 2015,
+     "title": "An Introduction to Space Plasma Complexity",
+     "topic": "Solar and Space Plasma Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "space plasma",
+      "self-organized criticality",
+      "intermittency",
+      "multifractality",
+      "dynamic renormalization group"
+     ]
+    },
+    {
+     "id": "W1568324370",
+     "year": 2013,
+     "title": "The role of striatal inhibition in the processing of cortical neuronal avalanches",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "neuronal avalanches",
+      "striatum",
+      "basal ganglia",
+      "resting-state brain activity",
+      "corticostriatal projections"
+     ]
+    },
+    {
+     "id": "W7134804879",
+     "year": 2026,
+     "title": "Three Dressings, One Propagator: The Master Equation of QHGT",
+     "topic": "Advanced Mathematical Theories and Applications",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "electromagnetic coupling",
+      "electroweak couplings",
+      "gravitational coupling",
+      "infrared cutoff",
+      "Hubble radius"
+     ]
+    },
+    {
+     "id": "W2319392534",
+     "year": 2015,
+     "title": "Effects of random initial conditions on the dynamical scaling behaviors of a fixed-energy Manna sandpile model in one dimension",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "random initial conditions",
+      "dynamic scaling",
+      "absorbing phase transition",
+      "domain structure",
+      "finite-size effects"
+     ]
+    },
+    {
+     "id": "W2053835673",
+     "year": 2007,
+     "title": "Sandpile on directed small-world networks",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "sandpile model",
+      "Bak-Tang-Wiesenfeld model",
+      "avalanche dynamics",
+      "power-law size distribution",
+      "critical exponents"
+     ]
+    },
+    {
+     "id": "W4233449415",
+     "year": 2020,
+     "title": "A Language as a Self-organized Critical System",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "natural language",
+      "complex systems",
+      "word co-occurrence graph",
+      "avalanches",
+      "power-law distribution"
+     ]
+    },
+    {
+     "id": "W207591675",
+     "year": 2010,
+     "title": "Self-Organized Criticality of Belief Propagation in Large Heterogeneous Teams",
+     "topic": "Opinion Dynamics and Social Influence",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organized criticality",
+      "belief propagation",
+      "heterogeneous teams",
+      "belief dynamics",
+      "emergent behavior"
+     ]
+    },
+    {
+     "id": "W1718672927",
+     "year": 2015,
+     "title": "Two operators on sandpile configurations, the sandpile model on the complete bipartite graph, and a Cyclic Lemma",
+     "topic": "Advanced Combinatorial Mathematics",
+     "field": "Mathematics",
+     "keywords": [
+      "sandpile model",
+      "stable configurations",
+      "recurrent configurations",
+      "bijections",
+      "sandpile group"
+     ]
+    },
+    {
+     "id": "W2893942875",
+     "year": 2018,
+     "title": "Hydropathic wave ordering of alpha crystallin—Membrane interactions enhances human lens transparency and resists cataracts",
+     "topic": "Protein Structure and Dynamics",
+     "field": "Biochemistry, Genetics and Molecular Biology",
+     "keywords": [
+      "alpha-crystallin",
+      "lens transparency",
+      "self-organized criticality",
+      "protein evolution",
+      "alphaA-crystallin"
+     ]
+    },
+    {
+     "id": "W285723225",
+     "year": 2003,
+     "title": "Non-Stationary Time Correlation in Discrete Complex Systems: Applications in Cardiology and Seismology",
+     "topic": "Complex Systems and Time Series Analysis",
+     "field": "Economics, Econometrics and Finance",
+     "keywords": [
+      "time correlation functions",
+      "non-Markovian processes",
+      "long-range memory",
+      "non-stationarity",
+      "discrete stochastic processes"
+     ]
+    },
+    {
+     "id": "W2025803817",
+     "year": 2001,
+     "title": "Scaling fields in the two-dimensional Abelian sandpile model",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Abelian sandpile model",
+      "two-dimensional sandpile",
+      "conformal field theory",
+      "conformal invariance",
+      "scaling limits"
+     ]
+    },
+    {
+     "id": "W2036113677",
+     "year": 2003,
+     "title": "Entropy in the Bak-Sneppen Model for Self-Organized Criticality",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "Bak-Sneppen model",
+      "self-organized criticality",
+      "entropy",
+      "fitness distribution",
+      "nearest-neighbor model"
+     ]
+    },
+    {
+     "id": "W1480151014",
+     "year": 2001,
+     "title": "Sandpiles and absorbing-state phase transitions: Recent results and open problems",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "sandpile model",
+      "absorbing phase transition",
+      "Langevin equation",
+      "universality class",
+      "critical exponents"
+     ]
+    },
+    {
+     "id": "W1609912350",
+     "year": 2005,
+     "title": "Mean-Field Theory and Sandpile Models",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "mean-field theory",
+      "sandpile model",
+      "self-organized criticality",
+      "one-dimensional random walk",
+      "absorbing boundary conditions"
+     ]
+    },
+    {
+     "id": "W4238198752",
+     "year": 2016,
+     "title": "Book Reviews",
+     "topic": "Complex Systems and Dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "complex systems",
+      "complexity science",
+      "society",
+      "feedback",
+      "heterogeneity"
+     ]
+    },
+    {
+     "id": "W7214725857",
+     "year": 2026,
+     "title": "All Roads Lead to Rome: Resting-State Criticality as a Neurophysiological Marker of Brain-Computer Interface (BCI) Performance in People with Amyotrophic Lateral Sclerosis (ALS) and Healthy Participants",
+     "topic": "EEG and Brain-Computer Interfaces",
+     "field": "Neuroscience",
+     "keywords": [
+      "amyotrophic lateral sclerosis",
+      "brain-computer interface",
+      "resting-state EEG",
+      "criticality",
+      "neuronal avalanches"
+     ]
+    },
+    {
+     "id": "W2127358762",
+     "year": 2015,
+     "title": "The transient variation in the complexes of the low-latitude ionosphere within the equatorial ionization anomaly region of Nigeria",
+     "topic": "Ionosphere and magnetosphere dynamics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "equatorial ionization anomaly",
+      "low-latitude ionosphere",
+      "total electron content",
+      "chaos",
+      "Lyapunov exponents"
+     ]
+    },
+    {
+     "id": "W1593751984",
+     "year": 2006,
+     "title": "Self-Organized Criticality in a Simple Neuron Model Based on Scale-Free Networks",
+     "topic": "Theoretical and Computational Physics",
+     "field": "Physics and Astronomy",
+     "keywords": [
+      "self-organized criticality",
+      "scale-free networks",
+      "neuron models",
+      "long-range temporal correlations",
+      "neuronal avalanches"
+     ]
+    },
+    {
+     "id": "W4289732231",
+     "year": 2022,
+     "title": "Turing’s cascade instability supports the coordination of the mind, brain, and behavior",
+     "topic": "Embodied and Extended Cognition",
+     "field": "Neuroscience",
+     "keywords": [
+      "Alan Turing",
+      "power law",
+      "multifractal analysis",
+      "executive function",
+      "postural control"
+     ]
+    },
+    {
+     "id": "W7203906957",
+     "year": 2026,
+     "title": "HIOF·Earth Information Dynamic Model — Paper II: Coherence-Collapse Threshold and Boundary Calibration Mechanisms",
+     "topic": "Earth Systems and Cosmic Evolution",
+     "field": "Earth and Planetary Sciences",
+     "keywords": [
+      "complex systems",
+      "geological time scale",
+      "human agency",
+      "ecological restoration",
+      "energy transition"
+     ]
+    },
+    {
+     "id": "W3098623617",
+     "year": 2017,
+     "title": "Sonification of a Network's Self-Organized Criticality for Real-time Situational Awareness",
+     "topic": "Network Security and Intrusion Detection",
+     "field": "Computer Science",
+     "keywords": [
+      "sonification",
+      "self-organized criticality",
+      "auditory display",
+      "network traffic",
+      "real-time situational awareness"
+     ]
+    },
+    {
+     "id": "W1842765279",
+     "year": 2006,
+     "title": "A Multiresolution Approach Based on MRF and Bak–Sneppen Models for Image Segmentation",
+     "topic": "Medical Image Segmentation Techniques",
+     "field": "Computer Science",
+     "keywords": [
+      "image segmentation",
+      "Markov random fields",
+      "Bak-Sneppen model",
+      "multi-scale segmentation",
+      "wavelet transform"
+     ]
+    },
+    {
+     "id": "W2048084737",
+     "year": 2013,
+     "title": "Small-world networks in neuronal populations: A computational perspective",
+     "topic": "Neural dynamics and brain function",
+     "field": "Neuroscience",
+     "keywords": [
+      "small-world networks",
+      "neuronal populations",
+      "spiking neural networks",
+      "variable-order Markov models",
+      "learning"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,8065 @@
+{
+ "settings": {
+  "window": "larger",
+  "by_type": {
+   "Foundation": "founding"
+  },
+  "flag_diff": 2.0,
+  "not_by_citation": [
+   "Critique"
+  ],
+  "founding_min_n": 100,
+  "founding_min_years": 10,
+  "sustained": [
+   2010,
+   2024
+  ],
+  "wilson_z": 1.2816
+ },
+ "relationships": [
+  {
+   "a": "4",
+   "b": "14",
+   "source": "General Systems Theory",
+   "target": "Social Systems Theory",
+   "forward": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 119,
+     "from": 1967,
+     "to": 1976
+    },
+    "sustained": {
+     "reach": 0.008107423359513555,
+     "low": 0.006912309393568254,
+     "flow": 64,
+     "n": 7894
+    },
+    "onset": 1993,
+    "top_work_dependence": 0.5783132530120482,
+    "founding_without_top": 0.0,
+    "sustained_without_top": 0.0032936407398023817
+   },
+   "overlap": 0.01216446354715757,
+   "cocite_share": 0.018005075899056647,
+   "top_work": "General System Theory: Foundations, Development, Applications",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 103,
+     "from": 1949,
+     "to": 1969
+    },
+    "sustained": {
+     "reach": 0.014388489208633094,
+     "low": 0.011491993503791445,
+     "flow": 32,
+     "n": 2224
+    },
+    "onset": 1969
+   },
+   "rel": 1,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 1967,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.008107423359513555,
+    "low": 0.006912309393568254,
+    "background_percentile": 73.33333333333333,
+    "relationship_percentile": 21.1864406779661,
+    "measured_strength": 5.0
+   },
+   "diff": -1.0,
+   "flags": [
+    "founding window before 1980 (thin coverage)",
+    "58% of citing works cite only General System Theory: Foundations, Deve",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "4",
+   "b": "5",
+   "source": "General Systems Theory",
+   "target": "Systems Thinking",
+   "forward": {
+    "founding": {
+     "reach": 0.039603960396039604,
+     "low": 0.021223925235254747,
+     "flow": 4,
+     "n": 101,
+     "from": 1969,
+     "to": 1981
+    },
+    "sustained": {
+     "reach": 0.025599750752933845,
+     "low": 0.02418111888298168,
+     "flow": 493,
+     "n": 19258
+    },
+    "onset": 1982,
+    "top_work_dependence": 0.4083850931677019,
+    "founding_without_top": 0.039603960396039604,
+    "sustained_without_top": 0.015058676913490497
+   },
+   "overlap": 0.015670628881668244,
+   "cocite_share": 0.03515185601799775,
+   "top_work": "General System Theory: Foundations, Development, Applications",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 103,
+     "from": 1949,
+     "to": 1969
+    },
+    "sustained": {
+     "reach": 0.03237410071942446,
+     "low": 0.02789869115371584,
+     "flow": 72,
+     "n": 2224
+    },
+    "onset": 1969
+   },
+   "rel": 3,
+   "type": "Evolution",
+   "strength": 7,
+   "year": 1969,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.025599750752933845,
+    "low": 0.02418111888298168,
+    "background_percentile": 86.66666666666667,
+    "relationship_percentile": 53.38983050847458,
+    "measured_strength": 6.0
+   },
+   "diff": -1.0,
+   "flags": [
+    "founding window before 1980 (thin coverage)"
+   ]
+  },
+  {
+   "a": "6",
+   "b": "5",
+   "source": "System Dynamics",
+   "target": "Systems Thinking",
+   "forward": {
+    "founding": {
+     "reach": 0.011450381679389313,
+     "low": 0.005561908966694779,
+     "flow": 3,
+     "n": 262,
+     "from": 1980,
+     "to": 1989
+    },
+    "sustained": {
+     "reach": 0.10406065011943089,
+     "low": 0.10127446209341923,
+     "flow": 2004,
+     "n": 19258
+    },
+    "onset": 1990,
+    "top_work_dependence": 0.3621035728623043,
+    "founding_without_top": 0.011450381679389313,
+    "sustained_without_top": 0.0725932080174473
+   },
+   "overlap": 0.05507341751326451,
+   "cocite_share": 0.7272450318710161,
+   "top_work": "The Fifth Discipline: The Art and Practice of the Learning Organization",
+   "bridge": [
+    "The Fifth Discipline: The Art and Practice of the Learning Organization",
+    "Thinking in Systems: A Primer"
+   ],
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 105,
+     "from": 1956,
+     "to": 1979
+    },
+    "sustained": {
+     "reach": 0.05257303870680706,
+     "low": 0.050164067601839106,
+     "flow": 709,
+     "n": 13486
+    },
+    "onset": 1986
+   },
+   "rel": 4,
+   "type": "Evolution",
+   "strength": 8,
+   "year": 1980,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.10406065011943089,
+    "low": 0.10127446209341923,
+    "background_percentile": 100.0,
+    "relationship_percentile": 88.98305084745762,
+    "measured_strength": 7.0
+   },
+   "diff": -1.0,
+   "flags": [
+    "bridging works from the target's canon counted for the source: The Fifth Discipline: The Art and Practi; Thinking in Systems: A Primer"
+   ]
+  },
+  {
+   "a": "8",
+   "b": "7",
+   "source": "Chaos Theory",
+   "target": "Complexity Science",
+   "forward": {
+    "founding": {
+     "reach": 0.06382978723404255,
+     "low": 0.044546350002272396,
+     "flow": 12,
+     "n": 188,
+     "from": 1986,
+     "to": 1995
+    },
+    "sustained": {
+     "reach": 0.047664624808575806,
+     "low": 0.04402687612820379,
+     "flow": 249,
+     "n": 5224
+    },
+    "onset": 1990,
+    "top_work_dependence": 0.13658536585365855,
+    "founding_without_top": 0.047872340425531915,
+    "sustained_without_top": 0.041730474732006126
+   },
+   "overlap": 0.06343332892824105,
+   "cocite_share": 0.051612154952447226,
+   "top_work": "The Fractal Geometry of Nature",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 623,
+     "from": 1975,
+     "to": 1984
+    },
+    "sustained": {
+     "reach": 0.0066610899402051,
+     "low": 0.006105399253764996,
+     "flow": 215,
+     "n": 32277
+    },
+    "onset": 1984
+   },
+   "rel": 5,
+   "type": "Foundation",
+   "strength": 7,
+   "year": 1986,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.06382978723404255,
+    "low": 0.044546350002272396,
+    "background_percentile": 100.0,
+    "relationship_percentile": 66.10169491525424,
+    "measured_strength": 6.0
+   },
+   "diff": -1.0,
+   "flags": []
+  },
+  {
+   "a": "7",
+   "b": "9",
+   "source": "Complexity Science",
+   "target": "Complex Adaptive Systems",
+   "forward": {
+    "founding": {
+     "reach": 0.08620689655172414,
+     "low": 0.05832085231064095,
+     "flow": 10,
+     "n": 116,
+     "from": 1986,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.0639223560910308,
+     "low": 0.05998560480963633,
+     "flow": 382,
+     "n": 5976
+    },
+    "onset": 1992,
+    "top_work_dependence": 0.049645390070921946,
+    "founding_without_top": 0.08620689655172414,
+    "sustained_without_top": 0.05973895582329317
+   },
+   "overlap": 0.057817182817182816,
+   "cocite_share": 0.05366646701463164,
+   "top_work": "The Death and Life of Great American Cities",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.03731343283582089,
+     "low": 0.021320744498053195,
+     "flow": 5,
+     "n": 134,
+     "from": 1972,
+     "to": 1993
+    },
+    "sustained": {
+     "reach": 0.056852986217457886,
+     "low": 0.052884573145310296,
+     "flow": 297,
+     "n": 5224
+    },
+    "onset": 1990
+   },
+   "rel": 6,
+   "type": "Evolution",
+   "strength": 8,
+   "year": 1986,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.0639223560910308,
+    "low": 0.05998560480963633,
+    "background_percentile": 100.0,
+    "relationship_percentile": 79.66101694915254,
+    "measured_strength": 7.0
+   },
+   "diff": -1.0,
+   "flags": []
+  },
+  {
+   "a": "9",
+   "b": "11",
+   "source": "Complex Adaptive Systems",
+   "target": "Agent-Based Modelling",
+   "forward": {
+    "founding": {
+     "reach": 0.02457956015523933,
+     "low": 0.018386778430911636,
+     "flow": 19,
+     "n": 773,
+     "from": 1991,
+     "to": 2000
+    },
+    "sustained": {
+     "reach": 0.024715697352919962,
+     "low": 0.02375865339608581,
+     "flow": 1028,
+     "n": 41593
+    },
+    "onset": 1995,
+    "top_work_dependence": 0.21898821898821896,
+    "founding_without_top": 0.0129366106080207,
+    "sustained_without_top": 0.020267833529680476
+   },
+   "overlap": 0.03432302378052433,
+   "cocite_share": 0.10651755431295261,
+   "top_work": "Adaptation in Natural and Artificial Systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.008620689655172414,
+     "low": 0.0025820159611099998,
+     "flow": 1,
+     "n": 116,
+     "from": 1986,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.04685408299866131,
+     "low": 0.043473376850374605,
+     "flow": 280,
+     "n": 5976
+    },
+    "onset": 1996
+   },
+   "rel": 7,
+   "type": "Application",
+   "strength": 7,
+   "year": 1991,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.024715697352919962,
+    "low": 0.02375865339608581,
+    "background_percentile": 86.66666666666667,
+    "relationship_percentile": 51.69491525423729,
+    "measured_strength": 6.0
+   },
+   "diff": -1.0,
+   "flags": []
+  },
+  {
+   "a": "7",
+   "b": "10",
+   "source": "Complexity Science",
+   "target": "Network Science",
+   "forward": {
+    "founding": {
+     "reach": 0.03725346968590212,
+     "low": 0.032885525204308895,
+     "flow": 102,
+     "n": 2738,
+     "from": 1998,
+     "to": 2007
+    },
+    "sustained": {
+     "reach": 0.009970590345025464,
+     "low": 0.009236370306376846,
+     "flow": 278,
+     "n": 27882
+    },
+    "onset": 1998,
+    "top_work_dependence": 0.031175059952038398,
+    "founding_without_top": 0.03725346968590212,
+    "sustained_without_top": 0.009540205150276164
+   },
+   "overlap": 0.030018819609415975,
+   "cocite_share": 0.032845017420161896,
+   "top_work": "The Death and Life of Great American Cities",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 134,
+     "from": 1972,
+     "to": 1993
+    },
+    "sustained": {
+     "reach": 0.04555895865237366,
+     "low": 0.04200208356050762,
+     "flow": 238,
+     "n": 5224
+    },
+    "onset": 2002
+   },
+   "rel": 8,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 1998,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.03725346968590212,
+    "low": 0.032885525204308895,
+    "background_percentile": 93.33333333333333,
+    "relationship_percentile": 61.016949152542374,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "reverse direction cited more (4.6% against 1.0%)"
+   ]
+  },
+  {
+   "a": "1",
+   "b": "13",
+   "source": "Cybernetics",
+   "target": "Second-order Cybernetics",
+   "forward": {
+    "founding": {
+     "reach": 0.125,
+     "low": 0.09029271243523715,
+     "flow": 14,
+     "n": 112,
+     "from": 1968,
+     "to": 1994
+    },
+    "sustained": {
+     "reach": 0.12203023758099352,
+     "low": 0.10891000085823273,
+     "flow": 113,
+     "n": 926
+    },
+    "onset": 1989,
+    "top_work_dependence": 0.010638297872340385,
+    "founding_without_top": 0.11607142857142858,
+    "sustained_without_top": 0.12095032397408208
+   },
+   "overlap": 0.4970375246872943,
+   "cocite_share": 0.24125452352231605,
+   "top_work": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 106,
+     "from": 1943,
+     "to": 1952
+    },
+    "sustained": {
+     "reach": 0.013240648791790799,
+     "low": 0.012100528488372408,
+     "flow": 200,
+     "n": 15105
+    },
+    "onset": 1977
+   },
+   "rel": 11,
+   "type": "Evolution",
+   "strength": 9,
+   "year": 1967,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.12203023758099352,
+    "low": 0.10891000085823273,
+    "background_percentile": 100.0,
+    "relationship_percentile": 92.37288135593221,
+    "measured_strength": 8.0
+   },
+   "diff": -1.0,
+   "flags": [
+    "founding window before 1980 (thin coverage)",
+    "vocabulary overlap 50%"
+   ]
+  },
+  {
+   "a": "13",
+   "b": "14",
+   "source": "Second-order Cybernetics",
+   "target": "Social Systems Theory",
+   "forward": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 485,
+     "from": 1984,
+     "to": 1993
+    },
+    "sustained": {
+     "reach": 0.002786926779832784,
+     "low": 0.0021230036304578214,
+     "flow": 22,
+     "n": 7894
+    },
+    "onset": 2001,
+    "top_work_dependence": 0.0,
+    "founding_without_top": 0.0,
+    "sustained_without_top": 0.002786926779832784
+   },
+   "overlap": 0.01078582434514638,
+   "cocite_share": 0.005892634207240949,
+   "top_work": "Conversation Theory: Applications in Education and Epistemology",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 112,
+     "from": 1968,
+     "to": 1994
+    },
+    "sustained": {
+     "reach": 0.01511879049676026,
+     "low": 0.010771376946950129,
+     "flow": 14,
+     "n": 926
+    },
+    "onset": 2008
+   },
+   "rel": 12,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 1984,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.002786926779832784,
+    "low": 0.0021230036304578214,
+    "background_percentile": 56.666666666666664,
+    "relationship_percentile": 6.779661016949152,
+    "measured_strength": 4.0
+   },
+   "diff": -2.0,
+   "flags": [
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "17",
+   "b": "7",
+   "source": "Dissipative Structures & Synergetics",
+   "target": "Complexity Science",
+   "forward": {
+    "founding": {
+     "reach": 0.05982905982905983,
+     "low": 0.03735959651667439,
+     "flow": 7,
+     "n": 117,
+     "from": 1982,
+     "to": 1993
+    },
+    "sustained": {
+     "reach": 0.03751914241960184,
+     "low": 0.034292340431396694,
+     "flow": 196,
+     "n": 5224
+    },
+    "onset": 1990,
+    "top_work_dependence": 0.04746835443037978,
+    "founding_without_top": 0.05982905982905983,
+    "sustained_without_top": 0.03522205206738132
+   },
+   "overlap": 0.028544998017708472,
+   "cocite_share": 0.047900719090698214,
+   "top_work": "Swarm Intelligence: From Natural to Artificial Systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.009259259259259259,
+     "low": 0.0027735635208028927,
+     "flow": 1,
+     "n": 108,
+     "from": 1967,
+     "to": 1976
+    },
+    "sustained": {
+     "reach": 0.023736443625946388,
+     "low": 0.02110158292616009,
+     "flow": 116,
+     "n": 4887
+    },
+    "onset": 1987
+   },
+   "rel": 17,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 1982,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.05982905982905983,
+    "low": 0.03735959651667439,
+    "background_percentile": 100.0,
+    "relationship_percentile": 61.86440677966102,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "16",
+   "b": "18",
+   "source": "Bayesian Brain",
+   "target": "Predictive Processing",
+   "forward": {
+    "founding": {
+     "reach": 0.0625,
+     "low": 0.03904322694505791,
+     "flow": 7,
+     "n": 112,
+     "from": 1999,
+     "to": 2010
+    },
+    "sustained": {
+     "reach": 0.11421032793064455,
+     "low": 0.10653376895032785,
+     "flow": 303,
+     "n": 2653
+    },
+    "onset": 2006,
+    "top_work_dependence": 0.3656957928802589,
+    "founding_without_top": 0.0625,
+    "sustained_without_top": 0.07161703731624576
+   },
+   "overlap": 0.028446389496717725,
+   "cocite_share": 0.10851092527650391,
+   "top_work": "The Bayesian brain: the role of uncertainty in neural coding and computation",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 117,
+     "from": 1995,
+     "to": 2004
+    },
+    "sustained": {
+     "reach": 0.13921113689095127,
+     "low": 0.12733037807266753,
+     "flow": 180,
+     "n": 1293
+    },
+    "onset": 2008
+   },
+   "rel": 25,
+   "type": "Foundation",
+   "strength": 7,
+   "year": 1999,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.11421032793064455,
+    "low": 0.10653376895032785,
+    "background_percentile": 100.0,
+    "relationship_percentile": 91.52542372881356,
+    "measured_strength": 8.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "16",
+   "b": "12",
+   "source": "Bayesian Brain",
+   "target": "Free Energy Principle & Active Inference",
+   "forward": {
+    "founding": {
+     "reach": 0.3364485981308411,
+     "low": 0.2807722285959767,
+     "flow": 36,
+     "n": 107,
+     "from": 2005,
+     "to": 2014
+    },
+    "sustained": {
+     "reach": 0.16176470588235295,
+     "low": 0.15042369560218147,
+     "flow": 264,
+     "n": 1632
+    },
+    "onset": 2007,
+    "top_work_dependence": 0.33085501858736055,
+    "founding_without_top": 0.29906542056074764,
+    "sustained_without_top": 0.10723039215686274
+   },
+   "overlap": 0.03462940461725395,
+   "cocite_share": 0.14319724891984834,
+   "top_work": "The Bayesian brain: the role of uncertainty in neural coding and computation",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 117,
+     "from": 1995,
+     "to": 2004
+    },
+    "sustained": {
+     "reach": 0.1585460170146945,
+     "low": 0.14596221150573124,
+     "flow": 205,
+     "n": 1293
+    },
+    "onset": 2008
+   },
+   "rel": 27,
+   "type": "Synthesis",
+   "strength": 9,
+   "year": 2005,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.3364485981308411,
+    "low": 0.2807722285959767,
+    "background_percentile": 100.0,
+    "relationship_percentile": 99.15254237288136,
+    "measured_strength": 9.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "22",
+   "b": "28",
+   "source": "Phase Transitions & Critical Phenomena",
+   "target": "Self-Organised Criticality",
+   "forward": {
+    "founding": {
+     "reach": 0.06241331484049931,
+     "low": 0.05183229196732584,
+     "flow": 45,
+     "n": 721,
+     "from": 1987,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.03550295857988166,
+     "low": 0.03144760925544833,
+     "flow": 108,
+     "n": 3042
+    },
+    "onset": 1987,
+    "top_work_dependence": 0.101123595505618,
+    "founding_without_top": 0.04022191400832178,
+    "sustained_without_top": 0.033201840894148585
+   },
+   "overlap": 0.12621970412338684,
+   "cocite_share": 0.06355806355806355,
+   "top_work": "Theory of dynamic critical phenomena",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.7072320429172247e-18,
+     "flow": 0,
+     "n": 102,
+     "from": 1937,
+     "to": 1956
+    },
+    "sustained": {
+     "reach": 0.01130227001194743,
+     "low": 0.010658938588832174,
+     "flow": 473,
+     "n": 41850
+    },
+    "onset": 1986
+   },
+   "rel": 42,
+   "type": "Evolution",
+   "strength": 8,
+   "year": 1987,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.06241331484049931,
+    "low": 0.05183229196732584,
+    "background_percentile": 100.0,
+    "relationship_percentile": 73.72881355932203,
+    "measured_strength": 7.0
+   },
+   "diff": -1.0,
+   "flags": []
+  },
+  {
+   "a": "22",
+   "b": "10",
+   "source": "Phase Transitions & Critical Phenomena",
+   "target": "Network Science",
+   "forward": {
+    "founding": {
+     "reach": 0.01761744966442953,
+     "low": 0.015011415166196283,
+     "flow": 63,
+     "n": 3576,
+     "from": 1999,
+     "to": 2008
+    },
+    "sustained": {
+     "reach": 0.005379814934366258,
+     "low": 0.004846772442832545,
+     "flow": 150,
+     "n": 27882
+    },
+    "onset": 1998,
+    "top_work_dependence": 0.013215859030836996,
+    "founding_without_top": 0.017058165548098435,
+    "sustained_without_top": 0.005343949501470483
+   },
+   "overlap": 0.03859562521210625,
+   "cocite_share": 0.013284811893266616,
+   "top_work": "Theory of dynamic critical phenomena",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.7072320429172247e-18,
+     "flow": 0,
+     "n": 102,
+     "from": 1937,
+     "to": 1956
+    },
+    "sustained": {
+     "reach": 0.014432497013142174,
+     "low": 0.013704156408422548,
+     "flow": 604,
+     "n": 41850
+    },
+    "onset": 1997
+   },
+   "rel": 43,
+   "type": "Application",
+   "strength": 6,
+   "year": 1999,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.01761744966442953,
+    "low": 0.015011415166196283,
+    "background_percentile": 80.0,
+    "relationship_percentile": 33.89830508474576,
+    "measured_strength": 5.0
+   },
+   "diff": -1.0,
+   "flags": []
+  },
+  {
+   "a": "22",
+   "b": "7",
+   "source": "Phase Transitions & Critical Phenomena",
+   "target": "Complexity Science",
+   "forward": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 134,
+     "from": 1972,
+     "to": 1993
+    },
+    "sustained": {
+     "reach": 0.020865237366003063,
+     "low": 0.01847731337951534,
+     "flow": 109,
+     "n": 5224
+    },
+    "onset": 1993,
+    "top_work_dependence": 0.014705882352941124,
+    "founding_without_top": 0.0,
+    "sustained_without_top": 0.020673813169984685
+   },
+   "overlap": 0.020219373595876833,
+   "cocite_share": 0.0848990953375087,
+   "top_work": "Theory of dynamic critical phenomena",
+   "bridge": [
+    "More Is Different"
+   ],
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.7072320429172247e-18,
+     "flow": 0,
+     "n": 102,
+     "from": 1937,
+     "to": 1956
+    },
+    "sustained": {
+     "reach": 0.01025089605734767,
+     "low": 0.009638808910973904,
+     "flow": 429,
+     "n": 41850
+    },
+    "onset": 1984
+   },
+   "rel": 44,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 1972,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.020865237366003063,
+    "low": 0.01847731337951534,
+    "background_percentile": 80.0,
+    "relationship_percentile": 38.983050847457626,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "bridging works from the target's canon counted for the source: More Is Different",
+    "founding window before 1980 (thin coverage)"
+   ]
+  },
+  {
+   "a": "1",
+   "b": "26",
+   "source": "Cybernetics",
+   "target": "Cellular Automata",
+   "forward": {
+    "founding": {
+     "reach": 0.04807692307692308,
+     "low": 0.027518531861316375,
+     "flow": 5,
+     "n": 104,
+     "from": 1960,
+     "to": 1975
+    },
+    "sustained": {
+     "reach": 0.002565998347323098,
+     "low": 0.002172483884341071,
+     "flow": 59,
+     "n": 22993
+    },
+    "onset": 1973,
+    "top_work_dependence": 0.4772727272727273,
+    "founding_without_top": 0.028846153846153848,
+    "sustained_without_top": 0.0015656939068412125
+   },
+   "overlap": 0.015453414834219787,
+   "cocite_share": 0.043088470359302244,
+   "top_work": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 106,
+     "from": 1943,
+     "to": 1952
+    },
+    "sustained": {
+     "reach": 0.0029129427341939755,
+     "low": 0.00240244209836974,
+     "flow": 44,
+     "n": 15105
+    },
+    "onset": 1987
+   },
+   "rel": 50,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 1948,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.04807692307692308,
+    "low": 0.027518531861316375,
+    "background_percentile": 93.33333333333333,
+    "relationship_percentile": 56.779661016949156,
+    "measured_strength": 6.0
+   },
+   "diff": 1.0,
+   "flags": [
+    "founding window before 1980 (thin coverage)"
+   ]
+  },
+  {
+   "a": "26",
+   "b": "27",
+   "source": "Cellular Automata",
+   "target": "Artificial Life",
+   "forward": {
+    "founding": {
+     "reach": 0.06517311608961303,
+     "low": 0.05229696321513889,
+     "flow": 32,
+     "n": 491,
+     "from": 1987,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.03728813559322034,
+     "low": 0.03368993153167683,
+     "flow": 154,
+     "n": 4130
+    },
+    "onset": 1989,
+    "top_work_dependence": 0.5015290519877675,
+    "founding_without_top": 0.04073319755600815,
+    "sustained_without_top": 0.019854721549636804
+   },
+   "overlap": 0.05853850183342064,
+   "cocite_share": 0.07880608462226767,
+   "top_work": "Theory of Self-Reproducing Automata",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.019230769230769232,
+     "low": 0.008020929045722342,
+     "flow": 2,
+     "n": 104,
+     "from": 1960,
+     "to": 1975
+    },
+    "sustained": {
+     "reach": 0.01622232853477145,
+     "low": 0.015188637814663185,
+     "flow": 373,
+     "n": 22993
+    },
+    "onset": 1986
+   },
+   "rel": 51,
+   "type": "Evolution",
+   "strength": 8,
+   "year": 1984,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.06517311608961303,
+    "low": 0.05229696321513889,
+    "background_percentile": 100.0,
+    "relationship_percentile": 74.57627118644068,
+    "measured_strength": 7.0
+   },
+   "diff": -1.0,
+   "flags": [
+    "50% of citing works cite only Theory of Self-Reproducing Automata"
+   ]
+  },
+  {
+   "a": "26",
+   "b": "11",
+   "source": "Cellular Automata",
+   "target": "Agent-Based Modelling",
+   "forward": {
+    "founding": {
+     "reach": 0.01105797967722654,
+     "low": 0.008969125283339225,
+     "flow": 37,
+     "n": 3346,
+     "from": 1996,
+     "to": 2005
+    },
+    "sustained": {
+     "reach": 0.007477219724472868,
+     "low": 0.006954974338354873,
+     "flow": 311,
+     "n": 41593
+    },
+    "onset": 1990,
+    "top_work_dependence": 0.30243902439024395,
+    "founding_without_top": 0.00657501494321578,
+    "sustained_without_top": 0.005337436587887385
+   },
+   "overlap": 0.03516163169139229,
+   "cocite_share": 0.02731689430745256,
+   "top_work": "Theory of Self-Reproducing Automata",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.7077525045389076e-18,
+     "flow": 0,
+     "n": 104,
+     "from": 1960,
+     "to": 1975
+    },
+    "sustained": {
+     "reach": 0.008567824990214414,
+     "low": 0.007823193742189481,
+     "flow": 197,
+     "n": 22993
+    },
+    "onset": 1994
+   },
+   "rel": 52,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 1996,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.01105797967722654,
+    "low": 0.008969125283339225,
+    "background_percentile": 80.0,
+    "relationship_percentile": 26.27118644067797,
+    "measured_strength": 5.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "27",
+   "b": "11",
+   "source": "Artificial Life",
+   "target": "Agent-Based Modelling",
+   "forward": {
+    "founding": {
+     "reach": 0.020023909145248056,
+     "low": 0.01714760127475639,
+     "flow": 67,
+     "n": 3346,
+     "from": 1996,
+     "to": 2005
+    },
+    "sustained": {
+     "reach": 0.013055081383886712,
+     "low": 0.012360754415267766,
+     "flow": 543,
+     "n": 41593
+    },
+    "onset": 1994,
+    "top_work_dependence": 0.8008474576271186,
+    "founding_without_top": 0.009563658099222952,
+    "sustained_without_top": 0.0019474430793643162
+   },
+   "overlap": 0.0246191322404808,
+   "cocite_share": 0.0298377486479054,
+   "top_work": "Flocks, herds and schools: A distributed behavioral model",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.008146639511201629,
+     "low": 0.004343230583939311,
+     "flow": 4,
+     "n": 491,
+     "from": 1987,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.010653753026634382,
+     "low": 0.008792071217322601,
+     "flow": 44,
+     "n": 4130
+    },
+    "onset": 1994
+   },
+   "rel": 54,
+   "type": "Application",
+   "strength": 6,
+   "year": 1996,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.020023909145248056,
+    "low": 0.01714760127475639,
+    "background_percentile": 80.0,
+    "relationship_percentile": 37.28813559322034,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "80% of citing works cite only Flocks, herds and schools: A distributed"
+   ]
+  },
+  {
+   "a": "27",
+   "b": "7",
+   "source": "Artificial Life",
+   "target": "Complexity Science",
+   "forward": {
+    "founding": {
+     "reach": 0.0599250936329588,
+     "low": 0.048062264959677324,
+     "flow": 32,
+     "n": 534,
+     "from": 1991,
+     "to": 2000
+    },
+    "sustained": {
+     "reach": 0.03196784073506891,
+     "low": 0.02899270666489742,
+     "flow": 167,
+     "n": 5224
+    },
+    "onset": 1991,
+    "top_work_dependence": 0.19066147859922178,
+    "founding_without_top": 0.05805243445692884,
+    "sustained_without_top": 0.02526799387442573
+   },
+   "overlap": 0.02907360909211048,
+   "cocite_share": 0.02835768963117606,
+   "top_work": "Flocks, herds and schools: A distributed behavioral model",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.05091649694501019,
+     "low": 0.03963265422179872,
+     "flow": 25,
+     "n": 491,
+     "from": 1987,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.03268765133171913,
+     "low": 0.02932315429010357,
+     "flow": 135,
+     "n": 4130
+    },
+    "onset": 1991
+   },
+   "rel": 55,
+   "type": "Synthesis",
+   "strength": 6,
+   "year": 1991,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.0599250936329588,
+    "low": 0.048062264959677324,
+    "background_percentile": 100.0,
+    "relationship_percentile": 70.33898305084746,
+    "measured_strength": 7.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "28",
+   "b": "7",
+   "source": "Self-Organised Criticality",
+   "target": "Complexity Science",
+   "forward": {
+    "founding": {
+     "reach": 0.028089887640449437,
+     "low": 0.0202736124246198,
+     "flow": 15,
+     "n": 534,
+     "from": 1991,
+     "to": 2000
+    },
+    "sustained": {
+     "reach": 0.02565084226646248,
+     "low": 0.022993183235026114,
+     "flow": 134,
+     "n": 5224
+    },
+    "onset": 1994,
+    "top_work_dependence": 0.543778801843318,
+    "founding_without_top": 0.0149812734082397,
+    "sustained_without_top": 0.013208269525267994
+   },
+   "overlap": 0.026959164794502444,
+   "cocite_share": 0.023804948354552005,
+   "top_work": "How Nature Works: The Science of Self-Organized Criticality",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.030513176144244106,
+     "low": 0.02331129212586778,
+     "flow": 22,
+     "n": 721,
+     "from": 1987,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.027284681130834976,
+     "low": 0.023746697935525744,
+     "flow": 83,
+     "n": 3042
+    },
+    "onset": 1991
+   },
+   "rel": 56,
+   "type": "Synthesis",
+   "strength": 6,
+   "year": 1991,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.02565084226646248,
+    "low": 0.022993183235026114,
+    "background_percentile": 86.66666666666667,
+    "relationship_percentile": 50.847457627118644,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "54% of citing works cite only How Nature Works: The Science of Self-Or"
+   ]
+  },
+  {
+   "a": "13",
+   "b": "29",
+   "source": "Second-order Cybernetics",
+   "target": "Autopoiesis & Enactivism",
+   "forward": {
+    "founding": {
+     "reach": 0.038461538461538464,
+     "low": 0.02060777700826735,
+     "flow": 4,
+     "n": 104,
+     "from": 1972,
+     "to": 1988
+    },
+    "sustained": {
+     "reach": 0.008976157082748949,
+     "low": 0.007653437765543463,
+     "flow": 64,
+     "n": 7130
+    },
+    "onset": 1987,
+    "top_work_dependence": 0.4330708661417323,
+    "founding_without_top": 0.019230769230769232,
+    "sustained_without_top": 0.005750350631136045
+   },
+   "overlap": 0.0205872792285188,
+   "cocite_share": 0.021885786005647945,
+   "top_work": "Laws of Form",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.13392857142857142,
+     "low": 0.09793454236529814,
+     "flow": 15,
+     "n": 112,
+     "from": 1968,
+     "to": 1994
+    },
+    "sustained": {
+     "reach": 0.09287257019438445,
+     "low": 0.08135868356503413,
+     "flow": 86,
+     "n": 926
+    },
+    "onset": 1985
+   },
+   "rel": 57,
+   "type": "Evolution",
+   "strength": 6,
+   "year": 1968,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.038461538461538464,
+    "low": 0.02060777700826735,
+    "background_percentile": 83.33333333333333,
+    "relationship_percentile": 42.3728813559322,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "founding window rests on fewer than 5 citing works",
+    "founding window before 1980 (thin coverage)",
+    "reverse direction cited more (9.3% against 0.9%)"
+   ]
+  },
+  {
+   "a": "29",
+   "b": "14",
+   "source": "Autopoiesis & Enactivism",
+   "target": "Social Systems Theory",
+   "forward": {
+    "founding": {
+     "reach": 0.01891891891891892,
+     "low": 0.011741748630303125,
+     "flow": 7,
+     "n": 370,
+     "from": 1982,
+     "to": 1991
+    },
+    "sustained": {
+     "reach": 0.030149480618191032,
+     "low": 0.027778956333322016,
+     "flow": 238,
+     "n": 7894
+    },
+    "onset": 1986,
+    "top_work_dependence": 0.017094017094017144,
+    "founding_without_top": 0.01891891891891892,
+    "sustained_without_top": 0.02989612363820623
+   },
+   "overlap": 0.06795880301678696,
+   "cocite_share": 0.03591438011779917,
+   "top_work": "The Embodied Mind: Cognitive Science and Human Experience",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.057692307692307696,
+     "low": 0.03469401449120805,
+     "flow": 6,
+     "n": 104,
+     "from": 1972,
+     "to": 1988
+    },
+    "sustained": {
+     "reach": 0.015848527349228612,
+     "low": 0.014061433113098494,
+     "flow": 113,
+     "n": 7130
+    },
+    "onset": 1986
+   },
+   "rel": 58,
+   "type": "Foundation",
+   "strength": 8,
+   "year": 1982,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.030149480618191032,
+    "low": 0.027778956333322016,
+    "background_percentile": 93.33333333333333,
+    "relationship_percentile": 57.6271186440678,
+    "measured_strength": 6.0
+   },
+   "diff": -2.0,
+   "flags": []
+  },
+  {
+   "a": "29",
+   "b": "27",
+   "source": "Autopoiesis & Enactivism",
+   "target": "Artificial Life",
+   "forward": {
+    "founding": {
+     "reach": 0.04073319755600815,
+     "low": 0.030748360003970167,
+     "flow": 20,
+     "n": 491,
+     "from": 1987,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.03438256658595642,
+     "low": 0.030929977792667082,
+     "flow": 142,
+     "n": 4130
+    },
+    "onset": 1991,
+    "top_work_dependence": 0.12318840579710144,
+    "founding_without_top": 0.03665987780040733,
+    "sustained_without_top": 0.030750605326876512
+   },
+   "overlap": 0.03195390256678889,
+   "cocite_share": 0.034257957305381566,
+   "top_work": "The Embodied Mind: Cognitive Science and Human Experience",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.7077525045389076e-18,
+     "flow": 0,
+     "n": 104,
+     "from": 1972,
+     "to": 1988
+    },
+    "sustained": {
+     "reach": 0.005049088359046283,
+     "low": 0.004081422481791766,
+     "flow": 36,
+     "n": 7130
+    },
+    "onset": 1998
+   },
+   "rel": 60,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 1974,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.03438256658595642,
+    "low": 0.030929977792667082,
+    "background_percentile": 93.33333333333333,
+    "relationship_percentile": 60.16949152542372,
+    "measured_strength": 6.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "31",
+   "b": "11",
+   "source": "Evolutionary Game Theory",
+   "target": "Agent-Based Modelling",
+   "forward": {
+    "founding": {
+     "reach": 0.03019538188277087,
+     "low": 0.022231876167906735,
+     "flow": 17,
+     "n": 563,
+     "from": 1990,
+     "to": 1999
+    },
+    "sustained": {
+     "reach": 0.01656528742817301,
+     "low": 0.015782091738007265,
+     "flow": 689,
+     "n": 41593
+    },
+    "onset": 1995,
+    "top_work_dependence": 0.3966244725738397,
+    "founding_without_top": 0.023090586145648313,
+    "sustained_without_top": 0.01026615055417979
+   },
+   "overlap": 0.028412834694407283,
+   "cocite_share": 0.0948757906315886,
+   "top_work": "The Evolution of Cooperation",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 8.551480043730162e-19,
+     "flow": 0,
+     "n": 115,
+     "from": 1973,
+     "to": 1982
+    },
+    "sustained": {
+     "reach": 0.011544239740649956,
+     "low": 0.010388733342697812,
+     "flow": 146,
+     "n": 12647
+    },
+    "onset": 1995
+   },
+   "rel": 62,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 1984,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.03019538188277087,
+    "low": 0.022231876167906735,
+    "background_percentile": 86.66666666666667,
+    "relationship_percentile": 45.76271186440678,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "9",
+   "b": "32",
+   "source": "Complex Adaptive Systems",
+   "target": "Resilience Thinking",
+   "forward": {
+    "founding": {
+     "reach": 0.07801418439716312,
+     "low": 0.05990330277188239,
+     "flow": 22,
+     "n": 282,
+     "from": 1998,
+     "to": 2007
+    },
+    "sustained": {
+     "reach": 0.02028250633828323,
+     "low": 0.017990162499559523,
+     "flow": 112,
+     "n": 5522
+    },
+    "onset": 1999,
+    "top_work_dependence": 0.02777777777777779,
+    "founding_without_top": 0.07446808510638298,
+    "sustained_without_top": 0.019739224918507787
+   },
+   "overlap": 0.027317880794701987,
+   "cocite_share": 0.03103610718541303,
+   "top_work": "Adaptation in Natural and Artificial Systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 116,
+     "from": 1986,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.059404283801874166,
+     "low": 0.055605176032393254,
+     "flow": 355,
+     "n": 5976
+    },
+    "onset": 1998
+   },
+   "rel": 63,
+   "type": "Application",
+   "strength": 7,
+   "year": 1998,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.07801418439716312,
+    "low": 0.05990330277188239,
+    "background_percentile": 100.0,
+    "relationship_percentile": 78.8135593220339,
+    "measured_strength": 7.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "reverse direction cited more (5.9% against 2.0%)"
+   ]
+  },
+  {
+   "a": "24",
+   "b": "32",
+   "source": "Catastrophe Theory",
+   "target": "Resilience Thinking",
+   "forward": {
+    "founding": {
+     "reach": 0.0,
+     "low": 8.566212858624915e-19,
+     "flow": 0,
+     "n": 131,
+     "from": 1976,
+     "to": 2004
+    },
+    "sustained": {
+     "reach": 0.003802969938428106,
+     "low": 0.002878924397636863,
+     "flow": 21,
+     "n": 5522
+    },
+    "onset": 2007,
+    "top_work_dependence": 0.31999999999999995,
+    "founding_without_top": 0.0,
+    "sustained_without_top": 0.0027164070988772186
+   },
+   "overlap": 0.002317880794701987,
+   "cocite_share": 0.0049048133676947376,
+   "top_work": "Structural Stability and Morphogenesis: An Outline of a General Theory of Models",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.008902077151335312,
+     "low": 0.0043222306457797195,
+     "flow": 3,
+     "n": 337,
+     "from": 1970,
+     "to": 1979
+    },
+    "sustained": {
+     "reach": 0.009272816007808687,
+     "low": 0.006924914982091589,
+     "flow": 19,
+     "n": 2049
+    },
+    "onset": 2007
+   },
+   "rel": 65,
+   "type": "Application",
+   "strength": 5,
+   "year": 1976,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.003802969938428106,
+    "low": 0.002878924397636863,
+    "background_percentile": 56.666666666666664,
+    "relationship_percentile": 12.711864406779661,
+    "measured_strength": 4.0
+   },
+   "diff": -1.0,
+   "flags": [
+    "founding window before 1980 (thin coverage)",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "7",
+   "b": "33",
+   "source": "Complexity Science",
+   "target": "Complexity Economics",
+   "forward": {
+    "founding": {
+     "reach": 0.02608695652173913,
+     "low": 0.012703078681970454,
+     "flow": 3,
+     "n": 115,
+     "from": 1987,
+     "to": 2001
+    },
+    "sustained": {
+     "reach": 0.06407322654462243,
+     "low": 0.05425352832969092,
+     "flow": 56,
+     "n": 874
+    },
+    "onset": 1997,
+    "top_work_dependence": 0.01538461538461533,
+    "founding_without_top": 0.02608695652173913,
+    "sustained_without_top": 0.06292906178489703
+   },
+   "overlap": 0.03571428571428571,
+   "cocite_share": 0.07571560480147738,
+   "top_work": "The Death and Life of Great American Cities",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.029850746268656716,
+     "low": 0.01597125576260422,
+     "flow": 4,
+     "n": 134,
+     "from": 1972,
+     "to": 1993
+    },
+    "sustained": {
+     "reach": 0.02507656967840735,
+     "low": 0.022449773150972935,
+     "flow": 131,
+     "n": 5224
+    },
+    "onset": 1990
+   },
+   "rel": 66,
+   "type": "Evolution",
+   "strength": 7,
+   "year": 1987,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.06407322654462243,
+    "low": 0.05425352832969092,
+    "background_percentile": 100.0,
+    "relationship_percentile": 76.27118644067797,
+    "measured_strength": 7.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "11",
+   "b": "33",
+   "source": "Agent-Based Modelling",
+   "target": "Complexity Economics",
+   "forward": {
+    "founding": {
+     "reach": 0.2046783625730994,
+     "low": 0.16803410525418544,
+     "flow": 35,
+     "n": 171,
+     "from": 1994,
+     "to": 2003
+    },
+    "sustained": {
+     "reach": 0.18764302059496568,
+     "low": 0.171309359327322,
+     "flow": 164,
+     "n": 874
+    },
+    "onset": 1997,
+    "top_work_dependence": 0.017421602787456414,
+    "founding_without_top": 0.2046783625730994,
+    "sustained_without_top": 0.18306636155606407
+   },
+   "overlap": 0.21142857142857144,
+   "cocite_share": 0.09841513292433537,
+   "top_work": "Dynamic models of segregation",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.007104795737122558,
+     "low": 0.003787146730167205,
+     "flow": 4,
+     "n": 563,
+     "from": 1990,
+     "to": 1999
+    },
+    "sustained": {
+     "reach": 0.010819128218690644,
+     "low": 0.010188076695923176,
+     "flow": 450,
+     "n": 41593
+    },
+    "onset": 1997
+   },
+   "rel": 67,
+   "type": "Application",
+   "strength": 8,
+   "year": 1994,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.18764302059496568,
+    "low": 0.171309359327322,
+    "background_percentile": 100.0,
+    "relationship_percentile": 95.76271186440678,
+    "measured_strength": 8.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "10",
+   "b": "33",
+   "source": "Network Science",
+   "target": "Complexity Economics",
+   "forward": {
+    "founding": {
+     "reach": 0.0581039755351682,
+     "low": 0.047449691242954076,
+     "flow": 38,
+     "n": 654,
+     "from": 2009,
+     "to": 2018
+    },
+    "sustained": {
+     "reach": 0.05606407322654462,
+     "low": 0.046898766408476,
+     "flow": 49,
+     "n": 874
+    },
+    "onset": 1999,
+    "top_work_dependence": 0.3939393939393939,
+    "founding_without_top": 0.039755351681957186,
+    "sustained_without_top": 0.041189931350114416
+   },
+   "overlap": 0.010714285714285714,
+   "cocite_share": 0.04795706371191136,
+   "top_work": "Collective dynamics of ‘small-world’ networks",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.005113221329437546,
+     "low": 0.0036385127877096427,
+     "flow": 14,
+     "n": 2738,
+     "from": 1998,
+     "to": 2007
+    },
+    "sustained": {
+     "reach": 0.002080195107954953,
+     "low": 0.0017586119244343084,
+     "flow": 58,
+     "n": 27882
+    },
+    "onset": 2000
+   },
+   "rel": 68,
+   "type": "Application",
+   "strength": 6,
+   "year": 2009,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.0581039755351682,
+    "low": 0.047449691242954076,
+    "background_percentile": 100.0,
+    "relationship_percentile": 69.49152542372882,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "1",
+   "b": "12",
+   "source": "Cybernetics",
+   "target": "Free Energy Principle & Active Inference",
+   "forward": {
+    "founding": {
+     "reach": 0.12219959266802444,
+     "low": 0.10450608792306379,
+     "flow": 60,
+     "n": 491,
+     "from": 2010,
+     "to": 2019
+    },
+    "sustained": {
+     "reach": 0.09620098039215687,
+     "low": 0.08724841518611091,
+     "flow": 157,
+     "n": 1632
+    },
+    "onset": 2011,
+    "top_work_dependence": 0.03821656050955413,
+    "founding_without_top": 0.12219959266802444,
+    "sustained_without_top": 0.09252450980392157
+   },
+   "overlap": 0.015795868772782502,
+   "cocite_share": 0.05396349528260295,
+   "top_work": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 106,
+     "from": 1943,
+     "to": 1952
+    },
+    "sustained": {
+     "reach": 0.003972194637537239,
+     "low": 0.003368039941544021,
+     "flow": 60,
+     "n": 15105
+    },
+    "onset": 2009
+   },
+   "rel": 77,
+   "type": "Foundation",
+   "strength": 7,
+   "year": 2010,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.12219959266802444,
+    "low": 0.10450608792306379,
+    "background_percentile": 100.0,
+    "relationship_percentile": 90.67796610169492,
+    "measured_strength": 8.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "18",
+   "b": "12",
+   "source": "Predictive Processing",
+   "target": "Free Energy Principle & Active Inference",
+   "forward": {
+    "founding": {
+     "reach": 0.45794392523364486,
+     "low": 0.39731589634615544,
+     "flow": 49,
+     "n": 107,
+     "from": 2005,
+     "to": 2014
+    },
+    "sustained": {
+     "reach": 0.3799019607843137,
+     "low": 0.36463218962890454,
+     "flow": 620,
+     "n": 1632
+    },
+    "onset": 2007,
+    "top_work_dependence": 0.060799999999999965,
+    "founding_without_top": 0.4392523364485981,
+    "sustained_without_top": 0.35661764705882354
+   },
+   "overlap": 0.14823815309842042,
+   "cocite_share": 0.469888016929724,
+   "top_work": "Whatever next? Predictive brains, situated agents, and the future of cognitive science",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.24107142857142858,
+     "low": 0.19325501380837645,
+     "flow": 27,
+     "n": 112,
+     "from": 1999,
+     "to": 2010
+    },
+    "sustained": {
+     "reach": 0.46965699208443273,
+     "low": 0.45726156451634,
+     "flow": 1246,
+     "n": 2653
+    },
+    "onset": 2004
+   },
+   "rel": 82,
+   "type": "Synthesis",
+   "strength": 9,
+   "year": 2005,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.45794392523364486,
+    "low": 0.39731589634615544,
+    "background_percentile": 100.0,
+    "relationship_percentile": 100.0,
+    "measured_strength": 9.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "29",
+   "b": "12",
+   "source": "Autopoiesis & Enactivism",
+   "target": "Free Energy Principle & Active Inference",
+   "forward": {
+    "founding": {
+     "reach": 0.09230769230769231,
+     "low": 0.0814383216720047,
+     "flow": 96,
+     "n": 1040,
+     "from": 2013,
+     "to": 2022
+    },
+    "sustained": {
+     "reach": 0.08272058823529412,
+     "low": 0.07439568889988125,
+     "flow": 135,
+     "n": 1632
+    },
+    "onset": 2008,
+    "top_work_dependence": 0.16058394160583944,
+    "founding_without_top": 0.07596153846153846,
+    "sustained_without_top": 0.06924019607843138
+   },
+   "overlap": 0.040097205346294046,
+   "cocite_share": 0.06860065249977956,
+   "top_work": "The Embodied Mind: Cognitive Science and Human Experience",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.7077525045389076e-18,
+     "flow": 0,
+     "n": 104,
+     "from": 1972,
+     "to": 1988
+    },
+    "sustained": {
+     "reach": 0.02187938288920056,
+     "low": 0.019766675821859814,
+     "flow": 156,
+     "n": 7130
+    },
+    "onset": 2011
+   },
+   "rel": 83,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 2013,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.09230769230769231,
+    "low": 0.0814383216720047,
+    "background_percentile": 100.0,
+    "relationship_percentile": 83.89830508474576,
+    "measured_strength": 7.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "1",
+   "b": "38",
+   "source": "Cybernetics",
+   "target": "Systems Ecology",
+   "forward": {
+    "founding": {
+     "reach": 0.009900990099009901,
+     "low": 0.002966099367357047,
+     "flow": 1,
+     "n": 101,
+     "from": 1953,
+     "to": 1982
+    },
+    "sustained": {
+     "reach": 0.004347826086956522,
+     "low": 0.0030111925270797295,
+     "flow": 12,
+     "n": 2760
+    },
+    "onset": 2013,
+    "top_work_dependence": 0.0,
+    "founding_without_top": 0.009900990099009901,
+    "sustained_without_top": 0.004347826086956522
+   },
+   "overlap": 0.004605936540429887,
+   "cocite_share": 0.012378721980595517,
+   "top_work": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 106,
+     "from": 1943,
+     "to": 1952
+    },
+    "sustained": {
+     "reach": 0.0009930486593843098,
+     "low": 0.0007144264642228588,
+     "flow": 15,
+     "n": 15105
+    },
+    "onset": 1989
+   },
+   "rel": 88,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 1946,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.004347826086956522,
+    "low": 0.0030111925270797295,
+    "background_percentile": 60.0,
+    "relationship_percentile": 13.559322033898304,
+    "measured_strength": 4.0
+   },
+   "diff": -2.0,
+   "flags": [
+    "founding window before 1980 (thin coverage)",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "38",
+   "b": "32",
+   "source": "Systems Ecology",
+   "target": "Resilience Thinking",
+   "forward": {
+    "founding": {
+     "reach": 0.015037593984962405,
+     "low": 0.006267448195603285,
+     "flow": 2,
+     "n": 133,
+     "from": 1973,
+     "to": 2004
+    },
+    "sustained": {
+     "reach": 0.006157189424121695,
+     "low": 0.004947136609916154,
+     "flow": 34,
+     "n": 5522
+    },
+    "onset": 2004,
+    "top_work_dependence": 0.6666666666666667,
+    "founding_without_top": 0.007518796992481203,
+    "sustained_without_top": 0.0021731256791017745
+   },
+   "overlap": 0.0004966887417218543,
+   "cocite_share": 0.018178291351456204,
+   "top_work": "The strategy of ecosystem development",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.009900990099009901,
+     "low": 0.002966099367357047,
+     "flow": 1,
+     "n": 101,
+     "from": 1953,
+     "to": 1982
+    },
+    "sustained": {
+     "reach": 0.018115942028985508,
+     "low": 0.015137351908068789,
+     "flow": 50,
+     "n": 2760
+    },
+    "onset": 2003
+   },
+   "rel": 89,
+   "type": "Evolution",
+   "strength": 6,
+   "year": 1966,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.015037593984962405,
+    "low": 0.006267448195603285,
+    "background_percentile": 73.33333333333333,
+    "relationship_percentile": 20.33898305084746,
+    "measured_strength": 5.0
+   },
+   "diff": -1.0,
+   "flags": [
+    "founding window rests on fewer than 5 citing works",
+    "founding window before 1980 (thin coverage)",
+    "67% of citing works cite only The strategy of ecosystem development",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "8",
+   "b": "28",
+   "source": "Chaos Theory",
+   "target": "Self-Organised Criticality",
+   "forward": {
+    "founding": {
+     "reach": 0.10818307905686546,
+     "low": 0.09423848288546048,
+     "flow": 78,
+     "n": 721,
+     "from": 1987,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.0381328073635766,
+     "low": 0.033926074997024595,
+     "flow": 116,
+     "n": 3042
+    },
+    "onset": 1986,
+    "top_work_dependence": 0.6542857142857144,
+    "founding_without_top": 0.013869625520110958,
+    "sustained_without_top": 0.018080210387902695
+   },
+   "overlap": 0.03997481901164621,
+   "cocite_share": 0.11897831897831898,
+   "top_work": "The Fractal Geometry of Nature",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 623,
+     "from": 1975,
+     "to": 1984
+    },
+    "sustained": {
+     "reach": 0.0036868358273693344,
+     "low": 0.0032790194044171606,
+     "flow": 119,
+     "n": 32277
+    },
+    "onset": 1989
+   },
+   "rel": 90,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 1987,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.10818307905686546,
+    "low": 0.09423848288546048,
+    "background_percentile": 100.0,
+    "relationship_percentile": 86.4406779661017,
+    "measured_strength": 7.0
+   },
+   "diff": 1.0,
+   "flags": [
+    "65% of citing works cite only The Fractal Geometry of Nature"
+   ]
+  },
+  {
+   "a": "24",
+   "b": "8",
+   "source": "Catastrophe Theory",
+   "target": "Chaos Theory",
+   "forward": {
+    "founding": {
+     "reach": 0.009630818619582664,
+     "low": 0.005748883497046568,
+     "flow": 6,
+     "n": 623,
+     "from": 1975,
+     "to": 1984
+    },
+    "sustained": {
+     "reach": 0.0017969451931716084,
+     "low": 0.0015191198769853467,
+     "flow": 58,
+     "n": 32277
+    },
+    "onset": 1982,
+    "top_work_dependence": 0.3207547169811321,
+    "founding_without_top": 0.008025682182985553,
+    "sustained_without_top": 0.001270254360690275
+   },
+   "overlap": 0.0024607759297718985,
+   "cocite_share": 0.008449946867758332,
+   "top_work": "Structural Stability and Morphogenesis: An Outline of a General Theory of Models",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.005934718100890208,
+     "low": 0.002469619314006317,
+     "flow": 2,
+     "n": 337,
+     "from": 1970,
+     "to": 1979
+    },
+    "sustained": {
+     "reach": 0.007808687164470474,
+     "low": 0.005680797574311176,
+     "flow": 16,
+     "n": 2049
+    },
+    "onset": 1978
+   },
+   "rel": 94,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 1971,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.009630818619582664,
+    "low": 0.005748883497046568,
+    "background_percentile": 73.33333333333333,
+    "relationship_percentile": 18.64406779661017,
+    "measured_strength": 5.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "founding window before 1980 (thin coverage)",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "27",
+   "b": "39",
+   "source": "Artificial Life",
+   "target": "Basal Cognition & Diverse Intelligence",
+   "forward": {
+    "founding": {
+     "reach": 0.022099447513812154,
+     "low": 0.01180890131492231,
+     "flow": 4,
+     "n": 181,
+     "from": 2020,
+     "to": 2024
+    },
+    "sustained": {
+     "reach": 0.020080321285140562,
+     "low": 0.011442354580837954,
+     "flow": 5,
+     "n": 249
+    },
+    "onset": null,
+    "top_work_dependence": 0.16666666666666663,
+    "founding_without_top": 0.016574585635359115,
+    "sustained_without_top": 0.01606425702811245
+   },
+   "overlap": 0.05622489959839357,
+   "cocite_share": 0.05333333333333334,
+   "top_work": "Flocks, herds and schools: A distributed behavioral model",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 491,
+     "from": 1987,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.007263922518159807,
+     "low": 0.0057553691083954,
+     "flow": 30,
+     "n": 4130
+    },
+    "onset": 2018
+   },
+   "rel": 95,
+   "type": "Application",
+   "strength": 6,
+   "year": 2020,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.022099447513812154,
+    "low": 0.01180890131492231,
+    "background_percentile": 80.0,
+    "relationship_percentile": 30.508474576271187,
+    "measured_strength": 5.0
+   },
+   "diff": -1.0,
+   "flags": [
+    "founding window rests on fewer than 5 citing works"
+   ]
+  },
+  {
+   "a": "12",
+   "b": "39",
+   "source": "Free Energy Principle & Active Inference",
+   "target": "Basal Cognition & Diverse Intelligence",
+   "forward": {
+    "founding": {
+     "reach": 0.10204081632653061,
+     "low": 0.07984714538529092,
+     "flow": 25,
+     "n": 245,
+     "from": 2015,
+     "to": 2024
+    },
+    "sustained": {
+     "reach": 0.10040160642570281,
+     "low": 0.07855096245044137,
+     "flow": 25,
+     "n": 249
+    },
+    "onset": 2014,
+    "top_work_dependence": 0.24,
+    "founding_without_top": 0.07755102040816327,
+    "sustained_without_top": 0.07630522088353414
+   },
+   "overlap": 0.060240963855421686,
+   "cocite_share": 0.10583333333333333,
+   "top_work": "The free-energy principle: a unified brain theory?",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 107,
+     "from": 2005,
+     "to": 2014
+    },
+    "sustained": {
+     "reach": 0.015931372549019607,
+     "low": 0.012418137503162209,
+     "flow": 26,
+     "n": 1632
+    },
+    "onset": 2018
+   },
+   "rel": 96,
+   "type": "Application",
+   "strength": 7,
+   "year": 2015,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.10204081632653061,
+    "low": 0.07984714538529092,
+    "background_percentile": 100.0,
+    "relationship_percentile": 83.05084745762711,
+    "measured_strength": 7.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "29",
+   "b": "39",
+   "source": "Autopoiesis & Enactivism",
+   "target": "Basal Cognition & Diverse Intelligence",
+   "forward": {
+    "founding": {
+     "reach": 0.16326530612244897,
+     "low": 0.13526257386143672,
+     "flow": 40,
+     "n": 245,
+     "from": 2015,
+     "to": 2024
+    },
+    "sustained": {
+     "reach": 0.17269076305220885,
+     "low": 0.14416254228607356,
+     "flow": 43,
+     "n": 249
+    },
+    "onset": 2014,
+    "top_work_dependence": 0.0,
+    "founding_without_top": 0.16326530612244897,
+    "sustained_without_top": 0.17269076305220885
+   },
+   "overlap": 0.08835341365461848,
+   "cocite_share": 0.215,
+   "top_work": "The Embodied Mind: Cognitive Science and Human Experience",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.7077525045389076e-18,
+     "flow": 0,
+     "n": 104,
+     "from": 1972,
+     "to": 1988
+    },
+    "sustained": {
+     "reach": 0.006872370266479663,
+     "low": 0.005727052188445917,
+     "flow": 49,
+     "n": 7130
+    },
+    "onset": 2008
+   },
+   "rel": 97,
+   "type": "Foundation",
+   "strength": 7,
+   "year": 2005,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.17269076305220885,
+    "low": 0.14416254228607356,
+    "background_percentile": 100.0,
+    "relationship_percentile": 94.91525423728814,
+    "measured_strength": 8.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "40",
+   "b": "41",
+   "source": "Symbiogenesis & Holobiont Biology",
+   "target": "Gaia Theory",
+   "forward": {
+    "founding": {
+     "reach": 0.009009009009009009,
+     "low": 0.0026984928518844387,
+     "flow": 1,
+     "n": 111,
+     "from": 1974,
+     "to": 1993
+    },
+    "sustained": {
+     "reach": 0.01904761904761905,
+     "low": 0.013875152513914758,
+     "flow": 16,
+     "n": 840
+    },
+    "onset": 2016,
+    "top_work_dependence": 0.05882352941176472,
+    "founding_without_top": 0.009009009009009009,
+    "sustained_without_top": 0.017857142857142856
+   },
+   "overlap": 0.026915113871635612,
+   "cocite_share": 0.023869653767820773,
+   "top_work": "Animals in a bacterial world, a new imperative for the life sciences",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.706964206168848e-18,
+     "flow": 0,
+     "n": 101,
+     "from": 1967,
+     "to": 1990
+    },
+    "sustained": {
+     "reach": 0.01320559295701709,
+     "low": 0.011049783089501327,
+     "flow": 51,
+     "n": 3862
+    },
+    "onset": 2004
+   },
+   "rel": 98,
+   "type": "Foundation",
+   "strength": 7,
+   "year": 1974,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.01904761904761905,
+    "low": 0.013875152513914758,
+    "background_percentile": 80.0,
+    "relationship_percentile": 33.05084745762712,
+    "measured_strength": 5.0
+   },
+   "diff": -2.0,
+   "flags": [
+    "founding window before 1980 (thin coverage)"
+   ]
+  },
+  {
+   "a": "1",
+   "b": "41",
+   "source": "Cybernetics",
+   "target": "Gaia Theory",
+   "forward": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 111,
+     "from": 1974,
+     "to": 1993
+    },
+    "sustained": {
+     "reach": 0.02142857142857143,
+     "low": 0.01589762861165774,
+     "flow": 18,
+     "n": 840
+    },
+    "onset": 2006,
+    "top_work_dependence": 0.0,
+    "founding_without_top": 0.0,
+    "sustained_without_top": 0.02142857142857143
+   },
+   "overlap": 0.04623878536922015,
+   "cocite_share": 0.04073319755600815,
+   "top_work": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 106,
+     "from": 1943,
+     "to": 1952
+    },
+    "sustained": {
+     "reach": 0.0025819265143992055,
+     "low": 0.0021041022766045184,
+     "flow": 39,
+     "n": 15105
+    },
+    "onset": 1986
+   },
+   "rel": 99,
+   "type": "Foundation",
+   "strength": 7,
+   "year": 1974,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.02142857142857143,
+    "low": 0.01589762861165774,
+    "background_percentile": 80.0,
+    "relationship_percentile": 34.74576271186441,
+    "measured_strength": 5.0
+   },
+   "diff": -2.0,
+   "flags": [
+    "founding window before 1980 (thin coverage)"
+   ]
+  },
+  {
+   "a": "29",
+   "b": "41",
+   "source": "Autopoiesis & Enactivism",
+   "target": "Gaia Theory",
+   "forward": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 125,
+     "from": 1987,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.03571428571428571,
+     "low": 0.02837235202582921,
+     "flow": 30,
+     "n": 840
+    },
+    "onset": 2006,
+    "top_work_dependence": 0.02941176470588236,
+    "founding_without_top": 0.0,
+    "sustained_without_top": 0.034523809523809526
+   },
+   "overlap": 0.037267080745341616,
+   "cocite_share": 0.04659877800407332,
+   "top_work": "The Embodied Mind: Cognitive Science and Human Experience",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.009615384615384616,
+     "low": 0.002880405379336142,
+     "flow": 1,
+     "n": 104,
+     "from": 1972,
+     "to": 1988
+    },
+    "sustained": {
+     "reach": 0.0061711079943899015,
+     "low": 0.005090924001839243,
+     "flow": 44,
+     "n": 7130
+    },
+    "onset": 1990
+   },
+   "rel": 101,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 1987,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.03571428571428571,
+    "low": 0.02837235202582921,
+    "background_percentile": 93.33333333333333,
+    "relationship_percentile": 59.32203389830508,
+    "measured_strength": 6.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "32",
+   "b": "43",
+   "source": "Resilience Thinking",
+   "target": "Planetary Boundaries & Tipping Points",
+   "forward": {
+    "founding": {
+     "reach": 0.06749156355455568,
+     "low": 0.057486319179746684,
+     "flow": 60,
+     "n": 889,
+     "from": 2009,
+     "to": 2018
+    },
+    "sustained": {
+     "reach": 0.04549983394221189,
+     "low": 0.04087532864828601,
+     "flow": 137,
+     "n": 3011
+    },
+    "onset": 2008,
+    "top_work_dependence": 0.0714285714285714,
+    "founding_without_top": 0.06749156355455568,
+    "sustained_without_top": 0.042178678180006646
+   },
+   "overlap": 0.02877697841726619,
+   "cocite_share": 0.06683637040946201,
+   "top_work": "Resilience and stability of ecological systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.007518796992481203,
+     "low": 0.0022515817713046828,
+     "flow": 1,
+     "n": 133,
+     "from": 1973,
+     "to": 2004
+    },
+    "sustained": {
+     "reach": 0.0646504889532778,
+     "low": 0.06053751174713511,
+     "flow": 357,
+     "n": 5522
+    },
+    "onset": 2008
+   },
+   "rel": 106,
+   "type": "Synthesis",
+   "strength": 7,
+   "year": 2009,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.06749156355455568,
+    "low": 0.057486319179746684,
+    "background_percentile": 100.0,
+    "relationship_percentile": 77.96610169491525,
+    "measured_strength": 7.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "6",
+   "b": "43",
+   "source": "System Dynamics",
+   "target": "Planetary Boundaries & Tipping Points",
+   "forward": {
+    "founding": {
+     "reach": 0.031496062992125984,
+     "low": 0.02481014756562488,
+     "flow": 28,
+     "n": 889,
+     "from": 2009,
+     "to": 2018
+    },
+    "sustained": {
+     "reach": 0.01195616074393889,
+     "low": 0.00967050153476922,
+     "flow": 36,
+     "n": 3011
+    },
+    "onset": 2010,
+    "top_work_dependence": 0.02631578947368418,
+    "founding_without_top": 0.030371203599550055,
+    "sustained_without_top": 0.011624045167718366
+   },
+   "overlap": 0.016023544800523218,
+   "cocite_share": 0.018160370036941608,
+   "top_work": "Business Dynamics: Systems Thinking and Modeling for a Complex World",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 105,
+     "from": 1956,
+     "to": 1979
+    },
+    "sustained": {
+     "reach": 0.00719264422363933,
+     "low": 0.006318201582226129,
+     "flow": 97,
+     "n": 13486
+    },
+    "onset": 2010
+   },
+   "rel": 108,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 2009,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.031496062992125984,
+    "low": 0.02481014756562488,
+    "background_percentile": 86.66666666666667,
+    "relationship_percentile": 54.23728813559322,
+    "measured_strength": 6.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "41",
+   "b": "45",
+   "source": "Gaia Theory",
+   "target": "Actor-Network Theory",
+   "forward": {
+    "founding": {
+     "reach": 0.0003053435114503817,
+     "low": 0.0001269399683621967,
+     "flow": 2,
+     "n": 6550,
+     "from": 2011,
+     "to": 2020
+    },
+    "sustained": {
+     "reach": 0.00042122999157540015,
+     "low": 0.0002242885891557083,
+     "flow": 4,
+     "n": 9496
+    },
+    "onset": 2008,
+    "top_work_dependence": 0.0,
+    "founding_without_top": 0.0003053435114503817,
+    "sustained_without_top": 0.00042122999157540015
+   },
+   "overlap": 0.006781475863299724,
+   "cocite_share": 0.0067202211280988165,
+   "top_work": "Oceanic phytoplankton, atmospheric sulphur, cloud albedo and climate",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 112,
+     "from": 1972,
+     "to": 1993
+    },
+    "sustained": {
+     "reach": 0.011904761904761904,
+     "low": 0.007972285104216036,
+     "flow": 10,
+     "n": 840
+    },
+    "onset": 2015
+   },
+   "rel": 112,
+   "type": "Foundation",
+   "strength": 4,
+   "year": 2011,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.00042122999157540015,
+    "low": 0.0002242885891557083,
+    "background_percentile": 30.0,
+    "relationship_percentile": 1.694915254237288,
+    "measured_strength": 4.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "40",
+   "b": "46",
+   "source": "Symbiogenesis & Holobiont Biology",
+   "target": "More-than-Human Anthropology",
+   "forward": {
+    "founding": {
+     "reach": 0.004136504653567736,
+     "low": 0.002203859495149469,
+     "flow": 4,
+     "n": 967,
+     "from": 2008,
+     "to": 2017
+    },
+    "sustained": {
+     "reach": 0.002273919888053175,
+     "low": 0.0015970816536205875,
+     "flow": 13,
+     "n": 5717
+    },
+    "onset": 2014,
+    "top_work_dependence": 0.46153846153846156,
+    "founding_without_top": 0.001034126163391934,
+    "sustained_without_top": 0.0012244184012594017
+   },
+   "overlap": 0.009358752166377816,
+   "cocite_share": 0.0033976895710916576,
+   "top_work": "Animals in a bacterial world, a new imperative for the life sciences",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.706964206168848e-18,
+     "flow": 0,
+     "n": 101,
+     "from": 1967,
+     "to": 1990
+    },
+    "sustained": {
+     "reach": 0.007767995857068877,
+     "low": 0.00615504446323222,
+     "flow": 30,
+     "n": 3862
+    },
+    "onset": 2016
+   },
+   "rel": 113,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 2008,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.004136504653567736,
+    "low": 0.002203859495149469,
+    "background_percentile": 56.666666666666664,
+    "relationship_percentile": 8.47457627118644,
+    "measured_strength": 4.0
+   },
+   "diff": -1.0,
+   "flags": [
+    "founding window rests on fewer than 5 citing works",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "38",
+   "b": "44",
+   "source": "Systems Ecology",
+   "target": "Ecological Anthropology",
+   "forward": {
+    "founding": {
+     "reach": 0.036036036036036036,
+     "low": 0.01930040159480255,
+     "flow": 4,
+     "n": 111,
+     "from": 1963,
+     "to": 1980
+    },
+    "sustained": {
+     "reach": 0.003683241252302026,
+     "low": 0.0015321167003081479,
+     "flow": 2,
+     "n": 543
+    },
+    "onset": 2000,
+    "top_work_dependence": 0.25,
+    "founding_without_top": 0.036036036036036036,
+    "sustained_without_top": 0.001841620626151013
+   },
+   "overlap": 0.00658513640639699,
+   "cocite_share": 0.020721290730781397,
+   "top_work": "The strategy of ecosystem development",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.009900990099009901,
+     "low": 0.002966099367357047,
+     "flow": 1,
+     "n": 101,
+     "from": 1953,
+     "to": 1982
+    },
+    "sustained": {
+     "reach": 0.0010869565217391304,
+     "low": 0.0005270551684332074,
+     "flow": 3,
+     "n": 2760
+    },
+    "onset": null
+   },
+   "rel": 114,
+   "type": "Application",
+   "strength": 7,
+   "year": 1963,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.036036036036036036,
+    "low": 0.01930040159480255,
+    "background_percentile": 80.0,
+    "relationship_percentile": 40.67796610169492,
+    "measured_strength": 6.0
+   },
+   "diff": -1.0,
+   "flags": [
+    "founding window rests on fewer than 5 citing works",
+    "founding window before 1980 (thin coverage)"
+   ]
+  },
+  {
+   "a": "1",
+   "b": "44",
+   "source": "Cybernetics",
+   "target": "Ecological Anthropology",
+   "forward": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 103,
+     "from": 1968,
+     "to": 1980
+    },
+    "sustained": {
+     "reach": 0.0055248618784530384,
+     "low": 0.002680959151233768,
+     "flow": 3,
+     "n": 543
+    },
+    "onset": 1999,
+    "top_work_dependence": 0.0,
+    "founding_without_top": 0.0,
+    "sustained_without_top": 0.0055248618784530384
+   },
+   "overlap": 0.008466603951081843,
+   "cocite_share": 0.025150268902246125,
+   "top_work": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 106,
+     "from": 1943,
+     "to": 1952
+    },
+    "sustained": {
+     "reach": 0.000529625951671632,
+     "low": 0.00033795779405631344,
+     "flow": 8,
+     "n": 15105
+    },
+    "onset": 1982
+   },
+   "rel": 115,
+   "type": "Application",
+   "strength": 6,
+   "year": 1968,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.0055248618784530384,
+    "low": 0.002680959151233768,
+    "background_percentile": 56.666666666666664,
+    "relationship_percentile": 11.016949152542372,
+    "measured_strength": 4.0
+   },
+   "diff": -2.0,
+   "flags": [
+    "founding window before 1980 (thin coverage)",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "44",
+   "b": "46",
+   "source": "Ecological Anthropology",
+   "target": "More-than-Human Anthropology",
+   "forward": {
+    "founding": {
+     "reach": 0.009615384615384616,
+     "low": 0.002880405379336142,
+     "flow": 1,
+     "n": 104,
+     "from": 2000,
+     "to": 2011
+    },
+    "sustained": {
+     "reach": 0.004722756690571978,
+     "low": 0.0036944148307902144,
+     "flow": 27,
+     "n": 5717
+    },
+    "onset": 2012,
+    "top_work_dependence": 0.1785714285714286,
+    "founding_without_top": 0.009615384615384616,
+    "sustained_without_top": 0.0038481721182438344
+   },
+   "overlap": 0.008318890814558059,
+   "cocite_share": 0.015269616660670744,
+   "top_work": "Agricultural Involution: The Processes of Ecological Change in Indonesia",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 111,
+     "from": 1963,
+     "to": 1980
+    },
+    "sustained": {
+     "reach": 0.03867403314917127,
+     "low": 0.029385585708494453,
+     "flow": 21,
+     "n": 543
+    },
+    "onset": 2004
+   },
+   "rel": 116,
+   "type": "Critique",
+   "strength": 5,
+   "year": 1992,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.004722756690571978,
+    "low": 0.0036944148307902144,
+    "background_percentile": 63.333333333333336,
+    "relationship_percentile": 16.101694915254235,
+    "measured_strength": 5.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "critique: not interpretable by citation alone",
+    "inside the background (<= 75th percentile)",
+    "reverse direction cited more (3.9% against 0.5%)"
+   ]
+  },
+  {
+   "a": "11",
+   "b": "45",
+   "source": "Agent-Based Modelling",
+   "target": "Actor-Network Theory",
+   "forward": {
+    "founding": {
+     "reach": 0.0004580152671755725,
+     "low": 0.00022206386234306484,
+     "flow": 3,
+     "n": 6550,
+     "from": 2011,
+     "to": 2020
+    },
+    "sustained": {
+     "reach": 0.0003159224936815501,
+     "low": 0.00015316802064690462,
+     "flow": 3,
+     "n": 9496
+    },
+    "onset": 2016,
+    "top_work_dependence": 0.4,
+    "founding_without_top": 0.0003053435114503817,
+    "sustained_without_top": 0.00021061499578770007
+   },
+   "overlap": 0.007049165700008923,
+   "cocite_share": 0.0032132676859289973,
+   "top_work": "Dynamic models of segregation",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 2.1620966351843817e-19,
+     "flow": 0,
+     "n": 563,
+     "from": 1990,
+     "to": 1999
+    },
+    "sustained": {
+     "reach": 0.000985742793258481,
+     "low": 0.0008072683737559922,
+     "flow": 41,
+     "n": 41593
+    },
+    "onset": 2008
+   },
+   "rel": 118,
+   "type": "Critique",
+   "strength": 4,
+   "year": 2011,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.0004580152671755725,
+    "low": 0.00022206386234306484,
+    "background_percentile": 30.0,
+    "relationship_percentile": 1.694915254237288,
+    "measured_strength": 4.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "critique: not interpretable by citation alone",
+    "founding window rests on fewer than 5 citing works",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "1",
+   "b": "46",
+   "source": "Cybernetics",
+   "target": "More-than-Human Anthropology",
+   "forward": {
+    "founding": {
+     "reach": 0.019230769230769232,
+     "low": 0.008020929045722342,
+     "flow": 2,
+     "n": 104,
+     "from": 2000,
+     "to": 2011
+    },
+    "sustained": {
+     "reach": 0.005772258177365751,
+     "low": 0.004622513509865744,
+     "flow": 33,
+     "n": 5717
+    },
+    "onset": 2012,
+    "top_work_dependence": 0.0,
+    "founding_without_top": 0.019230769230769232,
+    "sustained_without_top": 0.005772258177365751
+   },
+   "overlap": 0.011785095320623917,
+   "cocite_share": 0.019027061598113282,
+   "top_work": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 106,
+     "from": 1943,
+     "to": 1952
+    },
+    "sustained": {
+     "reach": 0.0023833167825223437,
+     "low": 0.0019261087201102134,
+     "flow": 36,
+     "n": 15105
+    },
+    "onset": 2013
+   },
+   "rel": 119,
+   "type": "Synthesis",
+   "strength": 5,
+   "year": 2000,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.019230769230769232,
+    "low": 0.008020929045722342,
+    "background_percentile": 75.0,
+    "relationship_percentile": 22.88135593220339,
+    "measured_strength": 5.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "founding window rests on fewer than 5 citing works",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "29",
+   "b": "46",
+   "source": "Autopoiesis & Enactivism",
+   "target": "More-than-Human Anthropology",
+   "forward": {
+    "founding": {
+     "reach": 0.0047384382107657315,
+     "low": 0.003671319978519596,
+     "flow": 25,
+     "n": 5276,
+     "from": 2016,
+     "to": 2024
+    },
+    "sustained": {
+     "reach": 0.00454783977610635,
+     "low": 0.0035409985406992094,
+     "flow": 26,
+     "n": 5717
+    },
+    "onset": 2017,
+    "top_work_dependence": 0.2222222222222222,
+    "founding_without_top": 0.003601213040181956,
+    "sustained_without_top": 0.0034983382893125766
+   },
+   "overlap": 0.01386481802426343,
+   "cocite_share": 0.023104289083423272,
+   "top_work": "The Embodied Mind: Cognitive Science and Human Experience",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.7077525045389076e-18,
+     "flow": 0,
+     "n": 104,
+     "from": 1972,
+     "to": 1988
+    },
+    "sustained": {
+     "reach": 0.008695652173913044,
+     "low": 0.007395264729212262,
+     "flow": 62,
+     "n": 7130
+    },
+    "onset": 2014
+   },
+   "rel": 120,
+   "type": "Critique",
+   "strength": 4,
+   "year": 2016,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.0047384382107657315,
+    "low": 0.003671319978519596,
+    "background_percentile": 63.333333333333336,
+    "relationship_percentile": 16.101694915254235,
+    "measured_strength": 5.0
+   },
+   "diff": 1.0,
+   "flags": [
+    "critique: not interpretable by citation alone",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "45",
+   "b": "46",
+   "source": "Actor-Network Theory",
+   "target": "More-than-Human Anthropology",
+   "forward": {
+    "founding": {
+     "reach": 0.11272321428571429,
+     "low": 0.10350109265810775,
+     "flow": 202,
+     "n": 1792,
+     "from": 2010,
+     "to": 2019
+    },
+    "sustained": {
+     "reach": 0.07906244533846422,
+     "low": 0.07460869536541745,
+     "flow": 452,
+     "n": 5717
+    },
+    "onset": 2005,
+    "top_work_dependence": 0.3377192982456141,
+    "founding_without_top": 0.08091517857142858,
+    "sustained_without_top": 0.05212524051075739
+   },
+   "overlap": 0.027383015597920276,
+   "cocite_share": 0.1612103769436783,
+   "top_work": "Reassembling the Social: An Introduction to Actor-Network-Theory",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.7072320429172247e-18,
+     "flow": 0,
+     "n": 102,
+     "from": 1986,
+     "to": 1998
+    },
+    "sustained": {
+     "reach": 0.015690817186183655,
+     "low": 0.014138122548304476,
+     "flow": 149,
+     "n": 9496
+    },
+    "onset": 2006
+   },
+   "rel": 122,
+   "type": "Foundation",
+   "strength": 7,
+   "year": 2010,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.11272321428571429,
+    "low": 0.10350109265810775,
+    "background_percentile": 100.0,
+    "relationship_percentile": 89.83050847457628,
+    "measured_strength": 8.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "17",
+   "b": "47",
+   "source": "Dissipative Structures & Synergetics",
+   "target": "Assemblage Theory & New Materialism",
+   "forward": {
+    "founding": {
+     "reach": 0.007874015748031496,
+     "low": 0.002358091419761689,
+     "flow": 1,
+     "n": 127,
+     "from": 1997,
+     "to": 2011
+    },
+    "sustained": {
+     "reach": 0.000671591672263264,
+     "low": 0.000325625828072143,
+     "flow": 3,
+     "n": 4467
+    },
+    "onset": null
+   },
+   "overlap": 0.005980066445182724,
+   "cocite_share": 0.008959136167132882,
+   "top_work": "Swarm Intelligence: From Natural to Artificial Systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 108,
+     "from": 1967,
+     "to": 1976
+    },
+    "sustained": {
+     "reach": 0.0006138735420503376,
+     "low": 0.00029763790584554913,
+     "flow": 3,
+     "n": 4887
+    },
+    "onset": null
+   },
+   "rel": 123,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 1997,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.007874015748031496,
+    "low": 0.002358091419761689,
+    "background_percentile": 56.666666666666664,
+    "relationship_percentile": 9.322033898305085,
+    "measured_strength": 4.0
+   },
+   "diff": -1.0,
+   "flags": [
+    "founding window rests on fewer than 5 citing works",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "7",
+   "b": "47",
+   "source": "Complexity Science",
+   "target": "Assemblage Theory & New Materialism",
+   "forward": {
+    "founding": {
+     "reach": 0.023622047244094488,
+     "low": 0.011497945921588428,
+     "flow": 3,
+     "n": 127,
+     "from": 2002,
+     "to": 2011
+    },
+    "sustained": {
+     "reach": 0.0024625027982986343,
+     "low": 0.0016777344005542,
+     "flow": 11,
+     "n": 4467
+    },
+    "onset": 2010,
+    "top_work_dependence": 0.6666666666666667,
+    "founding_without_top": 0.015748031496062992,
+    "sustained_without_top": 0.000671591672263264
+   },
+   "overlap": 0.007530454042081949,
+   "cocite_share": 0.012969229866395414,
+   "top_work": "The Death and Life of Great American Cities",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 134,
+     "from": 1972,
+     "to": 1993
+    },
+    "sustained": {
+     "reach": 0.00937978560490046,
+     "low": 0.007818088326186865,
+     "flow": 49,
+     "n": 5224
+    },
+    "onset": 2003
+   },
+   "rel": 125,
+   "type": "Application",
+   "strength": 4,
+   "year": 2002,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.023622047244094488,
+    "low": 0.011497945921588428,
+    "background_percentile": 80.0,
+    "relationship_percentile": 29.66101694915254,
+    "measured_strength": 5.0
+   },
+   "diff": 1.0,
+   "flags": [
+    "founding window rests on fewer than 5 citing works",
+    "67% of citing works cite only The Death and Life of Great American Cit"
+   ]
+  },
+  {
+   "a": "45",
+   "b": "47",
+   "source": "Actor-Network Theory",
+   "target": "Assemblage Theory & New Materialism",
+   "forward": {
+    "founding": {
+     "reach": 0.14432989690721648,
+     "low": 0.11992274091597924,
+     "flow": 42,
+     "n": 291,
+     "from": 2004,
+     "to": 2013
+    },
+    "sustained": {
+     "reach": 0.08529214237743452,
+     "low": 0.08008739225123453,
+     "flow": 381,
+     "n": 4467
+    },
+    "onset": 2006,
+    "top_work_dependence": 0.4378238341968912,
+    "founding_without_top": 0.0859106529209622,
+    "sustained_without_top": 0.04768300873069174
+   },
+   "overlap": 0.058693244739756366,
+   "cocite_share": 0.1793783376694509,
+   "top_work": "Reassembling the Social: An Introduction to Actor-Network-Theory",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.029411764705882353,
+     "low": 0.014330248888226293,
+     "flow": 3,
+     "n": 102,
+     "from": 1986,
+     "to": 1998
+    },
+    "sustained": {
+     "reach": 0.05918281381634372,
+     "low": 0.05615501676107853,
+     "flow": 562,
+     "n": 9496
+    },
+    "onset": 1996
+   },
+   "rel": 126,
+   "type": "Foundation",
+   "strength": 7,
+   "year": 2004,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.14432989690721648,
+    "low": 0.11992274091597924,
+    "background_percentile": 100.0,
+    "relationship_percentile": 93.22033898305084,
+    "measured_strength": 8.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "1",
+   "b": "48",
+   "source": "Cybernetics",
+   "target": "Complex Thought & Critical Complexity",
+   "forward": {
+    "founding": {
+     "reach": 0.019417475728155338,
+     "low": 0.008099064558843573,
+     "flow": 2,
+     "n": 103,
+     "from": 1977,
+     "to": 2001
+    },
+    "sustained": {
+     "reach": 0.009770266701874836,
+     "low": 0.00792378996122481,
+     "flow": 37,
+     "n": 3787
+    },
+    "onset": 2007,
+    "top_work_dependence": 0.022222222222222254,
+    "founding_without_top": 0.019417475728155338,
+    "sustained_without_top": 0.009506205439662001
+   },
+   "overlap": 0.005274725274725275,
+   "cocite_share": 0.08031534860803154,
+   "top_work": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 106,
+     "from": 1943,
+     "to": 1952
+    },
+    "sustained": {
+     "reach": 0.0025157232704402514,
+     "low": 0.0020446804342197466,
+     "flow": 38,
+     "n": 15105
+    },
+    "onset": 2005
+   },
+   "rel": 127,
+   "type": "Synthesis",
+   "strength": 7,
+   "year": 1968,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.019417475728155338,
+    "low": 0.008099064558843573,
+    "background_percentile": 76.66666666666667,
+    "relationship_percentile": 23.728813559322035,
+    "measured_strength": 5.0
+   },
+   "diff": -2.0,
+   "flags": [
+    "founding window rests on fewer than 5 citing works",
+    "founding window before 1980 (thin coverage)"
+   ]
+  },
+  {
+   "a": "13",
+   "b": "48",
+   "source": "Second-order Cybernetics",
+   "target": "Complex Thought & Critical Complexity",
+   "forward": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 103,
+     "from": 1977,
+     "to": 2001
+    },
+    "sustained": {
+     "reach": 0.0005281225244256667,
+     "low": 0.00021956392434468845,
+     "flow": 2,
+     "n": 3787
+    },
+    "onset": null,
+    "top_work_dependence": 0.25,
+    "founding_without_top": 0.0,
+    "sustained_without_top": 0.0005281225244256667
+   },
+   "overlap": 0.00043956043956043956,
+   "cocite_share": 0.013303769401330377,
+   "top_work": "Laws of Form",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 112,
+     "from": 1968,
+     "to": 1994
+    },
+    "sustained": {
+     "reach": 0.008639308855291577,
+     "low": 0.005519124142123755,
+     "flow": 8,
+     "n": 926
+    },
+    "onset": 2015
+   },
+   "rel": 128,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 1972,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.0005281225244256667,
+    "low": 0.00021956392434468845,
+    "background_percentile": 30.0,
+    "relationship_percentile": 0.847457627118644,
+    "measured_strength": 4.0
+   },
+   "diff": -2.0,
+   "flags": [
+    "founding window before 1980 (thin coverage)",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "17",
+   "b": "48",
+   "source": "Dissipative Structures & Synergetics",
+   "target": "Complex Thought & Critical Complexity",
+   "forward": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 103,
+     "from": 1977,
+     "to": 2001
+    },
+    "sustained": {
+     "reach": 0.005809347768682334,
+     "low": 0.004426782780950929,
+     "flow": 22,
+     "n": 3787
+    },
+    "onset": 2004,
+    "top_work_dependence": 0.0,
+    "founding_without_top": 0.0,
+    "sustained_without_top": 0.005809347768682334
+   },
+   "overlap": 0.0013186813186813187,
+   "cocite_share": 0.08056171470805618,
+   "top_work": "Swarm Intelligence: From Natural to Artificial Systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 108,
+     "from": 1967,
+     "to": 1976
+    },
+    "sustained": {
+     "reach": 0.0024554941682013503,
+     "low": 0.0017002061269762786,
+     "flow": 12,
+     "n": 4887
+    },
+    "onset": 2007
+   },
+   "rel": 129,
+   "type": "Synthesis",
+   "strength": 6,
+   "year": 1977,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.005809347768682334,
+    "low": 0.004426782780950929,
+    "background_percentile": 70.0,
+    "relationship_percentile": 16.101694915254235,
+    "measured_strength": 5.0
+   },
+   "diff": -1.0,
+   "flags": [
+    "founding window before 1980 (thin coverage)",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "7",
+   "b": "48",
+   "source": "Complexity Science",
+   "target": "Complex Thought & Critical Complexity",
+   "forward": {
+    "founding": {
+     "reach": 0.009485094850948509,
+     "low": 0.006753049486744327,
+     "flow": 14,
+     "n": 1476,
+     "from": 2005,
+     "to": 2014
+    },
+    "sustained": {
+     "reach": 0.009506205439662001,
+     "low": 0.007687277832352252,
+     "flow": 36,
+     "n": 3787
+    },
+    "onset": 2007,
+    "top_work_dependence": 0.04761904761904767,
+    "founding_without_top": 0.009485094850948509,
+    "sustained_without_top": 0.008978082915236335
+   },
+   "overlap": 0.008791208791208791,
+   "cocite_share": 0.08770633160877063,
+   "top_work": "The Death and Life of Great American Cities",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 134,
+     "from": 1972,
+     "to": 1993
+    },
+    "sustained": {
+     "reach": 0.019525267993874426,
+     "low": 0.01721863384759863,
+     "flow": 102,
+     "n": 5224
+    },
+    "onset": 1999
+   },
+   "rel": 131,
+   "type": "Critique",
+   "strength": 7,
+   "year": 2005,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.009506205439662001,
+    "low": 0.007687277832352252,
+    "background_percentile": 73.33333333333333,
+    "relationship_percentile": 22.033898305084744,
+    "measured_strength": 5.0
+   },
+   "diff": -2.0,
+   "flags": [
+    "critique: not interpretable by citation alone",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "48",
+   "b": "49",
+   "source": "Complex Thought & Critical Complexity",
+   "target": "Complexity Sociology",
+   "forward": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 103,
+     "from": 2005,
+     "to": 2022
+    },
+    "sustained": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 100
+    },
+    "onset": null
+   },
+   "overlap": 0.037037037037037035,
+   "cocite_share": 0.11327267022278005,
+   "top_work": "Dynamics in Action: Intentional Behavior as a Complex System",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 103,
+     "from": 1977,
+     "to": 2001
+    },
+    "sustained": {
+     "reach": 0.0052812252442566675,
+     "low": 0.003971402046331755,
+     "flow": 20,
+     "n": 3787
+    },
+    "onset": 2010
+   },
+   "rel": 132,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 2005,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.0,
+    "low": 0.0,
+    "background_percentile": 3.3333333333333335,
+    "relationship_percentile": 0.0,
+    "measured_strength": 4.0
+   },
+   "diff": -2.0,
+   "flags": [
+    "founding window rests on fewer than 5 citing works",
+    "inside the background (<= 75th percentile)",
+    "target corpus under 200 works"
+   ]
+  },
+  {
+   "a": "48",
+   "b": "32",
+   "source": "Complex Thought & Critical Complexity",
+   "target": "Resilience Thinking",
+   "forward": {
+    "founding": {
+     "reach": 0.003283657489264966,
+     "low": 0.002306554823510885,
+     "flow": 13,
+     "n": 3959,
+     "from": 2013,
+     "to": 2022
+    },
+    "sustained": {
+     "reach": 0.0034407823252444766,
+     "low": 0.0025679355356604226,
+     "flow": 19,
+     "n": 5522
+    },
+    "onset": 2010,
+    "top_work_dependence": 0.052631578947368474,
+    "founding_without_top": 0.0030310684516291994,
+    "sustained_without_top": 0.0032596885186526622
+   },
+   "overlap": 0.00033112582781456954,
+   "cocite_share": 0.005375897137473328,
+   "top_work": "Dynamics in Action: Intentional Behavior as a Complex System",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 103,
+     "from": 1977,
+     "to": 2001
+    },
+    "sustained": {
+     "reach": 0.0013203063110641669,
+     "low": 0.0007501290543448455,
+     "flow": 5,
+     "n": 3787
+    },
+    "onset": 2012
+   },
+   "rel": 133,
+   "type": "Foundation",
+   "strength": 4,
+   "year": 2013,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.0034407823252444766,
+    "low": 0.0025679355356604226,
+    "background_percentile": 56.666666666666664,
+    "relationship_percentile": 10.16949152542373,
+    "measured_strength": 4.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "17",
+   "b": "49",
+   "source": "Dissipative Structures & Synergetics",
+   "target": "Complexity Sociology",
+   "forward": {
+    "founding": {
+     "reach": 0.0392156862745098,
+     "low": 0.021014488848281387,
+     "flow": 4,
+     "n": 102,
+     "from": 1992,
+     "to": 2020
+    },
+    "sustained": {
+     "reach": 0.01,
+     "low": 0.0029958084730613414,
+     "flow": 1,
+     "n": 100
+    },
+    "onset": null,
+    "top_work_dependence": 0.16666666666666663,
+    "founding_without_top": 0.029411764705882353,
+    "sustained_without_top": 0.01
+   },
+   "overlap": 0.014814814814814815,
+   "cocite_share": 0.10009413241292751,
+   "top_work": "Swarm Intelligence: From Natural to Artificial Systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 108,
+     "from": 1967,
+     "to": 1976
+    },
+    "sustained": {
+     "reach": 0.0014323715981174544,
+     "low": 0.0008867041285280245,
+     "flow": 7,
+     "n": 4887
+    },
+    "onset": 2006
+   },
+   "rel": 134,
+   "type": "Synthesis",
+   "strength": 6,
+   "year": 1992,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.0392156862745098,
+    "low": 0.021014488848281387,
+    "background_percentile": 83.33333333333333,
+    "relationship_percentile": 43.22033898305085,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "founding window rests on fewer than 5 citing works",
+    "target corpus under 200 works"
+   ]
+  },
+  {
+   "a": "11",
+   "b": "49",
+   "source": "Agent-Based Modelling",
+   "target": "Complexity Sociology",
+   "forward": {
+    "founding": {
+     "reach": 0.036585365853658534,
+     "low": 0.017847397343160237,
+     "flow": 3,
+     "n": 82,
+     "from": 2014,
+     "to": 2024
+    },
+    "sustained": {
+     "reach": 0.03,
+     "low": 0.014618326979872967,
+     "flow": 3,
+     "n": 100
+    },
+    "onset": null,
+    "top_work_dependence": 0.0,
+    "founding_without_top": 0.036585365853658534,
+    "sustained_without_top": 0.03
+   },
+   "overlap": 0.014814814814814815,
+   "cocite_share": 0.0671477878882962,
+   "top_work": "Dynamic models of segregation",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 2.1620966351843817e-19,
+     "flow": 0,
+     "n": 563,
+     "from": 1990,
+     "to": 1999
+    },
+    "sustained": {
+     "reach": 0.001154040343327002,
+     "low": 0.0009594809899090425,
+     "flow": 48,
+     "n": 41593
+    },
+    "onset": 2000
+   },
+   "rel": 135,
+   "type": "Critique",
+   "strength": 6,
+   "year": 2014,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.036585365853658534,
+    "low": 0.017847397343160237,
+    "background_percentile": 80.0,
+    "relationship_percentile": 38.13559322033898,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "critique: not interpretable by citation alone",
+    "founding window rests on fewer than 5 citing works",
+    "target corpus under 200 works"
+   ]
+  },
+  {
+   "a": "9",
+   "b": "49",
+   "source": "Complex Adaptive Systems",
+   "target": "Complexity Sociology",
+   "forward": {
+    "founding": {
+     "reach": 0.019417475728155338,
+     "low": 0.008099064558843573,
+     "flow": 2,
+     "n": 103,
+     "from": 2005,
+     "to": 2022
+    },
+    "sustained": {
+     "reach": 0.02,
+     "low": 0.008342880043748334,
+     "flow": 2,
+     "n": 100
+    },
+    "onset": null
+   },
+   "overlap": 0.014814814814814815,
+   "cocite_share": 0.13053027925949168,
+   "top_work": "Adaptation in Natural and Artificial Systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 116,
+     "from": 1986,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.015394912985274432,
+     "low": 0.013482898632100409,
+     "flow": 92,
+     "n": 5976
+    },
+    "onset": 1998
+   },
+   "rel": 136,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 2005,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.02,
+    "low": 0.008342880043748334,
+    "background_percentile": 76.66666666666667,
+    "relationship_percentile": 24.576271186440678,
+    "measured_strength": 5.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "target corpus under 200 works"
+   ]
+  },
+  {
+   "a": "14",
+   "b": "49",
+   "source": "Social Systems Theory",
+   "target": "Complexity Sociology",
+   "forward": {
+    "founding": {
+     "reach": 0.019417475728155338,
+     "low": 0.008099064558843573,
+     "flow": 2,
+     "n": 103,
+     "from": 2005,
+     "to": 2022
+    },
+    "sustained": {
+     "reach": 0.01,
+     "low": 0.0029958084730613414,
+     "flow": 1,
+     "n": 100
+    },
+    "onset": null
+   },
+   "overlap": 0.037037037037037035,
+   "cocite_share": 0.03451521807342328,
+   "top_work": "The Social System",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 100,
+     "from": 1951,
+     "to": 1972
+    },
+    "sustained": {
+     "reach": 0.00177349885989359,
+     "low": 0.0012614956211548277,
+     "flow": 14,
+     "n": 7894
+    },
+    "onset": 1999
+   },
+   "rel": 137,
+   "type": "Critique",
+   "strength": 5,
+   "year": 2005,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.019417475728155338,
+    "low": 0.008099064558843573,
+    "background_percentile": 76.66666666666667,
+    "relationship_percentile": 23.728813559322035,
+    "measured_strength": 5.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "critique: not interpretable by citation alone",
+    "founding window rests on fewer than 5 citing works",
+    "target corpus under 200 works"
+   ]
+  },
+  {
+   "a": "45",
+   "b": "49",
+   "source": "Actor-Network Theory",
+   "target": "Complexity Sociology",
+   "forward": {
+    "founding": {
+     "reach": 0.02912621359223301,
+     "low": 0.014190426223523931,
+     "flow": 3,
+     "n": 103,
+     "from": 2005,
+     "to": 2022
+    },
+    "sustained": {
+     "reach": 0.04,
+     "low": 0.021437578512653134,
+     "flow": 4,
+     "n": 100
+    },
+    "onset": null
+   },
+   "overlap": 0.037037037037037035,
+   "cocite_share": 0.07812990272983998,
+   "top_work": "Reassembling the Social: An Introduction to Actor-Network-Theory",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.7072320429172247e-18,
+     "flow": 0,
+     "n": 102,
+     "from": 1986,
+     "to": 1998
+    },
+    "sustained": {
+     "reach": 0.0011583824768323504,
+     "low": 0.0007890875610433718,
+     "flow": 11,
+     "n": 9496
+    },
+    "onset": 2007
+   },
+   "rel": 138,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 2005,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.04,
+    "low": 0.021437578512653134,
+    "background_percentile": 83.33333333333333,
+    "relationship_percentile": 44.49152542372881,
+    "measured_strength": 6.0
+   },
+   "diff": 1.0,
+   "flags": [
+    "target corpus under 200 works"
+   ]
+  },
+  {
+   "a": "8",
+   "b": "50",
+   "source": "Chaos Theory",
+   "target": "Complexity & Organisation",
+   "forward": {
+    "founding": {
+     "reach": 0.09166666666666666,
+     "low": 0.0631996078098366,
+     "flow": 11,
+     "n": 120,
+     "from": 1991,
+     "to": 2001
+    },
+    "sustained": {
+     "reach": 0.020129130269654388,
+     "low": 0.01690893592695443,
+     "flow": 53,
+     "n": 2633
+    },
+    "onset": 1995,
+    "top_work_dependence": 0.052631578947368474,
+    "founding_without_top": 0.08333333333333333,
+    "sustained_without_top": 0.0189897455374098
+   },
+   "overlap": 0.02694610778443114,
+   "cocite_share": 0.047022467217906955,
+   "top_work": "The Fractal Geometry of Nature",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 623,
+     "from": 1975,
+     "to": 1984
+    },
+    "sustained": {
+     "reach": 0.001270254360690275,
+     "low": 0.0010402916306302557,
+     "flow": 41,
+     "n": 32277
+    },
+    "onset": 1992
+   },
+   "rel": 139,
+   "type": "Application",
+   "strength": 7,
+   "year": 1991,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.09166666666666666,
+    "low": 0.0631996078098366,
+    "background_percentile": 100.0,
+    "relationship_percentile": 80.50847457627118,
+    "measured_strength": 7.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "17",
+   "b": "50",
+   "source": "Dissipative Structures & Synergetics",
+   "target": "Complexity & Organisation",
+   "forward": {
+    "founding": {
+     "reach": 0.05223880597014925,
+     "low": 0.03738722957445884,
+     "flow": 14,
+     "n": 268,
+     "from": 1995,
+     "to": 2004
+    },
+    "sustained": {
+     "reach": 0.018230155715913406,
+     "low": 0.015176679045166945,
+     "flow": 48,
+     "n": 2633
+    },
+    "onset": 1996,
+    "top_work_dependence": 0.011235955056179803,
+    "founding_without_top": 0.05223880597014925,
+    "sustained_without_top": 0.018230155715913406
+   },
+   "overlap": 0.01526946107784431,
+   "cocite_share": 0.04535204209471311,
+   "top_work": "Swarm Intelligence: From Natural to Artificial Systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 108,
+     "from": 1967,
+     "to": 1976
+    },
+    "sustained": {
+     "reach": 0.0034786167382852467,
+     "low": 0.0025534142499489716,
+     "flow": 17,
+     "n": 4887
+    },
+    "onset": 2002
+   },
+   "rel": 140,
+   "type": "Application",
+   "strength": 6,
+   "year": 1995,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.05223880597014925,
+    "low": 0.03738722957445884,
+    "background_percentile": 100.0,
+    "relationship_percentile": 62.71186440677966,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "9",
+   "b": "50",
+   "source": "Complex Adaptive Systems",
+   "target": "Complexity & Organisation",
+   "forward": {
+    "founding": {
+     "reach": 0.06343283582089553,
+     "low": 0.04688390658007987,
+     "flow": 17,
+     "n": 268,
+     "from": 1995,
+     "to": 2004
+    },
+    "sustained": {
+     "reach": 0.04139764527155336,
+     "low": 0.036701419573967026,
+     "flow": 109,
+     "n": 2633
+    },
+    "onset": 1997,
+    "top_work_dependence": 0.09259259259259256,
+    "founding_without_top": 0.055970149253731345,
+    "sustained_without_top": 0.03684010634257501
+   },
+   "overlap": 0.006586826347305389,
+   "cocite_share": 0.08777138615698646,
+   "top_work": "Adaptation in Natural and Artificial Systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.02586206896551724,
+     "low": 0.012593085313771263,
+     "flow": 3,
+     "n": 116,
+     "from": 1986,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.03765060240963856,
+     "low": 0.034619792959972,
+     "flow": 225,
+     "n": 5976
+    },
+    "onset": 1994
+   },
+   "rel": 141,
+   "type": "Application",
+   "strength": 8,
+   "year": 1995,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.06343283582089553,
+    "low": 0.04688390658007987,
+    "background_percentile": 100.0,
+    "relationship_percentile": 67.79661016949152,
+    "measured_strength": 6.0
+   },
+   "diff": -2.0,
+   "flags": []
+  },
+  {
+   "a": "5",
+   "b": "50",
+   "source": "Systems Thinking",
+   "target": "Complexity & Organisation",
+   "forward": {
+    "founding": {
+     "reach": 0.07418856259659969,
+     "low": 0.06203478293534415,
+     "flow": 48,
+     "n": 647,
+     "from": 2000,
+     "to": 2009
+    },
+    "sustained": {
+     "reach": 0.041017850360805165,
+     "low": 0.03634369957201311,
+     "flow": 108,
+     "n": 2633
+    },
+    "onset": 1995,
+    "top_work_dependence": 0.55625,
+    "founding_without_top": 0.021638330757341576,
+    "sustained_without_top": 0.021268515001898976
+   },
+   "overlap": 0.05898203592814371,
+   "cocite_share": 0.09797043347531947,
+   "top_work": "The Fifth Discipline: The Art and Practice of the Learning Organization",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.706964206168848e-18,
+     "flow": 0,
+     "n": 101,
+     "from": 1968,
+     "to": 1981
+    },
+    "sustained": {
+     "reach": 0.0055561325163568384,
+     "low": 0.004910562170788103,
+     "flow": 107,
+     "n": 19258
+    },
+    "onset": 1996
+   },
+   "rel": 142,
+   "type": "Critique",
+   "strength": 6,
+   "year": 2000,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.07418856259659969,
+    "low": 0.06203478293534415,
+    "background_percentile": 100.0,
+    "relationship_percentile": 80.50847457627118,
+    "measured_strength": 7.0
+   },
+   "diff": 1.0,
+   "flags": [
+    "critique: not interpretable by citation alone",
+    "56% of citing works cite only The Fifth Discipline: The Art and Practi"
+   ]
+  },
+  {
+   "a": "48",
+   "b": "50",
+   "source": "Complex Thought & Critical Complexity",
+   "target": "Complexity & Organisation",
+   "forward": {
+    "founding": {
+     "reach": 0.0274869109947644,
+     "low": 0.02086034030938093,
+     "flow": 21,
+     "n": 764,
+     "from": 2001,
+     "to": 2010
+    },
+    "sustained": {
+     "reach": 0.026205848841625523,
+     "low": 0.022501665972776735,
+     "flow": 69,
+     "n": 2633
+    },
+    "onset": 2000,
+    "top_work_dependence": 0.12790697674418605,
+    "founding_without_top": 0.02225130890052356,
+    "sustained_without_top": 0.023547284466388152
+   },
+   "overlap": 0.010479041916167664,
+   "cocite_share": 0.020379186502965004,
+   "top_work": "Dynamics in Action: Intentional Behavior as a Complex System",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 103,
+     "from": 1977,
+     "to": 2001
+    },
+    "sustained": {
+     "reach": 0.002112490097702667,
+     "low": 0.0013482948838187151,
+     "flow": 8,
+     "n": 3787
+    },
+    "onset": null
+   },
+   "rel": 143,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 2001,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.026205848841625523,
+    "low": 0.022501665972776735,
+    "background_percentile": 86.66666666666667,
+    "relationship_percentile": 46.61016949152542,
+    "measured_strength": 6.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "50",
+   "b": "51",
+   "source": "Complexity & Organisation",
+   "target": "Cynefin",
+   "forward": {
+    "founding": {
+     "reach": 0.08333333333333333,
+     "low": 0.05517601758605248,
+     "flow": 9,
+     "n": 108,
+     "from": 2002,
+     "to": 2015
+    },
+    "sustained": {
+     "reach": 0.0375,
+     "low": 0.02608158575342887,
+     "flow": 12,
+     "n": 320
+    },
+    "onset": 2011,
+    "top_work_dependence": 0.0,
+    "founding_without_top": 0.08333333333333333,
+    "sustained_without_top": 0.0375
+   },
+   "overlap": 0.07323943661971831,
+   "cocite_share": 0.10373594486760972,
+   "top_work": "The art of continuous change: linking complexity theory and time-paced evolution in relentlessly shifting organizations",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 120,
+     "from": 1991,
+     "to": 2001
+    },
+    "sustained": {
+     "reach": 0.01785036080516521,
+     "low": 0.014831299231049222,
+     "flow": 47,
+     "n": 2633
+    },
+    "onset": 2005
+   },
+   "rel": 144,
+   "type": "Critique",
+   "strength": 6,
+   "year": 2002,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.08333333333333333,
+    "low": 0.05517601758605248,
+    "background_percentile": 100.0,
+    "relationship_percentile": 77.11864406779661,
+    "measured_strength": 7.0
+   },
+   "diff": 1.0,
+   "flags": [
+    "critique: not interpretable by citation alone"
+   ]
+  },
+  {
+   "a": "5",
+   "b": "51",
+   "source": "Systems Thinking",
+   "target": "Cynefin",
+   "forward": {
+    "founding": {
+     "reach": 0.08333333333333333,
+     "low": 0.05517601758605248,
+     "flow": 9,
+     "n": 108,
+     "from": 2003,
+     "to": 2015
+    },
+    "sustained": {
+     "reach": 0.05,
+     "low": 0.03655490633643151,
+     "flow": 16,
+     "n": 320
+    },
+    "onset": 2011,
+    "top_work_dependence": 0.3529411764705882,
+    "founding_without_top": 0.037037037037037035,
+    "sustained_without_top": 0.03125
+   },
+   "overlap": 0.08169014084507042,
+   "cocite_share": 0.13964454116793618,
+   "top_work": "The Fifth Discipline: The Art and Practice of the Learning Organization",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.706964206168848e-18,
+     "flow": 0,
+     "n": 101,
+     "from": 1968,
+     "to": 1981
+    },
+    "sustained": {
+     "reach": 0.007269706096167826,
+     "low": 0.006526085319449332,
+     "flow": 140,
+     "n": 19258
+    },
+    "onset": 2003
+   },
+   "rel": 145,
+   "type": "Critique",
+   "strength": 6,
+   "year": 2003,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.08333333333333333,
+    "low": 0.05517601758605248,
+    "background_percentile": 100.0,
+    "relationship_percentile": 77.11864406779661,
+    "measured_strength": 7.0
+   },
+   "diff": 1.0,
+   "flags": [
+    "critique: not interpretable by citation alone"
+   ]
+  },
+  {
+   "a": "11",
+   "b": "51",
+   "source": "Agent-Based Modelling",
+   "target": "Cynefin",
+   "forward": {
+    "founding": {
+     "reach": 0.009259259259259259,
+     "low": 0.0027735635208028927,
+     "flow": 1,
+     "n": 108,
+     "from": 2003,
+     "to": 2015
+    },
+    "sustained": {
+     "reach": 0.003125,
+     "low": 0.0009351485573094241,
+     "flow": 1,
+     "n": 320
+    },
+    "onset": null
+   },
+   "overlap": 0.011267605633802818,
+   "cocite_share": 0.014508523757707652,
+   "top_work": "Dynamic models of segregation",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 2.1620966351843817e-19,
+     "flow": 0,
+     "n": 563,
+     "from": 1990,
+     "to": 1999
+    },
+    "sustained": {
+     "reach": 0.00026446757867910464,
+     "low": 0.00018013390981512845,
+     "flow": 11,
+     "n": 41593
+    },
+    "onset": 2004
+   },
+   "rel": 146,
+   "type": "Critique",
+   "strength": 6,
+   "year": 2003,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.009259259259259259,
+    "low": 0.0027735635208028927,
+    "background_percentile": 56.666666666666664,
+    "relationship_percentile": 11.864406779661017,
+    "measured_strength": 4.0
+   },
+   "diff": -2.0,
+   "flags": [
+    "critique: not interpretable by citation alone",
+    "founding window rests on fewer than 5 citing works",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "9",
+   "b": "51",
+   "source": "Complex Adaptive Systems",
+   "target": "Cynefin",
+   "forward": {
+    "founding": {
+     "reach": 0.037037037037037035,
+     "low": 0.019839824448597963,
+     "flow": 4,
+     "n": 108,
+     "from": 2002,
+     "to": 2015
+    },
+    "sustained": {
+     "reach": 0.009375,
+     "low": 0.004552213304925073,
+     "flow": 3,
+     "n": 320
+    },
+    "onset": null,
+    "top_work_dependence": 0.16666666666666663,
+    "founding_without_top": 0.037037037037037035,
+    "sustained_without_top": 0.00625
+   },
+   "overlap": 0.0676056338028169,
+   "cocite_share": 0.051142546245919476,
+   "top_work": "Adaptation in Natural and Artificial Systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 116,
+     "from": 1986,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.011546184738955823,
+     "low": 0.00990445715252996,
+     "flow": 69,
+     "n": 5976
+    },
+    "onset": 2001
+   },
+   "rel": 147,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 2002,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.037037037037037035,
+    "low": 0.019839824448597963,
+    "background_percentile": 80.0,
+    "relationship_percentile": 41.52542372881356,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "founding window rests on fewer than 5 citing works"
+   ]
+  },
+  {
+   "a": "48",
+   "b": "51",
+   "source": "Complex Thought & Critical Complexity",
+   "target": "Cynefin",
+   "forward": {
+    "founding": {
+     "reach": 0.027777777777777776,
+     "low": 0.01353033841710635,
+     "flow": 3,
+     "n": 108,
+     "from": 2002,
+     "to": 2015
+    },
+    "sustained": {
+     "reach": 0.009375,
+     "low": 0.004552213304925073,
+     "flow": 3,
+     "n": 320
+    },
+    "onset": null,
+    "top_work_dependence": 0.4,
+    "founding_without_top": 0.009259259259259259,
+    "sustained_without_top": 0.009375
+   },
+   "overlap": 0.0028169014084507044,
+   "cocite_share": 0.02792890823358723,
+   "top_work": "Dynamics in Action: Intentional Behavior as a Complex System",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 103,
+     "from": 1977,
+     "to": 2001
+    },
+    "sustained": {
+     "reach": 0.0002640612622128334,
+     "low": 7.898317775271584e-05,
+     "flow": 1,
+     "n": 3787
+    },
+    "onset": null
+   },
+   "rel": 148,
+   "type": "Foundation",
+   "strength": 7,
+   "year": 2002,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.027777777777777776,
+    "low": 0.01353033841710635,
+    "background_percentile": 80.0,
+    "relationship_percentile": 32.20338983050847,
+    "measured_strength": 5.0
+   },
+   "diff": -2.0,
+   "flags": [
+    "founding window rests on fewer than 5 citing works"
+   ]
+  },
+  {
+   "a": "11",
+   "b": "52",
+   "source": "Agent-Based Modelling",
+   "target": "Commons & Polycentric Governance",
+   "forward": {
+    "founding": {
+     "reach": 0.007573149741824441,
+     "low": 0.005771871582018103,
+     "flow": 22,
+     "n": 2905,
+     "from": 2006,
+     "to": 2015
+    },
+    "sustained": {
+     "reach": 0.007010437762891416,
+     "low": 0.005796138045307099,
+     "flow": 45,
+     "n": 6419
+    },
+    "onset": 2007,
+    "top_work_dependence": 0.07843137254901966,
+    "founding_without_top": 0.0068846815834767644,
+    "sustained_without_top": 0.00638728773952329
+   },
+   "overlap": 0.03619286161552912,
+   "cocite_share": 0.017548139757776422,
+   "top_work": "Dynamic models of segregation",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.007104795737122558,
+     "low": 0.003787146730167205,
+     "flow": 4,
+     "n": 563,
+     "from": 1990,
+     "to": 1999
+    },
+    "sustained": {
+     "reach": 0.010242108047027144,
+     "low": 0.009628459300858783,
+     "flow": 426,
+     "n": 41593
+    },
+    "onset": 1998
+   },
+   "rel": 150,
+   "type": "Application",
+   "strength": 4,
+   "year": 2006,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.007010437762891416,
+    "low": 0.005796138045307099,
+    "background_percentile": 73.33333333333333,
+    "relationship_percentile": 19.491525423728813,
+    "measured_strength": 5.0
+   },
+   "diff": 1.0,
+   "flags": [
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "52",
+   "b": "32",
+   "source": "Commons & Polycentric Governance",
+   "target": "Resilience Thinking",
+   "forward": {
+    "founding": {
+     "reach": 0.22,
+     "low": 0.17981399861122374,
+     "flow": 33,
+     "n": 150,
+     "from": 1996,
+     "to": 2005
+    },
+    "sustained": {
+     "reach": 0.09815284317276349,
+     "low": 0.0931404686037962,
+     "flow": 542,
+     "n": 5522
+    },
+    "onset": 1999,
+    "top_work_dependence": 0.029900332225913595,
+    "founding_without_top": 0.20666666666666667,
+    "sustained_without_top": 0.09543643607388627
+   },
+   "overlap": 0.01109271523178808,
+   "cocite_share": 0.10818300218915398,
+   "top_work": "The Tragedy of the Commons",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 111,
+     "from": 1961,
+     "to": 1993
+    },
+    "sustained": {
+     "reach": 0.03255958872098458,
+     "low": 0.029837980200072133,
+     "flow": 209,
+     "n": 6419
+    },
+    "onset": 1997
+   },
+   "rel": 151,
+   "type": "Synthesis",
+   "strength": 8,
+   "year": 1996,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.22,
+    "low": 0.17981399861122374,
+    "background_percentile": 100.0,
+    "relationship_percentile": 97.45762711864407,
+    "measured_strength": 8.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "17",
+   "b": "53",
+   "source": "Dissipative Structures & Synergetics",
+   "target": "Dynamic Systems Approach to Development",
+   "forward": {
+    "founding": {
+     "reach": 0.11320754716981132,
+     "low": 0.07952808811764249,
+     "flow": 12,
+     "n": 106,
+     "from": 1987,
+     "to": 1997
+    },
+    "sustained": {
+     "reach": 0.0224791265253693,
+     "low": 0.01814402829596795,
+     "flow": 35,
+     "n": 1557
+    },
+    "onset": 1989,
+    "top_work_dependence": 0.014084507042253502,
+    "founding_without_top": 0.11320754716981132,
+    "sustained_without_top": 0.021836865767501604
+   },
+   "overlap": 0.018613308515588647,
+   "cocite_share": 0.05401250384339448,
+   "top_work": "Swarm Intelligence: From Natural to Artificial Systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 108,
+     "from": 1967,
+     "to": 1976
+    },
+    "sustained": {
+     "reach": 0.0006138735420503376,
+     "low": 0.00029763790584554913,
+     "flow": 3,
+     "n": 4887
+    },
+    "onset": 2007
+   },
+   "rel": 152,
+   "type": "Foundation",
+   "strength": 8,
+   "year": 1987,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.11320754716981132,
+    "low": 0.07952808811764249,
+    "background_percentile": 100.0,
+    "relationship_percentile": 82.20338983050848,
+    "measured_strength": 7.0
+   },
+   "diff": -1.0,
+   "flags": []
+  },
+  {
+   "a": "53",
+   "b": "29",
+   "source": "Dynamic Systems Approach to Development",
+   "target": "Autopoiesis & Enactivism",
+   "forward": {
+    "founding": {
+     "reach": 0.019498607242339833,
+     "low": 0.0166164687068073,
+     "flow": 63,
+     "n": 3231,
+     "from": 2007,
+     "to": 2016
+    },
+    "sustained": {
+     "reach": 0.015988779803646564,
+     "low": 0.014193437045313775,
+     "flow": 114,
+     "n": 7130
+    },
+    "onset": 1998,
+    "top_work_dependence": 0.4375,
+    "founding_without_top": 0.012070566388115135,
+    "sustained_without_top": 0.008274894810659187
+   },
+   "overlap": 0.014736157763571352,
+   "cocite_share": 0.04953718230310637,
+   "top_work": "A Dynamic Systems Approach to the Development of Cognition and Action",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.02830188679245283,
+     "low": 0.013786864413966045,
+     "flow": 3,
+     "n": 106,
+     "from": 1987,
+     "to": 1997
+    },
+    "sustained": {
+     "reach": 0.06294155427103404,
+     "low": 0.055504962536263976,
+     "flow": 98,
+     "n": 1557
+    },
+    "onset": 1995
+   },
+   "rel": 154,
+   "type": "Synthesis",
+   "strength": 5,
+   "year": 2007,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.019498607242339833,
+    "low": 0.0166164687068073,
+    "background_percentile": 80.0,
+    "relationship_percentile": 36.440677966101696,
+    "measured_strength": 6.0
+   },
+   "diff": 1.0,
+   "flags": [
+    "reverse direction cited more (6.3% against 1.6%)"
+   ]
+  },
+  {
+   "a": "47",
+   "b": "51",
+   "source": "Assemblage Theory & New Materialism",
+   "target": "Cynefin",
+   "forward": {
+    "founding": {
+     "reach": 0.009259259259259259,
+     "low": 0.0027735635208028927,
+     "flow": 1,
+     "n": 108,
+     "from": 2003,
+     "to": 2015
+    },
+    "sustained": {
+     "reach": 0.0,
+     "low": 4.3146623564813716e-19,
+     "flow": 0,
+     "n": 320
+    },
+    "onset": null
+   },
+   "overlap": 0.0,
+   "cocite_share": 0.008705114254624592,
+   "top_work": "A Thousand Plateaus: Capitalism and Schizophrenia",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 127,
+     "from": 1997,
+     "to": 2011
+    },
+    "sustained": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 4467
+    },
+    "onset": null
+   },
+   "rel": 155,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 2003,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.009259259259259259,
+    "low": 0.0027735635208028927,
+    "background_percentile": 56.666666666666664,
+    "relationship_percentile": 11.864406779661017,
+    "measured_strength": 4.0
+   },
+   "diff": -2.0,
+   "flags": [
+    "founding window rests on fewer than 5 citing works",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "26",
+   "b": "7",
+   "source": "Cellular Automata",
+   "target": "Complexity Science",
+   "forward": {
+    "founding": {
+     "reach": 0.07272727272727272,
+     "low": 0.046893718651520755,
+     "flow": 8,
+     "n": 110,
+     "from": 1984,
+     "to": 1993
+    },
+    "sustained": {
+     "reach": 0.012633996937212864,
+     "low": 0.010801144095252188,
+     "flow": 66,
+     "n": 5224
+    },
+    "onset": 1990,
+    "top_work_dependence": 0.2649572649572649,
+    "founding_without_top": 0.07272727272727272,
+    "sustained_without_top": 0.009188361408882083
+   },
+   "overlap": 0.038588608431346635,
+   "cocite_share": 0.023464361113903688,
+   "top_work": "Theory of Self-Reproducing Automata",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.019230769230769232,
+     "low": 0.008020929045722342,
+     "flow": 2,
+     "n": 104,
+     "from": 1960,
+     "to": 1975
+    },
+    "sustained": {
+     "reach": 0.020223546296698994,
+     "low": 0.01906763986478242,
+     "flow": 465,
+     "n": 22993
+    },
+    "onset": 1984
+   },
+   "rel": 157,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 1984,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.07272727272727272,
+    "low": 0.046893718651520755,
+    "background_percentile": 100.0,
+    "relationship_percentile": 68.64406779661016,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "1",
+   "b": "5",
+   "source": "Cybernetics",
+   "target": "Systems Thinking",
+   "forward": {
+    "founding": {
+     "reach": 0.04950495049504951,
+     "low": 0.0283424449948911,
+     "flow": 5,
+     "n": 101,
+     "from": 1968,
+     "to": 1981
+    },
+    "sustained": {
+     "reach": 0.016876103437532455,
+     "low": 0.015727080417732738,
+     "flow": 325,
+     "n": 19258
+    },
+    "onset": 1984,
+    "top_work_dependence": 0.0060606060606061,
+    "founding_without_top": 0.04950495049504951,
+    "sustained_without_top": 0.016772250493301485
+   },
+   "overlap": 0.026611277917163657,
+   "cocite_share": 0.04654105736782902,
+   "top_work": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 106,
+     "from": 1943,
+     "to": 1952
+    },
+    "sustained": {
+     "reach": 0.01893412777226084,
+     "low": 0.017564319265911815,
+     "flow": 286,
+     "n": 15105
+    },
+    "onset": 1974
+   },
+   "rel": 159,
+   "type": "Synthesis",
+   "strength": 6,
+   "year": 1950,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.04950495049504951,
+    "low": 0.0283424449948911,
+    "background_percentile": 93.33333333333333,
+    "relationship_percentile": 58.47457627118644,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "founding window before 1980 (thin coverage)"
+   ]
+  },
+  {
+   "a": "17",
+   "b": "33",
+   "source": "Dissipative Structures & Synergetics",
+   "target": "Complexity Economics",
+   "forward": {
+    "founding": {
+     "reach": 0.02608695652173913,
+     "low": 0.012703078681970454,
+     "flow": 3,
+     "n": 115,
+     "from": 1987,
+     "to": 2001
+    },
+    "sustained": {
+     "reach": 0.014874141876430207,
+     "low": 0.010463084985810145,
+     "flow": 13,
+     "n": 874
+    },
+    "onset": 1999,
+    "top_work_dependence": 0.0,
+    "founding_without_top": 0.02608695652173913,
+    "sustained_without_top": 0.014874141876430207
+   },
+   "overlap": 0.0007142857142857143,
+   "cocite_share": 0.03855032317636196,
+   "top_work": "Swarm Intelligence: From Natural to Artificial Systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 108,
+     "from": 1967,
+     "to": 1976
+    },
+    "sustained": {
+     "reach": 0.0034786167382852467,
+     "low": 0.0025534142499489716,
+     "flow": 17,
+     "n": 4887
+    },
+    "onset": 1993
+   },
+   "rel": 160,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 1979,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.02608695652173913,
+    "low": 0.012703078681970454,
+    "background_percentile": 80.0,
+    "relationship_percentile": 31.35593220338983,
+    "measured_strength": 5.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "founding window rests on fewer than 5 citing works"
+   ]
+  },
+  {
+   "a": "4",
+   "b": "48",
+   "source": "General Systems Theory",
+   "target": "Complex Thought & Critical Complexity",
+   "forward": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 103,
+     "from": 1977,
+     "to": 2001
+    },
+    "sustained": {
+     "reach": 0.0031687351465540005,
+     "low": 0.0021942579406711545,
+     "flow": 12,
+     "n": 3787
+    },
+    "onset": 2011,
+    "top_work_dependence": 0.5714285714285714,
+    "founding_without_top": 0.0,
+    "sustained_without_top": 0.0010562450488513335
+   },
+   "overlap": 0.0015384615384615385,
+   "cocite_share": 0.03991130820399113,
+   "top_work": "General System Theory: Foundations, Development, Applications",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 103,
+     "from": 1949,
+     "to": 1969
+    },
+    "sustained": {
+     "reach": 0.00539568345323741,
+     "low": 0.0037374061161503836,
+     "flow": 12,
+     "n": 2224
+    },
+    "onset": 2013
+   },
+   "rel": 162,
+   "type": "Synthesis",
+   "strength": 5,
+   "year": 1969,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.0031687351465540005,
+    "low": 0.0021942579406711545,
+    "background_percentile": 56.666666666666664,
+    "relationship_percentile": 7.627118644067797,
+    "measured_strength": 4.0
+   },
+   "diff": -1.0,
+   "flags": [
+    "founding window before 1980 (thin coverage)",
+    "57% of citing works cite only General System Theory: Foundations, Deve",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "29",
+   "b": "13",
+   "source": "Autopoiesis & Enactivism",
+   "target": "Second-order Cybernetics",
+   "forward": {
+    "founding": {
+     "reach": 0.12844036697247707,
+     "low": 0.09281941395381745,
+     "flow": 14,
+     "n": 109,
+     "from": 1972,
+     "to": 1994
+    },
+    "sustained": {
+     "reach": 0.09287257019438445,
+     "low": 0.08135868356503413,
+     "flow": 86,
+     "n": 926
+    },
+    "onset": 1985,
+    "top_work_dependence": 0.05681818181818177,
+    "founding_without_top": 0.11926605504587157,
+    "sustained_without_top": 0.09071274298056156
+   },
+   "overlap": 0.08624094799210007,
+   "cocite_share": 0.23281061519903498,
+   "top_work": "The Embodied Mind: Cognitive Science and Human Experience",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.038461538461538464,
+     "low": 0.02060777700826735,
+     "flow": 4,
+     "n": 104,
+     "from": 1972,
+     "to": 1988
+    },
+    "sustained": {
+     "reach": 0.008976157082748949,
+     "low": 0.007653437765543463,
+     "flow": 64,
+     "n": 7130
+    },
+    "onset": 1987
+   },
+   "rel": 163,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 1972,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.12844036697247707,
+    "low": 0.09281941395381745,
+    "background_percentile": 100.0,
+    "relationship_percentile": 85.59322033898306,
+    "measured_strength": 7.0
+   },
+   "diff": 2.0,
+   "flags": [
+    "founding window before 1980 (thin coverage)"
+   ]
+  },
+  {
+   "a": "45",
+   "b": "41",
+   "source": "Actor-Network Theory",
+   "target": "Gaia Theory",
+   "forward": {
+    "founding": {
+     "reach": 0.010893246187363835,
+     "low": 0.006198286639547054,
+     "flow": 5,
+     "n": 459,
+     "from": 2018,
+     "to": 2024
+    },
+    "sustained": {
+     "reach": 0.011904761904761904,
+     "low": 0.007972285104216036,
+     "flow": 10,
+     "n": 840
+    },
+    "onset": 2015,
+    "top_work_dependence": 0.5,
+    "founding_without_top": 0.006535947712418301,
+    "sustained_without_top": 0.005952380952380952
+   },
+   "overlap": 0.017943409247757072,
+   "cocite_share": 0.03413441955193483,
+   "top_work": "Reassembling the Social: An Introduction to Actor-Network-Theory",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.7072320429172247e-18,
+     "flow": 0,
+     "n": 102,
+     "from": 1986,
+     "to": 1998
+    },
+    "sustained": {
+     "reach": 0.00042122999157540015,
+     "low": 0.0002242885891557083,
+     "flow": 4,
+     "n": 9496
+    },
+    "onset": 2008
+   },
+   "rel": 164,
+   "type": "Foundation",
+   "strength": 4,
+   "year": 2018,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.011904761904761904,
+    "low": 0.007972285104216036,
+    "background_percentile": 73.33333333333333,
+    "relationship_percentile": 22.033898305084744,
+    "measured_strength": 5.0
+   },
+   "diff": 1.0,
+   "flags": [
+    "50% of citing works cite only Reassembling the Social: An Introduction",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "1",
+   "b": "62",
+   "source": "Cybernetics",
+   "target": "Biosemiotics",
+   "forward": {
+    "founding": {
+     "reach": 0.07428571428571429,
+     "low": 0.06370439854532606,
+     "flow": 65,
+     "n": 875,
+     "from": 2008,
+     "to": 2017
+    },
+    "sustained": {
+     "reach": 0.05499103407053198,
+     "low": 0.04827487643950117,
+     "flow": 92,
+     "n": 1673
+    },
+    "onset": 2001,
+    "top_work_dependence": 0.007874015748031482,
+    "founding_without_top": 0.07428571428571429,
+    "sustained_without_top": 0.05439330543933055
+   },
+   "overlap": 0.0436241610738255,
+   "cocite_share": 0.15666666666666668,
+   "top_work": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 106,
+     "from": 1943,
+     "to": 1952
+    },
+    "sustained": {
+     "reach": 0.0031777557100297915,
+     "low": 0.0026424286318465036,
+     "flow": 48,
+     "n": 15105
+    },
+    "onset": 1999
+   },
+   "rel": 188,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 2008,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.07428571428571429,
+    "low": 0.06370439854532606,
+    "background_percentile": 100.0,
+    "relationship_percentile": 81.35593220338984,
+    "measured_strength": 7.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "4",
+   "b": "62",
+   "source": "General Systems Theory",
+   "target": "Biosemiotics",
+   "forward": {
+    "founding": {
+     "reach": 0.005274261603375527,
+     "low": 0.0029984182735091763,
+     "flow": 5,
+     "n": 948,
+     "from": 2009,
+     "to": 2018
+    },
+    "sustained": {
+     "reach": 0.005379557680812911,
+     "low": 0.003523047257582711,
+     "flow": 9,
+     "n": 1673
+    },
+    "onset": 2015,
+    "top_work_dependence": 0.6363636363636364,
+    "founding_without_top": 0.0010548523206751054,
+    "sustained_without_top": 0.001195457262402869
+   },
+   "overlap": 0.0014381591562799617,
+   "cocite_share": 0.035,
+   "top_work": "General System Theory: Foundations, Development, Applications",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 103,
+     "from": 1949,
+     "to": 1969
+    },
+    "sustained": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 2224
+    },
+    "onset": null
+   },
+   "rel": 189,
+   "type": "Foundation",
+   "strength": 4,
+   "year": 2009,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.005379557680812911,
+    "low": 0.003523047257582711,
+    "background_percentile": 63.333333333333336,
+    "relationship_percentile": 15.254237288135593,
+    "measured_strength": 4.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "64% of citing works cite only General System Theory: Foundations, Deve",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "61",
+   "b": "62",
+   "source": "Extended Evolutionary Synthesis",
+   "target": "Biosemiotics",
+   "forward": {
+    "founding": {
+     "reach": 0.06260869565217392,
+     "low": 0.05086530940818776,
+     "flow": 36,
+     "n": 575,
+     "from": 2021,
+     "to": 2024
+    },
+    "sustained": {
+     "reach": 0.03705917513448894,
+     "low": 0.031579682422915985,
+     "flow": 62,
+     "n": 1673
+    },
+    "onset": 2010,
+    "top_work_dependence": 0.2063492063492064,
+    "founding_without_top": 0.05391304347826087,
+    "sustained_without_top": 0.029886431560071727
+   },
+   "overlap": 0.010067114093959731,
+   "cocite_share": 0.07944444444444444,
+   "top_work": "Niche Construction: The Neglected Process in Evolution",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.006060606060606061,
+     "low": 0.0029411969376166728,
+     "flow": 3,
+     "n": 495,
+     "from": 2007,
+     "to": 2016
+    },
+    "sustained": {
+     "reach": 0.013937282229965157,
+     "low": 0.010146527182982002,
+     "flow": 16,
+     "n": 1148
+    },
+    "onset": 2013
+   },
+   "rel": 190,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 2021,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.06260869565217392,
+    "low": 0.05086530940818776,
+    "background_percentile": 100.0,
+    "relationship_percentile": 72.03389830508475,
+    "measured_strength": 7.0
+   },
+   "diff": 2.0,
+   "flags": []
+  },
+  {
+   "a": "62",
+   "b": "46",
+   "source": "Biosemiotics",
+   "target": "More-than-Human Anthropology",
+   "forward": {
+    "founding": {
+     "reach": 0.002244039270687237,
+     "low": 0.0014322826228793067,
+     "flow": 8,
+     "n": 3565,
+     "from": 2013,
+     "to": 2022
+    },
+    "sustained": {
+     "reach": 0.0017491691446562883,
+     "low": 0.001169784298120855,
+     "flow": 10,
+     "n": 5717
+    },
+    "onset": 2016,
+    "top_work_dependence": 0.18181818181818177,
+    "founding_without_top": 0.0019635343618513326,
+    "sustained_without_top": 0.0015742522301906594
+   },
+   "overlap": 0.010571923743500867,
+   "cocite_share": 0.00567614022464724,
+   "top_work": "Signs of Meaning in the Universe",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 123,
+     "from": 1992,
+     "to": 2002
+    },
+    "sustained": {
+     "reach": 0.049611476389719064,
+     "low": 0.04323850858373395,
+     "flow": 83,
+     "n": 1673
+    },
+    "onset": 2002
+   },
+   "rel": 191,
+   "type": "Foundation",
+   "strength": 4,
+   "year": 2013,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.002244039270687237,
+    "low": 0.0014322826228793067,
+    "background_percentile": 56.666666666666664,
+    "relationship_percentile": 5.932203389830509,
+    "measured_strength": 4.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "inside the background (<= 75th percentile)",
+    "reverse direction cited more (5.0% against 0.2%)"
+   ]
+  },
+  {
+   "a": "38",
+   "b": "63",
+   "source": "Systems Ecology",
+   "target": "Ecological Economics",
+   "forward": {
+    "founding": {
+     "reach": 0.031496062992125984,
+     "low": 0.02297653710868363,
+     "flow": 16,
+     "n": 508,
+     "from": 1989,
+     "to": 1998
+    },
+    "sustained": {
+     "reach": 0.006744868035190616,
+     "low": 0.005588029303385259,
+     "flow": 46,
+     "n": 6820
+    },
+    "onset": 1986,
+    "top_work_dependence": 0.15294117647058825,
+    "founding_without_top": 0.02952755905511811,
+    "sustained_without_top": 0.005425219941348974
+   },
+   "overlap": 0.0021478634411033234,
+   "cocite_share": 0.026484143908646902,
+   "top_work": "The strategy of ecosystem development",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.706964206168848e-18,
+     "flow": 0,
+     "n": 101,
+     "from": 1953,
+     "to": 1982
+    },
+    "sustained": {
+     "reach": 0.03985507246376811,
+     "low": 0.03535023680160652,
+     "flow": 110,
+     "n": 2760
+    },
+    "onset": 1999
+   },
+   "rel": 192,
+   "type": "Evolution",
+   "strength": 6,
+   "year": 1989,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.031496062992125984,
+    "low": 0.02297653710868363,
+    "background_percentile": 86.66666666666667,
+    "relationship_percentile": 49.57627118644068,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "reverse direction cited more (4.0% against 0.7%)"
+   ]
+  },
+  {
+   "a": "6",
+   "b": "63",
+   "source": "System Dynamics",
+   "target": "Ecological Economics",
+   "forward": {
+    "founding": {
+     "reach": 0.031496062992125984,
+     "low": 0.02297653710868363,
+     "flow": 16,
+     "n": 508,
+     "from": 1989,
+     "to": 1998
+    },
+    "sustained": {
+     "reach": 0.017741935483870968,
+     "low": 0.01580633305322178,
+     "flow": 121,
+     "n": 6820
+    },
+    "onset": 1987,
+    "top_work_dependence": 0.0977011494252874,
+    "founding_without_top": 0.031496062992125984,
+    "sustained_without_top": 0.015689149560117303
+   },
+   "overlap": 0.0028261361067148994,
+   "cocite_share": 0.023698149549425604,
+   "top_work": "Business Dynamics: Systems Thinking and Modeling for a Complex World",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 105,
+     "from": 1956,
+     "to": 1979
+    },
+    "sustained": {
+     "reach": 0.002743585940975827,
+     "low": 0.0022237455194166803,
+     "flow": 37,
+     "n": 13486
+    },
+    "onset": 2002
+   },
+   "rel": 193,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 1989,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.031496062992125984,
+    "low": 0.02297653710868363,
+    "background_percentile": 86.66666666666667,
+    "relationship_percentile": 49.57627118644068,
+    "measured_strength": 6.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "63",
+   "b": "43",
+   "source": "Ecological Economics",
+   "target": "Planetary Boundaries & Tipping Points",
+   "forward": {
+    "founding": {
+     "reach": 0.02924634420697413,
+     "low": 0.022826725723927372,
+     "flow": 26,
+     "n": 889,
+     "from": 2009,
+     "to": 2018
+    },
+    "sustained": {
+     "reach": 0.017270009963467288,
+     "low": 0.01447995089731973,
+     "flow": 52,
+     "n": 3011
+    },
+    "onset": 2003,
+    "top_work_dependence": 0.4464285714285714,
+    "founding_without_top": 0.015748031496062992,
+    "sustained_without_top": 0.009963467286615742
+   },
+   "overlap": 0.026814911706998037,
+   "cocite_share": 0.05081799273585198,
+   "top_work": "The value of the world’s ecosystem services and natural capital",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 508,
+     "from": 1989,
+     "to": 1998
+    },
+    "sustained": {
+     "reach": 0.08196480938416423,
+     "low": 0.07780778508091903,
+     "flow": 559,
+     "n": 6820
+    },
+    "onset": 2008
+   },
+   "rel": 195,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 2009,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.02924634420697413,
+    "low": 0.022826725723927372,
+    "background_percentile": 86.66666666666667,
+    "relationship_percentile": 48.30508474576271,
+    "measured_strength": 6.0
+   },
+   "diff": 1.0,
+   "flags": [
+    "reverse direction cited more (8.2% against 1.7%)"
+   ]
+  },
+  {
+   "a": "17",
+   "b": "64",
+   "source": "Dissipative Structures & Synergetics",
+   "target": "Urban Complexity & Scaling",
+   "forward": {
+    "founding": {
+     "reach": 0.035398230088495575,
+     "low": 0.018956792910997087,
+     "flow": 4,
+     "n": 113,
+     "from": 1994,
+     "to": 2008
+    },
+    "sustained": {
+     "reach": 0.021875,
+     "low": 0.015597624974835921,
+     "flow": 14,
+     "n": 640
+    },
+    "onset": 2017,
+    "top_work_dependence": 0.0,
+    "founding_without_top": 0.035398230088495575,
+    "sustained_without_top": 0.021875
+   },
+   "overlap": 0.006459948320413436,
+   "cocite_share": 0.03148024112525117,
+   "top_work": "Swarm Intelligence: From Natural to Artificial Systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 108,
+     "from": 1967,
+     "to": 1976
+    },
+    "sustained": {
+     "reach": 0.0026601186822181296,
+     "low": 0.001868416149139513,
+     "flow": 13,
+     "n": 4887
+    },
+    "onset": 2009
+   },
+   "rel": 196,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 1979,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.035398230088495575,
+    "low": 0.018956792910997087,
+    "background_percentile": 80.0,
+    "relationship_percentile": 39.83050847457627,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "founding window rests on fewer than 5 citing works"
+   ]
+  },
+  {
+   "a": "26",
+   "b": "64",
+   "source": "Cellular Automata",
+   "target": "Urban Complexity & Scaling",
+   "forward": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 113,
+     "from": 1994,
+     "to": 2008
+    },
+    "sustained": {
+     "reach": 0.0015625,
+     "low": 0.0004674562548897322,
+     "flow": 1,
+     "n": 640
+    },
+    "onset": null
+   },
+   "overlap": 0.0,
+   "cocite_share": 0.02116543871399866,
+   "top_work": "Theory of Self-Reproducing Automata",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.7077525045389076e-18,
+     "flow": 0,
+     "n": 104,
+     "from": 1960,
+     "to": 1975
+    },
+    "sustained": {
+     "reach": 0.010003044404818858,
+     "low": 0.009196266010929701,
+     "flow": 230,
+     "n": 22993
+    },
+    "onset": 1996
+   },
+   "rel": 197,
+   "type": "Application",
+   "strength": 6,
+   "year": 1993,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.0015625,
+    "low": 0.0004674562548897322,
+    "background_percentile": 33.333333333333336,
+    "relationship_percentile": 2.5423728813559325,
+    "measured_strength": 4.0
+   },
+   "diff": -2.0,
+   "flags": [
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "11",
+   "b": "64",
+   "source": "Agent-Based Modelling",
+   "target": "Urban Complexity & Scaling",
+   "forward": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 237,
+     "from": 2005,
+     "to": 2014
+    },
+    "sustained": {
+     "reach": 0.003125,
+     "low": 0.0012997805172451171,
+     "flow": 2,
+     "n": 640
+    },
+    "onset": null
+   },
+   "overlap": 0.0103359173126615,
+   "cocite_share": 0.05398526456798392,
+   "top_work": "Dynamic models of segregation",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 2.1620966351843817e-19,
+     "flow": 0,
+     "n": 563,
+     "from": 1990,
+     "to": 1999
+    },
+    "sustained": {
+     "reach": 0.006731902002740845,
+     "low": 0.006237161740483705,
+     "flow": 280,
+     "n": 41593
+    },
+    "onset": 2003
+   },
+   "rel": 198,
+   "type": "Application",
+   "strength": 4,
+   "year": 2005,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.003125,
+    "low": 0.0012997805172451171,
+    "background_percentile": 53.333333333333336,
+    "relationship_percentile": 4.23728813559322,
+    "measured_strength": 4.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "7",
+   "b": "64",
+   "source": "Complexity Science",
+   "target": "Urban Complexity & Scaling",
+   "forward": {
+    "founding": {
+     "reach": 0.047619047619047616,
+     "low": 0.03406138691617196,
+     "flow": 14,
+     "n": 294,
+     "from": 2007,
+     "to": 2016
+    },
+    "sustained": {
+     "reach": 0.0609375,
+     "low": 0.049906284852763196,
+     "flow": 39,
+     "n": 640
+    },
+    "onset": 2009,
+    "top_work_dependence": 0.6590909090909092,
+    "founding_without_top": 0.017006802721088437,
+    "sustained_without_top": 0.0171875
+   },
+   "overlap": 0.03229974160206718,
+   "cocite_share": 0.09484259879437375,
+   "top_work": "The Death and Life of Great American Cities",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 134,
+     "from": 1972,
+     "to": 1993
+    },
+    "sustained": {
+     "reach": 0.018950995405819297,
+     "low": 0.016680097441436764,
+     "flow": 99,
+     "n": 5224
+    },
+    "onset": 2004
+   },
+   "rel": 199,
+   "type": "Foundation",
+   "strength": 7,
+   "year": 2007,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.0609375,
+    "low": 0.049906284852763196,
+    "background_percentile": 100.0,
+    "relationship_percentile": 71.1864406779661,
+    "measured_strength": 7.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "66% of citing works cite only The Death and Life of Great American Cit"
+   ]
+  },
+  {
+   "a": "10",
+   "b": "64",
+   "source": "Network Science",
+   "target": "Urban Complexity & Scaling",
+   "forward": {
+    "founding": {
+     "reach": 0.025396825396825397,
+     "low": 0.016263257899959964,
+     "flow": 8,
+     "n": 315,
+     "from": 2008,
+     "to": 2017
+    },
+    "sustained": {
+     "reach": 0.034375,
+     "low": 0.02627229088535912,
+     "flow": 22,
+     "n": 640
+    },
+    "onset": 2011,
+    "top_work_dependence": 0.26086956521739135,
+    "founding_without_top": 0.022222222222222223,
+    "sustained_without_top": 0.0265625
+   },
+   "overlap": 0.014211886304909561,
+   "cocite_share": 0.08533154722036168,
+   "top_work": "Collective dynamics of ‘small-world’ networks",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0007304601899196494,
+     "low": 0.00030369520016690317,
+     "flow": 2,
+     "n": 2738,
+     "from": 1998,
+     "to": 2007
+    },
+    "sustained": {
+     "reach": 0.003371350692202855,
+     "low": 0.002954760436703202,
+     "flow": 94,
+     "n": 27882
+    },
+    "onset": 2006
+   },
+   "rel": 200,
+   "type": "Application",
+   "strength": 4,
+   "year": 2008,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.034375,
+    "low": 0.02627229088535912,
+    "background_percentile": 93.33333333333333,
+    "relationship_percentile": 55.932203389830505,
+    "measured_strength": 6.0
+   },
+   "diff": 2.0,
+   "flags": []
+  },
+  {
+   "a": "17",
+   "b": "65",
+   "source": "Dissipative Structures & Synergetics",
+   "target": "Collective Behaviour",
+   "forward": {
+    "founding": {
+     "reach": 0.07264957264957266,
+     "low": 0.053754301047338984,
+     "flow": 17,
+     "n": 234,
+     "from": 2001,
+     "to": 2010
+    },
+    "sustained": {
+     "reach": 0.01954215522054718,
+     "low": 0.015769383729335194,
+     "flow": 35,
+     "n": 1791
+    },
+    "onset": 1998,
+    "top_work_dependence": 0.5714285714285714,
+    "founding_without_top": 0.03418803418803419,
+    "sustained_without_top": 0.006700167504187605
+   },
+   "overlap": 0.007045797684952189,
+   "cocite_share": 0.03582168759950469,
+   "top_work": "Swarm Intelligence: From Natural to Artificial Systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 108,
+     "from": 1967,
+     "to": 1976
+    },
+    "sustained": {
+     "reach": 0.008389605074687948,
+     "low": 0.00687477920862036,
+     "flow": 41,
+     "n": 4887
+    },
+    "onset": 2006
+   },
+   "rel": 201,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 2001,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.07264957264957266,
+    "low": 0.053754301047338984,
+    "background_percentile": 100.0,
+    "relationship_percentile": 75.42372881355932,
+    "measured_strength": 7.0
+   },
+   "diff": 1.0,
+   "flags": [
+    "57% of citing works cite only Swarm Intelligence: From Natural to Arti"
+   ]
+  },
+  {
+   "a": "22",
+   "b": "65",
+   "source": "Phase Transitions & Critical Phenomena",
+   "target": "Collective Behaviour",
+   "forward": {
+    "founding": {
+     "reach": 0.044642857142857144,
+     "low": 0.025538787159267926,
+     "flow": 5,
+     "n": 112,
+     "from": 1995,
+     "to": 2007
+    },
+    "sustained": {
+     "reach": 0.02121719709659408,
+     "low": 0.017271804127600897,
+     "flow": 38,
+     "n": 1791
+    },
+    "onset": 2006,
+    "top_work_dependence": 0.48888888888888893,
+    "founding_without_top": 0.03571428571428571,
+    "sustained_without_top": 0.010050251256281407
+   },
+   "overlap": 0.04026170105686965,
+   "cocite_share": 0.021339950372208438,
+   "top_work": "Theory of dynamic critical phenomena",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.7072320429172247e-18,
+     "flow": 0,
+     "n": 102,
+     "from": 1937,
+     "to": 1956
+    },
+    "sustained": {
+     "reach": 0.0052568697729988055,
+     "low": 0.004822852556493363,
+     "flow": 220,
+     "n": 41850
+    },
+    "onset": 1997
+   },
+   "rel": 202,
+   "type": "Foundation",
+   "strength": 7,
+   "year": 1995,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.044642857142857144,
+    "low": 0.025538787159267926,
+    "background_percentile": 93.33333333333333,
+    "relationship_percentile": 55.08474576271186,
+    "measured_strength": 6.0
+   },
+   "diff": -1.0,
+   "flags": []
+  },
+  {
+   "a": "27",
+   "b": "65",
+   "source": "Artificial Life",
+   "target": "Collective Behaviour",
+   "forward": {
+    "founding": {
+     "reach": 0.21305841924398625,
+     "low": 0.18395027386554574,
+     "flow": 62,
+     "n": 291,
+     "from": 2002,
+     "to": 2011
+    },
+    "sustained": {
+     "reach": 0.13847012841987716,
+     "low": 0.12834125615737504,
+     "flow": 248,
+     "n": 1791
+    },
+    "onset": 1997,
+    "top_work_dependence": 0.9530201342281879,
+    "founding_without_top": 0.003436426116838488,
+    "sustained_without_top": 0.0072585147962032385
+   },
+   "overlap": 0.010568696527428284,
+   "cocite_share": 0.18660049627791564,
+   "top_work": "Flocks, herds and schools: A distributed behavioral model",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 491,
+     "from": 1987,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.022518159806295398,
+     "low": 0.01974380084035566,
+     "flow": 93,
+     "n": 4130
+    },
+    "onset": 2001
+   },
+   "rel": 203,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 2002,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.21305841924398625,
+    "low": 0.18395027386554574,
+    "background_percentile": 100.0,
+    "relationship_percentile": 98.30508474576271,
+    "measured_strength": 9.0
+   },
+   "diff": 3.0,
+   "flags": [
+    "95% of citing works cite only Flocks, herds and schools: A distributed"
+   ]
+  },
+  {
+   "a": "1",
+   "b": "14",
+   "source": "Cybernetics",
+   "target": "Social Systems Theory",
+   "forward": {
+    "founding": {
+     "reach": 0.04,
+     "low": 0.021437578512653134,
+     "flow": 4,
+     "n": 100,
+     "from": 1959,
+     "to": 1974
+    },
+    "sustained": {
+     "reach": 0.014061312389156321,
+     "low": 0.01246116373393043,
+     "flow": 111,
+     "n": 7894
+    },
+    "onset": 1982,
+    "top_work_dependence": 0.011299435028248594,
+    "founding_without_top": 0.04,
+    "sustained_without_top": 0.013934633899163922
+   },
+   "overlap": 0.020193009488281566,
+   "cocite_share": 0.04764641095628023,
+   "top_work": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 106,
+     "from": 1943,
+     "to": 1952
+    },
+    "sustained": {
+     "reach": 0.005825885468387951,
+     "low": 0.0050842368741844035,
+     "flow": 88,
+     "n": 15105
+    },
+    "onset": 1969
+   },
+   "rel": 206,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 1959,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.04,
+    "low": 0.021437578512653134,
+    "background_percentile": 83.33333333333333,
+    "relationship_percentile": 44.49152542372881,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "founding window rests on fewer than 5 citing works",
+    "founding window before 1980 (thin coverage)"
+   ]
+  },
+  {
+   "a": "1",
+   "b": "4",
+   "source": "Cybernetics",
+   "target": "General Systems Theory",
+   "forward": {
+    "founding": {
+     "reach": 0.049586776859504134,
+     "low": 0.02978194987366919,
+     "flow": 6,
+     "n": 121,
+     "from": 1956,
+     "to": 1970
+    },
+    "sustained": {
+     "reach": 0.045863309352517985,
+     "low": 0.040505777338501164,
+     "flow": 102,
+     "n": 2224
+    },
+    "onset": 1968,
+    "top_work_dependence": 0.022321428571428603,
+    "founding_without_top": 0.049586776859504134,
+    "sustained_without_top": 0.045863309352517985
+   },
+   "overlap": 0.1056594607724071,
+   "cocite_share": 0.14675385333956095,
+   "top_work": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 106,
+     "from": 1943,
+     "to": 1952
+    },
+    "sustained": {
+     "reach": 0.012711022840119166,
+     "low": 0.011594700946528667,
+     "flow": 192,
+     "n": 15105
+    },
+    "onset": 1968
+   },
+   "rel": 207,
+   "type": "Synthesis",
+   "strength": 5,
+   "year": 1956,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.045863309352517985,
+    "low": 0.040505777338501164,
+    "background_percentile": 100.0,
+    "relationship_percentile": 65.2542372881356,
+    "measured_strength": 6.0
+   },
+   "diff": 1.0,
+   "flags": [
+    "founding window before 1980 (thin coverage)"
+   ]
+  },
+  {
+   "a": "22",
+   "b": "66",
+   "source": "Phase Transitions & Critical Phenomena",
+   "target": "Econophysics & Sociophysics",
+   "forward": {
+    "founding": {
+     "reach": 0.03116883116883117,
+     "low": 0.024087592195189897,
+     "flow": 24,
+     "n": 770,
+     "from": 1995,
+     "to": 2004
+    },
+    "sustained": {
+     "reach": 0.024053452115812918,
+     "low": 0.021292438783970316,
+     "flow": 108,
+     "n": 4490
+    },
+    "onset": 1998,
+    "top_work_dependence": 0.08227848101265822,
+    "founding_without_top": 0.025974025974025976,
+    "sustained_without_top": 0.022271714922048998
+   },
+   "overlap": 0.039160401002506263,
+   "cocite_share": 0.0468640162461923,
+   "top_work": "Theory of dynamic critical phenomena",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.7072320429172247e-18,
+     "flow": 0,
+     "n": 102,
+     "from": 1937,
+     "to": 1956
+    },
+    "sustained": {
+     "reach": 0.007837514934289127,
+     "low": 0.007304063176875487,
+     "flow": 328,
+     "n": 41850
+    },
+    "onset": 1995
+   },
+   "rel": 215,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 1995,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.03116883116883117,
+    "low": 0.024087592195189897,
+    "background_percentile": 86.66666666666667,
+    "relationship_percentile": 52.54237288135594,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "8",
+   "b": "66",
+   "source": "Chaos Theory",
+   "target": "Econophysics & Sociophysics",
+   "forward": {
+    "founding": {
+     "reach": 0.023376623376623377,
+     "low": 0.017346653332853453,
+     "flow": 18,
+     "n": 770,
+     "from": 1995,
+     "to": 2004
+    },
+    "sustained": {
+     "reach": 0.025612472160356347,
+     "low": 0.022760033049501055,
+     "flow": 115,
+     "n": 4490
+    },
+    "onset": 1995,
+    "top_work_dependence": 0.7086092715231789,
+    "founding_without_top": 0.0012987012987012987,
+    "sustained_without_top": 0.008017817371937639
+   },
+   "overlap": 0.006892230576441102,
+   "cocite_share": 0.04061548074669999,
+   "top_work": "The Fractal Geometry of Nature",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 623,
+     "from": 1975,
+     "to": 1984
+    },
+    "sustained": {
+     "reach": 0.0017659633794962356,
+     "low": 0.001490741395422128,
+     "flow": 57,
+     "n": 32277
+    },
+    "onset": 1998
+   },
+   "rel": 217,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 1995,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.025612472160356347,
+    "low": 0.022760033049501055,
+    "background_percentile": 86.66666666666667,
+    "relationship_percentile": 47.45762711864407,
+    "measured_strength": 6.0
+   },
+   "diff": 1.0,
+   "flags": [
+    "71% of citing works cite only The Fractal Geometry of Nature"
+   ]
+  },
+  {
+   "a": "28",
+   "b": "66",
+   "source": "Self-Organised Criticality",
+   "target": "Econophysics & Sociophysics",
+   "forward": {
+    "founding": {
+     "reach": 0.024675324675324677,
+     "low": 0.018458609916875087,
+     "flow": 19,
+     "n": 770,
+     "from": 1995,
+     "to": 2004
+    },
+    "sustained": {
+     "reach": 0.014031180400890868,
+     "low": 0.011952676764124663,
+     "flow": 63,
+     "n": 4490
+    },
+    "onset": 1997,
+    "top_work_dependence": 0.23684210526315785,
+    "founding_without_top": 0.01818181818181818,
+    "sustained_without_top": 0.01046770601336303
+   },
+   "overlap": 0.0042293233082706765,
+   "cocite_share": 0.05123799109583691,
+   "top_work": "Self-Organized Criticality: An Explanation of the 1/f Noise",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 721,
+     "from": 1987,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.014792899408284023,
+     "low": 0.0122381041541397,
+     "flow": 45,
+     "n": 3042
+    },
+    "onset": 1996
+   },
+   "rel": 218,
+   "type": "Foundation",
+   "strength": 4,
+   "year": 1995,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.024675324675324677,
+    "low": 0.018458609916875087,
+    "background_percentile": 80.0,
+    "relationship_percentile": 38.13559322033898,
+    "measured_strength": 6.0
+   },
+   "diff": 2.0,
+   "flags": []
+  },
+  {
+   "a": "33",
+   "b": "66",
+   "source": "Complexity Economics",
+   "target": "Econophysics & Sociophysics",
+   "forward": {
+    "founding": {
+     "reach": 0.10526315789473684,
+     "low": 0.09443079812359466,
+     "flow": 126,
+     "n": 1197,
+     "from": 1997,
+     "to": 2006
+    },
+    "sustained": {
+     "reach": 0.041648106904231624,
+     "low": 0.03799163094575158,
+     "flow": 187,
+     "n": 4490
+    },
+    "onset": 1996,
+    "top_work_dependence": 0.015873015873015928,
+    "founding_without_top": 0.10442773600668337,
+    "sustained_without_top": 0.04053452115812917
+   },
+   "overlap": 0.0,
+   "cocite_share": 0.06490666250097633,
+   "top_work": "Competing Technologies, Increasing Returns, and Lock-In by Historical Events",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.008695652173913044,
+     "low": 0.002604499921294326,
+     "flow": 1,
+     "n": 115,
+     "from": 1987,
+     "to": 2001
+    },
+    "sustained": {
+     "reach": 0.04233409610983982,
+     "low": 0.03442991867069385,
+     "flow": 37,
+     "n": 874
+    },
+    "onset": 2001
+   },
+   "rel": 219,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 1997,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.10526315789473684,
+    "low": 0.09443079812359466,
+    "background_percentile": 100.0,
+    "relationship_percentile": 87.28813559322035,
+    "measured_strength": 7.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "10",
+   "b": "66",
+   "source": "Network Science",
+   "target": "Econophysics & Sociophysics",
+   "forward": {
+    "founding": {
+     "reach": 0.08104298801973221,
+     "low": 0.07471749150479667,
+     "flow": 230,
+     "n": 2838,
+     "from": 2009,
+     "to": 2018
+    },
+    "sustained": {
+     "reach": 0.08685968819599109,
+     "low": 0.08162312432102675,
+     "flow": 390,
+     "n": 4490
+    },
+    "onset": 1999,
+    "top_work_dependence": 0.12264150943396224,
+    "founding_without_top": 0.07505285412262157,
+    "sustained_without_top": 0.07639198218262806
+   },
+   "overlap": 0.023809523809523808,
+   "cocite_share": 0.17886432867296728,
+   "top_work": "Collective dynamics of ‘small-world’ networks",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.02008765522279036,
+     "low": 0.016928056179967486,
+     "flow": 55,
+     "n": 2738,
+     "from": 1998,
+     "to": 2007
+    },
+    "sustained": {
+     "reach": 0.011441073093752242,
+     "low": 0.010653114966015198,
+     "flow": 319,
+     "n": 27882
+    },
+    "onset": 1999
+   },
+   "rel": 220,
+   "type": "Application",
+   "strength": 6,
+   "year": 2009,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.08685968819599109,
+    "low": 0.08162312432102675,
+    "background_percentile": 100.0,
+    "relationship_percentile": 84.7457627118644,
+    "measured_strength": 7.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "29",
+   "b": "67",
+   "source": "Autopoiesis & Enactivism",
+   "target": "Embodied & Extended Cognition",
+   "forward": {
+    "founding": {
+     "reach": 0.09692423105776445,
+     "low": 0.09237863799293848,
+     "flow": 646,
+     "n": 6665,
+     "from": 2010,
+     "to": 2019
+    },
+    "sustained": {
+     "reach": 0.10056749465066518,
+     "low": 0.09691054177106415,
+     "flow": 1081,
+     "n": 10749
+    },
+    "onset": 1993,
+    "top_work_dependence": 0.3936758893280632,
+    "founding_without_top": 0.06166541635408852,
+    "sustained_without_top": 0.061587124383663594
+   },
+   "overlap": 0.04189044038668099,
+   "cocite_share": 0.14448958120232633,
+   "top_work": "The Embodied Mind: Cognitive Science and Human Experience",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.7077525045389076e-18,
+     "flow": 0,
+     "n": 104,
+     "from": 1972,
+     "to": 1988
+    },
+    "sustained": {
+     "reach": 0.08527349228611501,
+     "low": 0.08112945011534994,
+     "flow": 608,
+     "n": 7130
+    },
+    "onset": 1998
+   },
+   "rel": 221,
+   "type": "Synthesis",
+   "strength": 7,
+   "year": 2010,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.10056749465066518,
+    "low": 0.09691054177106415,
+    "background_percentile": 100.0,
+    "relationship_percentile": 88.13559322033898,
+    "measured_strength": 7.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "53",
+   "b": "67",
+   "source": "Dynamic Systems Approach to Development",
+   "target": "Embodied & Extended Cognition",
+   "forward": {
+    "founding": {
+     "reach": 0.05894886363636364,
+     "low": 0.051406617016343345,
+     "flow": 83,
+     "n": 1408,
+     "from": 1998,
+     "to": 2007
+    },
+    "sustained": {
+     "reach": 0.02530467950507024,
+     "low": 0.023434650415714176,
+     "flow": 272,
+     "n": 10749
+    },
+    "onset": 1996,
+    "top_work_dependence": 0.41102756892230574,
+    "founding_without_top": 0.02911931818181818,
+    "sustained_without_top": 0.014699041771327566
+   },
+   "overlap": 0.01051097130581556,
+   "cocite_share": 0.0444515883917351,
+   "top_work": "A Dynamic Systems Approach to the Development of Cognition and Action",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.018867924528301886,
+     "low": 0.007869095322339164,
+     "flow": 2,
+     "n": 106,
+     "from": 1987,
+     "to": 1997
+    },
+    "sustained": {
+     "reach": 0.05073859987154785,
+     "low": 0.044072031872530185,
+     "flow": 79,
+     "n": 1557
+    },
+    "onset": 1997
+   },
+   "rel": 223,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 1998,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.05894886363636364,
+    "low": 0.051406617016343345,
+    "background_percentile": 100.0,
+    "relationship_percentile": 72.88135593220339,
+    "measured_strength": 7.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "27",
+   "b": "67",
+   "source": "Artificial Life",
+   "target": "Embodied & Extended Cognition",
+   "forward": {
+    "founding": {
+     "reach": 0.011742892459826947,
+     "low": 0.008771927360602767,
+     "flow": 19,
+     "n": 1618,
+     "from": 1999,
+     "to": 2008
+    },
+    "sustained": {
+     "reach": 0.0033491487580240022,
+     "low": 0.002706883195802212,
+     "flow": 36,
+     "n": 10749
+    },
+    "onset": 2000,
+    "top_work_dependence": 0.1428571428571429,
+    "founding_without_top": 0.011742892459826947,
+    "sustained_without_top": 0.002604893478463113
+   },
+   "overlap": 0.0034525088230781035,
+   "cocite_share": 0.018587251950784697,
+   "top_work": "Flocks, herds and schools: A distributed behavioral model",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.024439918533604887,
+     "low": 0.016969714419903886,
+     "flow": 12,
+     "n": 491,
+     "from": 1987,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.01864406779661017,
+     "low": 0.016131684915247087,
+     "flow": 77,
+     "n": 4130
+    },
+    "onset": 1992
+   },
+   "rel": 224,
+   "type": "Foundation",
+   "strength": 4,
+   "year": 1999,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.011742892459826947,
+    "low": 0.008771927360602767,
+    "background_percentile": 80.0,
+    "relationship_percentile": 25.423728813559322,
+    "measured_strength": 5.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "67",
+   "b": "18",
+   "source": "Embodied & Extended Cognition",
+   "target": "Predictive Processing",
+   "forward": {
+    "founding": {
+     "reach": 0.05209452201933405,
+     "low": 0.04588042836004901,
+     "flow": 97,
+     "n": 1862,
+     "from": 2013,
+     "to": 2022
+    },
+    "sustained": {
+     "reach": 0.04183942706370147,
+     "low": 0.03713447363624046,
+     "flow": 111,
+     "n": 2653
+    },
+    "onset": 2011,
+    "top_work_dependence": 0.0,
+    "founding_without_top": 0.05209452201933405,
+    "sustained_without_top": 0.04183942706370147
+   },
+   "overlap": 0.021517140773158278,
+   "cocite_share": 0.12314540059347182,
+   "top_work": "Cognition in the Wild",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 2.1605184595074653e-19,
+     "flow": 0,
+     "n": 450,
+     "from": 1991,
+     "to": 2000
+    },
+    "sustained": {
+     "reach": 0.02837473253325891,
+     "low": 0.026393177621427125,
+     "flow": 305,
+     "n": 10749
+    },
+    "onset": 2003
+   },
+   "rel": 225,
+   "type": "Foundation",
+   "strength": 6,
+   "year": 2013,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.05209452201933405,
+    "low": 0.04588042836004901,
+    "background_percentile": 100.0,
+    "relationship_percentile": 66.94915254237289,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "31",
+   "b": "68",
+   "source": "Evolutionary Game Theory",
+   "target": "Cultural Evolution",
+   "forward": {
+    "founding": {
+     "reach": 0.056910569105691054,
+     "low": 0.035521500639568396,
+     "flow": 7,
+     "n": 123,
+     "from": 1992,
+     "to": 2001
+    },
+    "sustained": {
+     "reach": 0.04417670682730924,
+     "low": 0.03893947287547805,
+     "flow": 99,
+     "n": 2241
+    },
+    "onset": 1989,
+    "top_work_dependence": 0.2847222222222222,
+    "founding_without_top": 0.016260162601626018,
+    "sustained_without_top": 0.03302097278000892
+   },
+   "overlap": 0.010482180293501049,
+   "cocite_share": 0.1302114970456679,
+   "top_work": "The Evolution of Cooperation",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.008695652173913044,
+     "low": 0.002604499921294326,
+     "flow": 1,
+     "n": 115,
+     "from": 1973,
+     "to": 1982
+    },
+    "sustained": {
+     "reach": 0.015102395825096862,
+     "low": 0.013774147445853282,
+     "flow": 191,
+     "n": 12647
+    },
+    "onset": 1986
+   },
+   "rel": 227,
+   "type": "Application",
+   "strength": 6,
+   "year": 1992,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.04417670682730924,
+    "low": 0.03893947287547805,
+    "background_percentile": 100.0,
+    "relationship_percentile": 63.559322033898304,
+    "measured_strength": 6.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "11",
+   "b": "68",
+   "source": "Agent-Based Modelling",
+   "target": "Cultural Evolution",
+   "forward": {
+    "founding": {
+     "reach": 0.016877637130801686,
+     "low": 0.010794716366427341,
+     "flow": 8,
+     "n": 474,
+     "from": 2000,
+     "to": 2009
+    },
+    "sustained": {
+     "reach": 0.0071396697902722,
+     "low": 0.005193688026666797,
+     "flow": 16,
+     "n": 2241
+    },
+    "onset": 2003,
+    "top_work_dependence": 0.125,
+    "founding_without_top": 0.016877637130801686,
+    "sustained_without_top": 0.005800981704596163
+   },
+   "overlap": 0.0286512928022362,
+   "cocite_share": 0.024076426086476338,
+   "top_work": "Dynamic models of segregation",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.010657193605683837,
+     "low": 0.00636254443219076,
+     "flow": 6,
+     "n": 563,
+     "from": 1990,
+     "to": 1999
+    },
+    "sustained": {
+     "reach": 0.00519318154497151,
+     "low": 0.004760629526877675,
+     "flow": 216,
+     "n": 41593
+    },
+    "onset": 1996
+   },
+   "rel": 229,
+   "type": "Application",
+   "strength": 4,
+   "year": 2000,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.016877637130801686,
+    "low": 0.010794716366427341,
+    "background_percentile": 80.0,
+    "relationship_percentile": 28.8135593220339,
+    "measured_strength": 5.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "68",
+   "b": "61",
+   "source": "Cultural Evolution",
+   "target": "Extended Evolutionary Synthesis",
+   "forward": {
+    "founding": {
+     "reach": 0.19797979797979798,
+     "low": 0.17604115484026847,
+     "flow": 98,
+     "n": 495,
+     "from": 2007,
+     "to": 2016
+    },
+    "sustained": {
+     "reach": 0.15418118466898956,
+     "low": 0.1410165446304015,
+     "flow": 177,
+     "n": 1148
+    },
+    "onset": 1998,
+    "top_work_dependence": 0.0430622009569378,
+    "founding_without_top": 0.18585858585858586,
+    "sustained_without_top": 0.1489547038327526
+   },
+   "overlap": 0.05027932960893855,
+   "cocite_share": 0.1688981868898187,
+   "top_work": "Culture and the Evolutionary Process",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.706964206168848e-18,
+     "flow": 0,
+     "n": 101,
+     "from": 1981,
+     "to": 1995
+    },
+    "sustained": {
+     "reach": 0.0642570281124498,
+     "low": 0.05793242257423935,
+     "flow": 144,
+     "n": 2241
+    },
+    "onset": 2003
+   },
+   "rel": 230,
+   "type": "Foundation",
+   "strength": 7,
+   "year": 2000,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.19797979797979798,
+    "low": 0.17604115484026847,
+    "background_percentile": 100.0,
+    "relationship_percentile": 96.61016949152543,
+    "measured_strength": 8.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "10",
+   "b": "70",
+   "source": "Network Science",
+   "target": "Network Approach to Psychopathology",
+   "forward": {
+    "founding": {
+     "reach": 0.06746626686656672,
+     "low": 0.05605173252402052,
+     "flow": 45,
+     "n": 667,
+     "from": 2010,
+     "to": 2019
+    },
+    "sustained": {
+     "reach": 0.031997514756135444,
+     "low": 0.028254576496330924,
+     "flow": 103,
+     "n": 3219
+    },
+    "onset": 2009,
+    "top_work_dependence": 0.2596153846153846,
+    "founding_without_top": 0.053973013493253376,
+    "sustained_without_top": 0.023920472196334266
+   },
+   "overlap": 0.02599009900990099,
+   "cocite_share": 0.05374858721587342,
+   "top_work": "Collective dynamics of ‘small-world’ networks",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 2738,
+     "from": 1998,
+     "to": 2007
+    },
+    "sustained": {
+     "reach": 0.004483179111971882,
+     "low": 0.0039988001018208125,
+     "flow": 125,
+     "n": 27882
+    },
+    "onset": 2012
+   },
+   "rel": 231,
+   "type": "Foundation",
+   "strength": 7,
+   "year": 2010,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.06746626686656672,
+    "low": 0.05605173252402052,
+    "background_percentile": 100.0,
+    "relationship_percentile": 77.11864406779661,
+    "measured_strength": 7.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "32",
+   "b": "70",
+   "source": "Resilience Thinking",
+   "target": "Network Approach to Psychopathology",
+   "forward": {
+    "founding": {
+     "reach": 0.005122367672168469,
+     "low": 0.003354496398917426,
+     "flow": 9,
+     "n": 1757,
+     "from": 2013,
+     "to": 2022
+    },
+    "sustained": {
+     "reach": 0.003727865796831314,
+     "low": 0.002581621953055891,
+     "flow": 12,
+     "n": 3219
+    },
+    "onset": 2017,
+    "top_work_dependence": 0.08333333333333337,
+    "founding_without_top": 0.005122367672168469,
+    "sustained_without_top": 0.003417210313762038
+   },
+   "overlap": 0.0,
+   "cocite_share": 0.01105111139017958,
+   "top_work": "Resilience and stability of ecological systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 8.567808261598088e-19,
+     "flow": 0,
+     "n": 133,
+     "from": 1973,
+     "to": 2004
+    },
+    "sustained": {
+     "reach": 0.00199203187250996,
+     "low": 0.0013571139799844797,
+     "flow": 11,
+     "n": 5522
+    },
+    "onset": 2014
+   },
+   "rel": 232,
+   "type": "Application",
+   "strength": 4,
+   "year": 2013,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.005122367672168469,
+    "low": 0.003354496398917426,
+    "background_percentile": 60.0,
+    "relationship_percentile": 14.40677966101695,
+    "measured_strength": 4.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "24",
+   "b": "70",
+   "source": "Catastrophe Theory",
+   "target": "Network Approach to Psychopathology",
+   "forward": {
+    "founding": {
+     "reach": 0.002252977148374638,
+     "low": 0.0013948637790137687,
+     "flow": 7,
+     "n": 3107,
+     "from": 2016,
+     "to": 2024
+    },
+    "sustained": {
+     "reach": 0.0021745883814849334,
+     "low": 0.0013463163093047886,
+     "flow": 7,
+     "n": 3219
+    },
+    "onset": 2021,
+    "top_work_dependence": 0.1428571428571429,
+    "founding_without_top": 0.0019311232700354038,
+    "sustained_without_top": 0.001863932898415657
+   },
+   "overlap": 0.0006188118811881188,
+   "cocite_share": 0.0061534597513499935,
+   "top_work": "Structural Stability and Morphogenesis: An Outline of a General Theory of Models",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 337,
+     "from": 1970,
+     "to": 1979
+    },
+    "sustained": {
+     "reach": 0.003904343582235237,
+     "low": 0.0024925745115911093,
+     "flow": 8,
+     "n": 2049
+    },
+    "onset": 2017
+   },
+   "rel": 234,
+   "type": "Application",
+   "strength": 4,
+   "year": 2016,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.002252977148374638,
+    "low": 0.0013948637790137687,
+    "background_percentile": 56.666666666666664,
+    "relationship_percentile": 5.084745762711865,
+    "measured_strength": 4.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "8",
+   "b": "71",
+   "source": "Chaos Theory",
+   "target": "Dynamical Disease & Physiological Complexity",
+   "forward": {
+    "founding": {
+     "reach": 0.17094017094017094,
+     "low": 0.1309678114637426,
+     "flow": 20,
+     "n": 117,
+     "from": 1977,
+     "to": 1994
+    },
+    "sustained": {
+     "reach": 0.03872355683040516,
+     "low": 0.035546308315231985,
+     "flow": 216,
+     "n": 5578
+    },
+    "onset": 1985,
+    "top_work_dependence": 0.31182795698924726,
+    "founding_without_top": 0.1111111111111111,
+    "sustained_without_top": 0.027249910362136965
+   },
+   "overlap": 0.08049659591509811,
+   "cocite_share": 0.0875868603916614,
+   "top_work": "The Fractal Geometry of Nature",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.028892455858747994,
+     "low": 0.021452968284668854,
+     "flow": 18,
+     "n": 623,
+     "from": 1975,
+     "to": 1984
+    },
+    "sustained": {
+     "reach": 0.020509960653096633,
+     "low": 0.019523004300222642,
+     "flow": 662,
+     "n": 32277
+    },
+    "onset": 1980
+   },
+   "rel": 235,
+   "type": "Foundation",
+   "strength": 8,
+   "year": 1977,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.17094017094017094,
+    "low": 0.1309678114637426,
+    "background_percentile": 100.0,
+    "relationship_percentile": 94.0677966101695,
+    "measured_strength": 8.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "founding window before 1980 (thin coverage)"
+   ]
+  },
+  {
+   "a": "10",
+   "b": "71",
+   "source": "Network Science",
+   "target": "Dynamical Disease & Physiological Complexity",
+   "forward": {
+    "founding": {
+     "reach": 0.0063922270519048835,
+     "low": 0.004953476979424005,
+     "flow": 25,
+     "n": 3911,
+     "from": 2012,
+     "to": 2021
+    },
+    "sustained": {
+     "reach": 0.005557547508067408,
+     "low": 0.004419319717704253,
+     "flow": 31,
+     "n": 5578
+    },
+    "onset": 2011,
+    "top_work_dependence": 0.303030303030303,
+    "founding_without_top": 0.004091025313219126,
+    "sustained_without_top": 0.003944065973467192
+   },
+   "overlap": 0.0013349352556401015,
+   "cocite_share": 0.01819330385344283,
+   "top_work": "Collective dynamics of ‘small-world’ networks",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0018261504747991235,
+     "low": 0.0010376054857473263,
+     "flow": 5,
+     "n": 2738,
+     "from": 1998,
+     "to": 2007
+    },
+    "sustained": {
+     "reach": 0.002689907467183129,
+     "low": 0.002320601500905695,
+     "flow": 75,
+     "n": 27882
+    },
+    "onset": 2005
+   },
+   "rel": 238,
+   "type": "Application",
+   "strength": 4,
+   "year": 2012,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.0063922270519048835,
+    "low": 0.004953476979424005,
+    "background_percentile": 70.0,
+    "relationship_percentile": 17.796610169491526,
+    "measured_strength": 5.0
+   },
+   "diff": 1.0,
+   "flags": [
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "32",
+   "b": "71",
+   "source": "Resilience Thinking",
+   "target": "Dynamical Disease & Physiological Complexity",
+   "forward": {
+    "founding": {
+     "reach": 0.0009910802775024777,
+     "low": 0.000527760581479297,
+     "flow": 4,
+     "n": 4036,
+     "from": 2013,
+     "to": 2022
+    },
+    "sustained": {
+     "reach": 0.0007171029042667623,
+     "low": 0.00038184776865950735,
+     "flow": 4,
+     "n": 5578
+    },
+    "onset": 2016,
+    "top_work_dependence": 0.25,
+    "founding_without_top": 0.0007433102081268583,
+    "sustained_without_top": 0.0005378271782000717
+   },
+   "overlap": 0.0,
+   "cocite_share": 0.001137081490840177,
+   "top_work": "Resilience and stability of ecological systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 8.567808261598088e-19,
+     "flow": 0,
+     "n": 133,
+     "from": 1973,
+     "to": 2004
+    },
+    "sustained": {
+     "reach": 0.00018109380659181456,
+     "low": 5.4166115366653516e-05,
+     "flow": 1,
+     "n": 5522
+    },
+    "onset": null
+   },
+   "rel": 239,
+   "type": "Application",
+   "strength": 4,
+   "year": 2013,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.0009910802775024777,
+    "low": 0.000527760581479297,
+    "background_percentile": 36.666666666666664,
+    "relationship_percentile": 3.389830508474576,
+    "measured_strength": 4.0
+   },
+   "diff": 0.0,
+   "flags": [
+    "founding window rests on fewer than 5 citing works",
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "45",
+   "b": "72",
+   "source": "Actor-Network Theory",
+   "target": "Sustainability Transitions",
+   "forward": {
+    "founding": {
+     "reach": 0.050682261208576995,
+     "low": 0.03964180207347945,
+     "flow": 26,
+     "n": 513,
+     "from": 2002,
+     "to": 2011
+    },
+    "sustained": {
+     "reach": 0.021031658180208104,
+     "low": 0.018464518781715143,
+     "flow": 95,
+     "n": 4517
+    },
+    "onset": 2003,
+    "top_work_dependence": 0.19266055045871555,
+    "founding_without_top": 0.04873294346978557,
+    "sustained_without_top": 0.016382554793004208
+   },
+   "overlap": 0.0062266500622665,
+   "cocite_share": 0.04219409282700422,
+   "top_work": "Reassembling the Social: An Introduction to Actor-Network-Theory",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 1.7072320429172247e-18,
+     "flow": 0,
+     "n": 102,
+     "from": 1986,
+     "to": 1998
+    },
+    "sustained": {
+     "reach": 0.005160067396798652,
+     "low": 0.004299552982793985,
+     "flow": 49,
+     "n": 9496
+    },
+    "onset": 2008
+   },
+   "rel": 240,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 2002,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.050682261208576995,
+    "low": 0.03964180207347945,
+    "background_percentile": 100.0,
+    "relationship_percentile": 64.40677966101694,
+    "measured_strength": 6.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "9",
+   "b": "72",
+   "source": "Complex Adaptive Systems",
+   "target": "Sustainability Transitions",
+   "forward": {
+    "founding": {
+     "reach": 0.012896825396825396,
+     "low": 0.009069936468368527,
+     "flow": 13,
+     "n": 1008,
+     "from": 2005,
+     "to": 2014
+    },
+    "sustained": {
+     "reach": 0.0046491033872038965,
+     "low": 0.003519777237372667,
+     "flow": 21,
+     "n": 4517
+    },
+    "onset": 2007,
+    "top_work_dependence": 0.040000000000000036,
+    "founding_without_top": 0.011904761904761904,
+    "sustained_without_top": 0.004427717511622758
+   },
+   "overlap": 0.0043586550435865505,
+   "cocite_share": 0.013047711781888996,
+   "top_work": "Adaptation in Natural and Artificial Systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 116,
+     "from": 1986,
+     "to": 1996
+    },
+    "sustained": {
+     "reach": 0.007362784471218206,
+     "low": 0.006074586898810607,
+     "flow": 44,
+     "n": 5976
+    },
+    "onset": 2007
+   },
+   "rel": 241,
+   "type": "Foundation",
+   "strength": 5,
+   "year": 2005,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.012896825396825396,
+    "low": 0.009069936468368527,
+    "background_percentile": 80.0,
+    "relationship_percentile": 27.11864406779661,
+    "measured_strength": 5.0
+   },
+   "diff": 0.0,
+   "flags": []
+  },
+  {
+   "a": "32",
+   "b": "72",
+   "source": "Resilience Thinking",
+   "target": "Sustainability Transitions",
+   "forward": {
+    "founding": {
+     "reach": 0.02050580997949419,
+     "low": 0.01626718392153963,
+     "flow": 30,
+     "n": 1463,
+     "from": 2007,
+     "to": 2016
+    },
+    "sustained": {
+     "reach": 0.013947310161611689,
+     "low": 0.011881161822311668,
+     "flow": 63,
+     "n": 4517
+    },
+    "onset": 2005,
+    "top_work_dependence": 0.06578947368421051,
+    "founding_without_top": 0.02050580997949419,
+    "sustained_without_top": 0.013061766659287138
+   },
+   "overlap": 0.004151100041511001,
+   "cocite_share": 0.05121713729308666,
+   "top_work": "Resilience and stability of ecological systems",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 8.567808261598088e-19,
+     "flow": 0,
+     "n": 133,
+     "from": 1973,
+     "to": 2004
+    },
+    "sustained": {
+     "reach": 0.010865628395508874,
+     "low": 0.009217468650550373,
+     "flow": 60,
+     "n": 5522
+    },
+    "onset": 2008
+   },
+   "rel": 242,
+   "type": "Foundation",
+   "strength": 4,
+   "year": 2007,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.02050580997949419,
+    "low": 0.01626718392153963,
+    "background_percentile": 80.0,
+    "relationship_percentile": 35.59322033898305,
+    "measured_strength": 5.0
+   },
+   "diff": 1.0,
+   "flags": []
+  },
+  {
+   "a": "11",
+   "b": "72",
+   "source": "Agent-Based Modelling",
+   "target": "Sustainability Transitions",
+   "forward": {
+    "founding": {
+     "reach": 0.006666666666666667,
+     "low": 0.004618514647256726,
+     "flow": 12,
+     "n": 1800,
+     "from": 2008,
+     "to": 2017
+    },
+    "sustained": {
+     "reach": 0.003320788133717069,
+     "low": 0.0023897200762617163,
+     "flow": 15,
+     "n": 4517
+    },
+    "onset": 2008,
+    "top_work_dependence": 0.2941176470588235,
+    "founding_without_top": 0.0044444444444444444,
+    "sustained_without_top": 0.0024352446313925173
+   },
+   "overlap": 0.0078870900788709,
+   "cocite_share": 0.009737098344693282,
+   "top_work": "Dynamic models of segregation",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 2.1620966351843817e-19,
+     "flow": 0,
+     "n": 563,
+     "from": 1990,
+     "to": 1999
+    },
+    "sustained": {
+     "reach": 0.0018512730507537327,
+     "low": 0.001600102594624352,
+     "flow": 77,
+     "n": 41593
+    },
+    "onset": 2006
+   },
+   "rel": 243,
+   "type": "Application",
+   "strength": 4,
+   "year": 2008,
+   "chosen": {
+    "window": "founding",
+    "reach": 0.006666666666666667,
+    "low": 0.004618514647256726,
+    "background_percentile": 70.0,
+    "relationship_percentile": 16.94915254237288,
+    "measured_strength": 5.0
+   },
+   "diff": 1.0,
+   "flags": [
+    "inside the background (<= 75th percentile)"
+   ]
+  },
+  {
+   "a": "72",
+   "b": "43",
+   "source": "Sustainability Transitions",
+   "target": "Planetary Boundaries & Tipping Points",
+   "forward": {
+    "founding": {
+     "reach": 0.008203799654576857,
+     "low": 0.006125861968998605,
+     "flow": 19,
+     "n": 2316,
+     "from": 2018,
+     "to": 2024
+    },
+    "sustained": {
+     "reach": 0.011624045167718366,
+     "low": 0.009373429370599314,
+     "flow": 35,
+     "n": 3011
+    },
+    "onset": 2010,
+    "top_work_dependence": 0.19444444444444442,
+    "founding_without_top": 0.006044905008635579,
+    "sustained_without_top": 0.009299236134174693
+   },
+   "overlap": 0.013407455853499018,
+   "cocite_share": 0.03135380126036073,
+   "top_work": "Technological transitions as evolutionary reconfiguration processes: a multi-level perspective and a case-study",
+   "bridge": null,
+   "reverse": {
+    "founding": {
+     "reach": 0.0,
+     "low": 0.0,
+     "flow": 0,
+     "n": 513,
+     "from": 2002,
+     "to": 2011
+    },
+    "sustained": {
+     "reach": 0.03320788133717069,
+     "low": 0.029957206305636665,
+     "flow": 150,
+     "n": 4517
+    },
+    "onset": 2010
+   },
+   "rel": 244,
+   "type": "Foundation",
+   "strength": 4,
+   "year": 2018,
+   "chosen": {
+    "window": "sustained",
+    "reach": 0.011624045167718366,
+    "low": 0.009373429370599314,
+    "background_percentile": 80.0,
+    "relationship_percentile": 27.966101694915253,
+    "measured_strength": 5.0
+   },
+   "diff": 1.0,
+   "flags": [
+    "reverse direction cited more (3.3% against 1.2%)"
+   ]
+  }
+ ]
+}

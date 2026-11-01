@@ -1,0 +1,178 @@
+{
+ "3312-2000-refs": {
+  "count": 100,
+  "median": 8.5,
+  "p90": 62,
+  "en": 60,
+  "top_publishers": {
+   "null": 39,
+   "Springer VS": 20,
+   "Organization for Economic Cooperation and Development": 7
+  }
+ },
+ "3312-2000-norefs": {
+  "count": 100,
+  "median": 0.0,
+  "p90": 27,
+  "en": 64,
+  "top_publishers": {
+   "null": 51,
+   "Japan Society of Medical Entomology and Zoology": 23,
+   "Palgrave Macmillan": 4
+  }
+ },
+ "3312-2010-refs": {
+  "count": 100,
+  "median": 12.0,
+  "p90": 73,
+  "en": 68,
+  "top_publishers": {
+   "null": 37,
+   "Springer Nature": 9,
+   "Springer VS": 9
+  }
+ },
+ "3312-2010-norefs": {
+  "count": 100,
+  "median": 1.0,
+  "p90": 28,
+  "en": 65,
+  "top_publishers": {
+   "null": 39,
+   "Japan Society of Medical Entomology and Zoology": 7,
+   "Routledge": 6
+  }
+ },
+ "1408-2000-refs": {
+  "count": 88,
+  "median": 7.0,
+  "p90": 70,
+  "en": 41,
+  "top_publishers": {
+   "null": 51,
+   "Organization for Economic Cooperation and Development": 14,
+   "Japan Society of Medical Entomology and Zoology": 6
+  }
+ },
+ "1408-2000-norefs": {
+  "count": 100,
+  "median": 1.0,
+  "p90": 20,
+  "en": 44,
+  "top_publishers": {
+   "null": 45,
+   "Japan Society of Medical Entomology and Zoology": 14,
+   "Centre National de la Recherche Scientifique": 4
+  }
+ },
+ "1408-2010-refs": {
+  "count": 100,
+  "median": 5.0,
+  "p90": 65,
+  "en": 77,
+  "top_publishers": {
+   "null": 44,
+   "Organization for Economic Cooperation and Development": 8,
+   "Springer Nature": 7
+  }
+ },
+ "1408-2010-norefs": {
+  "count": 100,
+  "median": 0.0,
+  "p90": 18,
+  "en": 56,
+  "top_publishers": {
+   "null": 54,
+   "Japan Society of Medical Entomology and Zoology": 7,
+   "Peter Lang": 3
+  }
+ },
+ "1702-2000-refs": {
+  "count": 71,
+  "median": 30,
+  "p90": 451,
+  "en": 64,
+  "top_publishers": {
+   "Springer Nature": 23,
+   "null": 15,
+   "Springer Science+Business Media": 6
+  }
+ },
+ "1702-2000-norefs": {
+  "count": 100,
+  "median": 1.5,
+  "p90": 135,
+  "en": 80,
+  "top_publishers": {
+   "null": 31,
+   "Japan Society of Medical Entomology and Zoology": 16,
+   "Springer Nature": 12
+  }
+ },
+ "1702-2010-refs": {
+  "count": 100,
+  "median": 15.0,
+  "p90": 212,
+  "en": 91,
+  "top_publishers": {
+   "Springer Nature": 32,
+   "null": 29,
+   "Springer Science+Business Media": 6
+  }
+ },
+ "1702-2010-norefs": {
+  "count": 100,
+  "median": 1.0,
+  "p90": 34,
+  "en": 83,
+  "top_publishers": {
+   "null": 43,
+   "Springer Nature": 11,
+   "Centre National de la Recherche Scientifique": 8
+  }
+ },
+ "3204-2000-refs": {
+  "count": 20,
+  "median": 22.0,
+  "p90": 993,
+  "en": 16,
+  "top_publishers": {
+   "null": 5,
+   "Springer Nature": 3,
+   "Routledge": 2
+  }
+ },
+ "3204-2000-norefs": {
+  "count": 100,
+  "median": 1.0,
+  "p90": 133,
+  "en": 68,
+  "top_publishers": {
+   "null": 40,
+   "Japan Society of Medical Entomology and Zoology": 31,
+   "Routledge": 2
+  }
+ },
+ "3204-2010-refs": {
+  "count": 60,
+  "median": 16.5,
+  "p90": 153,
+  "en": 46,
+  "top_publishers": {
+   "null": 21,
+   "Routledge": 5,
+   "Oxford University Press": 3
+  }
+ },
+ "3204-2010-norefs": {
+  "count": 100,
+  "median": 0.0,
+  "p90": 31,
+  "en": 57,
+  "top_publishers": {
+   "null": 53,
+   "Oxford University Press": 8,
+   "Japan Society of Medical Entomology and Zoology": 6
+  }
+ }
+}
