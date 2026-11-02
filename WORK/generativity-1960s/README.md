@@ -1,12 +1,15 @@
 # The 1960s generativity trough: mostly real in what is measured, partly an artefact of how it is read
 
-**Status: research note, 2026-11-02, with three follow-ups (section 6); nothing in `src/` or the data is
-changed.** The pale 1960s in the river is a real feature of the measurement and robust to every pipeline setting
-tested: no correction (abstract drift, per-million normalisation, the top-decile bar and its early lean) produces it,
-and none removes it. The six 1958–65 works the histories read here name and the canon lacks would lift the trough
-from 0.243 to 0.285–0.297 and move no rule year; OpenAlex holds Russian-language work at about a tenth of its share
-in the abstracting services of the day, evenly across 1958–75, so the gap lowers the level, not the decade's
-shape. It is a trough *within* the
+**Status: research note, 2026-11-02, with follow-ups (section 6); nothing in `src/` or the data is changed.
+Wolfgang declined the canon additions (6.2) and the thin-data marking (5.1) on 2026-11-02; both stand here as
+proposals not taken.** The pale 1960s in the river is a real feature of the measurement and robust to every
+pipeline setting tested: no correction (abstract drift, per-million normalisation, the top-decile bar and its early
+lean) produces it, and none removes it. The six 1958–65 works the histories read here name and the canon lacks
+would lift the trough from 0.243 to 0.285–0.297 and move no rule year. OpenAlex holds Russian-language work at about
+a tenth of its share in the abstracting services of the day, evenly across 1958–75, so the gap lowers the level,
+not the decade's shape; the Soviet cybernetics boom shows in Cybernetics' matches only as 1–6 Russian works a year
+(6.4), and even Cybernetics at its peak throughout 1960–65 would lift the trough by 0.06 at most. It is a trough
+*within* the
 programmes founded before 1955, between their founding works (1948–57) and a second wave (1966–75), and it is
 in generativity alone: their uptake rises steadily through the decade. Three things make it look starker than
 the decade was, and those are artefacts of the reading rather than of the data:
@@ -208,7 +211,7 @@ measure dated by the programmes' own canons and starts records that as a trough.
 
 None is needed for correctness; each changes what the river says about the decade.
 
-1. **Mark thin years in the shade** (render only). Where a programme's core top-decile works fall below the thin
+1. **Mark thin years in the shade** (render only; **not taken**, Wolfgang, 2026-11-02). Where a programme's core top-decile works fall below the thin
    floor (1.05 a year), draw the shade differently (a hatch, or the halo reading's neutral) and say on the method
    page that pale there means “not measurable from the literature”, not “not generative”. No re-measurement and no
    re-solve; `src/lib/river/render.ts`, the readings' size budget, `pnpm verify` and the method page's screenshots.
@@ -220,7 +223,8 @@ None is needed for correctness; each changes what the river says about the decad
    need new judged samples (`biblio/scripts/noise.py`, a few credits each). Cybernetics' alone lifts 1960–65 from
    0.243 to 0.300. Cost: the samples, `top_bar.py`, `composite.py`, `ends.py`, `dates.py`, `pnpm river-index`, the
    re-solve (~5 CPU-minutes), and Cybernetics' dates re-read (its G peak and plateau move).
-4. **Add the canon works of 1958–65 the histories name** (re-measurement; the proposal is section 6.2). Six
+4. **Add the canon works of 1958–65 the histories name** (re-measurement; the proposal is section 6.2; **not
+   taken**, Wolfgang, 2026-11-02). Six
    works, four of them with a clear sourced role, lift the trough to 0.285–0.297 and move no rule year. Cost: the
    canon procedure of `../importance/composite/README.md` (“The canon”, `canon_top.py` 10 credits a programme), then
    the composite, ends, dates, river-index and the re-solve.
@@ -314,9 +318,9 @@ Theory and Systems Ecology keep their starts, peaks and ends; the measured range
 Systems Theory's peak range 1984–1991 / 1997–2005 to 1983–1991 / 1997–2004, Systems Ecology's peak start range from
 1967 to 1966) and Cybernetics' measured decline D by one year (1978 to 1977). Widom's and Pask's works, if they are
 flagged matches, only move a work from the top-decile part to the canon part. The two Parsons articles and
-Kroeber–Parsons carry most of the lift. **Proposed for Wolfgang's decision**: Widom 1965 and the two Parsons
-articles of 1963 (clear sourced roles); Kroeber–Parsons 1958 if “highly influential” suffices; Pask and Margalef
-not, on these sources. Adding any is a re-measurement and a re-solve.
+Kroeber–Parsons carry most of the lift. **Proposal not taken** (Wolfgang declined it on 2026-11-02; the canon is
+unchanged): Widom 1965 and the two Parsons articles of 1963 (clear sourced roles); Kroeber–Parsons 1958 if “highly
+influential” suffices; Pask and Margalef not, on these sources. Adding any would be a re-measurement and a re-solve.
 
 ### 6.3 OpenAlex's coverage of 1960s Russian-language literature
 
@@ -349,20 +353,52 @@ One anonymous request (Wolfgang's approval of 2026-11-02): no key, no `mailto`, 
   and cover-to-cover translation journals carried much Soviet physics and mathematics in English, which OpenAlex
   counts as English. **For the trough, the share is flat**: 2.05 % in 1958–65 against 2.13 % in 1966–75, so the
   under-coverage lowers both decades alike and cannot carve the 1960s out. It can still hide a programme whose
-  Russian literature peaked in the trough, Soviet cybernetics above all, which one `group_by` cannot measure:
-  that needs Cybernetics' query filtered to Russian and grouped by year, a second request (a few credits), not sent.
+  Russian literature peaked in the trough, Soviet cybernetics above all (6.4).
+
+### 6.4 Soviet cybernetics in Cybernetics' matches
+
+A second anonymous request (Wolfgang's approval of 2026-11-02), sent as the first: Cybernetics' query as the
+pipeline runs it (`../importance/biblio/queries.json`, version 4, as `title_and_abstract.search`) restricted to
+`language:ru` and grouped by year.
+
+- URL in `openalex/url-cybernetics-ru.txt` (the query percent-encoded); HTTP 200
+  (`openalex/status-cybernetics-ru.txt`); headers and the response as received beside it
+  (`openalex/headers-cybernetics-ru.txt`, `openalex/response-cybernetics-ru.json`): 536 works over 58 years, the
+  first in 1958. No key was requested.
+- `openalex_cyb_ru.py` sets them against all of the query's matches by year (`../importance/biblio/series.json`,
+  `P_all`, every language; the remainder, nearly all English, is the other column):
+
+| years | Russian-language matches | other matches | Russian share |
+|---|---|---|---|
+| 1950–57 | 0 | 183 | 0 |
+| 1958–67 | 34 | 672 | 4.8 % |
+| 1968–79 | 34 | 1 392 | 2.4 % |
+| 1980–91 | 12 | 1 551 | 0.8 % |
+| 1992–2024 | 404 | 20 326 | 1.9 % |
+
+  By year: 2, 2, 1, 1, 5, 6, 6, 5, 1, 5 in 1958–67, against 24–108 other matches a year.
+- **The boom is visible, faintly.** Russian matches begin in 1958, the movement's watershed year, and their share
+  is highest in 1958–67, twice that of 1968–79: the shape of the history in section 4. But they number 1–6 a year
+  while the Academy's Council counted 500 projects and 150 institutions by 1967. The query's terms are English, so
+  it finds Russian works only through English titles, abstracts or keywords; the language audit's probe found 936
+  further Russian works (all years) under *кибернетика* and its forms, of which about a third use the word in
+  cybernetics' sense (`../importance/languages/README.md`). With the tenfold under-coverage of 6.3 on top, Soviet
+  cybernetics is mostly absent from the measurement.
+- **What it means for the trough: little.** Cybernetics is the programme the gap hides, and it does not dip: its
+  genRel holds at 0.46–0.49 through 1960–65. Even at its own peak throughout those years, the active programmes'
+  mean would rise by 0.064 (to about 0.31), since it is one of 7–9 programmes then. The boom would turn Cybernetics'
+  1960s plateau into a second hump, which might move its dates; the decade's trough lies in the other
+  programmes.
 
 ## Open questions
 
-1. **Soviet cybernetics in OpenAlex.** Cybernetics' own query, filtered to Russian and grouped by year, would show
-   whether the boom of 1958–67 is in OpenAlex at all; one more anonymous request, not sent.
-2. **A systems-literature citation deficit.** Are the systems programmes' 1960s works cited mainly from books and
+1. **A systems-literature citation deficit.** Are the systems programmes' 1960s works cited mainly from books and
    unindexed literature, so that within-year percentiles understate them against their subfields? Would need the
    citing works' types for a sample of 1960s matches (OpenAlex; not run).
-3. **Should disciplines' generativity be measured?** Operations Research's canon holds 12 works of 1949–65; the
+2. **Should disciplines' generativity be measured?** Operations Research's canon holds 12 works of 1949–65; the
    1950s–60s generative work of the dataset's disciplines (Information Theory, Operations Research, Control Theory,
    Game Theory, Dynamical Systems, Cognitive Science) is outside every index by design.
-4. **General Systems Theory's 1960s.** Its trough is the deepest (0.13 of its peak in 1962) and no source read names
+3. **General Systems Theory's 1960s.** Its trough is the deepest (0.13 of its peak in 1962) and no source read names
    a work of 1958–65 with a role; a history of the systems movement (Hammond's *The Science of Synthesis*, 2003, not
    read) might.
 
@@ -371,7 +407,7 @@ One anonymous request (Wolfgang's approval of 2026-11-02): no key, no `mailto`, 
 From the repository root, each under `systemd-run --user --scope -p MemoryMax=6G -p MemorySwapMax=0`:
 `python3 -I WORK/generativity-1960s/characterise.py`, `decompose.py --per`, `inputs.py`, `thin.py`,
 `aggregate.py` (writes `aggregate.json`), `variants.py` (writes `variants.json`), `era_split.py 1966`,
-`bars.py`, `canon_density.py`, `lean.py` (writes `lean.json`), `canon_audit.py`, `openalex_ru.py`, then
+`bars.py`, `canon_density.py`, `lean.py` (writes `lean.json`), `canon_audit.py`, `openalex_ru.py`, `openalex_cyb_ru.py`, then
 `figures.py` and `node WORK/generativity-1960s/shot.mjs <repo>/node_modules/@playwright/test` for the PNGs. The
 scripts that run the composite (`inputs.py` and those importing it; `inputs.run` takes file overrides, and
 `shares.py` rebuilds the judged samples' shares as `top_bar.py` does) take about 30 s a run and write nothing
