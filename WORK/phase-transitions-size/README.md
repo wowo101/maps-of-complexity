@@ -21,6 +21,8 @@ about 1968 to 2024, 24 years of it after its recorded end of 2000. Halving its p
 band at 92 % of full height. Under every alternative tried here it remains the largest or second-largest band by area
 (6.3–8.1 % of all band area, against 7.9 % now). A linear height scale would make it *larger* (9.5 %).
 
+**Scope decided (Wolfgang, 2026-11-02): the programme stays the whole subfield, with no split** (section 5).
+
 This is a research note. Nothing in `src/`, the data or the committed indices was changed. Every alternative ran as
 a full composite in memory (`harness.py`).
 
@@ -216,17 +218,46 @@ The measurement shows critical phenomena as the largest literature among the pro
   critical phenomena emerging as an umbrella term in the 1960s, and Kadanoff called the NBS conference of April 1965
   the inauguration of a new field.
 
-## 5. Open choices, and what would sharpen the numbers
+## 5. Scope, and the full subfield mix
 
-- **Scope, for Wolfgang.** Whether the programme should be the whole physics subfield it now is, or something
-  narrower. Splitting off spin glasses and disorder, or quantum phase transitions, would be a re-scoping with a new
-  query and canon, and the river would need re-solving. The measurement itself treats it like every other
-  programme.
-- **One OpenAlex request would replace the 225-work sample with the full subfield mix of its matches** (not needed
-  for the verdict, not made): `GET https://api.openalex.org/works?filter=title_and_abstract.search:<the v3
-  query>&group_by=primary_topic.subfield.id`, about 1 credit, unauthenticated or with the pipeline's key, carrying no
-  personal information. With `publication_year` ranges per era it would give the Nuclear and High Energy Physics
-  share, the off-topic stratum, per era.
+**Decided: Phase Transitions & Critical Phenomena stays the whole subfield, with no split (Wolfgang, 2026-11-02).**
+The query, canon and data are unchanged.
+
+**The full subfield mix agrees with the samples and leaves the verdict as it is.** One approved, anonymous OpenAlex
+request (2026-11-02, 10 credits) grouped the v3 query's matches by subfield. Every request detail is recorded beside
+this file: the URL in `openalex-subfields.url`; the status, byte count and time in `openalex-subfields.status`; the
+response headers in `openalex-subfields.headers`; the body in `openalex-subfields.json`. The User-Agent was the
+site's URL; it sent no key, no mailto and no personal information. The response's notice invites requesting a key by
+email, which was not done.
+
+The request matches 111 060 works, against 110 976 in `biblio/series.json`, so it reproduces the pipeline's query.
+`subfields.py` compares the shares with the judged samples (all years pooled; the samples are stratified by era):
+
+| subfield | all matches | precision sample (75) | top-decile sample (150) |
+|---|---|---|---|
+| Condensed Matter Physics | 42.1 % | 48 % | 35 % |
+| Nuclear and High Energy Physics | 12.2 % | 13 % | 15 % |
+| Atomic and Molecular Physics, and Optics | 9.2 % | 5 % | 14 % |
+| Electronic, Optical and Magnetic Materials | 5.3 % | 3 % | 2 % |
+| Materials Chemistry | 4.2 % | 1 % | 3 % |
+| Mathematical Physics | 3.9 % | 4 % | 5 % |
+| Statistical and Nonlinear Physics | 3.8 % | 3 % | 5 % |
+| Applied Mathematics | 2.5 % | 0 % | 4 % |
+| Artificial Intelligence | 2.5 % | 1 % | 1 % |
+| other 181 subfields | 14.3 % | 22 % | 16 % |
+
+**Particle-physics share.** Nuclear and High Energy Physics, where the samples' off-topic renormalisation-group work
+sits (8 of 10 and 17 of 22 judged off-topic), is 12.2 % of all matches, as in the samples. At the samples' off-topic
+rate that is about 10 % of all matches, already inside the precision correction.
+
+**Materials share.** Electronic, Optical and Magnetic Materials and Materials Chemistry together are 9.5 % of all
+matches. The precision sample holds 4 %, and in the samples these works are mostly applications or routine use (6 of
+9 judged). Routine use may therefore be up to twice the sample's 6 of 75. Even then, removing it would lower
+Phase Transitions' maximum by about 13 % rather than 7 %, to about 13.6, second to Cybernetics' 14.29 (section 3). On the river it
+stays the largest band.
+
+**Statistical mechanics.** Generic statistical mechanics would show in Statistical and Nonlinear Physics, which is
+3.8 %. The query does not catch the discipline.
 
 ## Files
 
@@ -235,6 +266,7 @@ The measurement shows critical phenomena as the largest literature among the pro
 | `harness.py` | runs `composite.py` in memory with inputs patched or its source edited, capturing every write |
 | `check_harness.py` | must pass: the baseline and a no-op edit reproduce `index.json`; a patched input and an edited source must not |
 | `peaks.py`, `decompose.py` | each programme's maximum and its inputs by year |
+| `subfields.py`, `openalex-subfields.*` | the full subfield mix from the one approved request, against the samples |
 | `samples.py` | the judged samples with their subfields; reads the predecessor repository's OpenAlex cache, read only |
 | `judgements.txt` | the five-way re-judging of the precision sample |
 | `variants.py`, `variants.json` | the alternatives and their results |
