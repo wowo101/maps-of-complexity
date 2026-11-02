@@ -45,6 +45,21 @@ async function bandAt(page, id, from, to) {
   }, [id, from, to]);
 }
 
+// the pointer moved off the map (a press on a zoom button leaves it over the map head, and a scroll
+// can bring a band under it), and the river checked to show no hover: at rest no band lit, centred or
+// faded; with a selection (`selected`) only the selected band centred. Throws otherwise, so no
+// detail is taken with a stray hover
+async function settle(page, selected = null) {
+  await page.mouse.move(2, 2);
+  await page.waitForTimeout(300);
+  const s = await page.evaluate(() => {
+    const bars = [...document.querySelectorAll("#river-area .pbar[tabindex]")];
+    return { lit: bars.filter((b) => b.classList.contains("is-lit")).length, centre: bars.filter((b) => b.classList.contains("is-centre")).map((b) => Number(b.dataset.id)), faded: bars.filter((b) => (parseFloat(b.style.getPropertyValue("--o")) || 1) < 1).length };
+  });
+  const ok = selected === null ? s.lit === 0 && s.centre.length === 0 && s.faded === 0 : s.centre.length === 1 && s.centre[0] === selected;
+  if (!ok) throw new Error(`the river shows a hover before its detail is taken: ${JSON.stringify(s)}`);
+}
+
 async function clipAt(page, name, x, y, h) {
   const sc = await page.evaluate(() => [scrollX, scrollY]);
   await page.screenshot({ path: `${OUT}${name}.png`, fullPage: true, clip: { x: sc[0] + x - W / 2, y: sc[1] + y - h / 2, width: W, height: h } });
@@ -57,6 +72,16 @@ for (const theme of ["light", "dark"]) {
   await page.waitForTimeout(800);
   for (let i = 0; i < 12; i++) await page.click("#zoomOut");
   await page.waitForTimeout(800);
+  // the area as tall as the river zoomed out (the viewport less what the area holds below it), so
+  // the detail shows the river and its axes, not the area's room past it
+  const spare = await page.evaluate(() => { const a = document.querySelector("#river-area"), s = a.querySelector("svg.priver"); return a.clientHeight - s.getBoundingClientRect().height; });
+  if (spare > 8) {
+    await page.setViewportSize({ width: 1400, height: Math.round(1000 - spare + 8) });
+    await page.waitForTimeout(400);
+    for (let i = 0; i < 12; i++) await page.click("#zoomOut");
+    await page.waitForTimeout(800);
+  }
+  await settle(page);
   const head = await page.locator(".river-axis-strip").boundingBox(), foot = await page.locator(".river-axis-foot").boundingBox();
   const sy = await page.evaluate(() => scrollY);
   await page.screenshot({ path: `${OUT}timeline-${theme}.png`, fullPage: true, clip: { x: head.x, y: sy + head.y, width: head.width, height: foot.y + foot.height - head.y } });
@@ -69,6 +94,7 @@ for (const theme of ["light", "dark"]) {
     for (let i = 0; i < 3; i++) { await page.click("#zoomIn"); await page.waitForTimeout(150); }
     let c = await bandAt(page, 9, 1985, 1998);
     await centreRiver(page, c.x, c.y);
+    await settle(page);
     c = await bandAt(page, 9, 1985, 1998);
     await clipAt(page, `${lens}-${theme}`, c.x, c.y, 400);
     await page.close();
@@ -82,6 +108,7 @@ for (const theme of ["light", "dark"]) {
   await page.waitForTimeout(800);
   let c = await bandAt(page, 50, 1995, 2006);
   await centreRiver(page, c.x, c.y);
+  await settle(page, 50);
   c = await bandAt(page, 50, 1995, 2006);
   await clipAt(page, `selection-${theme}`, c.x, c.y, 440);
   await page.close();

@@ -10,6 +10,7 @@ import { CATEGORIES } from "../lib/config";
 import { loadModel, RELATIONSHIP_TYPES } from "../lib/model";
 import { loadProse } from "../lib/prose";
 import { loadImportance } from "../lib/river/importance";
+import { HEIGHTS_LABELS } from "../lib/river/lens";
 
 // The sections in page order, each heading's one source: the contents list and the headings read it
 const SECTIONS = {
@@ -705,12 +706,14 @@ const importance = loadImportance();
                 The timeline draws the {programmes.length} research programmes
                 as bands flowing through time, from left to right. The
                 disciplines are not drawn. Selecting a band, an influence or a
-                person fades the rest by how far it lies from the selection.
+                person fades the rest by how far it lies from the selection, and
+                pointing at one previews that selection; the band in question
+                is drawn stronger than the rest.
             </p>
             <Shot
                 name="timeline"
                 width={680}
-                height={580}
+                height={434}
                 alt="The whole timeline: bands coloured by family, flowing from the 1920s on the left to the 2020s on the right, with thinner strands leaving some bands and joining others."
             >
                 The whole timeline at a glance. Each colour is a family.
@@ -718,12 +721,25 @@ const importance = loadImportance();
             <p>
                 A <strong>band</strong> is a thin thread until the programme’s
                 measured emergence, and its height then follows the programme’s
-                uptake year by year. After the programme’s end the band runs on
-                while its uptake or generativity stays at 15 % of its maximum or
-                more, then tapers away. The heights level off at both ends of
-                the scale, so the largest programmes do not overwhelm the rest,
-                and every band stays thick enough for its name. A thread leads
-                into a band from its ancestors, with their works marked on it.
+                uptake year by year. The bands lie in the same order at every
+                year, packed with a narrow gap between neighbours, inside an
+                outline whose height in each year follows the programmes’
+                measured total: their uptake on one scale, each band at least
+                thick enough for its name, and the gaps between them. Under
+                Show, the band heights come in two kinds.{" "}
+                <em>{HEIGHTS_LABELS.total}</em>, the default, shares that
+                outline among the bands by their eased heights, which level off
+                at both ends of the scale, so the largest programmes do not
+                overwhelm the rest while the whole follows the numbers.{" "}
+                <em>{HEIGHTS_LABELS.scale}</em> draws each band in proportion to
+                its uptake, so the largest programmes take the room they hold
+                in the literature. After a programme’s end its band shows its
+                afterlife, its ideas in use elsewhere: it thins as its uptake
+                falls, runs on while its uptake or generativity stays at 15 % of
+                its maximum or more, then tapers away. A programme whose tools
+                became standard keeps a wide afterlife; one left behind thins
+                fast. A thread leads into a band from its ancestors, with their
+                works marked on it.
             </p>
             <p>
                 The timeline has two readings, chosen under Show.{" "}
@@ -774,6 +790,14 @@ const importance = loadImportance();
                 <strong>Works and events</strong> are marks inside their band at
                 their year; selecting a band labels its works.
             </p>
+            <p>
+                Pointing at the <strong>year axis</strong> above or below the
+                timeline lights the programmes at 60 per cent or more of their
+                own peak generativity in that year, the share the bands are
+                shaded by, and lists them, strongest first; a press keeps the
+                year, in place of any selection, and the arrow keys step along
+                it. A click on the timeline lets the year go.
+            </p>
             <Shot
                 name="selection"
                 width={680}
@@ -792,8 +816,9 @@ const importance = loadImportance();
                 Evolution) starts beside it, and a source that shaped a
                 programme at its start counts three times as much as one that
                 came ten years later or more, since an early source shapes a
-                programme more. A second step then sets each band’s height on
-                the page year by year, keeping gaps between bands and the curves
+                programme more. A second step lays the bands out year by year in
+                that order, and the timeline stacks them in it, a narrow gap
+                apart, every height smoothed over a few years so the shapes stay
                 gentle. Strands leaving the same side of one band at about the
                 same time nest: the one travelling farther leaves first, so they
                 do not cross. The order is fixed once found, so the timeline

@@ -65,10 +65,10 @@ const bandFill = (b: BandGeometry) => (b.shade ? `url(#river-s-${b.id})` : `var(
 // opaque and the page's stylesheet blends their ink into the surface by the band's opacity, so a
 // faded label reads as it would inside its faded band. With the halo the body lies beneath the
 // strands, the core over them
-function bandGroup(b: BandGeometry): { back: string; core: string; labels: string } {
+function bandGroup(b: BandGeometry, tol: number): { back: string; core: string; labels: string } {
   const fill = bandFill(b);
   const body = `<use href="#river-ob-${b.id}" fill="${fill}"/>${b.body.length > 1 ? `<use href="#river-ow-${b.id}" fill="${fill}"/>` : ""}`;
-  const core = b.core ? `<path class="pcore" d="${compactPath(b.core)}" fill="${b.coreFade ? `url(#river-k-${b.id})` : `var(--cat-${b.cat})`}" fill-opacity="${RIVER.opacity}"/>` : "";
+  const core = b.core ? `<path class="pcore" d="${compactPath(b.core, tol)}" fill="${b.coreFade ? `url(#river-k-${b.id})` : `var(--cat-${b.cat})`}" fill-opacity="${RIVER.opacity}"/>` : "";
   const labels = b.labels
     .map((l) => `<text class="plabel ink-l-${l.ink.light} ink-d-${l.ink.dark}" font-size="${num(l.size)}" dy="${num(l.size * 0.35)}"><textPath href="#river-mid-${b.id}" startOffset="${l.startOffset.toFixed(2)}%">${esc(b.name)}</textPath></text>`)
     .join("");
@@ -80,10 +80,10 @@ function bandGroup(b: BandGeometry): { back: string; core: string; labels: strin
   };
 }
 
-function strandPieces(s: StrandGeometry): { casing: string; fill: string } {
+function strandPieces(s: StrandGeometry, cp: (d: string) => string): { casing: string; fill: string } {
   return {
-    casing: s.casing ? `<path d="${compactPath(s.casing)}" fill="url(#river-e-${s.id})"${s.casingOpacity < 1 ? ` fill-opacity="${s.casingOpacity}"` : ""}/>` : "",
-    fill: `<path d="${compactPath(s.ribbon)}" fill="url(#river-c-${s.id})" fill-opacity="${s.opacity}"/>`,
+    casing: s.casing ? `<path d="${cp(s.casing)}" fill="url(#river-e-${s.id})"${s.casingOpacity < 1 ? ` fill-opacity="${s.casingOpacity}"` : ""}/>` : "",
+    fill: `<path d="${cp(s.ribbon)}" fill="url(#river-c-${s.id})" fill-opacity="${s.opacity}"/>`,
   };
 }
 // every piece of a strand is drawn through its fade (below), which the page sets from the highlight
@@ -123,9 +123,13 @@ export function riverSvg(g: RiverGeometry): string {
   const hasWindows = new Set(g.bands.filter((b) => b.body.length > 1).map((b) => b.id));
   // the bands' outlines and the closed windows round their junctions, once each: the bodies use
   // them and the strands' masks show them
+  // a stacked river's lines bend a little at every year, as its stack does: their outlines and the
+  // names' paths are kept to a coarser tolerance, so the file keeps within its budget
+  const tol = { body: 0.5, mid: 0.25, path: 0.5 };
+  const cp = (d: string) => compactPath(d, tol.path);
   for (const b of g.bands) {
-    defs.push(`<path id="river-ob-${b.id}" d="${compactPath(b.body[0]!)}"/>`, `<path id="river-mid-${b.id}" d="${compactPath(b.mid, 0.1)}" fill="none"/>`);
-    if (b.body.length > 1) defs.push(`<g id="river-ow-${b.id}" fill-rule="evenodd">${b.body.slice(1).map((d) => `<path d="${compactPath(d)}"/>`).join("")}</g>`);
+    defs.push(`<path id="river-ob-${b.id}" d="${compactPath(b.body[0]!, tol.body)}"/>`, `<path id="river-mid-${b.id}" d="${compactPath(b.mid, tol.mid)}" fill="none"/>`);
+    if (b.body.length > 1) defs.push(`<g id="river-ow-${b.id}" fill-rule="evenodd">${b.body.slice(1).map((d) => `<path d="${cp(d)}"/>`).join("")}</g>`);
   }
   for (const b of g.bands) {
     if (b.shade) defs.push(gradient(`river-s-${b.id}`, b.shade));
@@ -134,17 +138,17 @@ export function riverSvg(g: RiverGeometry): string {
   }
   for (const s of g.strands) defs.push(gradient(`river-c-${s.id}`, s.fill), gradient(`river-e-${s.id}`, s.casingFade), strandFade(s));
   // the year lines every ten years
-  const axis = `<g class="paxis">${decadeTicks(...RIVER.years).map((t) => `<line x1="${num(xOf(t))}" x2="${num(xOf(t))}" y1="${RIVER.margin.top}" y2="${H - RIVER.margin.bottom}"/>`).join("")}</g>`;
+  const axis = `<g class="paxis">${decadeTicks(...RIVER.years).map((t) => `<line x1="${num(xOf(t))}" x2="${num(xOf(t))}" y1="0" y2="${H}"/>`).join("")}</g>`;
   // threads and the strands' full lengths beneath other bands go first, then the strands, then
   // the bands (with the halo, the halos before the strands), the strands' copies over the bands
   // they cross over, the labels, the lit strands and the ancestor marks
-  const threads = g.bands.filter((b) => b.thread?.d).map((b) => `<g class="pbar" data-id="${b.id}"><path d="${compactPath(b.thread!.d)}" fill="url(#river-t-${b.id})" fill-opacity="${RIVER.opacity}"/></g>`);
+  const threads = g.bands.filter((b) => b.thread?.d).map((b) => `<g class="pbar" data-id="${b.id}"><path d="${cp(b.thread!.d)}" fill="url(#river-t-${b.id})" fill-opacity="${RIVER.opacity}"/></g>`);
   const hidden = g.strands.filter((s) => s.hidden).map((s) => {
     const h = s.hidden!;
     // the mask covers the strand's own extent (with its casing), which keeps a repaint cheap
     const [x0, y0, x1, y1] = extent(h.casing), box = `x="${num(x0 - 2)}" y="${num(y0 - 2)}" width="${num(x1 - x0 + 4)}" height="${num(y1 - y0 + 4)}"`;
     defs.push(gradient(`river-o-${s.id}`, h.fill), `<mask id="river-m-${s.id}" maskUnits="userSpaceOnUse" ${box}><rect ${box} fill="black"/>${h.beneath.map((id) => `<use href="#river-ob-${id}" fill="white"/>`).join("")}</mask>`);
-    return conn(s, `<path d="${compactPath(h.casing)}" fill="var(--bg)"${s.casingOpacity < 1 ? ` fill-opacity="${s.casingOpacity}"` : ""}/><path d="${compactPath(h.ribbon)}" fill="url(#river-o-${s.id})" fill-opacity="${s.opacity}"/>`, ` mask="url(#river-m-${s.id})"`);
+    return conn(s, `<path d="${cp(h.casing)}" fill="var(--bg)"${s.casingOpacity < 1 ? ` fill-opacity="${s.casingOpacity}"` : ""}/><path d="${cp(h.ribbon)}" fill="url(#river-o-${s.id})" fill-opacity="${s.opacity}"/>`, ` mask="url(#river-m-${s.id})"`);
   });
   // crossing strands are drawn casing and fill one at a time; one band's founders merge, so all
   // their casings go first, then their fills. In shape and shade the weakest go first, so the
@@ -152,7 +156,7 @@ export function riverSvg(g: RiverGeometry): string {
   const split = g.lens === "halo";
   const order = split ? g.strandOrder : byStrength(g.strandOrder, byId);
   const strands = order.flatMap((group) => {
-    const ss = group.map((id) => byId.get(id)!), pieces = ss.map(strandPieces);
+    const ss = group.map((id) => byId.get(id)!), pieces = ss.map((s) => strandPieces(s, cp));
     return group.length === 1 ? [conn(ss[0]!, pieces[0]!.casing + pieces[0]!.fill)] : [...ss.map((s, i) => conn(s, pieces[i]!.casing)), ...ss.map((s, i) => conn(s, pieces[i]!.fill))];
   });
   // influences drawn as no strand, in the strands' colours and casing, shown while they are lit;
@@ -164,7 +168,7 @@ export function riverSvg(g: RiverGeometry): string {
   });
   // with the halo the strands run over the pale halos (beneath them their colour would step at
   // every halo's edge) and under the cores and labels
-  const bandParts = g.bands.map(bandGroup);
+  const bandParts = g.bands.map((b) => bandGroup(b, tol.body));
   // in shape and shade, a copy of each strand that crosses over a band (layering.ts), its casing
   // and ribbon, shown through a mask of the whole of every band it crosses over: the band's outline
   // and windows. The copy is hidden while its strand is lit, since the page lifts the strand
@@ -174,7 +178,7 @@ export function riverSvg(g: RiverGeometry): string {
     const [x0, y0, x1, y1] = extent(h.casing), box = `x="${num(x0 - 2)}" y="${num(y0 - 2)}" width="${num(x1 - x0 + 4)}" height="${num(y1 - y0 + 4)}"`;
     const uses = on.map((c) => `<use href="#river-ob-${c.band}" fill="white"/>${hasWindows.has(c.band) ? `<use href="#river-ow-${c.band}" fill="white"/>` : ""}`).join("");
     defs.push(`<mask id="river-v-${s.id}" maskUnits="userSpaceOnUse" ${box}>${uses}</mask>`);
-    return [conn(s, `<path d="${compactPath(h.casing)}" fill="var(--bg)"${s.casingOpacity < 1 ? ` fill-opacity="${s.casingOpacity}"` : ""}/><path d="${compactPath(h.ribbon)}" fill="url(#river-o-${s.id})" fill-opacity="${s.opacity}"/>`, ` mask="url(#river-v-${s.id})"`, " pover")];
+    return [conn(s, `<path d="${cp(h.casing)}" fill="var(--bg)"${s.casingOpacity < 1 ? ` fill-opacity="${s.casingOpacity}"` : ""}/><path d="${cp(h.ribbon)}" fill="url(#river-o-${s.id})" fill-opacity="${s.opacity}"/>`, ` mask="url(#river-v-${s.id})"`, " pover")];
   });
   // each band's marks of older works in a group with its id, so they fade with the band
   // (their citation is the page's tooltip, from the data attributes; their ring is river.css's)
@@ -195,10 +199,11 @@ export function riverSvg(g: RiverGeometry): string {
   // each work's dashed lines to the other programmes it shaped, ending in a dot on their
   // centreline, with a wide transparent twin that takes the pointer; shown by the page
   const links = g.bands.flatMap((b) => b.works.filter((w) => w.links.length).map((w) => `<g class="pwork-links" data-id="${w.id}" data-anchor="${w.anchor}">${w.links.map((l) => `<line class="pwork-hit" data-to="${l.to}" x1="${num(w.x)}" y1="${num(w.y)}" x2="${num(l.x)}" y2="${num(l.y)}"/><line class="pwork-link" data-to="${l.to}" x1="${num(w.x)}" y1="${num(w.y)}" x2="${num(l.x)}" y2="${num(l.y)}"/><circle class="pwork-end" data-to="${l.to}" cx="${num(l.x)}" cy="${num(l.y)}" r="2"/>`).join("")}</g>`));
-  // the page draws the year axis from the years and margins the SVG carries; strands it lights are
-  // moved into `plift`, over the bands and cores and under the labels
-  const frame = `data-years="${RIVER.years.join(" ")}" data-margins="${RIVER.margin.left} ${RIGHT}"`;
+  // the page draws the year axis from the years and margins the SVG carries, and lights from it the
+  // programmes near their peak in the year pointed at; strands it lights are moved into `plift`,
+  // over the bands and cores and under the labels
+  const frame = `data-years="${RIVER.years.join(" ")}" data-margins="${RIVER.margin.left} ${RIGHT}" data-near="${g.near}"`;
   const part = (k: "back" | "core" | "labels") => bandParts.map((b) => b[k]).join(""), under = `${strands.join("")}${weak.join("")}`;
   const layers = `${split ? `${part("back")}${under}` : `${under}${part("back")}${over.join("")}`}${part("core")}<g class="plift"></g>${part("labels")}`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" class="priver" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" data-lens="${g.lens}" ${frame}><g class="pzoom">${axis}${threads.join("")}${hidden.join("")}${layers}${marks.join("")}${links.join("")}${works.join("")}</g><defs>${defs.join("")}</defs></svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" class="priver" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" data-lens="${g.lens}" data-heights="${g.scale}" ${frame}><g class="pzoom">${axis}${threads.join("")}${hidden.join("")}${layers}${marks.join("")}${links.join("")}${works.join("")}</g><defs>${defs.join("")}</defs></svg>`;
 }

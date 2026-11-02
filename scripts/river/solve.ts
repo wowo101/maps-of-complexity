@@ -1,47 +1,34 @@
-// The river's layout, solved: the braid order (bands and strands per decade), the lane order (one
-// band order for all time), and every band's centreline per year from a quadratic programme
-// (scripts/river/layout.py). Run through scripts/river-solve.ts; it needs Python 3 with numpy and
-// scipy, and takes about five minutes.
+// The river's pin: the braid order (bands and strands per decade), which times the strands' splits,
+// the lane order (one band order for all time), the scale that makes the river to scale fill
+// RIVER.fill of the frame at its tallest year, and the line the stack to scale is centred on
+// (stack.ts, middleLine). Run through scripts/river-pin.ts.
 import * as d3 from "d3";
-import { execFileSync } from "node:child_process";
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
 import type { Model, Paradigm, Relationship } from "../../src/lib/model";
-import { PX_PER_YEAR, RIVER, xOf as X, YEARS as years } from "../../src/lib/river/config";
-import { lineY, outlineOf, spline, type Pt } from "../../src/lib/river/geometry";
+import { RIVER, YEARS as years } from "../../src/lib/river/config";
 import { loadImportance } from "../../src/lib/river/importance";
 import { makeHeights } from "../../src/lib/river/heights";
 import { PINNED_RIVER, solveInputs, type PinnedRiver } from "../../src/lib/river/pinned";
 import { keptOrder, seedOrder } from "./order";
 import { laneCost, meanRankStart, searchLanes, type LaneProblem, type LaneSearch } from "./lanes";
-import { buildStrands, foundedWidth, founderRamp, riverData, strandPx, type Built, type Strand } from "../../src/lib/river/strands";
+import { buildStrands, riverData, type Built, type Strand } from "../../src/lib/river/strands";
+import { riverBasis, riverMiddle } from "../../src/lib/river/render";
+import { stackRiver } from "../../src/lib/river/stack";
 
-const CACHE = join(process.cwd(), "node_modules/.cache/complexity-paradigms/river");
-const H = RIVER.height, MT = RIVER.margin.top, MB = RIVER.margin.bottom;
-const CENTRE = (H + MT - MB) / 2;
-const yi = (t: number) => Math.max(0, Math.min(years.length - 1, Math.round(t - RIVER.years[0])));
-// The solve's settings, the agreed ones (WORK/river/README.md lists what each was measured
+// The pin's settings, the agreed ones (WORK/river/README.md lists what each was measured
 // against): annealing steps for the braid and the lane order; the lane order's prices for a hub
 // away from its region's median and a region spread out, for each band a strand crosses, for kin
-// apart and for an Evolution child away from its parent; the QP's passes, the least and the
-// preferred gap (px, before the fit), and its weights; the most a slope may thicken a band, and
-// the years either side it looks. `early`: a strand that reaches its target at its start pays
+// apart and for an Evolution child away from its parent. `early`: a strand that reaches its target at its start pays
 // 1 + `extra` times its strength for each band between them, falling linearly to 1 over `years`
 // after the start, since an early source shaped its target more than a later one did; a founder's
 // year is its target's start (strands.ts), so every founder pays the full 1 + `extra`
 const SOLVE = {
   steps: 120000, lsteps: 60000,
   hub: 3, region: 1, strand: 1, kin: 0.15, evo: 30, early: { extra: 2, years: 10 },
-  passes: 5, prefgap: 9,
-  weights: { curve: 60, slope: 1, compact: 10, repel: 1, link: 0.02, flow: 8 },
-  slopeCap: 2.5, slopeSpan: 1,
 };
-const SLOPE_CAP = SOLVE.slopeCap, SLOPE_SPAN = SOLVE.slopeSpan;
 // The fresh lane order's search (scripts/river/lanes.ts): a fifth of the steps move a block, the
 // Evolution charge ramps from 0.02 of its weight to all of it over the first 60 % of each run, and
 // the best of four seeds is kept
 export const LANE_SEARCH: LaneSearch = { steps: SOLVE.lsteps, seeds: [3, 4, 5, 6], blockMoves: 0.2, ramp: { from: 0.02, until: 0.6 } };
-interface Solved { y: Map<number, (number | null)[]>; k: number; info: Record<string, unknown> }
 const LAYER = 10;
 const layers = d3.range(1920, 2030, LAYER);
 const layerOf = (t: number) => Math.min(2020, Math.floor(t / LAYER) * LAYER);
@@ -59,7 +46,6 @@ const STEPS: SolveSteps = { braid: SOLVE.steps, lanes: SOLVE.lsteps };
 // strands, each programme's region, and the braid's anneal from the band order `start`
 function prepare(model: Model, start: readonly number[], braidSteps: number) {
   const { programmes: paradigms, relationships } = riverData(model);
-  mkdirSync(CACHE, { recursive: true });
   const byId = new Map(paradigms.map((p) => [p.id, p]));
   const imp = loadImportance();
   const heights0 = makeHeights(paradigms, imp, new Set());
@@ -72,7 +58,6 @@ function prepare(model: Model, start: readonly number[], braidSteps: number) {
   const founded = built.founded;
   // the bands are solved on the height they are drawn with, uptake
   const band = heights.band, endOf = heights.endOf;
-  const founderStackPx = (b: Built, p: Paradigm, k: number) => d3.sum(b.founders(p), (s) => strandPx(s, k, band, b));
 
   // ---- the braid order: bands and strands per decade --------------------------------------------
   // An order per decade of the bands and the strands in flight, annealed for strands beside their
@@ -219,7 +204,7 @@ function prepare(model: Model, start: readonly number[], braidSteps: number) {
   };
   // the lane search's start: the bands by their mean rank in the braid
   const laneStart = (o: Order) => meanRankStart(paradigms.map((p) => p.id), layers.map((L) => o.get(L)!.filter((k) => k[0] === "p").map((k) => Number(k.slice(1)))));
-  return { paradigms, relationships, byId, heights, built, founded, band, endOf, founderStackPx, order, lanes, laneStart };
+  return { paradigms, relationships, byId, heights, built, founded, band, endOf, order, lanes, laneStart };
 }
 type Prepared = ReturnType<typeof prepare>;
 
@@ -266,7 +251,7 @@ function reflight(b: Built, o: Order, endOf: (p: Paradigm) => number) {
 // The band order a solve draws, and the braid from it with every strand's split timed: the given
 // order (`perm`), else the pinned one while it lists the programmes and `reorder` is off, else the
 // lane search's from a braid seeded by the pinned order (seedOrder). The braid and the splits are
-// prepared again from the order drawn, so a re-solve of unchanged data reproduces them, and a
+// prepared again from the order drawn, so a new pin of unchanged data reproduces them, and a
 // given order's solve depends on the data and that order alone. For tests, `pinned` stands in for
 // the page's pin and `steps` shortens the anneals.
 interface SolveOptions { reorder?: boolean; perm?: number[]; pinned?: readonly number[]; steps?: SolveSteps }
@@ -293,7 +278,7 @@ export function planRiver(model: Model, { reorder = false, perm: given, pinned =
 }
 
 // The lane order's problem and the start the search anneals from, from a braid seeded by the pinned
-// order, without the QP (the braid's anneal takes about half a minute): for scoring orders and
+// order (the braid's anneal takes about half a minute): for scoring orders and
 // measuring the search
 export function riverLanes(model: Model, pinned: readonly number[] = PINNED_RIVER.perm): { lanes: LaneProblem; start: number[] } {
   const { programmes, relationships } = riverData(model);
@@ -301,131 +286,40 @@ export function riverLanes(model: Model, pinned: readonly number[] = PINNED_RIVE
   return { lanes, start: laneStart(order(built)) };
 }
 
-// What riverLanes' result depends on: the solve's inputs, the pinned band order and the earliness
+// What riverLanes' result depends on: the pin's inputs, the pinned band order and the earliness
 // weight, the cache key of `pnpm river-lanes`
 export const lanesKey = (model: Model, pinned: readonly number[] = PINNED_RIVER.perm) => `${solveInputs(model)}:${pinned.join(",")}:${JSON.stringify(SOLVE.early)}`;
 
-export function solveRiver(model: Model, options: SolveOptions = {}): PinnedRiver {
-  const { perm, prepared } = planRiver(model, options);
-  const { paradigms, relationships, byId, heights, built, founded, band, founderStackPx } = prepared;
-
-  // ---- the layout problem, solved by qp/layout.py --------------------------------------------
-  const GAP = RIVER.gap, PREFGAP = SOLVE.prefgap;
-  // pull of an influence on the layout by its type (Wolfgang, 2026-10-14): an evolution keeps parent and
-  // child together, a critique does not pull
-  const TYPE_PULL: Record<string, number> = { Evolution: 3, Foundation: 1, Synthesis: 0.9, Application: 0.6, Critique: 0 };
-  const pullOf = (r: Relationship) => TYPE_PULL[r.type] ?? 1;
-  // an ancestral thread runs from the earliest ancestor to the seed, a lane of its own in the solve
-  const THREADPX = RIVER.threadPx;
-  const inThread = (p: Paradigm, t: number) => { const a = heights.ancestorStart(p); return a != null && t >= a && t < p.startYear; };
-  function solveQP(b: Built, perm: number[]): Solved {
-    const alive = (p: Paradigm, t: number) => band(p, t) > 0;
-    const present = (p: Paradigm, t: number) => alive(p, t) || inThread(p, t);
-    const maxPacked = d3.max(years, (t) => d3.sum(paradigms, (p) => band(p, t)))!;
-    const maxCount = d3.max(years, (t) => paradigms.filter((p) => alive(p, t)).length)!;
-    const k = ((H - MT - MB) * 0.9 - PREFGAP * maxCount) / maxPacked;
-    const meanH = d3.mean(paradigms.flatMap((p) => years.filter((t) => alive(p, t)).map((t) => k * band(p, t))))!;
-    const base = paradigms.filter((p) => years.some((t) => present(p, t))).map((p) => {
-      const ts = years.filter((t) => present(p, t)), a = yi(ts[0]), z = yi(ts[ts.length - 1]);
-      const fs = founderStackPx(b, p, k);
-      const hs = d3.range(a, z + 1).map((i) => (years[i] < p.startYear ? THREADPX : founded.has(p.id) ? Math.max(THREADPX, foundedWidth(p, years[i], k * band(p, years[i]), fs)) : Math.max(k * band(p, years[i]), founderRamp(p, years[i]) * fs)));
-      return { id: p.id, a, b: z, h: hs };
-    });
-    const order = years.map((t) => perm.filter((id) => present(byId.get(id)!, t)));
-    const links: { a: number; b: number; w: number; t0: number; t1: number }[] = [];
-    for (const r of relationships) {
-      const y0 = r.year!;
-      const tp = pullOf(r);
-      if (tp === 0) continue;
-      links.push({ a: r.source.id, b: r.target.id, w: (tp * r.strength) / 10, t0: yi(y0 - 10), t1: yi(y0 + 10) });
-      links.push({ a: r.source.id, b: r.target.id, w: (0.15 * tp * r.strength) / 10, t0: 0, t1: years.length - 1 });
-    }
-    const weights = { ...SOLVE.weights, prefgapThin: 0.5, meanH, anchor: 1e-4, gap: GAP, prefgap: PREFGAP, rho: 0.1 };
-    // a band's first eight years follow the slope of its neighbours above and below; a thread follows
-    // its neighbours of each year
-    const flows: { a: number; n: number; t0: number; t1: number }[] = [];
-    for (const bd of base) {
-      const seed = yi(byId.get(bd.id)!.startYear);
-      for (let t = bd.a; t < seed; t++) { const ids = order[t], i = ids.indexOf(bd.id); for (const j of [i - 1, i + 1]) if (j >= 0 && j < ids.length) flows.push({ a: bd.id, n: ids[j], t0: t, t1: t + 1 }); }
-      const t0 = seed, t1 = Math.min(bd.b, seed + 8), seen = new Set<number>();
-      for (let t = t0; t <= t1; t++) { const ids = order[t], i = ids.indexOf(bd.id); for (const j of [i - 1, i + 1]) if (j >= 0 && j < ids.length) seen.add(ids[j]); }
-      for (const n of seen) flows.push({ a: bd.id, n, t0, t1 });
-    }
-    // the fit the drawing will apply: positions and thicknesses scaled together about the middle so
-    // the river fills the frame. It scales heights but not years, so slopes are drawn steeper by
-    // its factor; the passes measure slopes and gaps as drawn
-    const fitOf = (r: { y: Record<string, (number | null)[]> }, bs: typeof base) => {
-      let top = Infinity, bottom = -Infinity;
-      for (const band of bs) for (let i = band.a; i <= band.b; i++) { const c = r.y[String(band.id)][i]!; top = Math.min(top, c - band.h[i - band.a] / 2); bottom = Math.max(bottom, c + band.h[i - band.a] / 2); }
-      return { f: (H - MT - MB - 20) / (bottom - top), mid: (top + bottom) / 2, extent: bottom - top };
-    };
-    // pass 1 with each band's thickness; then again with the thickness it takes vertically on its
-    // slope (a sloping band drawn at constant width across is taller), from the previous pass
-    let bands = base, res: { y: Record<string, (number | null)[]>; info: Record<string, unknown> } | null = null;
-    const passes = SOLVE.passes;
-    // the vertical factor per band and year only grows from pass to pass, so the room it needs
-    // converges instead of chasing the slope it changes
-    const factor = new Map<number, number[]>(base.map((bd) => [bd.id, bd.h.map(() => 1)]));
-    // room added per band and year where the drawn gap to a neighbour fell short (see below)
-    const extra = new Map<number, number[]>(base.map((bd) => [bd.id, bd.h.map(() => 0)]));
-    for (let pass = 0; pass < passes; pass++) {
-      if (res) {
-        const { f } = fitOf(res, bands);
-        bands = base.map((bd) => {
-          const yv = res!.y[String(bd.id)];
-          const fac = factor.get(bd.id)!;
-          // the slope between consecutive years, the steepest within SLOPE_SPAN years either side, as
-          // the spline between yearly points can be steeper than the slope at either
-          const slope = (i: number) => (i < bd.a || i >= bd.b ? 0 : (f * Math.abs(yv[i + 1]! - yv[i]!)) / PX_PER_YEAR);
-          const h = bd.h.map((hh, ii) => { const i = bd.a + ii; const m = d3.max(d3.range(i - 1 - SLOPE_SPAN + 1, i + SLOPE_SPAN), slope)!; fac[ii] = Math.max(fac[ii], Math.min(SLOPE_CAP, Math.sqrt(1 + m * m)) * 1.04); return hh * fac[ii] + extra.get(bd.id)![ii]; });
-          return { ...bd, h };
-        });
-      }
-      const tag = "river";
-      writeFileSync(`${CACHE}/problem-${tag}.json`, JSON.stringify({ years, bands, order, links, flows, weights, centre: CENTRE, init: res ? res.y : undefined }));
-      const log = execFileSync("python3", ["-I", "scripts/river/layout.py", `${CACHE}/problem-${tag}.json`, `${CACHE}/result-${tag}.json`], { encoding: "utf8", maxBuffer: 1 << 26 });
-      res = JSON.parse(readFileSync(`${CACHE}/result-${tag}.json`, "utf8"));
-      console.log(`  qp pass ${pass + 1}: ${log.trim()}`);
-      // the gaps as they will be drawn, from the second pass on (the first has no slope correction yet):
-      // each band's outline from its centres and its thickness across the band,
-      // both fitted; where neighbours come closer than GAP drawn px at a year or half year, both get
-      // the shortfall, shared and in solver px, at the years about it in the next pass
-      if (pass === 0) continue;
-      const { f, mid } = fitOf(res!, bands);
-      const outline = new Map<number, { top: Pt[]; bot: Pt[] }>();
-      for (const bd of base) {
-        const yv = res!.y[String(bd.id)], pts: Pt[] = d3.range(bd.a, bd.b + 1).map((i) => [X(years[i]), CENTRE + (yv[i]! - mid) * f]);
-        if (pts.length < 2) continue;
-        const halfAt = (tf: number) => { const u = Math.max(0, Math.min(bd.h.length - 1, tf - years[bd.a])), i0 = Math.floor(u), i1 = Math.min(bd.h.length - 1, i0 + 1); return (f * (bd.h[i0] * (1 - (u - i0)) + bd.h[i1] * (u - i0))) / 2; };
-        outline.set(bd.id, outlineOf(spline(pts), halfAt));
-      }
-      let short = 0;
-      order.forEach((ids, ti) => {
-        for (const h2 of [0, 0.5]) {
-          const x = X(years[ti] + h2);
-          for (let a = 0; a + 1 < ids.length; a++) {
-            const A = outline.get(ids[a]), C = outline.get(ids[a + 1]);
-            if (!A || !C || x < A.bot[0][0] || x > A.bot[A.bot.length - 1][0] || x < C.top[0][0] || x > C.top[C.top.length - 1][0]) continue;
-            const g = lineY(C.top, x) - lineY(A.bot, x);
-            if (g >= GAP) continue;
-            short++;
-            for (const id of [ids[a], ids[a + 1]]) {
-              const bd = base.find((q) => q.id === id)!, e = extra.get(id)!;
-              for (const i of h2 ? [ti, ti + 1] : [ti]) if (i >= bd.a && i <= bd.b) e[i - bd.a] += (GAP - g + 0.5) / f / 2;
-            }
-          }
-        }
-      });
-      console.log(`  drawn gaps below ${GAP} px after pass ${pass + 1}: ${short} half-years`);
-    }
-    // the fit
-    const yy = new Map(Object.entries(res!.y).map(([id, v]) => [Number(id), v as (number | null)[]]));
-    const { f, mid, extent } = fitOf(res!, bands);
-    for (const v of yy.values()) for (let i = 0; i < v.length; i++) if (v[i] != null) v[i] = CENTRE + (v[i]! - mid) * f;
-    console.log(`  fit: extent ${extent.toFixed(0)} px scaled by ${f.toFixed(2)}`);
-    return { y: yy, k: k * f, info: res!.info };
+// The scale, px per unit of height, at which the river to scale's tallest year, its bands as drawn,
+// fills RIVER.fill of the frame (the canvas less its margins and 20 px): the drawn height grows
+// almost in proportion to the scale (the floors and gaps in px do not), so a secant from a fixed start
+// (FROM) settles in a few stackings, each a few seconds, the same for the same data; bounded, and it
+// throws if it does not settle
+const FRAME = RIVER.height - RIVER.margin.top - RIVER.margin.bottom - 20, FROM = 6;
+export function fitScale(model: Model, pin: Omit<PinnedRiver, "k" | "middle">, from = FROM): number {
+  const tallest = (k: number) => {
+    const stack = stackRiver("scale", riverBasis(model, { ...pin, k, middle: years.map(() => 0) }).input);
+    return d3.max(stack.drawn, (d) => (d ? d.bottom - d.top : 0))!;
+  };
+  const want = RIVER.fill * FRAME;
+  let k0 = from, e0 = tallest(k0), k1 = (k0 * want) / e0;
+  for (let it = 0; it < 8; it++) {
+    const e1 = tallest(k1);
+    if (Math.abs(e1 - want) < 0.5) return k1;
+    const next = k1 + ((want - e1) * (k1 - k0)) / (e1 - e0);
+    [k0, e0, k1] = [k1, e1, next];
   }
+  throw new Error(`the scale did not settle: the river to scale's tallest year is not ${want.toFixed(0)} px at any scale tried`);
+}
 
-  const sol = solveQP(built, perm);
-  return { perm, splits: built.strands.map((s) => [s.r.id, s.split, s.r.year!] as [number, number, number]), y: [...sol.y], k: sol.k, inputs: solveInputs(model) };
+// The pin: the band order and the splits (planRiver), and the scale and the middle line derived by
+// their rules (fitScale, middleLine), so a refresh of unchanged data reproduces the pin
+export function pinRiver(model: Model, options: SolveOptions = {}): PinnedRiver {
+  const { perm, prepared } = planRiver(model, options);
+  const splits = prepared.built.strands.map((s) => [s.r.id, s.split, s.r.year!] as [number, number, number]);
+  const inputs = solveInputs(model);
+  const k = fitScale(model, { perm, splits, inputs });
+  const middle = riverMiddle(model, { perm, splits, inputs, k, middle: [] });
+  console.log(`  scale: ${k.toFixed(4)} px a unit; middle line ${d3.min(middle)!.toFixed(0)}–${d3.max(middle)!.toFixed(0)} px`);
+  return { perm, splits, k, middle, inputs };
 }

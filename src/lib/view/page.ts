@@ -4,13 +4,14 @@
 // Categories hide, search fades non-matches, each view zooms, and the hash deep-links the view
 // and the selection.
 
-import { el, emptyPanel, paradigmDetails, personDetails, relationshipDetails, selectButton } from "./details";
+import { el, emptyPanel, paradigmDetails, personDetails, relationshipDetails, selectButton, yearDetails } from "./details";
 import { NARROW, wireFlyout, wireInfluenceSwitches, wireStoredRadios, wireToggle } from "./display";
 import { Filters, wireCategoryButtons, wireSearch } from "./filters";
 import { Graph } from "./graph";
 import { readHash, writeHash } from "./hash";
 import { laterDetails } from "./later";
 import { lifecyclesData } from "./prefetch";
+import type { NearPeak } from "../generative";
 import { computeHighlight } from "./highlight";
 import { parseSelection, sameSelection, type Selected } from "./selection";
 import type { DisplayState, Drawing, ViewContext, ViewData, ZoomControl } from "./types";
@@ -54,10 +55,26 @@ let hovered: number | null = null;
 let hoveredInfluence: number | null = null;
 let hoveredPerson: number | null = null;
 let hoveredWork: number | null = null;
+// The year pointed at on the river's axis, and the one a press keeps, each with the programmes near
+// their peak then (which the river SVG carries); the pointed one wins
+let hoveredYear: number | null = null;
+let hoveredRows: readonly NearPeak[] = [];
+let pinnedYear: number | null = null;
+let pinnedRows: readonly NearPeak[] = [];
+const yearOn = (): number | null => hoveredYear ?? pinnedYear;
+// the programmes near their peak in the year shown that the filters show, strongest first
+function yearRows(): NearPeak[] | null {
+  if (yearOn() === null) return null;
+  return (hoveredYear !== null ? hoveredRows : pinnedRows).filter((r) => filters.matches(paradigms.get(r.id)!));
+}
+const hoveringMark = () => hovered !== null || hoveredInfluence !== null || hoveredPerson !== null || hoveredWork !== null;
 
-// Every drawing is kept current, so a hidden view is right when it appears
+// Every drawing is kept current, so a hidden view is right when it appears. The year pointed at
+// lights its programmes only with nothing selected or hovered; its rule shows regardless
 function apply(): void {
-  const h = computeHighlight(ctx, { selected, hovered, hoveredInfluence, hoveredPerson, hoveredWork, matches: filters.matches, shown: filters.shown });
+  const rows = selected || hoveringMark() ? null : yearRows();
+  const yearLit = rows ? new Set(rows.map((r) => r.id)) : null;
+  const h = computeHighlight(ctx, { selected, hovered, hoveredInfluence, hoveredPerson, hoveredWork, year: yearOn(), yearLit, matches: filters.matches, shown: filters.shown });
   for (const d of present()) d.apply(h);
 }
 
@@ -71,6 +88,10 @@ const views = wireViewSwitch(
     hoveredInfluence = null;
     hoveredPerson = null;
     hoveredWork = null;
+    hoveredYear = null;
+    hoveredRows = [];
+    pinnedYear = null;
+    pinnedRows = [];
     writeHash(ctx, view, selected);
     open(view);
     fit.setAttribute("aria-label", viewSpec(view).fitLabel);
@@ -138,7 +159,14 @@ function renderPanel(reason: "hover" | "select"): void {
   else if (hovered !== null) panel.append(paradigmDetails(ctx, paradigms.get(hovered)!));
   else if (hoveredPerson !== null) panel.append(personDetails(ctx, people.get(hoveredPerson)!));
   else if (hoveredWork !== null) panel.append(paradigmDetails(ctx, paradigms.get(data.works.find((w) => w.id === hoveredWork)!.anchorId)!));
-  else panel.append(emptyPanel(ctx, views.current, [1, 7, 18]));
+  else if (yearOn() !== null) {
+    panel.append(yearDetails(ctx, yearOn()!, yearRows()!));
+    if (pinnedYear !== null) {
+      const actions = el("div", "panel-actions");
+      actions.append(selectButton(`Clear ${pinnedYear}`, "year"));
+      panel.append(actions);
+    }
+  } else panel.append(emptyPanel(ctx, views.current, [1, 7, 18]));
   if (reason === "select" && focusInside) {
     const heading = panel.querySelector<HTMLElement>("h2");
     if (heading) {
@@ -155,6 +183,11 @@ function renderPanel(reason: "hover" | "select"): void {
 function select(next: Selected, opts: { announce?: boolean; write?: boolean; reveal?: boolean } = {}): void {
   if (sameSelection(next, selected)) return;
   selected = next;
+  // a selection lets go of a kept year
+  if (next) {
+    pinnedYear = null;
+    pinnedRows = [];
+  }
   if (opts.write !== false) writeHash(ctx, views.current, next);
   renderPanel("select");
   apply();
@@ -192,11 +225,44 @@ const handlers: MapHandlers = {
     if (!selected) renderPanel("hover");
     apply();
   },
-  onActivate: toggle,
+  // a press anywhere on the map lets go of a kept year: on a band or a strand by selecting it, on the
+  // background by clearing it
+  onActivate: (t, keep) => {
+    if (t === null) unpinYear();
+    toggle(t, keep);
+  },
+  onYear: (year, near, how = {}) => {
+    // only the measured years read; a year kept stays when the pointer leaves, one pointed at goes
+    const measured = year !== null && year >= data.measured[0] && year <= data.measured[1] ? year : null;
+    if (how.keep) {
+      const keep = measured !== null && (how.keep === "set" || measured !== pinnedYear);
+      pinnedYear = keep ? measured : null;
+      pinnedRows = keep ? near : [];
+      // a year kept replaces a selection, as choosing anything else does (the selection lets go of it
+      // in turn); the panel and the highlight are drawn once, below
+      if (keep && selected) {
+        selected = null;
+        writeHash(ctx, views.current, null);
+        announce("Selection cleared");
+      }
+    }
+    const pointed = how.hover !== false;
+    hoveredYear = pointed ? measured : null;
+    hoveredRows = pointed ? near : [];
+    if (!selected) renderPanel("hover");
+    apply();
+  },
 };
+function unpinYear(): void {
+  if (pinnedYear === null) return;
+  pinnedYear = null;
+  pinnedRows = [];
+  if (!selected) renderPanel("select");
+  apply();
+}
 wireDetailButtons(
   panel,
-  (token) => select(token === "none" ? null : parseSelection(ctx, token)),
+  (token) => (token === "year" ? unpinYear() : select(token === "none" ? null : parseSelection(ctx, token))),
   (id) => {
     hoveredInfluence = id;
     apply();
@@ -250,7 +316,9 @@ wireTheme(document.querySelector<HTMLElement>(".theme-switch")!, () => {
   for (const d of present()) d.setTheme?.();
 });
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") select(null);
+  if (e.key !== "Escape") return;
+  unpinYear();
+  select(null);
 });
 // A link to a person turns People on, and one to a discipline Disciplines, since each is drawn only
 // with its switch on

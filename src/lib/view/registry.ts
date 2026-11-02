@@ -5,6 +5,7 @@
 // through `chunk`, so the build, which reads this file, never evaluates view code.
 
 import { countWord } from "../count-words.mjs";
+import { HEIGHTS_LABELS } from "../river/lens";
 import { chunk } from "./lazy";
 import type { Drawing, NetworkLayout, ViewData, ViewEnv } from "./types";
 
@@ -60,13 +61,13 @@ export const VIEW_SPECS = [
     heading: "How to read the timeline",
     intro: () => "The timeline draws the research programmes as bands over time, their strength, duration and connectivity measured from the literature since 1925 and estimated before.",
     keys: (c) => [
-      [`<svg viewBox="0 0 56 22"><defs><linearGradient id="kriv"><stop offset="0" stop-color="${c}" stop-opacity=".3"/><stop offset=".5" stop-color="${c}"/><stop offset="1" stop-color="${c}" stop-opacity=".3"/></linearGradient></defs><path d="M2 13 C14 13 18 4 30 4 L54 4 L54 18 L30 18 C20 18 14 15 2 15 Z" fill="url(#kriv)"/></svg>`, "Shape and shade: larger means more uptake (how much the wider literature uses and writes about it), darker the nearer it is to its own generative peak (when it produced the most new work of note)."],
+      [`<svg viewBox="0 0 56 22"><defs><linearGradient id="kriv"><stop offset="0" stop-color="${c}" stop-opacity=".3"/><stop offset=".5" stop-color="${c}"/><stop offset="1" stop-color="${c}" stop-opacity=".3"/></linearGradient></defs><path d="M2 13 C14 13 18 4 30 4 L54 4 L54 18 L30 18 C20 18 14 15 2 15 Z" fill="url(#kriv)"/></svg>`, `Shape and shade: larger means more uptake (how much the wider literature uses and writes about it; “${HEIGHTS_LABELS.scale}” under “Show” draws it in proportion), darker the nearer it is to its own generative peak (when it produced the most new work of note).`],
       [`<svg viewBox="0 0 56 22"><rect x="2" y="3" width="52" height="16" rx="8" fill="${c}" fill-opacity=".4"/><rect x="2" y="8" width="52" height="6" rx="3" fill="${c}"/></svg>`, "Core and halo: the pale halo is uptake, the same size as the band in shape and shade; the solid core is the share of the work on the programme that is new core work of note. Switch between the two under “Show”."],
       [`<svg viewBox="0 0 56 22"><path d="M2 4 C24 4 32 18 54 18 L54 21 C32 21 24 7 2 7 Z" fill="${c}" fill-opacity=".7"/></svg>`, "An influence of strength 6 or more, leaving one programme and joining another; the weaker ones are listed in the panel."],
       [`<svg viewBox="0 0 56 22"><path d="M6 11 L50 11" stroke="${c}" stroke-width="1.4"/><circle cx="6" cy="11" r="3" fill="${c}"/></svg>`, "A thread from a work that predates the programme, which later built on it."],
       [`<svg viewBox="0 0 56 22"><rect x="2" y="5" width="52" height="12" rx="6" fill="${c}" fill-opacity=".45"/><circle cx="14" cy="9" r="3.2" fill="currentColor"/><circle cx="28" cy="14" r="3.2" fill="var(--bg)" stroke="currentColor" stroke-width="1.4"/><rect x="38.8" y="7.8" width="6.4" height="6.4" fill="currentColor"/></svg>`, "A paper or book (circle), event (ring) or software (square) in a programme, leaning towards the programmes it also shaped. Hover it for the reference."],
     ],
-    how: "Zoom in with the buttons, ctrl+wheel or a pinch to read the labels, and scroll along the timeline; “Fit” makes it as wide as the window. Hover a band to preview it here and select it to keep it and trace its lineage. Or start with one of these:",
+    how: "Zoom in with the buttons, ctrl+wheel or a pinch to read the labels, and scroll along the timeline; “Fit” makes it as wide as the window. Hover a band to preview it here and select it to keep it and trace its lineage. Point at the years above or below the timeline to light the programmes near their peak of generativity then, and press to keep the year. Or start with one of these:",
   },
   {
     kind: "network",

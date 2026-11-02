@@ -1,10 +1,10 @@
 // Screenshots the visualisation and reports what was drawn in the view the URL opens (the river
 // on a bare URL), for visual review.
-// Usage: node scripts/screenshot.mjs [url] [outfile] [--dark] [--zoom=N] [--scale=works] [--group=G] [--fit=F] [--width=N] [--height=N] [--latency=ms] [--kbps=N] [--lens=shade|halo] [--clip=x,y,w,h]
+// Usage: node scripts/screenshot.mjs [url] [outfile] [--dark] [--zoom=N] [--scale=works] [--group=G] [--fit=F] [--width=N] [--height=N] [--latency=ms] [--kbps=N] [--lens=shade|halo] [--heights=total|scale] [--clip=x,y,w,h]
 // Defaults: the astro preview URL and screenshots/latest.png; --dark emulates a system
 // dark colour scheme; --zoom presses the zoom button N times; --scale chooses the Lifecycles
 // view's scale (peak or works), --group its grouping (none, category or decade) and --fit
-// how its groups are fitted (lines, rows or columns), and --lens the river's reading (shade or halo), before the page loads; --width
+// how its groups are fitted (lines, rows or columns), --lens the river's reading (shade or halo) and --heights its bands' heights (total, Readable, or scale, True to scale), before the page loads; --width
 // sets the viewport's width (1500 px) and --height its height (2400 px, so a long view is captured whole; a laptop's
 // height shows what a reader first sees); --latency adds that many milliseconds to every request and
 // --kbps caps the download rate (kilobytes a second), so the request chain's round trips show in
@@ -27,7 +27,7 @@ const errors = [];
 page.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); });
 page.on("pageerror", (e) => errors.push(String(e)));
 
-for (const [name, key] of [["scale", "lifecycles-scale"], ["group", "lifecycles-group"], ["fit", "lifecycles-fit"], ["lens", "river-lens"]])
+for (const [name, key] of [["scale", "lifecycles-scale"], ["group", "lifecycles-group"], ["fit", "lifecycles-fit"], ["lens", "river-lens"], ["heights", "river-heights"]])
   if (typeof flag(name) === "string") await page.addInitScript(([k, v]) => localStorage.setItem(k, v), [key, flag(name)]);
 if (flag("latency") || flag("kbps")) {
   const cdp = await page.context().newCDPSession(page);

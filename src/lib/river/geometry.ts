@@ -36,6 +36,11 @@ export function outlineOf(c: Pt[], half: (tf: number) => number, toYear: (x: num
   });
   return { top, bot };
 }
+// a stacked band's outline: its half-thickness straight above and below its line, as a streamgraph's
+// layers are, so the bands stacked at a year meet at the gaps between them whatever their slopes
+export function verticalOutlineOf(c: Pt[], half: (tf: number) => number, toYear: (x: number) => number = yearAt): Outline {
+  return { top: c.map(([x, y]) => [x, y - half(toYear(x))] as Pt), bot: c.map(([x, y]) => [x, y + half(toYear(x))] as Pt) };
+}
 // an outline cut square to the time axis at x0 and x1: each edge trimmed there, or carried on
 // along its end segment to reach it (perpendicular offsets leave a sloping band's corners before
 // or past its ends)

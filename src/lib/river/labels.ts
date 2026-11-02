@@ -17,6 +17,8 @@ interface LabelContext {
   programmes: Paradigm[];
   byId: Map<number, Paradigm>;
   labelLine(p: Paradigm): Pt[];
+  // a band's half, taken straight up and down (as the stack takes it), so across the band it is that
+  // times the cosine of the line's slope
   halfD(p: Paradigm): (tf: number) => number;
   endOf(p: Paradigm): number;
   // the colour under a label of this size starting at year t
@@ -37,6 +39,11 @@ export function placeLabels(ctx: LabelContext): { labels: Map<number, Label[]>; 
   // every 6 px along a stretch of the centreline
   const sampled = (seg: Pt[]) => seg.filter((_, k2) => k2 % 2 === 0 || k2 === seg.length - 1);
   const lenAt = (cl: Pt[], a: number) => d3.sum(cl.slice(1, a + 1), (q, kk) => Math.hypot(q[0] - cl[kk]![0], q[1] - cl[kk]![1]));
+  // the share of a half that lies across the band at a centreline point: the cosine of its slope
+  const across = (cl: Pt[], k2: number) => {
+    const a = cl[Math.max(0, k2 - 1)]!, b = cl[Math.min(cl.length - 1, k2 + 1)]!;
+    return Math.cos(Math.atan2(b[1] - a[1], b[0] - a[0]));
+  };
   const tryPlace = (p: Paradigm, from: number, widest: boolean): { i: number; j: number; size: number } | null => {
     // past the band's end (in the margin) its thickness at the end counts
     const cl = ctx.labelLine(p), h0 = ctx.halfD(p), hf = (tf: number) => h0(Math.min(tf, Y1)), maxT = 2 * d3.max(cl, ([x]) => hf(yearAt(x)))!;
@@ -50,11 +57,13 @@ export function placeLabels(ctx: LabelContext): { labels: Map<number, Label[]>; 
         let j2 = i2, run = 0;
         while (j2 + 1 < cl.length && run < lenPx) { run += Math.hypot(cl[j2 + 1]![0] - cl[j2]![0], cl[j2 + 1]![1] - cl[j2]![1]); j2++; }
         if (run < lenPx) break;
-        const seg = cl.slice(i2, j2 + 1), thin = d3.min(seg, ([x]) => 2 * hf(yearAt(x)))!;
-        if (thin < size + 1.5) continue;
+        const seg = cl.slice(i2, j2 + 1), thin = d3.min(seg, ([x], kk) => 2 * hf(yearAt(x)) * across(cl, i2 + kk))!;
+        // (0.5 px to spare on the thickness across the band)
+        if (thin < size + 0.5) continue;
         const ya = seg[0]![1], yb2 = seg[seg.length - 1]![1];
         const bend = d3.max(seg, ([x, yy]) => Math.abs(yy - (ya + ((yb2 - ya) * (x - seg[0]![0])) / (seg[seg.length - 1]![0] - seg[0]![0]))))!;
-        if (bend > RIVER.labelBend * size) continue;
+        // (a band's line follows the stack's breathing, so a name may bow 1.4 times the bend allowed)
+        if (bend > RIVER.labelBend * size * 1.4) continue;
         if (collides(sampled(seg), size)) continue;
         const score = widest ? -thin : cl[i2]![0];
         if (!best || score < best.score) best = { i: i2, j: j2, size, score };

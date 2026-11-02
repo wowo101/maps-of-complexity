@@ -6,10 +6,20 @@ import { CONFIG } from "../config";
 export type { Lens } from "./lens";
 
 export const RIVER = {
-  // canvas, px, shown at full size in a map area that scrolls both ways
+  // canvas width, px, shown at full size in a map area that scrolls both ways; `height` is the fixed
+  // frame the scale and the middle line are read in, the canvas being the river's own extent and
+  // `frameMargin` above and below (stack.ts)
   width: 2400,
   height: 1700,
   margin: { left: 30, right: 60, top: 50, bottom: 40 },
+  // the space, px, above the river's topmost edge and below its lowest on the canvas, which is the river's
+  // own extent and these two margins high (stack.ts); `height` and `margin` are the fixed frame the
+  // scale and the middle line are read in
+  frameMargin: 24,
+  // the share of the frame (the fixed height less its margins and 20 px) the river to scale's tallest year
+  // fills, its bands as drawn: the pin's scale, px a unit, follows from it (fitScale in
+  // scripts/river/solve.ts); 0.8095 is what the river drew when the scale was solved with the layout
+  fill: 0.8095,
   // the years drawn, to one past the ongoing end, so an ongoing band runs on to the edge
   years: [1925, CONFIG.years.ongoing + 1] as const,
   // heights: the S-curve's width in decades of the index per unit; a band opens over `taper`
@@ -22,7 +32,7 @@ export const RIVER = {
   core: { power: 1, ref: 0.25 },
   taper: 5,
   thread: 0.3,
-  // (1.6 units clear the smallest label, 9.5 px, while the scale stays above 5.9 px a unit; 6.3 with 50 bands)
+  // (1.6 units clear the smallest label, 9.5 px, while the scale stays above 5.9 px a unit; 6.69 now)
   floor: 1.6,
   tail: 8,
   // strands: influences of strength `threshold` and up; a strand is `share` of the source's peak
@@ -47,7 +57,7 @@ export const RIVER = {
   opacity: 0.92,
   // geometry, px: the least gap between neighbours; fillet radius per px of strand width (plus
   // 2 px); a founded front's closing radius per px of its founders' stack; where a thread meets
-  // its band; a thread's lane in the solve
+  // its band; a thread's lane in the stack
   gap: 4,
   fillet: 0.2,
   frontR: 0.25,

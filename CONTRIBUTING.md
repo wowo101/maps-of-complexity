@@ -17,7 +17,7 @@ as an issue too; say what you would change and why.
   check every file.
 - Some changes reach the measurement or the Timeline's layout: a programme's start year, a canon
   work, an influence between programmes. The build then stops with a message naming the step to
-  run (`pnpm river-index`, `pnpm river-solve`); `CLAUDE.md` describes these pipelines.
+  run (`pnpm river-index`, `pnpm river-pin`); `CLAUDE.md` describes these pipelines.
 - Code changes run `pnpm check` and `pnpm test`; changes to what the page draws or how it responds
   are checked in a browser with `pnpm verify` against `pnpm preview`.
 - British English in prose and comments; comments say what the code does now.

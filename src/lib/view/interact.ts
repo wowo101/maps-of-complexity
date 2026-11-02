@@ -3,6 +3,7 @@
 // focused band or strand the same way a click does. A work's mark or line is its own
 // hover target; activating it selects the paradigm it sits on, and never clears that selection.
 
+import type { NearPeak } from "../generative";
 import type { Selected } from "./selection";
 
 // What the pointer can rest on: anything selectable, or a work
@@ -12,6 +13,17 @@ export interface MapHandlers {
   onHover: (target: Target) => void;
   // `keep`: a selection that is already made stays (a press on one of its works)
   onActivate: (target: Selected, keep?: boolean) => void;
+  // the river's year axis: the year pointed at (null on leaving) with the programmes near their peak
+  // then, and what to do with it (`YearReport`; nothing for a pointer's hover)
+  onYear?: (year: number | null, near: readonly NearPeak[], how?: YearReport) => void;
+}
+
+// What a year reported does: `keep` keeps it (`set`), or keeps it unless it is the year kept, which it
+// lets go (`toggle`, a press or a tap); `hover: false` shows it only as kept, with no year under a
+// pointer (a tap, the keyboard)
+export interface YearReport {
+  keep?: "set" | "toggle";
+  hover?: boolean;
 }
 
 // A strand lifted over the bands (the river's `plift`) hands a point that lies on one of its own

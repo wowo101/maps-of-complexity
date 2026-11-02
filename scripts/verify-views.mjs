@@ -6,10 +6,12 @@
 // Show button counts the current view's switches, the theme follows the system or a stored
 // choice and repaints the river, the panel and the network canvas, the works and people layers
 // switch, filter and select, a programme's panel prints its measured ranges (an ongoing one's no end), the search field's clear button empties it, the river scrolls,
-// zooms, selects by pointer and keyboard and reads two ways, and the Lifecycles view
+// zooms, selects by pointer and keyboard and reads two ways, its year axes light the programmes near
+// their peak of generativity in the year pointed at, and the Lifecycles view
 // rules a year across its panels, marks a selected one and its works in place, clears on a press
 // off the panels, scales, groups, sorts, fits its groups into rows or columns and filters. Prints what it saw and exits 1 on any failure.
 // Usage: node scripts/verify-views.mjs [url]
+import { readFileSync } from "node:fs";
 import { chromium } from "@playwright/test";
 import { countWord } from "../src/lib/count-words.mjs";
 
@@ -102,7 +104,7 @@ check("on a bare URL the panel reads the river's key", (await page.textContent("
   // programme's own generative peak, the core as the share of new core work of note
   const text = (await page.textContent("#panel")) ?? "";
   const want = [
-    "Shape and shade: larger means more uptake (how much the wider literature uses and writes about it), darker the nearer it is to its own generative peak (when it produced the most new work of note).",
+    "Shape and shade: larger means more uptake (how much the wider literature uses and writes about it; “True to scale” under “Show” draws it in proportion), darker the nearer it is to its own generative peak (when it produced the most new work of note).",
     "Core and halo: the pale halo is uptake, the same size as the band in shape and shade; the solid core is the share of the work on the programme that is new core work of note.",
   ];
   const missing = want.filter((w) => !text.includes(w));
@@ -1159,8 +1161,9 @@ await darkCtx.close();
   }
   // the same at Fit, where the river overflows its area's height: a band out of view at the top or the
   // bottom, selected in the Lifecycles view, is in sight on returning, and the refit does not undo it
+  // (at 1366 × 600, where three bands lie out of view at Fit; at 1366 × 768 every one is in view)
   {
-    const fp = await browser.newPage({ viewport: { width: 1366, height: 768 } });
+    const fp = await browser.newPage({ viewport: { width: 1366, height: 600 } });
     await fp.goto(base, { waitUntil: "load" });
     await riverReady(fp);
     await fp.waitForTimeout(300);
@@ -1615,6 +1618,182 @@ await darkCtx.close();
   await qp.close();
 }
 
+// The river's heights under Show: both stacked in the pinned order at every year, packed at the least
+// gap, in the outline of the bands' measured total: “Readable” (`total`, the default), the bands
+// sharing it as their eased heights do, or “True to scale” (`scale`), each band in proportion to its
+// uptake on one scale, a band after its programme's end thinning as its uptake does. Each is fetched
+// as its own SVG in either reading, its legend and labels the page's one source for them (lens.ts),
+// kept across a reload with the head script preloading it, shown only in the river's Show, keeping
+// the selection, the zoom and the scroll, both choices rolled back to the drawing when one cannot be
+// fetched, an older stored value read as the default, and drawn within 1.5 s of its arrival at a 4x
+// CPU throttle
+{
+  const base = url.replace(/#.*$/, "");
+  const imp = await (await fetch(new URL("data/importance.json", base))).json();
+  const I = (id, t) => imp.programmes[String(id)]?.I[t - imp.years[0]] ?? 0;
+  const progs = data.paradigms.filter((p) => p.kind === "programme" && imp.programmes[String(p.id)]);
+  // the legend and labels as lens.ts writes them, the page's one place for their words
+  const lensSource = readFileSync(new URL("../src/lib/river/lens.ts", import.meta.url), "utf8");
+  const legendWant = lensSource.match(/HEIGHTS_LEGEND = "([^"]+)"/)?.[1];
+  const labelsWant = Object.fromEntries([...(lensSource.match(/HEIGHTS_LABELS[^{]*\{([^}]*)\}/)?.[1] ?? "").matchAll(/(\w+): "([^"]+)"/g)].map((m) => [m[1], m[2]]));
+  // each band at a year: its centre (on its names' path), its vertical extent and its thickness
+  // across its centreline, from its outline's fill, in the SVG's units
+  const measure = (pg, ids, t) => pg.evaluate(([ids, t]) => {
+    const svg = document.querySelector("#river-area svg.priver");
+    const [y0, y1] = svg.dataset.years.split(" ").map(Number), [ml, mr] = svg.dataset.margins.split(" ").map(Number), W = svg.viewBox.baseVal.width;
+    const x = ml + ((t - y0) * (W - ml - mr)) / (y1 - y0);
+    const out = {};
+    for (const id of ids) {
+      const mid = svg.querySelector(`#river-mid-${id}`), ob = svg.querySelector(`#river-ob-${id}`);
+      if (!mid || !ob) continue;
+      const L = mid.getTotalLength();
+      if (mid.getPointAtLength(0).x > x || mid.getPointAtLength(L).x < x) continue;
+      let lo = 0, hi = L;
+      for (let i = 0; i < 40; i++) { const m = (lo + hi) / 2; if (mid.getPointAtLength(m).x < x) lo = m; else hi = m; }
+      const p = mid.getPointAtLength(lo), a = mid.getPointAtLength(Math.max(0, lo - 1)), b = mid.getPointAtLength(Math.min(L, lo + 1));
+      const at = (dx, dy) => ob.isPointInFill(new DOMPoint(p.x + dx, p.y + dy));
+      if (!at(0, 0)) continue;
+      const reach = (dx, dy) => { let u = 0, v = 400; for (let i = 0; i < 40; i++) { const m = (u + v) / 2; if (at(dx * m, dy * m)) u = m; else v = m; } return u; };
+      const n = Math.hypot(b.x - a.x, b.y - a.y), nx = -(b.y - a.y) / n, ny = (b.x - a.x) / n;
+      out[id] = { c: p.y, top: p.y - reach(0, -1), bot: p.y + reach(0, 1), across: reach(nx, ny) + reach(-nx, -ny) };
+    }
+    return out;
+  }, [ids, t]);
+  const ids = progs.map((p) => p.id);
+  const hp = await browser.newPage({ viewport: { width: 1500, height: 1100 } });
+  hp.on("pageerror", (e) => errors.push(String(e)));
+  const fetched = [];
+  hp.on("request", (r) => { if (/\/timeline\/[\w-]+\.svg$/.test(r.url())) fetched.push(new URL(r.url()).pathname); });
+  // the year the stacks are read at, and the programmes settled there, clear of their starts and ends
+  const T = 2010;
+  const settled = progs.filter((p) => p.startYear <= T - 20 && (p.ongoing || p.endYear >= T + 2)).sort((a, b) => I(b.id, T) - I(a.id, T));
+  const sel = settled[0];
+  await hp.goto(`${base}#river/p${sel.id}`, { waitUntil: "load" });
+  await hp.waitForSelector('#river-area[data-ready="true"]', { timeout: 40000 }).catch(() => {});
+  await openDisplay(hp);
+  const offered = await hp.evaluate(() => { const f = document.querySelector('input[name="riverHeights"]').closest("fieldset"); return { legend: f.querySelector("legend")?.textContent.trim(), labels: Object.fromEntries([...f.querySelectorAll('input[name="riverHeights"]')].map((i) => [i.value, i.closest("label")?.textContent.trim()])), checked: f.querySelector("input:checked")?.value }; });
+  check("the heights are offered in the words lens.ts gives them, Readable first and chosen", !!legendWant && Object.keys(labelsWant).length === 2 && offered.legend === legendWant && JSON.stringify(offered.labels) === JSON.stringify(labelsWant) && Object.keys(offered.labels)[0] === "total" && offered.checked === "total", { offered, legendWant, labelsWant });
+  const drawnTotal = await hp.evaluate(() => ({ heights: document.querySelector("#river-area svg.priver")?.dataset.heights, stored: localStorage.getItem("river-heights") }));
+  check("Readable is the default, drawn from its shape and shade", fetched.at(-1) === "/timeline/shade.svg" && drawnTotal.heights === "total" && drawnTotal.stored === null, { fetched, ...drawnTotal });
+  const where = () => hp.evaluate(() => { const a = document.getElementById("river-area"), s = a.querySelector("svg.priver"); return { left: a.scrollLeft, top: a.scrollTop, width: s?.style.width }; });
+  const before = await where(), selHash = hash(hp);
+  // a stack at T: the bands in their order, none closer than the least gap (4 px), most at it (the
+  // median within 1 px), none farther than the gap and the most room the stack adds (12 px)
+  const stackAt = async () => {
+    const m = await measure(hp, ids, T), order = Object.keys(m).map(Number).sort((a, b) => m[a].c - m[b].c);
+    const gaps = order.slice(1).map((id, i) => m[id].top - m[order[i]].bot);
+    const sorted = [...gaps].sort((a, b) => a - b);
+    return { m, order, minGap: sorted[0], medianGap: sorted[sorted.length >> 1], maxGap: sorted.at(-1) };
+  };
+  const edgeOf = (st) => ({ top: Math.min(...Object.values(st.m).map((b) => b.top)), bot: Math.max(...Object.values(st.m).map((b) => b.bot)) });
+  const total = await stackAt(), totalEdge = edgeOf(total);
+  check("Readable packs the bands at the least gap", total.order.length >= 30 && total.minGap >= 3.5 && total.medianGap <= 5 && total.maxGap <= 16.5, { year: T, bands: total.order.length, minGap: +total.minGap.toFixed(2), medianGap: +total.medianGap.toFixed(2), maxGap: +total.maxGap.toFixed(2) });
+  await hp.check('input[name="riverHeights"][value="scale"]');
+  await hp.waitForSelector('#river-area[data-heights="scale"][data-ready="true"]', { timeout: 20000 }).catch(() => {});
+  check("True to scale fetches its shape and shade", fetched.at(-1) === "/timeline/shade-scale.svg", fetched.slice(-2));
+  const after = await where();
+  const kept = await hp.evaluate(() => ({ heading: document.querySelector("#panel h2")?.textContent, faded: [...document.querySelectorAll("#river-area .pbar[data-id]")].some((e) => parseFloat(getComputedStyle(e).getPropertyValue("--o")) < 1) }));
+  check("switching the heights keeps the selection, the zoom and the scroll", selHash === `#p${sel.id}` && hash(hp) === selHash && kept.heading === sel.name && kept.faded && JSON.stringify(after) === JSON.stringify(before), { hash: hash(hp), ...kept, before, after });
+  const scale = await stackAt(), scaleEdge = edgeOf(scale);
+  // to scale, two settled bands' thicknesses stand as their uptakes do (within 3 %), in Readable's order
+  const [a, b] = settled.filter((p) => scale.m[p.id]).slice(0, 2), thick = (p) => scale.m[p.id].bot - scale.m[p.id].top;
+  const r = thick(a) / thick(b), u = I(a.id, T) / I(b.id, T);
+  const sameOrder = JSON.stringify(scale.order.filter((id) => total.order.includes(id))) === JSON.stringify(total.order.filter((id) => scale.order.includes(id)));
+  check("True to scale keeps Readable's order, packed at the least gap, each band as thick as its uptake on one scale (within 3 %)", scale.order.length >= 30 && sameOrder && scale.minGap >= 3.5 && scale.medianGap <= 5 && scale.maxGap <= 16.5 && Math.abs(r / u - 1) <= 0.03, { year: T, sameOrder, minGap: +scale.minGap.toFixed(2), medianGap: +scale.medianGap.toFixed(2), maxGap: +scale.maxGap.toFixed(2), bands: [a.name, b.name], thickness: +r.toFixed(3), uptake: +u.toFixed(3) });
+  check("Readable draws its bands in the outline True to scale draws (within 1.5 px)", Math.abs(totalEdge.top - scaleEdge.top) <= 1.5 && Math.abs(totalEdge.bot - scaleEdge.bot) <= 1.5, { year: T, totalEdge, scaleEdge });
+  // to scale, the afterlife: a programme ended around 2000, thick above the floor 15 years on, as much
+  // thinner than at its end as its uptake is
+  const ended = progs.filter((p) => !p.ongoing && p.endYear <= 2005 && p.endYear >= 1990).sort((a, b) => I(b.id, b.endYear) - I(a.id, a.endYear))[0];
+  const later = ended.endYear + 15;
+  const atEnd = (await measure(hp, [ended.id], ended.endYear))[ended.id], atLater = (await measure(hp, [ended.id], later))[ended.id];
+  const ratio = atLater && atEnd ? (atLater.bot - atLater.top) / (atEnd.bot - atEnd.top) : null, want = I(ended.id, later) / I(ended.id, ended.endYear);
+  check("True to scale, a band after its programme's end is as much thinner than at the end as its uptake is (within 5 %)", ratio !== null && Math.abs(ratio / want - 1) <= 0.05, { programme: ended.name, end: ended.endYear, later, ratio: ratio && +ratio.toFixed(3), uptake: +want.toFixed(3) });
+  await hp.check('input[name="riverLens"][value="halo"]');
+  await hp.waitForSelector('#river-area[data-lens="halo"][data-heights="scale"][data-ready="true"]', { timeout: 20000 }).catch(() => {});
+  check("core and halo draws True to scale too", fetched.at(-1) === "/timeline/halo-scale.svg", fetched.slice(-2));
+  await hp.check('input[name="riverLens"][value="shade"]');
+  await hp.waitForSelector('#river-area[data-lens="shade"][data-ready="true"]', { timeout: 20000 }).catch(() => {});
+  await hp.reload({ waitUntil: "load" });
+  await hp.waitForSelector('#river-area[data-ready="true"]', { timeout: 40000 }).catch(() => {});
+  const reloaded = await hp.evaluate(() => ({ heights: document.getElementById("river-area").dataset.heights, radio: document.querySelector('input[name="riverHeights"]:checked')?.value, preload: [...document.querySelectorAll('link[rel="preload"]')].map((l) => new URL(l.href).pathname).find((h) => h.startsWith("/timeline/")) }));
+  check("the heights survive a reload, the head script preloading their SVG", reloaded.heights === "scale" && reloaded.radio === "scale" && reloaded.preload === "/timeline/shade-scale.svg", reloaded);
+  await hp.click("#tab-lifecycles");
+  const shown = await hp.evaluate(() => getComputedStyle(document.querySelector('input[name="riverHeights"]').closest("fieldset")).display);
+  check("the heights are offered only in the river's Show", shown === "none", shown);
+  await hp.click("#tab-river");
+  await openDisplay(hp);
+  await hp.check('input[name="riverHeights"][value="total"]');
+  await hp.waitForSelector('#river-area[data-heights="total"][data-ready="true"]', { timeout: 20000 }).catch(() => {});
+  check("Readable restores the default heights", (await hp.evaluate(() => [document.querySelector("#river-area svg.priver").dataset.heights, localStorage.getItem("river-heights")])).join() === "total,total" && fetched.at(-1) === "/timeline/shade.svg");
+  // heights that cannot be fetched leave the drawn river and its radio, and a reading chosen after
+  // draws in the heights drawn, not in the ones that failed
+  await hp.route(/\/timeline\/shade-scale\.svg$/, (route) => route.fulfill({ status: 404, body: "gone" }));
+  // (a click: the radio goes back as soon as the fetch fails, which `check` would take for a miss)
+  await hp.click('input[name="riverHeights"][value="scale"]');
+  await hp.waitForFunction(() => document.querySelector('input[name="riverHeights"]:checked')?.value === "total" && document.getElementById("river-area").dataset.ready === "true", null, { timeout: 20000 }).catch(() => {});
+  await hp.unroute(/\/timeline\/shade-scale\.svg$/);
+  await hp.check('input[name="riverLens"][value="halo"]');
+  await hp.waitForSelector('#river-area[data-lens="halo"][data-ready="true"]', { timeout: 20000 }).catch(() => {});
+  const afterFail = await hp.evaluate(() => ({ heights: document.getElementById("river-area").dataset.heights, drawn: document.querySelector("#river-area svg.priver").dataset.heights, radio: document.querySelector('input[name="riverHeights"]:checked')?.value, stored: localStorage.getItem("river-heights") }));
+  check("after heights that failed, a reading chosen draws in the heights drawn", fetched.at(-1) === "/timeline/halo.svg" && afterFail.heights === "total" && afterFail.drawn === "total" && afterFail.radio === "total" && afterFail.stored === "total", { fetched: fetched.slice(-3), ...afterFail });
+  await hp.check('input[name="riverLens"][value="shade"]');
+  await hp.waitForSelector('#river-area[data-lens="shade"][data-ready="true"]', { timeout: 20000 }).catch(() => {});
+  // True to scale asked for, then the other reading before it arrives, which fails: the river stays
+  // as drawn and both groups of radios say so
+  await hp.route(/\/timeline\/shade-scale\.svg$/, async (route) => { await new Promise((r) => setTimeout(r, 1500)); await route.fulfill({ status: 404, body: "slow" }); });
+  await hp.route(/\/timeline\/halo-scale\.svg$/, (route) => route.fulfill({ status: 404, body: "gone" }));
+  await hp.click('input[name="riverHeights"][value="scale"]');
+  await hp.click('input[name="riverLens"][value="halo"]');
+  await hp.waitForTimeout(2500);
+  await hp.unroute(/\/timeline\/shade-scale\.svg$/);
+  await hp.unroute(/\/timeline\/halo-scale\.svg$/);
+  const both = await hp.evaluate(() => ({ lens: document.getElementById("river-area").dataset.lens, heights: document.getElementById("river-area").dataset.heights, lensRadio: document.querySelector('input[name="riverLens"]:checked')?.value, heightsRadio: document.querySelector('input[name="riverHeights"]:checked')?.value }));
+  check("True to scale, then the other reading before it arrives, failing: both choices read the river drawn", both.lens === "shade" && both.heights === "total" && both.lensRadio === "shade" && both.heightsRadio === "total", both);
+  await hp.close();
+  // an older page's stored heights (`curve`, `fill`) read as Readable, and are stored so
+  for (const oldValue of ["curve", "fill"]) {
+    const ctx = await browser.newContext({ viewport: { width: 1500, height: 1100 } });
+    const op = await ctx.newPage();
+    await op.addInitScript((v) => { if (!sessionStorage.getItem("seeded")) { localStorage.setItem("river-heights", v); sessionStorage.setItem("seeded", "1"); } }, oldValue);
+    const asked = [];
+    op.on("request", (r) => { if (/\/timeline\/[\w-]+\.svg$/.test(r.url())) asked.push(new URL(r.url()).pathname); });
+    await op.goto(`${base}#river`, { waitUntil: "load" });
+    await op.waitForSelector('#river-area[data-ready="true"]', { timeout: 40000 }).catch(() => {});
+    const old = await op.evaluate(() => ({ heights: document.getElementById("river-area").dataset.heights, radio: document.querySelector('input[name="riverHeights"]:checked')?.value, stored: localStorage.getItem("river-heights"), preload: [...document.querySelectorAll('link[rel="preload"]')].map((l) => new URL(l.href).pathname).find((h) => h.startsWith("/timeline/")) }));
+    check(`an older stored \`${oldValue}\` draws Readable, preloaded, and is stored as it`, old.heights === "total" && old.radio === "total" && old.stored === "total" && old.preload === "/timeline/shade.svg" && asked.every((a) => a === "/timeline/shade.svg"), { ...old, asked });
+    await ctx.close();
+  }
+  // the cost of the files the river's cost below does not measure (it measures the default shade)
+  for (const [lens, heights] of [["halo", "total"], ["shade", "scale"], ["halo", "scale"]]) {
+    const file = heights === "total" ? lens : `${lens}-${heights}`;
+    const times = [];
+    for (let i = 0; i < 3; i++) {
+      const ctx = await browser.newContext({ viewport: { width: 1366, height: 768 } });
+      const tp = await ctx.newPage();
+      await tp.addInitScript(([lens, heights]) => {
+        localStorage.setItem("river-heights", heights);
+        localStorage.setItem("river-lens", lens);
+        new MutationObserver((_, obs) => {
+          if (document.getElementById("river-area")?.dataset.ready !== "true") return;
+          obs.disconnect();
+          requestAnimationFrame(() => requestAnimationFrame(() => { window.__riverDrawn = performance.now(); }));
+        }).observe(document, { subtree: true, attributes: true, attributeFilter: ["data-ready"] });
+      }, [lens, heights]);
+      const cdp = await ctx.newCDPSession(tp);
+      await cdp.send("Emulation.setCPUThrottlingRate", { rate: 4 });
+      await tp.goto(base, { waitUntil: "load" });
+      await tp.waitForFunction(() => window.__riverDrawn !== undefined, null, { timeout: 40000 }).catch(() => {});
+      times.push(await tp.evaluate((file) => {
+        const svg = performance.getEntriesByType("resource").find((e) => e.name.endsWith(`/timeline/${file}.svg`));
+        return svg && window.__riverDrawn !== undefined ? Math.round(window.__riverDrawn - svg.responseEnd) : null;
+      }, file));
+      await ctx.close();
+    }
+    const median = times.includes(null) ? null : [...times].sort((a, b) => a - b)[1];
+    check(`${file} is drawn within 1.5 s of its arrival at a 4x CPU throttle (median of three)`, median !== null && median <= 1500, times);
+  }
+}
+
 // The river's cost: from the reading's arrival to its first frame drawn, at 1366 × 768 with the CPU
 // slowed four times, the median of three fresh pages, within 1.5 s (the budget its size answers to).
 // On a bare URL the head script preloads the SVG, so this includes loading the river's chunk too
@@ -1693,10 +1872,10 @@ await darkCtx.close();
   const joins = await rp.evaluate(() => {
     const svg = document.querySelector("#river-area svg.priver"), op = (e) => (e ? Number(getComputedStyle(e).opacity) : NaN);
     const band = (id) => op(svg.querySelector(`.pbar[data-id="${id}"][tabindex]`));
-    const out = [], filters = new Set();
+    const out = [], filters = new Set(), centreFilters = new Set();
     for (const id of new Set([...svg.querySelectorAll(".pconn.is-lit")].map((e) => e.dataset.id))) {
       const el = svg.querySelector(`.pconn[data-id="${id}"]:not([mask])`), grp = op(el), weak = el.classList.contains("pweak");
-      filters.add(getComputedStyle(el).filter);
+      (el.classList.contains("is-centre") ? centreFilters : filters).add(getComputedStyle(el).filter);
       // the fade's stops, outermost first; none (an unfaded line) reads as the group's opacity
       const stops = [...svg.querySelectorAll(`#river-fg-${id} stop`)].map((s) => Number(getComputedStyle(s).stopOpacity));
       const at = (k) => +(grp * (stops.length ? stops.at(k) : 1)).toFixed(2);
@@ -1712,10 +1891,10 @@ await darkCtx.close();
         out.push(o);
       }
     }
-    return { strands: out.filter((o) => !o.weak).length / 2, weak: out.filter((o) => o.weak).length / 2, filters: [...filters], harsh: out.filter((o) => o.end > o.band + 0.02 || o.unmasked || (o.weak && (o.end < o.band - 0.02 || o.offset > 1))).slice(0, 5) };
+    return { strands: out.filter((o) => !o.weak).length / 2, weak: out.filter((o) => o.weak).length / 2, filters: [...filters], centreFilters: [...centreFilters], bandFilter: getComputedStyle(svg.querySelector('.pbar[data-id="46"][tabindex] > .pbody')).filter, harsh: out.filter((o) => o.end > o.band + 0.02 || o.unmasked || (o.weak && (o.end < o.band - 0.02 || o.offset > 1))).slice(0, 5) };
   });
   check("a selection's strands and weak lines ease into the bands they join", joins.strands > 0 && joins.weak > 0 && joins.harsh.length === 0, joins);
-  check("a lit strand keeps its colours at rest (no filter)", joins.filters.length === 1 && joins.filters[0] === "none", joins.filters);
+  check("a lit strand keeps its colours at rest (no filter), but the selected band's own lifted strands take its richer colour", joins.filters.every((f) => f === "none") && joins.centreFilters.length === 1 && joins.centreFilters[0] === joins.bandFilter && joins.bandFilter !== "none", { filters: joins.filters, centreFilters: joins.centreFilters, bandFilter: joins.bandFilter });
   await rp.evaluate((id) => (location.hash = `#river/p${id}`), sot);
   await rp.waitForTimeout(200);
   // the marks of works older than a programme fade with the bands they belong to
@@ -2134,6 +2313,297 @@ await darkCtx.close();
   // none of the claims the generativity check falsified
   check("the method page says generativity's canon years are a fixed-size term that dominates a small programme's", /smaller\s+\(30\s+%\)\s+is\s+the\s+years\s+in\s+which\s+its\s+canon’s\s+works\s+appeared/.test(text) && /the canon years add a similar\s+amount to each\.\s+Ecological Economics has 4/.test(text) && new RegExp(`For\\s+\\d+\\s+of\\s+the\\s+${data.paradigms.filter((p) => p.kind === "programme").length}\\s+programmes,\\s+the\\s+canon\\s+years\\s+give\\s+more\\s+than\\s+half\\s+of\\s+generativity`).test(text) && /shows\s+mainly\s+when\s+their\s+key\s+works\s+appeared/.test(text) && !/smaller part/.test(text) && !/runs\s+above\s+or\s+below/.test(text) && !/one unit they share/.test(text) && !/\bAbsolute\b/.test(text));
   await mp.close();
+}
+
+// The river's year axes: pointing at a year rules it across the river and both axes, lights the
+// programmes at 60 % or more of their own peak generativity then (the composite's gen_rel, served in
+// /data/importance.json) and fades the rest, even in a year that lights none, and lists them in the
+// panel strongest first; leaving clears it, a selection keeps its bands and its panel, a hidden
+// category's programmes stay hidden and unlisted, and a press keeps the year until Escape
+{
+  const base = url.replace(/#.*$/, "");
+  const ap = await browser.newPage({ viewport: { width: 1500, height: 1100 } });
+  ap.on("pageerror", (e) => errors.push(String(e)));
+  await ap.goto(base, { waitUntil: "load" });
+  await ap.waitForSelector('#river-area[data-ready="true"]', { timeout: 40000 });
+  const imp = await ap.evaluate(async (b) => (await fetch(new URL("data/importance.json", b))).json(), base);
+  const byId = new Map(data.paradigms.map((p) => [p.id, p]));
+  // the programmes the data puts at 60 % or more in a year, strongest first, then by id
+  const expected = (year, shown = () => true) =>
+    Object.entries(imp.programmes)
+      .map(([id, p]) => ({ id: Number(id), rel: p.genRel[year - imp.years[0]] ?? 0 }))
+      .filter((r) => r.rel >= 0.6 && year >= byId.get(r.id).startYear && shown(byId.get(r.id)))
+      .sort((a, b) => b.rel - a.rel || a.id - b.id);
+  // the screen point of a year on an axis, from the river's own frame
+  const pointAt = (year, sel) =>
+    ap.evaluate(([year, sel]) => {
+      const svg = document.querySelector("#river-area svg.priver"), [, , w] = svg.getAttribute("viewBox").split(" ").map(Number);
+      const [y0, y1] = svg.dataset.years.split(" ").map(Number), [ml, mr] = svg.dataset.margins.split(" ").map(Number);
+      const strip = document.querySelector(sel), r = strip.getBoundingClientRect(), k = svg.getBoundingClientRect().width / w;
+      return { x: strip.querySelector("svg").getBoundingClientRect().left + (ml + ((year - y0) * (w - ml - mr)) / (y1 - y0)) * k, y: r.top + r.height / 2 };
+    }, [year, sel]);
+  const point = async (year, sel = ".river-axis-strip") => {
+    const p = await pointAt(year, sel);
+    await ap.mouse.move(p.x, p.y);
+    await ap.waitForTimeout(150);
+    return p;
+  };
+  const state = () =>
+    ap.evaluate(() => {
+      const bars = [...document.querySelectorAll("#river-area .pbar[tabindex]")];
+      const rule = document.querySelector("#river-area .pyear-rule");
+      const mid = (el) => (el ? (el.getBoundingClientRect().left + el.getBoundingClientRect().right) / 2 : null);
+      return {
+        lit: bars.filter((b) => b.classList.contains("is-lit")).map((b) => Number(b.dataset.id)).sort((a, b) => a - b),
+        focus: bars.filter((b) => b.classList.contains("is-focus")).map((b) => Number(b.dataset.id)),
+        centre: bars.filter((b) => b.classList.contains("is-centre")).map((b) => Number(b.dataset.id)),
+        pressed: bars.filter((b) => b.getAttribute("aria-pressed") === "true").map((b) => Number(b.dataset.id)),
+        hidden: bars.filter((b) => b.classList.contains("is-hidden")).map((b) => Number(b.dataset.id)),
+        o: Object.fromEntries(bars.map((b) => [b.dataset.id, Number(b.style.getPropertyValue("--o"))])),
+        rule: rule ? Number(rule.dataset.year) : null,
+        ruleX: mid(rule),
+        headX: mid(document.querySelector(".river-axis-strip .paxis-rule")),
+        footX: mid(document.querySelector(".river-axis-foot .paxis-rule")),
+        label: document.querySelector(".river-axis-strip .paxis-year")?.textContent ?? null,
+        h2: document.querySelector("#panel h2")?.textContent,
+        rows: [...document.querySelectorAll("#panel .panel-year button")].map((b) => b.dataset.select),
+        clear: !!document.querySelector('#panel button[data-select="year"]'),
+        text: document.querySelector("#panel .panel-years")?.textContent ?? "",
+      };
+    });
+  const ids = (rows) => rows.map((r) => r.id).sort((a, b) => a - b);
+
+  const at = 2000, want = expected(at);
+  const p = await point(at);
+  const s = await state();
+  check("pointing at a year on the head axis rules it across the river and both axes, at its place on the axis", s.rule === at && s.label === String(at) && [s.ruleX, s.headX, s.footX].every((x) => x !== null && Math.abs(x - p.x) <= 1.5), { year: s.rule, label: s.label, x: [p.x, s.ruleX, s.headX, s.footX] });
+  check("the year lights the programmes at 60 % or more of their own peak generativity then, and no others", want.length > 3 && JSON.stringify(s.lit) === JSON.stringify(ids(want)), { lit: s.lit, want: ids(want) });
+  const litO = Math.min(...s.lit.map((id) => s.o[id])), restO = Math.max(...Object.entries(s.o).filter(([id]) => !s.lit.includes(Number(id))).map(([, o]) => o));
+  check("the lit bands stand at full strength and the rest step back", litO >= 0.9 && restO <= 0.45, { litO, restO });
+  check("the panel names the year and lists its programmes strongest first", s.h2 === String(at) && JSON.stringify(s.rows) === JSON.stringify(want.map((r) => `p${r.id}`)), { h2: s.h2, rows: s.rows, want: want.map((r) => `p${r.id}`) });
+  // the foot axis reads the same way, scrolled into view
+  await ap.evaluate(() => document.querySelector(".river-axis-foot").scrollIntoView({ block: "center" }));
+  const foot = await point(1985, ".river-axis-foot");
+  const f = await state();
+  check("the axis along the foot reads its year too", f.rule === 1985 && JSON.stringify(f.lit) === JSON.stringify(ids(expected(1985))) && Math.abs(f.ruleX - foot.x) <= 1.5, { rule: f.rule, lit: f.lit, want: ids(expected(1985)) });
+  // a year that lights none still steps every band back
+  await point(1960);
+  const none = await state();
+  check("a year that lights no programme fades every band and says so", expected(1960).length === 0 && none.rule === 1960 && none.lit.length === 0 && Math.max(...Object.values(none.o)) <= 0.45 && /^No programme/.test(none.text), { lit: none.lit, max: Math.max(...Object.values(none.o)), text: none.text });
+  // leaving the axis for the page around the map clears the year, the rule and the panel
+  await point(at);
+  await ap.mouse.move(p.x, 40);
+  await ap.waitForTimeout(300);
+  const left = await state();
+  check("leaving the axis clears the year, its rule and its lighting", left.rule === null && left.label === null && left.lit.length === 0 && left.h2 !== String(at), { rule: left.rule, label: left.label, lit: left.lit, h2: left.h2 });
+  // a hidden category: its programmes stay hidden and leave the list
+  const cat = byId.get(want[0].id).category;
+  await ap.click(`.categories button[data-category="${cat}"]`);
+  await point(at);
+  const hid = await state(), shownWant = expected(at, (q) => q.category !== cat);
+  const inCat = want.filter((r) => byId.get(r.id).category === cat).map((r) => r.id);
+  check("a hidden category's programmes stay hidden and unlisted while the year lights the rest", inCat.length > 0 && inCat.every((id) => hid.hidden.includes(id) && !hid.lit.includes(id)) && JSON.stringify(hid.rows) === JSON.stringify(shownWant.map((r) => `p${r.id}`)), { inCat, hidden: hid.hidden.filter((id) => inCat.includes(id)), rows: hid.rows });
+  await ap.mouse.move(p.x, 40);
+  await ap.click(`.categories button[data-category="${cat}"]`);
+  await ap.waitForTimeout(300);
+  // a selection keeps its bands and its panel; the rule still shows
+  await ap.evaluate(() => { location.hash = "#p7"; });
+  await ap.waitForTimeout(300);
+  const before = await state();
+  await point(at);
+  const sel = await state();
+  check("with a selection the year rules the river but leaves the selection's bands and panel as they were", sel.rule === at && JSON.stringify(sel.lit) === JSON.stringify(before.lit) && JSON.stringify(sel.o) === JSON.stringify(before.o) && sel.h2 === before.h2 && sel.focus.includes(7), { rule: sel.rule, h2: [before.h2, sel.h2], lit: [before.lit.length, sel.lit.length] });
+  // a press on the axis with a selection replaces the selection with the kept year, as choosing
+  // anything else replaces it (the axis's point read again: the page has scrolled since)
+  const ax = await pointAt(at, ".river-axis-strip");
+  await ap.mouse.click(ax.x, ax.y);
+  await ap.mouse.move(ax.x, 40);
+  await ap.waitForTimeout(300);
+  const replaced = await state();
+  check("a press on the axis with a programme selected replaces the selection with the kept year", replaced.focus.length === 0 && hash(ap) === "" && replaced.rule === at && replaced.h2 === String(at) && replaced.clear && JSON.stringify(replaced.lit) === JSON.stringify(ids(want)), { hash: hash(ap), focus: replaced.focus, rule: replaced.rule, h2: replaced.h2, clear: replaced.clear });
+  // the keyboard does the same: a key on the year slider with a selection keeps the year in its place,
+  // says that the selection is cleared, and redraws the panel once
+  await ap.keyboard.press("Escape");
+  await ap.evaluate(() => { location.hash = "#p7"; });
+  await ap.waitForTimeout(300);
+  await ap.focus(".river-axis-strip");
+  await ap.evaluate(() => { window.__panelRedraws = 0; new MutationObserver((rs) => { if (rs.some((r) => r.removedNodes.length)) window.__panelRedraws++; }).observe(document.getElementById("panel"), { childList: true }); });
+  await ap.keyboard.press("ArrowRight");
+  await ap.waitForTimeout(300);
+  const keyed = await ap.evaluate(() => ({ hash: location.hash, focus: [...document.querySelectorAll("#river-area .pbar.is-focus[tabindex]")].length, rule: document.querySelector("#river-area .pyear-rule")?.dataset.year ?? null, said: [...document.querySelectorAll('[aria-live="polite"]')].map((e) => e.textContent).find((t) => /Selection cleared/.test(t ?? "")) ?? null, redraws: window.__panelRedraws }));
+  check("a key on the year slider with a selection keeps the year in its place, says so and redraws the panel once", keyed.hash === "" && keyed.focus === 0 && keyed.rule !== null && keyed.said === "Selection cleared" && keyed.redraws === 1, keyed);
+  await ap.keyboard.press("Escape");
+  await ap.waitForTimeout(200);
+  await ap.mouse.move(p.x, 40);
+  await ap.keyboard.press("Escape");
+  await ap.waitForTimeout(300);
+  // a press keeps the year after the pointer leaves, with a way to let go; Escape lets go
+  const kept = await pointAt(1995, ".river-axis-strip");
+  await ap.mouse.click(kept.x, kept.y);
+  await ap.mouse.move(kept.x, 40);
+  await ap.waitForTimeout(300);
+  const pinned = await state();
+  await ap.keyboard.press("Escape");
+  await ap.waitForTimeout(200);
+  const released = await state();
+  check("a press keeps the year once the pointer leaves, and Escape lets it go", pinned.rule === 1995 && pinned.h2 === "1995" && pinned.clear && JSON.stringify(pinned.lit) === JSON.stringify(ids(expected(1995))) && released.rule === null && released.lit.length === 0, { pinned: { rule: pinned.rule, h2: pinned.h2, clear: pinned.clear }, released: { rule: released.rule, lit: released.lit.length } });
+  // a second press on the kept year lets go of it, but the rule stays at the year under the pointer
+  const again = await pointAt(1995, ".river-axis-strip");
+  await ap.mouse.move(again.x, again.y);
+  await ap.mouse.click(again.x, again.y);
+  await ap.waitForTimeout(150);
+  await ap.mouse.click(again.x, again.y);
+  await ap.waitForTimeout(150);
+  const unkept = await state();
+  check("a second press on the kept year lets go of it while the rule stays at the pointer's year", unkept.rule === 1995 && !unkept.clear && JSON.stringify(unkept.lit) === JSON.stringify(ids(expected(1995))), { rule: unkept.rule, clear: unkept.clear, lit: unkept.lit.length });
+  // with a year kept and the pointer on another, the panel and its button agree on what they clear
+  await ap.mouse.click(again.x, again.y);
+  await point(2005);
+  const both = await state();
+  const clearText = await ap.evaluate(() => document.querySelector('#panel button[data-select="year"]')?.textContent ?? null);
+  check("with a year kept and another pointed at, the button names the kept year it clears", both.rule === 2005 && clearText !== null && clearText.includes("1995"), { rule: both.rule, h2: both.h2, clearText });
+  await ap.mouse.move(again.x, 40);
+  await ap.waitForTimeout(300);
+  // a click on the river's background lets go of a kept year, as it clears a selection
+  const keptBefore = await state();
+  // (a point in the river's SVG below the sticky map head and its axis, on no band, strand or work)
+  const blank = await ap.evaluate(() => { const r = document.querySelector("#river-area svg.priver").getBoundingClientRect(), a = document.getElementById("river-area").getBoundingClientRect(), head = document.querySelector(".map-head").getBoundingClientRect(); return { x: (Math.max(r.left, a.left) + Math.min(r.right, a.right)) / 2, y: Math.max(r.top, a.top, head.bottom) + 8 }; });
+  const onBand = await ap.evaluate(([x, y]) => { const e = document.elementFromPoint(x, y); return !e?.closest("svg.priver") || !!e.closest(".pbar, .pconn, .pwork"); }, [blank.x, blank.y]);
+  await ap.mouse.click(blank.x, blank.y);
+  await ap.waitForTimeout(300);
+  const cleared = await state();
+  check("a click on the river's background lets go of a kept year", keptBefore.rule === 1995 && keptBefore.clear && !onBand && cleared.rule === null && !cleared.clear && cleared.lit.length === 0 && cleared.focus.length === 0, { before: { rule: keptBefore.rule, clear: keptBefore.clear }, onBand, after: { rule: cleared.rule, clear: cleared.clear, lit: cleared.lit.length } });
+  // a hover previews the selection it would be: every band at the opacity the selection gives it,
+  // by influence distance, the hovered band the centre as the selected one is, and none pressed
+  await ap.evaluate(() => { location.hash = "#p7"; });
+  await ap.waitForTimeout(300);
+  const chosen = await state();
+  await ap.keyboard.press("Escape");
+  await ap.waitForTimeout(200);
+  await ap.focus('#river-area .pbar[data-id="7"][tabindex]');
+  await ap.waitForTimeout(250);
+  const previewed = await state();
+  const differ = Object.keys(chosen.o).filter((id) => Math.abs(chosen.o[id] - previewed.o[id]) > 1e-6);
+  const levels = [...new Set(Object.values(previewed.o).map((o) => +o.toFixed(2)))].sort();
+  check("a hover fades the river by influence distance exactly as selecting the band does, centred on it, none pressed", differ.length === 0 && levels.length >= 3 && chosen.centre.join() === "7" && previewed.centre.join() === "7" && chosen.pressed.join() === "7" && previewed.pressed.length === 0, { differ: differ.slice(0, 5), levels, centre: [chosen.centre, previewed.centre], pressed: [chosen.pressed, previewed.pressed] });
+  // the centre stands out from its group: drawn opaque and richer than a neighbour at full opacity
+  const look = await ap.evaluate(() => { const b = (id) => getComputedStyle(document.querySelector(`#river-area .pbar[data-id="${id}"][tabindex] > .pbody`)); return { centre: [b(7).opacity, b(7).filter] }; });
+  check("the hovered or selected band is drawn opaque and more saturated", look.centre[0] === "1" && /saturate/.test(look.centre[1]), look);
+  // with the halo the centred band keeps its pale halo, richer, around its core as it was
+  {
+    const hc = await browser.newContext({ viewport: { width: 1500, height: 1000 } }), hp2 = await hc.newPage();
+    await hp2.addInitScript(() => localStorage.setItem("river-lens", "halo"));
+    await hp2.goto(`${url.replace(/#.*$/, "")}#p7`, { waitUntil: "load" });
+    await hp2.waitForSelector('#river-area[data-lens="halo"][data-ready="true"]', { timeout: 40000 }).catch(() => {});
+    await hp2.waitForTimeout(300);
+    const halo = await hp2.evaluate(() => {
+      const body = document.querySelector('#river-area .pbar[data-id="7"][tabindex]'), core = document.querySelector('#river-area .pbar[data-id="7"]:not([tabindex]) > .pcore');
+      return { centre: body.classList.contains("is-centre") && core?.parentElement.classList.contains("is-centre"), body: Number(getComputedStyle(body.querySelector(".pbody")).opacity), core: Number(getComputedStyle(core).fillOpacity), bodyFilter: getComputedStyle(body.querySelector(".pbody")).filter, coreFilter: getComputedStyle(core).filter };
+    });
+    check("with the halo the centred band keeps a paler halo, richer, around its core as it was", halo.centre && halo.body <= 0.5 && halo.core >= 0.85 && /saturate/.test(halo.bodyFilter) && halo.coreFilter === "none", halo);
+    await hc.close();
+  }
+  await ap.evaluate(() => document.activeElement?.blur());
+  await ap.keyboard.press("Escape");
+  await ap.waitForTimeout(200);
+  // the keyboard: the head axis is one focusable slider named "Year", its instructions in its
+  // description; the arrow keys step and keep a year (Shift ten), Home and End go to the measured
+  // ends, Escape lets go; its value follows the year shown however it came (pointed at, kept, keyed),
+  // with the count of its programmes in its text, and is cleared with it; its cursor suggests no
+  // resizing
+  const aria = () =>
+    ap.evaluate(() => {
+      const s = document.querySelector(".river-axis-strip"), help = document.getElementById(s.getAttribute("aria-describedby") ?? "");
+      return { now: s.getAttribute("aria-valuenow"), text: s.getAttribute("aria-valuetext"), min: s.getAttribute("aria-valuemin"), max: s.getAttribute("aria-valuemax"), label: s.getAttribute("aria-label"), help: help?.textContent ?? "" };
+    });
+  const [m0, m1] = data.measured;
+  const rest = await aria();
+  await point(1960);
+  const pointedAria = await aria();
+  await ap.mouse.move(again.x, 40);
+  await ap.waitForTimeout(200);
+  const kb = await ap.evaluate(() => {
+    const s = document.querySelector(".river-axis-strip");
+    s?.focus();
+    return { focused: document.activeElement === s, role: s?.getAttribute("role") ?? null, cursor: getComputedStyle(s).cursor };
+  });
+  await ap.keyboard.press("End");
+  await ap.waitForTimeout(150);
+  const end = await state(), endAria = await aria();
+  await ap.keyboard.press("ArrowLeft");
+  await ap.waitForTimeout(150);
+  const left1 = await state();
+  await ap.keyboard.press("Shift+ArrowLeft");
+  await ap.waitForTimeout(150);
+  const left10 = await state();
+  await ap.keyboard.press("Home");
+  await ap.waitForTimeout(150);
+  const home = await state();
+  await ap.keyboard.press("Escape");
+  await ap.waitForTimeout(150);
+  const esc = await state(), escAria = await aria();
+  check("the head axis takes the keyboard focus as one slider named Year, its instructions in its description, with a cursor that suggests no resizing", kb.focused && kb.role === "slider" && !/resize/.test(kb.cursor) && rest.label === "Year" && /arrow keys/.test(rest.help) && rest.min === String(m0) && rest.max === String(m1), { ...kb, label: rest.label, help: rest.help.slice(0, 40), min: rest.min, max: rest.max });
+  check("End, the arrow keys (Shift for ten) and Home step the year and light its programmes", end.rule === m1 && JSON.stringify(end.lit) === JSON.stringify(ids(expected(m1))) && left1.rule === m1 - 1 && left10.rule === m1 - 11 && home.rule === m0, { end: end.rule, left1: left1.rule, left10: left10.rule, home: home.rule });
+  check("the slider's value is the year shown with its count, pointed at or keyed, and none at rest or after Escape", rest.now === null && pointedAria.now === "1960" && pointedAria.text?.startsWith("1960, ") && pointedAria.text.includes(String(expected(1960).length)) && endAria.now === String(m1) && endAria.text?.includes(String(expected(m1).length)) && escAria.now === null && escAria.text === null, { rest: rest.now, pointed: pointedAria.text, end: endAria.text, esc: [escAria.now, escAria.text] });
+  check("Escape on the axis clears the year", esc.rule === null && esc.lit.length === 0, { rule: esc.rule });
+  // a year keyed stays when the focus moves on, so the keyboard reaches its list in the panel
+  await ap.focus(".river-axis-strip");
+  await ap.keyboard.press("End");
+  await ap.waitForTimeout(150);
+  let tabs = 0, inList = false;
+  while (tabs < 200 && !inList) {
+    await ap.keyboard.press("Tab");
+    tabs++;
+    inList = await ap.evaluate(() => !!document.activeElement?.closest("#panel .panel-year"));
+  }
+  const tabbed = await state();
+  check("a year keyed stays as the focus moves on, and Tab reaches its programmes in the panel", tabbed.rule === m1 && inList && tabbed.h2 === String(m1), { rule: tabbed.rule, inList, tabs, h2: tabbed.h2 });
+  await ap.keyboard.press("Escape");
+  // the arrow keys start from the year kept, not from the middle of the view
+  const keptAt = await pointAt(1942, ".river-axis-strip");
+  await ap.mouse.click(keptAt.x, keptAt.y);
+  await ap.mouse.move(again.x, 40);
+  await ap.waitForTimeout(200);
+  await ap.focus(".river-axis-strip");
+  await ap.keyboard.press("ArrowRight");
+  await ap.waitForTimeout(150);
+  const fromKept = await state();
+  check("the arrow keys step from the year kept", fromKept.rule === 1943, { rule: fromKept.rule });
+  await ap.keyboard.press("Escape");
+  await ap.evaluate(() => document.activeElement?.blur());
+  // a touch moving over the axis (a scroll that starts on it) shows no year
+  await ap.evaluate(() => {
+    const s = document.querySelector(".river-axis-strip"), r = s.getBoundingClientRect();
+    for (const dx of [0, 30, 60]) s.dispatchEvent(new PointerEvent("pointermove", { bubbles: true, pointerType: "touch", clientX: r.left + r.width / 2 + dx, clientY: r.top + r.height / 2 }));
+  });
+  await ap.waitForTimeout(150);
+  const touched = await state();
+  check("a touch moving over the axis shows no year", touched.rule === null && touched.lit.length === 0, { rule: touched.rule });
+  await ap.close();
+
+  // a tap on the axis keeps a year on a touch screen, and the year lights from what the river SVG
+  // carries, with the Lifecycles view's file refused
+  const tctx = await browser.newContext({ viewport: { width: 1200, height: 900 }, hasTouch: true });
+  const tp = await tctx.newPage();
+  tp.on("pageerror", (e) => errors.push(String(e)));
+  await tp.route("**/data/lifecycles.json", (r) => r.abort());
+  await tp.goto(base, { waitUntil: "load" });
+  await tp.waitForSelector('#river-area[data-ready="true"]', { timeout: 40000 });
+  const tapAt = await tp.evaluate((year) => {
+    const svg = document.querySelector("#river-area svg.priver"), [, , w] = svg.getAttribute("viewBox").split(" ").map(Number);
+    const [y0, y1] = svg.dataset.years.split(" ").map(Number), [ml, mr] = svg.dataset.margins.split(" ").map(Number);
+    const strip = document.querySelector(".river-axis-strip"), r = strip.getBoundingClientRect(), k = svg.getBoundingClientRect().width / w;
+    return { x: strip.querySelector("svg").getBoundingClientRect().left + (ml + ((year - y0) * (w - ml - mr)) / (y1 - y0)) * k, y: r.top + r.height / 2 };
+  }, 2000);
+  await tp.touchscreen.tap(tapAt.x, tapAt.y);
+  await tp.waitForTimeout(400);
+  const tapped = await tp.evaluate(() => ({
+    rule: Number(document.querySelector("#river-area .pyear-rule")?.dataset.year ?? NaN),
+    lit: [...document.querySelectorAll("#river-area .pbar[tabindex]")].filter((b) => b.classList.contains("is-lit")).map((b) => Number(b.dataset.id)).sort((a, b) => a - b),
+    rows: [...document.querySelectorAll("#panel .panel-year button")].map((b) => b.dataset.select),
+  }));
+  check("a tap keeps a year on a touch screen, lit from the river's own data with the Lifecycles file refused", tapped.rule === 2000 && JSON.stringify(tapped.lit) === JSON.stringify(ids(want)) && JSON.stringify(tapped.rows) === JSON.stringify(want.map((r) => `p${r.id}`)), { rule: tapped.rule, lit: tapped.lit.length, rows: tapped.rows.length, want: want.length });
+  await tctx.close();
 }
 
 // The Lifecycles view: its tab and hash, a panel per programme with measured indices, the default

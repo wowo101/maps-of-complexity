@@ -30,7 +30,7 @@
     "palette": "tsx scripts/dark-palette.mjs",
     "wikipedia": "node scripts/wikipedia-candidates.mjs",
     "river-index": "tsx scripts/river-index.ts",
-    "river-solve": "tsx scripts/river-solve.ts",
+    "river-pin": "tsx scripts/river-pin.ts",
     "river-lanes": "tsx scripts/river-lanes.ts",
     "river-gaps": "node scripts/river-gaps.mjs",
     "method-shots": "node scripts/method-shots.mjs"

@@ -11,6 +11,11 @@ interface HighlightInput {
   hoveredInfluence: number | null;
   hoveredPerson?: number | null;
   hoveredWork?: number | null;
+  // The year the reader points at on the river's axis, and the programmes it lights (those near their
+  // own peak of generativity then, `generative.ts`): lit as a hovered group, everything else stepping
+  // back even when it lights none. The page leaves `yearLit` out while anything is selected or hovered
+  year?: number | null;
+  yearLit?: ReadonlySet<number> | null;
   // Paradigms failing this are hidden: faded and inert, with their influences
   matches: (p: ViewParadigm) => boolean;
   // Paradigms failing this are in a hidden category, which a view of panels leaves out (search
@@ -28,6 +33,9 @@ interface ParadigmState {
   lit: boolean;
   // The hovered paradigm itself
   hovered: boolean;
+  // The paradigm a selection or a hover centres on: the selected one, else the hovered one, which
+  // the river draws with more emphasis than the rest of the group
+  centre: boolean;
 }
 
 interface InfluenceState {
@@ -56,6 +64,13 @@ export interface Highlight {
   work: number | null;
   // What is selected, for a view that draws a selected paradigm on its own
   selected: Selected;
+  // The year pointed at on the river's axis, and whether its programmes light
+  year: number | null;
+  byYear: boolean;
+  // With nothing selected and a paradigm, an influence or a person hovered: how the map would look
+  // were it selected (its opacities by influence distance), for a view that previews a hover as a
+  // selection (the river); null otherwise
+  preview: Highlight | null;
 }
 
 // Opacity of a paradigm or influence `d` steps from the selected paradigm, from two steps on: the
@@ -100,7 +115,9 @@ export function computeHighlight(ctx: ViewContext, input: HighlightInput): Highl
   if (input.hoveredPerson != null) for (const id of paradigmsOf(input.hoveredPerson)) hoverParadigms.add(id);
   const work = input.hoveredWork != null ? ctx.data.works.find((w) => w.id === input.hoveredWork) : undefined;
   if (work) for (const id of [work.anchorId, ...work.touches]) hoverParadigms.add(id);
-  const hovering = hoverParadigms.size > 0;
+  const byYear = input.yearLit != null;
+  for (const id of input.yearLit ?? []) hoverParadigms.add(id);
+  const hovering = hoverParadigms.size > 0 || byYear;
 
   const paradigmStates = new Map<number, ParadigmState>();
   for (const p of paradigms.values()) {
@@ -124,7 +141,8 @@ export function computeHighlight(ctx: ViewContext, input: HighlightInput): Highl
     if (hoverParadigms.has(id)) opacity = Math.max(opacity, LIT_MIN);
     const hidden = !matches(p);
     if (hidden) opacity = Math.min(opacity, HIDDEN);
-    paradigmStates.set(id, { opacity, hidden, off: hidden && (input.shown ? !input.shown(p) : true), focus, lit, hovered: id === hovered });
+    const centre = selected?.kind === "paradigm" ? selected.id === id : !selected && id === hovered;
+    paradigmStates.set(id, { opacity, hidden, off: hidden && (input.shown ? !input.shown(p) : true), focus, lit, hovered: id === hovered, centre });
   }
 
   const influenceStates = new Map<number, InfluenceState>();
@@ -159,7 +177,11 @@ export function computeHighlight(ctx: ViewContext, input: HighlightInput): Highl
     const opacity = focus || lit ? 1 : Math.max(...own.map((b) => b.opacity));
     peopleStates.set(person.id, { opacity, hidden, focus, lit, hovered: input.hoveredPerson === person.id });
   }
-  return { paradigms: paradigmStates, influences: influenceStates, people: peopleStates, work: work?.id ?? null, selected };
+  // the hover previewed as the selection it would be: the hovered paradigm, else the influence, else
+  // the person, with no hover of its own
+  const asSelected: Selected = selected ? null : hovered !== null ? { kind: "paradigm", id: hovered } : input.hoveredInfluence !== null ? { kind: "relationship", id: input.hoveredInfluence } : input.hoveredPerson != null ? { kind: "person", id: input.hoveredPerson } : null;
+  const preview = asSelected ? computeHighlight(ctx, { selected: asSelected, hovered: null, hoveredInfluence: null, matches, shown: input.shown }) : null;
+  return { paradigms: paradigmStates, influences: influenceStates, people: peopleStates, work: work?.id ?? null, selected, year: input.year ?? null, byYear, preview };
 }
 
 // Writes the paradigms' states onto a view's marks, each a paradigm's id and its element (a view
@@ -173,6 +195,7 @@ export function applyMarks(marks: Iterable<readonly [number, Element]>, h: Highl
     node.classList.toggle("is-hidden", s.hidden);
     node.classList.toggle("is-focus", s.focus);
     node.classList.toggle("is-lit", s.lit);
+    node.classList.toggle("is-centre", s.centre);
     if (!node.hasAttribute("tabindex")) continue;
     node.setAttribute("aria-pressed", String(s.focus));
     node.setAttribute("tabindex", s.hidden ? "-1" : "0");

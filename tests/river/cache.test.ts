@@ -31,6 +31,7 @@ describe("the river cache", () => {
   });
   test("keys each reading apart, and an influence's strength", () => {
     expect(riverCacheFile("shade", model)).not.toBe(riverCacheFile("halo", model));
+    expect(riverCacheFile("shade", model)).not.toBe(riverCacheFile("shade", model, { heights: "scale" }));
     const stronger = { ...model, relationships: model.relationships.map((r, i) => (i === 0 ? { ...r, strength: r.strength === 10 ? 9 : r.strength + 1 } : r)) };
     expect(riverCacheFile("shade", stronger)).not.toBe(riverCacheFile("shade", model));
   });
@@ -44,8 +45,8 @@ describe("the river cache", () => {
     const hashed = new Set(RIVER_SOURCES.map((f) => resolve("src/lib/river", f)));
     expect(riverModules().filter((f) => !hashed.has(f)).map((f) => relative(".", f))).toEqual([]);
   });
-  test("refuses data the pinned solve does not cover", () => {
+  test("refuses data the pin does not cover", () => {
     const later = { ...model, relationships: model.relationships.map((r) => (r.strength >= 7 && r.year !== undefined && r.source.kind === "programme" && r.target.kind === "programme" ? { ...r, year: r.year + 1 } : r)) };
-    expect(() => cachedRiverSvg("shade", later)).toThrow(/pnpm river-solve/);
+    expect(() => cachedRiverSvg("shade", later)).toThrow(/pnpm river-pin/);
   });
 });

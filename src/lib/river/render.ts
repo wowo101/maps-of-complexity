@@ -2,14 +2,17 @@
 // junctions), core, thread, label line and labels; every strand's ribbon, casing and full-length
 // copy beneath other bands; colours as mixes of a category's colour into the surface, so the SVG
 // writer (svg.ts) can theme them. Computed at build time from the model, the measured indices and
-// the pinned solve.
+// the pin.
+import { createHash } from "node:crypto";
 import * as d3 from "d3";
-import { loadModel, type Paradigm } from "../model";
+import { loadModel, type Model, type Paradigm } from "../model";
 import { categoryIndex } from "../palette";
 import { computeAudit, type Audit } from "./audit";
 import { closedShape, type ClosingStats } from "./closing";
 import { PX_PER_YEAR, RIVER, smooth, xOf as X, yearAt, YEARS as years, type Lens } from "./config";
-import { bandAlong, clipEnds, lineY, outlineOf, polyPath, slopeAt, spline, stubField, type Outline, type Pt } from "./geometry";
+import type { HeightScale } from "./lens";
+import { bandAlong, clipEnds, lineY, polyPath, slopeAt, spline, stubField, verticalOutlineOf, type Outline, type Pt } from "./geometry";
+import { encodeNear, nearPeakYears } from "../generative";
 import { makeHeights } from "./heights";
 import { loadImportance } from "./importance";
 import { placeLabels, type Label, type LabelSpan } from "./labels";
@@ -18,6 +21,9 @@ import { PINNED_RIVER, type PinnedRiver } from "./pinned";
 import { buildStrands, foundedWidth, founderRamp, riverData, strandPx, type Strand } from "./strands";
 import { placeWorks, type WorkMark } from "./works";
 import { crossingSide, gradientAt, intensity } from "./layering";
+import { middleLine, stackRiver, type Stack, type StackInput } from "./stack";
+
+type HeightOf = (p: Paradigm, t: number) => number;
 
 interface Stop { offset: number; color: Mix; opacity: number }
 export interface Gradient { x1: number; x2: number; stops: Stop[] }
@@ -84,20 +90,41 @@ export interface RiverGeometry {
   width: number;
   height: number;
   lens: Lens;
+  scale: HeightScale;
   bands: BandGeometry[];
   strands: StrandGeometry[];
   weak: WeakGeometry[];
   // strands in drawing order: a group's casings go first, then its fills (one band's founders merge)
   strandOrder: number[][];
   audit: Audit;
-  // for the tests: a band's centreline, half-height by year and border (side 1 below, -1 above)
-  debug: { bandAt(id: number): { line: Pt[]; half: (tf: number) => number; core: ((tf: number) => number) | null; edge: (side: number, x: number) => number }; labelsAt(id: number): LabelSpan[] };
+  // the programmes near their peak of generativity in each measured year (`generative.ts`)
+  near: string;
+  // for the tests: a band's centreline, half-height by year and border (side 1 below, -1 above);
+  // the stack the centrelines follow
+  debug: { stack: Stack; bandAt(id: number): { line: Pt[]; half: (tf: number) => number; core: ((tf: number) => number) | null; edge: (side: number, x: number) => number }; labelsAt(id: number): LabelSpan[] };
 }
 
 export type { Audit };
 
-// `pinned`: the solved layout drawn, the page's pin unless another solve is given
-export function renderRiver(lens: Lens, model = loadModel(), pinned: PinnedRiver = PINNED_RIVER): RiverGeometry {
+// How a river is drawn: `pinned`, the page's pin unless another is given,
+// whose order at each year the stack keeps; `heights`, the bands' heights, stacked in that order in
+// the outline of their measured total, eased or to scale (stack.ts), the centrelines following from
+// the stack. The strands keep the structure the pin was made on (which are strands, their splits);
+// everything drawn from the centrelines, the strands' paths and widths, the weak lines, the works
+// and the labels, follows the centrelines and bands drawn
+export interface RenderOptions {
+  pinned?: PinnedRiver;
+  heights?: HeightScale;
+}
+
+// a digest of the measured indices, once per object
+const digests = new WeakMap<object, string>();
+const digestOf = (o: object): string => digests.get(o) ?? (digests.set(o, createHash("sha1").update(JSON.stringify(o)).digest("hex")), digests.get(o)!);
+
+// What the drawing builds before its stack, from the data and the pin: the programmes and influences,
+// the heights, the strands on their pinned splits, the scale and a band's half and slot as drawn, and
+// the stack's input with the key its cache takes (the pin keys the cache it lies in, this the rest)
+export function riverBasis(model: Model, pinned: PinnedRiver = PINNED_RIVER) {
   const { programmes: paradigms, relationships } = riverData(model);
   const byId = new Map(paradigms.map((p) => [p.id, p]));
   const imp = loadImportance();
@@ -107,17 +134,39 @@ export function renderRiver(lens: Lens, model = loadModel(), pinned: PinnedRiver
   const splits = new Map(pinned.splits.map(([id, split]) => [id, split]));
   for (const s of b.strands) {
     const split = splits.get(s.r.id);
-    if (split === undefined) throw new Error(`influence ${s.r.id} has no pinned strand; run pnpm river-solve`);
+    if (split === undefined) throw new Error(`influence ${s.r.id} has no pinned strand; run pnpm river-pin`);
     s.split = split;
   }
-  const y = new Map(pinned.y), k = pinned.k, sy = (v: number) => v * k;
-  const { endOf, life, genRel, tailFade } = heights, bandH = heights.band;
+  const k = pinned.k, sy = (v: number) => v * k;
+  const halfOf = (band: HeightOf) => (p: Paradigm) => (tf: number) => sy(band(p, tf)) / 2;
+  // a band's half as drawn on a band: at least half its founders' stack at its start, a founded
+  // band's front rounding over the 0.6 years its founders run into it, so they cover it
+  const widthsOf = (band: HeightOf) => new Map<Strand, number>(b.strands.map((s) => [s, strandPx(s, k, band, b)]));
+  const FRONT = 0.6, front = (p: Paradigm, tf: number) => { const u = Math.min(1, Math.max(0, (tf - p.startYear) / FRONT)); return Math.sqrt(u * (2 - u)); };
+  const halfDOf = (band: HeightOf, widths = widthsOf(band)) => (p: Paradigm) => { const h = halfOf(band)(p), st = d3.sum(b.founders(p), (s) => widths.get(s)!); return (tf: number) => (b.founded.has(p.id) ? (front(p, tf) * foundedWidth(p, tf, 2 * h(tf), st)) / 2 : Math.max(h(tf), (founderRamp(p, tf) * st) / 2)); };
+  // a band's slot in a stack at a year, px: a thread's lane before its start,
+  // a founded band its founders' stack (no less than a thread), any other at least half its founders'
+  const slotOf = (band: HeightOf) => { const widths = widthsOf(band); return (p: Paradigm) => { const st = d3.sum(b.founders(p), (s) => widths.get(s)!); return (t: number) => (t < p.startYear ? RIVER.threadPx : b.founded.has(p.id) ? Math.max(RIVER.threadPx, foundedWidth(p, t, k * band(p, t), st)) : Math.max(k * band(p, t), founderRamp(p, t) * st)); }; };
+  // (a stack reads the programmes and influences, the indices and the pin, never the reading, so one
+  // made for either reading serves both; the pin keys the cache it lies in, the rest this key)
+  const stackKey = JSON.stringify([paradigms.map((p) => [p.id, p.startYear, p.endYear]), relationships.map((r) => [r.id, r.source.id, r.target.id, r.strength, r.year ?? null, r.type]), digestOf(imp)]);
+  const input: StackInput = { programmes: paradigms, pinned, eased: heights.band, easedHeight: heights.eased, bandOn: heights.bandOn, uptake: heights.uptake, halfOf: (band) => halfDOf(band), slotOf, ancestorStart: heights.ancestorStart };
+  return { paradigms, relationships, byId, imp, heights, b, k, sy, halfOf, halfDOf, slotOf, widthsOf, FRONT, front, input, stackKey };
+}
+
+// The line the stack to scale is centred on, derived for a pin (stack.ts, middleLine)
+export const riverMiddle = (model: Model, pinned: PinnedRiver) => middleLine(riverBasis(model, pinned).input);
+
+export function renderRiver(lens: Lens, model = loadModel(), { pinned = PINNED_RIVER, heights: scale = "total" }: RenderOptions = {}): RiverGeometry {
+  const { paradigms, byId, imp, heights, b, halfDOf, widthsOf, FRONT, input, stackKey } = riverBasis(model, pinned);
+  const stack = stackRiver(scale, input, stackKey);
+  const { endOf, life, genRel, tailFade } = heights;
+  const y = new Map(stack.y), bandH = stack.band;
   const Y1 = RIVER.years[1], OP = RIVER.opacity, HALO = RIVER.halo;
-  const W = RIVER.width, H = RIVER.height;
+  const W = RIVER.width, H = stack.height;
   const cat = (p: Paradigm) => categoryIndex(p.category);
   const color = (p: Paradigm): Mix => ({ cat: cat(p), f: 1 });
 
-  const half = (p: Paradigm) => (tf: number) => sy(bandH(p, tf)) / 2;
   // colour of a band at a year as drawn: saturation by generativity relative to its peak (before
   // its emergence, as at its emergence), fading out at the tail; the shade follows that share
   // raised to `gamma`
@@ -140,16 +189,15 @@ export function renderRiver(lens: Lens, model = loadModel(), pinned: PinnedRiver
     lines.set(p.id, c.filter(([x]) => x >= xs - 1e-6));
     if (c[0]![0] < xs - 1e-6) threadLines.set(p.id, c.filter(([x]) => x <= xs + 1e-6));
   }
-  // strand widths, then each band's drawn half: at least half its founders' stack at its start
-  const wpx = new Map<Strand, number>(b.strands.map((s) => [s, strandPx(s, k, bandH, b)]));
-  // a founded band's front rounds over the 0.6 years its founders run into it, so they cover it
-  const FRONT = 0.6, front = (p: Paradigm, tf: number) => { const u = Math.min(1, Math.max(0, (tf - p.startYear) / FRONT)); return Math.sqrt(u * (2 - u)); };
-  const halfD = (p: Paradigm) => { const h = half(p), st = d3.sum(b.founders(p), (s) => wpx.get(s)!); return (tf: number) => (b.founded.has(p.id) ? (front(p, tf) * foundedWidth(p, tf, 2 * h(tf), st)) / 2 : Math.max(h(tf), (founderRamp(p, tf) * st) / 2)); };
+  // strand widths, then each band's drawn half
+  const wpx = widthsOf(bandH);
+  const halfD = halfDOf(bandH, wpx);
   // the core's half-width with the halo: the drawn band's times the share of new core work of note
   const coreD = (p: Paradigm) => { const h = halfD(p); return (tf: number) => h(tf) * heights.coreShare(p, tf); };
   const outlines = new Map<number, Outline>();
-  // cut square at the band's first and last x, so a sloping band leaves no corner beyond its ends
-  const squared = (cl: Pt[], half: (tf: number) => number) => clipEnds(outlineOf(cl, half), cl[0]![0], cl[cl.length - 1]![0]);
+  // cut square at the band's first and last x, so a sloping band leaves no corner beyond its ends (a
+  // band's thickness is vertical, as the stack took it)
+  const squared = (cl: Pt[], half: (tf: number) => number) => clipEnds(verticalOutlineOf(cl, half), cl[0]![0], cl[cl.length - 1]![0]);
   for (const [id, cl] of lines) outlines.set(id, squared(cl, halfD(byId.get(id)!)));
   // the drawn edge of a band on a side (+1 lower, -1 upper) and its slope there
   const edgeY = (p: Paradigm, side: number, x: number) => lineY(side > 0 ? outlines.get(p.id)!.bot : outlines.get(p.id)!.top, x);
@@ -165,7 +213,7 @@ export function renderRiver(lens: Lens, model = loadModel(), pinned: PinnedRiver
   // a band's colour at x exactly as its gradient draws it (linear between yearly stops)
   const bandColourAt = (p: Paradigm, x: number): Mix => { const t = Math.max(p.startYear, yearAt(x)), fl = Math.floor(t); return { of: [colourAt(p, fl), colourAt(p, fl + 1)], f: t - fl }; };
 
-  // ancestors: a thread along its own lane of the solve, from the earliest ancestor to the band's
+  // ancestors: a thread along its own lane of the stack, from the earliest ancestor to the band's
   // start, tapering towards the ancestor; a mark at each ancestor's year
   const threadOf = new Map<number, { pts: Pt[]; x0: number; w: number; tw: (tf: number) => number }>();
   const ancestorsOf = new Map<number, BandGeometry["ancestors"]>();
@@ -265,7 +313,8 @@ export function renderRiver(lens: Lens, model = loadModel(), pinned: PinnedRiver
     let passed: number | undefined;
     if (s.founding) {
       const others = paradigms.filter((o) => o.id !== src.id && o.id !== tgt.id && lines.has(o.id));
-      const probe = [...d3.range(x0, Math.min(xsT, x1), 2), ...pts.map(([x]) => x).filter((x) => x < xsT)].map((x) => [x, lineY(pts, x)] as Pt);
+      // (to one sample past the target's start, so a crossing entered as it starts counts)
+      const probe = [...d3.range(x0, Math.min(xsT + 2, x1), 2), ...pts.map(([x]) => x).filter((x) => x < xsT + 2)].map((x) => [x, lineY(pts, x)] as Pt);
       passed = d3.max(probe.filter((q) => others.some((o) => inside(o, q, w / 2))), (q) => q[0]);
     }
     let srcHi = Math.min(mid, farS ? farS[0] : mid), tgtLo = s.founding ? Math.min(xsT, Math.max(x0 + 0.4 * (x1 - x0), xsT - FOUNDER_STUB, passed ?? -Infinity)) : Math.max(mid, farT ? farT[0] : mid);
@@ -394,7 +443,7 @@ export function renderRiver(lens: Lens, model = loadModel(), pinned: PinnedRiver
       // the parts of the band itself are kept wherever they are
       const others = bandOrder.filter((q) => q.id !== p.id && outlines.get(q.id)!.top.some(([x, yy], i) => x >= box[0] && x <= box[2] && yy <= box[3] && outlines.get(q.id)!.bot[i]![1] >= box[1])).map(bandCol);
       const xCol = (x: number) => { const a = fB(x), os = others.map((c) => c(x)); return (yy: number) => { let v = 1e3; for (const c of os) v = Math.min(v, c(yy)); return Math.max(v, -a(yy)); }; };
-      return closedShape(box, g, Rmax, [wn.lo, wn.hi], xCol, stats);
+      return closedShape(box, g, Rmax, [wn.lo, wn.hi], xCol, stats, 0.5, H);
     });
     bands.push({
       id: p.id,
@@ -430,28 +479,48 @@ export function renderRiver(lens: Lens, model = loadModel(), pinned: PinnedRiver
   for (const band of bands) band.works = works.get(band.id) ?? [];
 
   const audit = computeAudit({ programmes: paradigms, byId, perm: pinned.perm, band: bandH, lines, outlines, polys, curves, halfD, edgeY, endOf, life, founded: b.founded, stats, unlabelled: placement.unlabelled });
-  // weak lines: from the source's border three years before the influence's year (at least 30 px
-  // before its end) to the target's border at the year, each on the side that faces the other band,
+  // weak lines: from the source's border three years before the influence's year (later, down to half
+  // a year, where a neighbour's edge bends across the way; at least 30 px before its end) to the
+  // target's border at the year, each on the side that faces the other band,
   // both held inside their bands' extent; each end leaves along its band's edge, so the line meets the
   // bands at their borders (tests/river/works.test.ts bounds how far it may dip into one)
   const drawnAsStrand = new Set(strands.map((s) => s.id));
   const weakWidth = Number((0.7 * d3.min([...wpx.values()])!).toFixed(2));
+  // the deepest a weak line may run inside a band, px: half a pixel, less what writing its points to a
+  // tenth of a pixel may move it
+  const DIP = 0.4;
   const within = (c: Pt[], x: number) => Math.min(c[c.length - 1]![0], Math.max(c[0]![0], x));
   const weak: WeakGeometry[] = model.relationships.filter((r) => lines.has(r.source.id) && lines.has(r.target.id) && !drawnAsStrand.has(r.id)).map((r) => {
     const cs = lines.get(r.source.id)!, ct = lines.get(r.target.id)!, year = r.year ?? r.target.startYear;
-    let x1 = within(ct, X(Math.max(year, r.target.startYear)));
-    const x0 = within(cs, Math.min(X(year - 3), x1 - 30));
-    if (x1 <= x0) x1 = Math.max(x0 + 1, within(ct, x0 + 30));
-    // the target lies below the source (side 1) or above it (-1), compared where it arrives, as a
-    // strand's side is (the bands may slide past each other on the way)
-    const xc = Math.min(x1, cs[cs.length - 1]![0]), side = lineY(ct, xc) >= lineY(cs, xc) ? 1 : -1;
-    const y0 = edgeY(r.source, side, x0), y1 = edgeY(r.target, -side, x1), kx = (x1 - x0) * 0.42;
-    // each end follows its band's edge, unless that would turn it against the way the line travels
-    const dirY = Math.sign(y1 - y0) || side;
-    let m0 = edgeSlope(r.source, side, x0), m1 = edgeSlope(r.target, -side, x1);
-    if (m0 * dirY < 0) m0 = 0;
-    if (m1 * dirY < 0) m1 = 0;
-    const c1: Pt = [x0 + kx, y0 + m0 * kx], c2: Pt = [x1 - kx, y1 - m1 * kx];
+    // the line leaving `back` years before the influence's year: its ends, its side and the longest
+    // handles, from 0.42 of the span down, whose curve keeps out of both bands, and failing that the
+    // handles pushed out into the gap between the bands, least first (an edge that bends away under a
+    // long handle, or bulges towards the other band, would let the curve dip into its band); null
+    // where every curve dips
+    const lineFor = (back: number) => {
+      let x1 = within(ct, X(Math.max(year, r.target.startYear)));
+      const x0 = within(cs, Math.min(X(year - back), x1 - 30));
+      if (x1 <= x0) x1 = Math.max(x0 + 1, within(ct, x0 + 30));
+      // the target lies below the source (side 1) or above it (-1), compared where it arrives, as a
+      // strand's side is (the bands may slide past each other on the way)
+      const xc = Math.min(x1, cs[cs.length - 1]![0]), side = lineY(ct, xc) >= lineY(cs, xc) ? 1 : -1;
+      const y0 = edgeY(r.source, side, x0), y1 = edgeY(r.target, -side, x1);
+      // each end follows its band's edge, unless that would turn it against the way the line travels
+      const dirY = Math.sign(y1 - y0) || side;
+      let m0 = edgeSlope(r.source, side, x0), m1 = edgeSlope(r.target, -side, x1);
+      if (m0 * dirY < 0) m0 = 0;
+      if (m1 * dirY < 0) m1 = 0;
+      const handles = (f: number, lift = 0): [Pt, Pt] => { const kx = (x1 - x0) * f; return [[x0 + kx, y0 + m0 * kx + side * lift], [x1 - kx, y1 - m1 * kx - side * lift]]; };
+      const dips = ([c1, c2]: [Pt, Pt]) => d3.range(1, 50).some((i) => {
+        const u = i / 50, a = (1 - u) ** 3, bb = 3 * (1 - u) ** 2 * u, c = 3 * (1 - u) * u * u, d = u ** 3;
+        const x = a * x0 + bb * c1[0] + c * c2[0] + d * x1, yy = a * y0 + bb * c1[1] + c * c2[1] + d * y1;
+        return [r.source, r.target].some((p) => { const cl = lines.get(p.id)!; return x >= cl[0]![0] && x <= cl[cl.length - 1]![0] && Math.min(yy - edgeY(p, -1, x), edgeY(p, 1, x) - yy) > DIP; });
+      });
+      const ok = [0, 3, 6, 12, 24].flatMap((lift) => [0.42, 0.3, 0.2, 0.1, 0].map((f) => handles(f, lift))).find((h) => !dips(h));
+      return { x0, y0, x1, y1, c: ok ?? handles(0), ok: !!ok };
+    };
+    // three years before the influence's year, or later where a neighbour's edge bends across the way
+    const { x0, y0, x1, y1, c: [c1, c2] } = [3, 2, 1, 0.5].map(lineFor).find((l) => l.ok) ?? lineFor(3);
     // the strands' colours: with the halo the categories' own, kept from the source until the
     // last fifth and drawn solid over the surface; else the bands' colours where it leaves and joins
     const halo = lens === "halo", cA = halo ? color(r.source) : bandColourAt(r.source, x0), cB = halo ? color(r.target) : bandColourAt(r.target, x1);
@@ -459,5 +528,5 @@ export function renderRiver(lens: Lens, model = loadModel(), pinned: PinnedRiver
     const fill: Gradient = { x1: x0, x2: x1, stops: halo ? stops.map((st) => ({ ...st, color: overSurface(st.color, STRAND_OP) })) : stops };
     return { id: r.id, type: r.type, source: r.source.id, target: r.target.id, from: [x0, y0], to: [x1, y1], d: `M${x0.toFixed(1)} ${y0.toFixed(1)}C${c1[0].toFixed(1)} ${c1[1].toFixed(1)} ${c2[0].toFixed(1)} ${c2[1].toFixed(1)} ${x1.toFixed(1)} ${y1.toFixed(1)}`, width: weakWidth, opacity: halo ? 1 : STRAND_OP, fill };
   });
-  return { width: W, height: H, lens, bands, strands, weak, strandOrder, audit, debug: { bandAt: (id) => ({ line: lines.get(id)!, half: halfD(byId.get(id)!), core: lens === "halo" ? coreD(byId.get(id)!) : null, edge: (side, x) => edgeY(byId.get(id)!, side, x) }), labelsAt: (id) => placement.spans.get(id) ?? [] } };
+  return { width: W, height: H, lens, scale, bands, strands, weak, strandOrder, audit, near: encodeNear(nearPeakYears(imp, paradigms)), debug: { stack, bandAt: (id) => ({ line: lines.get(id)!, half: halfD(byId.get(id)!), core: lens === "halo" ? coreD(byId.get(id)!) : null, edge: (side, x) => edgeY(byId.get(id)!, side, x) }), labelsAt: (id) => placement.spans.get(id) ?? [] } };
 }

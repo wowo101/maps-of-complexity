@@ -4,8 +4,12 @@ import { join } from "node:path";
 import { buildModel, loadModel } from "../../src/lib/model";
 import { makeHeights } from "../../src/lib/river/heights";
 import { loadImportance } from "../../src/lib/river/importance";
-import { checkPinned, PINNED_RIVER, solveInputs } from "../../src/lib/river/pinned";
+import { checkPinned, PINNED_RIVER, solvedBands, solveInputs } from "../../src/lib/river/pinned";
 import { riverData } from "../../src/lib/river/strands";
+import { riverMiddle } from "../../src/lib/river/render";
+import { RIVER } from "../../src/lib/river/config";
+import { STACK } from "../../src/lib/river/stack";
+import { fitScale } from "../../scripts/river/solve";
 import paradigmsJson from "../../src/data/paradigms.json";
 import relationshipsJson from "../../src/data/relationships.json";
 import peopleJson from "../../src/data/people.json";
@@ -31,8 +35,16 @@ describe("the pinned river", () => {
   test("names a programme it lacks", () => {
     const extra = { ...paradigmsJson[0], id: 999, name: "Test Programme" };
     const model = buildModel({ paradigms: [...paradigmsJson, extra], relationships: relationshipsJson, works: worksJson, people: peopleJson });
-    expect(checkPinned(model)).toContain("Test Programme has no pinned centres");
+    expect(checkPinned(model)).toContain("Test Programme is not in the pinned band order");
   });
+  test("names a middle line that is not one value a year", () => {
+    expect(checkPinned(loadModel(), { ...PINNED_RIVER, middle: PINNED_RIVER.middle.slice(1) })).toContain(`the pinned middle line has ${PINNED_RIVER.middle.length - 1} years, the river ${PINNED_RIVER.middle.length}`);
+  });
+  test("its scale and middle line are their rules' for the data", () => {
+    const model = loadModel(), { perm, splits, inputs } = PINNED_RIVER;
+    expect(fitScale(model, { perm, splits, inputs })).toBe(PINNED_RIVER.k);
+    expect(riverMiddle(model, PINNED_RIVER)).toEqual(PINNED_RIVER.middle);
+  }, 300000);
   test("names a strong influence it has no timing for", () => {
     // a new influence between two programmes no influence links yet, ten years into the target
     const progs = paradigmsJson.filter((p) => (p.kind ?? "programme") === "programme");
@@ -51,19 +63,43 @@ describe("the pinned river", () => {
     const model = buildModel({ paradigms: paradigmsJson, relationships: [...relationshipsJson, extra], works: worksJson, people: peopleJson });
     expect(checkPinned(model).some((m) => m.startsWith("influence 9998 "))).toBe(true);
   });
-  test("names an influence whose year changed since the solve", () => {
+  test("names a change to a setting the scale's or the middle line's rule reads", () => {
+    const model = loadModel(), river = RIVER as { fill: number }, stack = STACK as { middleSigma: number };
+    const fill = river.fill, sigma = stack.middleSigma;
+    expect(checkPinned(model)).toEqual([]);
+    try {
+      river.fill = 0.85;
+      expect(checkPinned(model).some((m) => m.includes("the settings the pin's rules read"))).toBe(true);
+      river.fill = fill;
+      stack.middleSigma = 9;
+      expect(checkPinned(model).some((m) => m.includes("the settings the pin's rules read"))).toBe(true);
+    } finally {
+      river.fill = fill;
+      stack.middleSigma = sigma;
+    }
+    expect(checkPinned(model)).toEqual([]);
+  });
+  test("names an influence whose year changed since the pin was made", () => {
     const r = relationshipsJson.find((x) => PINNED_RIVER.splits.some(([id]) => id === x.id))!;
     const moved = relationshipsJson.map((x) => (x.id === r.id ? { ...x, year: x.year! + 1 } : x));
     const model = buildModel({ paradigms: paradigmsJson, relationships: moved, works: worksJson, people: peopleJson });
     expect(checkPinned(model).some((m) => m.startsWith(`influence ${r.id} `))).toBe(true);
   });
-  test("names data changed since the solve, a weak influence's strength among it", () => {
-    // influence 50 is below the strands' threshold, but the solve reads it (kin, links, regions)
+  test("names data changed since the pin was made, a weak influence's strength among it", () => {
+    // influence 50 is below the strands' threshold, but the lane order reads it (kin, links, regions)
     const weaker = relationshipsJson.map((x) => (x.id === 50 ? { ...x, strength: x.strength - 1 } : x));
     const model = buildModel({ paradigms: paradigmsJson, relationships: weaker, works: worksJson, people: peopleJson });
     const pinned = { ...PINNED_RIVER, inputs: solveInputs(loadModel()) };
     expect(checkPinned(loadModel(), pinned)).toEqual([]);
-    expect(checkPinned(model, pinned)).toEqual(["the programmes' years, the influences or the measured indices changed since the solve"]);
+    expect(checkPinned(model, pinned)).toEqual(["the programmes' years, the influences, the measured indices or the bands' heights (heights.ts) or the settings the pin's rules read changed since the pin was made"]);
+  });
+  test("its digest covers the bands' heights the pin was made on, so a change to how heights are drawn stops the build", () => {
+    const model = loadModel(), imp = loadImportance(), { programmes, relationships } = riverData(model);
+    const band = solvedBands(programmes, relationships, imp);
+    expect(solveInputs(model, imp, band)).toBe(PINNED_RIVER.inputs);
+    // a band a hundredth of a unit thicker in one year, as an edit to heights.ts or a RIVER setting would make it
+    const p0 = programmes[0]!;
+    expect(solveInputs(model, imp, (p, t) => band(p, t) + (p === p0 && t === 1980 ? 0.01 : 0))).not.toBe(PINNED_RIVER.inputs);
   });
   test("its digest covers every part of the measured indices the river reads, and leaves out the works per million and the ranges", () => {
     const model = loadModel(), imp = loadImportance();
@@ -84,20 +120,17 @@ describe("the pinned river", () => {
     expect(solveInputs(model, { ...imp, last: imp.last - 1 })).not.toBe(PINNED_RIVER.inputs);
     expect(solveInputs(model, { ...imp, years: [imp.years[0] - 1, imp.years[1]] })).not.toBe(PINNED_RIVER.inputs);
   });
-  test("no solve code reads the works per million, which its digest leaves out", () => {
-    // the river's modules, its page and the solve; importance.ts derives and validates U and T,
-    // pinned.ts leaves them out of the digest, heights.ts reads them only for the core's share in
-    // core and halo, which the solve never calls (below); the solve's Python reads only what
-    // solve.ts passes it, never the indices, and its `.T` is numpy's transpose
+  test("no code the pin is made by reads the works per million, which its digest leaves out", () => {
+    // the river's modules, its page and the pin's scripts; importance.ts derives and validates U and
+    // T, pinned.ts leaves them out of the digest, heights.ts reads them only for the core's share in
+    // core and halo, which only the drawing calls (render.ts), never the stack the pin is fitted on
     const dirs = ["src/lib/river", "src/pages/timeline", "scripts/river"];
-    const files = [...dirs.flatMap((d) => readdirSync(d).map((f) => join(d, f))), "scripts/river-index.ts", "scripts/river-solve.ts"];
-    const scripts = files.filter((f) => /\.(ts|mjs)$/.test(f)), python = files.filter((f) => f.endsWith(".py"));
+    const files = [...dirs.flatMap((d) => readdirSync(d).map((f) => join(d, f))), "scripts/river-index.ts", "scripts/river-pin.ts"];
+    const scripts = files.filter((f) => /\.(ts|mjs)$/.test(f));
     const reading = scripts.filter((f) => /\.[UT]\b|\[["'][UT]["']\]|\b[UT]: /.test(readFileSync(f, "utf8")));
     expect(scripts.length).toBeGreaterThan(10);
-    expect(python.length).toBeGreaterThan(0);
     expect(reading.sort()).toEqual(["src/lib/river/heights.ts", "src/lib/river/importance.ts", "src/lib/river/pinned.ts"]);
     expect(scripts.filter((f) => /coreShare/.test(readFileSync(f, "utf8"))).sort()).toEqual(["src/lib/river/heights.ts", "src/lib/river/render.ts"]);
-    expect(python.filter((f) => /importance|\bU\b/.test(readFileSync(f, "utf8")))).toEqual([]);
   });
   test("lays the bands out on heights the works per million leave alone", () => {
     const { programmes } = riverData(loadModel()), imp = loadImportance();

@@ -3,31 +3,33 @@ import Base from "../layouts/Base.astro";
 import { CONFIG } from "../lib/config";
 import { FIT_LABELS, FITS, GROUP_LABELS, GROUPS, SORT_LABELS, SORTS } from "../lib/lifecycles";
 import { RELATIONSHIP_TYPES } from "../lib/model";
-import { RIVER } from "../lib/river/config";
-import { LENS_KEY, LENSES } from "../lib/river/lens";
+import { cachedRiverSvg } from "../lib/river/cache";
+import { HEIGHTS, HEIGHTS_KEY, HEIGHTS_LABELS, HEIGHTS_LEGEND, HEIGHTS_RENAMED, LENS_KEY, LENSES } from "../lib/river/lens";
 import { categoryDeclarations, categoryIndex } from "../lib/palette";
 import { buildViewData, embed, splitViewData } from "../lib/view/data";
 import { HOME, VIEW_SPECS, VIEWS, viewSpec, type ViewKind } from "../lib/view/registry";
 
 const data = buildViewData();
 // The surface and the category fills and second inks per theme, as custom properties, and the
-// river's drawn height, which its scrolling area is never taller than (river.css). The media block
-// is the fallback when no script has set html[data-theme].
+// river's drawn height (its SVG's, the same in every reading and height, the river's own extent and
+// its margins), which its scrolling area is never taller than (river.css). The media block is the
+// fallback when no script has set html[data-theme].
+const riverHeight = Number(/viewBox="0 0 [\d.]+ ([\d.]+)"/.exec(cachedRiverSvg("shade"))![1]);
 const light = `--bg: ${CONFIG.colors.surface.light}; ${categoryDeclarations("light")}`;
 const dark = `--bg: ${CONFIG.colors.surface.dark}; ${categoryDeclarations("dark")}`;
-const categoryCss = `:root { --river-height: ${RIVER.height}px; ${light} } html[data-theme="dark"] { ${dark} } @media (prefers-color-scheme: dark) { html:not([data-theme]) { ${dark} } }`;
+const categoryCss = `:root { --river-height: ${riverHeight}px; ${light} } html[data-theme="dark"] { ${dark} } @media (prefers-color-scheme: dark) { html:not([data-theme]) { ${dark} } }`;
 // A control or strip that declares its views (`data-views="river lifecycles"`) shows only in
 // them, and in none before the page script names the current view on the body
 const viewCss = [
     "body:not([data-view]) [data-views] { display: none; }",
     ...VIEW_SPECS.map((v) => `body[data-view="${v.kind}"] [data-views]:not([data-views~="${v.kind}"]) { display: none; }`),
 ].join(" ");
-// Before the page script loads, a hash that opens the river preloads its reading last chosen (the
-// default when none is stored or storage is blocked), which the river's fetch then takes, and one
+// Before the page script loads, a hash that opens the river preloads its reading and heights last
+// chosen (the defaults when none is stored or storage is blocked), which the river's fetch then takes, and one
 // that opens the Lifecycles view its indices: every name the hash may give a view, the view it
 // opens, and the home view for any other
 const viewNames = Object.fromEntries(VIEW_SPECS.flatMap((v) => [v.kind, ...("aliases" in v ? v.aliases : [])].map((n) => [n, v.kind])));
-const preloadView = `(function (names, home, base, lenses, key) {
+const preloadView = `(function (names, home, base, lenses, key, scales, scaleKey, renamed) {
   var head = location.hash.slice(1).split("/")[0];
   var view = Object.prototype.hasOwnProperty.call(names, head) ? names[head] : home;
   var link = document.createElement("link");
@@ -39,12 +41,14 @@ const preloadView = `(function (names, home, base, lenses, key) {
     document.head.appendChild(link);
   }
   if (view !== "river") return;
-  var lens = null;
-  try { lens = localStorage.getItem(key); } catch (e) {}
+  var lens = null, scale = null;
+  try { lens = localStorage.getItem(key); scale = localStorage.getItem(scaleKey); } catch (e) {}
   if (lenses.indexOf(lens) < 0) lens = lenses[0];
-  link.href = base + "/timeline/" + lens + ".svg";
+  if (Object.prototype.hasOwnProperty.call(renamed, scale)) scale = renamed[scale];
+  if (scales.indexOf(scale) < 0) scale = scales[0];
+  link.href = base + "/timeline/" + lens + (scale === scales[0] ? "" : "-" + scale) + ".svg";
   document.head.appendChild(link);
-})(${JSON.stringify(viewNames)}, ${JSON.stringify(HOME)}, ${JSON.stringify(import.meta.env.BASE_URL.replace(/\/$/, ""))}, ${JSON.stringify(LENSES)}, ${JSON.stringify(LENS_KEY)});`;
+})(${JSON.stringify(viewNames)}, ${JSON.stringify(HOME)}, ${JSON.stringify(import.meta.env.BASE_URL.replace(/\/$/, ""))}, ${JSON.stringify(LENSES)}, ${JSON.stringify(LENS_KEY)}, ${JSON.stringify(HEIGHTS)}, ${JSON.stringify(HEIGHTS_KEY)}, ${JSON.stringify(HEIGHTS_RENAMED)});`;
 const counts = new Map<string, number>();
 for (const p of data.paradigms)
     counts.set(p.category, (counts.get(p.category) ?? 0) + 1);
@@ -215,6 +219,15 @@ for (const [name, views] of [...switches.map((s) => [s.id, s.views] as const), [
                                     />{" "}
                                     Core and halo
                                 </label>
+                            </fieldset>
+                            <fieldset class="display-choice" data-views="river">
+                                <legend>{HEIGHTS_LEGEND}</legend>
+                                {HEIGHTS.map((h, i) => (
+                                    <label>
+                                        <input type="radio" name="riverHeights" value={h} checked={i === 0} />{" "}
+                                        {HEIGHTS_LABELS[h]}
+                                    </label>
+                                ))}
                             </fieldset>
                             {switches.map((s) => (
                                 <label data-views={s.views.join(" ")}>

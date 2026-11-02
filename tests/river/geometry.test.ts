@@ -27,6 +27,11 @@ describe("geometry", () => {
     expect(Math.min(...pts.map((p) => p[0]))).toBeGreaterThan(19);
     expect(stats.cutByBox).toBe(0);
   });
+  test("a box past the closing's cell budget throws before it allocates", () => {
+    const rect = (x: number) => (y: number) => Math.max(20 - x, x - 80, 20 - y, y - 60);
+    expect(() => closedShape([0, 0, 2340, 1e6], rect, 4, [0, 2340], () => () => 1e3, { cutByBox: 0 })).toThrow(/grid cells, over/);
+    expect(() => closedShape([0, 0, 100, Infinity], rect, 4, [0, 100], () => () => 1e3, { cutByBox: 0 })).toThrow(/grid cells, over/);
+  });
 });
 
 describe("band ends", () => {

@@ -8,7 +8,7 @@ import relationshipsJson from "../../src/data/relationships.json";
 import peopleJson from "../../src/data/people.json";
 import worksJson from "../../src/data/works.json";
 
-describe("the river's band order across re-solves", () => {
+describe("the river's band order across new pins", () => {
   test("is kept when the pin lists exactly the programmes", () => {
     expect(keptOrder([3, 1, 2], [1, 2, 3])).toEqual([3, 1, 2]);
   });

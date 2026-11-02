@@ -15,9 +15,10 @@ framing, the approach and the limits.
 
 ## Three views
 
-- **Timeline** – the 50 programmes as bands over time, each as high as the programme's uptake and
-  shaded by how close it is to its own generative peak, with the stronger influences as strands
-  between them.
+- **Timeline** – the 50 programmes as bands over time, stacked in the outline of their measured
+  total, each as high as the programme's uptake (eased so the small programmes stay readable, or true
+  to scale) and shaded by how close it is to its own generative peak, with the stronger influences as
+  strands between them.
 - **Network** – the paradigms and their influences in three dimensions (three.js), with the
   disciplines and people under *Show*.
 - **Lifecycles** – a small panel per programme of its uptake and generativity over time, grouped,
@@ -62,8 +63,8 @@ pnpm verify       # browser checks of the three views against a running preview
 
 `pnpm verify`, `pnpm screenshot` and `pnpm method-shots` need Playwright's browsers
 (`pnpm exec playwright install chromium firefox`); `pnpm method-shots` also needs Python 3 with
-Pillow. Re-solving the Timeline's layout (`pnpm river-solve`, about five CPU-minutes) needs Python 3
-with numpy and scipy. Re-running the measurement needs network access to OpenAlex; the raw response
+Pillow. `pnpm river-pin` makes the Timeline's pin anew (band order, strand timing, scale and middle
+line) in about a minute, after the data it covers changes. Re-running the measurement needs network access to OpenAlex; the raw response
 cache is not part of this repository (see `WORK/README.md`). `CLAUDE.md` is the detailed guide to
 the code and its conventions.
 

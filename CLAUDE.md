@@ -6,7 +6,8 @@ Guidance for Claude Code working in this repository.
 
 Maps of Complexity, interactive maps of complexity paradigms in three views. The first, the
 river, draws the 50 research programmes as bands over time from measured uptake and
-generativity, with the stronger influences as strands; the second draws the programmes and their
+generativity, with the stronger influences as strands, and pointing at its year axis lights the
+programmes near their peak of generativity in that year; the second draws the programmes and their
 influences as a force-directed graph in three dimensions, with the disciplines and the people
 under Show (both off at first); the third,
 Lifecycles, gives each programme a panel of its uptake and generativity over time. Hovering
@@ -16,7 +17,7 @@ with the selection (`#p12` on the river, which a bare URL opens, `#network`, `#n
 `#lifecycles/p12`, a person as `#network/q-reka-albert`; `#river/p12` and `#timeline/p12` open
 the river, `#3d` and `#graph`, the names the network view has carried, open it). A static site built with Astro, TypeScript, d3 v7 and, for
 the network view, three.js loaded on demand: the map, a method page (`/method/`), the river's
-two SVGs under `/river/`, and the data files served under `/data/`; the data are four JSON files
+four SVGs under `/timeline/`, and the data files served under `/data/`; the data are four JSON files
 under `src/data/`: paradigms, relationships, people (with their affiliations to paradigms) and
 works (landmark papers, books and events); the prose in Markdown, each paradigm's summary and
 description in `src/data/paradigms/` and each biography in `src/data/people/`, served as
@@ -47,11 +48,11 @@ pnpm dev                          # http://localhost:4321/
 pnpm build && pnpm preview        # production build, served from dist/
 pnpm check                        # astro check: type errors
 pnpm test                         # vitest
-pnpm screenshot [url] [out.png]   # Playwright capture with counts; --dark --zoom=N --scale=works --group=G --fit=F --lens=halo --width=N --height=N --latency=ms --kbps=N --clip=x,y,w,h; prints requests and the time to the first drawn frame
+pnpm screenshot [url] [out.png]   # Playwright capture with counts; --dark --zoom=N --scale=works --group=G --fit=F --lens=halo --heights=total|scale --width=N --height=N --latency=ms --kbps=N --clip=x,y,w,h; prints requests and the time to the first drawn frame
 pnpm verify [url]                 # Playwright DOM assertions on the three views, the switch and the theme
 pnpm river-index                  # src/data/importance.json from WORK/importance/composite/index.json
-pnpm river-solve [--reorder] [--perm=f] [--out=f]  # the river's layout into src/lib/river/pinned.json, keeping the band order while the programmes are the same; Python 3 with numpy and scipy, ~5 CPU-minutes (~7.5 with a fresh order)
-pnpm river-lanes [--perm=f] [--search [--from=f] [--seeds=…] [--legacy]]  # the river's band order scored on the lane objective, and the lane search run, without the QP; ~25 CPU-s an anneal
+pnpm river-pin [--reorder] [--perm=f] [--out=f]  # the river's pin (band order, splits, scale, middle line) into src/lib/river/pinned.json, keeping the band order while the programmes are the same; ~50 s (~2.5 min with a fresh order)
+pnpm river-lanes [--perm=f] [--search [--from=f] [--seeds=…] [--legacy]]  # the river's band order scored on the lane objective, and the lane search run; ~25 CPU-s an anneal
 pnpm palette                      # prints the dark palette derived from the light one
 node scripts/method-shots.mjs [url]  # the method page's screenshot details, both themes, as WebP in public/method/ (needs Python 3 with Pillow); retake after a visible change
 pnpm wikipedia                    # Wikipedia candidates for new names; queries Wikipedia, its User-Agent naming the site URL: ask first
@@ -83,10 +84,18 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   (its tab and hash, where it opens: as wide as its area and centred vertically on a bare URL and at Fit, the whole river at its area's right edge zoomed out as far as it goes, at full size with a linked selection in
   view, at its latest years on a 400 px screen; no fetch on a link to another view, a selection
   made elsewhere in view on returning, full size scrolling both ways, Fit and zoom, ctrl+wheel, Safari's gesture events (synthetic; Playwright's WebKit is not run here) and pinch zoom, the
-  page scrolling on past its edge, the year axis in the sticky head and along the area's foot, lit strands over the bands in
+  page scrolling on past its edge, the year axis in the sticky head and along the area's foot, a year pointed at on either axis (its rule across the river and both axes at the pointer, exactly the programmes at 60 % or more of their own peak generativity then lit and the rest faded, also in a year that lights none, the panel listing them strongest first, leaving clearing it, a hidden category's programmes hidden and unlisted, a selection left as it was, a press or a key on the slider with a selection replacing it with the kept year (announced, the panel redrawn once), a click on the river's background letting go of a kept year, a press keeping the year until Escape, a second press leaving the rule under the pointer, the clear button naming the kept year, the head axis as a slider (its name, description, range, and value and text following the year shown), the keyboard stepping from the year shown and a keyed year kept as Tab reaches its list, no year from a touch scroll, a tap keeping a year lit from the SVG's own data, the year's label clear of the decade labels), lit strands over the bands in
   their colours at rest, a selection's strands and weak lines easing into the bands they join, a
-  band and a strand pressed, a band reached by Tab, previewed on focus, selected by Enter and cleared by Escape, a band selected by one tap and by one click (the tap where the band's
-  own strands cover it once lit, and with another band selected the click too), a press in a gap within 6 px of a band selecting the nearest band and the hover there previewing it, a press farther off clearing the selection, a hover a gap gave cleared on leaving the river, a selected band cleared by a click where its strands cover it and its strand selected off its bands, the reading switch across a reload and a failed one, no influence
+  band and a strand pressed, a band reached by Tab, previewed on focus (fading the river by influence distance exactly as selecting it does, centred on it and drawn opaque and more saturated, none pressed; with the halo its pale halo kept around its core; its own lifted strands taking its filter, every other lit strand none), selected by Enter and cleared by Escape, a band selected by one tap and by one click (the tap where the band's
+  own strands cover it once lit, and with another band selected the click too), a press in a gap within 6 px of a band selecting the nearest band and the hover there previewing it, a press farther off clearing the selection, a hover a gap gave cleared on leaving the river, a selected band cleared by a click where its strands cover it and its strand selected off its bands, the reading switch across a reload and a failed one, the band heights (their legend and labels those
+  `lens.ts` gives, Readable the default from the plain file, both packed at the least gap in one order,
+  True to scale each band as thick as its uptake on one scale and, after its programme's end, as much
+  thinner as its uptake is, Readable's outline the one True to scale draws, both readings, an older
+  stored `curve` or `fill` drawn and stored as `total`, the choice across a reload with its SVG
+  preloaded, offered only in the river, the selection, zoom and scroll kept, heights that fail to load
+  leaving a reading chosen after in the heights drawn, True to scale then the other reading chosen
+  before they arrive and failing leaving both groups of radios as the river is drawn, each file drawn
+  within 1.5 s at a 4× CPU throttle), no influence
   switches, a hidden category, the marks of older works fading with their band, works and events
   drawn, labelled on selection clear of every band's name, mark and other label and written only when shown, hovered and switched off, drawn within 1.5 s of its arrival at a 4× CPU throttle, a deep link, the dark theme's label ink, a faded label's ink blended by its band's opacity, a failed fetch), the Lifecycles view
   (its tab and hash, a panel per programme, by category in one column each and by first year with
@@ -157,7 +166,7 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   `WORK/importance/languages/README.md`); the core share is each era's judged share, linear between the eras'
   midpoints and resampled from its Jeffreys posterior; the end rule's thin floor is 1.05 such works a year. After a re-measurement run `composite.py`, then
   `python3 -I WORK/importance/composite/ends.py` (it lists the end years that depart; `--write` sets
-  them in place), `pnpm river-index` and the re-solve. `tests/end-years.test.ts` reads the rule's choice
+  them in place), `pnpm river-index` and `pnpm river-pin`. `tests/end-years.test.ts` reads the rule's choice
   from `ends.py --json` (the rule lives there alone) and requires every end to be it, or to carry an `end_note`; three do:
   Gaia Theory's and Complexity Economics', ongoing, and Second-order Cybernetics', 1985 (`docs/data-review.md`,
   section 1).
@@ -177,7 +186,7 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   `group-*.json`. The works the site shows (`src/data/works.json`) are chosen for the reader and never
   enter the measurement, so adding or trimming one moves no index and no pin; `tests/canon.test.ts` runs the
   canon's inputs, `canon.py` and the composite under an audit hook and fails if `works.json` is opened.
-  Adding a canon work is a re-measurement and a re-solve (`WORK/importance/composite/README.md`, “The canon”).
+  Adding a canon work is a re-measurement and a new pin (`WORK/importance/composite/README.md`, “The canon”).
 - Retired code (an earlier bar timeline with its layout engine and judge, removed on 2026-10-19) and
   the commit hashes, branch and tag names the records cite belong to the project's private development
   history, which this repository does not carry.
@@ -272,9 +281,12 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   as a contract: `.pbar` marks a paradigm (a river band and its labels and thread, a Lifecycles
   panel) and `.pconn` an influence (a river strand). The highlight holds a state per paradigm
   (`paradigms`) and per influence (`influences`), whatever the view draws. A hover with nothing
-  selected sets everything outside the hovered group back to 0.7 (`HOVER_BACKDROP`); the river sets
-  it back to 0.4 (`riverHighlight`), writing only the properties that
-  changed. The highlight's opacities are never set in CSS: each view's `apply` writes them and the stylesheet
+  selected sets everything outside the hovered group back to 0.7 (`HOVER_BACKDROP`). The river
+  previews a hovered band, influence or person as the selection it would be (`Highlight.preview`,
+  `riverHighlight`): the same fading by influence distance, nothing pressed, the hover's own network
+  lit; a year pointed at or a work hovered sets everything outside its group back to 0.4. The band a
+  selection or a hover centres on carries `is-centre` (`ParadigmState.centre`), which `river.css`
+  draws opaque and more saturated. The river writes only the properties that changed. The highlight's opacities are never set in CSS: each view's `apply` writes them and the stylesheet
   reads them, `--o` per band through `applyMarks` (`highlight.ts`) and per panel through
   `applyPanels`, and per work's lines in `applyRiver` (`river.ts`); the river adds `--og` and
   its fades' `--fa`, `--fm` and `--fb`, and the network view sets its materials and labels.
@@ -307,7 +319,8 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   its imports in `<link rel="modulepreload">` (the `preload-modules` integration in
   `astro.config.mjs`, which reads the chunk names from the client bundle and stops the build when
   it cannot find them), and an inline head script in `index.astro` preloads the stored reading's
-  SVG when the hash opens the river. A view that could not be made (`lazy.ts`) writes its note in its tabpanel: “could not
+  SVG in the stored heights when the hash opens the river (it repeats `riverFile`'s naming, which
+  `pnpm verify` holds it to). A view that could not be made (`lazy.ts`) writes its note in its tabpanel: “could not
   be loaded” with a reload button, or the reason a `ViewFailure` gives (the network's missing
   WebGL). A chunk that cannot be fetched (`chunk`; a tab opened before a deploy asks for it
   under its old name) reloads the page once, guarded in `sessionStorage` and keeping the hash;
@@ -349,34 +362,102 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   neighbours stand at 0.86 here (`NEIGHBOUR_OPACITY`), where the other views draw them at 0.68. The container is `#space` and carries
   `data-ready="true"` after the first frame and `data-paradigms-shown` and `data-edges-shown`, the
   counts of drawn paradigms and influences, after each apply. No element id may equal a hash token.
-- The river (`src/lib/river/`) is drawn at build time: `renderRiver` turns the pinned solve
+- The river (`src/lib/river/`) is drawn at build time: `renderRiver` turns the pin
   (`src/lib/river/pinned.json`) and the measured indices (`src/data/importance.json`) into
   geometry, `riverSvg` writes it with colours only as `var(--cat-N)` and `var(--bg)` (so a theme
   change repaints it; a gradient's stops of its own category carry only their share, `--m`, of
-  the gradient's `--c`, which `river.css` mixes, so the page needs that stylesheet), and `src/pages/timeline/[lens].svg.ts` (at `/timeline/`) serves the two readings, shape and
-  shade (`shade`, the default) and core and halo (`halo`), cached under
-  `node_modules/.cache/complexity-paradigms`. Each reading has two budgets: under 100 KiB gzipped
-  (`tests/river/svg.test.ts`; Cloudflare Pages serves it gzipped or in Brotli, shape and shade 92.3 KiB at 50
-  programmes) and drawn within 1.5 s of its arrival at a 4× CPU throttle (`pnpm verify`; 0.9 s
-  now). In both readings a band is as high as the
-  programme's uptake on its S-curve (`heights.ts`); shape and shade shades it by generativity over
-  its own peak, and core and halo draws the band as a pale halo with a solid core whose share of
-  its height is min(1, (T/U) / 0.25) (`RIVER.core`, linear so the programmes' differences show in full;
-  Wolfgang, 2026-10-22), T/U the core top-decile over all matched works per million of the home
-  fields (`coreShare`: none where both are 0, the whole band where only T counts). The solve, the
-  pin check, the strands' shares and the gap audit read the same band (`heights.band`), so the
-  gaps are sized for what is drawn; the audit counts a gap only where both bands are drawn (a
-  body ends at its last solved centre while its height tapers on). `src/lib/view/river.ts` fetches the reading the
-  first time the River tab opens (the choice is kept in `localStorage`, `river-lens`; the readings
-  and the key are in `src/lib/river/lens.ts`), inserts it into `#river-area`, whose full size is
-  2340 × 1700, scrolling both ways (ctrl+wheel, which a trackpad pinch sends in Chromium and Firefox, Safari's gesture events, and a two-finger
+  the gradient's `--c`, which `river.css` mixes, so the page needs that stylesheet), and
+  `src/pages/timeline/[lens].svg.ts` (at `/timeline/`) serves the two readings, shape and shade
+  (`shade`, the default) and core and halo (`halo`), each with its band heights Readable (`total`,
+  the default: `shade`, `halo`) or True to scale (`scale`: `shade-scale`, `halo-scale`; `RIVER_FILES`
+  in `lens.ts`, which also holds the Show choice's legend and labels, `HEIGHTS_LEGEND` and
+  `HEIGHTS_LABELS`, the page's, the panel's and the method page's one source for their words, and
+  reads an older page's stored `curve`, `fill` or `measured` as `total`, `HEIGHTS_RENAMED`), cached
+  under `node_modules/.cache/complexity-paradigms`. Each of the four files has two budgets: under
+  100 KiB gzipped (`tests/river/svg.test.ts`; Cloudflare Pages serves it gzipped or in Brotli; 80.5
+  and 75.1 KiB Readable, 81.0 and 76.7 to scale, each with the year axis's `data-near`, 4.3 KB raw;
+  its outlines and names' paths simplified to 0.5 and 0.25 px, `riverSvg`; each to stay at 90 KiB or
+  less, which leaves room for a few more programmes) and drawn within 1.5 s of its arrival at a 4×
+  CPU throttle (`pnpm verify`; about 0.9 s now). Both heights stack the bands
+  (`src/lib/river/stack.ts`, no solve) in the pinned order at every year. `scale` makes each band as
+  thick as its uptake, on one factor that gives the bands the area of the eased bands (the S-curve
+  with the afterlife, `heights.band`), centred on the pinned middle line (below); its outline is the
+  bands' measured total.
+  `total` draws its bands in the outline True to scale draws (the outermost bands' edges, each band at
+  its own thickness, at every year), filled with the bands' eased heights (`heights.eased`, through
+  the kernel) on a factor smooth in time and corrected each pass by the smoothed shortfall, a capped
+  Newton step (`GAIN`), over a fixed 16 stackings, the last measured and not corrected: the shortfall
+  (the largest smoothed log ratio of the outlines' heights) falls at every stacking, 0.47 to 0.060, and
+  the drawn outlines end within 1.14 px of each other at every whole year (1.22 after 24, 1.28 after
+  48: what is left is what a factor smooth over the kernel's years cannot follow;
+  `tests/river/stack.test.ts` allows 1.2 and holds the fall, `Stack.settle`), and in each
+  year every band clear of the floor stands to its eased height by one factor within about 1 % (1.37
+  in 1970, 0.85 in 2010: the true total is wider than the eased bands before 2000 and narrower after).
+  Each band is frozen with the factor it was stacked on, so the band a stack draws is the band it
+  stacked. The stacks are made once per mode and data whatever the reading (`stackRiver`'s key), so a
+  cold build stacks each once: the first Readable file takes about 9 s, which includes stacking to
+  scale, and every other file about 4.5. Every input is smooth before it is stacked, so the edges and
+  centrelines summed from it are smooth by construction: uptake and the outline are read through a
+  Gaussian kernel of 2.5 years, the floor is met by a smooth maximum, each lane's slot is raised to a
+  smooth cover at or above it, and each lane carries half the least gap (`RIVER.gap`) either side on
+  a ramp over the eight years before it first appears and after it last does, its slot with it, so a
+  lane entering or leaving moves the others over those years and two neighbours stay a gap apart
+  whatever lane comes between; up to 12 px of room, spread by the kernel, goes where a gap between
+  years would still come out short, and after `total`'s passes the stack takes room alone until none
+  does, so every gap drawn keeps the 4 px. On the drawn edges (second differences every half year from
+  five years past emergence to the end), the largest is 1.00 px Readable and 1.15 to scale, the median
+  0.47 and 0.48, and the centrelines turn back by 0.5 px or more 85 and 86 times;
+  `tests/river/stack.test.ts` holds both readings of each file to fixed bounds a little above these
+  (1.05 and 1.25 px, 0.52 and 0.55 px, 90 and 95 reversals). A band's thickness is taken vertically,
+  as a streamgraph's (`verticalOutlineOf`), so a name is fitted on its thickness across the band (the
+  vertical one times the cosine of the line's slope, 0.5 px to spare, and a bow of up to 1.4 em;
+  `labels.ts`), and the centrelines follow from the stack, so the strands' paths and widths, the weak
+  lines, the works and the names follow the stack. In both heights the floor (kept to the band's last
+  year, after the end too, so every name fits), the thread, the opening and the taper are the same
+  (`bandOn`). Every search the stack makes is bounded and throws when its target is out of reach, a
+  year whose floors and gaps alone overfill its outline throws naming it (`yearFactor`), a to-scale
+  canvas over three times the river's throws, and the closing's grid (`closedShape`, 32 bytes a cell;
+  the largest drawn is about 0.26 M cells) throws past 4 M cells, so a runaway shape fails at once (an
+  unbounded box filled 4 GB in 6 s; a dev server's runaway took the desktop session down twice).
+  `tests/river/render.test.ts` and `works.test.ts` run over all four files; shape and shade shades a
+  band by generativity over its own peak, and core and halo draws the band as a pale halo with a solid
+  core whose share of its height is min(1, (T/U) / 0.25) (`RIVER.core`, linear so the programmes'
+  differences show in full; Wolfgang, 2026-10-22), T/U the core top-decile over all matched works per
+  million of the home fields (`coreShare`: none where both are 0, the whole band where only T counts).
+  The pin (`pinned.json`) holds what the drawing reads and nothing else: the band order `perm`, from
+  which each year's order follows (the bands present that year, in that order, each present from its
+  thread or first eased year to its last, `lanesOf` in `stack.ts`), and which the audit walks; the
+  strands' `splits`; the scale `k`, px a unit; and the `middle` line, px a year, the stack to scale is
+  centred on. The order, the strands' structure (which influences are strands, their order and
+  splits) and the scale read the eased band (`heights.band`), afterlife included, which the pin check
+  covers; `scale`'s area is the eased bands' (`heights.band` summed); the strands' widths and the gap
+  audit read the band drawn. The audit counts a gap only where both bands
+  are drawn (a body ends at its last centre while its height tapers on). `src/lib/view/river.ts` fetches the reading the
+  first time the River tab opens (the choices are kept in `localStorage`, `river-lens` and `river-heights`, stored once a chosen
+  drawing is in; the readings, the heights and the keys are in `src/lib/river/lens.ts`, and a switch
+  of either keeps the selection, the zoom and the scroll), inserts it into `#river-area`, whose full size is
+  2340 × 1361 (the river's own extent over all its years and `RIVER.frameMargin`, 24 px, above and
+  below it, `stack.ts`; the page's `--river-height` caps the area at it), scrolling both ways (ctrl+wheel, which a trackpad pinch sends in Chromium and Firefox, Safari's gesture events, and a two-finger
   pinch zoom about the pointer, up to eight times full size), and opens it, on its first `reveal`, as wide as the area and centred vertically (Fit returns there, and keeps it as the area resizes); the zoom goes down to the whole river in the area (the smaller of its width's and its height's ratio, the height less the SVG's margins), which keeps to the area's right edge (`margin-left: auto` in river.css; the axes follow it);
   at full size with the selection's band start or strand in view when the URL names one; and on a
   screen 600 px wide or less (`NARROW`, `src/lib/view/display.ts`) at full size scrolled to its latest years. A scroll the
   code makes goes through the zoom's `scrollTo`, which keeps the position the area restores when
   its tab opens again; draws its year axis in the sticky
   map head (`.river-axis-strip`) and along the area's foot (`.river-axis-foot`), both moved with the
-  area's horizontal scroll, and applies the
+  area's horizontal scroll; pointing at either axis reads the nearest year, which a rule marks
+  across the river (`.pyear-rule`) and both axes, and, with nothing selected or hovered, lights the
+  programmes at 60 % or more of their own peak generativity then (`nearPeakYears` in
+  `src/lib/generative.ts`, from the composite's `gen_rel` at build time, carried by the SVG as
+  `data-near`, about 4 KB before compression; `tests/generative.test.ts`) as a hovered group, every
+  other band stepping back even in a year that lights none, and the panel lists them strongest
+  first; a selection keeps its bands and panel under the rule, leaving the axis
+  clears the year after 100 ms, a touch moving over it reads nothing, and a press or a tap keeps it
+  until pressed again, the panel's “Clear <year>” or Escape; on the axis the year's label leaves out
+  the decade labels within 28 px (`AXIS_CLEARANCE`). A year reaches the page as a `YearReport`
+  (`interact.ts`: keep it or toggle it, shown under a pointer or only as kept). The head axis is a slider named “Year”, its instructions in `aria-describedby`,
+  its range the measured years and its value and text (“1960, 7 programmes near their peak”) the
+  year shown however it came; the arrow keys step and keep a year (Shift ten) from the year shown,
+  Home and End the measured ends, and Escape lets go; and it applies the
   highlight to every `.pbar` and `.pconn` element with an id (a band's thread and labels and a
   strand's copies beneath and over other bands carry it too); the strands it lights move into the
   SVG's `plift` group, over the bands and cores and under every label (a point on a lifted strand
@@ -400,7 +481,7 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   outside it where a label fills a thin band). A selection shows the labels of its bands' works (a band's, an
   influence's two, a person's), each right or left of its mark, at its height or up to three lines
   off, clear of every band's name, every mark and event line and every other work label, on any
-  band; the few with no clear place (six in each reading) show on hover alone. The SVG carries only where each label goes (`data-l`); the page writes the label from the
+  band; the few with no clear place (12 and 17 of 186 in shape and shade, Readable and to scale, 14 and 16 with the halo; `tests/river/works.test.ts` allows 16 %) show on hover alone. The SVG carries only where each label goes (`data-l`); the page writes the label from the
   works (`/data/details.json`) when it is first shown. The Show switch “Works and events” covers the
   river too. Influences drawn as no strand (below strength 6, with no room to leave their source,
   or between neighbours too close for them to cross the gap, never clear of either) are thin lines
@@ -417,31 +498,37 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   references. `node scripts/river-gaps.mjs [url]`, against
   a running preview, compares screenshots with and without each strand at rest and with every
   band selected, in both readings (about half an hour), and exits 1 where a strand vanishes in
-  the open or drops off next to a base; a strand beneath a band at least as intense is faint by design. The layout is pinned to what the solve
-  read (`solveInputs` and `checkPinned` in `src/lib/river/pinned.ts`): a programme added,
+  the open or drops off next to a base; a strand beneath a band at least as intense is faint by design. The pin is tied to what it was made
+  from (`solveInputs` and `checkPinned` in `src/lib/river/pinned.ts`): a programme added,
   removed or redated, any dated influence between programmes added, removed or changed in its
-  strength, type or year (the weak ones too, which the solve reads for kin, links and regions),
-  or changed measured indices (any part of `importance.json` but `U` and `T`, the works per million, which only the Lifecycles view reads) stop the build with a message naming `pnpm river-solve`; a peak, a
+  strength, type or year (the weak ones too, which the lane order reads for kin, links and regions),
+  or changed measured indices (any part of `importance.json` but `U` and `T`, the works per million, which only the Lifecycles view reads), or a change to the eased bands' heights (the digest holds them at every year and half year, so an edit to `heights.ts` or a RIVER setting it reads that moves a band counts, and one that moves none does not), or a change to a setting the scale's and the middle line's rules read (`RIVER` and the stack's `STACK`, both in the digest; a change to their code the pin's exact tests catch) stop the build with a message naming `pnpm river-pin`; a peak, a
   significance or an undated influence does not, so strength re-judgements are batched before a
-  solve. The solve needs Python 3 with numpy and scipy and takes about five minutes. It settles the
+  new pin. `pnpm river-pin` (`pinRiver` in `scripts/river/solve.ts`) takes about 50 seconds. It settles the
   band order first (`planRiver` in `scripts/river/solve.ts`): the pinned one while the programmes
   are the same (`keptOrder`), a given one with `--perm=file`, or, when a programme is added or
   removed or with `--reorder`, the lane search's, started from a braid (an order per decade)
   seeded by the pinned band order with each new programme after its strongest partner, several
   on one partner strongest link first, then by id (`seedOrder` in `scripts/river/order.ts`), so a fresh order is searched from near the pinned
   one. The braid that times the strands' splits is then annealed from the order drawn, a founder's
-  first flight growing with its distance from its target in it, so a re-solve of unchanged data
-  reproduces the pin and a `--perm` solve depends on the data and that order alone
-  (`tests/river/solve-plan.test.ts`, on short anneals). `--out=file` writes
-  the solve elsewhere than the page's pin, and `renderRiver(lens, model, pinned)` draws such a
-  solve. The pinned order is the lane search's with the earliness weight (`SOLVE.early`; Wolfgang,
-  2026-11-01; lane cost 12 500, `WORK/river/early-sources/` compares it with the order before). Two
-  influences of strength 6 and up have no room for a strand and are thin lines: Chaos Theory's
-  founder 235 into Dynamical Disease & Physiological Complexity, two years after its own start, and
-  Resilience Thinking → Planetary Boundaries & Tipping Points (106), neighbours too close to cross.
+  first flight growing with its distance from its target in it. The scale is set so the river to
+  scale's tallest year, its bands as drawn, fills `RIVER.fill` (0.8095) of the fixed frame `RIVER.height` less its margins and 20 px (1590 px), in which the middle line is read too (`fitScale`, a
+  bounded secant over stackings from a fixed start), and the middle line is that of the eased bands
+  laid out in the band order on a weighted-wiggle baseline (`middleLine` in `stack.ts`; Wolfgang,
+  2026-11-02); `tests/river/pinned.test.ts` requires the pin to hold exactly what the two rules give.
+  So a new pin of unchanged data reproduces the pin byte for byte, and a `--perm` pin depends on the data and that
+  order alone (`tests/river/solve-plan.test.ts`, on short anneals). `--out=file` writes the pin
+  elsewhere than the page's, and `renderRiver(lens, model, { pinned })` draws such a pin (`heights`
+  in the same options chooses its heights). The pinned order is the lane search's with the earliness weight (`SOLVE.early`; Wolfgang,
+  2026-11-01; lane cost 12 500, `WORK/river/early-sources/` compares it with the order before). An
+  influence of strength 6 and up with no room for a strand is a thin line: Chaos Theory's founder 235
+  into Dynamical Disease & Physiological Complexity, two years after its own start, in both heights,
+  and the neighbours packed closest, Chaos Theory → Complexity Science (5) and Resilience Thinking →
+  Planetary Boundaries & Tipping Points (106) in Readable, Commons & Polycentric Governance
+  → Resilience Thinking (151) to scale (`tests/river/render.test.ts` names them).
   Strands leaving one source towards the same side nest (`reflight`): one that crosses more trunks
   leaves before one that crosses fewer whose flight it overlaps. A band is at
-  least `floor` units thick (1.6) from emergence to its end; with 50 bands the scale is about 6.3 px a
+  least `floor` units thick (1.6) from emergence to its end; with 50 bands the scale is about 6.7 px a
   unit, so the floor clears the smallest label (9.5 px), which the audit checks.
   A fresh order comes from the lane search in `scripts/river/lanes.ts`, which anneals one order
   for all time on the lane objective (strands, hubs, regions, kin, and Evolution pairs at 30 per
@@ -453,7 +540,7 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   It keeps the best of four seeds and is deterministic (`LANE_SEARCH` in
   `scripts/river/solve.ts`). Without the block moves and the ramp, an Evolution-linked block stays
   wherever it starts. `pnpm river-lanes` scores an order on that objective and runs the search
-  without the QP, caching the braid's start by the solve's inputs, the pinned order and the earliness weight (`lanesKey`). On the 40 programmes of 2026-10-18 its best seed reached 7852–7889 from each of three starts (single
+  alone, caching the braid's start by the pin's inputs, the pinned order and the earliness weight (`lanesKey`). On the 40 programmes of 2026-10-18 its best seed reached 7852–7889 from each of three starts (single
   seeds 7852–8350), against 9252 for the hand-moved order it replaced and 8230–9084 for the
   one-band search. `WORK/river/early-sources/index.html` draws the order before the earliness weight beside
   the pinned one. `tests/river/` pins the audit (no gap below 4 px, every band
@@ -463,7 +550,7 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   per year), and `tests/river/importance.test.ts` requires the committed file to equal that
   derivation. The indices depend on a programme's start year alone among its fields, and record it
   as `lifecycle.seed`; a start year edited since the measurement stops the build, naming
-  `WORK/importance/composite/composite.py` and `pnpm river-index`, then the re-solve. The
+  `WORK/importance/composite/composite.py` and `pnpm river-index`, then `pnpm river-pin`. The
   ranges read the end year too, outside the pin: an end range only where the end rule ends the record
   (`ends.choose`), which `tests/end-years.test.ts` checks against the committed file.
   `composite.py` corrects the abstract drift by each programme's own abstract coverage, scaling only
@@ -478,7 +565,8 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   which every readout and sort key equals the full values', served on one line by
   `src/pages/data/[file].json.ts`), which the page fetches with the view's chunk in an idle moment
   once its first view is drawn and the details are in (`warmLifecycles` in `page.ts`, the shared
-  promise in `prefetch.ts`; the head script preloads it on a link that opens the view), and draws
+  promise in `prefetch.ts`, which the river's year axes read too; the head script preloads it on a
+  link that opens the view), and draws
   without waiting for the details, marking a selected panel's works when they arrive; it draws
   into `#lifecycles-area` a panel per programme with measured indices, by category in one column
   each and by first year unless the selects in the map tools say otherwise (`lifecycles-group`,

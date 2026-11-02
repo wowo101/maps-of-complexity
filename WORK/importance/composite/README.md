@@ -128,7 +128,7 @@ dated before the earliest canon work), `scripts/series.py C` (1 credit), `script
 the cache alone), `scripts/ancestors.py`, `scripts/peaks.py`, `scripts/canon_top.py` (10 credits a programme whose canon changed),
 `scripts/noise.py`, `scripts/early.py`, `scripts/case_tags.py` and `scripts/top_bar.py` (which flag and weigh the
 canon's own top-decile works); then `composite.py`, `ends.py`, `dates.py`, `pnpm river-index` and
-`pnpm river-solve`, and the record in `docs/data-review.md`, section 1. A canon uptake fetched afresh reads
+`pnpm river-pin`, and the record in `docs/data-review.md`, section 1. A canon uptake fetched afresh reads
 OpenAlex as it is that day, while the exclusions keep the records as they were judged: an excluded record
 OpenAlex has since deleted is subtracted although no longer counted, and a redated one from the wrong year.
 `series.py` stops only where that leaves a year below zero, so look up every excluded citer of a re-fetched
@@ -198,13 +198,13 @@ From the final data reviews (`WORK/small-multiples/final-review-data.md`,
   `exclusions.json`: 233 excluded works remain in the per-era samples, and an era's precision applies
   wherever a decade falls back to it. Material only for Chaos Theory (to 1979: 0.455, 0.833 without
   them; U up to 23 % and I up to 11 % higher over 1975–83). Fix: `precision.py` skips the excluded ids,
-  then rerun the pipeline, `pnpm river-index` and `pnpm river-solve`.
+  then rerun the pipeline, `pnpm river-index` and `pnpm river-pin`.
 - **L3. Phase Transitions' start of 1937 is set by judgement** (Wolfgang, 2026-10-18), with Landau's
   1937 theory in its canon. Its measured emergence is 1937 (range 1935–1950): G stands at 0.16–0.18 of its
   maximum in 1937–41, with the abstract-drift factor at 1.5–1.7 in those years, and only just above a tenth
   in 1944–48 (`../drift/own-coverage.md`).
 - **L4. `lifecycle.peak` in `importance.json`** is drawn by no view, but `solveInputs`
-  (`src/lib/river/pinned.ts`) hashes it, so a shift in the peak alone forces a river re-solve. Drop it
+  (`src/lib/river/pinned.ts`) hashes it, so a shift in the peak alone forces a new river pin. Drop it
   from the hash or from the file.
 - **L5. Unpinned, the programme set moves the dates.** G's shape, and every date read off it, depends
   on k = (0.3/0.7) · s_Gt/s_Gc, and live scales are means over whichever programmes are in the set (the

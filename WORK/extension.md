@@ -71,7 +71,7 @@ carries, listed under its key concepts). The four candidates land on different g
    (`WORK/importance/composite/composite.py`), `pnpm river-index`; citation reach for the new
    influences (`WORK/importance/strength/scripts/full.py`) and the renormalised strengths. About
    1 000 OpenAlex credits per programme.
-3. **Layouts**: `pnpm river-solve` for the river (about five CPU-minutes). The network view lays out
+3. **Layouts**: `pnpm river-pin` for the river (about a minute). The network view lays out
    anew at build time. (The plan also extended the timeline's pinned lanes; that view and its lanes were
    retired on 2026-10-19, kept at the tag `archive/timeline`.)
 4. **Checks**: `pnpm test`, `pnpm check`, `pnpm verify`, `node scripts/river-gaps.mjs`, and

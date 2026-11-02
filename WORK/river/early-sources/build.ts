@@ -1,3 +1,6 @@
+// Runnable only at commit 7827ec8 or before: its pins (pinned-early.json, and the page's pin then) hold
+// the solved layout's centrelines, which the river no longer reads, and lack its middle line, so
+// checkPinned and the drawing refuse them now. index.html is the record it made.
 // Writes WORK/river/early-sources/index.html: the page's river (its pinned band order, solved on today's data)
 // above the river solved with the early-source rule (SOLVE.early in scripts/river/solve.ts; pinned-early.json, by
 // `pnpm river-solve --reorder --out=WORK/river/early-sources/pinned-early.json`), both drawn by renderRiver and
@@ -45,7 +48,7 @@ const cost = (perm: number[]) => laneTerms(lanes, perm);
 const decades = Array.from({ length: 11 }, (_, i) => 1930 + 10 * i);
 const axis = `<g class="cmp-years">${decades.map((y) => `<text x="${xOf(y).toFixed(1)}" y="34" text-anchor="middle">${y}</text>`).join("")}</g>`;
 const svgOf = (pin: PinnedRiver, lens: Lens, prefix: string) => {
-  const g = renderRiver(lens, model, pin);
+  const g = renderRiver(lens, model, { pinned: pin });
   const svg = riverSvg(g).replace(/(id="|#)river-/g, `$1river-${prefix}-`).replace("</svg>", `${axis}</svg>`);
   return { svg, audit: g.audit };
 };

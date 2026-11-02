@@ -1,23 +1,37 @@
-// The river's solved layout, pinned: the band order, each strand's split year with the influence
-// year it was solved for, each band's centre per year (from 1925) and the scale. `pnpm
-// river-solve` rewrites pinned.json.
+// The river's layout, pinned: the band order, each strand's split year with the influence year it was
+// annealed for, the scale (px per unit of height) and the line the stack to scale is centred on (px per
+// year from 1925). `pnpm river-pin` rewrites pinned.json.
 import { createHash } from "node:crypto";
 import { loadImportance, type Importance } from "./importance";
 import { makeHeights } from "./heights";
-import type { Model } from "../model";
+import type { Model, Paradigm, Relationship } from "../model";
 import json from "./pinned.json";
 import { buildStrands, riverData } from "./strands";
+import { RIVER, YEARS } from "./config";
+import { STACK } from "./stack";
 
-// splits: [influence id, split year, influence year]; inputs: the digest of what the solve read
-export interface PinnedRiver { perm: number[]; splits: [number, number, number][]; y: [number, (number | null)[]][]; k: number; inputs: string }
+// splits: [influence id, split year, influence year]; inputs: the digest of what the pin was made from
+export interface PinnedRiver { perm: number[]; splits: [number, number, number][]; k: number; middle: number[]; inputs: string }
 export const PINNED_RIVER = json as PinnedRiver;
 
-// A digest of everything the solve reads from the data: the programmes' years, the influences
-// between them and the measured indices, without the works per million (U, T), which the solve
-// does not read (the core in core and halo and the Lifecycles view do), and without the measured
-// ranges of the dates, which only the reading panel prints
-export function solveInputs(model: Model, imp: Importance = loadImportance()): string {
+// The eased bands the order and the scale are read on, as the drawing builds them (founded bands from the strands)
+export function solvedBands(programmes: Paradigm[], relationships: Relationship[], imp: Importance = loadImportance()): (p: Paradigm, t: number) => number {
+  const plain = makeHeights(programmes, imp, new Set());
+  return makeHeights(programmes, imp, buildStrands(programmes, relationships, plain.band, plain.endOf).founded).band;
+}
+
+// A digest of everything the pin was made from: the programmes' years, the influences between them, the
+// measured indices, without the works per million (U, T), which the pin does not read (the core in
+// core and halo and the Lifecycles view do), and without the measured ranges of the dates, which
+// only the reading panel prints; the eased bands' heights at every year and half year, so a change
+// to how heights are drawn (heights.ts, the RIVER settings it reads) is a change too, and an edit
+// that leaves them as they were is not; and the settings the scale's and the middle line's rules
+// read (the river's, RIVER, and the stack's, STACK), so a change to one stops the build until the
+// pin is made again (a change to the rules' code the pin's tests catch: they require its scale and
+// middle line to be exactly what the rules give)
+export function solveInputs(model: Model, imp: Importance = loadImportance(), band?: (p: Paradigm, t: number) => number): string {
   const { programmes, relationships } = riverData(model);
+  const heights = band ?? solvedBands(programmes, relationships, imp);
   const read = Object.fromEntries(
     Object.entries(imp.programmes).map(([id, { U: _u, T: _t, ...rest }]) => {
       const { ranges: _r, ...lifecycle } = rest.lifecycle;
@@ -29,19 +43,20 @@ export function solveInputs(model: Model, imp: Importance = loadImportance()): s
       programmes: programmes.map((p) => [p.id, p.startYear, p.endYear, p.ongoing]),
       relationships: relationships.map((r) => [r.id, r.source.id, r.target.id, r.strength, r.year, r.type]),
       importance: { ...imp, programmes: read },
+      bands: programmes.map((p) => [p.id, YEARS.flatMap((t) => [t, t + 0.5].map((tf) => Math.round(heights(p, tf) * 1e4) / 1e4))]),
+      rules: { river: RIVER, stack: STACK },
     }))
     .digest("hex");
 }
 
-// What the pin does not cover in the dataset: programmes without centres, a band order that does
-// not list the programmes exactly once, strands the drawing would make that have no split, splits
-// for influences that are no longer strands, influences whose year changed since the solve, and
-// any other change to what the solve read; empty when it covers them
+// What the pin does not cover in the dataset: a middle line that is not one value a year, a band
+// order that does not list the programmes exactly once, strands the drawing would make that have no split, splits
+// for influences that are no longer strands, influences whose year changed since the pin was made, and
+// any other change to what the pin was made from; empty when it covers them
 export function checkPinned(model: Model, pinned: PinnedRiver = PINNED_RIVER): string[] {
   const { programmes, relationships } = riverData(model);
   const problems: string[] = [];
-  const centred = new Set(pinned.y.map(([id]) => id));
-  for (const p of programmes) if (!centred.has(p.id)) problems.push(`${p.name} has no pinned centres`);
+  if (pinned.middle.length !== YEARS.length) problems.push(`the pinned middle line has ${pinned.middle.length} years, the river ${YEARS.length}`);
   // the band order, which the drawing and the gap audit walk: every programme exactly once
   const ordered = new Map<number, number>();
   for (const id of pinned.perm) ordered.set(id, (ordered.get(id) ?? 0) + 1);
@@ -68,11 +83,11 @@ export function checkPinned(model: Model, pinned: PinnedRiver = PINNED_RIVER): s
   for (const s of strands) {
     const year = split.get(s.r.id);
     if (year === undefined) problems.push(`influence ${s.r.id} (${s.r.source.name} → ${s.r.target.name}) has no pinned strand`);
-    else if (year !== s.r.year) problems.push(`influence ${s.r.id} (${s.r.source.name} → ${s.r.target.name}) was solved for ${year}, now ${s.r.year}`);
+    else if (year !== s.r.year) problems.push(`influence ${s.r.id} (${s.r.source.name} → ${s.r.target.name}) was pinned for ${year}, now ${s.r.year}`);
   }
   const drawn = new Set(strands.map((s) => s.r.id));
   for (const [id] of pinned.splits) if (!drawn.has(id)) problems.push(`influence ${id} is pinned but no longer a strand`);
-  // anything else the solve read: a programme's years, an influence's strength or type, the indices
-  if (!problems.length && solveInputs(model) !== pinned.inputs) problems.push("the programmes' years, the influences or the measured indices changed since the solve");
+  // anything else the pin was made from: a programme's years, an influence's strength or type, the indices
+  if (!problems.length && solveInputs(model) !== pinned.inputs) problems.push("the programmes' years, the influences, the measured indices or the bands' heights (heights.ts) or the settings the pin's rules read changed since the pin was made");
   return problems;
 }

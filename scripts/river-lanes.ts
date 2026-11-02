@@ -1,9 +1,9 @@
-// The river's lane order without the QP: scores the pinned band order (or `--perm=file`, a JSON
-// list of programme ids) on the solve's lane-order objective, term by term, and with `--search`
+// The river's lane order on its own: scores the pinned band order (or `--perm=file`, a JSON
+// list of programme ids) on the pin's lane-order objective, term by term, and with `--search`
 // runs the lane search fresh from the braid's start, one line per seed with its cost and CPU time.
 // `--from=file` starts it from that order instead; `--seeds=3,4`, `--steps=N`, `--blocks=share`, `--ramp=from,until` or `--no-ramp` override the
-// solve's search (`--legacy`: one band at a time, no ramp); `--out=file` writes the best order with
-// its cost. The braid's start is cached by the solve's inputs and the pinned band order it is seeded
+// pin's search (`--legacy`: one band at a time, no ramp); `--out=file` writes the best order with
+// its cost. The braid's start is cached by the pin's inputs and the pinned band order it is seeded
 // from (`lanesKey`) under node_modules/.cache.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";

@@ -11,10 +11,10 @@ export interface ClosingStats { cutByBox: number }
 // the outline of the region where the grid values (n by m cells of res px over the box) are at least 0; the border is forced outside,
 // and a region reaching it (where the canvas does not end) counts as cut; sides=false leaves the
 // left and right borders out of the count (a window whose sides cut through the band on purpose)
-function contourPath(v: Float64Array, n: number, m: number, box: Box, res: number, stats: ClosingStats, sides = true): string {
+function contourPath(v: Float64Array, n: number, m: number, box: Box, res: number, stats: ClosingStats, sides = true, canvasH: number = RIVER.height): string {
   const [bx0, by0, bx1, by1] = box;
   let cut = false;
-  for (let i = 0; i < n; i++) for (const j of [0, m - 1]) { cut ||= v[j * n + i] >= 0 && (j === 0 ? by0 > 0 : by1 < RIVER.height); v[j * n + i] = -1; }
+  for (let i = 0; i < n; i++) for (const j of [0, m - 1]) { cut ||= v[j * n + i] >= 0 && (j === 0 ? by0 > 0 : by1 < canvasH); v[j * n + i] = -1; }
   for (let j = 0; j < m; j++) for (const i of [0, n - 1]) { cut ||= sides && v[j * n + i] >= 0 && (i === 0 ? bx0 > 0 : bx1 < RIVER.width); v[j * n + i] = -1; }
   if (cut) stats.cutByBox++;
   const [c] = d3.contours().size([n, m]).thresholds([0])(Array.from(v));
@@ -43,8 +43,12 @@ function edt1(f: Float64Array, n: number, d: Float64Array, v: Int32Array, z: Flo
 // result has no grid steps. The region itself is kept exactly (its own field wins inside). The box
 // is wider than the kept columns [keep0, keep1], so the shrink sees what lies beyond them. The
 // result is cut where the field xCol(x)(y) is negative (other shapes to leave out).
-export function closedShape(box: Box, gCol: (x: number) => (y: number) => number, R: number, keep: [number, number], xCol: (x: number) => (y: number) => number, stats: ClosingStats, res = 0.5): string {
+// the most cells a closing's grid may take (32 bytes each; the river's largest is about 0.26 M), so
+// a runaway shape throws instead of taking the machine's memory
+export const MAX_CELLS = 4e6;
+export function closedShape(box: Box, gCol: (x: number) => (y: number) => number, R: number, keep: [number, number], xCol: (x: number) => (y: number) => number, stats: ClosingStats, res = 0.5, canvasH: number = RIVER.height): string {
   const [bx0, by0, bx1, by1] = box, n = Math.ceil((bx1 - bx0) / res) + 1, m = Math.ceil((by1 - by0) / res) + 1;
+  if (!(n * m <= MAX_CELLS)) throw new Error(`closing: a ${(bx1 - bx0).toFixed(0)} × ${(by1 - by0).toFixed(0)} px box needs ${n * m} grid cells, over ${MAX_CELLS}`);
   const g = new Float64Array(n * m), f = new Float64Array(n * m);
   for (let i = 0; i < n; i++) {
     const col = gCol(bx0 + i * res);
@@ -70,5 +74,5 @@ export function closedShape(box: Box, gCol: (x: number) => (y: number) => number
       out[q] = Math.min(Math.max(Math.hypot(x - ex, y - ey) - R - 0.5, -g[q]), xc!(y));
     }
   }
-  return contourPath(out, n, m, box, res, stats, false);
+  return contourPath(out, n, m, box, res, stats, false, canvasH);
 }

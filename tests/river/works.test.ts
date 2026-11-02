@@ -3,12 +3,13 @@ import { loadModel } from "../../src/lib/model";
 import { lineY } from "../../src/lib/river/geometry";
 import { RIVER, yearAt } from "../../src/lib/river/config";
 import { renderRiver } from "../../src/lib/river/render";
+import { HEIGHTS, RIVER_FILES } from "../../src/lib/river/lens";
 
 const model = loadModel();
 const programmes = new Set(model.paradigms.filter((p) => p.kind === "programme").map((p) => p.id));
 
-describe.each(["shade", "halo"] as const)("works on the %s river", { timeout: 30000 }, (lens) => {
-  const g = renderRiver(lens, model);
+describe.each(RIVER_FILES)("works on the $file river", { timeout: 30000 }, ({ lens, heights }) => {
+  const g = renderRiver(lens, model, { heights });
   const marks = g.bands.flatMap((b) => b.works.map((w) => ({ ...w, band: b })));
   test("every work on a programme is drawn once, on its own band", () => {
     const want = model.works.filter((w) => programmes.has(w.anchor.id)).map((w) => w.id).sort((a, b) => a - b);
@@ -41,10 +42,10 @@ describe.each(["shade", "halo"] as const)("works on the %s river", { timeout: 30
     });
     expect(hits).toEqual([]);
   });
-  // (at 50 programmes and 186 works, 2026-10-21: 17 in shape and shade, 20 with the halo, a label
-  // kept within three lines of its mark)
+  // (at 50 programmes and 186 works, where the bands lie packed with no room beside them: up to 28,
+  // a label kept within three lines of its mark)
   test("few work labels are left to show on hover alone", () => {
-    expect(marks.filter((w) => w.drop).length).toBeLessThan(0.12 * marks.length);
+    expect(marks.filter((w) => w.drop).length).toBeLessThan(0.16 * marks.length);
   });
   test("no two work labels a selection may show overlap, on one band or two, nor lie on an event's line", () => {
     const shown = marks.filter((w) => !w.drop), boxes = shown.map(box), lines = marks.flatMap((m) => m.span ?? []);
@@ -74,15 +75,15 @@ describe.each(["shade", "halo"] as const)("works on the %s river", { timeout: 30
   });
 });
 
-test("with the halo a mark sits on its band's centreline unless something is in the way", { timeout: 30000 }, () => {
-  const g = renderRiver("halo", model);
+test.each(HEIGHTS)("with the halo (heights %s) a mark sits on its band's centreline unless something is in the way", { timeout: 30000 }, (heights) => {
+  const g = renderRiver("halo", model, { heights });
   const marks = g.bands.flatMap((b) => b.works.map((w) => ({ w, line: g.debug.bandAt(b.id).line })));
   const onLine = marks.filter(({ w, line }) => Math.abs(w.y - lineY(line, w.x)) < 0.5).length;
   expect(onLine / marks.length).toBeGreaterThan(0.5);
 });
 
-test("in shape and shade a work that shaped other programmes leans towards them", { timeout: 30000 }, () => {
-  const g = renderRiver("shade", model);
+test.each(HEIGHTS)("in shape and shade (heights %s) a work that shaped other programmes leans towards them", { timeout: 30000 }, (heights) => {
+  const g = renderRiver("shade", model, { heights });
   const bandOf = new Map(g.bands.map((b) => [b.id, b]));
   let towards = 0, away = 0;
   for (const w of model.works) {
@@ -98,8 +99,8 @@ test("in shape and shade a work that shaped other programmes leans towards them"
   expect(towards).toBeGreaterThan(2 * away);
 });
 
-describe.each(["shade", "halo"] as const)("weak influences on the %s river", { timeout: 30000 }, (lens) => {
-  const g = renderRiver(lens, model);
+describe.each(RIVER_FILES)("weak influences on the $file river", { timeout: 30000 }, ({ lens, heights }) => {
+  const g = renderRiver(lens, model, { heights });
   test("every influence between programmes that is not a strand is a weak line, from its source's border to its target's, each on the side facing the other", () => {
     const strands = new Set(g.strands.map((s) => s.id));
     const want = model.relationships.filter((r) => programmes.has(r.source.id) && programmes.has(r.target.id) && !strands.has(r.id)).map((r) => r.id).sort((a, b) => a - b);
@@ -132,8 +133,8 @@ describe.each(["shade", "halo"] as const)("weak influences on the %s river", { t
   });
 });
 
-test("in core and halo a strand is drawn solid, its colours mixed into the surface, so overlaps do not darken", { timeout: 30000 }, () => {
-  const g = renderRiver("halo", model);
+test.each(HEIGHTS)("in core and halo (heights %s) a strand is drawn solid, its colours mixed into the surface, so overlaps do not darken", { timeout: 30000 }, (heights) => {
+  const g = renderRiver("halo", model, { heights });
   for (const s of g.strands) {
     expect(s.opacity).toBe(1);
     for (const st of s.fill.stops) expect([0, 1]).toContain(st.opacity);

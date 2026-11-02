@@ -1,17 +1,19 @@
 # The river
 
 **State: the river is the site's first view, beside the network and Lifecycles, with works and events on
-the bands, weak influences on selection and highlighting drawn at once. A band is as high as uptake in
+the bands, weak influences on selection and highlighting drawn at once. The bands are stacked in the
+pinned band order in the outline of their measured total, Readable (eased) by default or true to scale, in
 both readings; in shape and shade a strand runs over a band that is fainter over their crossing
 (`layering/README.md`), and the core in core and halo is the share of new core work of note
 (`uptake-generativity-consistency.md`).** The code is `src/lib/river/` (the drawing, at build time),
-`src/lib/view/river.ts` (the tab), `scripts/river-solve.ts` with `scripts/river/` (the layout solve) and
+`src/lib/view/river.ts` (the tab), `scripts/river-pin.ts` with `scripts/river/` (the pin: band order, strand timing, scale, middle line) and
 `src/data/importance.json` (the measured indices); the design is
 `../../docs/river-design.md`. This folder keeps the design record and
 the rendering research (`research-rendering.md`).
 
 The 50 programmes (disciplines left out) are bands over time: x is the year, 1925–2027, linear, on a
-2400 × 1700 canvas (`src/lib/river/config.ts`) shown at full size in a map area that scrolls both ways;
+canvas 2340 px wide and as high as the river's own extent with 24 px above and below it (1361 px;
+`src/lib/river/config.ts`, `stack.ts`), shown at full size in a map area that scrolls both ways;
 a band's height comes from the measured indices. Influences of strength 6 and up between programmes
 are strands between bands (71 of the 104 between programmes); the weaker ones, and any with no room to
 leave their source, are thin lines in the strands' colours shown only while their network is lit.
@@ -19,11 +21,16 @@ Works and events are marks inside their bands.
 
 ## The agreed view
 
-- **Indices**: uptake I on an S-curve (a logistic on log10 of the index, centred on the median
-  programme's peak, 0.45 decades per unit) is a band's height in both readings. From emergence to
-  its end a band is at least 1.6 units thick (about 10 px at 50 programmes), so the smallest label
-  (8 px) fits; it
-  tapers over 8 years after its end. The layout is solved on that same band.
+- **Heights**: two, both stacked in the pinned band order at every year, a 4 px gap between neighbours,
+  in the outline of the bands' measured total (`src/lib/river/stack.ts`): True to scale draws each
+  band as thick as its uptake I on one scale; Readable, the default, shares that outline by the eased
+  band, uptake on an S-curve (a logistic on log10 of the index, centred on the median programme's
+  peak, 0.45 decades per unit) up to the programme's end and in proportion to uptake after it. From
+  emergence to its end a band is at least 1.6 units thick (about 10 px at 50 programmes), so the
+  smallest label (8 px) fits; it tapers over 8 years after its end. The pin is made on the eased
+  band: the band order (each year's order is the bands present then, in it), the strands' splits, the
+  scale (the river to scale's tallest year fills 0.8095 of the fixed 1590 px frame it is read in) and the middle line the stack
+  to scale is centred on (a weighted-wiggle layout of the eased bands).
 - **Shape and shade** (the default): the band's height is uptake; its shade runs from
   0.15 of the category colour to the full colour by G relative to its own peak, to the power 1.5.
   Bands and strands at 0.92 opacity.
@@ -40,13 +47,12 @@ Works and events are marks inside their bands.
   emergence; a founder (an influence within 3 years of its target's start) forms the target's
   front, which starts as wide as its founders' stack. Canon works older than the seed, and the few
   judged precursors the programme cites (at most four ancestors), are dots on an ancestral thread
-  from the earliest of them to the seed; the thread is a lane of its own in the solve (2.5 solver
-  px, following its neighbours' slope), so it runs in the gaps between bands, and it widens into
-  the band.
+  from the earliest of them to the seed; the thread is a lane of its own in the stack (2.5 px), so it
+  runs in the gaps between bands, and it widens into the band.
 - **Order**: one band order for all time (the lane order), annealed for strands crossing few bands,
   each charged three times at its target's start and once ten years on (`SOLVE.early`), hubs amid
   their region, kin close, and every Evolution child beside its parent where it starts. Influence
-  types do not weigh in the order. A re-solve keeps the pinned order while the programmes stay the
+  types do not weigh in the order. A new pin keeps the pinned order while the programmes stay the
   same (Wolfgang, 2026-10-15). The pinned order is the lane search's with that earliness weight
   (lane cost 12 500; Wolfgang, 2026-11-01; `early-sources/` compares it with the order before).
 - **Nesting**: strands leaving one source towards the same side leave in order of distance, the one
@@ -64,11 +70,10 @@ Works and events are marks inside their bands.
   - It keeps the best of four seeds (3–6) and is deterministic.
   - Without the block moves and the ramp, a block tied by Evolution pairs stays where it starts:
     that kept the Complex Systems bands at the bottom.
-- **Layout**: every band's centreline from one quadratic programme (`scripts/river/layout.py`,
-  solved by an ADMM iteration in `scripts/river/admm.py`): curvature and slope weighted by each year's
-  thickness, each gap pulled towards the 4 px minimum (weight 10), a soft preferred gap, links pulled
-  together by type (Evolution 3, Foundation 1, Synthesis 0.9, Application 0.6, Critique 0), and a new
-  band's first eight years sloped like its neighbours.
+- **Placement**: no layout is solved. Each year's bands are stacked in the band order
+  (`src/lib/river/stack.ts`); the stack to scale is centred on the pinned middle line, which a new pin
+  derives from the eased bands laid out on a weighted-wiggle baseline (each year's shift the
+  slot-weighted mean of the bands' own moves), and Readable fills that stack's outline.
 - **Drawing**: each band is one body with the stubs of its strands, closed so only inner corners
   round (fillet 0.2 × strand width + 2 px, 2.5 times that for Evolution; a founded front a
   quarter of its founders' stack). Strands are ribbons over a surface-coloured casing, matched in
@@ -94,24 +99,20 @@ Works and events are marks inside their bands.
 
 ```
 pnpm river-index     # src/data/importance.json from WORK/importance/composite/index.json
-pnpm river-solve     # the layout, about 5 minutes; Python 3 with numpy and scipy; rewrites src/lib/river/pinned.json
-pnpm river-lanes     # the band order scored on the lane objective; --search runs the lane search, without the QP
+pnpm river-pin       # the pin, about 50 s; rewrites src/lib/river/pinned.json
+pnpm river-lanes     # the band order scored on the lane objective; --search runs the lane search
 pnpm build           # draws both readings into dist/river/shade.svg and halo.svg (cached)
 pnpm verify          # the River tab in the browser, against a running preview
 ```
 
-The layout is pinned: the build draws from `src/lib/river/pinned.json` and refuses to build when
-anything the solve read has changed since it ran (a programme added, removed or redated, any dated
-influence between programmes in its strength, type or year, weak ones included, or the measured
-indices); `pnpm river-solve` then rewrites the pin. It also refuses indices measured for another
-start year, which `composite.py` and `pnpm river-index` renew before the solve. The solve anneals the
-braid order (below), keeps the pinned lane order or searches a fresh one, and solves five QP passes,
-about 42 s a pass on a kept order; a fresh order adds four anneals (the fresh solve for 44
-programmes took 7.5 CPU-minutes). From the second pass, each pass corrects a band's thickness for
-its slope as drawn (the steepest within a year either side; the fit scales heights by about 1.2 and
-leaves years alone, so slopes are measured after it), and measures the gaps between neighbours on
-their drawn outlines: where one falls below 4 px, both bands get the shortfall at those years in the
-next pass.
+The river is pinned: the build draws from `src/lib/river/pinned.json` and refuses to build when
+anything the pin was made from has changed (a programme added, removed or redated, any dated
+influence between programmes in its strength, type or year, weak ones included, the measured
+indices, or the eased bands' heights); `pnpm river-pin` then rewrites the pin. It also refuses
+indices measured for another start year, which `composite.py` and `pnpm river-index` renew before
+the pin. `pnpm river-pin` anneals the braid order (below), which times the strands' splits, keeps
+the pinned lane order or searches a fresh one (four anneals, about two minutes more), and derives
+the scale and the middle line by their rules; so a new pin of unchanged data is the same file.
 
 `tests/river/` checks the data, the pin against the dataset, the geometry, the audit (gaps below
 4 px, bands without a label or thinner than the smallest label, strand ends off their band, body
@@ -121,9 +122,10 @@ windows cut, bands turning back, as a snapshot), the SVG writer (no colour but t
 ## Settings
 
 The drawing's constants are in `src/lib/river/config.ts` (canvas, heights, strands, readings,
-geometry, labels), the solve's in `SOLVE` at the top of `scripts/river/solve.ts` (annealing steps,
-the lane order's prices, the QP's passes, gaps and weights, the slope correction). Changing a
-solve constant needs `pnpm river-solve`; changing a drawing constant only a build.
+geometry, labels; `fill`, the share of the frame the river to scale fills, sets the pin's scale), the
+pin's in `SOLVE` at the top of `scripts/river/solve.ts` (annealing steps, the lane order's prices).
+Changing a pin constant needs `pnpm river-pin`; changing a drawing constant only a build, unless it
+moves the eased bands, which the pin check then names.
 
 ## Measured, and tried
 
@@ -151,12 +153,15 @@ solve constant needs `pnpm river-solve`; changing a drawing constant only a buil
   alone changed nothing.
 - **A frame of 1500 px for 44 programmes** fitted 6.3 px a unit and put floor-height bands under the
   smallest label; at 1700 px (k 7.21) no gap is below 4 px and every band is labelled.
-- **Ancestral threads in the solve**, with one band order for all time, cost little (half-years with
+- **Ancestral threads in the band order**, with one band order for all time, cost little (half-years with
   gaps below 4 px and bands turning back, 4 and 5 without them, 4 and 4 with). Tried on decade
   orders, they took their rank from later decades, crossed the early river and pulled bands into
   S-bends.
-- **The solver** stops at its 40 000-iteration budget with a primal residual below 0.15 px on every
-  pass (about 40 s each); that is the tolerance accepted.
+- **A quadratic programme for every band's centreline**, solved by ADMM in Python, laid the river out
+  until the eased drawing was dropped; once only the order, the scale and a middle line were drawn
+  from it, it cost ten minutes a run for positions nothing drew. Its order per year equals the band
+  order filtered by presence in every year; the weighted-wiggle middle line that replaced its middle
+  (Wolfgang, 2026-11-02) lies up to 18.9 px from it (9.3 px on average, most around 1980).
 - **Strand outlines from a smooth union** of distance fields bulged; band bodies closed in windows
   round the junctions replaced them (`research-rendering.md`).
 

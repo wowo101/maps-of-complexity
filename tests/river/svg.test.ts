@@ -3,9 +3,10 @@ import { describe, expect, test } from "vitest";
 import { loadModel } from "../../src/lib/model";
 import { renderRiver } from "../../src/lib/river/render";
 import { compactPath, riverSvg } from "../../src/lib/river/svg";
+import { RIVER_FILES } from "../../src/lib/river/lens";
 
-describe.each(["shade", "halo"] as const)("the %s SVG", (lens) => {
-  const g = renderRiver(lens);
+describe.each(RIVER_FILES)("the $file SVG", ({ lens, heights }) => {
+  const g = renderRiver(lens, undefined, { heights });
   const svg = riverSvg(g);
   // what travels is the gzipped file (Cloudflare Pages serves SVG compressed); what the browser's parse
   // costs is held by the time to ready that `pnpm verify` measures at a 4x CPU throttle
@@ -52,7 +53,7 @@ describe.each(["shade", "halo"] as const)("the %s SVG", (lens) => {
     expect(lift).toBeLessThan(svg.indexOf('class="plabel'));
   });
   test("has a zoom layer first and its own size", () => {
-    expect(svg).toMatch(/^<svg[^>]*class="priver"[^>]*viewBox="0 0 2340 1700"[^>]*><g class="pzoom">/);
+    expect(svg).toMatch(new RegExp(`^<svg[^>]*class="priver"[^>]*viewBox="0 0 2340 ${g.height}"[^>]*><g class="pzoom">`));
   });
 });
 

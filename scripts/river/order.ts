@@ -1,8 +1,8 @@
-// The river's band orders across re-solves: the order a re-solve keeps, and the order the braid
+// The river's band orders across new pins: the order a new pin keeps, and the order the braid
 // starts from.
 import type { Paradigm, Relationship } from "../../src/lib/model";
 
-// The band order a re-solve keeps: the pinned one while it lists exactly the programmes (a data
+// The band order a new pin keeps: the pinned one while it lists exactly the programmes (a data
 // change that adds or removes none), so the river keeps the order readers know; null when a
 // programme is added or removed, and the order is solved afresh.
 export function keptOrder(pinned: readonly number[], programmes: readonly number[]): number[] | null {

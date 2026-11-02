@@ -8,27 +8,41 @@
 // lights over the bands and under the labels, and fades a strand out of its bands where it is fainter. The year axis sits in the sticky
 // map head and along the area's foot, and follows the area's horizontal scroll and the zoom; ctrl+wheel (which Chromium and
 // Firefox send for a trackpad pinch), Safari's gesture events and a two-finger touch pinch zoom
-// about the pointer.
-import { LENSES, LENS_KEY, type Lens } from "../river/lens";
+// about the pointer. Pointing at either axis, or stepping along the head axis by keyboard, reads a
+// year, which a rule marks across the river and both axes; a press keeps it (the page lights the
+// programmes near their peak of generativity then, which the SVG carries).
+import { HEIGHTS, HEIGHTS_KEY, HEIGHTS_RENAMED, LENSES, LENS_KEY, riverFile, type HeightScale, type Lens } from "../river/lens";
 import { decadeTicks } from "../river/decades";
 import type { Selected } from "./selection";
 import type { DisplayState, Drawing, ViewEnv, ViewWork, ZoomControl } from "./types";
 import { applyMarks, HOVER_BACKDROP, INFLUENCE_REST, type Highlight } from "./highlight";
-import { wireMap, type MapHandlers } from "./interact";
+import { wireMap, type MapHandlers, type YearReport } from "./interact";
 import { wireTip } from "./tip";
 import { NARROW, storeChoice, storedChoice } from "./display";
 import { workLabel } from "../works";
+import { decodeNear, nearIn, type NearYears } from "../generative";
 
 export type { Lens };
 const AXIS_H = 24;
 const MAX_ZOOM = 8;
+// leaving the axis clears its year after this, as leaving a mark clears its hover (interact.ts)
+const AXIS_CLEAR = 100;
+
+// the programmes near their peak in each measured year, which the SVG carries (`data-near`), read once
+const nearCache = new WeakMap<SVGSVGElement, NearYears>();
+const nearOf = (svg: SVGSVGElement): NearYears => nearCache.get(svg) ?? nearCache.set(svg, decodeNear(svg.dataset.near ?? "")).get(svg)!;
+// the first and last measured years
+const spanOf = (svg: SVGSVGElement): readonly [number, number] => { const n = nearOf(svg); return [n.from, n.from + n.years.length - 1]; };
+// a year label on the axis keeps this far from the year shown, whose label it would touch
+const AXIS_CLEARANCE = 28;
 
 interface RiverDrawing extends Drawing {
   // the works and events, shown or hidden
   setDisplay(d: DisplayState): void;
-  // draws another reading: true once drawn, false when a later choice overtook it; rejects,
-  // leaving the drawn one, when it cannot be fetched
+  // draws another reading, or the bands in another scale of heights: true once drawn, false when a
+  // later choice overtook it; rejects, leaving the drawn one, when it cannot be fetched
   setLens(lens: Lens): Promise<boolean>;
+  setHeights(heights: HeightScale): Promise<boolean>;
   // scrolls a selected band's start, or a selected strand, into view when it is out of it; the
   // first time the river is shown, puts it where it opens
   reveal(s: Selected): void;
@@ -74,14 +88,24 @@ function marksOf(svg: SVGSVGElement) {
   return n;
 }
 
-// While a band or strand is hovered with nothing selected, the river sets everything outside the
-// hovered group further back than the other views do (the group stays as it is), so the group
-// stands out against the many bands around it
+// The river previews a hover as the selection it would be: a hovered band, influence or person
+// fades the rest by influence distance exactly as selecting it does (`Highlight.preview`), with no
+// band pressed and the hover's own network lit (which lifts its strands); the hovered or selected
+// band itself is drawn with more emphasis (`is-centre`, river.css). A year pointed at, or a work
+// hovered, lights its group and sets everything else further back than the other views do, so the
+// group stands out against the many bands around it
 const RIVER_BACKDROP = 0.4 / HOVER_BACKDROP;
 function riverHighlight(h: Highlight): Highlight {
   const selection = [...h.paradigms.values()].some((s) => s.focus) || [...h.influences.values()].some((s) => s.focus);
-  const hovering = [...h.paradigms.values()].some((s) => s.lit) || [...h.influences.values()].some((s) => s.lit);
-  if (selection || !hovering) return h;
+  if (selection) return h;
+  if (h.preview) {
+    const p = h.preview;
+    const paradigms = new Map([...p.paradigms].map(([id, s]) => { const own = h.paradigms.get(id)!; return [id, { ...s, focus: false, lit: own.lit, hovered: own.hovered, centre: own.centre }]; }));
+    const influences = new Map([...p.influences].map(([id, s]) => [id, { ...s, focus: false, lit: h.influences.get(id)!.lit }]));
+    return { ...h, paradigms, influences };
+  }
+  const hovering = h.byYear || [...h.paradigms.values()].some((s) => s.lit) || [...h.influences.values()].some((s) => s.lit);
+  if (!hovering) return h;
   const back = <S extends { opacity: number; lit: boolean }>(m: Map<number, S>) => new Map([...m].map(([id, s]) => [id, s.lit ? s : { ...s, opacity: s.opacity * RIVER_BACKDROP }]));
   return { ...h, paradigms: back(h.paradigms), influences: back(h.influences) };
 }
@@ -110,6 +134,7 @@ export function applyRiver(svg: SVGSVGElement, h: Highlight): void {
   // hovered strand, take presses
   svg.classList.toggle("has-selection", [...h.paradigms.values()].some((s) => s.focus) || [...h.influences.values()].some((s) => s.focus));
   svg.classList.toggle("hover-band", [...h.paradigms.values()].some((s) => s.hovered));
+  yearRule(svg, h.year);
   const layer = svg.querySelector<SVGGElement>(".plift")!;
   const faded = new Set<number>();
   for (const node of marks.conns) {
@@ -126,6 +151,10 @@ export function applyRiver(svg: SVGSVGElement, h: Highlight): void {
     setVar(node, "--og", String(top));
     node.classList.toggle("is-hidden", s.hidden);
     node.classList.toggle("is-lit", s.lit);
+    // a lit strand of the band a selection or hover centres on takes that band's richer colour, so it
+    // meets the band with no step where it joins it (river.css)
+    const centred = (end: string | undefined) => h.paradigms.get(Number(end))?.centre === true;
+    node.classList.toggle("is-centre", s.lit && !weak && (centred(node.dataset.source) || centred(node.dataset.target)));
     // the fade mask is drawn only while the strand fades somewhere along it
     node.classList.toggle("is-faded", a < top || own < top || b < top);
     // a weak line, shown only while lit, stays beneath the bands and blends with them; a strand's
@@ -139,6 +168,25 @@ export function applyRiver(svg: SVGSVGElement, h: Highlight): void {
     setVar(fade, "--fm", String(own / top));
     setVar(fade, "--fb", String(b / top));
   }
+}
+
+// The year pointed at on the axis, as a rule from one axis to the other, over everything and taking
+// no pointer
+function yearRule(svg: SVGSVGElement, year: number | null): void {
+  let rule = svg.querySelector<SVGLineElement>(":scope > .pyear-rule");
+  if (year === null) return void rule?.remove();
+  if (!rule) {
+    rule = document.createElementNS("http://www.w3.org/2000/svg", "line");
+    rule.setAttribute("class", "pyear-rule");
+    svg.append(rule);
+  }
+  const f = frameOf(svg), x = f.x(year).toFixed(2);
+  rule.setAttribute("x1", x);
+  rule.setAttribute("x2", x);
+  // past the drawing's margins to the area's edges, which clip it
+  rule.setAttribute("y1", String(-f.height));
+  rule.setAttribute("y2", String(2 * f.height));
+  rule.dataset.year = String(year);
 }
 
 // A work's label, written from the works data the first time it is to show: on its own hover or
@@ -164,16 +212,21 @@ function frameOf(svg: SVGSVGElement) {
   const [, , width, height] = svg.getAttribute("viewBox")!.split(" ").map(Number) as [number, number, number, number];
   const [y0, y1] = svg.dataset.years!.split(" ").map(Number) as [number, number];
   const [ml, mr] = svg.dataset.margins!.split(" ").map(Number) as [number, number];
-  return { width, height, years: [y0, y1] as const, x: (t: number) => ml + ((t - y0) * (width - ml - mr)) / (y1 - y0) };
+  const per = (width - ml - mr) / (y1 - y0);
+  return { width, height, years: [y0, y1] as const, x: (t: number) => ml + (t - y0) * per, t: (x: number) => y0 + (x - ml) / per };
 }
 
 // the SVG's top in the area's scrolled coordinates (the margin above it)
 const topOf = (area: HTMLElement, svg: SVGSVGElement) => svg.getBoundingClientRect().top - area.getBoundingClientRect().top + area.scrollTop;
 
-// the year axis at scale k: a label every ten years, kept at its own size whatever the zoom
-function axisSvg(frame: ReturnType<typeof frameOf>, k: number): string {
-  const ticks = decadeTicks(...frame.years).map((t) => `<text x="${(frame.x(t) * k).toFixed(1)}" y="16" text-anchor="middle">${t}</text>`).join("");
-  return `<svg width="${frame.width * k}" height="${AXIS_H}" aria-hidden="true">${ticks}</svg>`;
+// the year axis at scale k: a label every ten years, kept at its own size whatever the zoom, and the
+// year shown, if any, as a rule with its label, the decades' labels it would touch left out
+function axisSvg(frame: ReturnType<typeof frameOf>, k: number, year: number | null): string {
+  const at = year === null ? null : frame.x(year) * k;
+  const ticks = decadeTicks(...frame.years).filter((t) => at === null || Math.abs(frame.x(t) * k - at) >= AXIS_CLEARANCE).map((t) => `<text x="${(frame.x(t) * k).toFixed(1)}" y="16" text-anchor="middle">${t}</text>`).join("");
+  const x = at === null ? 0 : at.toFixed(1);
+  const rule = year === null ? "" : `<line class="paxis-rule" x1="${x}" x2="${x}" y1="0" y2="${AXIS_H}"/><text class="paxis-year" x="${x}" y="16" text-anchor="middle">${year}</text>`;
+  return `<svg width="${frame.width * k}" height="${AXIS_H}" aria-hidden="true">${ticks}${rule}</svg>`;
 }
 
 // Zoom by size: the area scrolls both ways, so a zoom resizes the SVG and keeps a point (the
@@ -187,9 +240,11 @@ function axisSvg(frame: ReturnType<typeof frameOf>, k: number): string {
 interface ScrollZoom extends ZoomControl {
   k(): number;
   apply(): void;
+  // redraws the axes, for the year pointed at
+  axes(): void;
   scrollTo(left: number, top: number): void;
 }
-function scrollZoom(area: HTMLElement, strips: HTMLElement[], getSvg: () => SVGSVGElement | null): ScrollZoom {
+function scrollZoom(area: HTMLElement, strips: HTMLElement[], getSvg: () => SVGSVGElement | null, yearOf: () => number | null): ScrollZoom {
   let k = 1, fitted = false;
   // where the area was scrolled while shown, which a hidden tab (no layout, no scroll) loses
   let shown = true, kept = { left: 0, top: 0 };
@@ -201,11 +256,12 @@ function scrollZoom(area: HTMLElement, strips: HTMLElement[], getSvg: () => SVGS
   };
   // the SVG's left edge in the area's scrolled coordinates (above zero while it keeps to the right)
   const leftOf = (svg: SVGSVGElement) => svg.getBoundingClientRect().left - area.getBoundingClientRect().left + area.scrollLeft;
+  // each axis is moved to the SVG's left edge on screen, whatever its strip's own left
   const follow = () => {
-    const svg = getSvg(), left = svg ? leftOf(svg) : 0;
+    const svg = getSvg(), left = svg ? svg.getBoundingClientRect().left : 0;
     for (const strip of strips) {
       const axis = strip.querySelector("svg");
-      if (axis) axis.style.transform = `translateX(${left - area.scrollLeft}px)`;
+      if (axis) axis.style.transform = `translateX(${left - strip.getBoundingClientRect().left}px)`;
     }
     if (shown) kept = { left: area.scrollLeft, top: area.scrollTop };
   };
@@ -216,6 +272,12 @@ function scrollZoom(area: HTMLElement, strips: HTMLElement[], getSvg: () => SVGS
     follow();
     if (area.clientWidth > 0) kept = { left: area.scrollLeft, top: area.scrollTop };
   };
+  const axes = () => {
+    const svg = getSvg();
+    if (!svg) return;
+    for (const strip of strips) strip.innerHTML = axisSvg(frameOf(svg), k, yearOf());
+    follow();
+  };
   const apply = () => {
     const svg = getSvg();
     if (!svg) return;
@@ -223,8 +285,7 @@ function scrollZoom(area: HTMLElement, strips: HTMLElement[], getSvg: () => SVGS
     // the size as a style, over the stylesheet's automatic width and height
     svg.style.width = `${f.width * k}px`;
     svg.style.height = `${f.height * k}px`;
-    for (const strip of strips) strip.innerHTML = axisSvg(f, k);
-    follow();
+    axes();
   };
   const at = (next: number, clientX?: number, clientY?: number) => {
     const svg = getSvg();
@@ -309,10 +370,76 @@ function scrollZoom(area: HTMLElement, strips: HTMLElement[], getSvg: () => SVGS
     if (!pinch && g.scale > 0) at(gesture * g.scale, g.clientX, g.clientY);
   });
   area.addEventListener("gestureend", (e) => { e.preventDefault(); gesturing = false; });
-  return { zoomBy: (f) => at(k * f), reset: () => fit(), k: () => k, apply, scrollTo };
+  return { zoomBy: (f) => at(k * f), reset: () => fit(), k: () => k, apply, axes, scrollTo };
 }
 
-async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string, lens: Lens, handlers: MapHandlers, works: ViewWork[], arrived: Promise<void>): Promise<RiverDrawing> {
+// Pointing at a year axis reads the year under the pointer (the nearest whole year on the river's
+// time axis, wherever it is scrolled and zoomed) and reports it with the programmes near their peak
+// then, which the SVG carries (`data-near`); leaving the axis reports null after AXIS_CLEAR, so
+// passing from one axis to the other or onto a band does not drop to rest between. A touch has no
+// hover, so one moving over the axis (a scroll) reads nothing; a press, or a tap, keeps the year or
+// lets go of the one kept. The head axis is a slider for the keyboard (`help` says how): the arrow
+// keys step and keep a year (with Shift ten) from the year shown (`current`), or from the year in the
+// middle of the view, Home and End the measured ends, and Escape lets go (the page's own Escape);
+// `reveal` scrolls a year stepped to into view
+function wireAxes(area: HTMLElement, strips: HTMLElement[], getSvg: () => SVGSVGElement | null, k: () => number, current: () => number | null, reveal: (year: number) => void, onYear: NonNullable<MapHandlers["onYear"]>): void {
+  let clearing = 0, shown: number | null = null, downType = "mouse";
+  const rows = (year: number | null) => {
+    const svg = getSvg();
+    return year === null || !svg ? [] : nearIn(nearOf(svg), year);
+  };
+  const yearAt = (clientX: number, strip: HTMLElement): number | null => {
+    const svg = getSvg(), axis = strip.querySelector("svg");
+    if (!svg || !axis) return null;
+    const f = frameOf(svg), year = Math.round(f.t((clientX - axis.getBoundingClientRect().left) / k()));
+    return year >= f.years[0] && year <= f.years[1] ? year : null;
+  };
+  const report = (year: number | null, how?: YearReport) => {
+    clearTimeout(clearing);
+    if (!how && year === shown) return;
+    shown = how?.hover === false ? null : year;
+    onYear(year, rows(year), how);
+  };
+  for (const strip of strips) {
+    strip.addEventListener("pointerdown", (e) => (downType = e.pointerType));
+    strip.addEventListener("pointermove", (e) => e.pointerType !== "touch" && report(yearAt(e.clientX, strip)));
+    strip.addEventListener("pointerleave", (e) => {
+      if (e.pointerType === "touch") return;
+      clearTimeout(clearing);
+      clearing = window.setTimeout(() => report(null), AXIS_CLEAR);
+    });
+    strip.addEventListener("click", (e) => {
+      const year = yearAt(e.clientX, strip);
+      if (year !== null) report(year, downType === "touch" ? { keep: "toggle", hover: false } : { keep: "toggle" });
+    });
+  }
+  const head = strips[0]!;
+  head.tabIndex = 0;
+  head.removeAttribute("aria-hidden");
+  head.setAttribute("role", "slider");
+  head.setAttribute("aria-label", "Year");
+  const help = document.createElement("span");
+  help.id = "river-axis-help";
+  help.className = "sr-only";
+  help.textContent = "The arrow keys step a year, with Shift ten, and Home and End go to the first and last measured; each year lights the programmes near their own peak of generativity then, and Escape lets it go.";
+  head.after(help);
+  head.setAttribute("aria-describedby", help.id);
+  head.addEventListener("keydown", (e) => {
+    const svg = getSvg();
+    if (!svg) return;
+    const step = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+    if (!step && e.key !== "Home" && e.key !== "End") return;
+    e.preventDefault();
+    const [first, last] = spanOf(svg), now = current();
+    const middle = Math.round(frameOf(svg).t((area.getBoundingClientRect().left + area.clientWidth / 2 - svg.getBoundingClientRect().left) / k()));
+    const clamp = (y: number) => Math.min(last, Math.max(first, y));
+    const year = e.key === "Home" ? first : e.key === "End" ? last : now === null ? clamp(middle) : clamp(now + step * (e.shiftKey ? 10 : 1));
+    reveal(year);
+    report(year, { keep: "set", hover: false });
+  });
+}
+
+async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string, lens: Lens, heights: HeightScale, handlers: MapHandlers, works: ViewWork[], arrived: Promise<void>): Promise<RiverDrawing> {
   let svg: SVGSVGElement | null = null;
   let worksOn = true;
   let last: Highlight | null = null;
@@ -325,18 +452,26 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
   });
   let request = 0;
   let zoom: ScrollZoom | null = null;
-  // only the latest request draws; one that fails leaves the drawn reading as it was
-  const insert = async (l: Lens): Promise<boolean> => {
+  // the reading and the heights last asked for; only the latest request draws, both as asked for
+  // then, and stores them when they were chosen (the first drawing stores nothing); one that fails
+  // leaves the drawn river as it was and asks for it again, so a later choice starts from what is drawn
+  const wanted = { lens, heights };
+  const insert = async (chosen = true): Promise<boolean> => {
     const mine = ++request;
+    const { lens: l, heights: s } = wanted, file = riverFile(l, s);
     area.dataset.ready = "false";
     let text: string;
     try {
-      const res = await fetch(`${base}/timeline/${l}.svg`);
-      if (!res.ok) throw new Error(`river ${l}: ${res.status}`);
+      const res = await fetch(`${base}/timeline/${file}.svg`);
+      if (!res.ok) throw new Error(`river ${file}: ${res.status}`);
       text = await res.text();
     } catch (e) {
       if (mine !== request) return false;
-      if (svg) area.dataset.ready = "true";
+      if (svg) {
+        area.dataset.ready = "true";
+        wanted.lens = area.dataset.lens as Lens;
+        wanted.heights = area.dataset.heights as HeightScale;
+      }
       throw e;
     }
     if (mine !== request) return false;
@@ -345,11 +480,24 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     const focused = active && area.contains(active) ? active.closest<SVGGElement>(".pbar[tabindex]")?.dataset.id : undefined;
     area.innerHTML = text;
     svg = area.querySelector<SVGSVGElement>("svg.priver")!;
+    const [first, lastYear] = spanOf(svg);
+    strips[0]!.setAttribute("aria-valuemin", String(first));
+    strips[0]!.setAttribute("aria-valuemax", String(lastYear));
     // the area's zoom, pointer and tooltip listeners, attached once, with the first drawing
     if (!zoom) {
-      zoom = scrollZoom(area, strips, () => svg);
+      zoom = scrollZoom(area, strips, () => svg, () => last?.year ?? null);
       wireMap(area, handlers);
       wireTip(area, workMap);
+      const z = zoom;
+      // a year's place across the area's view, in pixels from its left edge, and a year stepped to by
+      // the keyboard scrolled into the middle of the area when out of view
+      const xIn = (s: SVGSVGElement, year: number) => s.getBoundingClientRect().left + frameOf(s).x(year) * z.k() - area.getBoundingClientRect().left;
+      const reveal = (year: number) => {
+        if (!svg) return;
+        const x = xIn(svg, year);
+        if (x < 0 || x > area.clientWidth) z.scrollTo(area.scrollLeft + x - area.clientWidth / 2, area.scrollTop);
+      };
+      if (handlers.onYear) wireAxes(area, strips, () => svg, () => z.k(), () => last?.year ?? null, reveal, handlers.onYear);
     }
     svg.classList.toggle("works-on", worksOn);
     zoom.apply();
@@ -359,10 +507,15 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     }
     if (focused) svg.querySelector<SVGGElement>(`.pbar[data-id="${focused}"][tabindex]`)?.focus({ preventScroll: true });
     area.dataset.lens = l;
+    area.dataset.heights = s;
     area.dataset.ready = "true";
+    if (chosen) {
+      storeChoice(LENS_KEY, l);
+      storeChoice(HEIGHTS_KEY, s);
+    }
     return true;
   };
-  await insert(lens);
+  await insert(false);
   const drawn = zoom!;
   // the point a selection shows, in the area's scrolled coordinates, and how far across the view
   // it should sit; null when the river does not draw it
@@ -404,12 +557,31 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
   };
   return {
     apply(h) {
+      const moved = h.year !== (last?.year ?? null);
       last = h;
       if (!svg) return;
       applyRiver(svg, riverHighlight(h));
       labelWorks(svg, workMap);
+      if (moved) drawn.axes();
+      // the slider's value is the year shown, however it came: pointed at, kept or stepped
+      const head = strips[0]!;
+      if (h.year === null) {
+        head.removeAttribute("aria-valuenow");
+        head.removeAttribute("aria-valuetext");
+      } else {
+        const n = nearIn(nearOf(svg), h.year).filter((r) => !h.paradigms.get(r.id)?.hidden).length;
+        head.setAttribute("aria-valuenow", String(h.year));
+        head.setAttribute("aria-valuetext", `${h.year}, ${n === 0 ? "no programme" : n === 1 ? "one programme" : `${n} programmes`} near ${n === 1 ? "its" : "their"} peak`);
+      }
     },
-    setLens: insert,
+    setLens(l) {
+      wanted.lens = l;
+      return insert();
+    },
+    setHeights(s) {
+      wanted.heights = s;
+      return insert();
+    },
     setDisplay(d) {
       worksOn = d.works;
       svg?.classList.toggle("works-on", worksOn);
@@ -424,27 +596,40 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
   };
 }
 
-// The reading last chosen, kept in local storage
+// The reading and the heights last chosen, kept in local storage
 const storedLens = (): Lens => storedChoice(LENS_KEY, LENSES);
+// (a value an older page stored is stored as the one it became, once)
+const storedHeights = (): HeightScale => {
+  try {
+    const old = localStorage.getItem(HEIGHTS_KEY), renamed = old !== null && Object.hasOwn(HEIGHTS_RENAMED, old) ? HEIGHTS_RENAMED[old] : undefined;
+    if (renamed) storeChoice(HEIGHTS_KEY, renamed);
+  } catch {
+    // blocked storage: the default
+  }
+  return storedChoice(HEIGHTS_KEY, HEIGHTS);
+};
 
-// The river once drawn, which the reading switch redraws
+// The river once drawn, which the reading and heights switches redraw
 let river: RiverDrawing | undefined;
 let lensWired = false;
 
-// The reading switch's radios, set from storage and wired once for the page: before the river
-// loads, a choice is stored for the load; after, it is drawn and stored once drawn, and a reading
-// that cannot be fetched leaves the drawn one and its radio
-function wireLens(boxes: HTMLInputElement[], area: HTMLElement): void {
+// Both choices' radios set from what the river draws: a choice that cannot be fetched draws nothing,
+// and a request it overtook draws nothing either, so after a failure both groups read the drawing
+let resyncChoices = (): void => {};
+
+// A choice's radios (the reading's, the heights'), set from storage and wired once for the page:
+// before the river loads, a choice is stored for the load; after, it is drawn and stored once drawn
+// (the river stores what it draws), and one that cannot be fetched leaves the drawn river and both
+// groups of radios as they draw it
+function wireChoice<T extends string>(boxes: HTMLInputElement[], key: string, stored: () => T, draw: (r: RiverDrawing, v: T) => Promise<boolean>): void {
   for (const box of boxes) {
-    box.checked = box.value === storedLens();
+    box.checked = box.value === stored();
     box.addEventListener("change", () => {
       if (!box.checked) return;
-      const lens = box.value as Lens;
-      const store = () => storeChoice(LENS_KEY, lens);
-      if (!river) return store();
-      river.setLens(lens).then((drawn) => drawn && store(), (e: unknown) => {
+      if (!river) return storeChoice(key, box.value);
+      draw(river, box.value as T).catch((e: unknown) => {
         console.error(e);
-        for (const b of boxes) b.checked = b.value === area.dataset.lens;
+        resyncChoices();
       });
     });
   }
@@ -455,7 +640,15 @@ function wireLens(boxes: HTMLInputElement[], area: HTMLElement): void {
 export async function mountRiver(env: ViewEnv): Promise<RiverDrawing> {
   const area = env.surface;
   const boxes = [...document.querySelectorAll<HTMLInputElement>('input[name="riverLens"]')];
-  if (!lensWired) wireLens(boxes, area);
+  const scales = [...document.querySelectorAll<HTMLInputElement>('input[name="riverHeights"]')];
+  if (!lensWired) {
+    wireChoice(boxes, LENS_KEY, storedLens, (r, v: Lens) => r.setLens(v));
+    wireChoice(scales, HEIGHTS_KEY, storedHeights, (r, v: HeightScale) => r.setHeights(v));
+  }
+  resyncChoices = () => {
+    for (const b of boxes) b.checked = b.value === area.dataset.lens;
+    for (const b of scales) b.checked = b.value === area.dataset.heights;
+  };
   lensWired = true;
   // the year axis twice: in the sticky map head (the registry's strip) and along the area's foot
   // (kept from an earlier attempt whose fetch failed, so a retry adds no second one)
@@ -466,9 +659,10 @@ export async function mountRiver(env: ViewEnv): Promise<RiverDrawing> {
     foot.setAttribute("aria-hidden", "true");
     area.after(foot);
   }
-  river = await loadRiver(area, [env.strip!, foot], env.base, storedLens(), env.handlers, env.data.works, env.details.ready);
-  // a reading chosen while the river loaded is drawn now
-  const chosen = boxes.find((b) => b.checked);
+  river = await loadRiver(area, [env.strip!, foot], env.base, storedLens(), storedHeights(), env.handlers, env.data.works, env.details.ready);
+  // a reading or heights chosen while the river loaded are drawn now
+  const chosen = boxes.find((b) => b.checked), scale = scales.find((b) => b.checked);
   if (chosen && chosen.value !== area.dataset.lens) chosen.dispatchEvent(new Event("change"));
+  if (scale && scale.value !== area.dataset.heights) scale.dispatchEvent(new Event("change"));
   return river;
 }

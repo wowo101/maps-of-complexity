@@ -19,7 +19,7 @@ export function riverData(model: Model): { programmes: Paradigm[]; relationships
   return { programmes, relationships: model.relationships.filter((r) => isProg.has(r.source.id) && isProg.has(r.target.id) && r.year !== undefined) };
 }
 
-// the years a strand flies before it merges, by default; the solve's first order lengthens a
+// the years a strand flies before it merges, by default; the pin's first order lengthens a
 // founder's with its distance from its target (scripts/river/solve.ts)
 const defaultFlight = (_r: Relationship, founding: boolean) => (founding ? RIVER.founderFlight : RIVER.before + RIVER.after);
 

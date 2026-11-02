@@ -1,5 +1,11 @@
 # The river as a view of the site: design
 
+**The layout solve this record describes is retired.** No quadratic programme lays the bands out:
+both drawings stack them in the pinned band order, and `pnpm river-pin` makes the pin (the band
+order, the strands' splits, the scale and the middle line the stack to scale is centred on);
+`WORK/river/README.md` and `CLAUDE.md` describe the river as it is. The record below is otherwise
+as written.
+
 **Status: the design the river was built to on 2026-10-14, as `src/lib/river/`,
 `src/lib/view/river.ts` and `scripts/river-solve.ts`. The river (the Timeline to readers) has grown
 since: it is the site's first view, with 50 programmes, works and events on the bands and weak

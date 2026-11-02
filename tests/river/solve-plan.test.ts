@@ -7,14 +7,14 @@ import relationshipsJson from "../../src/data/relationships.json";
 import peopleJson from "../../src/data/people.json";
 import worksJson from "../../src/data/works.json";
 
-// The braid and the lane search on the real data with short anneals; the QP is not run
+// The braid and the lane search on the real data with short anneals
 const steps: SolveSteps = { braid: 3000, lanes: 3000 };
 const splits = (plan: ReturnType<typeof planRiver>) => plan.prepared.built.strands.map((s) => [s.r.id, s.split]);
 
 beforeAll(() => { vi.spyOn(console, "log").mockImplementation(() => {}); });
 
-describe("the river's solve before the QP", () => {
-  test("after a fresh order, a re-solve of unchanged data keeps the order and every split", () => {
+describe("the river's pin: its band order and splits", () => {
+  test("after a fresh order, a new pin of unchanged data keeps the order and every split", () => {
     // Complexity Sociology turned discipline: a programme removed, so the order is searched afresh
     const gone = 49;
     const model = buildModel({ paradigms: paradigmsJson.map((p) => (p.id === gone ? { ...p, kind: "discipline" } : p)), relationships: relationshipsJson, works: worksJson, people: peopleJson });

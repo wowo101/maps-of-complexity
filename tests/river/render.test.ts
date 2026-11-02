@@ -2,13 +2,27 @@
 // label-thick, no strand end off its band, no body window cut; the rest pinned by a snapshot
 import { describe, expect, test } from "vitest";
 import { loadModel } from "../../src/lib/model";
-import { RIVER, xOf, type Lens } from "../../src/lib/river/config";
+import { RIVER, xOf, yearAt } from "../../src/lib/river/config";
 import { renderRiver } from "../../src/lib/river/render";
+import { RIVER_FILES } from "../../src/lib/river/lens";
 
-describe.each(["shade", "halo"] as Lens[])("the %s reading", (lens) => {
-  const g = renderRiver(lens), a = g.audit;
+describe.each(RIVER_FILES)("the $file reading", ({ lens, heights }) => {
+  const g = renderRiver(lens, undefined, { heights }), a = g.audit;
   test("passes the audit", () => {
     expect({ gaps: a.gaps, unlabelled: a.unlabelled, thin: a.thin, offEdge: a.offEdge, cutByBox: a.cutByBox }).toEqual({ gaps: 0, unlabelled: [], thin: [], offEdge: 0, cutByBox: 0 });
+  });
+  // every name fits across its band, wherever it runs: a stacked band's half is taken straight up and
+  // down, so across a sloping stretch it is that times the cosine of the slope
+  test("every name is no thicker than its band across it", () => {
+    const over = g.bands.flatMap((b) => {
+      const d = g.debug.bandAt(b.id), line = d.line;
+      return g.debug.labelsAt(b.id).flatMap((span) => span.pts.filter(([x]) => {
+        const k2 = line.findIndex(([lx]) => lx >= x), a = line[Math.max(0, k2 - 1)]!, c = line[Math.min(line.length - 1, k2 + 1)]!;
+        const cos = Math.cos(Math.atan2(c[1] - a[1], c[0] - a[0]));
+        return 2 * d.half(Math.min(yearAt(x), RIVER.years[1])) * cos < span.size - 0.01;
+      }).map(([x]) => `${b.name} at ${yearAt(x).toFixed(0)}`));
+    });
+    expect([...new Set(over)]).toEqual([]);
   });
   test("keeps its measured geometry", () => {
     expect({ ...a, closest: Number(a.closest.toFixed(1)) }).toMatchSnapshot();
@@ -28,11 +42,13 @@ describe.each(["shade", "halo"] as Lens[])("the %s reading", (lens) => {
   });
   // an influence of strength 6 and up is a strand unless it has no room: to leave its source (it
   // would have to split before its source's start plus `dwell`), or to cross the gap between
-  // neighbours too close for it (render.ts). Today two have none: Chaos Theory (1975) founds Dynamical
-  // Disease & Physiological Complexity two years after its own start (235), and Resilience Thinking
-  // and Planetary Boundaries & Tipping Points (106) are neighbours too close to cross
+  // neighbours too close for it (render.ts), on each file's own geometry: Chaos Theory (1975) founds
+  // Dynamical Disease & Physiological Complexity two years after its own start (235) in both heights,
+  // and the neighbours packed closest, Chaos Theory → Complexity Science (5) and Resilience
+  // Thinking → Planetary Boundaries & Tipping Points (106) in Readable, Commons & Polycentric
+  // Governance → Resilience Thinking (151) to scale
   test("an influence of strength 6 and up is drawn as a weak line only where it has no room", () => {
     const model = loadModel(), strong = new Set(model.relationships.filter((r) => r.strength >= RIVER.threshold).map((r) => r.id));
-    expect(g.weak.filter((w) => strong.has(w.id)).map((w) => w.id)).toEqual([106, 235]);
+    expect(g.weak.filter((w) => strong.has(w.id)).map((w) => w.id)).toEqual({ total: [5, 106, 235], scale: [151, 235] }[heights]);
   });
 });

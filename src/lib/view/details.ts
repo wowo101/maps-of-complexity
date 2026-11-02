@@ -6,6 +6,7 @@ import { citationNode } from "./cite";
 import type { ViewContext, ViewData, ViewParadigm, ViewPerson, ViewRelationship, ViewWork } from "./types";
 import { viewSpec, type ViewKind } from "./registry";
 import { linkPhrase, typeLabel } from "./words";
+import { NEAR_PEAK, type NearPeak } from "../generative";
 
 export function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string): HTMLElementTagNameMap[K] {
   const e = document.createElement(tag);
@@ -195,6 +196,31 @@ export function relationshipDetails(ctx: ViewContext, r: ViewRelationship): Docu
   }
   f.append(el("h3", undefined, "Read about either"), ul);
   return f;
+}
+
+// A year pointed at on the river's axis: the programmes near their own peak of generativity then,
+// strongest first, each with its share of that peak
+export function yearDetails(ctx: ViewContext, year: number, rows: readonly NearPeak[]): DocumentFragment {
+  const f = document.createDocumentFragment();
+  f.append(el("p", "panel-cat", "Generativity"), el("h2", undefined, String(year)), el("p", "panel-years", yearSentence(year, rows)));
+  if (rows.length) {
+    const ul = el("ul", "panel-links panel-year");
+    ul.append(...rows.map((r) => yearItem(ctx, r)));
+    f.append(ul);
+  }
+  return f;
+}
+
+function yearSentence(year: number, rows: readonly NearPeak[]): string {
+  const share = `${Math.round(NEAR_PEAK * 100)} %`, n = rows.length;
+  if (!n) return `No programme is at ${share} or more of its own peak generativity in ${year}.`;
+  return `${n === 1 ? "One programme is" : `${n} programmes are`} at ${share} or more of ${n === 1 ? "its" : "their"} own peak generativity in ${year}, strongest first.`;
+}
+
+function yearItem(ctx: ViewContext, r: NearPeak): HTMLLIElement {
+  const li = el("li");
+  li.append(linkButton(ctx.paradigms.get(r.id)!, `${r.pct} %`));
+  return li;
 }
 
 function keyItem(svgMarkup: string, text: string): HTMLLIElement {

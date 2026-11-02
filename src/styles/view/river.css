@@ -6,15 +6,19 @@
 /* a river narrower than its area (zoomed out to the whole of it) keeps to the area's right edge */
 .map .river svg { display: block; width: auto; height: auto; margin: 40px 0 16px auto; max-width: none; overflow: visible; touch-action: pan-y; }
 /* The year axis, in the sticky map head, clipped to the river's width and moved with its
-   horizontal scroll by river.ts */
-.river-axis-strip { height: 24px; margin-left: var(--inset); overflow: hidden; pointer-events: none; background: var(--bg); border-bottom: 1px solid var(--line); }
+   horizontal scroll by river.ts; pointing at it reads a year */
+.river-axis-strip { height: 24px; margin-left: var(--inset); overflow: hidden; cursor: crosshair; background: var(--bg); border-bottom: 1px solid var(--line); }
 .river-axis-strip svg { display: block; overflow: visible; }
 .river-axis-strip text { font-family: var(--sans); font-size: 11px; fill: var(--fg-3); }
 /* the same axis along the foot of the river's area, below its scrolling box, so the years stay in
    view at the bottom too (river.ts writes and moves both) */
-.river-axis-foot { height: 24px; margin-left: var(--inset); overflow: hidden; pointer-events: none; background: var(--bg); border-top: 1px solid var(--line); }
+.river-axis-foot { height: 24px; margin-left: var(--inset); overflow: hidden; cursor: crosshair; background: var(--bg); border-top: 1px solid var(--line); }
 .river-axis-foot svg { display: block; overflow: visible; }
 .river-axis-foot text { font-family: var(--sans); font-size: 11px; fill: var(--fg-3); }
+/* the year pointed at: a rule through both axes and the river, its label over the decades' */
+.river-axis-strip .paxis-rule, .river-axis-foot .paxis-rule { stroke: var(--fg); stroke-opacity: 0.5; }
+.river-axis-strip .paxis-year, .river-axis-foot .paxis-year { fill: var(--fg); font-weight: 600; paint-order: stroke; stroke: var(--bg); stroke-width: 6px; stroke-linejoin: round; }
+.priver .pyear-rule { stroke: var(--fg); stroke-opacity: 0.5; stroke-width: 1px; vector-effect: non-scaling-stroke; pointer-events: none; }
 
 /* Bands follow the highlight through --o; a strand's group through --og, the strongest of its own
    opacity (0.72 at rest is full) and its two bands', which its fade mask (river.ts) scales down
@@ -22,6 +26,13 @@
    fade: every frame of a fade repaints the river with its masks (a 0.15 s fade measured three
    times the raster work and five times the main thread's of drawing the change once) */
 .priver .pbar { opacity: var(--o, 1); cursor: pointer; }
+/* the band a selection or a hover centres on (highlight.ts) stands out from its group: its body's
+   colour richer, and in shape and shade opaque; with the halo the body keeps its pale halo's opacity
+   and the core is left as it is, so the two stay apart and the names over the core keep their
+   contrast (a richer core took one name in the dark theme from 3.3:1 to 2.8:1); its lifted strands
+   take the same filter, so they meet the band with no step (river.ts) */
+.priver .pbar.is-centre > .pbody, .priver .plift .pconn.is-centre { filter: saturate(1.4) contrast(1.05); }
+.priver[data-lens="shade"] .pbar.is-centre > .pbody { opacity: 1; }
 .priver .pconn { opacity: var(--og, 1); cursor: pointer; }
 /* a lit strand comes forward over the bands (river.ts lifts it) in the colours it has at rest,
    which its bands have where it joins them */
