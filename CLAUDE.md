@@ -54,6 +54,7 @@ pnpm river-index                  # src/data/importance.json from WORK/importanc
 pnpm river-pin [--reorder] [--perm=f] [--out=f]  # the river's pin (band order, splits, scale, middle line) into src/lib/river/pinned.json, keeping the band order while the programmes are the same; ~50 s (~2.5 min with a fresh order)
 pnpm river-lanes [--perm=f] [--search [--from=f] [--seeds=…] [--legacy]]  # the river's band order scored on the lane objective, and the lane search run; ~25 CPU-s an anneal
 pnpm palette                      # prints the dark palette derived from the light one
+node scripts/favicon.mjs          # public/apple-touch-icon.png (180 px, light) from public/favicon.svg, the river's bands fanning from a thread, whose colours follow the system scheme; rerun after editing the SVG
 node scripts/method-shots.mjs [url]  # the method page's screenshot details, both themes, as WebP in public/method/ (needs Python 3 with Pillow); retake after a visible change
 pnpm wikipedia                    # Wikipedia candidates for new names; queries Wikipedia, its User-Agent naming the site URL: ask first
 ```
