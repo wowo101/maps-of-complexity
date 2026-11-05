@@ -252,19 +252,13 @@ function keyItem(svgMarkup: string, text: string): HTMLLIElement {
   return li;
 }
 
-// The panel while nothing is selected or hovered: a key for the view and a few starts
-export function emptyPanel(ctx: ViewContext, view: ViewKind, starts: number[]): HTMLElement {
+// The panel while nothing is selected or hovered: a key for the view and how to use it
+export function emptyPanel(ctx: ViewContext, view: ViewKind): HTMLElement {
   const spec = viewSpec(view);
   const wrap = el("div", "panel-empty");
   wrap.append(el("h2", undefined, spec.heading), el("p", "panel-intro", spec.intro(ctx.data.paradigms.length, ctx.data.relationships.length, ctx.data)));
   const key = el("ul", "key");
   for (const [svg, text] of spec.keys(categoryVar("Complex Systems"))) key.append(keyItem(svg, text));
   wrap.append(key, el("p", undefined, spec.how));
-  const row = el("div", "starts");
-  for (const id of starts) {
-    const p = ctx.paradigms.get(id);
-    if (p) row.append(selectButton(p.name, `p${p.id}`));
-  }
-  wrap.append(row);
   return wrap;
 }

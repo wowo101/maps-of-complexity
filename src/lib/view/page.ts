@@ -166,7 +166,7 @@ function renderPanel(reason: "hover" | "select"): void {
       actions.append(selectButton(`Clear ${pinnedYear}`, "year"));
       panel.append(actions);
     }
-  } else panel.append(emptyPanel(ctx, views.current, [1, 7, 18]));
+  } else panel.append(emptyPanel(ctx, views.current));
   if (reason === "select" && focusInside) {
     const heading = panel.querySelector<HTMLElement>("h2");
     if (heading) {

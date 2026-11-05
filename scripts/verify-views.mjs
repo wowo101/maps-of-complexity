@@ -185,9 +185,12 @@ await page.click('.view-switch [data-view="river"]');
 await page.click('.view-switch [data-view="network"]');
 check("switching away and back keeps one canvas", (await page.locator("#space canvas").count()) === 1, await page.locator("#space canvas").count());
 
-// Select from the panel, carry to the river and back
-await page.click('#panel .starts button[data-select="p7"]');
-check("panel start selects in the network", hash(page) === "#network/p7", hash(page));
+// The empty panel offers no buttons; select by the hash, carry to the river and back
+const emptyButtons = await page.locator("#panel .panel-empty button").count();
+check("the empty panel offers no buttons", emptyButtons === 0 && (await page.locator("#panel .panel-empty").count()) === 1, emptyButtons);
+await page.evaluate(() => (location.hash = "#network/p7"));
+await page.waitForFunction((name) => document.querySelector("#panel h2")?.textContent === name, p7.name, { timeout: 3000 }).catch(() => {});
+check("a hash selects in the network", hash(page) === "#network/p7", hash(page));
 check("network selection reads in the panel", (await page.textContent("#panel h2")) === p7.name, await page.textContent("#panel h2"));
 await page.click('.view-switch [data-view="river"]');
 check("hash is #p7 after switching to the river", hash(page) === "#p7", hash(page));
@@ -197,7 +200,7 @@ await page.keyboard.press("Escape");
 check("Escape clears in the network", hash(page) === "#network", hash(page));
 
 // Sweep the canvas until the panel previews a node. Hover previews leave the panel
-// alone while it has focus, so the focus left there by the start button goes first.
+// alone while it has focus, so any focus left there goes first.
 await page.evaluate(() => document.activeElement?.blur());
 const cbox = await page.locator("#space canvas").boundingBox();
 // The sweep runs on whole pixels: a click event reports whole-pixel coordinates, so a hover at a half
@@ -2839,10 +2842,10 @@ await darkCtx.close();
       "Generativity: how much new work of note the programme produces – its own work among the most cited in its field – and when its key works appeared. On the works scale: its core top works.",
       "The programme’s peak years, shaded. Ticks below the line mark its first and last year.",
       "In a selected panel: a paper or book (circle), event (ring) or software (square) in the year it appeared. Hover it for the reference.",
-      "Hover a panel to see that year in every panel and to read about the programme here. Click a panel to keep it selected and show its works and events; click it again, or anywhere off the panels, to clear it. From the keyboard, Tab to a panel: Enter selects it and the arrow keys read a year (Shift by ten, Home and End the first and last). Under “Show”, choose each line relative to its own peak, or all works and core top works per million in the programme’s fields, on a square-root axis. Group, sort and fit the panels with the tools above. Or start with one of these:",
+      "Hover a panel to see that year in every panel and to read about the programme here. Click a panel to keep it selected and show its works and events; click it again, or anywhere off the panels, to clear it. From the keyboard, Tab to a panel: Enter selects it and the arrow keys read a year (Shift by ten, Home and End the first and last). Under “Show”, choose each line relative to its own peak, or all works and core top works per million in the programme’s fields, on a square-root axis. Group, sort and fit the panels with the tools above.",
     ];
     const missing = want.filter((w) => !text.includes(w));
-    return [missing.length === 0 && !/share of the field|In rows|enlarge|faint/.test(text), missing];
+    return [missing.length === 0 && !/share of the field|In rows|enlarge|faint|Or start/.test(text), missing];
   });
   await step("the scale switch and the group, fit and sort selects show in the Lifecycles view and in no other", async () => {
     const shown = async () => {

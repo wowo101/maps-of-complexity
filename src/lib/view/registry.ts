@@ -67,7 +67,7 @@ export const VIEW_SPECS = [
       [`<svg viewBox="0 0 56 22"><path d="M6 11 L50 11" stroke="${c}" stroke-width="1.4"/><circle cx="6" cy="11" r="3" fill="${c}"/></svg>`, "A thread from a work that predates the programme, which later built on it."],
       [`<svg viewBox="0 0 56 22"><rect x="2" y="5" width="52" height="12" rx="6" fill="${c}" fill-opacity=".45"/><circle cx="14" cy="9" r="3.2" fill="currentColor"/><circle cx="28" cy="14" r="3.2" fill="var(--bg)" stroke="currentColor" stroke-width="1.4"/><rect x="38.8" y="7.8" width="6.4" height="6.4" fill="currentColor"/></svg>`, "A paper or book (circle), event (ring) or software (square) in a programme, leaning towards the programmes it also shaped. Hover it for the reference."],
     ],
-    how: "Zoom in with the buttons, ctrl+wheel or a pinch to read the labels, and scroll along the timeline; “Fit” makes it as wide as the window. Hover a band to preview it here and select it to keep it and trace its lineage. Point at the years above or below the timeline to light the programmes near their peak of generativity then, and press to keep the year. Or start with one of these:",
+    how: "Zoom in with the buttons, ctrl+wheel or a pinch to read the labels, and scroll along the timeline; “Fit” makes it as wide as the window. Hover a band to preview it here and select it to keep it and trace its lineage. Point at the years above or below the timeline to light the programmes near their peak of generativity then, and press to keep the year.",
   },
   {
     kind: "network",
@@ -96,7 +96,7 @@ export const VIEW_SPECS = [
       [`<svg viewBox="0 0 56 22"><path d="M4 5 L52 10 L52 12 L4 17 Z" fill="${c}" fill-opacity=".8"/><ellipse cx="4" cy="11" rx="1.6" ry="6" fill="${c}"/></svg>`, "An influence, wide where it leaves a paradigm and narrowing towards the one it fed."],
       [`<svg viewBox="0 0 56 22"><circle cx="10" cy="11" r="2.5" fill="var(--fg-3)"/><circle cx="24" cy="11" r="4" fill="var(--fg-2)"/><circle cx="42" cy="11" r="7" fill="var(--fg)"/></svg>`, "A person who contributed to a paradigm; larger and darker the more paradigms they worked in. Hover a paradigm to see all of its people."],
     ],
-    how: "Drag to orbit; ctrl+wheel or the buttons zoom; “Fit” returns to the start. Hover a sphere to preview it here and select it to keep it and trace its lineage. This view needs a pointer; the links in this panel, the timeline and the lifecycles work from the keyboard. Or start with one of these:",
+    how: "Drag to orbit; ctrl+wheel or the buttons zoom; “Fit” returns to the start. Hover a sphere to preview it here and select it to keep it and trace its lineage. This view needs a pointer; the timeline and the lifecycles work from the keyboard, as do the links in a paradigm’s panel.",
   },
   {
     kind: "lifecycles",
@@ -115,7 +115,7 @@ export const VIEW_SPECS = [
       [`<svg viewBox="0 0 56 22"><rect x="18" y="2" width="22" height="15" fill="var(--lc-band)"/><path d="M2 17 L54 17" stroke="var(--line-2)"/><path d="M10 17 V21 M46 17 V21" stroke="var(--fg-2)" stroke-width="1.5"/></svg>`, "The programme’s peak years, shaded. Ticks below the line mark its first and last year."],
       [`<svg viewBox="0 0 56 22"><circle cx="14" cy="11" r="3.2" fill="currentColor"/><circle cx="28" cy="11" r="3.2" fill="var(--bg)" stroke="currentColor" stroke-width="1.4"/><rect x="38.8" y="7.8" width="6.4" height="6.4" fill="currentColor"/></svg>`, "In a selected panel: a paper or book (circle), event (ring) or software (square) in the year it appeared. Hover it for the reference."],
     ],
-    how: "Hover a panel to see that year in every panel and to read about the programme here. Click a panel to keep it selected and show its works and events; click it again, or anywhere off the panels, to clear it. From the keyboard, Tab to a panel: Enter selects it and the arrow keys read a year (Shift by ten, Home and End the first and last). Under “Show”, choose each line relative to its own peak, or all works and core top works per million in the programme’s fields, on a square-root axis. Group, sort and fit the panels with the tools above. Or start with one of these:",
+    how: "Hover a panel to see that year in every panel and to read about the programme here. Click a panel to keep it selected and show its works and events; click it again, or anywhere off the panels, to clear it. From the keyboard, Tab to a panel: Enter selects it and the arrow keys read a year (Shift by ten, Home and End the first and last). Under “Show”, choose each line relative to its own peak, or all works and core top works per million in the programme’s fields, on a square-root axis. Group, sort and fit the panels with the tools above.",
   },
 ] as const satisfies readonly ViewSpec[];
 
