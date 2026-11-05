@@ -1,8 +1,8 @@
-// The method page's screenshot details, in both themes, as WebP in public/method/ (Shot.astro shows
-// them): node scripts/method-shots.mjs [url]   (a running preview; http://localhost:4321/ by default)
+// The method page's screenshot details, in both themes, as WebP in public/method/ (src/lib/method.ts
+// shows them): node scripts/method-shots.mjs [url]   (a running preview; http://localhost:4321/ by default)
 // Each detail is 680 CSS px wide at twice the pixel density, the width of the page's text column; the
 // PNGs go to node_modules/.cache/method-shots/ and scripts/method-webp.py converts them, printing
-// each image's CSS size for the page's <Shot> elements
+// each image's CSS size, which the page reads from the files
 import { execFileSync } from "node:child_process";
 import { mkdirSync } from "node:fs";
 import { chromium } from "@playwright/test";

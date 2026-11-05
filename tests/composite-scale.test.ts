@@ -3,6 +3,7 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterAll, expect, test } from "vitest";
+import { methodText } from "../src/lib/method";
 
 // The composite's common scales are pinned in scale.json on a reference set of
 // programmes (docs/data-review.md, section 1). `composite.py --check` recomputes them over the
@@ -42,10 +43,10 @@ test("the index was computed on the pinned scales", () => {
   expect(read("WORK/importance/composite/index.json").scale).toEqual(read(PIN).scale);
 });
 
-test("the method page names the pin's reference set", () => {
+test("the method page names the pin's reference set", async () => {
   const pin = read(PIN);
   const date = new Date(pin.fixed).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
-  const method = readFileSync("src/pages/method.astro", "utf8").replace(/\s+/g, " ");
+  const method = await methodText();
   expect(method).toContain(`the ${pin.programmes.length} programmes the map held on ${date}`);
   expect(method).toContain(`set by a reference set of ${pin.programmes.length} programmes`);
 });

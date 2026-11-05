@@ -23,6 +23,9 @@ importers:
       d3-force-3d:
         specifier: 3.0.6
         version: 3.0.6
+      satteri:
+        specifier: ^0.10.5
+        version: 0.10.5
       smartypants:
         specifier: ^0.2.2
         version: 0.2.2

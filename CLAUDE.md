@@ -21,7 +21,7 @@ four SVGs under `/timeline/`, and the data files served under `/data/`; the data
 under `src/data/`: paradigms, relationships, people (with their affiliations to paradigms) and
 works (landmark papers, books and events); the prose in Markdown, each paradigm's summary and
 description in `src/data/paradigms/` and each biography in `src/data/people/`, served as
-`/data/descriptions.json` and inside `/data/people.json`; plus `importance.json`, the measured
+`/data/descriptions.json` and inside `/data/people.json`, and the method page's text in `src/data/method.md`; plus `importance.json`, the measured
 indices the river draws at build time, with the works per million of each programme's home
 fields that only the Lifecycles view draws (derived from `WORK/importance/`; served whole as
 `/data/importance.json`, and the four series the Lifecycles view reads as `/data/lifecycles.json`;
@@ -208,10 +208,15 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
 ## The page
 
 - `src/layouts/Base.astro` holds the head, the colour-scheme switch, the masthead slot and
-  the footer (the copyright, its name linking the author's site, and the method page link); `src/pages/method.astro` is the method page (framing, approach, what every
-  map shows, the measurement, where measurement and judgement agree, the limits, then each map, with
-  screenshot details through `src/components/Shot.astro`; its headings live once, in `SECTIONS`, which the
-  contents list and every `<h2>` read, `tests/method.test.ts` holding them together) and
+  the footer (the copyright, its name linking the author's site, and the method page link); the method page (framing, approach, what every
+  map shows, the measurement, where measurement and judgement agree, the limits, then each map) is
+  written in `src/data/method.md` and rendered by `src/lib/method.ts` into `src/pages/method.astro`: its
+  header gives the title and description, each `##` heading a contents entry anchored by its text
+  (“## The timeline” is `#the-timeline`), `{programmes}` and the other names in braces the figures
+  `methodValues` computes from the data (an unknown name stops the build), an image on a line of its
+  own, `![alt](timeline "Caption")`, a screenshot detail in both themes at half the WebP's pixel size, and
+  a term over a `: definition` line a definition list; the tests that hold its figures to the data read
+  its rendered text (`methodText`); and
   `src/pages/data/[file].json.ts` serves the data files, with the Markdown assembled into
   `descriptions.json` (a summary and a description by paradigm id) and into `people.json` (a `bio` and
   `more` beside the affiliations of each person who has one).

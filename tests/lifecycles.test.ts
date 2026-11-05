@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { readFileSync } from "node:fs";
 import { arrange, columnSize, FIT_GAP, FIT_MAX, FIT_MIN, FIT_RATIO, FITS, GROUPS, LIFECYCLES_FIGURES, lifecyclesFile, linePath, rowSize, SCALES, scaleSeries, SORTS, sortKeys, WORKS_TICK, worksAt, worksHeight, worksText, worksTop, type Indices, type Programme } from "../src/lib/lifecycles";
+import { methodText } from "../src/lib/method";
 import { loadModel } from "../src/lib/model";
 import { loadImportance } from "../src/lib/river/importance";
 
@@ -134,7 +134,7 @@ describe("worksHeight and worksAt", () => {
 });
 
 describe("the method page's figures for the square-root axis", () => {
-  it("hold for the dataset: top works peak at about a twentieth of all works' peak in the median programme, lifted to just under a quarter of the height", () => {
+  it("hold for the dataset: top works peak at about a twentieth of all works' peak in the median programme, lifted to just under a quarter of the height", async () => {
     const imp = loadImportance();
     const ratios = Object.values(imp.programmes)
       .map((p) => Math.max(...p.T.slice(0, imp.last - imp.years[0] + 1).map((v) => v ?? 0)) / Math.max(...p.U.slice(0, imp.last - imp.years[0] + 1).map((v) => v ?? 0)))
@@ -144,7 +144,7 @@ describe("the method page's figures for the square-root axis", () => {
     expect(median).toBeLessThan(0.0625);
     expect(Math.sqrt(median)).toBeGreaterThan(0.2);
     expect(Math.sqrt(median)).toBeLessThan(0.25);
-    const page = readFileSync(new URL("../src/pages/method.astro", import.meta.url), "utf8").replace(/\s+/g, " ");
+    const page = await methodText();
     expect(page).toContain("In the median programme, top core works peak at a twentieth of all works’ peak, which the square root draws at just under a quarter of the height.");
   });
 });

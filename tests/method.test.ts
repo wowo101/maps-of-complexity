@@ -1,10 +1,13 @@
 import { existsSync, readFileSync } from "node:fs";
 import { describe, expect, test } from "vitest";
+import { fillValues, methodText, methodValues, renderMethod, webpSize } from "../src/lib/method";
 import { loadModel } from "../src/lib/model";
 
-// The method page's figures for the early tail and the small programmes, from the bibliometric files
+// The method page's figures for the early tail and the small programmes, from the bibliometric files, read
+// in the page's rendered text
 const read = (path: string) => JSON.parse(readFileSync(path, "utf8"));
-const method = readFileSync("src/pages/method.astro", "utf8").replace(/\s+/g, " ");
+const page = await renderMethod("");
+const method = await methodText();
 const programmes = loadModel().paradigms.filter((p) => p.kind === "programme");
 const start = new Map(programmes.map((p) => [String(p.id), p.startYear]));
 const name = new Map(programmes.map((p) => [String(p.id), p.name.split(" & ")[0]!]));
@@ -101,12 +104,50 @@ describe("the method page's dating ranges", () => {
   });
 });
 
-describe("the method page's sections", () => {
-  test("take every heading from SECTIONS, in its order, so the contents list cannot part from them", () => {
-    const source = readFileSync("src/pages/method.astro", "utf8");
-    const listed = [...source.slice(source.indexOf("const SECTIONS"), source.indexOf("} as const")).matchAll(/^\s+(\w+): "/gm)].map((m) => m[1]);
-    const headings = [...source.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/g)].map((m) => m[0]);
-    expect(headings.length).toBe(listed.length);
-    headings.forEach((h, i) => expect(h).toBe(`<h2 id="${listed[i]}">{SECTIONS.${listed[i]}}</h2>`));
+describe("the method page's Markdown", () => {
+  const source = readFileSync("src/data/method.md", "utf8");
+  const ids = [...page.html.matchAll(/ id="([^"]+)"/g)].map((m) => m[1]);
+  const md = (body: string) => renderMethod("", `---\ntitle: t\ndescription: d\n---\n\n${body}\n`);
+  test("gives every section a heading of its own, which the contents list", () => {
+    expect(page.sections).toHaveLength([...source.matchAll(/^## /gm)].length);
+    expect(new Set(ids).size).toBe(ids.length);
+    for (const s of page.sections) expect(ids).toContain(s.id);
+  });
+  test("links only to sections that exist", () => {
+    const fragments = [...page.html.matchAll(/href="#([^"]+)"/g)].map((m) => m[1]);
+    expect(fragments.length).toBeGreaterThan(0);
+    for (const f of fragments) expect(ids).toContain(f);
+  });
+  test("fills every figure in braces and stops on one the data lack", () => {
+    expect(page.html).not.toMatch(/\{\w+\}/);
+    expect(method).toContain(`The maps show ${loadModel().paradigms.length} paradigms`);
+    expect(() => fillValues("{programmes} and {nonesuch}", methodValues())).toThrow("{nonesuch}");
+    expect(() => fillValues("{first-year}", methodValues())).toThrow("brace");
+  });
+  test("lists in its header exactly the figures it can name", () => {
+    const header = source.slice(0, source.indexOf("\n---", 4));
+    expect([...header.matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort()).toEqual(Object.keys(methodValues()).sort());
+  });
+  test("fills a figure that opens a paragraph as text, never a numbered list", async () => {
+    expect((await md("{ended}. of them")).html.trim()).toBe(`<p>${methodValues().ended}. of them</p>`);
+  });
+  test("stops on a slip that would render wrong", async () => {
+    await expect(md("See ![alt](timeline \"Caption\") here.")).rejects.toThrow("line of its own");
+    await expect(md("Term\n\n: definition")).rejects.toThrow("no blank line");
+    await expect(md("Term\n:definition")).rejects.toThrow("colon and a space");
+    await expect(md("A --- B")).rejects.toThrow("em dash");
+    await expect(md("A { B")).rejects.toThrow("brace");
+  });
+  test("sets its quotes curly and uses no em dash", () => {
+    expect(method).not.toMatch(/['"—]/);
+  });
+  test("draws each screenshot in both themes at half its pixel size", async () => {
+    const shots = [...page.html.matchAll(/<img src="\/method\/([\w-]+)-(light|dark)\.webp"[^>]* width="(\d+)" height="(\d+)"/g)];
+    expect(shots.length).toBe(2 * [...source.matchAll(/^!\[/gm)].length);
+    for (const [, name, theme, width, height] of shots) {
+      const size = webpSize(`public/method/${name}-${theme}.webp`);
+      expect([Number(width), Number(height)]).toEqual([size.width / 2, size.height / 2]);
+    }
+    await expect(md('![alt](nonesuch "Caption")')).rejects.toThrow("nonesuch");
   });
 });

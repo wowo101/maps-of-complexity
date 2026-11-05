@@ -41,7 +41,7 @@ run both ways, or give a target more than seven sources (the map's rules); do no
 just flag them.
 
 ## Type
-Keep the type unless it is plainly wrong by the method page's definitions (`src/pages/method.astro`,
+Keep the type unless it is plainly wrong by the method page's definitions (`src/data/method.md`,
 the kinds tested in order: Critique, Evolution, Synthesis, Application, Foundation); propose a change
 with a reason.
 

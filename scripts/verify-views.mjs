@@ -2295,10 +2295,10 @@ await darkCtx.close();
   const toc = await mp.evaluate(() => { const t = document.querySelector(".method-toc").getBoundingClientRect(), m = document.querySelector("main.method").getBoundingClientRect(); return { top: Math.round(t.top), bottom: Math.round(t.bottom), left: t.right <= m.left }; });
   check("the method page's contents stay in view beside the text", toc.left && toc.top >= 0 && toc.bottom <= 900, toc);
   // the contents mark the section being read
-  await mp.evaluate(() => document.getElementById("measurement").scrollIntoView({ block: "start" }));
+  await mp.evaluate(() => document.getElementById("uptake-and-generativity").scrollIntoView({ block: "start" }));
   await mp.waitForTimeout(200);
   const current = await mp.evaluate(() => [...document.querySelectorAll(".method-toc li.is-current a")].map((a) => a.getAttribute("href")));
-  check("the method page's contents mark the section being read", current.length === 1 && current[0] === "#measurement", current);
+  check("the method page's contents mark the section being read", current.length === 1 && current[0] === "#uptake-and-generativity", current);
   // the back link and the heading keep apart
   const gap = await mp.evaluate(() => { const l = document.querySelector(".masthead-link").getBoundingClientRect(), h = document.querySelector(".masthead h1").getBoundingClientRect(); return Math.round(h.top - l.bottom); });
   check("the method page's back link keeps room above the heading", gap >= 12, gap);

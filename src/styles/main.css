@@ -254,7 +254,7 @@ button, input { font: inherit; color: inherit; }
 .method dl { margin: 12px 0 16px; }
 .method dt { margin-top: 14px; font-size: 17px; font-weight: 600; }
 .method dd { margin: 2px 0 0; font-size: 17px; line-height: 1.6; }
-/* a screenshot detail (Shot.astro): the theme's image only, with a hairline frame and a caption */
+/* a screenshot detail (src/lib/method.ts): the theme's image only, with a hairline frame and a caption */
 .method-shot { margin: 16px 0 24px; }
 .method-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; }
 .method-shot figcaption { margin-top: 6px; font-family: var(--sans); font-size: 14px; line-height: 1.5; color: var(--fg-2); }

@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, test } from "vitest";
+import { methodText } from "../../src/lib/method";
 import { loadModel } from "../../src/lib/model";
 import { deriveImportance, loadImportance, parseImportance } from "../../src/lib/river/importance";
 import json from "../../src/data/importance.json";
@@ -52,9 +53,9 @@ describe("importance data", () => {
 // The method page's figures for the canon years' part of generativity, from the composite: G is
 // 0.7 Gt plus 0.3 Gc (each scaled) smoothed over ±4 years with a triangular kernel, so the canon
 // years' part is 0.3 Gc smoothed alone
+const method = await methodText();
 describe("the method page's canon-years figures", () => {
   const composite = JSON.parse(readFileSync("WORK/importance/composite/index.json", "utf8"));
-  const method = readFileSync("src/pages/method.astro", "utf8").replace(/\s+/g, " ");
   const smooth = (xs: (number | null)[]) =>
     xs.map((x, i) => {
       if (x === null) return null;

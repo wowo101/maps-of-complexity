@@ -1,5 +1,5 @@
-import { readFileSync } from "node:fs";
 import { describe, expect, test } from "vitest";
+import { methodText } from "../src/lib/method";
 import { buildModel, loadModel } from "../src/lib/model";
 import { loadProse } from "../src/lib/prose";
 import { CATEGORIES, CONFIG } from "../src/lib/config";
@@ -43,12 +43,12 @@ describe("bundled dataset", () => {
 });
 
 describe("dataset conventions", () => {
-  test("no paradigm has more than seven parents, as the method page says", () => {
+  test("no paradigm has more than seven parents, as the method page says", async () => {
     const model = loadModel();
     const parents = new Map<number, number>();
     for (const r of model.relationships) parents.set(r.target.id, (parents.get(r.target.id) ?? 0) + 1);
     expect([...parents].filter(([, n]) => n > 7)).toEqual([]);
-    expect(readFileSync("src/pages/method.astro", "utf8").replace(/\s+/g, " ")).toContain("No paradigm has more than seven sources.");
+    expect(await methodText()).toContain("No paradigm has more than seven sources.");
   });
   test("authors are people, never an abbreviation of the rest", () => {
     expect(worksJson.flatMap((w) => w.authors.filter((a) => /\bet al\b/.test(a)).map((a) => `${w.id}: ${a}`))).toEqual([]);
