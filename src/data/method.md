@@ -49,7 +49,7 @@ Each paradigm has a **start**: the year of its founding work or institution, as 
 
 A programme’s **significance**, from 0 to 10, rates its weight at its peak. It follows the programme’s rank by its highest uptake, and it is the part of the record most open to disagreement.
 
-The paradigms come with their landmark works – {papers} papers, {books} books, {events} events and {software} pieces of software, {works} in all – and {people} people, each with a note on their part in a paradigm. The {biographies} people who worked in three or more paradigms have a short biography. These works are chosen for the reader. They are kept apart from the lists of key works used in the measurement, so adding or removing one changes no measurement.
+The paradigms come with their landmark **works** – {papers} papers, {books} books, {events} events and {software} pieces of software, {works} in all – and {people} **people**, each with a note on their part in a paradigm. The {biographies} people who worked in three or more paradigms have a short biography. The works are chosen for the reader; they are kept apart from the lists of key works used in the measurement, so adding or removing one doesn't change any measurement.
 
 ## Influences
 
@@ -154,7 +154,6 @@ Where the measured data and the editorial record can be compared, they agree or 
 - **Influence strengths.** Citations pick out the strongest influences clearly but barely order the middle of the scale: when the editorial ratings were first set against citation reach, across 79 influences between programmes, their rank correlation was 0.15. That is why each strength combines the measurement with a judgement.
 - **Families.** Measured by which programmes’ key works are cited together and which topics their literatures share, the seven families group the programmes far better than chance: 15 to 19 standard deviations above random groupings of the same sizes, and 76 to 83 % of the best grouping a clustering algorithm finds. The literature alone forms four or five groups; the seven I kept also reflect conceptual connections or differences, lineages in the historical record, or a rule that uses influence strength to place programmes.
 - **Works.** For 150 of the 168 landmark works of a programme, the works citing them lean most to that programme or to a paradigm the work is linked to. Four landmark works – one of a programme and three of disciplines – lean clearly to another family; three of them are older than the programme they lean to.
-- **Judging.** Two judging agents’ shares of core work differ by up to about 13 percentage points, mostly because they draw the line between core work and application differently.
 
 ## Limits and corrections
 
@@ -182,9 +181,9 @@ Institutions are shared in fixed proportions
 : Several institutions moved from one programme to another over time; the measurement splits each one the same way throughout, and nothing corrects for this yet.
 
 Bibliographic records contain errors and change
-: A record can merge two works, be dated by a reprint, or disappear. In November 2026 a screen flagged the canon records most likely to belong to other works, a Claude agent checked each of them, and the wrong ones were removed or replaced; excluded records that OpenAlex has since changed are followed up. Some errors surely remain.
+: A record can merge two works, be dated by a reprint, or disappear. We tested for the canon records most likely to belong to other works, and a Claude agent identified and removed or replaced the wrong ones; excluded records that OpenAlex has since changed are followed up. Some errors surely remain.
 
-Histories under-credit some people
+Histories under-credit specific social groups
 : Histories of science under-credit women and others outside the field’s centres. I try to correct for this when choosing people and works, but omissions surely remain.
 
 The scope is one tradition
@@ -244,7 +243,7 @@ Dates and influences rest on primary works and their reference lists wherever th
 
 ## Who did what
 
-The maps were researched and built using Claude. I directed research and development, defined the information architecture and the conceptual framework, and made the editorial decisions: which paradigms and families there are, the rules for dating, and every case where the record departs from a rule. Many of these decisions are marked as mine, with their dates, in the project’s records.
+The maps were researched and built using Claude. I directed research and development, defined the information architecture and the conceptual framework, and made the editorial decisions: which paradigms and families there are, the rules for dating, and every case where the record departs from a rule. Case-specific decisions are marked as mine, with their dates, in the project’s records.
 
 Claude searched and read sources, drafted data, descriptions and biographies, wrote the OpenAlex queries, ran the measurements and wrote the code to process and display the data. Work that needed many separate judgements was given to Claude agents working under written rules: judging sampled works as relevant or not and as core or application, rating influences against the evidence, and checking the canon’s records. Each verdict is stored with its reason. Where this page says a work was judged, a Claude agent judged it. Other Claude agents reviewed the data, the measurements and the code independently, and the errors they found were corrected. I tested, reviewed and edited the results.
 
