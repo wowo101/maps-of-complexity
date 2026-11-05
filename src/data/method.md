@@ -196,9 +196,9 @@ The timeline draws the {programmes} research programmes as bands flowing through
 
 ![The whole timeline: bands coloured by family, flowing from the 1920s on the left to the 2020s on the right, with thinner strands leaving some bands and joining others.](timeline "The whole timeline at a glance. Each colour is a family.")
 
-A **band**’s height follows the programme’s uptake year by year from its measured emergence; before it, a thin thread carries the earlier works the programme built on. After the programme’s end the band thins with its uptake, its ideas in use elsewhere, and tapers away once uptake and generativity are both below 15 % of their maximum. Under Show, *{readable}*, the default, keeps the outline of the whole true to the programmes’ uptake but eases each band’s share of it, so the largest do not crowd out the rest; *{toScale}* draws every band in proportion to its uptake.
+A **band**’s height follows the programme’s uptake year by year from its measured emergence; before it, a thin thread connects the earlier works the programme built on. After the programme’s end the band thins with its uptake, i.e. its ideas in use elsewhere, and tapers away once uptake and generativity are both below 15 % of their maximum. Under Show, *{readable}*, the default, keeps the outline of the whole true to the programmes’ overall uptake but eases each band’s share of it, so the largest do not crowd out the rest; *{toScale}* draws every band in true proportion to its uptake.
 
-Two readings, also under Show, colour the bands. **Shape and shade**, the default, colours a band darker the closer the programme is to its own generative peak, so a small programme at its peak looks as vigorous as a large one.
+Two readings, also under Show, colour the bands. **Shape and shade**, the default, colours a band more intensely the closer the programme is to its own generative peak, so a small programme at its peak looks as vigorous as a large one.
 
 ![A detail of the timeline in shape and shade: bands of different heights whose colour deepens where the programme is most generative, with strands passing between them and small round marks for works.](shade "Shape and shade: height is uptake, depth of colour is generativity relative to the programme’s own peak.")
 
@@ -206,7 +206,7 @@ Two readings, also under Show, colour the bands. **Shape and shade**, the defaul
 
 ![The same detail in core and halo: each band is a pale halo with a darker core of varying thickness inside it.](halo "Core and halo: the core shows how much of the literature is new core work of note.")
 
-**Strands** are the influences of strength 6 and up, wider the stronger they are. Each leaves its source a few years before the influence’s year and joins its target a few years after, or at the target’s start for a founder. Crossing another band, a strand runs over or under it, whichever puts the more intense colour in front; in core and halo, strands run over the halos and under the cores. Weaker influences, and those with no room for a strand, are **thin lines**, shown only while one of their programmes is selected or pointed at. **Works and events** are marks inside their band; selecting the band labels them.
+**Strands** are the influences of strength 6 and up, wider the stronger they are. Each leaves its source a few years before the influence’s year as dated in the research and joins its target a few years after, or at the target’s start for a founder. Crossing another band, a strand runs over or under it, whichever puts the more intense colour in front; in core and halo, strands run over the halos and under the cores. Weaker influences, and those with no room for a strand, are **thin lines**, shown only while one of their programmes is selected or pointed at. **Works and events** are marks inside their band; selecting the band labels them.
 
 ![A selected band at full strength with the strands that join it to its neighbours, while unrelated bands are faded, and the labels of its works beside their marks.](selection "A selected programme: its influences stay at full strength, the rest fades, and its works are labelled.")
 
@@ -244,15 +244,17 @@ Dates and influences rest on primary works and their reference lists wherever th
 
 ## Who did what
 
-The maps were researched and built with Claude, Anthropic’s AI model. I directed research and development, defined the information architecture and the conceptual framework, and made the editorial decisions: which paradigms and families there are, the rules for dating, and every case where the record departs from a rule. Many of these decisions are marked as mine, with their dates, in the project’s records.
+The maps were researched and built using Claude. I directed research and development, defined the information architecture and the conceptual framework, and made the editorial decisions: which paradigms and families there are, the rules for dating, and every case where the record departs from a rule. Many of these decisions are marked as mine, with their dates, in the project’s records.
 
-Claude searched and read sources, drafted the data, the descriptions and the biographies, wrote the OpenAlex queries, ran the measurements and wrote the code. Work that needed many separate judgements was given to Claude agents working under written rules: judging sampled works as relevant or not and as core or application, rating influences against the evidence, and checking the canon’s records. Each verdict is stored with its reason. Where this page says a work was judged, a Claude agent judged it. Other Claude agents reviewed the data, the measurements and the code independently, and the errors they found were corrected. I tested, reviewed and edited the results.
+Claude searched and read sources, drafted data, descriptions and biographies, wrote the OpenAlex queries, ran the measurements and wrote the code to process and display the data. Work that needed many separate judgements was given to Claude agents working under written rules: judging sampled works as relevant or not and as core or application, rating influences against the evidence, and checking the canon’s records. Each verdict is stored with its reason. Where this page says a work was judged, a Claude agent judged it. Other Claude agents reviewed the data, the measurements and the code independently, and the errors they found were corrected. I tested, reviewed and edited the results.
 
-Claude agents checked claims against publicly available sources and my own research library where possible; a small number of unconfirmed claims remains. Validation, just as overall development of this site, will stay work in progress.
+The process for doing this work emerged from just starting to do it - and then learning what works and what doesn't. Both my overall approach and individual decisions about data and design are open to criticism - suggestions for improvement are welcome as [issues on GitHub](https://github.com/wowo101/maps-of-complexity/issues).
 
-The Complex Anarchism community provided early inspiration and feedback - I hope the maps can give something back to this wonderful group of people.
+Claude agents checked claims against publicly available sources and my own research library where possible; a small number of unconfirmed claims remains. Data validation, just as overall development of this site, will stay work in progress.
 
-Linda Doyle contributed essential feedback and great ideas – the timeline and network views wouldn’t exist without her. But most importantly she's pushed me to make this real when I was stalling - in this way the whole website wouldn't exist without her.
+The [Complex Anarchism](https://clea.research.vub.be/complex-anarchism-symposium-vision-text) community provided early inspiration and feedback - I hope the maps can give something back to this wonderful group of people.
+
+[Linda Doyle](https://www.linkedin.com/in/lindoyle/) contributed essential feedback and great ideas – the timeline and network views wouldn’t exist without her. But most importantly she's pushed me to make this real when I was stalling - in this way the whole website wouldn't exist without her.
 
 All descriptions should be considered drafts under review. Errors are likely in a data set of this size; corrections are most welcome, as [issues on GitHub](https://github.com/wowo101/maps-of-complexity/issues), ideally with a source.
 
