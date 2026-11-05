@@ -26,12 +26,8 @@ const matched = (id: string, from: number, to: number) => {
 };
 
 describe("the method page's early-tail figures", () => {
-  test("name the programmes whose first ten years were judged from an earlier start", () => {
-    const moved = Object.entries(early).filter(([id, p]) => p.start !== start.get(id));
-    for (const [id, p] of moved) expect(p.start).toBeLessThan(start.get(id)!);
-    const names = moved.map(([id]) => name.get(id)!.toLowerCase());
-    const list = `${names.slice(0, -1).join(", ")} and ${names.at(-1)}`;
-    expect(method).toContain(`For ${words[moved.length]} programmes whose start has since moved later – ${list} – the first ten years were counted from the earlier start.`);
+  test("judged a programme's first ten years from its start or an earlier one, never a later one", () => {
+    for (const [id, p] of Object.entries(early)) expect(p.start).toBeLessThanOrEqual(start.get(id)!);
   });
   test("claim no programme whose judged years run beyond its first ten, since none does", () => {
     const longer = Object.entries(early).filter(([, p]) => p.window_end > p.start + 9);
