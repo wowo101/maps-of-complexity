@@ -1,6 +1,7 @@
 // The prose kept in Markdown, one file per record: each paradigm's summary and description
 // (`src/data/paradigms/<name>.md`) and the biographies with their sources
-// (`src/data/people/<name>.md`). A file opens with a YAML header between `---` lines and is named
+// (`src/data/people/<name>.md`). A file opens with a YAML header (a paradigm's may list `aliases`, the other
+// names `autolink.ts` links to it) between `---` lines and is named
 // after its record's name as a link token; the body is the text, a blank line starting a new
 // paragraph (a biography has one), set in curly quotes, en dashes and ellipses as it is read
 // (`typeset`). Read through Vite, so the build and the tests load it and the dev server reloads on
@@ -18,6 +19,8 @@ export interface Description {
   summary: string;
   // paragraphs separated by a blank line
   description: string;
+  // the other names a text may call the paradigm by, which `autolink.ts` links as its name
+  aliases: string[];
 }
 
 export interface Bio {
@@ -31,7 +34,7 @@ export interface Prose {
   bios: Map<string, Bio>;
 }
 
-const paradigmHeader = z.strictObject({ id: z.number().int().nonnegative(), summary: z.string().trim().min(1) });
+const paradigmHeader = z.strictObject({ id: z.number().int().nonnegative(), summary: z.string().trim().min(1), aliases: z.array(z.string().trim().min(1)).optional() });
 // `sources`, the pages and notes the biography was written from, is kept in the file alone
 const personHeader = z.strictObject({ name: z.string().min(1), more: z.strictObject({ label: z.string().min(1), url: z.url() }), sources: z.array(z.string().min(1)).min(1) });
 
@@ -96,7 +99,7 @@ export function buildProse(model: Model, paradigms: Record<string, string>, peop
     if (!p) { issues.push(`${path}: no paradigm has id ${r.header.id}`); continue; }
     named(path, p.name);
     if (descriptions.has(p.id)) issues.push(`${path}: paradigm ${p.id} has a second file`);
-    descriptions.set(p.id, { summary: typeset(r.header.summary), description: r.paragraphs.map(typeset).join("\n\n") });
+    descriptions.set(p.id, { summary: typeset(r.header.summary), description: r.paragraphs.map(typeset).join("\n\n"), aliases: r.header.aliases ?? [] });
   }
   const names = new Set(model.people.map((p) => p.name));
   for (const [path, text] of Object.entries(people)) {

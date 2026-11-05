@@ -182,11 +182,17 @@ export function wireMap(root: HTMLElement, h: MapHandlers): void {
   });
 }
 
-// Clicks on `button[data-select]` inside `root`, and hover on `button[data-rel]`
+// Clicks on `button[data-select]` inside `root`, and on `a[data-select]`, a link in the prose, which
+// selects in place unless a modifier asks the browser to open it elsewhere; hover on `button[data-rel]`
 export function wireDetailButtons(root: HTMLElement, onSelect: (token: string) => void, onHoverEdge: (id: number | null) => void): void {
   root.addEventListener("click", (e) => {
-    const b = (e.target as Element).closest<HTMLButtonElement>("button[data-select]");
-    if (b) onSelect(b.dataset.select!);
+    const b = (e.target as Element).closest<HTMLElement>("button[data-select], a[data-select]");
+    if (!b) return;
+    if (b instanceof HTMLAnchorElement) {
+      if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+    }
+    onSelect(b.dataset.select!);
   });
   let last: number | null = null;
   const set = (id: number | null) => {

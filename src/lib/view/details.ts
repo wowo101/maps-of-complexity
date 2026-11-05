@@ -20,12 +20,33 @@ export function emphasisRuns(text: string): { text: string; em: boolean }[] {
   return text.split(/\*([^*]+)\*/).map((t, i) => ({ text: t, em: i % 2 === 1 })).filter((r) => r.text);
 }
 
+// A person or paradigm the build linked (`autolink.ts`): `[[p12|cybernetics]]`, `[[q-reka-albert|Réka Albert]]`
+const LINK = /\[\[([pq][^|\]]*)\|([^\]]+)\]\]/;
+
 // The same text without its marks, for a native tooltip, which cannot set italics
 export const plainText = (text: string): string => emphasisRuns(text).map((r) => r.text).join("");
 
-export function prose(cls: string, text: string): HTMLParagraphElement {
+// A paragraph with its titles in italics and its links as links to what they name, which the panel
+// selects in place (`wireDetailButtons`); a person's is their name alone until the people have
+// arrived (`later.ts`), as in `peopleList`
+export function prose(cls: string, text: string, ctx?: ViewContext): HTMLParagraphElement {
   const p = el("p", cls);
-  for (const r of emphasisRuns(text)) p.append(r.em ? el("em", undefined, r.text) : r.text);
+  const parts = text.split(new RegExp(LINK, "g"));
+  const slugs = ctx && new Set([...ctx.people.values()].map((q) => q.slug));
+  for (let i = 0; i < parts.length; i += 3) {
+    for (const r of emphasisRuns(parts[i]!)) p.append(r.em ? el("em", undefined, r.text) : r.text);
+    const token = parts[i + 1], shown = parts[i + 2];
+    if (token === undefined || shown === undefined) continue;
+    const ready = ctx && (token.startsWith("p") ? ctx.paradigms.has(Number(token.slice(1))) : slugs!.has(token.slice(2)));
+    if (!ready) {
+      p.append(shown);
+      continue;
+    }
+    const a = el("a", "link", shown);
+    a.href = `#${token}`;
+    a.dataset.select = token;
+    p.append(a);
+  }
   return p;
 }
 
@@ -70,7 +91,7 @@ export function paradigmDetails(ctx: ViewContext, p: ViewParadigm): DocumentFrag
   const years = p.kind === "discipline" ? `A discipline, ${yearsOf(p)}.` : `Active ${yearsOf(p)}, at its peak ${p.peakStart}–${p.peakEnd}.`;
   if (p.summary) f.append(prose("panel-summary", p.summary));
   f.append(el("p", "panel-years", years));
-  for (const para of p.description.split("\n\n")) if (para) f.append(prose("panel-desc", para));
+  for (const para of p.description.split("\n\n")) if (para) f.append(prose("panel-desc", para, ctx));
   if (p.keyProponents.length || p.otherPeople.length) f.append(el("h3", undefined, "People"), peopleList(ctx, p.keyProponents));
   // The others fold away behind a count, since some paradigms have a dozen or more
   if (p.otherPeople.length) {
@@ -116,7 +137,7 @@ function workList(works: ViewWork[], cls = "panel-works"): HTMLUListElement {
 export function personDetails(ctx: ViewContext, person: ViewPerson): DocumentFragment {
   const f = document.createDocumentFragment();
   f.append(el("p", "panel-cat", "Person"), el("h2", undefined, person.name));
-  if (person.bio) f.append(prose("panel-bio", person.bio));
+  if (person.bio) f.append(prose("panel-bio", person.bio, ctx));
   const title = ctx.data.wikipedia[person.name];
   const more = person.more ?? (title ? { label: "Wikipedia", url: wikiUrl(title) } : undefined);
   if (more) {
@@ -134,7 +155,7 @@ export function personDetails(ctx: ViewContext, person: ViewPerson): DocumentFra
   for (const a of person.affiliations) {
     const p = ctx.paradigms.get(a.paradigmId)!;
     const li = el("li");
-    li.append(linkButton(p, a.key ? "key figure" : ""), prose("panel-note", a.note));
+    li.append(linkButton(p, a.key ? "key figure" : ""), prose("panel-note", a.note, ctx));
     ul.append(li);
   }
   f.append(ul);
@@ -187,7 +208,7 @@ export function relationshipDetails(ctx: ViewContext, r: ViewRelationship): Docu
   h.append(el("span", undefined, s.name), el("span", "arrow", linkPhrase(r.type)), el("span", undefined, t.name));
   f.append(h);
   f.append(el("p", "panel-years", `Strength ${r.strength} of 10.`));
-  if (r.yearNote) f.append(prose("panel-desc", r.yearNote));
+  if (r.yearNote) f.append(prose("panel-desc", r.yearNote, ctx));
   const ul = el("ul", "panel-links");
   for (const p of [s, t]) {
     const li = el("li");

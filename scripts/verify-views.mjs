@@ -328,6 +328,28 @@ check("a hash change never writes a hash without the new selection", handledRel 
   }
   check("a programme's panel gives its years and no measured ranges", Object.values(seen).length === 3 && Object.values(seen).every((v) => /^Active /.test(v.years) && !v.measured), seen);
 }
+{
+  // The people and paradigms a description names are links (autolink.ts) to their hash: a person's waits for
+  // the people, and a click selects what it names in place; no mark shows as text
+  await page.goto(`${url}#p1`, { waitUntil: "load" });
+  await page.waitForFunction(() => document.querySelector('#panel .panel-desc a.link[data-select^="q-"]'), null, { timeout: 10000 }).catch(() => {});
+  const links = await page.$$eval("#panel .panel-desc a.link", (bs) => bs.map((b) => ({ text: b.textContent, to: b.dataset.select, href: b.getAttribute("href") })));
+  const text = await page.textContent("#panel");
+  const person = links.find((l) => l.to.startsWith("q-")), paradigm = links.find((l) => /^p\d+$/.test(l.to));
+  let personPanel = null, paradigmPanel = null;
+  if (person && paradigm) {
+    await page.click(`#panel .panel-desc a.link[data-select="${person.to}"]`);
+    await page.waitForFunction((name) => document.querySelector("#panel h2")?.textContent === name, person.text, { timeout: 5000 }).catch(() => {});
+    personPanel = { h2: await page.textContent("#panel h2"), hash: await page.evaluate(() => location.hash) };
+    await page.goto(`${url}#p1`, { waitUntil: "load" });
+    await page.waitForSelector(`#panel .panel-desc a.link[data-select="${paradigm.to}"]`);
+    await page.click(`#panel .panel-desc a.link[data-select="${paradigm.to}"]`);
+    await page.waitForFunction((h) => location.hash.endsWith(h), paradigm.to, { timeout: 5000 }).catch(() => {});
+    paradigmPanel = { h2: await page.textContent("#panel h2"), hash: await page.evaluate(() => location.hash) };
+  }
+  const target = data.paradigms.find((p) => `p${p.id}` === paradigm?.to);
+  check("a description links the people and paradigms it names, and a link selects what it names", links.length >= 5 && links.every((l) => l.href === `#${l.to}`) && !text.includes("[[") && personPanel?.h2 === person.text && personPanel.hash.endsWith(person.to) && paradigmPanel?.h2 === target?.name && paradigmPanel.hash.endsWith(paradigm.to), { links: links.length, person, paradigm, personPanel, paradigmPanel, marks: text.includes("[[") });
+}
 // Text a reader is meant to read clears WCAG AA against its background
 const contrastOf = (pg, sel) =>
   pg.evaluate((sel) => {
@@ -776,7 +798,8 @@ await darkCtx.close();
     await bioPage.goto(`${url.replace(/#.*$/, "")}#q-${q.slug}`, { waitUntil: "load" });
     await bioPage.waitForSelector("#panel .panel-bio", { timeout: 10000 }).catch(() => {});
     const seen = await bioPage.evaluate(() => ({ bio: document.querySelector("#panel .panel-bio")?.textContent ?? "", more: document.querySelector("#panel .panel-more a")?.href ?? "" }));
-    if (seen.bio !== q.bio.replace(/\*/g, "") || seen.more !== new URL(q.more.url).href) shownBios.push({ name: q.name, ...seen, bio: seen.bio.slice(0, 40) });
+    // as written: its titles' marks and its links' marks (autolink.ts) gone
+    if (seen.bio !== q.bio.replace(/\[\[[^|\]]+\|([^\]]+)\]\]/g, "$1").replace(/\*/g, "") || seen.more !== new URL(q.more.url).href) shownBios.push({ name: q.name, ...seen, bio: seen.bio.slice(0, 40) });
     if (shownBios.length > 3) break;
   }
   await bioPage.close();

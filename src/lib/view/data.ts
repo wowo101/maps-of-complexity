@@ -1,7 +1,9 @@
 // Builds what the page embeds: the validated model with its drafted summaries and
-// descriptions and the biographies (`prose.ts`), the palette, and the years the indices measure; and the network's layout, which
+// descriptions and the biographies (`prose.ts`), the people and paradigms the descriptions, the
+// biographies and the notes on affiliations and influences name linked (`autolink.ts`), the palette, and the years the indices measure; and the network's layout, which
 // the network view fetches as `/data/network.json`.
 
+import { autolink, linkIndex, plainOf } from "../autolink";
 import { CATEGORIES, CONFIG } from "../config";
 import { loadModel } from "../model";
 import { loadProse } from "../prose";
@@ -13,6 +15,12 @@ import wikipediaJson from "../../data/wikipedia.json";
 export function buildViewData(): ViewData {
   const model = loadModel();
   const { descriptions, bios } = loadProse();
+  const index = linkIndex(
+    model.paradigms.map((p) => ({ ...p, aliases: descriptions.get(p.id)?.aliases })),
+    model.people.map((q) => ({ ...q, paradigms: q.affiliations.map((a) => a.paradigm.id) })),
+  );
+  // a text with its links, none to the tokens it is about itself, a person's short form only where it is about their paradigms
+  const link = (text: string, about: number[], ...self: string[]) => autolink(text, index, new Set(self), new Set(about));
   const paradigms: ViewParadigm[] = model.paradigms.map((p) => ({
       id: p.id,
       name: p.name,
@@ -27,8 +35,8 @@ export function buildViewData(): ViewData {
       keyProponents: p.keyProponents,
       otherPeople: p.otherPeople,
       keyConcepts: p.keyConcepts,
-      summary: descriptions.get(p.id)?.summary ?? "",
-      description: descriptions.get(p.id)?.description ?? "",
+      summary: plainOf(descriptions.get(p.id)?.summary ?? ""),
+      description: link(descriptions.get(p.id)?.description ?? "", [p.id], `p${p.id}`),
   }));
   const relationships: ViewRelationship[] = model.relationships.map((r) => ({
       id: r.id,
@@ -37,7 +45,7 @@ export function buildViewData(): ViewData {
       strength: r.strength,
       type: r.type,
       ...(r.year !== undefined ? { year: r.year } : {}),
-      ...(r.yearNote !== undefined ? { yearNote: r.yearNote } : {}),
+      ...(r.yearNote !== undefined ? { yearNote: link(r.yearNote, [r.source.id, r.target.id], `p${r.source.id}`, `p${r.target.id}`) } : {}),
   }));
   const works: ViewWork[] = model.works.map((w) => ({
     id: w.id,
@@ -49,14 +57,14 @@ export function buildViewData(): ViewData {
     ...(w.endYear !== undefined ? { endYear: w.endYear } : {}),
     anchorId: w.anchor.id,
     touches: w.touches.map((t) => t.id),
-    note: w.note,
+    note: plainOf(w.note),
   }));
   const people: ViewPerson[] = model.people.map((p) => ({
     id: p.id,
     name: p.name,
     slug: p.slug,
-    ...bios.get(p.name),
-    affiliations: p.affiliations.map((a) => ({ paradigmId: a.paradigm.id, key: a.key, note: a.note })),
+    ...withBio(bios.get(p.name), (bio) => link(bio, p.affiliations.map((a) => a.paradigm.id), `q-${p.slug}`)),
+    affiliations: p.affiliations.map((a) => ({ paradigmId: a.paradigm.id, key: a.key, note: link(a.note, [a.paradigm.id], `q-${p.slug}`, `p${a.paradigm.id}`) })),
   }));
   return {
     paradigms,
@@ -68,6 +76,11 @@ export function buildViewData(): ViewData {
     categories: [...CATEGORIES],
     measured: measuredYears(),
   };
+}
+
+// A biography, if there is one, with its text linked
+function withBio<T extends { bio: string }>(b: T | undefined, link: (text: string) => string): T | Record<string, never> {
+  return b ? { ...b, bio: link(b.bio) } : {};
 }
 
 // The network's paradigms and people placed, positions to a tenth of a unit (the cube is about a

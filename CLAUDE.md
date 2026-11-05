@@ -75,7 +75,7 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   the DOM says, never by reading the code and reasoning about it. `pnpm verify` against a
   running preview covers a bare URL opening the river, `#p12` and `#timeline/p12` selecting in
   the river, the switch, the hash, selection across views, a hidden category hiding a programme
-  in every view, keyboard tabs, deep links, the works, people and titles fetched after the river and taken in on arrival, a person's link waiting for them, the category bar in one scrolling row and the map tools in two at 390 px, no panel naming the timeline, a programme's panel giving its years and no measured ranges, a pinch over the map head and the Lifecycles view cancelled and over the panel left to the browser, the Show flyout
+  in every view, keyboard tabs, deep links, the works, people and titles fetched after the river and taken in on arrival, a person's link waiting for them, a description's links selecting the person and paradigm they name, the category bar in one scrolling row and the map tools in two at 390 px, no panel naming the timeline, a programme's panel giving its years and no measured ranges, a pinch over the map head and the Lifecycles view cancelled and over the panel left to the browser, the Show flyout
   (opening, Escape, outside press, Tab out) and its count of the current view's switches,
   the disciplines switch (off at first, a link to a discipline turning it on) and the per-type influence switches in the network view, the network view (no two labels overlapping, chunk
   load, a missing chunk reloading once and then not retried, no WebGL not retried, raycast hover found by a pointer sweep, orbit without selecting, wheel, button and
@@ -224,8 +224,8 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   `src/lib/view/data.ts`) and embeds its paradigms and relationships (`splitViewData`); the works,
   people and Wikipedia titles are `/data/details.json`, which `later.ts` fetches once the first view
   is drawn (sooner for a person's link, the Lifecycles view and the network) and writes into the
-  page's data in place, the panel and the river's work labels catching up on arrival (56 KiB
-  gzipped embedded, 79 KiB later);
+  page's data in place, the panel and the river's work labels catching up on arrival (62 KiB
+  gzipped embedded, 93 KiB later);
   `src/lib/view/` draws and drives them in the browser. `types.ts` declares the embedded
   data, its lookups (`ViewContext`), `Drawing` and the `ZoomControl` every view's zoom
   implements, `selection.ts` what can be selected and its hash tokens, `highlight.ts` turns
@@ -613,8 +613,8 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   The design record is in `WORK/small-multiples/`.
 - three is pinned to 0.186.0: pnpm's minimum release age refuses a release published in
   the last days, which 0.186.1 was when this was added.
-- A paradigm's summary and description are `src/data/paradigms/<name>.md`: a YAML header with `id`
-  and `summary` between `---` lines, then the description, a blank line starting a new paragraph
+- A paradigm's summary and description are `src/data/paradigms/<name>.md`: a YAML header with `id`,
+  `summary` and, where a text may call it by another name, `aliases` (`[autopoiesis, enactivism]`) between `---` lines, then the description, a blank line starting a new paragraph
   in the panel and the lines within one joined. A file is named after its record's name as a link
   token (`slugOf` in `model.ts`, “Chaos Theory” → `chaos-theory.md`), so renaming a paradigm or
   person renames its file. `src/lib/prose.ts` reads both folders through Vite (the build, the
@@ -644,6 +644,23 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   in curly quotes, which the JSON notes need typed and the Markdown gets from `typeset`.
   `tests/model.test.ts` fails on a malformed mark, and on an author written as "et al." (list
   every author; the citation shortens long lists).
+- The descriptions, the biographies and the notes on affiliations and influences link the people and
+  paradigms they name, found at build time by `src/lib/autolink.ts` (applied in `buildViewData`): a
+  person by their full name as `people.json` spells it, or, in a text about one of their paradigms, by
+  that name without its middle and leading initials (“Herbert Simon”, “Doyne Farmer”; a short form two
+  people share links neither); a paradigm by its name or an alias in any case; a straight and a curly
+  apostrophe alike; the longest name first and only its first mention in a text, never the text's own
+  subject, and nothing inside a title (`*…*`), any curly quotation (“…”) or a proper name (“Dynamical
+  Systems Collective”, “Beijer Institute of Ecological Economics”, a journal before its volume).
+  `[[Target]]` or `[[Target|shown text]]` forces a link (a forced link after an automatic one to the
+  same target makes two) and `[[!text]]` stops that one mention; a target naming nothing, a mark inside
+  a title and a mark's text in italics stop the build. The page's data (embedded, and
+  `/data/details.json`) carry each link as `[[p12|text]]` or `[[q-slug|text]]`, which `prose()` in
+  `details.ts` draws as an `a.link` to that hash, selected in place by `wireDetailButtons` unless a
+  modifier opens it elsewhere (a person's is plain text until the people arrive); the reuse files under
+  `/data/` serve the text without marks (`plainOf`). `tests/__snapshots__/autolinks.txt` lists every
+  link with the words before it (652 now): review its diff after editing prose, stop a wrong link with
+  `[[!…]]`, and accept with `vitest -u`.
 
 ## Conventions
 
