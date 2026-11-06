@@ -101,7 +101,7 @@ function edgesAt(b: FieldBand, x: number, step: number, core: boolean): { top: n
   if (x < b.x0 - 1e-6 || kf > last) return null;
   const i = Math.min(Math.floor(kf), last - 1), f = kf - i, half = core && b.core ? b.core : b.half;
   const c = lerp(b.centre[i]!, b.centre[i + 1]!, f), h = lerp(half[i]!, half[i + 1]!, f);
-  return { top: c - h, bot: c + h, thread: x < b.body * step };
+  return { top: c - h, bot: c + h, thread: b.k0 < b.body && x < b.body * step };
 }
 
 export function counterRiver(field: RiverField, influences: CounterInfluence[], lens: Lens): CounterRiver {

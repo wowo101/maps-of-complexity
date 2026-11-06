@@ -124,7 +124,8 @@ export function drawCounter(svg: SVGSVGElement, c: CounterRiver | null, lit: Rea
     const off = (x: number) => Math.max(0, Math.min(1, x / t.entry.x)).toFixed(4), L = t.entry.x - t.riseFrom;
     const rise = el("linearGradient", { id: `river-counter-a-${t.id}`, gradientUnits: "userSpaceOnUse", x1: 0, y1: 0, x2: t.entry.x, y2: 0 }, defs);
     for (const [o, col, op] of [[0, ink, 0], [off(t.riseFrom), ink, 0], [off(t.riseFrom + 0.5 * L), ink, 0.06], [off(t.riseFrom + 0.85 * L), band, 0.38], [1, band, MOUTH]] as const) el("stop", { offset: o, "stop-color": col, "stop-opacity": op }, rise);
-    const label = `${name.get(t.source)} fed into ${name.get(t.target)}, ${t.year}`;
+    const type = data.relationships.find((r) => r.id === t.id)?.type ?? "Foundation";
+    const label = `${name.get(t.source)}${linkPhrase(type)}${name.get(t.target)}, ${t.year}`;
     const wedge = el("g", { class: "pwedge", "data-id": t.id, "data-source": t.source, "data-target": t.target, "data-moved": String(t.entry.moved), tabindex: 0, role: "button", "aria-label": label }, drawn);
     el("path", { class: "pwedge-area", d, fill: `url(#river-counter-a-${t.id})` }, wedge);
     // inside the wedge, so its stops take the wedge's line opacities, which a hover raises

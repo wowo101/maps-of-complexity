@@ -3726,6 +3726,18 @@ await darkCtx.close();
   const named = await cr.evaluate(() => [...document.querySelectorAll("#river-area .pcounter-name")].map((n) => n.textContent));
   check("a link to a discipline opens the river fitted with its counter-river: a wedge for each influence into a programme and its name", linked && fitted.whole && named.includes("Statistical Mechanics"), { wedges: await wedges(), want: fromStat, fitted, named });
   check("a link to a discipline leaves the river's Discipline influences switch off", !(await cr.isChecked("#optDisciplineInfluences")));
+  // while it shows, the bands it lights (every programme fed, a skipped entry's too) stand at 1 and the rest at
+  // 0.1, also after a hover has come and gone
+  const fades = () => cr.evaluate(() => { const o = {}; for (const b of document.querySelectorAll("#river-area .pbar[data-id]")) { const v = b.style.getPropertyValue("--o"); (o[b.dataset.id] ??= new Set()).add(v); } return Object.fromEntries(Object.entries(o).map(([k, s]) => [k, [...s].join("|")])); });
+  const litWant = new Set(inflowsOf((r) => r.sourceId === 21).map((r) => String(r.targetId)));
+  const fadeOk = (f) => Object.entries(f).every(([id, v]) => v === (litWant.has(id) ? "1" : "0.1"));
+  const fadedFirst = await fades();
+  await cr.hover('#river-area .pbar[data-id="1"] .pbody', { force: true });
+  await cr.waitForTimeout(300);
+  await cr.mouse.move(5, 5);
+  await cr.waitForTimeout(400);
+  const fadedAfter = await fades();
+  check("while a counter-river shows, every programme it fed stands at 1 and the rest at 0.1, also after a hover", fadeOk(fadedFirst) && fadeOk(fadedAfter) && fadedFirst["22"] === "1", { first: Object.entries(fadedFirst).filter(([id, v]) => v !== (litWant.has(id) ? "1" : "0.1")).slice(0, 4), after: Object.entries(fadedAfter).filter(([id, v]) => v !== (litWant.has(id) ? "1" : "0.1")).slice(0, 4) });
   const cut = await cr.evaluate(() => [...document.querySelectorAll("#river-counter-mask use")].map((u) => u.getAttribute("href")));
   check("the counter-river cuts out the bands it lights", cut.includes("#river-ob-17") && cut.includes("#river-ob-63"), cut.slice(0, 6));
 
@@ -3733,7 +3745,8 @@ await darkCtx.close();
   const first = cr.locator("#river-area .pwedge").first();
   const box = await first.locator(".pwedge-area").boundingBox();
   const fid = Number(await first.getAttribute("data-id"));
-  const tubeEnd = await cr.evaluate((id) => { const p = document.querySelector(`#river-area .pwedge[data-id="${id}"] .pwedge-area`); const l = p.getTotalLength(); const svg = p.ownerSVGElement, m = p.getScreenCTM(); let best = null; for (let s = 0; s < l; s += 4) { const q = p.getPointAtLength(s); const pt = svg.createSVGPoint(); pt.x = q.x; pt.y = q.y; const sc = pt.matrixTransform(m); const top = document.elementFromPoint(sc.x, sc.y); if (top?.closest(`.pwedge[data-id="${id}"]`)) { best = { x: sc.x, y: sc.y }; break; } } return best; }, fid);
+  // a point inside the wedge: on its middle field line, where the wedge is on top
+  const tubeEnd = await cr.evaluate((id) => { const ls = document.querySelectorAll(`#river-area .pwedge[data-id="${id}"] .pwedge-lines path`), p = ls[Math.floor(ls.length / 2)]; const l = p.getTotalLength(); const svg = p.ownerSVGElement, m = p.getScreenCTM(); let best = null; for (let s = l * 0.8; s < l; s += 3) { const q = p.getPointAtLength(s); const pt = svg.createSVGPoint(); pt.x = q.x; pt.y = q.y; const sc = pt.matrixTransform(m); const top = document.elementFromPoint(sc.x, sc.y); if (top?.closest(`.pwedge[data-id="${id}"]`)) { best = { x: sc.x, y: sc.y }; break; } } return best; }, fid);
   if (tubeEnd) await cr.mouse.move(tubeEnd.x, tubeEnd.y);
   await cr.waitForTimeout(250);
   const tip = await cr.evaluate(() => { const t = document.querySelector(".work-tip"); return t && !t.hidden ? t.textContent : null; });
@@ -3783,7 +3796,14 @@ await darkCtx.close();
   await cr.locator("#river-area .pwedge").first().focus();
   const focusable = await cr.evaluate(() => document.activeElement?.classList.contains("pwedge") && document.activeElement.getAttribute("tabindex") === "0");
   await cr.keyboard.press("Enter");
-  check("a wedge takes the keyboard's focus and Enter selects its influence", focusable && hash(cr) === `#r${kid}` && (await waitWedges(1)), { focusable, hash: hash(cr) });
+  const selectedOne = await waitWedges(1);
+  const kept = await cr.evaluate(() => document.activeElement?.closest?.(".pwedge")?.dataset.id ?? document.activeElement?.tagName);
+  check("a wedge takes the keyboard's focus and Enter selects its influence, the focus staying on it", focusable && hash(cr) === `#r${kid}` && selectedOne && kept === kid, { focusable, hash: hash(cr), kept });
+  // a critique is announced as one
+  await cr.goto(`${base}#r85`, { waitUntil: "load" });
+  await waitWedges(1);
+  const critique = await cr.locator("#river-area .pwedge").first().getAttribute("aria-label");
+  check("a critique's wedge is announced as a critique", critique?.includes("was critiqued by") === true, critique);
 
   // a programme: no counter-river with the switch off, its discipline influences with it on; nothing at rest or under a hover
   await cr.goto(`${base}#p17`, { waitUntil: "load" });

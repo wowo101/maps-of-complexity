@@ -449,7 +449,7 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
   // selection), the last geometry and what it was drawn for, and the Show switches it reads
   let display: DisplayState | null = null;
   const fields = new Map<string, RiverField>(), fetching = new Map<string, Promise<RiverField | null>>();
-  let geometry: { key: string; river: CounterRiver } | null = null, drawnKey: string | null = null;
+  let geometry: { key: string; river: CounterRiver } | null = null, drawnKey: string | null = null, refocus: string | null = null;
   const fieldOf = (file: string): Promise<RiverField | null> => {
     if (!fetching.has(file))
       fetching.set(file, fetch(`${base}/timeline/field/${file}.json`).then(async (res) => {
@@ -469,6 +469,10 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     const h = last, s = svg;
     if (!s || !h || !display) return;
     const influences = counterOf(h, data, display);
+    // a wedge holding the keyboard's focus is remembered across the redraws a selection makes (it may clear the
+    // drawing before drawing the selection's), and focused again in the next drawing that has it
+    const holder = document.activeElement?.closest?.(".pwedge")?.getAttribute("data-id");
+    if (holder) refocus = holder;
     if (!influences.length) {
       if (drawnKey !== null) drawCounter(s, null, new Set(), data, area.dataset.lens as Lens);
       drawnKey = null;
@@ -482,11 +486,26 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     }
     const key = `${file}:${influences.map((i) => i.id).sort((a, b) => a - b).join(",")}`;
     if (geometry?.key !== key) geometry = { key, river: counterRiver(field, influences, l) };
-    // the lit bands follow the selection alone, so a hover leaves the drawing as it is
-    const lit = new Set<number>(geometry.river.tubes.map((t) => t.target)), sel = h.selected;
+    const lit = counterLit(h)!;
+    const litKey = `${key}|${[...lit].sort((a, b) => a - b).join(",")}`;
+    if (drawnKey !== litKey || !s.querySelector(".pcounter")) {
+      drawCounter(s, geometry.river, lit, data, l);
+      if (refocus) s.querySelector<SVGGElement>(`.pwedge[data-id="${refocus}"]`)?.focus({ preventScroll: true });
+      refocus = null;
+    }
+    drawnKey = litKey;
+    area.dataset.counter = String(geometry.river.tubes.length);
+  };
+  // The bands a counter-river lights, following the selection alone, so a hover leaves them as they are: every
+  // programme its influences enter (a skipped one's too), the selection and a programme's direct neighbours, or an
+  // influence's two ends; null when no counter-river shows
+  const counterLit = (h: Highlight): Set<number> | null => {
+    if (!display) return null;
+    const influences = counterOf(h, data, display);
+    if (!influences.length) return null;
+    const lit = new Set<number>(influences.map((i) => i.target)), sel = h.selected;
     if (sel?.kind === "paradigm") {
       lit.add(sel.id);
-      // a programme's direct neighbours too; a discipline lights only the programmes it entered
       if (data.paradigms.find((p) => p.id === sel.id)?.kind === "programme")
         for (const r of data.relationships) if (r.sourceId === sel.id || r.targetId === sel.id) lit.add(r.sourceId === sel.id ? r.targetId : r.sourceId);
     } else if (sel?.kind === "relationship") {
@@ -494,11 +513,15 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
       if (r) { lit.add(r.sourceId); lit.add(r.targetId); }
     }
     for (const id of [...lit]) if (h.paradigms.get(id)?.hidden) lit.delete(id);
-    const litKey = `${key}|${[...lit].sort((a, b) => a - b).join(",")}`;
-    if (drawnKey !== litKey || !s.querySelector(".pcounter")) drawCounter(s, geometry.river, lit, data, l);
-    drawnKey = litKey;
-    area.dataset.counter = String(geometry.river.tubes.length);
-    for (const node of s.querySelectorAll<SVGElement>(".pbar[data-id]")) setVar(node, "--o", lit.has(Number(node.dataset.id)) ? "1" : "0.1");
+    return lit;
+  };
+  // The highlight the river draws: its own, and while a counter-river shows the bands it lights at 1 and the
+  // rest at 0.1, written through the one highlight so the strands' ends and the works follow the bands
+  const painted = (h: Highlight): Highlight => {
+    const r = riverHighlight(h), lit = counterLit(h);
+    if (!lit) return r;
+    const paradigms = new Map([...r.paradigms].map(([id, s]) => [id, s.hidden ? s : { ...s, opacity: lit.has(id) ? 1 : 0.1 }]));
+    return { ...r, paradigms };
   };
   let worksOn = true;
   let last: Highlight | null = null;
@@ -564,7 +587,7 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     area.dataset.lens = l;
     area.dataset.heights = s;
     if (last) {
-      applyRiver(svg, riverHighlight(last));
+      applyRiver(svg, painted(last));
       labelWorks(svg, workMap);
       updateCounter();
     }
@@ -623,7 +646,7 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
       const moved = h.year !== (last?.year ?? null);
       last = h;
       if (!svg) return;
-      applyRiver(svg, riverHighlight(h));
+      applyRiver(svg, painted(h));
       labelWorks(svg, workMap);
       updateCounter();
       if (moved) drawn.axes();
@@ -650,6 +673,8 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
       worksOn = d.works;
       display = d;
       svg?.classList.toggle("works-on", worksOn);
+      // the switches decide whether a counter-river shows, and so the bands' fade
+      if (svg && last) applyRiver(svg, painted(last));
       updateCounter();
     },
     // the counter-river's entry colours are read from the theme's colours, so a theme change redraws it

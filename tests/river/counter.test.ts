@@ -73,6 +73,11 @@ describe.each(RIVER_FILES)("the counter-river in $file", ({ lens, heights, file 
       if (!t.entry.moved) expect(t.entry.x).toBeCloseTo(xOf(t.year), 6);
     }
   });
+  test("lands on a thread only where its band has one", () => {
+    const band = new Map(field.bands.map((b) => [b.id, b]));
+    const wrong = selections.flatMap((s) => counterRiver(field, s.influences, lens).tubes.filter((t) => t.entry.thread && !(band.get(t.target)!.k0 < band.get(t.target)!.body)).map((t) => t.id));
+    expect([...new Set(wrong)]).toEqual([]);
+  });
   test("skips the left edge", () => {
     expect(counterRiver(field, inflows.filter((f) => f.source === 21), lens).skipped).toContain(inflows.find((f) => f.source === 21 && f.target === 22)!.id);
   });

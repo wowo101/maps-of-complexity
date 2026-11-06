@@ -576,8 +576,10 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   shows for a selected discipline (its influences into shown programmes), a selected influence from a discipline,
   and a selected programme while the river-only Show switch Discipline influences is on (off at first, untouched by
   a discipline link, `data-adds`, so the Show button does not count it as hidden); never at rest or on a hover. While
-  it shows, the bands it does not light (its targets, the selection and a programme's direct neighbours) fall to
-  0.1, the lit ones are cut out of it (their cores with the halo), and a discipline opens the river fitted. Each
+  it shows, the bands it lights (every programme fed, a skipped entry's too, the selection, and a programme's
+  direct neighbours) stand at 1 and the rest at 0.1, written through the highlight (`painted` in `river.ts`, so the
+  strands' ends follow); the lit ones are cut out of it (their cores with the halo), and a discipline opens the
+  river fitted. A wedge holding the keyboard's focus keeps it across a redraw. Each
   wedge is a `.pwedge` with its relationship's id, so `interact.ts` treats it, and its year, as the influence; a
   hovered or focused wedge glows (filters `river-counter-glow-dark` and `-light`) and `wireTip` shows the
   influence. `tests/river/counter.test.ts` runs the checks of `tests/river/counter-audit.ts` on all 52 selections
