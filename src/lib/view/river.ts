@@ -14,8 +14,11 @@
 import { HEIGHTS, HEIGHTS_KEY, HEIGHTS_RENAMED, LENSES, LENS_KEY, riverFile, type HeightScale, type Lens } from "../river/lens";
 import { decadeTicks } from "../river/decades";
 import type { Selected } from "./selection";
-import type { DisplayState, Drawing, ViewEnv, ViewWork, ZoomControl } from "./types";
-import { applyMarks, HOVER_BACKDROP, INFLUENCE_REST, type Highlight } from "./highlight";
+import type { DisplayState, Drawing, ViewData, ViewEnv, ViewWork, ZoomControl } from "./types";
+import { counterRiver, type CounterRiver } from "../river/counter";
+import { decodeField, type RiverField } from "../river/field";
+import { counterOf, drawCounter } from "./counter";
+import { applyMarks, DIRECT, HOVER_BACKDROP, INFLUENCE_REST, type Highlight } from "./highlight";
 import { wireMap, type MapHandlers, type YearReport } from "./interact";
 import { wireTip } from "./tip";
 import { NARROW, storeChoice, storedChoice } from "./display";
@@ -439,8 +442,55 @@ function wireAxes(area: HTMLElement, strips: HTMLElement[], getSvg: () => SVGSVG
   });
 }
 
-async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string, lens: Lens, heights: HeightScale, handlers: MapHandlers, works: ViewWork[], arrived: Promise<void>): Promise<RiverDrawing> {
+async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string, lens: Lens, heights: HeightScale, handlers: MapHandlers, data: ViewData, arrived: Promise<void>): Promise<RiverDrawing> {
+  const works = data.works;
   let svg: SVGSVGElement | null = null;
+  // the disciplines' counter-river: each drawing's field, fetched once (a failed fetch is tried again on the next
+  // selection), the last geometry and what it was drawn for, and the Show switches it reads
+  let display: DisplayState | null = null;
+  const fields = new Map<string, RiverField>(), fetching = new Map<string, Promise<RiverField | null>>();
+  let geometry: { key: string; river: CounterRiver } | null = null, drawnKey: string | null = null;
+  const fieldOf = (file: string): Promise<RiverField | null> => {
+    if (!fetching.has(file))
+      fetching.set(file, fetch(`${base}/timeline/field/${file}.json`).then(async (res) => {
+        if (!res.ok) throw new Error(String(res.status));
+        const f = decodeField(await res.text());
+        fields.set(file, f);
+        return f;
+      }).catch(() => {
+        fetching.delete(file);
+        return null;
+      }));
+    return fetching.get(file)!;
+  };
+  // draws the counter-river the highlight asks for, or clears it; while it shows, the bands it does not light fall to
+  // 0.1 and those it lights (the selection, its entries and, for a programme, its direct neighbours) stand at 1
+  const updateCounter = (): void => {
+    const h = last, s = svg;
+    if (!s || !h || !display) return;
+    const influences = counterOf(h, data, display);
+    if (!influences.length) {
+      if (drawnKey !== null) drawCounter(s, null, new Set(), data, area.dataset.lens as Lens);
+      drawnKey = null;
+      area.dataset.counter = "0";
+      return;
+    }
+    const l = area.dataset.lens as Lens, file = riverFile(l, area.dataset.heights as HeightScale), field = fields.get(file);
+    if (!field) {
+      void fieldOf(file).then((f) => { if (f && svg === s) updateCounter(); });
+      return;
+    }
+    const key = `${file}:${influences.map((i) => i.id).sort((a, b) => a - b).join(",")}`;
+    if (geometry?.key !== key) geometry = { key, river: counterRiver(field, influences, l) };
+    const lit = new Set<number>(geometry.river.tubes.map((t) => t.target));
+    if (h.selected?.kind === "paradigm") lit.add(h.selected.id);
+    for (const [id, p] of h.paradigms) if (!p.hidden && p.opacity >= DIRECT - 1e-6) lit.add(id);
+    const litKey = `${key}|${[...lit].sort((a, b) => a - b).join(",")}`;
+    if (drawnKey !== litKey || !s.querySelector(".pcounter")) drawCounter(s, geometry.river, lit, data, l);
+    drawnKey = litKey;
+    area.dataset.counter = String(geometry.river.tubes.length);
+    for (const node of s.querySelectorAll<SVGElement>(".pbar[data-id]")) setVar(node, "--o", lit.has(Number(node.dataset.id)) ? "1" : "0.1");
+  };
   let worksOn = true;
   let last: Highlight | null = null;
   // the works the labels and the tooltip read, filled when the page's details arrive, and the
@@ -501,9 +551,11 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     }
     svg.classList.toggle("works-on", worksOn);
     zoom.apply();
+    drawnKey = null;
     if (last) {
       applyRiver(svg, riverHighlight(last));
       labelWorks(svg, workMap);
+      updateCounter();
     }
     if (focused) svg.querySelector<SVGGElement>(`.pbar[data-id="${focused}"][tabindex]`)?.focus({ preventScroll: true });
     area.dataset.lens = l;
@@ -562,6 +614,7 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
       if (!svg) return;
       applyRiver(svg, riverHighlight(h));
       labelWorks(svg, workMap);
+      updateCounter();
       if (moved) drawn.axes();
       // the slider's value is the year shown, however it came: pointed at, kept or stepped
       const head = strips[0]!;
@@ -584,10 +637,23 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     },
     setDisplay(d) {
       worksOn = d.works;
+      display = d;
       svg?.classList.toggle("works-on", worksOn);
+      updateCounter();
+    },
+    // the counter-river's entry colours are read from the theme's colours, so a theme change redraws it
+    setTheme() {
+      drawnKey = null;
+      updateCounter();
     },
     reveal(sel) {
       if (!svg || area.clientWidth === 0) return;
+      // a discipline opens the whole river, fitted, so its counter-river shows at once (on a narrow screen as
+      // the river opens there)
+      if (sel?.kind === "paradigm" && data.paradigms.find((p) => p.id === sel.id)?.kind === "discipline" && !matchMedia(NARROW).matches) {
+        placed = true;
+        return drawn.reset();
+      }
       if (!placed) return place(sel);
       const p = pointOf(sel);
       if (p) show(p);
@@ -659,7 +725,7 @@ export async function mountRiver(env: ViewEnv): Promise<RiverDrawing> {
     foot.setAttribute("aria-hidden", "true");
     area.after(foot);
   }
-  river = await loadRiver(area, [env.strip!, foot], env.base, storedLens(), storedHeights(), env.handlers, env.data.works, env.details.ready);
+  river = await loadRiver(area, [env.strip!, foot], env.base, storedLens(), storedHeights(), env.handlers, env.data, env.details.ready);
   // a reading or heights chosen while the river loaded are drawn now
   const chosen = boxes.find((b) => b.checked), scale = scales.find((b) => b.checked);
   if (chosen && chosen.value !== area.dataset.lens) chosen.dispatchEvent(new Event("change"));

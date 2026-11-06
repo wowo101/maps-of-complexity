@@ -101,6 +101,8 @@ export interface DisplayState {
   people: boolean;
   // the disciplines, and every influence touching one
   disciplines: boolean;
+  // the river's counter-river for a selected programme: the influences into it from disciplines
+  disciplineInfluences: boolean;
   // the Lifecycles view's scale: uptake and generativity each relative to its own peak, or all and
   // core top works per million works of the programme's home fields
   scale: Scale;

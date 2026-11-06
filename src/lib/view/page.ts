@@ -46,7 +46,7 @@ const present = (): Drawing[] => VIEWS.flatMap((v) => drawings[v] ?? []);
 // What the Show switches set, pushed to every present drawing on each change and to a view on
 // arrival; wireToggle and wireStoredRadios (below) set it from the switches at once, so these
 // starting values only stand until then
-const display: DisplayState = { types: new Set(data.relationships.map((r) => r.type)), works: true, people: false, disciplines: false, scale: SCALES[0]! };
+const display: DisplayState = { types: new Set(data.relationships.map((r) => r.type)), works: true, people: false, disciplines: false, disciplineInfluences: false, scale: SCALES[0]! };
 const filters = new Filters(data.categories);
 const announce = announcer();
 
