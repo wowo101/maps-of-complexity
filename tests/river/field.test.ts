@@ -38,7 +38,7 @@ describe.each(RIVER_FILES)("the $file field", ({ lens, heights }) => {
     const back = decodeField(encodeField(f));
     for (const [i, b] of f.bands.entries()) {
       const c = back.bands[i]!;
-      expect([c.id, c.k0, c.body, c.cat]).toEqual([b.id, b.k0, b.body, b.cat]);
+      expect([c.id, c.x0, c.k0, c.body, c.cat]).toEqual([b.id, b.x0, b.k0, b.body, b.cat]);
       for (const key of ["centre", "half"] as const) for (let j = 0; j < b[key].length; j++) expect(Math.abs(c[key][j]! - b[key][j]!)).toBeLessThanOrEqual(0.125 + 1e-9);
     }
   });

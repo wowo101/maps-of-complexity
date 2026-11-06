@@ -10,7 +10,9 @@ export const FIELD_STEP = 3;
 export interface FieldBand {
   id: number;
   cat: number;
-  // the first column, and the first column of the body (the columns before it are the thread)
+  // its exact first x (the thread's or the body's), the first column, and the first column of the body (the
+  // columns before it are the thread)
+  x0: number;
   k0: number;
   body: number;
   // per column from k0
@@ -51,7 +53,7 @@ export function buildField(width: number, height: number, sources: FieldSource[]
       half.push(h);
       core?.push(onThread || !s.core ? h : s.core(x));
     }
-    return { id: s.id, cat: s.cat, k0, body, centre, half, core };
+    return { id: s.id, cat: s.cat, x0: Math.floor((s.thread ? Math.min(s.thread.x0, x0) : x0) * 100) / 100, k0, body, centre, half, core };
   });
   return { step: FIELD_STEP, width, height, bands };
 }
@@ -61,10 +63,10 @@ const pack = (a: number[]) => a.map((v, i) => Math.round(v * Q) - (i ? Math.roun
 const unpack = (a: number[]) => { let v = 0; return a.map((d) => (v += d) / Q); };
 
 export function encodeField(f: RiverField): string {
-  return JSON.stringify({ s: f.step, w: f.width, h: f.height, b: f.bands.map((b) => [b.id, b.cat, b.k0, b.body, pack(b.centre), pack(b.half), b.core ? pack(b.core) : 0]) });
+  return JSON.stringify({ s: f.step, w: f.width, h: f.height, b: f.bands.map((b) => [b.id, b.cat, b.x0, b.k0, b.body, pack(b.centre), pack(b.half), b.core ? pack(b.core) : 0]) });
 }
 
 export function decodeField(text: string): RiverField {
-  const o = JSON.parse(text) as { s: number; w: number; h: number; b: [number, number, number, number, number[], number[], number[] | 0][] };
-  return { step: o.s, width: o.w, height: o.h, bands: o.b.map(([id, cat, k0, body, c, h, core]) => ({ id, cat, k0, body, centre: unpack(c), half: unpack(h), core: core ? unpack(core) : null })) };
+  const o = JSON.parse(text) as { s: number; w: number; h: number; b: [number, number, number, number, number, number[], number[], number[] | 0][] };
+  return { step: o.s, width: o.w, height: o.h, bands: o.b.map(([id, cat, x0, k0, body, c, h, core]) => ({ id, cat, x0, k0, body, centre: unpack(c), half: unpack(h), core: core ? unpack(core) : null })) };
 }
