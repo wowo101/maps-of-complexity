@@ -121,19 +121,19 @@ export function counterRiver(field: RiverField, influences: CounterInfluence[], 
   }));
   // the river's outline (its bodies' outermost edges), carried back to the left edge and smoothed by four passes of
   // an 81-column box
-  const T0 = new Float64Array(ncol).fill(NaN), B0 = new Float64Array(ncol).fill(NaN);
+  const top0 = new Float64Array(ncol).fill(NaN), bot0 = new Float64Array(ncol).fill(NaN);
   for (const b of field.bands) for (let i = b.body - b.k0; i < b.centre.length; i++) {
     const k = b.k0 + i, t = b.centre[i]! - b.half[i]!, bo = b.centre[i]! + b.half[i]!;
-    T0[k] = Number.isFinite(T0[k]!) ? Math.min(T0[k]!, t) : t;
-    B0[k] = Number.isFinite(B0[k]!) ? Math.max(B0[k]!, bo) : bo;
+    top0[k] = Number.isFinite(top0[k]!) ? Math.min(top0[k]!, t) : t;
+    bot0[k] = Number.isFinite(bot0[k]!) ? Math.max(bot0[k]!, bo) : bo;
   }
-  const firstK = T0.findIndex(Number.isFinite);
+  const firstK = top0.findIndex(Number.isFinite);
   let lt = NaN, lb = NaN;
-  let T: Float64Array<ArrayBuffer> = new Float64Array(ncol), B: Float64Array<ArrayBuffer> = new Float64Array(ncol);
-  for (let k = 0; k < ncol; k++) { const kk = Math.max(k, firstK); if (Number.isFinite(T0[kk]!)) { lt = T0[kk]!; lb = B0[kk]!; } T[k] = lt; B[k] = lb; }
+  let outTop: Float64Array<ArrayBuffer> = new Float64Array(ncol), outBot: Float64Array<ArrayBuffer> = new Float64Array(ncol);
+  for (let k = 0; k < ncol; k++) { const kk = Math.max(k, firstK); if (Number.isFinite(top0[kk]!)) { lt = top0[kk]!; lb = bot0[kk]!; } outTop[k] = lt; outBot[k] = lb; }
   const box = (m: Float64Array<ArrayBuffer>): Float64Array<ArrayBuffer> => { for (let p = 0; p < 4; p++) { const o = new Float64Array(ncol); for (let k = 0; k < ncol; k++) { let s = 0; for (let d = -40; d <= 40; d++) s += m[Math.min(ncol - 1, Math.max(0, k + d))]!; o[k] = s / 81; } m = o; } return m; };
-  T = box(T);
-  B = box(B);
+  outTop = box(outTop);
+  outBot = box(outBot);
 
   // the entries: the band's edges at the influence's year, on its thread before its body, or at its first body
   // column where it had not begun; those too near the left edge are not drawn
@@ -161,7 +161,7 @@ export function counterRiver(field: RiverField, influences: CounterInfluence[], 
   }
   // the outline, at least as tall as the band, gives each tube its relative place at its entry; one order for the
   // whole way, by that place; the band is level at the left, stacked in that order on the river's middle there
-  const env = (x: number) => { let t = atColumn(T, x, step), b = atColumn(B, x, step); if (b - t < total) { const m = (t + b) / 2; t = m - total / 2; b = m + total / 2; } return [t, b] as const; };
+  const env = (x: number) => { let t = atColumn(outTop, x, step), b = atColumn(outBot, x, step); if (b - t < total) { const m = (t + b) / 2; t = m - total / 2; b = m + total / 2; } return [t, b] as const; };
   for (const t of tubes) {
     const [et, eb] = env(t.entry.x);
     t.s = (t.yc - et) / (eb - et);
@@ -173,7 +173,7 @@ export function counterRiver(field: RiverField, influences: CounterInfluence[], 
   tubes.sort((a, b) => a.s - b.s || a.yc - b.yc);
   let cum = 0;
   for (const t of tubes) { t.slot = cum + t.width / 2; cum += t.width; }
-  const M0 = (atColumn(T, 0, step) + atColumn(B, 0, step)) / 2;
+  const M0 = (atColumn(outTop, 0, step) + atColumn(outBot, 0, step)) / 2;
   for (const t of tubes) {
     // the river's flow at the entry: the slopes of the bands' centres over six columns either side, weighted by
     // nearness, the target band six times
