@@ -13,6 +13,7 @@ import { PX_PER_YEAR, RIVER, smooth, xOf as X, yearAt, YEARS as years, type Lens
 import type { HeightScale } from "./lens";
 import { bandAlong, clipEnds, lineY, polyPath, slopeAt, spline, stubField, verticalOutlineOf, type Outline, type Pt } from "./geometry";
 import { encodeNear, nearPeakYears } from "../generative";
+import { buildField, type RiverField } from "./field";
 import { makeHeights } from "./heights";
 import { loadImportance } from "./importance";
 import { placeLabels, type Label, type LabelSpan } from "./labels";
@@ -101,7 +102,9 @@ export interface RiverGeometry {
   near: string;
   // for the tests: a band's centreline, half-height by year and border (side 1 below, -1 above);
   // the stack the centrelines follow
-  debug: { stack: Stack; bandAt(id: number): { line: Pt[]; half: (tf: number) => number; core: ((tf: number) => number) | null; edge: (side: number, x: number) => number }; labelsAt(id: number): LabelSpan[] };
+  // every band's centre and half per column, for the disciplines' counter-river (field.ts)
+  field: RiverField;
+  debug: { stack: Stack; bandAt(id: number): { line: Pt[]; half: (tf: number) => number; core: ((tf: number) => number) | null; edge: (side: number, x: number) => number }; threadAt(id: number): { x0: number; half: (x: number) => number } | null; labelsAt(id: number): LabelSpan[] };
 }
 
 export type { Audit };
@@ -528,5 +531,7 @@ export function renderRiver(lens: Lens, model = loadModel(), { pinned = PINNED_R
     const fill: Gradient = { x1: x0, x2: x1, stops: halo ? stops.map((st) => ({ ...st, color: overSurface(st.color, STRAND_OP) })) : stops };
     return { id: r.id, type: r.type, source: r.source.id, target: r.target.id, from: [x0, y0], to: [x1, y1], d: `M${x0.toFixed(1)} ${y0.toFixed(1)}C${c1[0].toFixed(1)} ${c1[1].toFixed(1)} ${c2[0].toFixed(1)} ${c2[1].toFixed(1)} ${x1.toFixed(1)} ${y1.toFixed(1)}`, width: weakWidth, opacity: halo ? 1 : STRAND_OP, fill };
   });
-  return { width: W, height: H, lens, scale, bands, strands, weak, strandOrder, audit, near: encodeNear(nearPeakYears(imp, paradigms)), debug: { stack, bandAt: (id) => ({ line: lines.get(id)!, half: halfD(byId.get(id)!), core: lens === "halo" ? coreD(byId.get(id)!) : null, edge: (side, x) => edgeY(byId.get(id)!, side, x) }), labelsAt: (id) => placement.spans.get(id) ?? [] } };
+  const threadAt = (id: number) => { const th = threadOf.get(id); return th ? { x0: th.x0, half: (x: number) => th.tw(yearAt(x)), line: th.pts } : null; };
+  const field = buildField(W, H, paradigms.filter((p) => lines.has(p.id)).map((p) => ({ id: p.id, cat: cat(p), body: lines.get(p.id)!, edge: (side: -1 | 1, x: number) => edgeY(p, side, x), core: lens === "halo" ? (x: number) => coreD(p)(yearAt(x)) : null, thread: threadAt(p.id) })));
+  return { width: W, height: H, lens, scale, bands, strands, weak, strandOrder, audit, near: encodeNear(nearPeakYears(imp, paradigms)), field, debug: { stack, bandAt: (id) => ({ line: lines.get(id)!, half: halfD(byId.get(id)!), core: lens === "halo" ? coreD(byId.get(id)!) : null, edge: (side, x) => edgeY(byId.get(id)!, side, x) }), threadAt, labelsAt: (id) => placement.spans.get(id) ?? [] } };
 }
