@@ -69,6 +69,9 @@ function targetOf(t: EventTarget | null, at?: { clientX: number; clientY: number
   if (under !== null) return { kind: "paradigm", id: under };
   const work = e?.closest<SVGGElement>(".pwork, .pwork-links");
   if (work) return { kind: "work", id: Number(work.dataset.id) };
+  // a wedge of the disciplines' counter-river, or its year, is its influence
+  const wedge = e?.closest<SVGElement>(".pwedge, .pwedge-year");
+  if (wedge) return { kind: "relationship", id: Number(wedge.dataset.id) };
   const bar = e?.closest<SVGGElement>(".pbar");
   if (bar) return { kind: "paradigm", id: Number(bar.dataset.id) };
   const conn = e?.closest<SVGGElement>(".pconn");

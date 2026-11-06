@@ -60,9 +60,11 @@ const typeCounts = RELATIONSHIP_TYPES.map(
 // The Show switches and the views each applies to (`data-views`), where it shows and where the
 // Show button counts it when off, and whether it starts on (as `display` in page.ts does); the
 // Influences switch and its types share one list. A switch naming no view, or a view the registry
-// lacks, stops the build.
-const switches: { id: string; label: string; views: ViewKind[]; on: boolean }[] = [
+// lacks, stops the build. `adds`: a switch that only adds to a selection, hiding nothing when off, which
+// the Show button does not count.
+const switches: { id: string; label: string; views: ViewKind[]; on: boolean; adds?: boolean }[] = [
     { id: "optDisciplines", label: "Disciplines", views: ["network"], on: false },
+    { id: "optDisciplineInfluences", label: "Discipline influences", views: ["river"], on: false, adds: true },
     { id: "optWorks", label: "Works and events", views: ["river", "lifecycles"], on: true },
     { id: "optPeople", label: "People", views: ["network"], on: false },
 ];
@@ -231,7 +233,7 @@ for (const [name, views] of [...switches.map((s) => [s.id, s.views] as const), [
                             </fieldset>
                             {switches.map((s) => (
                                 <label data-views={s.views.join(" ")}>
-                                    <input type="checkbox" id={s.id} checked={s.on} />{" "}
+                                    <input type="checkbox" id={s.id} checked={s.on} data-adds={s.adds ? "" : undefined} />{" "}
                                     {s.label}
                                 </label>
                             ))}

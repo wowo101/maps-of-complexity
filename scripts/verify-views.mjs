@@ -3702,6 +3702,110 @@ await darkCtx.close();
   await nf.close();
 }
 
+// The disciplines' counter-river: a link to a discipline opens the river fitted with its wedges and its name; a
+// programme shows its discipline influences only with its own switch on, which a discipline link leaves off;
+// nothing at rest or under a hover; a hovered wedge glows alone and shows the influence in the site's tooltip; a
+// press and the keyboard select the influence, leaving its one wedge; the lit bands are cut out; a hidden category
+// drops its wedge; another reading redraws it; another theme recolours it
+{
+  const base = url.replace(/#.*$/, "");
+  const cr = await browser.newPage({ viewport: { width: 1500, height: 1100 } });
+  cr.setDefaultTimeout(15000);
+  const wedges = () => cr.locator("#river-area .pcounter .pwedge").count();
+  const waitWedges = (n) => cr.waitForFunction((k) => document.querySelectorAll("#river-area .pcounter .pwedge").length === k, n, { timeout: 15000 }).then(() => true, () => false);
+  const inflowsOf = (pick) => data.relationships.filter((r) => data.paradigms.find((p) => p.id === r.sourceId)?.kind === "discipline" && data.paradigms.find((p) => p.id === r.targetId)?.kind === "programme" && pick(r));
+  const fromStat = inflowsOf((r) => r.sourceId === 21 && r.year >= 1930).length, into17 = inflowsOf((r) => r.targetId === 17).length;
+  const linker = data.paradigms.find((p) => p.kind === "programme" && p.description.includes("[[p21|")) ?? data.paradigms.find((p) => p.description.includes("[[p21|"));
+  await cr.goto(`${base}#p${linker.id}`, { waitUntil: "load" });
+  await cr.waitForSelector("#river-area svg.priver");
+  await cr.waitForSelector('#panel a.link[data-select="p21"]');
+  await cr.click('#panel a.link[data-select="p21"]');
+  const linked = await waitWedges(fromStat);
+  await cr.waitForTimeout(300);
+  const fitted = await cr.evaluate(fitOf);
+  const named = await cr.evaluate(() => [...document.querySelectorAll("#river-area .pcounter-name")].map((n) => n.textContent));
+  check("a link to a discipline opens the river fitted with its counter-river: a wedge for each influence into a programme and its name", linked && fitted.whole && named.includes("Statistical Mechanics"), { wedges: await wedges(), want: fromStat, fitted, named });
+  check("a link to a discipline leaves the river's Discipline influences switch off", !(await cr.isChecked("#optDisciplineInfluences")));
+  const cut = await cr.evaluate(() => [...document.querySelectorAll("#river-counter-mask use")].map((u) => u.getAttribute("href")));
+  check("the counter-river cuts out the bands it lights", cut.includes("#river-ob-17") && cut.includes("#river-ob-63"), cut.slice(0, 6));
+
+  // hover: the tooltip and the glow on that wedge alone
+  const first = cr.locator("#river-area .pwedge").first();
+  const box = await first.locator(".pwedge-area").boundingBox();
+  const fid = Number(await first.getAttribute("data-id"));
+  const tubeEnd = await cr.evaluate((id) => { const p = document.querySelector(`#river-area .pwedge[data-id="${id}"] .pwedge-area`); const l = p.getTotalLength(); const svg = p.ownerSVGElement, m = p.getScreenCTM(); let best = null; for (let s = 0; s < l; s += 4) { const q = p.getPointAtLength(s); const pt = svg.createSVGPoint(); pt.x = q.x; pt.y = q.y; const sc = pt.matrixTransform(m); const top = document.elementFromPoint(sc.x, sc.y); if (top?.closest(`.pwedge[data-id="${id}"]`)) { best = { x: sc.x, y: sc.y }; break; } } return best; }, fid);
+  if (tubeEnd) await cr.mouse.move(tubeEnd.x, tubeEnd.y);
+  await cr.waitForTimeout(250);
+  const tip = await cr.evaluate(() => { const t = document.querySelector(".work-tip"); return t && !t.hidden ? t.textContent : null; });
+  const hot = await cr.evaluate(() => [...document.querySelectorAll("#river-area .pwedge.is-hot")].map((w) => Number(w.dataset.id)));
+  const moved = await cr.evaluate((id) => { const w = document.querySelector(`#river-area .pwedge[data-id="${id}"]`); return w?.dataset.moved === "true"; }, fid);
+  check("a hovered wedge shows its influence in the site's tooltip, saying it enters where its band begins only when its wedge does, and glows alone", !!box && tip?.includes("fed into") === true && tip.includes("Strength") && tip.includes("Enters where the band begins") === moved && hot.length === 1 && hot[0] === fid, { tip, hot, fid, moved });
+  check("hovering a wedge keeps the counter-river", (await wedges()) === fromStat, await wedges());
+
+  // a hidden category drops the wedge into its programme
+  await cr.mouse.move(5, 5);
+  const eco = cr.locator('.categories button[data-category="Ecology & Earth Systems"]');
+  await eco.click();
+  const dropped = await waitWedges(fromStat - 1);
+  await eco.click();
+  check("hiding a category drops the wedges into its programmes", dropped && (await waitWedges(fromStat)), await wedges());
+
+  // another reading redraws the counter-river; another theme recolours it
+  const shapeOf = () => cr.evaluate(() => document.querySelector("#river-area .pwedge .pwedge-area")?.getAttribute("d"));
+  const colourOf = () => cr.evaluate(() => getComputedStyle(document.querySelector("#river-area .pcounter linearGradient stop:last-child")).stopColor);
+  const before = await shapeOf(), colour = await colourOf();
+  await openDisplay(cr);
+  await cr.check('input[name="riverLens"][value="halo"]');
+  await cr.waitForFunction(() => document.getElementById("river-area").dataset.lens === "halo");
+  const redrawn = await waitWedges(fromStat);
+  const after = await shapeOf();
+  check("another reading redraws the counter-river", redrawn && !!after && after !== before, { redrawn, same: after === before });
+  await cr.check('input[name="riverLens"][value="shade"]');
+  await cr.waitForFunction(() => document.getElementById("river-area").dataset.lens === "shade");
+  await waitWedges(fromStat);
+  await cr.keyboard.press("Escape");
+  await cr.click('[data-theme-choice="dark"]');
+  await cr.waitForTimeout(300);
+  const dark = await colourOf();
+  check("another theme recolours the counter-river", !!dark && dark !== colour, { colour, dark });
+  await cr.click('[data-theme-choice="auto"]');
+
+  // a press on a wedge selects its influence, leaving its one wedge; Enter on a focused wedge does the same
+  await cr.goto(`${base}#p21`, { waitUntil: "load" });
+  await waitWedges(fromStat);
+  const press = await cr.evaluate(() => { const w = document.querySelector("#river-area .pwedge:last-of-type"), id = w.dataset.id, p = w.querySelector(".pwedge-area"), l = p.getTotalLength(), svg = p.ownerSVGElement, m = p.getScreenCTM(); for (let s = l * 0.45; s < l; s += 3) { const q = p.getPointAtLength(s); const pt = svg.createSVGPoint(); pt.x = q.x; pt.y = q.y; const sc = pt.matrixTransform(m); if (document.elementFromPoint(sc.x, sc.y)?.closest(`.pwedge[data-id="${id}"]`)) return { id, x: sc.x, y: sc.y }; } return { id }; });
+  if (press.x !== undefined) await cr.mouse.click(press.x, press.y);
+  const one = await waitWedges(1);
+  check("pressing a wedge selects its influence and leaves its one wedge", hash(cr) === `#r${press.id}` && one, { hash: hash(cr), want: `#r${press.id}`, wedges: await wedges() });
+  await cr.goto(`${base}#p21`, { waitUntil: "load" });
+  await waitWedges(fromStat);
+  const kid = await cr.locator("#river-area .pwedge").first().getAttribute("data-id");
+  await cr.locator("#river-area .pwedge").first().focus();
+  const focusable = await cr.evaluate(() => document.activeElement?.classList.contains("pwedge") && document.activeElement.getAttribute("tabindex") === "0");
+  await cr.keyboard.press("Enter");
+  check("a wedge takes the keyboard's focus and Enter selects its influence", focusable && hash(cr) === `#r${kid}` && (await waitWedges(1)), { focusable, hash: hash(cr) });
+
+  // a programme: no counter-river with the switch off, its discipline influences with it on; nothing at rest or under a hover
+  await cr.goto(`${base}#p17`, { waitUntil: "load" });
+  await cr.waitForSelector("#river-area svg.priver");
+  await cr.waitForTimeout(800);
+  const off = await wedges();
+  await openDisplay(cr);
+  await cr.check("#optDisciplineInfluences");
+  const on = await waitWedges(into17);
+  check("a programme shows its discipline influences only with the switch on", off === 0 && on, { off, on: await wedges(), want: into17 });
+  await cr.uncheck("#optDisciplineInfluences");
+  await cr.keyboard.press("Escape");
+  await cr.goto(`${base}#river`, { waitUntil: "load" });
+  await cr.waitForSelector("#river-area svg.priver");
+  await cr.waitForTimeout(600);
+  const rest = await wedges();
+  await cr.hover('#river-area .pbar[data-id="17"] .pbody', { force: true });
+  await cr.waitForTimeout(400);
+  check("no counter-river shows at rest or under a hover", rest === 0 && (await wedges()) === 0, { rest, hovered: await wedges() });
+  await cr.close();
+}
+
 await browser.close();
 for (const e of errors) check(`console: ${e}`, false);
 console.log(failures.length ? `\n${failures.length} failed` : "\nall checks passed");

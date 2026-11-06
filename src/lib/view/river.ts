@@ -17,8 +17,8 @@ import type { Selected } from "./selection";
 import type { DisplayState, Drawing, ViewData, ViewEnv, ViewWork, ZoomControl } from "./types";
 import { counterRiver, type CounterRiver } from "../river/counter";
 import { decodeField, type RiverField } from "../river/field";
-import { counterOf, drawCounter } from "./counter";
-import { applyMarks, DIRECT, HOVER_BACKDROP, INFLUENCE_REST, type Highlight } from "./highlight";
+import { counterOf, drawCounter, influenceTip } from "./counter";
+import { applyMarks, HOVER_BACKDROP, INFLUENCE_REST, type Highlight } from "./highlight";
 import { wireMap, type MapHandlers, type YearReport } from "./interact";
 import { wireTip } from "./tip";
 import { NARROW, storeChoice, storedChoice } from "./display";
@@ -482,9 +482,16 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     }
     const key = `${file}:${influences.map((i) => i.id).sort((a, b) => a - b).join(",")}`;
     if (geometry?.key !== key) geometry = { key, river: counterRiver(field, influences, l) };
-    const lit = new Set<number>(geometry.river.tubes.map((t) => t.target));
-    if (h.selected?.kind === "paradigm") lit.add(h.selected.id);
-    for (const [id, p] of h.paradigms) if (!p.hidden && p.opacity >= DIRECT - 1e-6) lit.add(id);
+    // the lit bands follow the selection alone, so a hover leaves the drawing as it is
+    const lit = new Set<number>(geometry.river.tubes.map((t) => t.target)), sel = h.selected;
+    if (sel?.kind === "paradigm") {
+      lit.add(sel.id);
+      for (const r of data.relationships) if (r.sourceId === sel.id || r.targetId === sel.id) lit.add(r.sourceId === sel.id ? r.targetId : r.sourceId);
+    } else if (sel?.kind === "relationship") {
+      const r = data.relationships.find((q) => q.id === sel.id);
+      if (r) { lit.add(r.sourceId); lit.add(r.targetId); }
+    }
+    for (const id of [...lit]) if (h.paradigms.get(id)?.hidden) lit.delete(id);
     const litKey = `${key}|${[...lit].sort((a, b) => a - b).join(",")}`;
     if (drawnKey !== litKey || !s.querySelector(".pcounter")) drawCounter(s, geometry.river, lit, data, l);
     drawnKey = litKey;
@@ -537,7 +544,7 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     if (!zoom) {
       zoom = scrollZoom(area, strips, () => svg, () => last?.year ?? null);
       wireMap(area, handlers);
-      wireTip(area, workMap);
+      wireTip(area, workMap, (id) => influenceTip(id, data, geometry?.river.tubes.find((t) => t.id === id)?.entry.moved ?? false));
       const z = zoom;
       // a year's place across the area's view, in pixels from its left edge, and a year stepped to by
       // the keyboard scrolled into the middle of the area when out of view
@@ -552,6 +559,8 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     svg.classList.toggle("works-on", worksOn);
     zoom.apply();
     drawnKey = null;
+    area.dataset.lens = l;
+    area.dataset.heights = s;
     if (last) {
       applyRiver(svg, riverHighlight(last));
       labelWorks(svg, workMap);

@@ -24,14 +24,28 @@ function precursorNode(node: SVGElement): HTMLSpanElement {
 }
 
 // A tooltip with the full citation, following the pointer over a work's mark, label or line, or
-// over a precursor's mark on the river, anywhere inside `root`
-export function wireTip(root: HTMLElement, works: Map<number, ViewWork>): void {
+// over a precursor's mark on the river, anywhere inside `root`; with `influence`, also over a wedge of the
+// river's counter-river or its year, showing what `influence` writes for the relationship
+export function wireTip(root: HTMLElement, works: Map<number, ViewWork>, influence?: (id: number) => Node): void {
   if (tipped.has(root)) return;
   tipped.add(root);
   const tip = tipElement();
   let shown: number | null = null;
   const workAt = (t: EventTarget | null) => (t as Element | null)?.closest<SVGElement>(".pwork, .pwork-links, .pancestor");
+  let wedgeShown: number | null = null;
   root.addEventListener("pointermove", (e) => {
+    const wedge = influence ? (e.target as Element | null)?.closest<SVGElement>(".pwedge, .pwedge-year") : null;
+    if (wedge) {
+      const id = Number(wedge.dataset.id);
+      if (id !== wedgeShown) tip.replaceChildren(influence!(id));
+      wedgeShown = id;
+      shown = null;
+      tip.hidden = false;
+      tip.style.left = `${e.clientX + 14}px`;
+      tip.style.top = `${e.clientY + 16}px`;
+      return;
+    }
+    wedgeShown = null;
     const node = workAt(e.target);
     if (!node) {
       tip.hidden = true;
@@ -54,5 +68,6 @@ export function wireTip(root: HTMLElement, works: Map<number, ViewWork>): void {
   root.addEventListener("pointerleave", () => {
     tip.hidden = true;
     shown = null;
+    wedgeShown = null;
   });
 }
