@@ -7,7 +7,8 @@ Guidance for Claude Code working in this repository.
 Maps of Complexity, interactive maps of complexity paradigms in three views. The first, the
 river, draws the 50 research programmes as bands over time from measured uptake and
 generativity, with the stronger influences as strands, and pointing at its year axis lights the
-programmes near their peak of generativity in that year; the second draws the programmes and their
+programmes near their peak of generativity in that year, and a selected discipline enters it as a
+counter-river of its influences; the second draws the programmes and their
 influences as a force-directed graph in three dimensions, with the disciplines and the people
 under Show (both off at first); the third,
 Lifecycles, gives each programme a panel of its uptake and generativity over time. Hovering
@@ -48,7 +49,7 @@ pnpm dev                          # http://localhost:4321/
 pnpm build && pnpm preview        # production build, served from dist/
 pnpm check                        # astro check: type errors
 pnpm test                         # vitest
-pnpm screenshot [url] [out.png]   # Playwright capture with counts; --dark --zoom=N --scale=works --group=G --fit=F --lens=halo --heights=total|scale --width=N --height=N --latency=ms --kbps=N --clip=x,y,w,h; prints requests and the time to the first drawn frame
+pnpm screenshot [url] [out.png]   # Playwright capture with counts; --dark --zoom=N --scale=works --group=G --fit=F --lens=halo --heights=total|scale --width=N --height=N --latency=ms --kbps=N --clip=x,y,w,h; prints requests, the time to the first drawn frame and the counter-river's wedges drawn
 pnpm verify [url]                 # Playwright DOM assertions on the three views, the switch and the theme
 pnpm river-index                  # src/data/importance.json from WORK/importance/composite/index.json
 pnpm river-pin [--reorder] [--perm=f] [--out=f]  # the river's pin (band order, splits, scale, middle line) into src/lib/river/pinned.json, keeping the band order while the programmes are the same; ~50 s (~2.5 min with a fresh order)
@@ -77,7 +78,7 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   the river, the switch, the hash, selection across views, a hidden category hiding a programme
   in every view, keyboard tabs, deep links, the works, people and titles fetched after the river and taken in on arrival, a person's link waiting for them, a description's links selecting the person and paradigm they name, the category bar in one scrolling row and the map tools in two at 390 px, no panel naming the timeline, a programme's panel giving its years and no measured ranges, a pinch over the map head and the Lifecycles view cancelled and over the panel left to the browser, the Show flyout
   (opening, Escape, outside press, Tab out) and its count of the current view's switches,
-  the disciplines switch (off at first, a link to a discipline turning it on) and the per-type influence switches in the network view, the network view (no two labels overlapping, chunk
+  the disciplines switch (off at first, a link to a discipline turning it on) and the per-type influence switches in the network view, the counter-river (a discipline link opening the river fitted with a wedge per influence and its name and leaving Discipline influences off, a programme's wedges only with that switch on, none at rest or under a hover, a hovered wedge's tooltip and glow, a press and Enter selecting its influence, the lit bands cut out, a hidden category dropping its wedge, another reading and another theme redrawing it), the network view (no two labels overlapping, chunk
   load, a missing chunk reloading once and then not retried, no WebGL not retried, raycast hover found by a pointer sweep, orbit without selecting, wheel, button and
   pinch zoom, the frame holding the nodes shown and refitting with the Show switches), the works and people layers (works on and people off by default, shown and hidden by their
   switches, works falling with a hidden category, a selected person's programmes the river's
@@ -566,6 +567,21 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   with the pin and warns past 10 %, where `tests/composite-scale.test.ts` fails too. A re-pin
   (`composite.py --pin`) is a decision: re-read every programme's dates with it
   (`docs/data-review.md`, section 1).
+- The disciplines' counter-river (design: `docs/superpowers/specs/2026-11-06-discipline-counter-river-design.md`;
+  prototype and its audit: `WORK/river/counter-river/`). The build writes each drawing's field
+  (`src/lib/river/field.ts`: every band's centre and half per 3-px column, its thread before its body, the halo's
+  core; about 9 KiB gzipped) to `/timeline/field/<file>.json`, cached beside the SVG. The river fetches it the first
+  time a counter-river is needed, `counterRiver` (`src/lib/river/counter.ts`, pure) computes the selection's tubes
+  and `src/lib/view/counter.ts` draws them into the SVG as `.pcounter`, under the lifted strands and the labels. It
+  shows for a selected discipline (its influences into shown programmes), a selected influence from a discipline,
+  and a selected programme while the river-only Show switch Discipline influences is on (off at first, untouched by
+  a discipline link, `data-adds`, so the Show button does not count it as hidden); never at rest or on a hover. While
+  it shows, the bands it does not light (its targets, the selection and a programme's direct neighbours) fall to
+  0.1, the lit ones are cut out of it (their cores with the halo), and a discipline opens the river fitted. Each
+  wedge is a `.pwedge` with its relationship's id, so `interact.ts` treats it, and its year, as the influence; a
+  hovered or focused wedge glows (filters `river-counter-glow-dark` and `-light`) and `wireTip` shows the
+  influence. `tests/river/counter.test.ts` runs the checks of `tests/river/counter-audit.ts` on all 52 selections
+  in the four drawings, the residues local to an entry listed by name (`ALLOWED`).
 - The Lifecycles view (`src/lib/view/lifecycles.ts`, a chunk) reads `/data/lifecycles.json`
   (`lifecyclesFile` in `src/lib/lifecycles.ts`: I, G, U and T at eight significant figures, at
   which every readout and sort key equals the full values', served on one line by

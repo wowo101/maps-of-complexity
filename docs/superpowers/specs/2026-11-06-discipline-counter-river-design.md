@@ -1,7 +1,9 @@
 # The disciplines' counter-river on the timeline – design
 
 Status: accepted by Wolfgang on 2026-11-06, from the prototype in `WORK/river/counter-river/`
-(`prototype.html`, its audit `audit.mjs` and the README there). Not built yet.
+(`prototype.html`, its audit `audit.mjs` and the README there). Built on the branch `counter-river`
+(plan: `docs/superpowers/plans/2026-11-06-discipline-counter-river.md`); the geometry is
+`src/lib/river/counter.ts`, which departs from the prototype in rules 1 and 5 below.
 
 ## Intent
 
@@ -118,7 +120,7 @@ below was reached by fixing a defect the audit or Wolfgang found, so a deviation
 reason. Columns are 3 units apart.
 
 1. **Entries.** For each influence, find the band's exact top and bottom at `xOf(year)`, from its body,
-   or from its ancestral thread where the body has not begun. If neither exists there, use the first x
+   or from its ancestral thread where the body has not begun, back to the thread's exact first x. If neither exists there, use the first x
    where the body exists (the tooltip then says it enters where the band begins). An influence whose
    entry lies within 60 units of the canvas's left edge is not drawn (Statistical Mechanics → Phase
    Transitions, 1925). Tubes landing on one band within 3 units of each other share its thickness by
@@ -141,9 +143,12 @@ reason. Columns are 3 units apart.
    - Any remaining difference between the flow and `m1` is turned in over the funnel only.
    - The curve moves one way only, which is why the band dissolves without bends.
 5. **No overlap, only between detached wedges.** A tube's detachment is a smoothstep over its whole
-   departure. In each column a weighted isotonic fit moves whole tubes, never their edges apart, so that
-   each takes room in proportion to its detachment. A detached wedge may therefore pass over the part of
-   the band that has not yet separated. Two details make the pull continuous:
+   departure. In each column a weighted isotonic fit moves whole tubes, never their edges apart, among the
+   tubes that have begun to leave the band (detachment 0.02 or more); each takes room in proportion to its
+   detachment. A tube joins the fit when it begins to leave, at the place it holds then among those already
+   out, and keeps that order. A detached wedge may therefore pass over the part of the band that has not yet
+   separated. (In the prototype every tube took part in one fixed order, which made Process Philosophy →
+   Dissipative Structures reverse in True to scale.) Two details make the pull continuous:
    - **Weights.** A tube's pull is `1 + 1e6 / (1 + distance to its entry)²`.
    - **After the entry.** A tube stays in the fit for 200 units, on the same curve of distance, faded by
      `(1 − r)⁴` with its height shrinking by `(1 − r)`, where r is a smoothstep over those 200 units.

@@ -191,7 +191,7 @@ The scope is one tradition
 
 ## The timeline
 
-The timeline draws the {programmes} research programmes as bands flowing through time; the disciplines are not drawn. Selecting a band, an influence or a person fades the rest by its distance in the network of influences, and pointing at one previews this.
+The timeline draws the {programmes} research programmes as bands flowing through time. The disciplines are not measured, so they have no band; a selected discipline is drawn by its influences on the programmes instead (below). Selecting a band, an influence or a person fades the rest by its distance in the network of influences, and pointing at one previews this.
 
 ![The whole timeline: bands coloured by family, flowing from the 1920s on the left to the 2020s on the right, with thinner strands leaving some bands and joining others.](timeline "The whole timeline at a glance. Each colour is a family.")
 
@@ -206,6 +206,8 @@ Two readings, also under Show, colour the bands. **Shape and shade**, the defaul
 ![The same detail in core and halo: each band is a pale halo with a darker core of varying thickness inside it.](halo "Core and halo: the core shows how much of the literature is new core work of note.")
 
 **Strands** are the influences of strength 6 and up, wider the stronger they are. Each leaves its source a few years before the influence’s year as dated in the research and joins its target a few years after, or at the target’s start for a founder. Crossing another band, a strand runs over or under it, whichever puts the more intense colour in front; in core and halo, strands run over the halos and under the cores. Weaker influences, and those with no room for a strand, are **thin lines**, shown only while one of their programmes is selected or pointed at. **Works and events** are marks inside their band; selecting the band labels them.
+
+A selected **discipline** appears as a counter-river: a translucent band entering from the left edge, as tall as its influences on the programmes are strong in sum, which dissolves into a wedge for each influence. Each wedge enters its programme at the influence’s year, along the timeline’s flow there and in the programme’s colour, and is the wider the stronger the influence. With *Discipline influences* on under Show, a selected programme shows the disciplines that fed it in the same way. Pointing at a wedge names the influence and the work its year rests on.
 
 ![A selected band at full strength with the strands that join it to its neighbours, while unrelated bands are faded, and the labels of its works beside their marks.](selection "A selected programme: its influences stay at full strength, the rest fades, and its works are labelled.")
 

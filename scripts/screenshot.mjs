@@ -1,5 +1,5 @@
 // Screenshots the visualisation and reports what was drawn in the view the URL opens (the river
-// on a bare URL), for visual review.
+// on a bare URL), with the wedges of a counter-river, for visual review.
 // Usage: node scripts/screenshot.mjs [url] [outfile] [--dark] [--zoom=N] [--scale=works] [--group=G] [--fit=F] [--width=N] [--height=N] [--latency=ms] [--kbps=N] [--lens=shade|halo] [--heights=total|scale] [--clip=x,y,w,h]
 // Defaults: the astro preview URL and screenshots/latest.png; --dark emulates a system
 // dark colour scheme; --zoom presses the zoom button N times; --scale chooses the Lifecycles
@@ -54,6 +54,8 @@ await page
   .waitForFunction((sel) => !document.querySelector(`${sel} #lifecycles-area`) || document.querySelector(`${sel} #lifecycles-area`)?.getAttribute("data-ready") === "true", visible, { timeout: 40000 })
   .catch(() => errors.push("the Lifecycles view did not report ready within 40 s"));
 await page.waitForLoadState("networkidle");
+// a counter-river is drawn once its field arrives
+await page.waitForFunction(() => { const a = document.getElementById("river-area"); return !a || a.offsetParent === null || a.dataset.counter !== undefined || !document.querySelector("#river-area svg"); }, null, { timeout: 5000 }).catch(() => {});
 
 const counts = await page.evaluate((sel) => ({
   view: document.body.dataset.view,
@@ -70,11 +72,12 @@ const shown = await page.evaluate((sel) => ({
   works: [...document.querySelectorAll(`${sel} .pwork`)].filter((w) => getComputedStyle(w).display !== "none").length,
   labels: [...document.querySelectorAll(`${sel} .pwork-label`)].filter((w) => getComputedStyle(w).display !== "none").length,
   people: document.getElementById("space")?.dataset.peopleShown,
+  wedges: document.querySelectorAll(`${sel} .pcounter .pwedge`).length,
 }), visible);
 const clip = typeof flag("clip") === "string" ? Object.fromEntries(flag("clip").split(",").map((v, i) => [["x", "y", "width", "height"][i], Number(v)])) : undefined;
 await page.screenshot({ path: out, fullPage: !clip, clip });
 await browser.close();
 
-console.log(`${out}: ${counts.view} view, ${dark ? "dark" : "light"} scheme, ${counts.paradigms} paradigms, ${counts.connections} connections, ${counts.requests} requests, drawn after ${drawn} ms; works shown ${shown.works}, labels ${shown.labels}, people ${shown.people ?? "-"}`);
+console.log(`${out}: ${counts.view} view, ${dark ? "dark" : "light"} scheme, ${counts.paradigms} paradigms, ${counts.connections} connections, ${counts.requests} requests, drawn after ${drawn} ms; works shown ${shown.works}, labels ${shown.labels}, people ${shown.people ?? "-"}, wedges drawn ${shown.wedges}`);
 for (const e of errors) console.log(`  ERROR ${e}`);
 process.exit(errors.length ? 1 : 0);

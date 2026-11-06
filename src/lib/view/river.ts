@@ -486,7 +486,9 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     const lit = new Set<number>(geometry.river.tubes.map((t) => t.target)), sel = h.selected;
     if (sel?.kind === "paradigm") {
       lit.add(sel.id);
-      for (const r of data.relationships) if (r.sourceId === sel.id || r.targetId === sel.id) lit.add(r.sourceId === sel.id ? r.targetId : r.sourceId);
+      // a programme's direct neighbours too; a discipline lights only the programmes it entered
+      if (data.paradigms.find((p) => p.id === sel.id)?.kind === "programme")
+        for (const r of data.relationships) if (r.sourceId === sel.id || r.targetId === sel.id) lit.add(r.sourceId === sel.id ? r.targetId : r.sourceId);
     } else if (sel?.kind === "relationship") {
       const r = data.relationships.find((q) => q.id === sel.id);
       if (r) { lit.add(r.sourceId); lit.add(r.targetId); }
