@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Disciplines on the river – ground and interfaces</title>
+<link rel="stylesheet" href="/files/base.css">
+<link rel="stylesheet" href="/files/vars.css">
+<style>
+  body { margin: 0; padding: 16px 24px 40px; font: 14px/1.45 system-ui, sans-serif; background: var(--bg); color: var(--fg); }
+  h2 { margin: 0 0 4px; font-size: 19px; }
+  .sub { margin: 0 0 12px; color: var(--fg-2); max-width: 75em; }
+  .bar { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; margin: 8px 0 10px; }
+  .bar fieldset { border: 1px solid var(--line-2); border-radius: 6px; padding: 4px 10px; margin: 0; display: flex; gap: 10px; align-items: center; }
+  .bar legend { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--fg-3); padding: 0 4px; }
+  .bar label { cursor: pointer; white-space: nowrap; }
+  select { font: inherit; background: var(--bg-2); color: var(--fg); border: 1px solid var(--line-2); border-radius: 4px; padding: 2px 4px; }
+  #wrap { width: 100%; overflow: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); position: relative; }
+  #wrap svg.priver { display: block; width: 100%; height: auto; }
+  #busy { position: absolute; top: 8px; right: 12px; color: var(--fg-3); font-size: 12px; }
+  .note { color: var(--fg-2); margin: 10px 0 0; max-width: 75em; }
+  .choices { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+  .choices button { font: inherit; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--line-2); background: var(--bg-2); color: var(--fg); cursor: pointer; }
+  .choices button.on { outline: 2px solid var(--cat-3); }
+  .priver.mock-fade .pconn { opacity: 0.12; }
+  .priver.mock-fade .pconn.mock-lit { opacity: 1; }
+  .disc-name { font: italic 600 26px system-ui, sans-serif; paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-opacity: .7; }
+  #tip { position: absolute; display: none; max-width: 360px; padding: 8px 10px; background: var(--bg-2); color: var(--fg); border: 1px solid var(--line-2); border-radius: 6px; font-size: 13px; line-height: 1.4; box-shadow: 0 4px 16px rgba(0,0,0,.25); pointer-events: none; z-index: 10; }
+  #tip p { margin: 6px 0 0; color: var(--fg-2); }
+  .disc-year { font: 600 13px system-ui, sans-serif; paint-order: stroke; stroke: var(--bg); stroke-width: 3px; }
+</style>
+</head>
+<body>
+<h2>Disciplines on the river: one shape dissolving into interfaces</h2>
+<p class="sub">The counter-river: a selected discipline’s influences stack into one band of the discipline, centred on the river’s middle line from the left edge, as high as its influences are strong in sum; each influence leaves it as a tube for its programme. A selected programme, with “Discipline influences” on, gets the same for the disciplines that fed it, stacked into its influence profile. The other programmes fade further while it shows.</p>
+
+<div class="bar">
+  <fieldset><legend>Selected</legend>
+    <select id="sel"></select>
+  </fieldset>
+  <fieldset><legend>Show</legend>
+    <label><input type="checkbox" id="showdisc" checked> Discipline influences <small>(for a programme)</small></label>
+    <label><input type="checkbox" id="glow" checked> Glow</label>
+  </fieldset>
+  
+</div>
+
+<div id="wrap"><span id="busy">drawing…</span></div>
+<p class="note" id="note"></p>
+
+<p class="note">Is this it? (Click one; say what is off in the terminal.)</p>
+<div class="choices">
+  <button data-choice="yes">Right direction</button>
+  <button data-choice="not-yet">Not yet</button>
+</div>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const W = 2340, HGT = 1361, X0 = 30, PX = (2340 - 30) / (2027 - 1925);
+const xOf = (y) => X0 + (y - 1925) * PX;
+const STEP = 3, NCOL = Math.ceil(W / STEP) + 2;
+const A_GROUND = 0.12, A_MOUTH = 0.92, TUBE_MAX = 120, LINE_GAP = 14;
+let data, svg, under, over, names = [];
+const bands = new Map();
+const entryCache = new Map();
+
+document.querySelectorAll(".choices button").forEach((b) => b.addEventListener("click", () => {
+  document.querySelectorAll(".choices button").forEach((o) => o.classList.toggle("on", o === b));
+}));
+
+function el(name, attrs, parent) {
+  const e = document.createElementNS(NS, name);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (parent) parent.append(e);
+  return e;
+}
+
+const smooth = (t) => (t <= 0 ? 0 : t >= 1 ? 1 : t * t * (3 - 2 * t));
+const lerp = (a, b, t) => a + (b - a) * t;
+
+// colours
+const probe = document.createElement("canvas").getContext("2d", { willReadFrequently: true });
+function rgbOf(css) {
+  probe.clearRect(0, 0, 1, 1); probe.fillStyle = "#000"; probe.fillStyle = css; probe.fillRect(0, 0, 1, 1);
+  const d = probe.getImageData(0, 0, 1, 1).data; return [d[0], d[1], d[2]];
+}
+const varRgb = (name) => rgbOf(getComputedStyle(document.documentElement).getPropertyValue(name).trim());
+const mixRgb = (a, b, t) => a.map((v, i) => lerp(v, b[i], t));
+const hex = (c) => "#" + c.map((v) => Math.round(v).toString(16).padStart(2, "0")).join("");
+
+// the band's visible colour at x: its gradient there, at its body's opacity over the ground
+function bandColour(id, x, thread) {
+  const BG = varRgb("--bg");
+  const g = document.getElementById((thread ? "river-t-" : "river-s-") + id);
+  const x1 = +g.getAttribute("x1"), x2 = +g.getAttribute("x2");
+  const f = Math.max(0, Math.min(1, (x - x1) / (x2 - x1)));
+  const gc = (g.style.getPropertyValue("--c").match(/--cat-\d+/) || [])[0];
+  const stops = [...g.querySelectorAll("stop")].map((s) => {
+    const m = s.style.getPropertyValue("--m");
+    const own = (s.style.getPropertyValue("--c").match(/--cat-\d+/) || [])[0] || gc;
+    const c = m ? mixRgb(BG, varRgb(own), parseFloat(m) / 100) : rgbOf(getComputedStyle(s).stopColor);
+    return { o: +s.getAttribute("offset"), c };
+  });
+  let c = stops[0].c;
+  for (let i = 1; i < stops.length; i++) {
+    if (f <= stops[i].o) { const a = stops[i - 1], b = stops[i]; c = mixRgb(a.c, b.c, b.o > a.o ? (f - a.o) / (b.o - a.o) : 0); break; }
+    c = stops[i].c;
+  }
+  const op = thread ? 0.92 : +(document.querySelector(`.pbar[data-id="${id}"] > .pbody`)?.getAttribute("opacity") ?? 0.92);
+  return mixRgb(BG, c, op);
+}
+
+// every band's top and bottom per column, from its outline
+function sampleBands() {
+  for (const [id, p] of Object.entries(data.paradigms)) {
+    if (p.kind !== "programme") continue;
+    const o = document.getElementById("river-ob-" + id);
+    if (!o) continue;
+    const top = new Float32Array(NCOL).fill(NaN), bot = new Float32Array(NCOL).fill(NaN);
+    const len = o.getTotalLength(), n = Math.ceil(len / 1.5);
+    for (let k = 0; k <= n; k++) {
+      const pt = o.getPointAtLength((k * len) / n), c = Math.round(pt.x / STEP);
+      if (!(top[c] <= pt.y)) top[c] = pt.y;
+      if (!(bot[c] >= pt.y)) bot[c] = pt.y;
+    }
+    bands.set(+id, { top, bot });
+  }
+}
+const centreAt = (b, k) => (Number.isFinite(b.top[k]) && Number.isFinite(b.bot[k]) ? (b.top[k] + b.bot[k]) / 2 : NaN);
+
+// the band's exact top and bottom at the influence year: its body, or its ancestral thread before the body begins
+function edgesAt(shape, x, guessLo, guessHi) {
+  const fill = (y) => shape.isPointInFill(new DOMPoint(x, y));
+  let inside = null;
+  for (let y = guessLo; y <= guessHi; y += 0.2) if (fill(y)) { inside = y; break; }
+  if (inside === null) return null;
+  let a = inside, z = inside - 6; while (fill(z)) z -= 6;
+  for (let i = 0; i < 30; i++) { const m = (a + z) / 2; if (fill(m)) a = m; else z = m; }
+  const top = a;
+  a = inside; z = inside + 6; while (fill(z)) z += 6;
+  for (let i = 0; i < 30; i++) { const m = (a + z) / 2; if (fill(m)) a = m; else z = m; }
+  return { top, bot: a };
+}
+function exactEntry(id, year) {
+  const key = id + ":" + year;
+  if (entryCache.has(key)) return entryCache.get(key);
+  const o = document.getElementById("river-ob-" + id), b = bands.get(id);
+  const thread = svg.querySelector(`.pzoom > .pbar[data-id="${id}"] > path[fill="url(#river-t-${id})"]`);
+  const x0 = xOf(year);
+  let res = null;
+  const k = Math.round(x0 / STEP);
+  if (Number.isFinite(b.top[k])) { const r = edgesAt(o, x0, Math.min(b.top[k], b.top[k + 1] ?? 1e9) - 3, Math.max(b.bot[k], b.bot[k - 1] ?? -1e9) + 3); if (r) res = { x: x0, ...r, thread: false }; }
+  if (!res && thread) { const r = edgesAt(thread, x0, 0, HGT); if (r) res = { x: x0, ...r, thread: true }; }
+  for (let x = x0 + 0.5; !res && x < x0 + 600; x += 0.5) {
+    const kk = Math.round(x / STEP);
+    if (!Number.isFinite(b.top[kk])) continue;
+    const r = edgesAt(o, x, b.top[kk] - 3, b.bot[kk] + 3); if (r) res = { x, ...r, thread: false };
+  }
+  if (res) res.moved = res.x - x0 > 2;
+  entryCache.set(key, res);
+  return res;
+}
+
+
+
+// The river's outline, smoothed hard, which the counter-river follows: tubes keep their relative place in it
+let outline = null;
+function riverOutline() {
+  const T0 = new Float32Array(NCOL).fill(NaN), B0 = new Float32Array(NCOL).fill(NaN);
+  for (const b of bands.values()) for (let k = 0; k < NCOL; k++) {
+    if (!Number.isFinite(b.top[k])) continue;
+    T0[k] = Number.isFinite(T0[k]) ? Math.min(T0[k], b.top[k]) : b.top[k];
+    B0[k] = Number.isFinite(B0[k]) ? Math.max(B0[k], b.bot[k]) : b.bot[k];
+  }
+  let T = new Float32Array(NCOL), B = new Float32Array(NCOL);
+  const firstK = T0.findIndex(Number.isFinite);
+  let lt = NaN, lb = NaN;
+  for (let k = 0; k < NCOL; k++) { const kk = Math.max(k, firstK); if (Number.isFinite(T0[kk])) { lt = T0[kk]; lb = B0[kk]; } T[k] = lt; B[k] = lb; }
+  const sm = (m) => { for (let p = 0; p < 4; p++) { const o = new Float32Array(NCOL); for (let k = 0; k < NCOL; k++) { let s = 0, n = 0; for (let d = -40; d <= 40; d++) { s += m[Math.min(NCOL - 1, Math.max(0, k + d))]; n++; } o[k] = s / n; } m = o; } return m; };
+  return { T: sm(T), B: sm(B) };
+}
+
+function isotonic(v, w) {
+  const blocks = [];
+  for (let i = 0; i < v.length; i++) {
+    blocks.push({ s: v[i] * w[i], w: w[i], n: 1 });
+    while (blocks.length > 1) {
+      const a = blocks[blocks.length - 2], b = blocks[blocks.length - 1];
+      if (a.s / a.w <= b.s / b.w) break;
+      blocks.splice(-2, 2, { s: a.s + b.s, w: a.w + b.w, n: a.n + b.n });
+    }
+  }
+  const out = [];
+  blocks.forEach((bl) => { for (let i = 0; i < bl.n; i++) out.push(bl.s / bl.w); });
+  return out;
+}
+
+// The counter-river (see the clock below for how the band dissolves): every tube wants its path, its relative place in the river's smoothed outline (the river's
+// overall shape), taking the local flow of the bands near its entry over its last stretch, where it narrows to the
+// band's thickness. Tubes keep one order, by where they enter, and a fit moves whole tubes (never their edges apart)
+// only where they would overlap. Where the river is narrow every path falls together, so the tubes stack into one body;
+// they part only where the river has widened enough to separate their paths, so a parting never closes again.
+// Near an entry the tube nearer its own entry has by far the greater pull; after its entry a tube's pull continues
+// the same curve of distance and dies away over nine years, so the tubes it held aside ease back
+// each band's centre per column, averaged over five columns either side of its own presence, for the trace
+let centres = null;
+function bandCentres() {
+  const out = new Map();
+  for (const [id, b] of bands) {
+    const raw = new Float32Array(NCOL).fill(NaN), sm = new Float32Array(NCOL).fill(NaN);
+    for (let k = 0; k < NCOL; k++) raw[k] = centreAt(b, k);
+    for (let k = 0; k < NCOL; k++) {
+      if (!Number.isFinite(raw[k])) continue;
+      let s = 0, n = 0;
+      for (let d = -5; d <= 5; d++) { const v = raw[k + d]; if (Number.isFinite(v)) { s += v; n++; } }
+      sm[k] = s / n;
+    }
+    out.set(id, sm);
+  }
+  return out;
+}
+
+function traceBack(en) {
+  const c = new Float32Array(NCOL).fill(NaN);
+  const k0 = Math.floor(en.e.x / STEP);
+  let prev = en.yc;
+  c[k0] = prev;
+  for (let k = k0 - 1; k >= 0; k--) {
+    let sw = 0, sd = 0;
+    for (const [id, cs] of centres) {
+      const a1 = cs[k], a2 = cs[k + 1];
+      if (!Number.isFinite(a1) || !Number.isFinite(a2)) continue;
+      const wgt = Math.exp(-(((a2 - prev) / 55) ** 2)) * (id === en.f.tgt ? 6 : 1);
+      sw += wgt; sd += wgt * (a1 - a2);
+    }
+    if (sw > 1e-3) prev += (sd / sw) * Math.min(1, sw / 0.08);
+    c[k] = prev;
+  }
+  return c;
+}
+
+function spectrum(groups) {
+  const skipped = [];
+  const ents = groups.flatMap(([d, flows]) => flows.map((f) => {
+    const e = exactEntry(f.tgt, f.year);
+    if (!e) return null;
+    if (e.x < 60) { skipped.push(f); return null; }
+    const width = TUBE_MAX * (0.2 + 0.8 * Math.min(1, Math.max(0, (f.strength - 3) / 7)) ** 1.5);
+    return { f, d, e, width, k: Math.max(2, Math.round(width / LINE_GAP)), top: e.top, bot: e.bot, yc: (e.top + e.bot) / 2, R: 200, colour: bandColour(f.tgt, e.x + 0.5, e.thread) };
+  }).filter(Boolean));
+  const total = ents.reduce((s, en) => s + en.width, 0);
+  // tubes landing on one band at one place share its thickness, by width
+  const sharing = new Map();
+  ents.forEach((en) => { const key = en.f.tgt + ":" + Math.round(en.e.x / 3); if (!sharing.has(key)) sharing.set(key, []); sharing.get(key).push(en); });
+  sharing.forEach((list) => {
+    const sum = list.reduce((s, en) => s + en.width, 0); let c = 0;
+    list.sort((a, b) => a.f.src - b.f.src).forEach((en) => { en.top = lerp(en.e.top, en.e.bot, c / sum); c += en.width; en.bot = lerp(en.e.top, en.e.bot, c / sum); en.yc = (en.top + en.bot) / 2; });
+  });
+  const at = (arr, x) => { const kf = Math.max(0, Math.min(NCOL - 1.001, x / STEP)), k = Math.floor(kf); return lerp(arr[k], arr[k + 1], kf - k); };
+  const minH = total;
+  const env = (x) => { let T = at(outline.T, x), B = at(outline.B, x); if (B - T < minH) { const m = (T + B) / 2; T = m - minH / 2; B = m + minH / 2; } return [T, B]; };
+  ents.forEach((en) => {
+    const [T, B] = env(en.e.x);
+    en.s = (en.yc - T) / (B - T);
+    en.k0 = Math.floor(en.e.x / STEP);
+    // the funnel: one angle for every tube, so its length grows with the width it loses; the tube shows its full
+    // width until then. The approach: the stretch over which it leaves the dissolving band for the local flow
+    en.Lc = Math.min(Math.max(60, 2.2 * (en.width - (en.bot - en.top))), 420, en.e.x - 20);
+    en.A = Math.min(Math.max(1.5 * en.Lc, 300), en.e.x - 20);
+    en.L = Math.min(Math.max(1.2 * en.Lc, 200), en.e.x - 20); en.xs = en.e.x - en.L;
+    en.upper = []; en.lower = []; en.lines = Array.from({ length: en.k }, () => []);
+  });
+  // one order for the whole way: by relative place in the river at the entry; the slots in the band at the left edge
+  // follow that order
+  ents.sort((a, b) => (a.s - b.s) || (a.yc - b.yc));
+  let cum = 0;
+  ents.forEach((en) => { en.slot = cum + en.width / 2; cum += en.width; });
+  const xEnd = Math.max(...ents.map((en) => en.e.x));
+  // the band is level at the left, centred on the river's middle at its left edge; each tube leaves its slot on one
+  // eased curve (no reversal) that ends exactly at its entry, starting the earlier the farther it has to travel, at an
+  // average slope of at most 0.4; over its funnel it turns to the band's direction at the entry
+  const M0 = (at(outline.T, 0) + at(outline.B, 0)) / 2;
+  const ease = (u) => (u <= 0 ? 0 : u >= 1 ? 1 : u * u * u * (u * (6 * u - 15) + 10));
+  ents.forEach((en) => {
+    // the river's flow at the entry: the slopes of the bands around it over six columns either side, weighted by nearness
+    // (the target band six times), so a thread or a band's first years get the direction of the flow there
+    let sw = 0, sd = 0; const k = en.k0;
+    for (const [id, cs] of centres) for (let j = k - 6; j <= k + 6; j++) {
+      if (!Number.isFinite(cs[j]) || !Number.isFinite(cs[j + 1])) continue;
+      const w = Math.exp(-(((cs[j] - en.yc) / 55) ** 2)) * (id === en.f.tgt ? 6 : 1);
+      sw += w; sd += w * (cs[j + 1] - cs[j]) / STEP;
+    }
+    en.flow = sw > 1e-3 ? sd / sw : 0;
+    en.y0 = M0 - total / 2 + en.slot;
+    en.delta = en.yc - en.y0;
+    en.D = Math.min(Math.max(Math.abs(en.delta) / 0.4, 300, 2 * en.Lc), en.e.x - 30);
+    // the curve's end slope: the flow's, as far as a curve that moves one way only allows; the rest is turned over the funnel
+    en.m1 = Math.sign(en.flow) === Math.sign(en.delta) ? Math.sign(en.flow) * Math.min(Math.abs(en.flow), (3 * Math.abs(en.delta)) / en.D) : 0;
+  });
+  // from flat at the slot to slope m1 at the entry (a cubic Hermite curve), plus the remaining turn over the funnel
+  const pathOf = (en, x) => {
+    const u = Math.max(0, Math.min(1, (x - (en.e.x - en.D)) / en.D));
+    const h01 = u * u * (3 - 2 * u), h11 = u * u * (u - 1);
+    const turn = (en.flow - en.m1) * (x - en.e.x) * smooth((x - (en.e.x - en.Lc)) / en.Lc);
+    return en.y0 + en.delta * h01 + en.m1 * en.D * h11 + turn;
+  };
+  const K = Math.floor(xEnd / STEP) + 1;
+  // one fit over every column, each tube wanting `want(en, k, x)`; returns each tube's centre per column
+  const detached = (en, x) => smooth((x - (en.e.x - en.D)) / en.D);
+  const fitAll = (want) => {
+    const cen = new Map(ents.map((en) => [en, new Float64Array(K + 1).fill(NaN)]));
+    for (let k = 0; k <= K; k++) {
+      const x = Math.min(k * STEP, xEnd);
+      const alive = [];
+      ents.forEach((en) => {
+        if (x < en.e.x) {
+          const pc = smooth((x - (en.e.x - en.Lc)) / en.Lc);
+          // a tube makes room for others only as far as it has left the band: detachment grows over its whole
+          // departure, so a detached wedge may pass over the part of the band that has not yet separated
+          alive.push({ en, want: want(en, k, x), h: lerp(en.width, en.bot - en.top, pc) * detached(en, x), wt: 1 + 1e6 / (1 + en.e.x - x) ** 2, live: true });
+        } else {
+          const r = smooth((x - en.e.x) / en.R);
+          if (r < 1) alive.push({ en, want: en.yc, h: (en.bot - en.top) * (1 - r), wt: (1 + 1e6 / (1 + x - en.e.x) ** 2) * (1 - r) ** 4 + 1e-6, live: false });
+        }
+      });
+      // the fit on whole tubes: z = wanted centre less the stacked heights above it
+      const z = [], w = [];
+      let off = 0;
+      alive.forEach((a) => { a.off = off + a.h / 2; off += a.h; z.push(a.want - a.off); w.push(a.wt); });
+      const fit = isotonic(z, w);
+      alive.forEach((a, i) => { if (a.live) cen.get(a.en)[k] = fit[i] + a.off; });
+    }
+    return cen;
+  };
+  // first fit on the paths; then each tube's fitted centre, averaged over six columns either side, is what it wants in a
+  // second fit, so the tubes bend gently where they meet and still never overlap; the last ten columns keep the path
+  const first = fitAll((en, k, x) => pathOf(en, x));
+  // a tube pushed the way it is heading keeps that gain until its own curve catches up, never past its entry's height,
+  // so it does not spring back; within its funnel it keeps the first fit
+  ents.forEach((en) => {
+    const c = first.get(en), sg = Math.sign(en.delta);
+    if (Math.abs(en.delta) < 4) return;
+    let held = c[0];
+    for (let k = 1; k < c.length && k * STEP < en.e.x - en.Lc; k++) {
+      if (!Number.isFinite(c[k])) break;
+      held = sg > 0 ? Math.min(Math.max(held, c[k]), en.yc) : Math.max(Math.min(held, c[k]), en.yc);
+      c[k] = held;
+    }
+  });
+  const smoothed = new Map(ents.map((en) => {
+    const c = first.get(en), s = new Float64Array(c.length).fill(NaN);
+    for (let k = 0; k < c.length; k++) {
+      if (!Number.isFinite(c[k])) continue;
+      let sum = 0, n = 0;
+      for (let d = -6; d <= 6; d++) { const v = c[k + d]; if (Number.isFinite(v)) { sum += v; n++; } }
+      s[k] = sum / n;
+    }
+    return [en, s];
+  }));
+  const second = fitAll((en, k, x) => lerp(pathOf(en, x), smoothed.get(en)[k], smooth((en.k0 - k) / 10)));
+  for (let k = 0; k <= K; k++) {
+    const x = Math.min(k * STEP, xEnd);
+    ents.forEach((en) => {
+      if (x >= en.e.x) return;
+      const pc = smooth((x - (en.e.x - en.Lc)) / en.Lc), h = lerp(en.width, en.bot - en.top, pc), c = second.get(en)[k];
+      const t2 = c - h / 2, b2 = c + h / 2;
+      en.upper.push([x, t2]); en.lower.push([x, b2]); (en.det ??= []).push(detached(en, x));
+      en.lines.forEach((pts, m) => pts.push([x, lerp(t2, b2, (m + 0.5) / en.k)]));
+    });
+  }
+  ents.forEach((en) => {
+    en.upper.push([en.e.x, en.top]); en.lower.push([en.e.x, en.bot]);
+    en.lines.forEach((pts, m) => pts.push([en.e.x, lerp(en.top, en.bot, (m + 0.5) / en.k)]));
+  });
+  const discs = groups.map(([d]) => ({ d, ents: ents.filter((en) => en.d === d) })).filter((g) => g.ents.length);
+  discs.forEach((g) => { g.y0 = Math.min(...g.ents.map((en) => en.upper[0][1])); g.y1 = Math.max(...g.ents.map((en) => en.lower[0][1])); });
+  window.__S = { ents, total, pathOf };
+  return { discs, ents, total, skipped };
+}
+
+const P = (pts) => pts.map((p) => p[0].toFixed(1) + "," + p[1].toFixed(1)).join("L");
+const isDark = () => getComputedStyle(document.documentElement).getPropertyValue("--bg").trim().toLowerCase() === "#1b1b19";
+
+// the influence's tooltip: who fed whom, when, how, how strongly, and the work or note the year rests on
+const tip = document.createElement("div");
+tip.id = "tip";
+document.body.append(tip);
+const typeWords = { Foundation: "foundation", Application: "application", Synthesis: "synthesis", Evolution: "evolution", Critique: "critique" };
+function tipOn(node, en) {
+  const P2 = data.paradigms;
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/\*([^*]+)\*/g, "<i>$1</i>");
+  node.addEventListener("mouseenter", () => {
+    tip.innerHTML = `<b>${esc(P2[en.d].name)} → ${esc(P2[en.f.tgt].name)}</b><br>${en.f.year} · ${typeWords[en.f.type] ?? en.f.type} · strength ${en.f.strength}${en.e.moved ? "<br><small>enters where the band begins</small>" : ""}<p>${esc(en.f.note || "")}</p>`;
+    tip.style.display = "block";
+  });
+  node.addEventListener("mousemove", (ev) => { tip.style.left = Math.min(ev.pageX + 14, window.innerWidth - 380) + "px"; tip.style.top = ev.pageY + 14 + "px"; });
+  node.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+}
+
+function drawSpectrum(groups, opts) {
+  const S = spectrum(groups);
+  const dark = isDark();
+  const outer = el("g", { mask: "url(#mock-lit-mask)" }, over);
+  const defs = el("defs", {}, outer);
+  if (opts.glow) {
+    // dark: a neon glow, the blurred copy added on top; light: a soft coloured halo
+    const f = el("filter", { id: "mock-glow", x: "-5%", y: "-20%", width: "110%", height: "140%", "color-interpolation-filters": "sRGB" }, defs);
+    el("feGaussianBlur", { in: "SourceGraphic", stdDeviation: dark ? 4 : 6, result: "b1" }, f);
+    el("feGaussianBlur", { in: "SourceGraphic", stdDeviation: dark ? 12 : 14, result: "b2" }, f);
+    const merge = el("feMerge", {}, f);
+    (dark ? ["b2", "b1", "b1", "SourceGraphic"] : ["b2", "b1", "SourceGraphic"]).forEach((n) => el("feMergeNode", { in: n }, merge));
+  }
+  // the fill in one go: each discipline's tubes opaque inside one group, the group translucent, so no overlap or seam
+  // adds up; over it, each tube's rise into its band's colour over its last stretch only
+  const base = el("g", {}, outer), rise = el("g", {}, outer), glowing = el("g", opts.glow ? { filter: "url(#mock-glow)" } : {}, outer);
+  const lineTop = dark && opts.glow ? 0.75 : 0.4, lineBase = dark && opts.glow ? 0.22 : 0.1;
+  S.discs.forEach((g) => {
+    const disc = data.paradigms[g.d], ink = `var(--cat-${disc.cat}-ink)`;
+    const bg = el("g", { opacity: A_GROUND }, base);
+    g.ents.forEach((en) => {
+      const d = "M" + P(en.upper) + "L" + P(en.lower.slice().reverse()) + "Z";
+      el("path", { d, fill: ink, stroke: ink, "stroke-width": 0.8, "stroke-linejoin": "round" }, bg);
+      const off = (x) => Math.max(0, Math.min(1, x / en.e.x));
+      const ag = `mock-a-${en.d}-${en.f.id}`;
+      const a = el("linearGradient", { id: ag, gradientUnits: "userSpaceOnUse", x1: 0, y1: 0, x2: en.e.x, y2: 0 }, defs);
+      [[0, ink, 0], [off(en.xs), ink, 0], [off(en.xs + 0.5 * en.L), ink, 0.06], [off(en.xs + 0.85 * en.L), hex(en.colour), 0.38], [1, hex(en.colour), A_MOUTH]]
+        .forEach(([o, c, op]) => el("stop", { offset: o, "stop-color": c, "stop-opacity": op }, a));
+      const tube = el("path", { d, fill: `url(#${ag})`, style: "pointer-events: visiblePainted" }, rise);
+      tipOn(tube, en);
+      const lg = `mock-l-${en.d}-${en.f.id}`;
+      const l = el("linearGradient", { id: lg, gradientUnits: "userSpaceOnUse", x1: 0, y1: 0, x2: en.e.x, y2: 0 }, defs);
+      [[0, ink, lineBase], [off(en.xs), ink, lineBase], [off(en.xs + 0.5 * en.L), ink, (lineBase + lineTop) / 2.4], [1, hex(en.colour), lineTop]]
+        .forEach(([o, c, op]) => el("stop", { offset: o, "stop-color": c, "stop-opacity": op }, l));
+      en.lines.forEach((pts) => el("path", { d: "M" + P(pts), fill: "none", stroke: `url(#${lg})`, "stroke-width": 1.1 + 0.08 * en.f.strength }, glowing));
+      const yr = el("text", { x: en.e.x - 6, y: en.top - 5, "text-anchor": "end", class: "disc-year", fill: ink, style: "pointer-events: all; cursor: help" }, over);
+      yr.textContent = en.f.year + (en.e.moved ? " ·" : "");
+      tipOn(yr, en);
+    });
+    const h = g.y1 - g.y0, y = (g.y0 + g.y1) / 2, size = Math.max(11, Math.min(26, h * 0.55));
+    el("text", { x: 14, y: y + size * 0.35, class: "disc-name", style: `font-size:${size}px`, fill: ink }, over).textContent = disc.name;
+  });
+  return S;
+}
+
+function draw() {
+  const sel = document.getElementById("sel").value;
+  const showDisc = document.getElementById("showdisc").checked, glow = document.getElementById("glow").checked;
+  under.replaceChildren(); over.replaceChildren();
+  const Pd = data.paradigms, id = +sel;
+  let lit = new Set(), litStrands = new Set(), groups = [];
+  if (Pd[id].kind === "discipline") {
+    const flows = data.inflows.filter((f) => f.src === id);
+    flows.forEach((f) => lit.add(f.tgt));
+    groups = [[id, flows]];
+  } else {
+    lit.add(id);
+    data.strands.forEach((s) => { if (s.src === id || s.tgt === id) { lit.add(s.src); lit.add(s.tgt); litStrands.add(s.id); } });
+    if (showDisc) {
+      const flows = data.inflows.filter((f) => f.tgt === id);
+      groups = [...new Set(flows.map((f) => f.src))].map((d) => [d, flows.filter((f) => f.src === d)]);
+    }
+  }
+  const on = groups.length > 0;
+  svg.classList.add("mock-fade");
+  svg.querySelectorAll(".pbar[data-id]").forEach((b) => b.style.setProperty("--o", lit.has(+b.dataset.id) ? 1 : on ? 0.1 : 0.22));
+  svg.querySelectorAll(".pconn[data-id]").forEach((c) => c.classList.toggle("mock-lit", litStrands.has(+c.dataset.id)));
+  const mdefs = el("defs", {}, over);
+  const mask = el("mask", { id: "mock-lit-mask", maskUnits: "userSpaceOnUse", x: 0, y: 0, width: W, height: HGT }, mdefs);
+  el("rect", { x: 0, y: 0, width: W, height: HGT, fill: "white" }, mask);
+  lit.forEach((pid) => { if (document.getElementById("river-ob-" + pid)) { el("use", { href: `#river-ob-${pid}`, fill: "black" }, mask); el("use", { href: `#river-ow-${pid}`, fill: "black" }, mask); } });
+  let S = null;
+  if (on) S = drawSpectrum(groups, { glow, colour: "ink", lit });
+  const moved = S ? S.ents.filter((en) => en.e.moved).map((en) => `${Pd[en.d].name} → ${Pd[en.f.tgt].name} (${en.f.year})`) : [];
+  const skipped = S ? S.skipped.map((f) => `${Pd[f.src].name} → ${Pd[f.tgt].name} (${f.year})`) : [];
+  const s = Pd[id];
+  document.getElementById("note").textContent = (s.kind === "discipline"
+    ? `${s.name} selected: its ${groups[0][1].length} influences stacked into one counter-river, ${S ? Math.round(S.total) : 0} units high at the left, each leaving it for its programme.`
+    : on
+      ? `${s.name} selected with discipline influences shown: ${groups.length} disciplines stacked into its influence profile, ${Math.round(S.total)} units high at the left.`
+      : `${s.name} selected, discipline influences off: the river as it is today.`)
+    + (moved.length ? ` Entered where the band begins (marked “·”): ${moved.join("; ")}.` : "")
+    + (skipped.length ? ` Not drawn, at the river’s left edge: ${skipped.join("; ")}.` : "");
+}
+
+(async () => {
+  data = await (await fetch("/files/disc.json")).json();
+  const sel = document.getElementById("sel");
+  const opt = (v, t) => { const o = document.createElement("option"); o.value = v; o.textContent = t; sel.append(o); };
+  const discs = [...new Set(data.inflows.map((f) => f.src))].sort((a, b) => data.paradigms[a].name.localeCompare(data.paradigms[b].name));
+  discs.forEach((d) => opt(d, `${data.paradigms[d].name} (discipline, ${data.inflows.filter((f) => f.src === d).length})`));
+  const progs = [...new Set(data.inflows.map((f) => f.tgt))].sort((a, b) => data.paradigms[a].name.localeCompare(data.paradigms[b].name));
+  progs.forEach((p) => opt(p, `${data.paradigms[p].name} (programme)`));
+  sel.value = "21";
+  const text = await (await fetch("/files/shade.svg")).text();
+  document.getElementById("wrap").insertAdjacentHTML("beforeend", text);
+  svg = document.querySelector("#wrap svg");
+  const first = svg.querySelector(".pbar[data-id]");
+  under = document.createElementNS(NS, "g"); first.parentNode.insertBefore(under, first.parentNode.firstChild);
+  over = document.createElementNS(NS, "g");
+  const labels = svg.querySelector(".plabels"); labels.parentNode.insertBefore(over, labels);
+  sampleBands();
+  outline = riverOutline();
+  centres = bandCentres();
+  const redraw = () => { document.getElementById("busy").textContent = "drawing…"; setTimeout(() => { draw(); document.getElementById("busy").textContent = ""; }, 20); };
+  document.querySelectorAll("input, select").forEach((i) => i.addEventListener("change", redraw));
+  redraw();
+})();
+</script>
+</body>
+</html>
