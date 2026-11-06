@@ -13,8 +13,8 @@ SVG in the browser; the build is to compute the same geometry from the stack (th
   into programmes (`inflows`, with `note` from `year_note`), and those between programmes (`strands`).
 - `audit.mjs <url>` selects every discipline and every programme a discipline fed (52) and checks each
   tube: no twist, no x going back, no jump over 6 units between neighbouring columns (3 units apart), no
-  kink (second difference over 1.2), no squeeze below 60 % of its width before its funnel, no reversal
-  of more than 4 units before its funnel, a tip landing within 6 units of its last column, an entry
+  kink (second difference over 1.2), no squeeze below 60 % of its width before it narrows, no reversal
+  of more than 4 units before it narrows, a tip landing within 6 units of its last column, an entry
   slope within 0.12 of the river's flow there; across tubes: no overlap over 0.5 between detached
   wedges, the band touching at the left edge, no two consecutive tubes parting (over 3) and touching
   again (under 0.5); and no console error. Each check failed on an earlier prototype before it was

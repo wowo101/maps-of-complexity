@@ -3,7 +3,7 @@
 Status: accepted by Wolfgang on 2026-11-06, from the prototype in `WORK/river/counter-river/`
 (`prototype.html`, its audit `audit.mjs` and the README there). Built on the branch `counter-river`
 (plan: `docs/superpowers/plans/2026-11-06-discipline-counter-river.md`); the geometry is
-`src/lib/river/counter.ts`, which departs from the prototype in rules 1 and 5 below.
+`src/lib/river/counter.ts`, which departs from the prototype in rules 1, 3 and 5 below.
 
 ## Intent
 
@@ -80,7 +80,7 @@ selected, the same drawing shows the disciplines that fed it, stacked into its i
 
 All numbers are in the river's canvas units (px at full size, 2340 × 1361), as in the prototype.
 
-- **Width**: a wedge's width before its funnel is `120 × (0.2 + 0.8 × widthWeight(strength))`. That is
+- **Width**: a wedge's width before it narrows is `120 × (0.2 + 0.8 × widthWeight(strength))`. That is
   `widthWeight` from `src/lib/influence-width.ts`, the blend the river's strands use, giving 120 at
   strength 10, about 100 at 9 and 39 at 5. The band at the left is the wedges stacked, as tall as
   their sum.
@@ -129,10 +129,11 @@ reason. Columns are 3 units apart.
    the river's smoothed outline there. That outline is at least as tall as the band, and is smoothed by
    four passes of an 81-column box. Tubes are ordered by `s` once, for their whole length. At the left
    they are stacked in that order into a level band, centred on the river's middle at its left edge.
-3. **Funnel.** Every tube narrows at one angle: its funnel length is
-   `clamp(2.2 × (width − entry thickness), 60, min(420, x_entry − 20))`. A smoothstep takes it from its
-   width to the entry thickness. Before its funnel a tube keeps its full width, so a strong early
-   influence is never drawn thinner than a weaker later one.
+3. **Narrowing.** Each tube narrows from its width to the entry's thickness over the last 80 % of its
+   departure (`D`, rule 4), eased in and out (smootherstep), so it thins along its whole way from the band
+   (Wolfgang, 2026-11-06, over a funnel at the end and a fast-then-gentle taper). Before that it keeps its
+   full width. Its funnel, `clamp(2.2 × (width − entry thickness), 60, min(420, x_entry − 20))`, still sets
+   where it turns to the river's flow and where its colour starts rising.
 4. **Course.** Each tube leaves its slot on one cubic Hermite curve that ends exactly at its entry.
    - The curve starts flat at the slot. Its departure length is
      `D = clamp(|Δ| / 0.4, max(300, 2 × funnel), x_entry − 30)`, where Δ is the slot-to-entry height.
@@ -148,10 +149,13 @@ reason. Columns are 3 units apart.
    detachment. A tube joins the fit when it begins to leave, at the place it holds then among those already
    out, and keeps that order. A detached wedge may therefore pass over the part of the band that has not yet
    separated. (In the prototype every tube took part in one fixed order, which made Process Philosophy →
-   Dissipative Structures reverse in True to scale.) Two details make the pull continuous:
+   Dissipative Structures reverse in True to scale.) Two neighbours keep apart by their half-heights in
+   proportion to the less detached of them, so a tube just leaving moves clear of a neighbour gradually (a
+   fixed separation made it jump clear in one step, Wolfgang's case 2). Two details make the pull continuous:
    - **Weights.** A tube's pull is `1 + 1e6 / (1 + distance to its entry)²`.
-   - **After the entry.** A tube stays in the fit for 200 units, on the same curve of distance, faded by
-     `(1 − r)⁴` with its height shrinking by `(1 − r)`, where r is a smoothstep over those 200 units.
+   - **After the entry.** A tube stays in the fit for 400 units, on the same curve of distance, faded by
+     `(1 − r)⁴` with its height shrinking by `(1 − r)`, where r is a smoothstep over those 400 units. At 200
+     a later wedge into the same band stepped down where the earlier one had entered (Wolfgang's case 3).
      Without this, neighbours snap back in one column.
 6. **Keep a push's gain.** After a first fit, a tube pushed the way it is heading keeps the gain until
    its own curve catches up, never past its entry's height and never within its funnel.
@@ -209,7 +213,7 @@ Left to the builder, within these constraints:
   discipline fed (52 selections), in all four drawings. Each must first be seen failing on a deliberately
   broken input. Thresholds as in `WORK/river/counter-river/README.md`:
   - no twist, jump or kink;
-  - no squeeze before a funnel, and no reversal before a funnel;
+  - no squeeze and no reversal before a tube narrows;
   - the tip landing on its last column;
   - the entry angle within 0.12 of the flow;
   - no overlap between detached wedges;

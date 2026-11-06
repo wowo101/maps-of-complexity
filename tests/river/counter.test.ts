@@ -21,40 +21,26 @@ const selections = [
 // squeeze, overlap or detachment
 const ALLOWED: Record<string, string[]> = {
   "shade": [
-    "discipline 3: split and rejoin: 1",
     "discipline 21: kink 21->70 (2014) of 1.2 at x=984",
     "discipline 57: split and rejoin: 1",
-    "programme 6: split and rejoin: 1",
-    "programme 17: kink 20->17 (1971) of 1.6 at x=798",
-    "programme 12: entry angle 3->12 (2006): -0.31 against the flow's -0.10",
-    "programme 43: split and rejoin: 1",
-    "programme 71: jump 21->71 (1993) at x=1305",
+    "discipline 69: split and rejoin: 1",
+    "programme 17: kink 20->17 (1971) of 1.3 at x=984",
+    "programme 12: entry angle 3->12 (2006): -0.30 against the flow's -0.10",
   ],
   "shade-scale": [
-    "discipline 59: entry angle 59->67 (1991): 0.59 against the flow's -0.25",
-    "discipline 59: entry angle 59->29 (1991): -1.10 against the flow's -0.21",
     "discipline 57: split and rejoin: 1",
-    "programme 6: split and rejoin: 1",
     "programme 17: split and rejoin: 1",
-    "programme 12: entry angle 3->12 (2006): -0.32 against the flow's -0.10",
-    "programme 71: jump 21->71 (1993) at x=1305",
+    "programme 12: entry angle 3->12 (2006): -0.30 against the flow's -0.10",
   ],
   "halo": [
-    "discipline 3: split and rejoin: 1",
     "discipline 21: kink 21->70 (2014) of 1.2 at x=984",
     "discipline 57: split and rejoin: 1",
-    "programme 17: kink 20->17 (1971) of 1.6 at x=798",
-    "programme 12: entry angle 3->12 (2006): -0.26 against the flow's -0.10",
-    "programme 43: split and rejoin: 1",
-    "programme 71: jump 21->71 (1993) at x=1305",
+    "programme 17: kink 20->17 (1971) of 1.3 at x=984",
+    "programme 12: entry angle 3->12 (2006): -0.25 against the flow's -0.10",
   ],
   "halo-scale": [
-    "discipline 59: entry angle 59->67 (1991): 0.10 against the flow's -0.25",
-    "discipline 59: entry angle 59->29 (1991): -0.61 against the flow's -0.21",
     "discipline 57: split and rejoin: 1",
-    "programme 17: split and rejoin: 1",
-    "programme 12: entry angle 3->12 (2006): -0.26 against the flow's -0.10",
-    "programme 71: jump 21->71 (1993) at x=1305",
+    "programme 12: entry angle 3->12 (2006): -0.25 against the flow's -0.10",
   ],
 };
 
@@ -83,7 +69,7 @@ describe.each(RIVER_FILES)("the counter-river in $file", ({ lens, heights, file 
   });
   test("keeps a strong early influence wide", () => {
     const t = counterRiver(field, inflows.filter((f) => f.target === 8), lens).tubes.find((q) => q.source === 20)!;
-    const x = t.entry.x - t.funnel - 300, i = t.upper.findIndex(([q]) => q >= x);
+    const x = t.narrowFrom - 30, i = t.upper.findIndex(([q]) => q >= x);
     expect(t.lower[i]![1] - t.upper[i]![1]).toBeCloseTo(t.width, 0);
   });
   test("draws nothing for no influences", () => {

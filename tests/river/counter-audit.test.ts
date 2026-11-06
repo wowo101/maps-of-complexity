@@ -9,7 +9,7 @@ function tube(id: number, y0: number, y1: number, edit: (u: Pt2[], l: Pt2[]) => 
   const upper: Pt2[] = [], lower: Pt2[] = [];
   for (let x = 0; x <= 300; x += 3) { upper.push([x, y0]); lower.push([x, y1]); }
   edit(upper, lower);
-  return { id, source: 1, target: 2, year: 2000, strength: 9, entry: { x: 300, top: upper.at(-1)![1], bot: lower.at(-1)![1], thread: false, moved: false }, width: y1 - y0, funnel: 30, riseFrom: 240, flow: 0, upper, lower, lines: [], detached: upper.map(() => 1) };
+  return { id, source: 1, target: 2, year: 2000, strength: 9, entry: { x: 300, top: upper.at(-1)![1], bot: lower.at(-1)![1], thread: false, moved: false }, width: y1 - y0, funnel: 30, narrowFrom: 270, riseFrom: 240, flow: 0, upper, lower, lines: [], detached: upper.map(() => 1) };
 }
 const river = (...tubes: CounterTube[]): CounterRiver => ({ tubes, skipped: [], total: tubes.reduce((s, t) => s + t.width, 0), names: [] });
 const finds = (r: CounterRiver, word: string) => auditCounter(r).some((m) => m.startsWith(word));

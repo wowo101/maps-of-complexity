@@ -17,8 +17,8 @@ function tubeFaults(t: CounterTube): string[] {
     for (let i = 2; i < n - 2; i++) { const d2 = Math.abs(edge[i]![1] - 2 * edge[i - 1]![1] + edge[i - 2]![1]); if (d2 > worst) { worst = d2; at = edge[i]![0]; } }
     if (worst > 1.2) { out.push(`kink ${name} of ${worst.toFixed(1)} at x=${at.toFixed(0)}`); break; }
   }
-  // before its funnel: no squeeze below 60 % of its width, no reversal of more than 4
-  const stop = t.entry.x - t.funnel;
+  // before it narrows: no squeeze below 60 % of its width, no reversal of more than 4
+  const stop = t.narrowFrom;
   let minR = Infinity;
   for (let i = 0; i < n && t.upper[i]![0] <= stop - 1; i++) minR = Math.min(minR, (t.lower[i]![1] - t.upper[i]![1]) / t.width);
   if (minR < 0.6) out.push(`squeezed ${name} to ${(minR * 100).toFixed(0)} %`);

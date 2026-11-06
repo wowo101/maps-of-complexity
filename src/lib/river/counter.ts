@@ -28,8 +28,10 @@ export interface CounterTube {
   // moved to the band's first body column when the band had not begun
   entry: { x: number; top: number; bot: number; thread: boolean; moved: boolean };
   width: number;
-  // the funnel's length, where the colour starts rising, and the river's flow (a slope) at the entry
+  // the stretch over which it turns to the river's flow, where its colour starts rising, and that flow (a slope)
   funnel: number;
+  // where it starts to narrow to its band's thickness: COUNTER.taper of its departure before its entry
+  narrowFrom: number;
   riseFrom: number;
   flow: number;
   // the tube's edges and lines per column, the entry last; how far it has left the band, per point
@@ -64,10 +66,11 @@ export const COUNTER = {
   flowTarget: 6,
   centreColumns: 5,
   pull: 1e6,
-  after: 200,
+  after: 400,
   smoothColumns: 6,
   keepColumns: 10,
   join: 0.02,
+  taper: 0.8,
 } as const;
 
 
@@ -147,7 +150,7 @@ export function counterRiver(field: RiverField, influences: CounterInfluence[], 
     if (!e) { x = Math.max(b.x0, b.body * step); e = edgesAt(b, x, step, core)!; moved = true; }
     if (x < C.leftEdge) { skipped.push(f.id); continue; }
     const width = C.maxWidth * (0.2 + 0.8 * widthWeight(f.strength));
-    tubes.push({ ...f, entry: { x, top: e.top, bot: e.bot, thread: e.thread, moved }, width, funnel: 0, riseFrom: 0, flow: 0, upper: [], lower: [], lines: [], detached: [], yc: (e.top + e.bot) / 2, k: Math.max(2, Math.round(width / C.lineGap)), s: 0, k0: Math.floor(x / step), L: 0, D: 0, slot: 0, y0: 0, delta: 0, m1: 0, det: [] });
+    tubes.push({ ...f, entry: { x, top: e.top, bot: e.bot, thread: e.thread, moved }, width, funnel: 0, narrowFrom: 0, riseFrom: 0, flow: 0, upper: [], lower: [], lines: [], detached: [], yc: (e.top + e.bot) / 2, k: Math.max(2, Math.round(width / C.lineGap)), s: 0, k0: Math.floor(x / step), L: 0, D: 0, slot: 0, y0: 0, delta: 0, m1: 0, det: [] });
   }
   const total = tubes.reduce((s, t) => s + t.width, 0);
   if (!tubes.length) return { tubes: [], skipped, total: 0, names: [] };
@@ -198,7 +201,10 @@ export function counterRiver(field: RiverField, influences: CounterInfluence[], 
     return t.y0 + t.delta * h01 + t.m1 * t.D * h11 + turn;
   };
   const detachedAt = (t: Tube, x: number) => smooth((x - (t.entry.x - t.D)) / t.D);
-  const heightAt = (t: Tube, x: number) => lerp(t.width, t.entry.bot - t.entry.top, smooth((x - (t.entry.x - t.funnel)) / t.funnel));
+  // a wedge narrows to its band's thickness over the last COUNTER.taper of its departure, eased in and out (smootherstep)
+  for (const t of tubes) t.narrowFrom = t.entry.x - C.taper * t.D;
+  const ease = (u: number) => (u <= 0 ? 0 : u >= 1 ? 1 : u * u * u * (u * (6 * u - 15) + 10));
+  const heightAt = (t: Tube, x: number) => lerp(t.width, t.entry.bot - t.entry.top, ease((x - t.narrowFrom) / (t.entry.x - t.narrowFrom)));
   const xEnd = Math.max(...tubes.map((t) => t.entry.x)), K = Math.floor(xEnd / step) + 1;
   // one fit over every column, among the tubes that have begun to leave the band: a tube still in it takes no part,
   // so a detached wedge may pass over it; a tube joins when it begins to leave, at the place it holds then among
@@ -217,17 +223,19 @@ export function counterRiver(field: RiverField, influences: CounterInfluence[], 
         const at = order.findIndex((o) => (last.get(o) ?? o.yc) > w);
         order.splice(at < 0 ? order.length : at, 0, t);
       }
-      const alive: { t: Tube; want: number; h: number; wt: number; live: boolean; off: number }[] = [];
+      const alive: { t: Tube; want: number; h: number; d: number; wt: number; live: boolean; off: number }[] = [];
       for (const t of [...order]) {
-        if (x < t.entry.x) alive.push({ t, want: want(t, k, x), h: heightAt(t, x) * detachedAt(t, x), wt: 1 + C.pull / (1 + t.entry.x - x) ** 2, live: true, off: 0 });
+        if (x < t.entry.x) alive.push({ t, want: want(t, k, x), h: heightAt(t, x), d: detachedAt(t, x), wt: 1 + C.pull / (1 + t.entry.x - x) ** 2, live: true, off: 0 });
         else {
           const r = smooth((x - t.entry.x) / C.after);
-          if (r < 1) alive.push({ t, want: t.yc, h: (t.entry.bot - t.entry.top) * (1 - r), wt: (1 + C.pull / (1 + x - t.entry.x) ** 2) * (1 - r) ** 4 + 1e-6, live: false, off: 0 });
+          if (r < 1) alive.push({ t, want: t.yc, h: (t.entry.bot - t.entry.top) * (1 - r), d: 1, wt: (1 + C.pull / (1 + x - t.entry.x) ** 2) * (1 - r) ** 4 + 1e-6, live: false, off: 0 });
           else order.splice(order.indexOf(t), 1);
         }
       }
+      // two neighbours keep apart by their half-heights in proportion to the less detached of them, so a tube that
+      // has just begun to leave the band may still lie over its neighbour and moves clear of it as it leaves
       let off = 0;
-      for (const a of alive) { a.off = off + a.h / 2; off += a.h; }
+      alive.forEach((a, i) => { if (i) { const b = alive[i - 1]!; off += ((a.h + b.h) / 2) * Math.min(a.d, b.d); } a.off = off; });
       const fit = isotonic(alive.map((a) => a.want - a.off), alive.map((a) => a.wt));
       alive.forEach((a, i) => { last.set(a.t, fit[i]! + a.off); if (a.live) cen.get(a.t)![k] = fit[i]! + a.off; });
     }
@@ -277,6 +285,6 @@ export function counterRiver(field: RiverField, influences: CounterInfluence[], 
   }
   const sources = [...new Set(tubes.map((t) => t.source))];
   const names = sources.map((s) => { const own = tubes.filter((t) => t.source === s); return { source: s, y0: Math.min(...own.map((t) => t.upper[0]![1])), y1: Math.max(...own.map((t) => t.lower[0]![1])) }; });
-  const out: CounterTube[] = tubes.map(({ id, source, target, year, strength, entry, width, funnel, riseFrom, flow, upper, lower, lines, detached }) => ({ id, source, target, year, strength, entry, width, funnel, riseFrom, flow, upper, lower, lines, detached }));
+  const out: CounterTube[] = tubes.map(({ id, source, target, year, strength, entry, width, funnel, narrowFrom, riseFrom, flow, upper, lower, lines, detached }) => ({ id, source, target, year, strength, entry, width, funnel, narrowFrom, riseFrom, flow, upper, lower, lines, detached }));
   return { tubes: out, skipped, total, names };
 }
