@@ -8,7 +8,7 @@ between them, and how widely each was taken up and how much new work it produced
 https://maps-of-complexity.pages.dev/method/
 
 The maps show 66 paradigms – 50 research programmes and 16 disciplines they drew on – in seven
-families, with 202 dated and graded influences, 252 landmark works and events, and 629 people. The
+families, with 202 dated and graded influences, 252 landmark works and events, and 630 people. The
 selection, the grouping and the grading are the author's reading of the field, made from sources and
 tested against the literature in [OpenAlex](https://openalex.org/); the method page sets out the
 framing, the approach and the limits.

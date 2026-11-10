@@ -1785,8 +1785,8 @@ link to a paradigm that began later went through another paradigm and is not lis
 event reaches any paradigm its span overlaps. The map labels a paper or book by its
 authors' surnames and year, an event by its host and name (`short`), and software by its name.
 
-`src/data/people.json` holds 629 people with 853 affiliations: 170 people belong to two or more
-paradigms (128 to two, 35 to three, 4 to four, May to five, and Farmer and von Neumann to six). Both
+`src/data/people.json` holds 630 people with 856 affiliations: 171 people belong to two or more
+paradigms (128 to two, 36 to three, 4 to four, May to five, and Farmer and von Neumann to six). Both
 files were drafted by one research pass per category and the affiliations checked person by person;
 the works of the extension, of the second tier and of phase 4 were each checked at Crossref, a publisher or
 the record of a review (`WORK/landscape/phase2a.md`, `WORK/landscape/phase3.md`, `WORK/landscape/phase4.md`). Both are drafts (`src/data/CONTENT-DRAFT.md`).

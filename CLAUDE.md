@@ -341,7 +341,7 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   unit and served with the people's as `/data/network.json` (`buildNetworkLayout`), which the
   view fetches beside its chunk, so the first load of the page carries none of it;
   `tests/view/layout3d.test.ts` pins determinism, the cube bounds, the rounding and core
-  separation. The cube (`CONFIG.graph.bound`, 600) is wide enough that 2.7 % of the people (16 of 601) sit on
+  separation. The cube (`CONFIG.graph.bound`, 600) is wide enough that 4.6 % of the people (29 of 630) sit on
   its faces and no paradigm at its bound; `tests/view/layout3d.test.ts` fails past 5 % or with a paradigm
   on a face, when it is to grow. Programmes are spheres sized by peak significance. A discipline is a large
   balloon at 18 percent opacity around a small solid core (`disciplineCoreRadius`, a
@@ -677,7 +677,7 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   `details.ts` draws as an `a.link` to that hash, selected in place by `wireDetailButtons` unless a
   modifier opens it elsewhere (a person's is plain text until the people arrive); the reuse files under
   `/data/` serve the text without marks (`plainOf`). `tests/__snapshots__/autolinks.txt` lists every
-  link with the words before it (652 now): review its diff after editing prose, stop a wrong link with
+  link with the words before it (653 now): review its diff after editing prose, stop a wrong link with
   `[[!…]]`, and accept with `vitest -u`.
 
 ## Conventions
