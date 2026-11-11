@@ -1114,7 +1114,7 @@
   "Denis Noble": [
    {
     "paradigm_id": 61,
-    "year": 2007,
+    "year": 2011,
     "source": "measured",
     "key": true
    },
@@ -7249,20 +7249,28 @@
    "reverse_influence": []
   },
   {
-   "a": 61,
-   "b": 57,
+   "a": 57,
+   "b": 61,
    "carry": [
     {
-     "person": "Denis Noble",
-     "from": 2007,
-     "to": 2012
+     "person": "John Dupré",
+     "from": 2005,
+     "to": 2016
     }
    ],
-   "bridge": [],
-   "influence": [],
-   "reverse_influence": [
+   "bridge": [
+    {
+     "person": "Denis Noble",
+     "years": [
+      2011,
+      2012
+     ]
+    }
+   ],
+   "influence": [
     187
-   ]
+   ],
+   "reverse_influence": []
   },
   {
    "a": 46,
@@ -8415,22 +8423,6 @@
    "reverse_influence": [
     105
    ]
-  },
-  {
-   "a": 57,
-   "b": 61,
-   "carry": [
-    {
-     "person": "John Dupré",
-     "from": 2005,
-     "to": 2016
-    }
-   ],
-   "bridge": [],
-   "influence": [
-    187
-   ],
-   "reverse_influence": []
   },
   {
    "a": 57,

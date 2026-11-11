@@ -24,12 +24,16 @@ The 201 affiliations with the other 15 disciplines have no query and are not mea
   the number of authors, the first year, the earliest year the affiliation's note names, the rank by
   citations among the paradigm's affiliated people and the best place among all its authors; per
   paradigm its 25 most-cited authors (affiliated or not); and a review list (a person matched to several
-  OpenAlex author ids, which is mostly OpenAlex splitting one person, as with Ashby).
+  OpenAlex author ids, which is mostly OpenAlex splitting one person, as with Ashby). A work more than 25
+  years before the earliest year the person's notes name is a namesake's and is left out (a 1920 D. Noble).
 - `patterns.py` dates each person's entry into each paradigm: the first year of their works in its
   literature, or the note's earliest year where none was found or the paradigm is a discipline, and
   never before the paradigm's start. Two paradigms of one person are a carry, A → B, when B was entered
   three or more years after A, and a bridge when within three years. It writes `patterns.json` and
   compares the carries with the influences.
+- `rulings.py` writes `key-rulings.md`: every case where the citation rule (the people-layer design,
+  “Key status”) and today's key flags disagree, 92 judged keys the rule drops and the 92 it adds in their
+  place, each with its citations, works, first year, note and a suggestion, for Wolfgang to rule on.
 
 ## Findings
 
@@ -43,10 +47,10 @@ The 201 affiliations with the other 15 disciplines have no query and are not mea
   psychopathology). Richard A. Watson: no work on Basal Cognition's query (his papers with Levin use
   none of its terms), one on the Extended Evolutionary Synthesis's (Uller et al. 2018, 286 citations,
   12th of 15), none measurable for the discipline Evolutionary Computation.
-- **Ties.** People tie 209 pairs of paradigms; 189 pairs carry someone from one to the other (251
-  person-carries) and 34 are bridges. 72 carried pairs run along an influence, 26 against one, 91 have
+- **Ties.** People tie 208 pairs of paradigms; 188 pairs carry someone from one to the other (250
+  person-carries) and 35 are bridges. 72 carried pairs run along an influence, 25 against one, 91 have
   none. The carries most often shared run along influences (Resilience Thinking → Planetary Boundaries,
-  six people; Cybernetics → Second-order Cybernetics, five), which supports the dating. 105 of the 189
+  six people; Cybernetics → Second-order Cybernetics, five), which supports the dating. 104 of the 188
   carried pairs, and 64 of the 91 without an influence, join two categories: people tie the families
   together where influences mostly stay inside them. Arrivals peak in the 1990s and 2000s.
 - **Against an influence** is often a late entry into an older paradigm (Wiener into Information Theory

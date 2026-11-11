@@ -78,7 +78,7 @@ the rank its note gives. A test holds every key flag and rank to the rule or to 
 `tests/end-years.test.ts` does for end years. The other 15 disciplines keep their judged keys (82 flags),
 since nothing measures them.
 
-The rule and today's flags disagree in 92 of 260 cases. Each disagreement needs a ruling (change the
+The rule and today's flags disagree in 92 of 260 cases (92 judged keys out, 92 people in). Each disagreement needs a ruling (change the
 flag, or keep it with a note): a file in `WORK/people/` lists each case with its citations, the reason a
 note would give and a suggestion, and Wolfgang accepts or overturns each (Wolfgang, 2026-11-11). The eight largest literatures get their second
 page of works first (`WORK/people/README.md`, status; one more day of anonymous credits), and the flags

@@ -8,7 +8,8 @@ among the paradigm's affiliated people and among all its authors in the set.
 
 A person matches an author of the same surname whose first given name has the same initial or who shares a
 whole given name ("J. Doyne Farmer" and "Doyne Farmer"). Within one paradigm's literature a namesake is rare;
-an author matched to two people, or a person matched to several author ids, is listed for review.
+an author matched to two people, or a person matched to several author ids, is listed for review. A work
+more than 25 years before the earliest year any of the person's notes names is a namesake's and is left out.
 
     python3 -I WORK/people/analyse.py [--pages N]
 """
@@ -26,6 +27,7 @@ sys.path.insert(0, str(HERE))
 import fetch  # noqa: E402
 
 REPO = HERE.parents[1]
+NAMESAKE = 25
 PARTICLES = {"von", "van", "de", "der", "den", "du", "la", "le", "di", "da", "del", "dos", "ter", "ten"}
 
 
@@ -138,10 +140,13 @@ def main():
         rows = []
         for p, f in members:
             me = parts(p["name"])
-            keys = [k for k in totals if same(me, parts(totals[k][4]))]
+            # a work more than NAMESAKE years before the person's earliest documented year is a namesake's
+            floor = min((y for y in (note_year(g.get("note")) for g in p["affiliations"]) if y), default=None)
+            floor = floor - NAMESAKE if floor else None
+            keys = [k for k in totals if same(me, parts(totals[k][4])) and (floor is None or (totals[k][3] or 9999) >= floor)]
             for k in keys:
                 claimed[k].append(p["name"])
-            mine = [w for w in works.values() if any(same(me, parts(nm)) for _, nm in w["authors"])]
+            mine = [w for w in works.values() if any(same(me, parts(nm)) for _, nm in w["authors"]) and (floor is None or (w["year"] or 9999) >= floor)]
             ids = sorted({k for k in keys if not k.startswith("name:")})
             rows.append({
                 "person": p["name"], "paradigm_id": int(pid), "kind": paradigms[int(pid)]["kind"],
