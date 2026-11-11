@@ -1,0 +1,55 @@
+# People across paradigms: the citation pass
+
+**Status: two pages (three for the two literatures under 600 works, all of Complexity Sociology's 108)
+for 43 of the 51 measured paradigms; the eight largest (Cybernetics, Systems Thinking, Chaos Theory, Network
+Science, Agent-Based Modelling, Phase Transitions, Cellular Automata, Operations Research) have one, their
+second pages waiting for OpenAlex's anonymous credits to reset. Nothing here reaches the site yet.**
+
+## What it measures
+
+For every person's affiliation with a measured paradigm (the 50 programmes and Operations Research,
+655 of the 856 affiliations), how much of that paradigm's literature is theirs and when they entered it.
+The 201 affiliations with the other 15 disciplines have no query and are not measured.
+
+- `fetch.py` takes each paradigm's most-cited works on its final query (`../importance/biblio/queries.json`),
+  200 a page, with their authors, from OpenAlex without an API key or contact details. A page is one
+  search, 10 credits of the 1 000 an anonymous client gets a day; responses are cached in `cache/`
+  (not committed). OpenAlex paces anonymous clients: expect a 429 or a 503 every few requests, which the
+  script waits out.
+- `analyse.py` adds each paradigm's canon (`../importance/biblio/canon.json`), so founding works that
+  predate the query's vocabulary count, and matches each affiliated person to the authors by name:
+  same surname (with its particles), and the same first initial or a shared whole given name; two
+  written-out first names must agree, nicknames and short forms included (Mike/Michael, Tim/Timothy).
+  It writes `people-pass.json`: per affiliation the works found, their citations in full and divided by
+  the number of authors, the first year, the earliest year the affiliation's note names, the rank by
+  citations among the paradigm's affiliated people and the best place among all its authors; per
+  paradigm its 25 most-cited authors (affiliated or not); and a review list (a person matched to several
+  OpenAlex author ids, which is mostly OpenAlex splitting one person, as with Ashby).
+- `patterns.py` dates each person's entry into each paradigm: the first year of their works in its
+  literature, or the note's earliest year where none was found or the paradigm is a discipline, and
+  never before the paradigm's start. Two paradigms of one person are a carry, A → B, when B was entered
+  three or more years after A, and a bridge when within three years. It writes `patterns.json` and
+  compares the carries with the influences.
+
+## Findings
+
+- Works were found for 541 of the 655 measured affiliations; the others are dated by their notes. The second
+  pages moved no figure below by more than a few counts.
+- **Key people.** The judged keys are the most-cited affiliated people in 168 of 260 cases. Citations
+  miss founders whose works do not use the paradigm's later words (Gell-Mann in Complexity Science,
+  Ulam in Cellular Automata, Blackett in Operations Research) and rank some organisers low (Forrester
+  fifth in System Dynamics); they find people the judgement left out (Pitts in Cybernetics; Takens,
+  Yorke and Ott in Chaos Theory; Carpenter in Resilience Thinking; Epskamp in the network approach to
+  psychopathology). Richard A. Watson: no work on Basal Cognition's query (his papers with Levin use
+  none of its terms), one on the Extended Evolutionary Synthesis's (Uller et al. 2018, 286 citations,
+  12th of 15), none measurable for the discipline Evolutionary Computation.
+- **Ties.** People tie 209 pairs of paradigms; 189 pairs carry someone from one to the other (251
+  person-carries) and 34 are bridges. 72 carried pairs run along an influence, 26 against one, 91 have
+  none. The carries most often shared run along influences (Resilience Thinking → Planetary Boundaries,
+  six people; Cybernetics → Second-order Cybernetics, five), which supports the dating. 105 of the 189
+  carried pairs, and 64 of the 91 without an influence, join two categories: people tie the families
+  together where influences mostly stay inside them. Arrivals peak in the 1990s and 2000s.
+- **Against an influence** is often a late entry into an older paradigm (Wiener into Information Theory
+  in 1948, the year it began, five years after his first work in Cybernetics; Ostrom into Game Theory in 1994) or a late reception dated by a
+  translation (Bogdanov), so a direction is shown only where the dates are clear, and a carry is read as
+  a person moving, not as the influence's direction.
