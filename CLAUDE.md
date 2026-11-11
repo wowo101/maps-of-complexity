@@ -211,7 +211,9 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
 - `src/layouts/Base.astro` holds the head, the colour-scheme switch, the masthead slot and
   the footer (the copyright, its name linking the author's site, and the method page link); the method page (framing, approach, what every
   map shows, the measurement, where measurement and judgement agree, the limits, then each map) is
-  written in `src/data/method.md` and rendered by `src/lib/method.ts` into `src/pages/method.astro`: its
+  written in `src/data/method.md` and rendered by `src/lib/method.ts` into `src/pages/method.astro`, its text ending with “Last modified”, the
+  day and short hash of the commit the site is built from, linked on GitHub (`builtCommit` in
+  `src/lib/commit.ts`, which stops the build outside a git checkout); its
   header gives the title and description, each `##` heading a contents entry anchored by its text
   (“## The timeline” is `#the-timeline`), `{programmes}` and the other names in braces the figures
   `methodValues` computes from the data (an unknown name stops the build), an image on a line of its

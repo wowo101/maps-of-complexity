@@ -1,11 +1,14 @@
 ---
 // How the maps were made: the text is src/data/method.md, rendered by src/lib/method.ts; the
-// contents, one entry per section, stick in a column beside it and mark the section being read
+// contents, one entry per section, stick in a column beside it and mark the section being read; the
+// text ends with the commit the site is built from, as its last modification
 import Base from "../layouts/Base.astro";
+import { builtCommit } from "../lib/commit";
 import { renderMethod } from "../lib/method";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const page = await renderMethod(base);
+const commit = builtCommit();
 ---
 
 <Base title={`${page.title} – Maps of Complexity`} description={page.description}>
@@ -29,7 +32,12 @@ const page = await renderMethod(base);
             </ol>
         </nav>
 
-        <main class="method" set:html={page.html} />
+        <main class="method">
+            <Fragment set:html={page.html} />
+            <p class="method-modified">
+                Last modified {commit.date}, commit <a href={commit.url}>{commit.short}</a>
+            </p>
+        </main>
     </div>
 
     <script>
