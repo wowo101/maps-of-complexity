@@ -10,19 +10,17 @@ words. Each paradigm keeps its number of key people, so a judged key kept in pus
 person the rule adds. The suggested list orders the people kept by note first, by their judged
 rank, then the rule's order.
 
-184 cases in all; 8 paradigms provisional until their second page.
+186 cases in all; 0 paradigms provisional until their second page.
 
-## Cybernetics (1) – provisional
-
-One page of 29,307 matched works so far; the second page may move these ranks.
+## Cybernetics (1)
 
 Today: Norbert Wiener (1), W. Ross Ashby (2), Warren McCulloch (3), Gregory Bateson (4), Stafford Beer (5)
-Rule: Norbert Wiener (21,021), Walter Pitts (18,598), Warren McCulloch (18,598), W. Ross Ashby (12,707), Gregory Bateson (6,530)
+Rule: Norbert Wiener (21,266), Walter Pitts (18,598), Warren McCulloch (18,598), W. Ross Ashby (12,899), Gregory Bateson (6,530)
 Suggested: Norbert Wiener, Walter Pitts, Warren McCulloch, W. Ross Ashby, Gregory Bateson
 
 | Case | Person | Citations | Works | First | Note | Suggestion | Your ruling |
 |---|---|---|---|---|---|---|---|
-| Drop (judged 5, rule 6) | Stafford Beer | 4,205 | 6 | 1960 | *Cybernetics and Management* 1959; *Brain of the Firm* 1972 (viable system model) | Drop | |
+| Drop (judged 5, rule 6) | Stafford Beer | 4,461 | 7 | 1960 | *Cybernetics and Management* 1959; *Brain of the Firm* 1972 (viable system model) | Drop | |
 | Add (rule 2) | Walter Pitts | 18,598 | 1 | 1943 | McCulloch & Pitts 1943, Bull. Math. Biophys. 5:115; Macy participant | Add | |
 
 ## General Systems Theory (4)
@@ -38,21 +36,19 @@ Suggested: Ralph Gerard, Ludwig von Bertalanffy, Kenneth Boulding, Anatol Rapopo
 | Add (rule 4) | George Klir | 892 | 5 | 1971 | *An Approach to General Systems Theory* 1969 | Add | |
 | Add (rule 5) | Ervin László | 391 | 3 | 1972 | *Introduction to Systems Philosophy* 1972 | Keep out, note: the count holds | |
 
-## Systems Thinking (5) – provisional
-
-One page of 31,782 matched works so far; the second page may move these ranks.
+## Systems Thinking (5)
 
 Today: C. West Churchman (1), Russell Ackoff (2), Peter Checkland (3), Peter Senge (4), Donella Meadows (5)
-Rule: Peter Senge (21,928), Peter Checkland (14,671), Mike Jackson (4,541), Donella Meadows (3,092), Robert L. Flood (1,842)
-Suggested: Peter Senge, Peter Checkland, Donella Meadows, Robert L. Flood, Werner Ulrich
+Rule: Peter Senge (21,928), Peter Checkland (15,025), Mike Jackson (5,187), Donella Meadows (3,257), Robert L. Flood (2,336)
+Suggested: Peter Senge, Peter Checkland, Donella Meadows, Robert L. Flood, Gerald Midgley
 
 | Case | Person | Citations | Works | First | Note | Suggestion | Your ruling |
 |---|---|---|---|---|---|---|---|
 | Drop (judged 1, rule 6) | C. West Churchman | 1,351 | 1 | 1968 | *The Systems Approach* 1968 | Drop | |
-| Drop (judged 2, rule 9) | Russell Ackoff | 830 | 2 | 1972 | *Redesigning the Future* 1974 (messes); “The future of operational research is past”, 1979 | Drop | |
-| Add (rule 3) | Mike Jackson | 4,541 | 6 | 1984 | Flood & Jackson 1991, *Creative Problem Solving*; critical systems thinking | Keep out, note: a critic, by the note | |
-| Add (rule 5) | Robert L. Flood | 1,842 | 3 | 1991 | Flood & Jackson 1991, *Creative Problem Solving: Total Systems Intervention* | Add | |
-| Add in a freed place (rule 7) | Werner Ulrich | 1,069 | 3 | 1983 | *Critical Heuristics of Social Planning* 1983 (critical systems heuristics) | Add | |
+| Drop (judged 2, rule 9) | Russell Ackoff | 1,043 | 3 | 1972 | *Redesigning the Future* 1974 (messes); “The future of operational research is past”, 1979 | Drop | |
+| Add (rule 3) | Mike Jackson | 5,187 | 9 | 1984 | Flood & Jackson 1991, *Creative Problem Solving*; critical systems thinking | Keep out, note: a critic, by the note | |
+| Add (rule 5) | Robert L. Flood | 2,336 | 5 | 1991 | Flood & Jackson 1991, *Creative Problem Solving: Total Systems Intervention* | Add | |
+| Add in a freed place (rule 7) | Gerald Midgley | 1,298 | 4 | 2000 | *Systemic Intervention* 2000 | Add | |
 
 ## System Dynamics (6)
 
@@ -78,22 +74,20 @@ Suggested: Murray Gell-Mann, George Cowan, Stuart Kauffman, Philip Anderson, Mel
 | Add (rule 3) | Herbert A. Simon | 4,473 | 1 | 1962 | “The Architecture of Complexity” 1962 (Proc. Am. Phil. Soc. 106); a precursor | Keep out, note: a precursor, by the note | |
 | Add (rule 5) | Stephen Wolfram | 1,932 | 1 | 1984 | “Complex systems theory” talk at the SFI founding workshop 1984 (Pines (ed.) 1988); founded the journal Complex Systems 1987 | Add | |
 
-## Chaos Theory (8) – provisional
-
-One page of 65,474 matched works so far; the second page may move these ranks.
+## Chaos Theory (8)
 
 Today: Edward Lorenz (1), Mitchell Feigenbaum (2), David Ruelle (3), Benoit Mandelbrot (4), Robert May (5)
-Rule: Benoit Mandelbrot (26,018), Edward Lorenz (21,893), Edward Ott (16,528), James A. Yorke (15,071), Floris Takens (14,934)
+Rule: Benoit Mandelbrot (26,018), Edward Lorenz (21,893), Edward Ott (19,232), James A. Yorke (16,959), Floris Takens (15,269)
 Suggested: Benoit Mandelbrot, Edward Lorenz, Edward Ott, James A. Yorke, Floris Takens
 
 | Case | Person | Citations | Works | First | Note | Suggestion | Your ruling |
 |---|---|---|---|---|---|---|---|
-| Drop (judged 5, rule 6) | Robert May | 8,964 | 2 | 1976 | May 1976, Nature 261:459, logistic-map review | Drop | |
-| Drop (judged 3, rule 7) | David Ruelle | 8,419 | 3 | 1971 | Ruelle & Takens 1971, Commun. Math. Phys. 20:167, strange attractors | Drop | |
-| Drop (judged 2, rule 9) | Mitchell Feigenbaum | 4,324 | 2 | 1978 | Feigenbaum 1978, J. Stat. Phys. 19:25, universal period-doubling constant | Drop | |
-| Add (rule 3) | Edward Ott | 16,528 | 9 | 1982 | Ott, Grebogi & Yorke 1990, “Controlling chaos”, PRL 64:1196 | Add | |
-| Add (rule 4) | James A. Yorke | 15,071 | 9 | 1975 | Li & Yorke 1975, “Period three implies chaos”, Amer. Math. Monthly 82:985; Ott, Grebogi & Yorke 1990, PRL 64:1196 | Add | |
-| Add (rule 5) | Floris Takens | 14,934 | 3 | 1971 | Ruelle & Takens 1971, Commun. Math. Phys. 20:167 | Add | |
+| Drop (judged 3, rule 6) | David Ruelle | 9,741 | 6 | 1971 | Ruelle & Takens 1971, Commun. Math. Phys. 20:167, strange attractors | Drop | |
+| Drop (judged 5, rule 7) | Robert May | 8,964 | 2 | 1976 | May 1976, Nature 261:459, logistic-map review | Drop | |
+| Drop (judged 2, rule 11) | Mitchell Feigenbaum | 4,324 | 2 | 1978 | Feigenbaum 1978, J. Stat. Phys. 19:25, universal period-doubling constant | Drop | |
+| Add (rule 3) | Edward Ott | 19,232 | 15 | 1980 | Ott, Grebogi & Yorke 1990, “Controlling chaos”, PRL 64:1196 | Add | |
+| Add (rule 4) | James A. Yorke | 16,959 | 13 | 1975 | Li & Yorke 1975, “Period three implies chaos”, Amer. Math. Monthly 82:985; Ott, Grebogi & Yorke 1990, PRL 64:1196 | Add | |
+| Add (rule 5) | Floris Takens | 15,269 | 4 | 1971 | Ruelle & Takens 1971, Commun. Math. Phys. 20:167 | Add | |
 
 ## Complex Adaptive Systems (9)
 
@@ -108,32 +102,28 @@ Suggested: Stephanie Forrest, John Holland, Simon Levin, Scott Page, John Miller
 | Add (rule 5) | Stuart Kauffman | 1,419 | 1 | 1987 | *The Origins of Order* 1993, cited with Holland in the CAS canon (Stacey 1995; Walby 2007) | Add | |
 | Add (rule 6) | Robert Axelrod | 1,313 | 1 | 1999 | Axelrod & Cohen 1999, *Harnessing Complexity* (Free Press); Holland’s Michigan BACH group | Keep out, note: the count holds | |
 
-## Network Science (10) – provisional
-
-One page of 36,544 matched works so far; the second page may move these ranks.
+## Network Science (10)
 
 Today: Albert-László Barabási (1), Duncan Watts (2), Steven Strogatz (3), Mark Newman (4), Alessandro Vespignani (5), Réka Albert (6)
-Rule: Albert-László Barabási (91,849), Réka Albert (86,809), Mark Newman (71,137), Duncan Watts (48,033), Steven Strogatz (44,656), Michelle Girvan (15,639)
+Rule: Albert-László Barabási (93,561), Réka Albert (87,187), Mark Newman (73,066), Duncan Watts (48,442), Steven Strogatz (44,656), Michelle Girvan (15,639)
 Suggested: Albert-László Barabási, Réka Albert, Mark Newman, Duncan Watts, Steven Strogatz, Michelle Girvan
 
 | Case | Person | Citations | Works | First | Note | Suggestion | Your ruling |
 |---|---|---|---|---|---|---|---|
-| Drop (judged 5, rule 7) | Alessandro Vespignani | 13,830 | 9 | 2001 | Pastor-Satorras & Vespignani 2001 (PRL 86:3200) | Drop | |
+| Drop (judged 5, rule 7) | Alessandro Vespignani | 14,155 | 10 | 2001 | Pastor-Satorras & Vespignani 2001 (PRL 86:3200) | Drop | |
 | Add (rule 6) | Michelle Girvan | 15,639 | 1 | 2002 | Girvan & Newman 2002 (PNAS 99:7821), community detection | Add | |
 
-## Agent-Based Modelling (11) – provisional
-
-One page of 57,783 matched works so far; the second page may move these ranks.
+## Agent-Based Modelling (11)
 
 Today: Joshua Epstein (1), Robert Axtell (2), Leigh Tesfatsion (3), Nigel Gilbert (4), Uri Wilensky (5)
-Rule: Volker Grimm (12,621), Joshua Epstein (6,321), Nigel Gilbert (5,288), Thomas Schelling (4,982), Robert Axtell (4,511)
+Rule: Volker Grimm (13,467), Joshua Epstein (6,321), Nigel Gilbert (5,624), Thomas Schelling (4,982), Robert Axtell (4,830)
 Suggested: Volker Grimm, Joshua Epstein, Nigel Gilbert, Robert Axtell, Robert Axelrod
 
 | Case | Person | Citations | Works | First | Note | Suggestion | Your ruling |
 |---|---|---|---|---|---|---|---|
-| Drop (judged 5, rule 13) | Uri Wilensky | 1,520 | 2 | 2014 | created NetLogo (1999) at the CCL, Tufts then Northwestern; *An Introduction to Agent-Based Modeling* (with Rand, 2015) | Drop | |
+| Drop (judged 5, rule 12) | Uri Wilensky | 1,801 | 3 | 2003 | created NetLogo (1999) at the CCL, Tufts then Northwestern; *An Introduction to Agent-Based Modeling* (with Rand, 2015) | Drop | |
 | Drop (judged 3, rule 15) | Leigh Tesfatsion | 1,167 | 2 | 2002 | agent-based computational economics; co-editor, *Handbook of Computational Economics* vol. 2 (2006) | Drop | |
-| Add (rule 1) | Volker Grimm | 12,621 | 7 | 1999 | Grimm et al. 2005, pattern-oriented modelling (Science 310:987) | Add | |
+| Add (rule 1) | Volker Grimm | 13,467 | 10 | 1999 | Grimm et al. 2005, pattern-oriented modelling (Science 310:987) | Add | |
 | Add (rule 4) | Thomas Schelling | 4,982 | 1 | 1971 | segregation model, “Dynamic models of segregation” (J. Math. Sociol. 1971), the canonical precursor | Keep out, note: a precursor, by the note | |
 | Add in a freed place (rule 6) | Robert Axelrod | 4,001 | 2 | 1997 | *The Complexity of Cooperation: Agent-Based Models of Competition and Collaboration* (Princeton UP, 1997) | Add | |
 
@@ -207,38 +197,34 @@ Suggested: Karl Friston, Andy Clark, Rajesh Rao, Anil Seth, Dana Ballard, Jakob 
 | Drop (judged 6, rule 7) | Lisa Feldman Barrett | 3,108 | 7 | 2015 | Barrett & Simmons 2015, “Interoceptive predictions in the brain” (Nat. Rev. Neurosci. 16:419) | Drop | |
 | Add (rule 1) | Karl Friston | 25,657 | 66 | 2006 | Friston 2005 generalised Rao & Ballard’s predictive coding to a cortical hierarchy under empirical Bayes | Add | |
 
-## Phase Transitions & Critical Phenomena (22) – provisional
-
-One page of 106,548 matched works so far; the second page may move these ranks.
+## Phase Transitions & Critical Phenomena (22)
 
 Today: Lev Landau (1), Lars Onsager (2), Leo Kadanoff (3), Kenneth Wilson (4), Giorgio Parisi (5)
-Rule: Kenneth Wilson (17,092), Michael Fisher (8,554), Lars Onsager (6,650), David Sherrington (4,348), Scott Kirkpatrick (4,348)
-Suggested: Kenneth Wilson, Lars Onsager, David Sherrington, Scott Kirkpatrick, Ernst Ising
+Rule: Kenneth Wilson (17,092), Michael Fisher (12,482), Lars Onsager (6,650), Scott Kirkpatrick (6,109), David Sherrington (5,357)
+Suggested: Kenneth Wilson, Lars Onsager, Scott Kirkpatrick, David Sherrington, Ernst Ising
 
 | Case | Person | Citations | Works | First | Note | Suggestion | Your ruling |
 |---|---|---|---|---|---|---|---|
-| Drop (judged 3, rule 7) | Leo Kadanoff | 1,660 | 1 | 1966 | Kadanoff 1966, Physics 2:263, block spins | Drop | |
+| Drop (judged 3, rule 8) | Leo Kadanoff | 2,447 | 2 | 1966 | Kadanoff 1966, Physics 2:263, block spins | Drop | |
 | Drop (judged 5, rule 10) | Giorgio Parisi | 1,157 | 1 | 1979 | Parisi 1979, PRL 43:1754, replica symmetry breaking in spin glasses | Drop | |
-| Drop (judged 1, rule 12) | Lev Landau | 75 | 1 | 1937 | Landau 1937, Zh. Eksp. Teor. Fiz. 7:19, order-parameter theory of phase transitions | Drop | |
-| Add (rule 2) | Michael Fisher | 8,554 | 5 | 1967 | Wilson & Fisher 1972, “Critical exponents in 3.99 dimensions”, PRL 28:240 | Keep out, note: a critic, by the note | |
-| Add (rule 4) | David Sherrington | 4,348 | 1 | 1975 | Sherrington & Kirkpatrick 1975, PRL 35:1792, solvable spin-glass model | Add | |
-| Add (rule 5) | Scott Kirkpatrick | 4,348 | 1 | 1975 | Sherrington & Kirkpatrick 1975, PRL 35:1792 | Add | |
+| Drop (judged 1, rule 13) | Lev Landau | 75 | 1 | 1937 | Landau 1937, Zh. Eksp. Teor. Fiz. 7:19, order-parameter theory of phase transitions | Drop | |
+| Add (rule 2) | Michael Fisher | 12,482 | 10 | 1967 | Wilson & Fisher 1972, “Critical exponents in 3.99 dimensions”, PRL 28:240 | Keep out, note: a critic, by the note | |
+| Add (rule 4) | Scott Kirkpatrick | 6,109 | 3 | 1975 | Sherrington & Kirkpatrick 1975, PRL 35:1792 | Add | |
+| Add (rule 5) | David Sherrington | 5,357 | 2 | 1975 | Sherrington & Kirkpatrick 1975, PRL 35:1792, solvable spin-glass model | Add | |
 | Add in a freed place (rule 6) | Ernst Ising | 3,899 | 1 | 1925 | Ising 1925, Z. Phys. 31:253 | Add | |
 
-## Cellular Automata (26) – provisional
-
-One page of 40,665 matched works so far; the second page may move these ranks.
+## Cellular Automata (26)
 
 Today: John von Neumann (1), Stanislaw Ulam (2), John Conway (3), Stephen Wolfram (4), Tommaso Toffoli (5)
-Rule: Stephen Wolfram (14,356), Arthur Burks (6,133), John von Neumann (5,470), Tommaso Toffoli (3,425), Norman Margolus (3,180)
+Rule: Stephen Wolfram (14,921), Arthur Burks (6,133), John von Neumann (5,470), Tommaso Toffoli (3,425), Christopher Langton (3,205)
 Suggested: Stanislaw Ulam, Stephen Wolfram, Arthur Burks, John von Neumann, Tommaso Toffoli
 
 | Case | Person | Citations | Works | First | Note | Suggestion | Your ruling |
 |---|---|---|---|---|---|---|---|
-| Drop (judged 3, rule 9) | John Conway | 1,452 | 1 | 1982 | Game of Life (Gardner 1970); universality sketch in *Winning Ways* (Berlekamp, Conway & Guy 1982) | Drop | |
+| Drop (judged 3, rule 10) | John Conway | 1,452 | 1 | 1982 | Game of Life (Gardner 1970); universality sketch in *Winning Ways* (Berlekamp, Conway & Guy 1982) | Drop | |
 | Drop (judged 2, rule –) | Stanislaw Ulam | 0 | 0 | – | suggested the discrete cellular setting for von Neumann’s self-reproducing automaton (Burks 1966, editor’s introduction) | Keep, note: no work of theirs in its literature uses its words; the note is the reason | |
 | Add (rule 2) | Arthur Burks | 6,133 | 2 | 1966 | edited and completed von Neumann’s *Theory of Self-Reproducing Automata* (Univ. of Illinois Press, 1966) | Add | |
-| Add (rule 5) | Norman Margolus | 3,180 | 4 | 1984 | *Cellular Automata Machines* (with Toffoli, 1987); CAM hardware | Keep out, note: the count holds | |
+| Add (rule 5) | Christopher Langton | 3,205 | 4 | 1984 | “Self-reproduction in cellular automata” (Physica D 10, 1984), Langton’s loops | Keep out, note: the count holds | |
 
 ## Artificial Life (27)
 
@@ -314,22 +300,22 @@ Suggested: J. Doyne Farmer, W. Brian Arthur, Leigh Tesfatsion, Blake LeBaron, St
 | Add (rule 5) | Richard G. Palmer | 2,176 | 5 | 1994 | Lead author of the SFI artificial stock market (Physica D 75:264, 1994) | Add | |
 | Add (rule 6) | John Holland | 2,041 | 5 | 1991 | Co-author of the SFI artificial stock market (Palmer et al. 1994); Holland & Miller 1991 (AER 81:365) | Keep out, note: the count holds | |
 
-## Operations Research & Systems Analysis (37) – provisional
-
-One page of 33,320 matched works so far; the second page may move these ranks.
+## Operations Research & Systems Analysis (37)
 
 Today: Patrick Blackett (1), Philip M. Morse (2), George Dantzig (3), C. West Churchman (4), Charles Hitch (5)
-Rule: Richard Bellman (14,717), Harold W. Kuhn (13,003), George Dantzig (5,796), Russell Ackoff (2,062), C. West Churchman (968)
-Suggested: Patrick Blackett, Philip M. Morse, Richard Bellman, George Dantzig, C. West Churchman
+Rule: Richard Bellman (14,717), Harold W. Kuhn (13,003), George Dantzig (5,796), Russell Ackoff (3,159), Stafford Beer (1,428)
+Suggested: Patrick Blackett, Philip M. Morse, Richard Bellman, Harold W. Kuhn, George Dantzig
 
 | Case | Person | Citations | Works | First | Note | Suggestion | Your ruling |
 |---|---|---|---|---|---|---|---|
-| Drop (judged 2, rule 9) | Philip M. Morse | 542 | 1 | 1951 | Morse & Kimball 1951, *Methods of Operations Research*; first ORSA president 1952 | Keep, note: the note is the reason | |
+| Drop (judged 4, rule 6) | C. West Churchman | 1,296 | 3 | 1957 | Churchman, Ackoff & Arnoff 1957; first editor of Management Science 1954 | Drop | |
+| Drop (judged 2, rule 9) | Philip M. Morse | 544 | 1 | 1951 | Morse & Kimball 1951, *Methods of Operations Research*; first ORSA president 1952 | Keep, note: the note is the reason | |
 | Drop (judged 5, rule 10) | Charles Hitch | 422 | 1 | 1960 | Hitch & McKean 1960; DoD comptroller introducing PPBS | Drop | |
 | Drop (judged 1, rule –) | Patrick Blackett | 0 | 0 | – | Led ‘Blackett’s circus’, the wartime operational research team (1940–41) | Keep, note: no work of theirs in its literature uses its words; the note is the reason | |
 | Add (rule 1) | Richard Bellman | 14,717 | 1 | 1957 | dynamic programming developed at RAND for multistage decision problems, *Dynamic Programming* (1957); INFORMS OR pioneer | Add | |
-| Add (rule 2) | Harold W. Kuhn | 13,003 | 1 | 1955 | Kuhn & Tucker 1951, nonlinear programming; Hungarian method (Naval Res. Logist. Q. 1955) | Keep out, note: the count holds | |
-| Add (rule 4) | Russell Ackoff | 2,062 | 3 | 1957 | Co-author of *Introduction to Operations Research* 1957 | Keep out, note: the count holds | |
+| Add (rule 2) | Harold W. Kuhn | 13,003 | 1 | 1955 | Kuhn & Tucker 1951, nonlinear programming; Hungarian method (Naval Res. Logist. Q. 1955) | Add | |
+| Add (rule 4) | Russell Ackoff | 3,159 | 6 | 1957 | Co-author of *Introduction to Operations Research* 1957 | Keep out, note: the count holds | |
+| Add (rule 5) | Stafford Beer | 1,428 | 3 | 1968 | headed operational research at United Steel, then founded SIGMA (1961), the first large UK OR consultancy; *Decision and Control* (1966) | Keep out, note: the count holds | |
 
 ## Systems Ecology (38)
 

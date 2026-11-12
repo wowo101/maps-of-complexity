@@ -28,7 +28,7 @@
    "cited_frac": 712.8,
    "first_year": 1943,
    "note_year": 1943,
-   "best_place": 31,
+   "best_place": 32,
    "author_ids": [],
    "rank_cited": 7
   },
@@ -70,13 +70,13 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 1,
+   "works": 3,
    "canon_works": 0,
-   "cited": 424,
-   "cited_frac": 424.0,
-   "first_year": 1975,
+   "cited": 745,
+   "cited_frac": 745.0,
+   "first_year": 1961,
    "note_year": 1953,
-   "best_place": 190,
+   "best_place": 103,
    "author_ids": [
     "https://openalex.org/A5088030304"
    ],
@@ -112,7 +112,7 @@
    "cited_frac": 1677.3,
    "first_year": 1951,
    "note_year": null,
-   "best_place": 56,
+   "best_place": 61,
    "author_ids": [
     "https://openalex.org/A5008120092"
    ],
@@ -162,7 +162,7 @@
    "cited_frac": 524.3,
    "first_year": 1943,
    "note_year": 1943,
-   "best_place": 39,
+   "best_place": 40,
    "author_ids": [],
    "rank_cited": 9
   },
@@ -194,7 +194,7 @@
    "cited_frac": 8.3,
    "first_year": 1951,
    "note_year": null,
-   "best_place": 282,
+   "best_place": 658,
    "author_ids": [],
    "rank_cited": 11
   },
@@ -204,10 +204,10 @@
    "kind": "programme",
    "key": true,
    "rank_judged": 1,
-   "works": 12,
+   "works": 13,
    "canon_works": 3,
-   "cited": 21021,
-   "cited_frac": 16383.8,
+   "cited": 21266,
+   "cited_frac": 16506.3,
    "first_year": 1943,
    "note_year": 1943,
    "best_place": 1,
@@ -254,13 +254,13 @@
    "kind": "programme",
    "key": true,
    "rank_judged": 5,
-   "works": 6,
+   "works": 7,
    "canon_works": 1,
-   "cited": 4205,
-   "cited_frac": 3090.0,
+   "cited": 4461,
+   "cited_frac": 3218.0,
    "first_year": 1960,
    "note_year": 1959,
-   "best_place": 35,
+   "best_place": 30,
    "author_ids": [
     "https://openalex.org/A5111715641",
     "https://openalex.org/A5160505280"
@@ -273,13 +273,13 @@
    "kind": "programme",
    "key": true,
    "rank_judged": 2,
-   "works": 6,
+   "works": 7,
    "canon_works": 3,
-   "cited": 12707,
-   "cited_frac": 11409.5,
+   "cited": 12899,
+   "cited_frac": 11505.5,
    "first_year": 1952,
    "note_year": 1952,
-   "best_place": 5,
+   "best_place": 4,
    "author_ids": [
     "https://openalex.org/A5016666747",
     "https://openalex.org/A5025783511",
@@ -603,9 +603,9 @@
    "cited_frac": 980.0,
    "first_year": 1993,
    "note_year": 1987,
-   "best_place": 97,
+   "best_place": 102,
    "author_ids": [],
-   "rank_cited": 8
+   "rank_cited": 10
   },
   {
    "person": "C. West Churchman",
@@ -619,7 +619,7 @@
    "cited_frac": 1351.0,
    "first_year": 1968,
    "note_year": 1968,
-   "best_place": 59,
+   "best_place": 66,
    "author_ids": [],
    "rank_cited": 6
   },
@@ -629,14 +629,16 @@
    "kind": "programme",
    "key": true,
    "rank_judged": 5,
-   "works": 1,
+   "works": 2,
    "canon_works": 1,
-   "cited": 3092,
-   "cited_frac": 3092.0,
-   "first_year": 2008,
+   "cited": 3257,
+   "cited_frac": 3174.5,
+   "first_year": 2002,
    "note_year": 1982,
-   "best_place": 9,
-   "author_ids": [],
+   "best_place": 11,
+   "author_ids": [
+    "https://openalex.org/A5111681881"
+   ],
    "rank_cited": 4
   },
   {
@@ -651,7 +653,7 @@
    "cited_frac": 272.5,
    "first_year": 1972,
    "note_year": 1969,
-   "best_place": 203,
+   "best_place": 216,
    "author_ids": [],
    "rank_cited": 11
   },
@@ -677,15 +679,17 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 1,
+   "works": 4,
    "canon_works": 1,
-   "cited": 704,
-   "cited_frac": 704.0,
+   "cited": 1298,
+   "cited_frac": 973.0,
    "first_year": 2000,
    "note_year": 2000,
-   "best_place": 146,
-   "author_ids": [],
-   "rank_cited": 10
+   "best_place": 154,
+   "author_ids": [
+    "https://openalex.org/A5031443120"
+   ],
+   "rank_cited": 7
   },
   {
    "person": "Mike Jackson",
@@ -693,10 +697,10 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 6,
+   "works": 9,
    "canon_works": 4,
-   "cited": 4541,
-   "cited_frac": 3242.2,
+   "cited": 5187,
+   "cited_frac": 3888.2,
    "first_year": 1984,
    "note_year": 1991,
    "best_place": 10,
@@ -712,10 +716,10 @@
    "kind": "programme",
    "key": true,
    "rank_judged": 3,
-   "works": 11,
+   "works": 13,
    "canon_works": 3,
-   "cited": 14671,
-   "cited_frac": 11354.7,
+   "cited": 15025,
+   "cited_frac": 11627.2,
    "first_year": 1972,
    "note_year": 1981,
    "best_place": 3,
@@ -748,13 +752,13 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 3,
+   "works": 5,
    "canon_works": 2,
-   "cited": 1842,
-   "cited_frac": 898.7,
+   "cited": 2336,
+   "cited_frac": 1145.7,
    "first_year": 1991,
    "note_year": 1991,
-   "best_place": 42,
+   "best_place": 20,
    "author_ids": [
     "https://openalex.org/A5025905533",
     "https://openalex.org/A5158516037"
@@ -767,13 +771,13 @@
    "kind": "programme",
    "key": true,
    "rank_judged": 2,
-   "works": 2,
+   "works": 3,
    "canon_works": 1,
-   "cited": 830,
-   "cited_frac": 557.5,
+   "cited": 1043,
+   "cited_frac": 770.5,
    "first_year": 1972,
    "note_year": 1974,
-   "best_place": 202,
+   "best_place": 215,
    "author_ids": [
     "https://openalex.org/A5053154775"
    ],
@@ -801,17 +805,17 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 3,
+   "works": 4,
    "canon_works": 1,
-   "cited": 1069,
-   "cited_frac": 917.0,
+   "cited": 1240,
+   "cited_frac": 1088.0,
    "first_year": 1983,
    "note_year": 1983,
-   "best_place": 184,
+   "best_place": 135,
    "author_ids": [
     "https://openalex.org/A5077344547"
    ],
-   "rank_cited": 7
+   "rank_cited": 8
   },
   {
    "person": "Barry Richmond",
@@ -1269,17 +1273,18 @@
    "kind": "programme",
    "key": true,
    "rank_judged": 3,
-   "works": 3,
+   "works": 6,
    "canon_works": 1,
-   "cited": 8419,
-   "cited_frac": 4209.5,
+   "cited": 9741,
+   "cited_frac": 5149.1,
    "first_year": 1971,
    "note_year": 1971,
    "best_place": 24,
    "author_ids": [
-    "https://openalex.org/A5018556476"
+    "https://openalex.org/A5018556476",
+    "https://openalex.org/A5107081846"
    ],
-   "rank_cited": 7
+   "rank_cited": 6
   },
   {
    "person": "Edward Lorenz",
@@ -1305,11 +1310,11 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 9,
+   "works": 15,
    "canon_works": 0,
-   "cited": 16528,
-   "cited_frac": 7530.0,
-   "first_year": 1982,
+   "cited": 19232,
+   "cited_frac": 9050.4,
+   "first_year": 1980,
    "note_year": 1990,
    "best_place": 3,
    "author_ids": [
@@ -1323,13 +1328,13 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 3,
+   "works": 4,
    "canon_works": 2,
-   "cited": 14934,
-   "cited_frac": 13545.5,
+   "cited": 15269,
+   "cited_frac": 13713.0,
    "first_year": 1971,
    "note_year": 1971,
-   "best_place": 10,
+   "best_place": 11,
    "author_ids": [
     "https://openalex.org/A5000891027"
    ],
@@ -1341,15 +1346,17 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 0,
+   "works": 1,
    "canon_works": 0,
-   "cited": 0,
-   "cited_frac": 0,
-   "first_year": null,
+   "cited": 407,
+   "cited_frac": 203.5,
+   "first_year": 2014,
    "note_year": 1890,
-   "best_place": null,
-   "author_ids": [],
-   "rank_cited": null
+   "best_place": 537,
+   "author_ids": [
+    "https://openalex.org/A5055842162"
+   ],
+   "rank_cited": 15
   },
   {
    "person": "J. Doyne Farmer",
@@ -1357,13 +1364,13 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 4,
+   "works": 5,
    "canon_works": 1,
-   "cited": 6497,
-   "cited_frac": 2403.9,
+   "cited": 6978,
+   "cited_frac": 2564.2,
    "first_year": 1980,
    "note_year": 1980,
-   "best_place": 34,
+   "best_place": 37,
    "author_ids": [
     "https://openalex.org/A5019087210"
    ],
@@ -1375,13 +1382,13 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 9,
+   "works": 13,
    "canon_works": 2,
-   "cited": 15071,
-   "cited_frac": 5070.4,
+   "cited": 16959,
+   "cited_frac": 5702.7,
    "first_year": 1975,
    "note_year": 1975,
-   "best_place": 7,
+   "best_place": 6,
    "author_ids": [
     "https://openalex.org/A5022360238"
    ],
@@ -1409,15 +1416,17 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 1,
+   "works": 4,
    "canon_works": 1,
-   "cited": 3890,
-   "cited_frac": 972.5,
+   "cited": 5188,
+   "cited_frac": 1706.5,
    "first_year": 1980,
    "note_year": 1980,
-   "best_place": 33,
-   "author_ids": [],
-   "rank_cited": 10
+   "best_place": 36,
+   "author_ids": [
+    "https://openalex.org/A5047565816"
+   ],
+   "rank_cited": 9
   },
   {
    "person": "Leo Kadanoff",
@@ -1431,7 +1440,7 @@
    "cited_frac": 506.4,
    "first_year": 1986,
    "note_year": 1986,
-   "best_place": 67,
+   "best_place": 73,
    "author_ids": [
     "https://openalex.org/A5050175985"
    ],
@@ -1449,7 +1458,7 @@
    "cited_frac": 3015.0,
    "first_year": 1976,
    "note_year": 1976,
-   "best_place": 53,
+   "best_place": 57,
    "author_ids": [
     "https://openalex.org/A5015840950"
    ],
@@ -1467,11 +1476,11 @@
    "cited_frac": 4324.0,
    "first_year": 1978,
    "note_year": 1978,
-   "best_place": 37,
+   "best_place": 40,
    "author_ids": [
     "https://openalex.org/A5010436810"
    ],
-   "rank_cited": 9
+   "rank_cited": 11
   },
   {
    "person": "Norman Packard",
@@ -1479,15 +1488,17 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 1,
+   "works": 3,
    "canon_works": 1,
-   "cited": 3890,
-   "cited_frac": 972.5,
+   "cited": 4728,
+   "cited_frac": 1330.7,
    "first_year": 1980,
    "note_year": 1980,
-   "best_place": 32,
-   "author_ids": [],
-   "rank_cited": 11
+   "best_place": 35,
+   "author_ids": [
+    "https://openalex.org/A5024595724"
+   ],
+   "rank_cited": 10
   },
   {
    "person": "Otto Rössler",
@@ -1537,7 +1548,7 @@
    "author_ids": [
     "https://openalex.org/A5080792075"
    ],
-   "rank_cited": 6
+   "rank_cited": 7
   },
   {
    "person": "Stephen Smale",
@@ -1567,7 +1578,7 @@
    "cited_frac": 803.5,
    "first_year": 1975,
    "note_year": 1975,
-   "best_place": 109,
+   "best_place": 116,
    "author_ids": [],
    "rank_cited": 14
   },
@@ -1731,10 +1742,10 @@
    "kind": "programme",
    "key": true,
    "rank_judged": 1,
-   "works": 13,
+   "works": 17,
    "canon_works": 3,
-   "cited": 91849,
-   "cited_frac": 41790.5,
+   "cited": 93561,
+   "cited_frac": 42663.0,
    "first_year": 1999,
    "note_year": 1999,
    "best_place": 1,
@@ -1749,10 +1760,10 @@
    "kind": "programme",
    "key": true,
    "rank_judged": 5,
-   "works": 9,
+   "works": 10,
    "canon_works": 0,
-   "cited": 13830,
-   "cited_frac": 6130.8,
+   "cited": 14155,
+   "cited_frac": 6239.1,
    "first_year": 2001,
    "note_year": 2001,
    "best_place": 18,
@@ -1767,10 +1778,10 @@
    "kind": "programme",
    "key": true,
    "rank_judged": 2,
-   "works": 5,
+   "works": 6,
    "canon_works": 1,
-   "cited": 48033,
-   "cited_frac": 23843.0,
+   "cited": 48442,
+   "cited_frac": 23979.3,
    "first_year": 1998,
    "note_year": 1998,
    "best_place": 4,
@@ -1817,10 +1828,10 @@
    "kind": "programme",
    "key": true,
    "rank_judged": 4,
-   "works": 12,
+   "works": 17,
    "canon_works": 3,
-   "cited": 71137,
-   "cited_frac": 60454.5,
+   "cited": 73066,
+   "cited_frac": 61758.8,
    "first_year": 1999,
    "note_year": 2002,
    "best_place": 2,
@@ -1851,10 +1862,10 @@
    "kind": "programme",
    "key": true,
    "rank_judged": 6,
-   "works": 9,
+   "works": 10,
    "canon_works": 3,
-   "cited": 86809,
-   "cited_frac": 38614.0,
+   "cited": 87187,
+   "cited_frac": 38740.0,
    "first_year": 1999,
    "note_year": 1999,
    "best_place": 3,
@@ -1925,11 +1936,11 @@
    "cited_frac": 1361.8,
    "first_year": 1989,
    "note_year": 2006,
-   "best_place": 225,
+   "best_place": 239,
    "author_ids": [
     "https://openalex.org/A5003388525"
    ],
-   "rank_cited": 10
+   "rank_cited": 11
   },
   {
    "person": "Christopher Langton",
@@ -1943,7 +1954,7 @@
    "cited_frac": 183.8,
    "first_year": 1996,
    "note_year": 1996,
-   "best_place": 364,
+   "best_place": 382,
    "author_ids": [
     "https://openalex.org/A5030469518"
    ],
@@ -1971,17 +1982,18 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 2,
+   "works": 5,
    "canon_works": 1,
-   "cited": 1799,
-   "cited_frac": 822.3,
-   "first_year": 2009,
+   "cited": 2686,
+   "cited_frac": 1188.3,
+   "first_year": 2007,
    "note_year": 2009,
-   "best_place": 92,
+   "best_place": 53,
    "author_ids": [
-    "https://openalex.org/A5019087210"
+    "https://openalex.org/A5019087210",
+    "https://openalex.org/A5042916337"
    ],
-   "rank_cited": 11
+   "rank_cited": 8
   },
   {
    "person": "John Holland",
@@ -1995,7 +2007,7 @@
    "cited_frac": 457.3,
    "first_year": 1991,
    "note_year": 1991,
-   "best_place": 215,
+   "best_place": 224,
    "author_ids": [],
    "rank_cited": 14
   },
@@ -2011,7 +2023,7 @@
    "cited_frac": 292.5,
    "first_year": 1991,
    "note_year": 1991,
-   "best_place": 430,
+   "best_place": 461,
    "author_ids": [],
    "rank_cited": 18
   },
@@ -2027,7 +2039,7 @@
    "cited_frac": 4090.3,
    "first_year": 1996,
    "note_year": 1996,
-   "best_place": 11,
+   "best_place": 12,
    "author_ids": [
     "https://openalex.org/A5056480200"
    ],
@@ -2045,9 +2057,9 @@
    "cited_frac": 1095.5,
    "first_year": 1999,
    "note_year": 1999,
-   "best_place": 61,
+   "best_place": 67,
    "author_ids": [],
-   "rank_cited": 9
+   "rank_cited": 10
   },
   {
    "person": "Leigh Tesfatsion",
@@ -2061,7 +2073,7 @@
    "cited_frac": 1167.0,
    "first_year": 2002,
    "note_year": 2006,
-   "best_place": 366,
+   "best_place": 384,
    "author_ids": [
     "https://openalex.org/A5071651964"
    ],
@@ -2073,13 +2085,13 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 3,
+   "works": 6,
    "canon_works": 0,
-   "cited": 2437,
-   "cited_frac": 977.3,
-   "first_year": 2005,
+   "cited": 3294,
+   "cited_frac": 1121.2,
+   "first_year": 2000,
    "note_year": 2006,
-   "best_place": 49,
+   "best_place": 26,
    "author_ids": [
     "https://openalex.org/A5011271066"
    ],
@@ -2129,7 +2141,7 @@
    "cited_frac": 183.8,
    "first_year": 1996,
    "note_year": 1996,
-   "best_place": 362,
+   "best_place": 380,
    "author_ids": [
     "https://openalex.org/A5001436299"
    ],
@@ -2141,13 +2153,13 @@
    "kind": "programme",
    "key": true,
    "rank_judged": 4,
-   "works": 5,
+   "works": 6,
    "canon_works": 1,
-   "cited": 5288,
-   "cited_frac": 3235.3,
+   "cited": 5624,
+   "cited_frac": 3403.3,
    "first_year": 1999,
    "note_year": 1998,
-   "best_place": 46,
+   "best_place": 25,
    "author_ids": [
     "https://openalex.org/A5034337536"
    ],
@@ -2165,7 +2177,7 @@
    "cited_frac": 2530.3,
    "first_year": 1997,
    "note_year": 1997,
-   "best_place": 57,
+   "best_place": 63,
    "author_ids": [
     "https://openalex.org/A5005640779",
     "https://openalex.org/A5102740532"
@@ -2178,13 +2190,13 @@
    "kind": "programme",
    "key": true,
    "rank_judged": 2,
-   "works": 3,
+   "works": 4,
    "canon_works": 1,
-   "cited": 4511,
-   "cited_frac": 2280.3,
+   "cited": 4830,
+   "cited_frac": 2439.8,
    "first_year": 1996,
    "note_year": 1996,
-   "best_place": 21,
+   "best_place": 20,
    "author_ids": [
     "https://openalex.org/A5070200645"
    ],
@@ -2218,7 +2230,7 @@
    "cited_frac": 4982.0,
    "first_year": 1971,
    "note_year": 1971,
-   "best_place": 17,
+   "best_place": 19,
    "author_ids": [],
    "rank_cited": 4
   },
@@ -2228,17 +2240,17 @@
    "kind": "programme",
    "key": true,
    "rank_judged": 5,
-   "works": 2,
+   "works": 3,
    "canon_works": 0,
-   "cited": 1520,
-   "cited_frac": 760.0,
-   "first_year": 2014,
+   "cited": 1801,
+   "cited_frac": 900.5,
+   "first_year": 2003,
    "note_year": 1999,
-   "best_place": 210,
+   "best_place": 98,
    "author_ids": [
     "https://openalex.org/A5050932651"
    ],
-   "rank_cited": 13
+   "rank_cited": 12
   },
   {
    "person": "Volker Grimm",
@@ -2246,10 +2258,10 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 7,
+   "works": 10,
    "canon_works": 1,
-   "cited": 12621,
-   "cited_frac": 3544.0,
+   "cited": 13467,
+   "cited_frac": 3741.9,
    "first_year": 1999,
    "note_year": 2005,
    "best_place": 4,
@@ -2270,9 +2282,9 @@
    "cited_frac": 1538.8,
    "first_year": 1994,
    "note_year": 1994,
-   "best_place": 59,
+   "best_place": 65,
    "author_ids": [],
-   "rank_cited": 8
+   "rank_cited": 9
   },
   {
    "person": "William Rand",
@@ -2286,11 +2298,11 @@
    "cited_frac": 777.0,
    "first_year": 2011,
    "note_year": 2015,
-   "best_place": 209,
+   "best_place": 215,
    "author_ids": [
     "https://openalex.org/A5077452538"
    ],
-   "rank_cited": 12
+   "rank_cited": 13
   },
   {
    "person": "Anil Seth",
@@ -3627,15 +3639,15 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 1,
+   "works": 2,
    "canon_works": 0,
-   "cited": 4348,
-   "cited_frac": 2174.0,
+   "cited": 5357,
+   "cited_frac": 2678.5,
    "first_year": 1975,
    "note_year": 1792,
-   "best_place": 35,
+   "best_place": 34,
    "author_ids": [],
-   "rank_cited": 4
+   "rank_cited": 5
   },
   {
    "person": "Ernst Ising",
@@ -3649,7 +3661,7 @@
    "cited_frac": 3899.0,
    "first_year": 1925,
    "note_year": 1925,
-   "best_place": 46,
+   "best_place": 53,
    "author_ids": [],
    "rank_cited": 6
   },
@@ -3665,7 +3677,7 @@
    "cited_frac": 1157.0,
    "first_year": 1979,
    "note_year": 1754,
-   "best_place": 304,
+   "best_place": 339,
    "author_ids": [],
    "rank_cited": 10
   },
@@ -3699,7 +3711,7 @@
    "cited_frac": 6650.0,
    "first_year": 1944,
    "note_year": 1944,
-   "best_place": 21,
+   "best_place": 26,
    "author_ids": [
     "https://openalex.org/A5060039934"
    ],
@@ -3711,17 +3723,17 @@
    "kind": "programme",
    "key": true,
    "rank_judged": 3,
-   "works": 1,
+   "works": 2,
    "canon_works": 1,
-   "cited": 1660,
-   "cited_frac": 1660.0,
+   "cited": 2447,
+   "cited_frac": 2447.0,
    "first_year": 1966,
    "note_year": 1966,
-   "best_place": 195,
+   "best_place": 150,
    "author_ids": [
     "https://openalex.org/A5050175985"
    ],
-   "rank_cited": 7
+   "rank_cited": 8
   },
   {
    "person": "Lev Landau",
@@ -3735,9 +3747,9 @@
    "cited_frac": 75.0,
    "first_year": 1937,
    "note_year": 1937,
-   "best_place": 360,
+   "best_place": 703,
    "author_ids": [],
-   "rank_cited": 12
+   "rank_cited": 13
   },
   {
    "person": "Michael Fisher",
@@ -3745,13 +3757,13 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 5,
+   "works": 10,
    "canon_works": 2,
-   "cited": 8554,
-   "cited_frac": 6105.0,
+   "cited": 12482,
+   "cited_frac": 9287.5,
    "first_year": 1967,
    "note_year": 1972,
-   "best_place": 5,
+   "best_place": 4,
    "author_ids": [
     "https://openalex.org/A5105986620"
    ],
@@ -3779,15 +3791,17 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 0,
+   "works": 1,
    "canon_works": 0,
-   "cited": 0,
-   "cited_frac": 0,
-   "first_year": null,
+   "cited": 705,
+   "cited_frac": 352.5,
+   "first_year": 1980,
    "note_year": 1982,
-   "best_place": null,
-   "author_ids": [],
-   "rank_cited": null
+   "best_place": 672,
+   "author_ids": [
+    "https://openalex.org/A5077816063"
+   ],
+   "rank_cited": 12
   },
   {
    "person": "Philip Anderson",
@@ -3795,17 +3809,18 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 1,
+   "works": 3,
    "canon_works": 0,
-   "cited": 1312,
-   "cited_frac": 437.3,
-   "first_year": 1977,
+   "cited": 2816,
+   "cited_frac": 1531.8,
+   "first_year": 1974,
    "note_year": 1975,
-   "best_place": 267,
+   "best_place": 194,
    "author_ids": [
-    "https://openalex.org/A5075284674"
+    "https://openalex.org/A5075284674",
+    "https://openalex.org/A5108414790"
    ],
-   "rank_cited": 8
+   "rank_cited": 7
   },
   {
    "person": "Richard G. Palmer",
@@ -3819,7 +3834,7 @@
    "cited_frac": 437.3,
    "first_year": 1977,
    "note_year": 1977,
-   "best_place": 268,
+   "best_place": 307,
    "author_ids": [
     "https://openalex.org/A5112403527"
    ],
@@ -3833,12 +3848,14 @@
    "rank_judged": null,
    "works": 1,
    "canon_works": 1,
-   "cited": 912,
-   "cited_frac": 912.0,
+   "cited": 920,
+   "cited_frac": 920.0,
    "first_year": 1936,
    "note_year": 1936,
-   "best_place": 358,
-   "author_ids": [],
+   "best_place": 446,
+   "author_ids": [
+    "https://openalex.org/A5111830001"
+   ],
    "rank_cited": 11
   },
   {
@@ -3863,17 +3880,17 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 1,
+   "works": 3,
    "canon_works": 0,
-   "cited": 4348,
-   "cited_frac": 2174.0,
+   "cited": 6109,
+   "cited_frac": 2828.9,
    "first_year": 1975,
    "note_year": 1792,
-   "best_place": 36,
+   "best_place": 28,
    "author_ids": [
     "https://openalex.org/A5013336788"
    ],
-   "rank_cited": 5
+   "rank_cited": 4
   },
   {
    "person": "Wilhelm Lenz",
@@ -4063,7 +4080,7 @@
    "cited_frac": 2486.3,
    "first_year": 1966,
    "note_year": 1966,
-   "best_place": 2,
+   "best_place": 4,
    "author_ids": [
     "https://openalex.org/A5058920829"
    ],
@@ -4075,18 +4092,18 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 3,
+   "works": 4,
    "canon_works": 0,
-   "cited": 2870,
-   "cited_frac": 2870.0,
+   "cited": 3205,
+   "cited_frac": 3205.0,
    "first_year": 1984,
    "note_year": 1984,
-   "best_place": 72,
+   "best_place": 70,
    "author_ids": [
     "https://openalex.org/A5030469518",
     "https://openalex.org/A5063609058"
    ],
-   "rank_cited": 6
+   "rank_cited": 5
   },
   {
    "person": "Edgar F. Codd",
@@ -4100,11 +4117,11 @@
    "cited_frac": 1366.0,
    "first_year": 1968,
    "note_year": 1968,
-   "best_place": 82,
+   "best_place": 90,
    "author_ids": [
     "https://openalex.org/A5021102121"
    ],
-   "rank_cited": 10
+   "rank_cited": 11
   },
   {
    "person": "Elwyn Berlekamp",
@@ -4118,9 +4135,9 @@
    "cited_frac": 484.0,
    "first_year": 1982,
    "note_year": 1982,
-   "best_place": 77,
+   "best_place": 82,
    "author_ids": [],
-   "rank_cited": 8
+   "rank_cited": 9
   },
   {
    "person": "James P. Crutchfield",
@@ -4128,17 +4145,17 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 2,
+   "works": 3,
    "canon_works": 0,
-   "cited": 1185,
-   "cited_frac": 905.0,
+   "cited": 1543,
+   "cited_frac": 1024.3,
    "first_year": 1993,
    "note_year": 1996,
-   "best_place": 91,
+   "best_place": 77,
    "author_ids": [
     "https://openalex.org/A5047565816"
    ],
-   "rank_cited": 11
+   "rank_cited": 8
   },
   {
    "person": "John Conway",
@@ -4152,9 +4169,9 @@
    "cited_frac": 484.0,
    "first_year": 1982,
    "note_year": 1970,
-   "best_place": 78,
+   "best_place": 83,
    "author_ids": [],
-   "rank_cited": 9
+   "rank_cited": 10
   },
   {
    "person": "John von Neumann",
@@ -4168,7 +4185,7 @@
    "cited_frac": 1823.3,
    "first_year": 1966,
    "note_year": 1948,
-   "best_place": 5,
+   "best_place": 9,
    "author_ids": [
     "https://openalex.org/A5112237696"
    ],
@@ -4186,7 +4203,7 @@
    "cited_frac": 137.0,
    "first_year": 1969,
    "note_year": 1969,
-   "best_place": 435,
+   "best_place": 907,
    "author_ids": [],
    "rank_cited": 15
   },
@@ -4202,7 +4219,7 @@
    "cited_frac": 1667.0,
    "first_year": 1970,
    "note_year": 1970,
-   "best_place": 67,
+   "best_place": 69,
    "author_ids": [],
    "rank_cited": 7
   },
@@ -4218,11 +4235,11 @@
    "cited_frac": 718.0,
    "first_year": 2004,
    "note_year": 2004,
-   "best_place": 183,
+   "best_place": 204,
    "author_ids": [
     "https://openalex.org/A5052947420"
    ],
-   "rank_cited": 12
+   "rank_cited": 13
   },
   {
    "person": "Melanie Mitchell",
@@ -4230,17 +4247,17 @@
    "kind": "programme",
    "key": false,
    "rank_judged": null,
-   "works": 1,
+   "works": 2,
    "canon_works": 0,
-   "cited": 420,
-   "cited_frac": 140.0,
+   "cited": 778,
+   "cited_frac": 259.3,
    "first_year": 1993,
    "note_year": 1996,
-   "best_place": 340,
+   "best_place": 183,
    "author_ids": [
     "https://openalex.org/A5086956524"
    ],
-   "rank_cited": 14
+   "rank_cited": 12
   },
   {
    "person": "Norman Margolus",
@@ -4258,7 +4275,7 @@
    "author_ids": [
     "https://openalex.org/A5000109400"
    ],
-   "rank_cited": 5
+   "rank_cited": 6
   },
   {
    "person": "Norman Packard",
@@ -4272,11 +4289,11 @@
    "cited_frac": 236.5,
    "first_year": 1985,
    "note_year": 1985,
-   "best_place": 298,
+   "best_place": 344,
    "author_ids": [
     "https://openalex.org/A5024595724"
    ],
-   "rank_cited": 13
+   "rank_cited": 14
   },
   {
    "person": "Stanislaw Ulam",
@@ -4300,10 +4317,10 @@
    "kind": "programme",
    "key": true,
    "rank_judged": 4,
-   "works": 14,
+   "works": 16,
    "canon_works": 3,
-   "cited": 14356,
-   "cited_frac": 13019.3,
+   "cited": 14921,
+   "cited_frac": 13584.3,
    "first_year": 1983,
    "note_year": 1983,
    "best_place": 1,
@@ -6011,17 +6028,17 @@
    "kind": "discipline",
    "key": true,
    "rank_judged": 4,
-   "works": 2,
+   "works": 3,
    "canon_works": 1,
-   "cited": 968,
-   "cited_frac": 260.9,
+   "cited": 1296,
+   "cited_frac": 588.9,
    "first_year": 1957,
    "note_year": 1954,
-   "best_place": 334,
+   "best_place": 229,
    "author_ids": [
     "https://openalex.org/A5036246154"
    ],
-   "rank_cited": 5
+   "rank_cited": 6
   },
   {
    "person": "Charles Hitch",
@@ -6035,7 +6052,7 @@
    "cited_frac": 211.0,
    "first_year": 1960,
    "note_year": 1960,
-   "best_place": 428,
+   "best_place": 589,
    "author_ids": [],
    "rank_cited": 10
   },
@@ -6063,12 +6080,14 @@
    "rank_judged": null,
    "works": 1,
    "canon_works": 1,
-   "cited": 542,
-   "cited_frac": 271.0,
+   "cited": 544,
+   "cited_frac": 181.3,
    "first_year": 1951,
    "note_year": 1951,
-   "best_place": 427,
-   "author_ids": [],
+   "best_place": 457,
+   "author_ids": [
+    "https://openalex.org/A5053856630"
+   ],
    "rank_cited": 8
   },
   {
@@ -6099,9 +6118,9 @@
    "cited_frac": 222.8,
    "first_year": 1960,
    "note_year": 1958,
-   "best_place": 277,
+   "best_place": 297,
    "author_ids": [],
-   "rank_cited": 6
+   "rank_cited": 7
   },
   {
    "person": "John von Neumann",
@@ -6175,12 +6194,14 @@
    "rank_judged": 2,
    "works": 1,
    "canon_works": 1,
-   "cited": 542,
-   "cited_frac": 271.0,
+   "cited": 544,
+   "cited_frac": 181.3,
    "first_year": 1951,
    "note_year": 1951,
-   "best_place": 426,
-   "author_ids": [],
+   "best_place": 456,
+   "author_ids": [
+    "https://openalex.org/A5024145662"
+   ],
    "rank_cited": 9
   },
   {
@@ -6211,7 +6232,7 @@
    "cited_frac": 211.0,
    "first_year": 1960,
    "note_year": 1960,
-   "best_place": 429,
+   "best_place": 590,
    "author_ids": [],
    "rank_cited": 11
   },
@@ -6221,13 +6242,13 @@
    "kind": "discipline",
    "key": false,
    "rank_judged": null,
-   "works": 3,
+   "works": 6,
    "canon_works": 1,
-   "cited": 2062,
-   "cited_frac": 1354.9,
+   "cited": 3159,
+   "cited_frac": 2229.2,
    "first_year": 1957,
    "note_year": 1957,
-   "best_place": 136,
+   "best_place": 81,
    "author_ids": [
     "https://openalex.org/A5053154775"
    ],
@@ -6239,17 +6260,17 @@
    "kind": "discipline",
    "key": false,
    "rank_judged": null,
-   "works": 1,
+   "works": 3,
    "canon_works": 0,
-   "cited": 803,
-   "cited_frac": 401.5,
-   "first_year": 1980,
+   "cited": 1428,
+   "cited_frac": 714.0,
+   "first_year": 1968,
    "note_year": 1961,
-   "best_place": 309,
+   "best_place": 169,
    "author_ids": [
     "https://openalex.org/A5111715641"
    ],
-   "rank_cited": 7
+   "rank_cited": 5
   },
   {
    "person": "Bernard Patten",
@@ -11450,7 +11471,8 @@
    "issue": "several author ids",
    "names": [
     "M. C. Jackson",
-    "Michael C. Jackson"
+    "Michael C. Jackson",
+    "Mike C Jackson"
    ]
   },
   {
@@ -11460,6 +11482,23 @@
    "names": [
     "R. L. Flood",
     "Robert Louis Flood"
+   ]
+  },
+  {
+   "paradigm_id": 8,
+   "person": "David Ruelle",
+   "issue": "several author ids",
+   "names": [
+    "David Pierre Ruelle",
+    "David Ruelle"
+   ]
+  },
+  {
+   "paradigm_id": 11,
+   "person": "J. Doyne Farmer",
+   "issue": "several author ids",
+   "names": [
+    "J. Doyne Farmer"
    ]
   },
   {
@@ -11505,6 +11544,15 @@
    "names": [
     "I. Prigogine",
     "Ilya Prigogine"
+   ]
+  },
+  {
+   "paradigm_id": 22,
+   "person": "Philip Anderson",
+   "issue": "several author ids",
+   "names": [
+    "P. W. Anderson",
+    "Philip Warren Anderson"
    ]
   },
   {
@@ -11829,15 +11877,15 @@
  "paradigms": {
   "1": {
    "name": "Cybernetics",
-   "pages": 1,
-   "works": 211,
+   "pages": 2,
+   "works": 411,
    "matched_total": null,
    "top_authors": [
     {
      "name": "Norbert Wiener",
      "id": "https://openalex.org/A5077097325",
-     "cited": 19071,
-     "works": 10,
+     "cited": 19316,
+     "works": 11,
      "first_year": 1948,
      "affiliated": [
       "Norbert Wiener"
@@ -11864,6 +11912,16 @@
      ]
     },
     {
+     "name": "William Ross Ashby",
+     "id": "https://openalex.org/A5025783511",
+     "cited": 8867,
+     "works": 3,
+     "first_year": 1956,
+     "affiliated": [
+      "W. Ross Ashby"
+     ]
+    },
+    {
      "name": "Teuvo Kohonen",
      "id": "https://openalex.org/A5008174011",
      "cited": 8770,
@@ -11872,20 +11930,10 @@
      "affiliated": []
     },
     {
-     "name": "William Ross Ashby",
-     "id": "https://openalex.org/A5025783511",
-     "cited": 8675,
-     "works": 2,
-     "first_year": 1956,
-     "affiliated": [
-      "W. Ross Ashby"
-     ]
-    },
-    {
      "name": "N. Katherine Hayles",
      "id": "https://openalex.org/A5070884578",
-     "cited": 7552,
-     "works": 2,
+     "cited": 7750,
+     "works": 3,
      "first_year": 1999,
      "affiliated": []
     },
@@ -12265,8 +12313,8 @@
   },
   "5": {
    "name": "Systems Thinking",
-   "pages": 1,
-   "works": 209,
+   "pages": 2,
+   "works": 409,
    "matched_total": null,
    "top_authors": [
     {
@@ -12282,20 +12330,28 @@
     {
      "name": "John D. Sterman",
      "id": "https://openalex.org/A5081561985",
-     "cited": 16119,
-     "works": 8,
+     "cited": 16721,
+     "works": 11,
      "first_year": 1992,
      "affiliated": []
     },
     {
      "name": "Peter B. Checkland",
      "id": "https://openalex.org/A5017839059",
-     "cited": 14671,
-     "works": 10,
+     "cited": 15025,
+     "works": 12,
      "first_year": 1981,
      "affiliated": [
       "Peter Checkland"
      ]
+    },
+    {
+     "name": "Hilary M. Bradbury",
+     "id": "https://openalex.org/A5046149111",
+     "cited": 4984,
+     "works": 3,
+     "first_year": 2001,
+     "affiliated": []
     },
     {
      "name": "Peter Reason",
@@ -12306,18 +12362,10 @@
      "affiliated": []
     },
     {
-     "name": "Hilary M. Bradbury",
-     "id": "https://openalex.org/A5046149111",
-     "cited": 4740,
-     "works": 2,
-     "first_year": 2001,
-     "affiliated": []
-    },
-    {
      "name": "Nancy G. Leveson",
      "id": "https://openalex.org/A5084051792",
-     "cited": 3666,
-     "works": 4,
+     "cited": 3849,
+     "works": 5,
      "first_year": 2010,
      "affiliated": []
     },
@@ -12338,6 +12386,24 @@
      "affiliated": []
     },
     {
+     "name": "John Mingers",
+     "id": "https://openalex.org/A5077756369",
+     "cited": 3381,
+     "works": 9,
+     "first_year": 1980,
+     "affiliated": []
+    },
+    {
+     "name": "Michael C. Jackson",
+     "id": "https://openalex.org/A5012081170",
+     "cited": 3280,
+     "works": 5,
+     "first_year": 1991,
+     "affiliated": [
+      "Mike Jackson"
+     ]
+    },
+    {
      "name": "Donella Meadows",
      "id": null,
      "cited": 3092,
@@ -12348,21 +12414,19 @@
      ]
     },
     {
-     "name": "Michael C. Jackson",
-     "id": "https://openalex.org/A5012081170",
-     "cited": 2860,
-     "works": 3,
-     "first_year": 1991,
-     "affiliated": [
-      "Mike Jackson"
-     ]
+     "name": "Uri J. Wilensky",
+     "id": "https://openalex.org/A5050932651",
+     "cited": 2191,
+     "works": 2,
+     "first_year": 2015,
+     "affiliated": []
     },
     {
-     "name": "John Mingers",
-     "id": "https://openalex.org/A5077756369",
-     "cited": 2603,
-     "works": 5,
-     "first_year": 1997,
+     "name": "Ulli Vilsmaier",
+     "id": "https://openalex.org/A5083537984",
+     "cited": 2061,
+     "works": 2,
+     "first_year": 2016,
      "affiliated": []
     },
     {
@@ -12414,12 +12478,14 @@
      "affiliated": []
     },
     {
-     "name": "Uri J. Wilensky",
-     "id": "https://openalex.org/A5050932651",
-     "cited": 1983,
-     "works": 1,
-     "first_year": 2015,
-     "affiliated": []
+     "name": "Robert Louis Flood",
+     "id": "https://openalex.org/A5025905533",
+     "cited": 1967,
+     "works": 4,
+     "first_year": 1991,
+     "affiliated": [
+      "Robert L. Flood"
+     ]
     },
     {
      "name": "Saskia Deborah Keesstra",
@@ -12456,22 +12522,6 @@
     {
      "name": "Jens Newig",
      "id": "https://openalex.org/A5011022122",
-     "cited": 1817,
-     "works": 1,
-     "first_year": 2016,
-     "affiliated": []
-    },
-    {
-     "name": "Thomas Schomerus",
-     "id": "https://openalex.org/A5044691469",
-     "cited": 1817,
-     "works": 1,
-     "first_year": 2016,
-     "affiliated": []
-    },
-    {
-     "name": "Ulli Vilsmaier",
-     "id": "https://openalex.org/A5083537984",
      "cited": 1817,
      "works": 1,
      "first_year": 2016,
@@ -12925,8 +12975,8 @@
   },
   "8": {
    "name": "Chaos Theory",
-   "pages": 1,
-   "works": 211,
+   "pages": 2,
+   "works": 411,
    "matched_total": null,
    "top_authors": [
     {
@@ -12952,12 +13002,20 @@
     {
      "name": "Edward Ott",
      "id": "https://openalex.org/A5082913931",
-     "cited": 16528,
-     "works": 9,
-     "first_year": 1982,
+     "cited": 19232,
+     "works": 15,
+     "first_year": 1980,
      "affiliated": [
       "Edward Ott"
      ]
+    },
+    {
+     "name": "Itamar Procaccia",
+     "id": "https://openalex.org/A5066033056",
+     "cited": 16388,
+     "works": 7,
+     "first_year": 1983,
+     "affiliated": []
     },
     {
      "name": "Michael Quinn Patton",
@@ -12968,12 +13026,14 @@
      "affiliated": []
     },
     {
-     "name": "Itamar Procaccia",
-     "id": "https://openalex.org/A5066033056",
-     "cited": 14974,
-     "works": 4,
-     "first_year": 1983,
-     "affiliated": []
+     "name": "James A. Yorke",
+     "id": "https://openalex.org/A5022360238",
+     "cited": 15352,
+     "works": 12,
+     "first_year": 1982,
+     "affiliated": [
+      "James A. Yorke"
+     ]
     },
     {
      "name": "Harry L. Swinney",
@@ -12984,47 +13044,45 @@
      "affiliated": []
     },
     {
-     "name": "James A. Yorke",
-     "id": "https://openalex.org/A5022360238",
-     "cited": 13464,
-     "works": 8,
-     "first_year": 1982,
-     "affiliated": [
-      "James A. Yorke"
-     ]
+     "name": "Peter Grassberger",
+     "id": "https://openalex.org/A5061543340",
+     "cited": 13043,
+     "works": 6,
+     "first_year": 1983,
+     "affiliated": []
     },
     {
      "name": "Louis M. Pecora",
      "id": "https://openalex.org/A5090297369",
-     "cited": 12586,
-     "works": 3,
+     "cited": 12958,
+     "works": 4,
      "first_year": 1990,
      "affiliated": []
     },
     {
      "name": "Thomas L. Carroll",
      "id": "https://openalex.org/A5064048921",
-     "cited": 12586,
-     "works": 3,
+     "cited": 12958,
+     "works": 4,
      "first_year": 1990,
      "affiliated": []
     },
     {
      "name": "Floris Takens",
      "id": "https://openalex.org/A5000891027",
-     "cited": 12157,
-     "works": 2,
+     "cited": 12492,
+     "works": 3,
      "first_year": 1981,
      "affiliated": [
       "Floris Takens"
      ]
     },
     {
-     "name": "Peter Grassberger",
-     "id": "https://openalex.org/A5061543340",
-     "cited": 11615,
-     "works": 3,
-     "first_year": 1983,
+     "name": "Celso Grebogi",
+     "id": "https://openalex.org/A5019554559",
+     "cited": 9672,
+     "works": 7,
+     "first_year": 1982,
      "affiliated": []
     },
     {
@@ -13052,11 +13110,11 @@
      "affiliated": []
     },
     {
-     "name": "Celso Grebogi",
-     "id": "https://openalex.org/A5019554559",
-     "cited": 8779,
-     "works": 5,
-     "first_year": 1982,
+     "name": "Jean‐Pierre Eckmann",
+     "id": "https://openalex.org/A5013432869",
+     "cited": 8535,
+     "works": 4,
+     "first_year": 1985,
      "affiliated": []
     },
     {
@@ -13065,14 +13123,6 @@
      "cited": 8495,
      "works": 1,
      "first_year": 1992,
-     "affiliated": []
-    },
-    {
-     "name": "Jean‐Pierre Eckmann",
-     "id": "https://openalex.org/A5013432869",
-     "cited": 8019,
-     "works": 3,
-     "first_year": 1985,
      "affiliated": []
     },
     {
@@ -13094,8 +13144,8 @@
     {
      "name": "Hölger Kantz",
      "id": "https://openalex.org/A5062566221",
-     "cited": 7163,
-     "works": 4,
+     "cited": 7550,
+     "works": 5,
      "first_year": 1994,
      "affiliated": []
     },
@@ -13110,37 +13160,37 @@
      ]
     },
     {
-     "name": "Thomas Schreiber",
-     "id": "https://openalex.org/A5072631742",
-     "cited": 6061,
-     "works": 3,
+     "name": "Guanrong Chen",
+     "id": "https://openalex.org/A5024633466",
+     "cited": 6738,
+     "works": 6,
      "first_year": 1999,
      "affiliated": []
     },
     {
-     "name": "Steven H. Strogatz",
-     "id": "https://openalex.org/A5029418921",
-     "cited": 5722,
-     "works": 3,
-     "first_year": 1995,
+     "name": "Thomas Schreiber",
+     "id": "https://openalex.org/A5072631742",
+     "cited": 6591,
+     "works": 4,
+     "first_year": 1991,
      "affiliated": []
     },
     {
      "name": "David Pierre Ruelle",
      "id": "https://openalex.org/A5018556476",
-     "cited": 5642,
-     "works": 2,
-     "first_year": 1985,
+     "cited": 6564,
+     "works": 4,
+     "first_year": 1984,
      "affiliated": [
       "David Ruelle"
      ]
     },
     {
-     "name": "Guanrong Chen",
-     "id": "https://openalex.org/A5024633466",
-     "cited": 5416,
-     "works": 3,
-     "first_year": 1999,
+     "name": "Steven H. Strogatz",
+     "id": "https://openalex.org/A5029418921",
+     "cited": 6081,
+     "works": 4,
+     "first_year": 1995,
      "affiliated": []
     }
    ]
@@ -13365,15 +13415,15 @@
   },
   "10": {
    "name": "Network Science",
-   "pages": 1,
-   "works": 210,
+   "pages": 2,
+   "works": 410,
    "matched_total": null,
    "top_authors": [
     {
      "name": "Albert-Ĺaszló Barabási",
      "id": "https://openalex.org/A5038976962",
-     "cited": 51051,
-     "works": 11,
+     "cited": 52763,
+     "works": 15,
      "first_year": 2000,
      "affiliated": [
       "Albert-László Barabási"
@@ -13382,8 +13432,8 @@
     {
      "name": "Mark E. J. Newman",
      "id": "https://openalex.org/A5067142016",
-     "cited": 48527,
-     "works": 10,
+     "cited": 50456,
+     "works": 15,
      "first_year": 1999,
      "affiliated": [
       "Mark Newman"
@@ -13402,8 +13452,8 @@
     {
      "name": "Duncan J. Watts",
      "id": "https://openalex.org/A5000679279",
-     "cited": 48033,
-     "works": 5,
+     "cited": 48442,
+     "works": 6,
      "first_year": 1998,
      "affiliated": [
       "Duncan Watts"
@@ -13432,34 +13482,34 @@
     {
      "name": "Réka Albert",
      "id": "https://openalex.org/A5012905268",
-     "cited": 33338,
-     "works": 5,
+     "cited": 33716,
+     "works": 6,
      "first_year": 2000,
      "affiliated": [
       "Réka Albert"
      ]
     },
     {
-     "name": "Santo Fortunato",
-     "id": "https://openalex.org/A5053938061",
-     "cited": 24090,
-     "works": 7,
-     "first_year": 2006,
+     "name": "Renaud Lambiotte",
+     "id": "https://openalex.org/A5034372799",
+     "cited": 24790,
+     "works": 6,
+     "first_year": 2008,
      "affiliated": []
     },
     {
-     "name": "Renaud Lambiotte",
-     "id": "https://openalex.org/A5034372799",
-     "cited": 23061,
-     "works": 2,
-     "first_year": 2008,
+     "name": "Santo Fortunato",
+     "id": "https://openalex.org/A5053938061",
+     "cited": 24597,
+     "works": 8,
+     "first_year": 2006,
      "affiliated": []
     },
     {
      "name": "Vincent D. Blondel",
      "id": "https://openalex.org/A5073875709",
-     "cited": 22348,
-     "works": 1,
+     "cited": 22697,
+     "works": 2,
      "first_year": 2008,
      "affiliated": []
     },
@@ -13482,16 +13532,16 @@
     {
      "name": "Edward Thomas Bullmore",
      "id": "https://openalex.org/A5041538919",
-     "cited": 20305,
-     "works": 6,
+     "cited": 20749,
+     "works": 7,
      "first_year": 2005,
      "affiliated": []
     },
     {
      "name": "Olaf Sporns",
      "id": "https://openalex.org/A5002202464",
-     "cited": 18482,
-     "works": 5,
+     "cited": 19357,
+     "works": 7,
      "first_year": 2009,
      "affiliated": []
     },
@@ -13518,16 +13568,16 @@
     {
      "name": "Romualdo Pastor‐Satorras",
      "id": "https://openalex.org/A5016146759",
-     "cited": 14555,
-     "works": 10,
+     "cited": 15240,
+     "works": 12,
      "first_year": 2001,
      "affiliated": []
     },
     {
      "name": "Alessandro Vespignani",
      "id": "https://openalex.org/A5046546654",
-     "cited": 13830,
-     "works": 9,
+     "cited": 14155,
+     "works": 10,
      "first_year": 2001,
      "affiliated": [
       "Alessandro Vespignani"
@@ -13544,17 +13594,17 @@
     {
      "name": "Marc Barthélemy",
      "id": "https://openalex.org/A5061287527",
-     "cited": 11158,
-     "works": 5,
-     "first_year": 2000,
+     "cited": 11468,
+     "works": 6,
+     "first_year": 1999,
      "affiliated": []
     },
     {
      "name": "Reza Olfati‐Saber",
      "id": "https://openalex.org/A5046949407",
-     "cited": 10540,
-     "works": 1,
-     "first_year": 2007,
+     "cited": 10933,
+     "works": 2,
+     "first_year": 2005,
      "affiliated": []
     },
     {
@@ -13574,27 +13624,27 @@
      "affiliated": []
     },
     {
-     "name": "Àlex Arenas",
-     "id": "https://openalex.org/A5027588100",
-     "cited": 8605,
-     "works": 4,
-     "first_year": 2005,
+     "name": "Hawoong Jeong",
+     "id": "https://openalex.org/A5006225383",
+     "cited": 9708,
+     "works": 6,
+     "first_year": 2000,
      "affiliated": []
     },
     {
-     "name": "Hawoong Jeong",
-     "id": "https://openalex.org/A5006225383",
-     "cited": 8506,
-     "works": 3,
-     "first_year": 2000,
+     "name": "Cornelis Jan Stam",
+     "id": "https://openalex.org/A5015546124",
+     "cited": 9447,
+     "works": 14,
+     "first_year": 2003,
      "affiliated": []
     }
    ]
   },
   "11": {
    "name": "Agent-Based Modelling",
-   "pages": 1,
-   "works": 206,
+   "pages": 2,
+   "works": 406,
    "matched_total": null,
    "top_authors": [
     {
@@ -13624,8 +13674,8 @@
     {
      "name": "Volker Grimm",
      "id": "https://openalex.org/A5050004769",
-     "cited": 12621,
-     "works": 7,
+     "cited": 13467,
+     "works": 10,
      "first_year": 1999,
      "affiliated": [
       "Volker Grimm"
@@ -13634,9 +13684,9 @@
     {
      "name": "Steven F. Railsback",
      "id": "https://openalex.org/A5074227418",
-     "cited": 12053,
-     "works": 6,
-     "first_year": 2005,
+     "cited": 12327,
+     "works": 7,
+     "first_year": 2002,
      "affiliated": []
     },
     {
@@ -13680,6 +13730,14 @@
      "affiliated": []
     },
     {
+     "name": "Wolf M. Mooij",
+     "id": "https://openalex.org/A5063100167",
+     "cited": 6392,
+     "works": 4,
+     "first_year": 2005,
+     "affiliated": []
+    },
+    {
      "name": "Joshua M. Epstein",
      "id": "https://openalex.org/A5056480200",
      "cited": 6321,
@@ -13714,18 +13772,26 @@
      "affiliated": []
     },
     {
-     "name": "Wolf M. Mooij",
-     "id": "https://openalex.org/A5063100167",
-     "cited": 6097,
-     "works": 3,
-     "first_year": 2005,
-     "affiliated": []
-    },
-    {
      "name": "Jarl Giske",
      "id": "https://openalex.org/A5014517339",
      "cited": 5798,
      "works": 2,
+     "first_year": 2006,
+     "affiliated": []
+    },
+    {
+     "name": "MICHAEL J. NORTH",
+     "id": "https://openalex.org/A5027434411",
+     "cited": 5301,
+     "works": 8,
+     "first_year": 2006,
+     "affiliated": []
+    },
+    {
+     "name": "Charles M. Macal",
+     "id": "https://openalex.org/A5069616469",
+     "cited": 5277,
+     "works": 8,
      "first_year": 2006,
      "affiliated": []
     },
@@ -13740,12 +13806,14 @@
      ]
     },
     {
-     "name": "Charles M. Macal",
-     "id": "https://openalex.org/A5069616469",
-     "cited": 4959,
-     "works": 7,
-     "first_year": 2006,
-     "affiliated": []
+     "name": "Robert L. Axtell",
+     "id": "https://openalex.org/A5070200645",
+     "cited": 4830,
+     "works": 4,
+     "first_year": 1996,
+     "affiliated": [
+      "Robert Axtell"
+     ]
     },
     {
      "name": "Eric W. Bonabeau",
@@ -13756,22 +13824,20 @@
      "affiliated": []
     },
     {
-     "name": "MICHAEL J. NORTH",
-     "id": "https://openalex.org/A5027434411",
-     "cited": 4750,
-     "works": 6,
+     "name": "Birgit H. Müller",
+     "id": "https://openalex.org/A5055327777",
+     "cited": 4038,
+     "works": 3,
      "first_year": 2006,
      "affiliated": []
     },
     {
-     "name": "Robert L. Axtell",
-     "id": "https://openalex.org/A5070200645",
-     "cited": 4511,
-     "works": 3,
-     "first_year": 1996,
-     "affiliated": [
-      "Robert Axtell"
-     ]
+     "name": "Alessandro Vespignani",
+     "id": "https://openalex.org/A5046546654",
+     "cited": 3957,
+     "works": 6,
+     "first_year": 2007,
+     "affiliated": []
     },
     {
      "name": "Gary J. Polhill",
@@ -13782,28 +13848,14 @@
      "affiliated": []
     },
     {
-     "name": "Birgit H. Müller",
-     "id": "https://openalex.org/A5055327777",
-     "cited": 3761,
-     "works": 2,
-     "first_year": 2006,
-     "affiliated": []
-    },
-    {
-     "name": "Alessandro Vespignani",
-     "id": "https://openalex.org/A5046546654",
-     "cited": 3364,
-     "works": 4,
-     "first_year": 2007,
-     "affiliated": []
-    },
-    {
-     "name": "Finn Bastiansen",
-     "id": "https://openalex.org/A5088839571",
-     "cited": 3162,
-     "works": 1,
-     "first_year": 2006,
-     "affiliated": []
+     "name": "Nigel Gilbert",
+     "id": "https://openalex.org/A5034337536",
+     "cited": 3433,
+     "works": 5,
+     "first_year": 2000,
+     "affiliated": [
+      "Nigel Gilbert"
+     ]
     }
    ]
   },
@@ -15151,8 +15203,8 @@
   },
   "22": {
    "name": "Phase Transitions & Critical Phenomena",
-   "pages": 1,
-   "works": 208,
+   "pages": 2,
+   "works": 407,
    "matched_total": null,
    "top_authors": [
     {
@@ -15168,18 +15220,28 @@
     {
      "name": "Giorgio Parisi A",
      "id": "https://openalex.org/A5052777339",
-     "cited": 14572,
-     "works": 4,
+     "cited": 15391,
+     "works": 5,
      "first_year": 1986,
      "affiliated": []
     },
     {
      "name": "Eugene Stanley",
      "id": "https://openalex.org/A5110200187",
-     "cited": 12208,
-     "works": 4,
+     "cited": 13142,
+     "works": 5,
      "first_year": 1971,
      "affiliated": []
+    },
+    {
+     "name": "Michael Ellis Fisher",
+     "id": "https://openalex.org/A5105986620",
+     "cited": 12482,
+     "works": 10,
+     "first_year": 1967,
+     "affiliated": [
+      "Michael Fisher"
+     ]
     },
     {
      "name": "Michael J.R. Hoch",
@@ -15190,37 +15252,67 @@
      "affiliated": []
     },
     {
-     "name": "Michael Ellis Fisher",
-     "id": "https://openalex.org/A5105986620",
-     "cited": 8554,
-     "works": 5,
-     "first_year": 1967,
-     "affiliated": [
-      "Michael Fisher"
-     ]
+     "name": "Alexei Kitaev",
+     "id": "https://openalex.org/A5027759442",
+     "cited": 9394,
+     "works": 3,
+     "first_year": 2003,
+     "affiliated": []
+    },
+    {
+     "name": "Daniel S. Fisher",
+     "id": "https://openalex.org/A5009844754",
+     "cited": 9322,
+     "works": 6,
+     "first_year": 1986,
+     "affiliated": []
     },
     {
      "name": "Jean Zinn‐Justin",
      "id": "https://openalex.org/A5066570966",
-     "cited": 8373,
-     "works": 3,
+     "cited": 9270,
+     "works": 4,
      "first_year": 1977,
      "affiliated": []
     },
     {
      "name": "Bertrand I. Halperin",
      "id": "https://openalex.org/A5067244057",
-     "cited": 8333,
-     "works": 2,
-     "first_year": 1977,
+     "cited": 9166,
+     "works": 3,
+     "first_year": 1969,
      "affiliated": []
     },
     {
-     "name": "Alexei Kitaev",
-     "id": "https://openalex.org/A5027759442",
-     "cited": 8331,
+     "name": "Kurt Binder",
+     "id": "https://openalex.org/A5037753080",
+     "cited": 8252,
+     "works": 3,
+     "first_year": 1981,
+     "affiliated": []
+    },
+    {
+     "name": "Marc Mézard",
+     "id": "https://openalex.org/A5037000437",
+     "cited": 8151,
+     "works": 3,
+     "first_year": 1986,
+     "affiliated": []
+    },
+    {
+     "name": "Pierre C. Hohenberg",
+     "id": "https://openalex.org/A5084778951",
+     "cited": 7780,
      "works": 2,
-     "first_year": 2003,
+     "first_year": 1969,
+     "affiliated": []
+    },
+    {
+     "name": "Matthew P. A. Fisher",
+     "id": "https://openalex.org/A5016268794",
+     "cited": 7596,
+     "works": 4,
+     "first_year": 1989,
      "affiliated": []
     },
     {
@@ -15272,27 +15364,27 @@
      "affiliated": []
     },
     {
-     "name": "Kurt Binder",
-     "id": "https://openalex.org/A5037753080",
-     "cited": 7441,
-     "works": 2,
-     "first_year": 1981,
-     "affiliated": []
-    },
-    {
-     "name": "Marc Mézard",
-     "id": "https://openalex.org/A5037000437",
-     "cited": 7332,
-     "works": 2,
-     "first_year": 1986,
-     "affiliated": []
-    },
-    {
      "name": "Miguel Angel VIRASORO",
      "id": "https://openalex.org/A5067284988",
      "cited": 7332,
      "works": 2,
      "first_year": 1986,
+     "affiliated": []
+    },
+    {
+     "name": "John Cardy",
+     "id": "https://openalex.org/A5008391443",
+     "cited": 7305,
+     "works": 6,
+     "first_year": 1984,
+     "affiliated": []
+    },
+    {
+     "name": "David A. Huse",
+     "id": "https://openalex.org/A5069567119",
+     "cited": 7245,
+     "works": 6,
+     "first_year": 1985,
      "affiliated": []
     },
     {
@@ -15304,14 +15396,6 @@
      "affiliated": []
     },
     {
-     "name": "Pierre C. Hohenberg",
-     "id": "https://openalex.org/A5084778951",
-     "cited": 6947,
-     "works": 1,
-     "first_year": 1977,
-     "affiliated": []
-    },
-    {
      "name": "CHRISTOF WETTERICH",
      "id": "https://openalex.org/A5028275589",
      "cited": 6845,
@@ -15320,45 +15404,11 @@
      "affiliated": []
     },
     {
-     "name": "Lars Onsager",
-     "id": "https://openalex.org/A5060039934",
-     "cited": 6650,
-     "works": 1,
-     "first_year": 1944,
-     "affiliated": [
-      "Lars Onsager"
-     ]
-    },
-    {
-     "name": "D. J. Thouless",
-     "id": "https://openalex.org/A5110124079",
-     "cited": 6254,
+     "name": "Mehran Kardar A",
+     "id": "https://openalex.org/A5074250605",
+     "cited": 6769,
      "works": 3,
-     "first_year": 1977,
-     "affiliated": []
-    },
-    {
-     "name": "Victor Yakhot",
-     "id": "https://openalex.org/A5074387678",
-     "cited": 6097,
-     "works": 2,
      "first_year": 1986,
-     "affiliated": []
-    },
-    {
-     "name": "Steven A. Orszag",
-     "id": "https://openalex.org/A5022506941",
-     "cited": 6097,
-     "works": 2,
-     "first_year": 1986,
-     "affiliated": []
-    },
-    {
-     "name": "Matthew P. A. Fisher",
-     "id": "https://openalex.org/A5016268794",
-     "cited": 5912,
-     "works": 2,
-     "first_year": 1989,
      "affiliated": []
     }
    ]
@@ -15583,19 +15633,35 @@
   },
   "26": {
    "name": "Cellular Automata",
-   "pages": 1,
-   "works": 206,
+   "pages": 2,
+   "works": 406,
    "matched_total": null,
    "top_authors": [
     {
      "name": "Stephen Wolfram",
      "id": "https://openalex.org/A5022077412",
-     "cited": 14356,
-     "works": 14,
+     "cited": 14921,
+     "works": 16,
      "first_year": 1983,
      "affiliated": [
       "Stephen Wolfram"
      ]
+    },
+    {
+     "name": "Michael Schreckenberg",
+     "id": "https://openalex.org/A5024990133",
+     "cited": 6846,
+     "works": 10,
+     "first_year": 1992,
+     "affiliated": []
+    },
+    {
+     "name": "Leon Ong Chua",
+     "id": "https://openalex.org/A5090657067",
+     "cited": 6436,
+     "works": 6,
+     "first_year": 1988,
+     "affiliated": []
     },
     {
      "name": "Arthur W. Burks",
@@ -15608,11 +15674,27 @@
      ]
     },
     {
-     "name": "Leon Ong Chua",
-     "id": "https://openalex.org/A5090657067",
-     "cited": 5555,
-     "works": 3,
-     "first_year": 1988,
+     "name": "Xia Li",
+     "id": "https://openalex.org/A5100445622",
+     "cited": 5749,
+     "works": 9,
+     "first_year": 2000,
+     "affiliated": []
+    },
+    {
+     "name": "Kai Nagel",
+     "id": "https://openalex.org/A5020244234",
+     "cited": 5685,
+     "works": 5,
+     "first_year": 1992,
+     "affiliated": []
+    },
+    {
+     "name": "Andreas Schadschneider",
+     "id": "https://openalex.org/A5061238672",
+     "cited": 5666,
+     "works": 10,
+     "first_year": 1993,
      "affiliated": []
     },
     {
@@ -15634,22 +15716,6 @@
      ]
     },
     {
-     "name": "Kai Nagel",
-     "id": "https://openalex.org/A5020244234",
-     "cited": 5367,
-     "works": 4,
-     "first_year": 1992,
-     "affiliated": []
-    },
-    {
-     "name": "Michael Schreckenberg",
-     "id": "https://openalex.org/A5024990133",
-     "cited": 5285,
-     "works": 4,
-     "first_year": 1992,
-     "affiliated": []
-    },
-    {
      "name": "Gerard ’t Hooft",
      "id": "https://openalex.org/A5059474142",
      "cited": 5233,
@@ -15660,8 +15726,8 @@
     {
      "name": "Keith Clarke",
      "id": "https://openalex.org/A5037329012",
-     "cited": 4845,
-     "works": 4,
+     "cited": 5100,
+     "works": 5,
      "first_year": 1997,
      "affiliated": []
     },
@@ -15671,22 +15737,6 @@
      "cited": 4770,
      "works": 1,
      "first_year": 1988,
-     "affiliated": []
-    },
-    {
-     "name": "Xia Li",
-     "id": "https://openalex.org/A5100445622",
-     "cited": 4690,
-     "works": 5,
-     "first_year": 2000,
-     "affiliated": []
-    },
-    {
-     "name": "Andreas Schadschneider",
-     "id": "https://openalex.org/A5061238672",
-     "cited": 4670,
-     "works": 6,
-     "first_year": 1995,
      "affiliated": []
     },
     {
@@ -15700,16 +15750,16 @@
     {
      "name": "Xun Liang",
      "id": "https://openalex.org/A5043863801",
-     "cited": 4040,
-     "works": 3,
+     "cited": 4346,
+     "works": 4,
      "first_year": 2017,
      "affiliated": []
     },
     {
      "name": "P. J. Hoogerbrugge",
      "id": "https://openalex.org/A5110256782",
-     "cited": 3830,
-     "works": 1,
+     "cited": 4114,
+     "works": 2,
      "first_year": 1992,
      "affiliated": []
     },
@@ -15719,6 +15769,22 @@
      "cited": 3830,
      "works": 1,
      "first_year": 1992,
+     "affiliated": []
+    },
+    {
+     "name": "Craig S. Lent",
+     "id": "https://openalex.org/A5026351926",
+     "cited": 3764,
+     "works": 4,
+     "first_year": 1993,
+     "affiliated": []
+    },
+    {
+     "name": "P. Douglas Tougaw",
+     "id": "https://openalex.org/A5010533215",
+     "cited": 3764,
+     "works": 4,
+     "first_year": 1993,
      "affiliated": []
     },
     {
@@ -15735,22 +15801,6 @@
      "cited": 3747,
      "works": 2,
      "first_year": 1986,
-     "affiliated": []
-    },
-    {
-     "name": "Craig S. Lent",
-     "id": "https://openalex.org/A5026351926",
-     "cited": 3450,
-     "works": 3,
-     "first_year": 1993,
-     "affiliated": []
-    },
-    {
-     "name": "P. Douglas Tougaw",
-     "id": "https://openalex.org/A5010533215",
-     "cited": 3450,
-     "works": 3,
-     "first_year": 1993,
      "affiliated": []
     },
     {
@@ -15782,19 +15832,19 @@
      ]
     },
     {
+     "name": "Michael Batty",
+     "id": "https://openalex.org/A5003307854",
+     "cited": 2977,
+     "works": 7,
+     "first_year": 1994,
+     "affiliated": []
+    },
+    {
      "name": "Guy Engelen",
      "id": "https://openalex.org/A5112054165",
      "cited": 2882,
      "works": 4,
      "first_year": 1993,
-     "affiliated": []
-    },
-    {
-     "name": "B. Hasslacher",
-     "id": "https://openalex.org/A5111068752",
-     "cited": 2843,
-     "works": 1,
-     "first_year": 1986,
      "affiliated": []
     }
    ]
@@ -17179,8 +17229,8 @@
   },
   "37": {
    "name": "Operations Research & Systems Analysis",
-   "pages": 1,
-   "works": 212,
+   "pages": 2,
+   "works": 411,
    "matched_total": null,
    "top_authors": [
     {
@@ -17206,8 +17256,8 @@
     {
      "name": "Ching-Lai Hwang",
      "id": "https://openalex.org/A5111432503",
-     "cited": 11137,
-     "works": 2,
+     "cited": 11543,
+     "works": 3,
      "first_year": 1981,
      "affiliated": []
     },

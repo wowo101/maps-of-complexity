@@ -10,8 +10,8 @@ The maps show paradigms and the documented influences between them. People appea
 paradigm's panel and, in the network view, as nodes joined to their paradigms. What none of the views
 shows is the path a person took: which paradigm they worked in first, where they went on to, and when.
 Those paths are how ideas travel between fields as often as citations are, and the pass shows they
-travel differently: people tie 209 pairs of paradigms, 189 of them by someone who entered one three or
-more years after the other; 91 of those 189 pairs have no influence between them, and 64 of the 91 join
+travel differently: people tie 208 pairs of paradigms, 186 of them by someone who entered one three or
+more years after the other; 89 of those 186 pairs have no influence between them, and 62 of the 89 join
 two categories. Influences mostly stay inside a family; people tie the families together.
 
 The layer makes a person a dated path through the paradigms, and a paradigm the place people came from
@@ -39,7 +39,7 @@ another, dated by the two entry years.
 
 - A move must never look like an influence: no category colours on a move, no strand-like width, no
   arrowhead in the strands' style. A move says a person went somewhere, not that ideas flowed that way;
-  26 of the carried pairs run against an influence, mostly late entries into an older field (Ostrom into
+  24 of the carried pairs run against an influence, mostly late entries into an older field (Ostrom into
   Game Theory in 1994).
 - No clutter at rest. Moves appear for a selection or a hover, or under a Show switch.
 - No precision the data lack. An entry year from a note is marked as such in the data, and two entries
@@ -52,7 +52,7 @@ another, dated by the two entry years.
 - measured: the first year of the person's works in the paradigm's literature (its most-cited matched
   works and its canon, `WORK/people/people-pass.json`);
 - otherwise the earliest year the affiliation's note names (all discipline affiliations, and measured
-  ones where no work was found: 114 of 655);
+  ones where no work was found: 112 of 655);
 - never before the paradigm's start year; an affiliation with neither gets none and drops out of moves.
 
 They live in a derived file, `src/data/entries.json` (person, paradigm id, year, source `measured` or
@@ -78,12 +78,11 @@ the rank its note gives. A test holds every key flag and rank to the rule or to 
 `tests/end-years.test.ts` does for end years. The other 15 disciplines keep their judged keys (82 flags),
 since nothing measures them.
 
-The rule and today's flags disagree in 92 of 260 cases (92 judged keys out, 92 people in). Each disagreement needs a ruling (change the
-flag, or keep it with a note): a file in `WORK/people/` lists each case with its citations, the reason a
-note would give and a suggestion, and Wolfgang accepts or overturns each (Wolfgang, 2026-11-11). The eight largest literatures get their second
-page of works first (`WORK/people/README.md`, status; one more day of anonymous credits), and the flags
-change in one commit that also updates every doc naming a key person. The entries and the views do not
-wait for this: they ship on the pass as it stands and are re-derived when the pages arrive (my call).
+The rule and today's flags disagree in 93 of 260 cases (93 judged keys out, 93 people in). Each
+disagreement needs a ruling (change the flag, or keep it with a note): `WORK/people/key-rulings.md` lists
+each case with its citations, the reason a note would give and a suggestion, and Wolfgang accepts or
+overturns each (Wolfgang, 2026-11-11). The flags change in one commit that also updates every doc naming a
+key person. The entries and the views do not wait for the rulings (my call).
 
 ## The views
 

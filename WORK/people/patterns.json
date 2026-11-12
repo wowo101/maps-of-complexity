@@ -1222,7 +1222,7 @@
    },
    {
     "paradigm_id": 5,
-    "year": 2008,
+    "year": 2002,
     "source": "measured",
     "key": true
    }
@@ -1338,7 +1338,7 @@
   "Edward Ott": [
    {
     "paradigm_id": 8,
-    "year": 1982,
+    "year": 1980,
     "source": "measured",
     "key": false
    }
@@ -1948,7 +1948,7 @@
   "Gordon Pask": [
    {
     "paradigm_id": 1,
-    "year": 1975,
+    "year": 1961,
     "source": "measured",
     "key": false
    },
@@ -2200,8 +2200,8 @@
    },
    {
     "paradigm_id": 8,
-    "year": 1975,
-    "source": "note",
+    "year": 2014,
+    "source": "measured",
     "key": false
    }
   ],
@@ -2490,7 +2490,7 @@
    },
    {
     "paradigm_id": 11,
-    "year": 2009,
+    "year": 2007,
     "source": "measured",
     "key": false
    },
@@ -3751,6 +3751,12 @@
   ],
   "Marco Janssen": [
    {
+    "paradigm_id": 11,
+    "year": 2000,
+    "source": "measured",
+    "key": false
+   },
+   {
     "paradigm_id": 32,
     "year": 2002,
     "source": "measured",
@@ -3761,12 +3767,6 @@
     "year": 2003,
     "source": "measured",
     "key": true
-   },
-   {
-    "paradigm_id": 11,
-    "year": 2005,
-    "source": "measured",
-    "key": false
    }
   ],
   "Marcus Feldman": [
@@ -4512,8 +4512,8 @@
   "Per Bak": [
    {
     "paradigm_id": 22,
-    "year": 1982,
-    "source": "note",
+    "year": 1980,
+    "source": "measured",
     "key": false
    },
    {
@@ -4634,7 +4634,7 @@
    },
    {
     "paradigm_id": 22,
-    "year": 1977,
+    "year": 1974,
     "source": "measured",
     "key": false
    },
@@ -5550,7 +5550,7 @@
    },
    {
     "paradigm_id": 37,
-    "year": 1980,
+    "year": 1968,
     "source": "measured",
     "key": false
    },
@@ -6024,7 +6024,7 @@
   "Uri Wilensky": [
    {
     "paradigm_id": 11,
-    "year": 2014,
+    "year": 2003,
     "source": "measured",
     "key": true
    }
@@ -6411,7 +6411,7 @@
     {
      "person": "J. Doyne Farmer",
      "years": [
-      2009,
+      2007,
       2009
      ]
     },
@@ -6672,7 +6672,7 @@
     {
      "person": "Henri Poincaré",
      "from": 1881,
-     "to": 1975
+     "to": 2014
     },
     {
      "person": "Ralph Abraham",
@@ -6749,7 +6749,7 @@
     {
      "person": "Donella Meadows",
      "from": 1972,
-     "to": 2008
+     "to": 2002
     }
    ],
    "bridge": [],
@@ -6974,7 +6974,7 @@
     },
     {
      "person": "Stafford Beer",
-     "from": 1980,
+     "from": 1968,
      "to": 1991
     }
    ],
@@ -7153,7 +7153,7 @@
     {
      "person": "J. Doyne Farmer",
      "from": 1990,
-     "to": 2009
+     "to": 2007
     }
    ],
    "bridge": [],
@@ -7654,6 +7654,11 @@
    "b": 13,
    "carry": [
     {
+     "person": "Gordon Pask",
+     "from": 1961,
+     "to": 1975
+    },
+    {
      "person": "Gregory Bateson",
      "from": 1956,
      "to": 2017
@@ -7679,15 +7684,7 @@
      "to": 1981
     }
    ],
-   "bridge": [
-    {
-     "person": "Gordon Pask",
-     "years": [
-      1975,
-      1975
-     ]
-    }
-   ],
+   "bridge": [],
    "influence": [
     11
    ],
@@ -8108,7 +8105,7 @@
     {
      "person": "J. Doyne Farmer",
      "from": 1980,
-     "to": 2009
+     "to": 2007
     }
    ],
    "bridge": [],
@@ -8176,7 +8173,7 @@
     {
      "person": "J. Doyne Farmer",
      "from": 1986,
-     "to": 2009
+     "to": 2007
     }
    ],
    "bridge": [],
@@ -8238,16 +8235,18 @@
    "reverse_influence": []
   },
   {
-   "a": 66,
-   "b": 11,
-   "carry": [
+   "a": 11,
+   "b": 66,
+   "carry": [],
+   "bridge": [
     {
      "person": "J. Doyne Farmer",
-     "from": 2005,
-     "to": 2009
+     "years": [
+      2005,
+      2007
+     ]
     }
    ],
-   "bridge": [],
    "influence": [],
    "reverse_influence": []
   },
@@ -8684,7 +8683,7 @@
     {
      "person": "Stafford Beer",
      "from": 1960,
-     "to": 1980
+     "to": 1968
     }
    ],
    "bridge": [
@@ -9054,32 +9053,32 @@
    "reverse_influence": []
   },
   {
-   "a": 32,
-   "b": 11,
-   "carry": [
+   "a": 11,
+   "b": 32,
+   "carry": [],
+   "bridge": [
     {
      "person": "Marco Janssen",
-     "from": 2002,
-     "to": 2005
+     "years": [
+      2000,
+      2002
+     ]
     }
    ],
-   "bridge": [],
    "influence": [],
    "reverse_influence": []
   },
   {
    "a": 11,
    "b": 52,
-   "carry": [],
-   "bridge": [
+   "carry": [
     {
      "person": "Marco Janssen",
-     "years": [
-      2003,
-      2005
-     ]
+     "from": 2000,
+     "to": 2003
     }
    ],
+   "bridge": [],
    "influence": [
     150
    ],
@@ -9241,7 +9240,7 @@
    "carry": [
     {
      "person": "Per Bak",
-     "from": 1982,
+     "from": 1980,
      "to": 1987
     }
    ],
@@ -9349,14 +9348,16 @@
   {
    "a": 7,
    "b": 22,
-   "carry": [
+   "carry": [],
+   "bridge": [
     {
      "person": "Philip Anderson",
-     "from": 1972,
-     "to": 1977
+     "years": [
+      1972,
+      1974
+     ]
     }
    ],
-   "bridge": [],
    "influence": [],
    "reverse_influence": [
     44
@@ -9368,7 +9369,7 @@
    "carry": [
     {
      "person": "Philip Anderson",
-     "from": 1977,
+     "from": 1974,
      "to": 1987
     },
     {

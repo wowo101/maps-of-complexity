@@ -1,9 +1,8 @@
 # People across paradigms: the citation pass
 
-**Status: two pages (three for the two literatures under 600 works, all of Complexity Sociology's 108)
-for 43 of the 51 measured paradigms; the eight largest (Cybernetics, Systems Thinking, Chaos Theory, Network
-Science, Agent-Based Modelling, Phase Transitions, Cellular Automata, Operations Research) have one, their
-second pages waiting for OpenAlex's anonymous credits to reset. Nothing here reaches the site yet.**
+**Status: done. Two pages of each paradigm's most-cited matched works (three for the two literatures under
+600 works, all 108 of Complexity Sociology's), 1 090 anonymous credits over two days. Nothing here reaches the
+site yet; the key flags wait for Wolfgang's rulings in `key-rulings.md`.**
 
 ## What it measures
 
@@ -32,14 +31,14 @@ The 201 affiliations with the other 15 disciplines have no query and are not mea
   three or more years after A, and a bridge when within three years. It writes `patterns.json` and
   compares the carries with the influences.
 - `rulings.py` writes `key-rulings.md`: every case where the citation rule (the people-layer design,
-  “Key status”) and today's key flags disagree, 92 judged keys the rule drops and the 92 it adds in their
+  “Key status”) and today's key flags disagree, 93 judged keys the rule drops and the 93 it adds in their
   place, each with its citations, works, first year, note and a suggestion, for Wolfgang to rule on.
 
 ## Findings
 
-- Works were found for 541 of the 655 measured affiliations; the others are dated by their notes. The second
+- Works were found for 543 of the 655 measured affiliations; the others are dated by their notes. The second
   pages moved no figure below by more than a few counts.
-- **Key people.** The judged keys are the most-cited affiliated people in 168 of 260 cases. Citations
+- **Key people.** The judged keys are the most-cited affiliated people in 167 of 260 cases. Citations
   miss founders whose works do not use the paradigm's later words (Gell-Mann in Complexity Science,
   Ulam in Cellular Automata, Blackett in Operations Research) and rank some organisers low (Forrester
   fifth in System Dynamics); they find people the judgement left out (Pitts in Cybernetics; Takens,
@@ -47,11 +46,11 @@ The 201 affiliations with the other 15 disciplines have no query and are not mea
   psychopathology). Richard A. Watson: no work on Basal Cognition's query (his papers with Levin use
   none of its terms), one on the Extended Evolutionary Synthesis's (Uller et al. 2018, 286 citations,
   12th of 15), none measurable for the discipline Evolutionary Computation.
-- **Ties.** People tie 208 pairs of paradigms; 188 pairs carry someone from one to the other (250
-  person-carries) and 35 are bridges. 72 carried pairs run along an influence, 25 against one, 91 have
+- **Ties.** People tie 208 pairs of paradigms; 186 pairs carry someone from one to the other (249
+  person-carries) and 36 are bridges. 73 carried pairs run along an influence, 24 against one, 89 have
   none. The carries most often shared run along influences (Resilience Thinking → Planetary Boundaries,
-  six people; Cybernetics → Second-order Cybernetics, five), which supports the dating. 104 of the 188
-  carried pairs, and 64 of the 91 without an influence, join two categories: people tie the families
+  six people; Cybernetics → Second-order Cybernetics, five), which supports the dating. 102 of the 186
+  carried pairs, and 62 of the 89 without an influence, join two categories: people tie the families
   together where influences mostly stay inside them. Arrivals peak in the 1990s and 2000s.
 - **Against an influence** is often a late entry into an older paradigm (Wiener into Information Theory
   in 1948, the year it began, five years after his first work in Cybernetics; Ostrom into Game Theory in 1994) or a late reception dated by a
