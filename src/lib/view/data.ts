@@ -64,7 +64,7 @@ export function buildViewData(): ViewData {
     name: p.name,
     slug: p.slug,
     ...withBio(bios.get(p.name), (bio) => link(bio, p.affiliations.map((a) => a.paradigm.id), `q-${p.slug}`)),
-    affiliations: p.affiliations.map((a) => ({ paradigmId: a.paradigm.id, key: a.key, note: link(a.note, [a.paradigm.id], `q-${p.slug}`, `p${a.paradigm.id}`) })),
+    affiliations: p.affiliations.map((a) => ({ paradigmId: a.paradigm.id, key: a.key, note: link(a.note, [a.paradigm.id], `q-${p.slug}`, `p${a.paradigm.id}`), ...(a.entry ? { entry: a.entry } : {}) })),
   }));
   return {
     paradigms,

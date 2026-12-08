@@ -60,7 +60,8 @@ export interface ViewPerson {
   // there is one)
   bio?: string;
   more?: { label: string; url: string };
-  affiliations: { paradigmId: number; key: boolean; note: string }[];
+  // entry: the year the person entered the paradigm, and whether a measurement or the note dates it
+  affiliations: { paradigmId: number; key: boolean; note: string; entry?: { year: number; source: "measured" | "note" } }[];
 }
 
 export interface ViewData {

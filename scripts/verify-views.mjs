@@ -3826,6 +3826,84 @@ await darkCtx.close();
   await cr.close();
 }
 
+// A person's path and a paradigm's arrivals and departures in the reading panel, from the entries and the carried
+// pairs read from the repository at run time
+{
+  const base = url.replace(/#.*$/, "");
+  const entries = JSON.parse(readFileSync(new URL("../src/data/entries.json", import.meta.url), "utf8"));
+  const patterns = JSON.parse(readFileSync(new URL("../WORK/people/patterns.json", import.meta.url), "utf8"));
+  const byId = new Map(data.paradigms.map((p) => [p.id, p]));
+  const slugOf = new Map(data.people.map((q) => [q.name, q.slug]));
+  const mp = await browser.newPage({ viewport: { width: 1500, height: 1100 } });
+  const open = async (hashToken, ready) => {
+    await mp.goto(`${base}#${hashToken}`, { waitUntil: "load" });
+    await mp.waitForFunction(ready, null, { timeout: 15000 }).catch(() => {});
+  };
+
+  // a person's paradigms in entry order, each with its year
+  const pathReady = () => document.querySelector("#panel .panel-links .panel-since");
+  const personPath = () => mp.evaluate(() => [...document.querySelectorAll("#panel ul.panel-links > li")].map((li) => ({ name: li.querySelector("button > span:nth-child(2)")?.textContent, since: li.querySelector(".panel-since")?.textContent, title: li.querySelector(".panel-since")?.getAttribute("title") })));
+  const wiener = entries.filter((e) => e.person === "Norbert Wiener").sort((a, b) => a.year - b.year || byId.get(a.paradigm_id).startYear - byId.get(b.paradigm_id).startYear || a.paradigm_id - b.paradigm_id);
+  await open("q-norbert-wiener", pathReady);
+  const got = await personPath();
+  const want = wiener.map((e) => ({ name: byId.get(e.paradigm_id).name, since: `since ${e.year}` }));
+  check("a person's paradigms in entry order with their years", want.length > 1 && JSON.stringify(got.map(({ name, since }) => ({ name, since }))) === JSON.stringify(want) && got.every((g, i) => i === 0 || Number(g.since.slice(6)) >= Number(got[i - 1].since.slice(6))), { got, want });
+
+  // a note-dated entry says so
+  const noted = entries.find((e) => e.source === "note" && byId.get(e.paradigm_id)?.kind === "discipline") ?? entries.find((e) => e.source === "note");
+  await open(`q-${slugOf.get(noted.person)}`, pathReady);
+  const items = await personPath();
+  const mine = items.find((i) => i.name === byId.get(noted.paradigm_id).name);
+  const others = entries.filter((e) => e.person === noted.person && e.source === "measured").map((e) => byId.get(e.paradigm_id).name);
+  check("a note-dated entry says so", mine?.title === "dated by its note" && mine.since === `since ${noted.year}` && items.filter((i) => others.includes(i.name)).every((i) => !i.title), { noted, items });
+
+  // a programme's Came from and Went on to: the carried pairs in and out of it
+  const programmes = new Set(data.paradigms.filter((p) => p.kind === "programme").map((p) => p.id));
+  const count = new Map();
+  for (const x of patterns.pairs) for (const id of [x.a, x.b]) if (programmes.has(id)) count.set(id, (count.get(id) ?? 0) + x.carry.length);
+  const busiest = [...count].sort((a, b) => b[1] - a[1] || a[0] - b[0])[0][0];
+  const expectedMoves = (id) => {
+    const into = new Map(), out = new Map();
+    for (const x of patterns.pairs) {
+      for (const c of x.carry) {
+        if (x.b === id) into.set(x.a, [...(into.get(x.a) ?? []), `${c.person} ${c.to}`]);
+        if (x.a === id) out.set(x.b, [...(out.get(x.b) ?? []), `${c.person} ${c.from}`]);
+      }
+    }
+    const norm = (m) => JSON.stringify([...m].map(([k, v]) => [k, v.sort()]).sort((a, b) => a[0] - b[0]));
+    return { came: norm(into), went: norm(out) };
+  };
+  const movesReady = () => [...document.querySelectorAll("#panel h3")].some((h) => h.textContent === "Came from");
+  const movesOf = (heading, attr) =>
+    mp.evaluate(([heading, attr]) => {
+      const h = [...document.querySelectorAll("#panel h3")].find((e) => e.textContent === heading);
+      const ul = h?.nextElementSibling;
+      if (!ul?.matches("ul.panel-moves")) return null;
+      return [...ul.querySelectorAll(`:scope > li[${attr}]`)].map((li) => [Number(li.getAttribute(attr)), [...li.querySelectorAll("button[data-select^='q-']")].map((b) => `${b.querySelector("span:not(.meta)")?.textContent ?? b.firstChild.textContent} ${b.querySelector(".meta")?.textContent}`)]);
+    }, [heading, attr]);
+  const domNorm = (rows) => JSON.stringify(rows.map(([k, v]) => [k, v.sort()]).sort((a, b) => a[0] - b[0]));
+  await open(`p${busiest}`, movesReady);
+  const want2 = expectedMoves(busiest);
+  const came = await movesOf("Came from", "data-from"), went = await movesOf("Went on to", "data-to");
+  check("a paradigm's arrivals and departures", (want2.came === "[]" || (came && domNorm(came) === want2.came)) && (want2.went === "[]" || (went && domNorm(went) === want2.went)) && came !== null && went !== null, { busiest, came: came && domNorm(came), want: want2.came, went: went && domNorm(went), wantWent: want2.went });
+  const headings = await mp.evaluate(() => [...document.querySelectorAll("#panel h3")].map((h) => h.textContent));
+  check("Came from and Went on to follow the people and come before Ideas", headings.indexOf("Came from") > headings.indexOf("People") && headings.indexOf("Came from") < headings.indexOf("Went on to") && (headings.indexOf("Ideas") === -1 || headings.indexOf("Went on to") < headings.indexOf("Ideas")), headings);
+
+  // a person in both lists appears in both
+  let both = null;
+  for (const id of programmes) {
+    const inn = new Set(), outt = new Set();
+    for (const x of patterns.pairs) for (const c of x.carry) { if (x.b === id) inn.add(c.person); if (x.a === id) outt.add(c.person); }
+    const person = [...inn].find((n) => outt.has(n));
+    if (person) { both = { id, person }; break; }
+  }
+  await open(`p${both.id}`, movesReady);
+  const sel = `button[data-select="q-${slugOf.get(both.person)}"]`;
+  const found = await mp.evaluate((sel) => ["Came from", "Went on to"].map((t) => !!([...document.querySelectorAll("#panel h3")].find((h) => h.textContent === t)?.nextElementSibling?.querySelector(sel))), sel);
+  check("a person in both lists appears in both", found[0] && found[1], { both, found });
+  await mp.close();
+}
+
 await browser.close();
 for (const e of errors) check(`console: ${e}`, false);
 console.log(failures.length ? `\n${failures.length} failed` : "\nall checks passed");

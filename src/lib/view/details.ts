@@ -7,6 +7,7 @@ import type { ViewContext, ViewData, ViewParadigm, ViewPerson, ViewRelationship,
 import { viewSpec, type ViewKind } from "./registry";
 import { linkPhrase, typeLabel } from "./words";
 import { NEAR_PEAK, type NearPeak } from "../generative";
+import { arrivalsOf, departuresOf, pathOf, type Arrival, type Placed } from "../people";
 
 export function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string): HTMLElementTagNameMap[K] {
   const e = document.createElement(tag);
@@ -59,14 +60,16 @@ export function selectButton(label: string, select: string, cls = "text"): HTMLB
   return b;
 }
 
-function linkButton(p: ViewParadigm, meta: string, relId?: number): HTMLButtonElement {
+function linkButton(p: ViewParadigm, meta: string | (string | Node)[], relId?: number): HTMLButtonElement {
   const b = el("button");
   b.type = "button";
   b.dataset.select = `p${p.id}`;
   if (relId !== undefined) b.dataset.rel = String(relId);
   const bar = el("span", "bar");
   bar.style.background = categoryVar(p.category);
-  b.append(bar, el("span", undefined, p.name), el("span", "meta", meta));
+  const m = el("span", "meta");
+  m.append(...(typeof meta === "string" ? [meta] : meta));
+  b.append(bar, el("span", undefined, p.name), m);
   return b;
 }
 
@@ -98,6 +101,13 @@ export function paradigmDetails(ctx: ViewContext, p: ViewParadigm): DocumentFrag
     const more = el("details", "panel-more");
     more.append(el("summary", undefined, `${p.otherPeople.length} more`), peopleList(ctx, p.otherPeople));
     f.append(more);
+  }
+  if (ctx.people.size) {
+    const walkers = [...ctx.people.values()].map((q) => ({ id: q.id, entries: entriesOf(q) }));
+    const placed = placedOf(ctx);
+    const came = arrivalsOf(p.id, walkers, placed), went = departuresOf(p.id, walkers, placed);
+    if (came.length) f.append(el("h3", undefined, "Came from"), movesList(ctx, came, "from"));
+    if (went.length) f.append(el("h3", undefined, "Went on to"), movesList(ctx, went, "to"));
   }
   if (p.keyConcepts.length) f.append(el("h3", undefined, "Ideas"), namedList(p.keyConcepts, ctx.data.wikipedia));
   const { anchored, touching } = worksOf(ctx.data, p.id);
@@ -152,14 +162,57 @@ export function personDetails(ctx: ViewContext, person: ViewPerson): DocumentFra
   const n = person.affiliations.length;
   f.append(el("h3", undefined, n === 1 ? "Part of one paradigm" : `Part of ${n} paradigms`));
   const ul = el("ul", "panel-links");
-  for (const a of person.affiliations) {
+  for (const a of inPathOrder(ctx, person)) {
     const p = ctx.paradigms.get(a.paradigmId)!;
     const li = el("li");
-    li.append(linkButton(p, a.key ? "key figure" : ""), prose("panel-note", a.note, ctx));
+    const meta: (string | Node)[] = [];
+    if (a.key) meta.push("key figure");
+    if (a.entry) {
+      const since = el("span", "panel-since", `since ${a.entry.year}`);
+      if (a.entry.source === "note") since.title = "dated by its note";
+      meta.push(...(a.key ? [", "] : []), since);
+    }
+    li.append(linkButton(p, meta), prose("panel-note", a.note, ctx));
     ul.append(li);
   }
   f.append(ul);
   return f;
+}
+
+const placedOf = (ctx: ViewContext): Map<number, Placed> =>
+  new Map([...ctx.paradigms.values()].map((p) => [p.id, { id: p.id, startYear: p.startYear, kind: p.kind }]));
+
+const entriesOf = (q: ViewPerson) => q.affiliations.flatMap((a) => (a.entry ? [{ paradigmId: a.paradigmId, ...a.entry }] : []));
+
+// A person's affiliations by year of entry, those with no entry after them in their own order
+function inPathOrder(ctx: ViewContext, person: ViewPerson): ViewPerson["affiliations"] {
+  const byId = new Map(person.affiliations.map((a) => [a.paradigmId, a]));
+  const dated = pathOf(entriesOf(person), placedOf(ctx)).map((e) => byId.get(e.paradigmId)!);
+  return [...dated, ...person.affiliations.filter((a) => !a.entry)];
+}
+
+// The people who came from, or went on to, another paradigm, in groups of that paradigm, the newest arrival first
+function movesList(ctx: ViewContext, moves: Arrival[], attr: "from" | "to"): HTMLUListElement {
+  const groups = new Map<number, Arrival[]>();
+  for (const m of moves) groups.set(m.other, [...(groups.get(m.other) ?? []), m]);
+  const newest = (g: Arrival[]) => Math.max(...g.map((m) => m.year));
+  const ul = el("ul", "panel-moves");
+  for (const [other, group] of [...groups].sort((a, b) => newest(b[1]) - newest(a[1]) || a[0] - b[0])) {
+    const li = el("li");
+    li.dataset[attr] = String(other);
+    const head = el("p", "move-head");
+    head.append(selectButton(ctx.paradigms.get(other)!.name, `p${other}`));
+    const people = el("p", "move-people");
+    const rows = group.map((m) => ({ m, q: ctx.people.get(m.person)! })).sort((a, b) => a.m.year - b.m.year || a.q.name.localeCompare(b.q.name));
+    for (const { m, q } of rows) {
+      const b = selectButton("", `q-${q.slug}`, "name");
+      b.append(el("span", undefined, q.name), el("span", "meta", String(m.year)));
+      people.append(b);
+    }
+    li.append(head, people);
+    ul.append(li);
+  }
+  return ul;
 }
 
 // The English Wikipedia URL of an article title, which may carry a "#Section"
