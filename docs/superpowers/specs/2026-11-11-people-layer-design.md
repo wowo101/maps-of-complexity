@@ -124,8 +124,8 @@ panels, in ink, on the baseline.
 paradigms that share people, an undated affiliation included: a dashed line in ink, its width by the
 number of people on a curve of its own (one person thin, the most shared pair, six, at about the width of
 a strength-6 influence), an arrowhead toward the later paradigm only where every person on the pair has
-both entries dated and moved that way, a tie under three years counting against it (my call). A tie the
-selection fades takes no pointer. Ties hide with a
+both entries dated and moved that way, a tie under three years counting against it (my call). A tie
+drawn faded takes no pointer. Ties hide with a
 hidden category and, between disciplines, with the disciplines switch. Hovering a tie lists its people.
 
 ## Constraints

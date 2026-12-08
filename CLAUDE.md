@@ -617,11 +617,11 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   is off it), and a line between consecutive entries whatever their gap, an entry on a discipline skipped; the
   person's highlight is kept as it is. A selected programme, while the river-only Show switch People's moves is on
   (off at first, `data-adds`), shows the directed moves into and out of it that the panel lists as Came from and
-  Went on to (`arrivalsOf`, `departuresOf`) with a programme at the far end, each a line from the person's dot on
+  Went on to (`arrivalsOf`, `departuresOf`) with a programme at the far end, each a line from the person's ring on
   the other programme to theirs on this one; the far ends stand at 1 and every other band keeps the selection's
   fading, through `painted`; with the counter-river showing too, the union of both sets stands at 1 and the rest at
   0.1, as the counter-river's lit bands do. A person hovered on the river,
-  by a move's line or dot, or by their name in a selection's panel while the river is shown, has their whole path
+  by a move's line or ring, or by their name in a selection's panel while the river is shown, has their whole path
   drawn over whatever the selection shows, `is-hot`, until the pointer leaves. Never at rest. They are drawn in the
   browser on the counter-river's field (fetched once per drawing, `fieldOf` in `river.ts`) as `.pmoves`, over the
   counter-river and the lifted strands and under the labels and the works: the selection's moves and the hovered
