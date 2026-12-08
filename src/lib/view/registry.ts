@@ -89,12 +89,13 @@ export const VIEW_SPECS = [
       return m.mountSpace(env, await layout);
     },
     heading: "How to read the network",
-    intro: (p, a) => `The network draws the research programmes in three dimensions, pulled together by the influences between them. Under “Show”, add the disciplines they drew on, for all ${p} paradigms and ${a} influences, and the people.`,
+    intro: (p, a) => `The network draws the research programmes in three dimensions, pulled together by the influences between them. Under “Show”, add the disciplines they drew on, for all ${p} paradigms and ${a} influences, the people, and ties between the paradigms that share people.`,
     keys: (c) => [
       [`<svg viewBox="0 0 56 22"><defs><radialGradient id="k3d" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="${c}" stop-opacity="0"/></radialGradient></defs><circle cx="16" cy="11" r="9" fill="${c}"/><circle cx="16" cy="11" r="9" fill="url(#k3d)"/><circle cx="40" cy="11" r="5" fill="${c}"/><circle cx="40" cy="11" r="5" fill="url(#k3d)"/></svg>`, "A research programme; larger means more significant at its peak."],
       [`<svg viewBox="0 0 56 22"><circle cx="28" cy="11" r="10" fill="${c}" fill-opacity=".2"/><circle cx="28" cy="11" r="1.2" fill="${c}"/></svg>`, "A discipline the programmes drew on: a balloon around a small core, with those programmes gathered at its surface."],
       [`<svg viewBox="0 0 56 22"><path d="M4 5 L52 10 L52 12 L4 17 Z" fill="${c}" fill-opacity=".8"/><ellipse cx="4" cy="11" rx="1.6" ry="6" fill="${c}"/></svg>`, "An influence, wide where it leaves a paradigm and narrowing towards the one it fed."],
       [`<svg viewBox="0 0 56 22"><circle cx="10" cy="11" r="2.5" fill="var(--fg-3)"/><circle cx="24" cy="11" r="4" fill="var(--fg-2)"/><circle cx="42" cy="11" r="7" fill="var(--fg)"/></svg>`, "A person who contributed to a paradigm; larger and darker the more paradigms they worked in. Hover a paradigm to see all of its people."],
+      [`<svg viewBox="0 0 56 22"><path d="M4 11 H43" stroke="var(--fg-2)" stroke-width="2.5" stroke-dasharray="6 4"/><path d="M43 5 L52 11 L43 17 Z" fill="var(--fg-2)"/></svg>`, "People who worked in both paradigms, thicker the more there are; the head points where every one of them moved. Hover it to see who."],
     ],
     how: "Drag to orbit; ctrl+wheel or the buttons zoom; “Fit” returns to the start. Hover a sphere to preview it here and select it to keep it and trace its lineage. This view needs a pointer; the timeline and the lifecycles work from the keyboard, as do the links in a paradigm’s panel.",
   },

@@ -8,7 +8,8 @@ import * as THREE from "three";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { tieWidth, type Tie } from "../people";
 import { INFLUENCE_UNCONNECTED, type Highlight } from "./highlight";
-import type { DisplayState, ViewData } from "./types";
+import type { DisplayState } from "./types";
+import { coreToCore } from "./core3d";
 
 // Dashes and the gaps between them, in layout units
 const DASH = 8;
@@ -29,12 +30,17 @@ export interface TieMeshes {
   pick(raycaster: THREE.Raycaster): Tie | null;
   // Re-reads the ink
   setTheme(): void;
-  // How many ties are drawn now
+  // Whether this tie is drawn now
+  shows(tie: Tie): boolean;
+  // How many ties are drawn now, how many of them with a head, and how many below full strength
   shown(): number;
+  directed(): number;
+  faded(): number;
 }
 
-// `ink` is the theme's soft ink; `strength6` the width of a strength-6 influence; `discipline` whether a paradigm is one
-export function drawTies(scene: THREE.Scene, ties: Tie[], positions: Map<number, Point>, ink: () => THREE.Color, strength6: number, discipline: (id: number) => boolean): TieMeshes {
+// `ink` is the theme's soft ink; `strength6` the width of a strength-6 influence; `discipline` whether a paradigm
+// is one; `sphereOpacity` maps a paradigm's opacity to its sphere's, as the network draws it
+export function drawTies(scene: THREE.Scene, ties: Tie[], positions: Map<number, Point>, ink: () => THREE.Color, strength6: number, discipline: (id: number) => boolean, sphereOpacity: (o: number) => number): TieMeshes {
   const group = new THREE.Group();
   scene.add(group);
   const up = new THREE.Vector3(0, 1, 0);
@@ -47,13 +53,8 @@ export function drawTies(scene: THREE.Scene, ties: Tie[], positions: Map<number,
     hit: THREE.Mesh;
   }
   const drawn: Drawn[] = ties.map((tie) => {
-    const s = positions.get(tie.a)!, t = positions.get(tie.b)!;
-    const from = new THREE.Vector3(s.x, s.y, s.z), to = new THREE.Vector3(t.x, t.y, t.z);
-    const dir = to.clone().sub(from).normalize();
-    // from core to core, as an influence runs: a programme's surface, a discipline's small core
-    from.addScaledVector(dir, s.core);
-    to.addScaledVector(dir, -t.core);
-    const length = Math.max(from.distanceTo(to), 1);
+    // from core to core, as an influence runs
+    const { from, dir, length } = coreToCore(positions.get(tie.a)!, positions.get(tie.b)!);
     // along local y from the a end (0) to the b end (length), the head's length kept clear at its end
     const headAt = tie.toward === null ? null : tie.toward === tie.a ? 0 : length;
     const [lo, hi] = headAt === null ? [0, length] : headAt === 0 ? [HEAD_LENGTH, length] : [0, length - HEAD_LENGTH];
@@ -86,30 +87,32 @@ export function drawTies(scene: THREE.Scene, ties: Tie[], positions: Map<number,
     return { tie, dashes, head, hit };
   });
 
-  let count = 0;
+  let shown = new Set<Drawn>();
+  let faded = 0;
+  const byTie = new Map(drawn.map((d) => [d.tie, d]));
   return {
     update(display, h) {
       const off = (id: number) => h.paradigms.get(id)!.hidden || (!display.disciplines && discipline(id));
-      const shown = display.sharedPeople ? drawn.filter((d) => !off(d.tie.a) && !off(d.tie.b)) : [];
-      const max = Math.max(1, ...shown.map((d) => d.tie.people.length));
-      const on = new Set(shown);
+      shown = new Set(display.sharedPeople ? drawn.filter((d) => !off(d.tie.a) && !off(d.tie.b)) : []);
+      const max = Math.max(1, ...[...shown].map((d) => d.tie.people.length));
+      faded = 0;
       for (const d of drawn) {
-        const visible = on.has(d);
+        const visible = shown.has(d);
         d.dashes.visible = d.hit.visible = visible;
         if (d.head) d.head.visible = visible;
         if (!visible) continue;
         const r = tieWidth(d.tie.people.length, max, strength6) / 2;
         d.dashes.scale.set(r, 1, r);
         d.hit.scale.set(Math.max(r, HIT_RADIUS), 1, Math.max(r, HIT_RADIUS));
-        // a tie touching the selection, the hover or their neighbours stays whole; any other fades with
-        // its fainter end, and as far as an unconnected influence does while something is selected
+        // as an influence: whole with an end selected or hovered, or both ends lit; otherwise as faint as
+        // its fainter sphere, and as an unconnected influence while something is selected
         const [sa, sb] = [h.paradigms.get(d.tie.a)!, h.paradigms.get(d.tie.b)!];
-        const touched = sa.focus || sa.lit || sb.focus || sb.lit;
-        const opacity = touched ? 1 : Math.min(sa.opacity, sb.opacity) * (h.selected ? INFLUENCE_UNCONNECTED : 1);
+        const whole = sa.focus || sa.hovered || sb.focus || sb.hovered || (sa.lit && sb.lit);
+        const opacity = whole ? 1 : Math.min(sphereOpacity(sa.opacity), sphereOpacity(sb.opacity)) * (h.selected ? INFLUENCE_UNCONNECTED : 1);
+        faded += Number(opacity < 1);
         d.dashes.material.opacity = opacity;
         d.dashes.material.depthWrite = opacity >= SOLID;
       }
-      count = shown.length;
     },
     pick(raycaster) {
       const hit = raycaster.intersectObjects(drawn.map((d) => d.hit), false).find((x) => x.object.visible);
@@ -118,13 +121,15 @@ export function drawTies(scene: THREE.Scene, ties: Tie[], positions: Map<number,
     setTheme() {
       for (const d of drawn) d.dashes.material.color.copy(ink());
     },
-    shown: () => count,
+    shows: (tie) => shown.has(byTie.get(tie)!),
+    shown: () => shown.size,
+    directed: () => [...shown].filter((d) => d.head).length,
+    faded: () => faded,
   };
 }
 
 // What the tooltip says of a tie: its two paradigms, its people one a line, and which way they moved where all moved one way
-export function tieTip(tie: Tie, data: ViewData): HTMLElement {
-  const name = (id: number) => data.paradigms.find((p) => p.id === id)?.name ?? "";
+export function tieTip(tie: Tie, name: (paradigm: number) => string, personName: (person: number) => string): HTMLElement {
   const box = document.createElement("span");
   box.className = "tie-tip";
   box.dataset.a = String(tie.a);
@@ -135,7 +140,7 @@ export function tieTip(tie: Tie, data: ViewData): HTMLElement {
   for (const id of tie.people) {
     const person = document.createElement("span");
     person.dataset.person = String(id);
-    person.textContent = data.people.find((q) => q.id === id)?.name ?? "";
+    person.textContent = personName(id);
     box.append(person);
   }
   if (tie.toward !== null) {

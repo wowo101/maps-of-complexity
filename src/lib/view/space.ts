@@ -13,6 +13,7 @@ import { DIRECT, type Highlight } from "./highlight";
 import type { MapHandlers } from "./interact";
 import { drawPeople } from "./people3d";
 import { drawTies, tieTip } from "./ties3d";
+import { coreToCore } from "./core3d";
 import { hideTip, showTip } from "./tip";
 import { sharedTies, type Tie } from "../people";
 import { entriesOf, placedOf } from "./entries";
@@ -192,16 +193,8 @@ function drawSpace(container: HTMLElement, data: ViewData, layout: NetworkLayout
   const up = new THREE.Vector3(0, 1, 0);
   for (const l of layout.graph.links) {
     const r = relationships.get(l.id)!;
-    const s = positions.get(r.sourceId)!;
-    const t = positions.get(r.targetId)!;
-    const from = new THREE.Vector3(s.x, s.y, s.z);
-    const to = new THREE.Vector3(t.x, t.y, t.z);
-    const dir = to.clone().sub(from).normalize();
-    // An influence runs from the source's core to the target's: a sphere's surface for
-    // a programme, the small core inside the balloon for a discipline
-    from.addScaledVector(dir, s.core);
-    to.addScaledVector(dir, -t.core);
-    const length = Math.max(from.distanceTo(to), 1);
+    // An influence runs from the source's core to the target's
+    const { from, to, dir, length } = coreToCore(positions.get(r.sourceId)!, positions.get(r.targetId)!);
     // A cylinder runs along y: its wide bottom is the source, its narrow top the target
     const geometry = new THREE.CylinderGeometry(CONFIG.graph.edgeTip / 2, l.w / 2, length, 12, 1);
     geometry.setAttribute("color", new THREE.BufferAttribute(new Float32Array(geometry.attributes.position.count * 3), 3));
@@ -220,7 +213,8 @@ function drawSpace(container: HTMLElement, data: ViewData, layout: NetworkLayout
   const people = drawPeople(scene, data, layout.people, positions, () => [inkFaint, ink], colour);
   const pickable = [...solids, ...edges.values(), ...people.pickable];
   // One tie per pair of paradigms that share people, as wide as a strength-6 influence at the most shared
-  const ties = drawTies(scene, sharedTies(data.people.map((q) => ({ id: q.id, entries: entriesOf(q) })), placedOf(data.paradigms)), positions, () => inkSoft, networkEdgeWidth(6), isDiscipline);
+  const ties = drawTies(scene, sharedTies(data.people.map((q) => ({ id: q.id, entries: entriesOf(q) })), placedOf(data.paradigms)), positions, () => inkSoft, networkEdgeWidth(6), isDiscipline, opacityOf);
+  const personName = new Map(data.people.map((q) => [q.id, q.name]));
 
   // Edge vertex colours run from the source's colour to the target's, in the theme
   const paintEdges = () => {
@@ -433,7 +427,7 @@ function drawSpace(container: HTMLElement, data: ViewData, layout: NetworkLayout
   let tipNode: HTMLElement | null = null;
   const hover = ({ target: t, tie }: { target: Selected; tie: Tie | null }, e?: MouseEvent) => {
     if (tie && e) {
-      if (tie !== tipped) tipNode = tieTip(tie, data);
+      if (tie !== tipped) tipNode = tieTip(tie, (id) => paradigms.get(id)!.name, (id) => personName.get(id) ?? "");
       tipped = tie;
       showTip(tipNode!, e.clientX, e.clientY);
     } else if (tipped) {
@@ -519,11 +513,15 @@ function drawSpace(container: HTMLElement, data: ViewData, layout: NetworkLayout
     }
     people.apply(h, disciplinesShown);
     ties.update({ sharedPeople: sharedShown, disciplines: disciplinesShown }, h);
+    // a tie's tooltip goes with the tie
+    if (tipped && !ties.shows(tipped)) hover({ target: hovered, tie: null });
     // The counts of drawn paradigms, influences, people and ties, which the page's checks read
     container.dataset.paradigmsShown = String(paradigmsShown);
     container.dataset.edgesShown = String(edgesShown);
     container.dataset.peopleShown = String(people.shown());
     container.dataset.tiesShown = String(ties.shown());
+    container.dataset.tiesDirected = String(ties.directed());
+    container.dataset.tiesFaded = String(ties.faded());
     render();
   };
 

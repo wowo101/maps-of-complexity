@@ -889,7 +889,8 @@ await darkCtx.close();
 
 // Shared people in the network: one tie per pair of paradigms that share people (read from the people's entry
 // years), off at first; on, the ties between shown paradigms (between programmes with the disciplines off, all
-// with them on), a hidden category dropping its ties, the frame not refitting, a tie found under the pointer
+// with them on), a hidden category dropping its ties, a head where everyone moved one way, the ties fading with a
+// selection as influences do, the frame not refitting, a tie found under the pointer
 // listing exactly its people in the tooltip (and the way they moved where all moved one way), a press on it
 // keeping the selection, and the ink the theme's --fg-2 in both themes
 {
@@ -937,7 +938,29 @@ await darkCtx.close();
   const kept = [...ties.values()].filter((t) => byId.get(t.a).category !== cat && byId.get(t.b).category !== cat).length;
   check("a hidden category drops its ties", (await tiesShown(tp)) === String(kept) && kept < ties.size, { shown: await tiesShown(tp), want: kept });
   await tp.click(`.categories button[data-category="${cat}"]`);
+  const directed = (pg) => pg.evaluate(() => document.getElementById("space").dataset.tiesDirected ?? "missing");
+  const headsAll = [...ties.values()].filter((t) => t.toward !== null).length;
+  const headsWithAll = await directed(tp);
   await setSwitch(tp, "#optDisciplines", false);
+  const headsBetween = [...ties.values()].filter((t) => t.toward !== null && programme(t.a) && programme(t.b)).length;
+  check("a tie has a head exactly where everyone on it moved one way, with the disciplines on and off", headsWithAll === String(headsAll) && (await directed(tp)) === String(headsBetween) && headsBetween > 0, { withAll: headsWithAll, want: headsAll, between: await directed(tp), wantBetween: headsBetween });
+
+  // with a programme selected a tie stays whole only with an end selected or both ends lit (the selection and its
+  // neighbours); one from a neighbour to a paradigm unconnected to the selection fades, as an influence does
+  {
+    const shownTies = [...ties.values()].filter((t) => programme(t.a) && programme(t.b));
+    const degree = (id) => shownTies.filter((t) => t.a === id || t.b === id).length;
+    const sel = data.paradigms.filter((p) => p.kind === "programme").sort((p, q) => degree(q.id) - degree(p.id))[0];
+    const lit = new Set([sel.id, ...data.relationships.flatMap((r) => (r.sourceId === sel.id ? [r.targetId] : r.targetId === sel.id ? [r.sourceId] : []))]);
+    const whole = shownTies.filter((t) => t.a === sel.id || t.b === sel.id || (lit.has(t.a) && lit.has(t.b))).length;
+    const neighbourToFar = shownTies.filter((t) => t.a !== sel.id && t.b !== sel.id && lit.has(t.a) !== lit.has(t.b)).length;
+    await tp.mouse.move(5, 5);
+    await tp.evaluate((id) => (location.hash = `#network/p${id}`), sel.id);
+    await tp.waitForFunction((n) => document.querySelector("#panel h2")?.textContent === n, sel.name, { timeout: 3000 }).catch(() => {});
+    const faded = await tp.evaluate(() => document.getElementById("space").dataset.tiesFaded ?? "missing");
+    const restFaded = await tp.evaluate(async () => { location.hash = "#network"; await new Promise((r) => setTimeout(r, 200)); return document.getElementById("space").dataset.tiesFaded; });
+    check("with a programme selected, the ties touching neither it nor two of its neighbours fade, a neighbour's tie to an unconnected paradigm among them, and none at rest", faded === String(shownTies.length - whole) && neighbourToFar > 0 && restFaded === "0", { selected: sel.name, faded, want: shownTies.length - whole, neighbourToFar, restFaded });
+  }
 
   // the ties' pixels: those that change when the ties are drawn, the names hidden, closer in
   await tp.evaluate(() => document.activeElement?.blur());
@@ -1023,6 +1046,14 @@ await darkCtx.close();
     await tp.mouse.move(rect.x + 3, rect.y + 3);
     await tp.waitForTimeout(100);
     check("leaving the tie hides its tooltip", (await tip()) === null);
+    // a tie switched off under the pointer takes its tooltip with it
+    await tp.keyboard.press("Escape");
+    await tp.mouse.move(found.x + 1, found.y);
+    await tp.mouse.move(found.x, found.y);
+    const shownBefore = (await tip()) !== null;
+    await tp.evaluate(() => document.getElementById("optSharedPeople").click());
+    await tp.waitForTimeout(100);
+    check("a tie hidden under the pointer takes its tooltip with it", shownBefore && (await tip()) === null && (await tiesShown(tp)) === "0", { shownBefore, ties: await tiesShown(tp) });
   }
   await tp.close();
 }
