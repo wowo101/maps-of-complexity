@@ -3910,6 +3910,51 @@ await darkCtx.close();
   await mp.close();
 }
 
+// A person's entries in the Lifecycles view: a tick on the baseline in each programme's panel at the entry year (the
+// person with the most programme entries, read at run time), none at rest or once cleared, kept through a resize and a
+// scale switch
+{
+  const base = url.replace(/#.*$/, "");
+  const entries = JSON.parse(readFileSync(new URL("../src/data/entries.json", import.meta.url), "utf8"));
+  const slugOf = new Map(data.people.map((q) => [q.name, q.slug]));
+  const programme = new Set(data.paradigms.filter((p) => p.kind === "programme").map((p) => p.id));
+  const byPerson = new Map();
+  for (const e of entries) if (programme.has(e.paradigm_id)) byPerson.set(e.person, [...(byPerson.get(e.person) ?? []), e]);
+  const [name, own] = [...byPerson].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]))[0];
+  const lp = await browser.newPage({ viewport: { width: 1500, height: 1100 } });
+  await lp.goto(base, { waitUntil: "load" });
+  const span = await lp.evaluate(async (u) => { const j = await (await fetch(u)).json(); return [j.years[0], j.last]; }, `${base}data/lifecycles.json`);
+  const ticks = () => lp.evaluate(() => [...document.querySelectorAll("#lifecycles-area .lc-panel")].flatMap((panel) => {
+    const t = panel.querySelectorAll(".lc-entry"), b = panel.querySelector(".lc-base");
+    if (!t.length) return [];
+    const x1 = Number(b.getAttribute("x1")), x2 = Number(b.getAttribute("x2")), y = Number(b.getAttribute("y1"));
+    return [...t].map((e) => ({ id: Number(panel.dataset.id), n: t.length, year: Number(e.dataset.year), x: Number(e.getAttribute("x1")), x1, x2, y1: Number(e.getAttribute("y1")), y2: Number(e.getAttribute("y2")), base: y }));
+  }));
+  const want = new Map(own.map((e) => [e.paradigm_id, Math.max(span[0], Math.min(span[1], e.year))]));
+  const right = (got) => got.length === want.size && got.every((g) => g.n === 1 && want.get(g.id) === g.year && Math.abs(g.x - (g.x1 + ((g.year - span[0]) / (span[1] - span[0])) * (g.x2 - g.x1))) <= 1 && g.y2 === g.base && g.base - g.y1 === 5);
+  const waitTicks = (n) => lp.waitForFunction((k) => document.querySelectorAll("#lifecycles-area .lc-entry").length === k, n, { timeout: 15000 }).then(() => true, () => false);
+  await lp.goto(`${base}#lifecycles`, { waitUntil: "load" });
+  await lp.waitForFunction(() => document.getElementById("lifecycles-area")?.dataset.ready === "true", null, { timeout: 15000 });
+  await lp.waitForTimeout(600);
+  const atRest = (await ticks()).length;
+  await lp.evaluate((h) => { location.hash = h; }, `#lifecycles/q-${slugOf.get(name)}`);
+  const drawn = await waitTicks(want.size);
+  check("a selected person's entry ticked in each of their programmes' panels, at the year, on the baseline", atRest === 0 && drawn && right(await ticks()), { name, atRest, want: [...want], got: await ticks() });
+  await lp.setViewportSize({ width: 900, height: 1000 });
+  await lp.waitForTimeout(500);
+  const resized = await waitTicks(want.size);
+  check("the ticks survive a resize", resized && right(await ticks()), { got: await ticks() });
+  await lp.click("#displayButton");
+  await lp.click('input[name="lifecyclesScale"][value="works"]');
+  await lp.click("#displayButton");
+  await lp.waitForTimeout(400);
+  const scaled = await waitTicks(want.size);
+  check("the ticks survive a scale switch", scaled && right(await ticks()), { got: await ticks() });
+  await lp.evaluate(() => { location.hash = "#lifecycles"; });
+  check("no ticks once the person is cleared", await waitTicks(0), { left: (await ticks()).length });
+  await lp.close();
+}
+
 // People's moves on the river: nothing at rest or under a band's hover; a selected person's path (the person with
 // the most programme entries, read at run time) as a dot per programme entry on its band's centre and a line between
 // consecutive dots; a programme's directed pairs under the People's moves switch, their far ends at 1; the union with

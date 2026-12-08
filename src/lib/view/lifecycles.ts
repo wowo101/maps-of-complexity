@@ -12,6 +12,7 @@
 // place of the year labels; a click on no panel clears the selection. Each plot is drawn at its
 // own size in pixels and again whenever that changes, keeping the rule where it was.
 
+import { entriesOf } from "./entries";
 import { arrange, columnSize, FITS, GROUPS, linePath, px, rowSize, scaleSeries, SORTS, sortKeys, WORKS_TICK, worksAt, worksText, worksTop, type Fit, type GroupBy, type Scale, type SortBy } from "../lifecycles";
 import { categoryVar } from "../palette";
 import { spreadMarks, workGlyph } from "../works";
@@ -38,6 +39,8 @@ const MARK_GAP = 2 * MARK_R + 2;
 // the years an arrow key moves the rule, and with Shift
 const KEY_STEP = 1;
 const KEY_LEAP = 10;
+// the height of a person's entry tick above the baseline
+const ENTRY_TICK = 5;
 
 interface Panel {
   p: ViewParadigm;
@@ -100,6 +103,14 @@ export async function mountLifecycles(env: ViewEnv): Promise<Drawing> {
   };
   let selectedId: number | null = null;
   let hotWork: number | null = null;
+  // the person whose entries are ticked (the selected, else the hovered) and the year each of their
+  // programmes' panels ticks; empty until the people arrive
+  let personId: number | null = null;
+  let entryYears = new Map<number, number>();
+  const entryYearsOf = (id: number | null): Map<number, number> => {
+    const person = id === null ? undefined : env.data.people.find((q) => q.id === id);
+    return new Map(person ? entriesOf(person).map((e) => [e.paradigmId, clamp(e.year)] as const) : []);
+  };
   // the year the rule marks in every panel, and the panel that reads it; null when there is none
   let ruleYear: number | null = null;
   let ruled: Panel | null = null;
@@ -179,6 +190,8 @@ export async function mountLifecycles(env: ViewEnv): Promise<Drawing> {
     const tickY = px(y(WORKS_TICK));
     if (counted) parts.push(`<line class="lc-topline" x1="${m.l}" x2="${px(w - m.r)}" y1="${m.t}" y2="${m.t}"/>`, `<line class="lc-tickline" x1="${m.l}" x2="${px(w - m.r)}" y1="${tickY}" y2="${tickY}"/>`);
     parts.push(`<line class="lc-base" x1="${m.l}" x2="${px(w - m.r)}" y1="${px(base)}" y2="${px(base)}"/>`);
+    const entry = entryYears.get(p.id);
+    if (entry !== undefined) parts.push(`<line class="lc-entry" data-year="${entry}" x1="${px(x(entry))}" x2="${px(x(entry))}" y1="${px(base - ENTRY_TICK)}" y2="${px(base)}"/>`);
     for (const t of [p.startYear, p.ongoing ? null : p.endYear]) if (t !== null && t >= first && t <= last) parts.push(`<line class="lc-tick" x1="${px(x(t))}" x2="${px(x(t))}" y1="${px(base)}" y2="${px(base + 5)}"/>`);
     const s = seriesOf(p.id);
     const at = (i: number) => x(first + i);
@@ -467,10 +480,25 @@ export async function mountLifecycles(env: ViewEnv): Promise<Drawing> {
     anchorWorks();
     const panel = selectedId === null ? undefined : panels.get(selectedId);
     if (panel) drawPlot(panel);
+    setPerson(personId, true);
   });
+
+  // the person ticked: only the panels whose tick changes are drawn again
+  function setPerson(id: number | null, force = false): void {
+    if (id === personId && !force) return;
+    const before = entryYears;
+    personId = id;
+    entryYears = entryYearsOf(id);
+    for (const pid of new Set([...before.keys(), ...entryYears.keys()])) {
+      if (before.get(pid) === entryYears.get(pid)) continue;
+      const panel = panels.get(pid);
+      if (panel) drawPlot(panel);
+    }
+  }
 
   return {
     apply(h: Highlight) {
+      setPerson(h.selected?.kind === "person" ? h.selected.id : ([...h.people].find(([, s]) => s.hovered)?.[0] ?? null));
       selectedId = h.selected?.kind === "paradigm" && panels.has(h.selected.id) ? h.selected.id : null;
       hotWork = h.work;
       // the page's hover cleared (a tab switch, say) clears the one reported from here

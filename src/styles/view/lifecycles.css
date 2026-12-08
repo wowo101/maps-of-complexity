@@ -47,6 +47,8 @@ html[data-theme="dark"] { --lc-band: rgba(0, 0, 0, 0.5); }
 .lc-year { stroke: var(--line); stroke-width: 1; }
 .lc-base { stroke: var(--line-2); stroke-width: 1; }
 .lc-tick { stroke: var(--fg-2); stroke-width: 1.5; }
+/* a person's entry year, a short tick rising from the baseline */
+.lc-entry { stroke: var(--fg-2); stroke-width: 1.25; pointer-events: none; }
 .lc-label { font-size: 10px; fill: var(--fg-3); text-anchor: middle; }
 /* the lines: 1.5 px in a wrapped panel, 1.25 in a fitted one */
 .lc-g, .lc-i { fill: none; stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }

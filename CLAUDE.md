@@ -128,7 +128,7 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   hidden category widening the rest, the choice across a reload, the fitted sizes left alone by
   hovers in another view), the lines' widths,
   a programme selected on the river arriving open on the first visit and on a
-  return and a discipline opening nothing, a deep link, its ids, the keyboard's controls told, both lines at 3:1 or more on
+  return and a discipline opening nothing, a deep link, its ids, a selected person's entry ticked on the baseline of each of their programmes' panels at its year, kept through a resize and a scale switch and gone when cleared, the keyboard's controls told, both lines at 3:1 or more on
   every ground in both themes and generativity in its category's hue, a failed fetch), and the
   theme (auto follows
   the system, a choice sticks and survives a reload, a river band's gradient and the swatches
@@ -631,7 +631,9 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   sets each group in one row, or one column, of panels of one width: the fullest shown row, or
   the shown columns side by side, filling the area (`rowSize` and `columnSize`: 80 to 300 px,
   scrolling sideways together below the minimum); in columns by category the headings are hidden
-  in CSS (the category bar names the columns), staying the groups' labels. A selected programme's
+  in CSS (the category bar names the columns), staying the groups' labels. A selected or hovered person's entry in each of their programmes is a 5 px tick rising from that
+  panel's baseline (`.lc-entry`, `data-year`, in ink; a year before the first drawn year sits at the first), and only
+  their panels are drawn again when the person changes. A selected programme's
   panel keeps its place and size in every fit, outlined as on hover (`.is-selected`,
   `aria-pressed`), and marks its works in the row below its baseline in place of the year labels;
   a click in the area on no panel clears the selection. The lines are 1.5 px in a wrapped panel
