@@ -8,14 +8,14 @@ application or an empirical finding; the verdicts are in `named.json`) stays, na
 specific contributions relevant to the shape of the field, and each paradigm keeps its number of key
 people, so the additions those keys leave no place for stay out. They are listed under “Settled”.
 
-The 55 cases under “Open” are yours. For each write **yes** (take the suggestion) or **no** (the
+The 56 cases under “Open” are yours. For each write **yes** (take the suggestion) or **no** (the
 opposite) in the last column, or a note of your own. “Drop” takes a judged key out; “Add” makes a person
 key; “Keep, note” leaves today's flag and writes the note shown as `key_note`. Citations are those of
 the person's works among the paradigm's most-cited matched works and its canon; a person with none may
 still have written the founding work under other words. The suggested list orders the people kept by
 note first, by their judged rank, then the rule's order.
 
-## Open: 55 cases
+## Open: 56 cases
 
 ### General Systems Theory (4)
 

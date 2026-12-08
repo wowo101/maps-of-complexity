@@ -40,7 +40,7 @@ The 201 affiliations with the other 15 disciplines have no query and are not mea
   field: 66 of the 93. A mention in a citation alone, as a critic or for an organising part does not count;
   `named.json` holds the verdict on each of the 79 mentions. With the other notes 78 stay, 15 go and 19
   people come in. That rule settles 131 of the 186 cases (the keys it keeps and the additions
-  they leave no place for); the file lists them apart, and the 55 open cases wait for Wolfgang.
+  they leave no place for); the file lists them apart, and the 56 open cases wait for Wolfgang.
 
 ## Findings
 

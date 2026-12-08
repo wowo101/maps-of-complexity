@@ -138,7 +138,7 @@ def main():
         out_by_count = [r for r in adds if r not in open_adds]
         total += len(drops) + len(adds)
         settled_n += len(named_in) + len(out_by_count)
-        open_n += len(open_drops) + len(open_adds)
+        open_n += len(open_drops) + len(open_adds) + len(promoted)
         name = f"{paradigms[pid]['name']} ({pid})"
         if named_in or out_by_count:
             settled_lines.append(f"- **{name}**: " + "; ".join(filter(None, [
