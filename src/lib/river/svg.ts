@@ -83,7 +83,7 @@ function bandGroup(b: BandGeometry, tol: number): { back: string; core: string; 
 function strandPieces(s: StrandGeometry, cp: (d: string) => string): { casing: string; fill: string } {
   return {
     casing: s.casing ? `<path d="${cp(s.casing)}" fill="url(#river-e-${s.id})"${s.casingOpacity < 1 ? ` fill-opacity="${s.casingOpacity}"` : ""}/>` : "",
-    fill: `<path d="${cp(s.ribbon)}" fill="url(#river-c-${s.id})" fill-opacity="${s.opacity}"/>`,
+    fill: `<path d="${cp(s.ribbon)}" fill="url(#river-c-${s.id})" fill-opacity="${s.opacity}" id="river-r-${s.id}"/>`,
   };
 }
 // every piece of a strand is drawn through its fade (below), which the page sets from the highlight
@@ -139,7 +139,7 @@ export function riverSvg(g: RiverGeometry): string {
   for (const s of g.strands) defs.push(gradient(`river-c-${s.id}`, s.fill), gradient(`river-e-${s.id}`, s.casingFade), strandFade(s));
   // the year lines every ten years
   const axis = `<g class="paxis">${decadeTicks(...RIVER.years).map((t) => `<line x1="${num(xOf(t))}" x2="${num(xOf(t))}" y1="0" y2="${H}"/>`).join("")}</g>`;
-  // threads and the strands' full lengths beneath other bands go first, then the strands, then
+  // the strands' hit areas (below), threads and the strands' full lengths beneath other bands go first, then the strands, then
   // the bands (with the halo, the halos before the strands), the strands' copies over the bands
   // they cross over, the labels, the lit strands and the ancestor marks
   const threads = g.bands.filter((b) => b.thread?.d).map((b) => `<g class="pbar" data-id="${b.id}"><path d="${cp(b.thread!.d)}" fill="url(#river-t-${b.id})" fill-opacity="${RIVER.opacity}"/></g>`);
@@ -199,11 +199,15 @@ export function riverSvg(g: RiverGeometry): string {
   // each work's dashed lines to the other programmes it shaped, ending in a dot on their
   // centreline, with a wide transparent twin that takes the pointer; shown by the page
   const links = g.bands.flatMap((b) => b.works.filter((w) => w.links.length).map((w) => `<g class="pwork-links" data-id="${w.id}" data-anchor="${w.anchor}">${w.links.map((l) => `<line class="pwork-hit" data-to="${l.to}" x1="${num(w.x)}" y1="${num(w.y)}" x2="${num(l.x)}" y2="${num(l.y)}"/><line class="pwork-link" data-to="${l.to}" x1="${num(w.x)}" y1="${num(w.y)}" x2="${num(l.x)}" y2="${num(l.y)}"/><circle class="pwork-end" data-to="${l.to}" cx="${num(l.x)}" cy="${num(l.y)}" r="2"/>`).join("")}</g>`));
+  // each strand's ribbon again, beneath everything and unpainted, whose wide stroke takes the pointer
+  // (river.css), so a thin strand can be reached from the background beside it; a band beside it keeps
+  // its own points
+  const hits = `<g class="phit">${order.flat().map((id) => `<use href="#river-r-${id}" data-id="${id}"/>`).join("")}</g>`;
   // the page draws the year axis from the years and margins the SVG carries, and lights from it the
   // programmes near their peak in the year pointed at; strands it lights are moved into `plift`,
   // over the bands and cores and under the labels
   const frame = `data-years="${RIVER.years.join(" ")}" data-margins="${RIVER.margin.left} ${RIGHT}" data-near="${g.near}"`;
   const part = (k: "back" | "core" | "labels") => bandParts.map((b) => b[k]).join(""), under = `${strands.join("")}${weak.join("")}`;
   const layers = `${split ? `${part("back")}${under}` : `${under}${part("back")}${over.join("")}`}${part("core")}<g class="plift"></g>${part("labels")}`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" class="priver" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" data-lens="${g.lens}" data-heights="${g.scale}" ${frame}><g class="pzoom">${axis}${threads.join("")}${hidden.join("")}${layers}${marks.join("")}${links.join("")}${works.join("")}</g><defs>${defs.join("")}</defs></svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" class="priver" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" data-lens="${g.lens}" data-heights="${g.scale}" ${frame}><g class="pzoom">${axis}${hits}${threads.join("")}${hidden.join("")}${layers}${marks.join("")}${links.join("")}${works.join("")}</g><defs>${defs.join("")}</defs></svg>`;
 }

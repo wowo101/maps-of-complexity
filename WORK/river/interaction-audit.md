@@ -1,7 +1,8 @@
 # River interaction audit (2026-10-22, branch lane-compare at 1b56dffd)
 
 Status: complete. Each symptom has a cause with evidence and a fix; the ranked improvements
-follow.
+follow. Improvements 2, 5 and 6 are superseded by the hover at rest (the last section), which
+cuts a sweep's raster work by 90 % and its main-thread time by half.
 
 How it was measured: the branch built into a scratch outDir and served on 127.0.0.1:8871; the
 same probes run against 8ad78501 (2026-10-21 00:31, the last commit before the 10-21 interaction
@@ -283,3 +284,29 @@ over the masthead the page zooms to 1.6. On the site as deployed (017068fe) the 
 map head that lies over the river's top once it is scrolled into view (the tools, the search field, the year strip),
 and nowhere over the river itself. A non-passive listener on the whole map column (`page.ts`) cancels it there and over
 the Lifecycles view: every spot holds at 1.0 on the branch.
+
+## Hover at rest (2026-12-08)
+
+**Report**: hovers respond late and sometimes flip back and forth; they also respond too eagerly when the
+pointer moves slowly towards a fiddly target; thin strands are hard to hit; a hovered strand, or any hover
+over a selection, leaves the panel alone (Wolfgang).
+
+- **Cause.** Each hover change re-fades every band and strand on screen, so the browser redraws the whole
+  visible river. Headless Chromium, 1920 × 1200, one change: about 80 ms of main thread (script 17, style 16,
+  layout 12, paint 19) and 370 ms of software raster; headless Firefox 70 ms median to its painted frame.
+  Switching off masks, filters or gradients changes this little: the cost is the number of marks changed.
+  The hover logic itself ends on the right band (60 of 60 quick moves in Chromium, 59 of 60 in Firefox);
+  the flip-back is each band crossed on the way drawn in turn, at that cost.
+- **Fix.** What the pointer is on is outlined at once in an overlay SVG of its own (a layer apart, so the
+  river is not redrawn); the preview follows only once the pointer rests, 120 ms after it last moved 4 px
+  (`interact.ts`). The panel previews a hover over a selection too, and a hovered strand; over a selection
+  only a hover the pointer moved into on the view's surface previews, and a hover from a view that reports
+  as the pointer passes (Lifecycles, network) waits 120 ms (`page.ts`). A strand's ribbon, widened by 4 px
+  either side beneath the bands, takes the pointer beside it.
+- **Measured** (headless Chromium, 1920 × 1200, one vertical sweep across the fitted river ending at rest,
+  before → after): at 300 px/s main thread 2.7 → 1.1 s, raster 5.6 → 0.7 s; at 100 px/s main thread 5.2 →
+  2.4 s, raster 10.5 → 0.6 s; full previews 18–24 → 1. A settled hover costs what it did. At 30 px/s and
+  slower the pointer counts as resting and each band previews. Strands under 160 px² of their own area on
+  screen gain 2.7 times their pointer area; a press 3 px beside a 1 px strand selected the band below it
+  before and selects the strand now.
+

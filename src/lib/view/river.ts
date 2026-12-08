@@ -20,7 +20,7 @@ import { decodeField, type RiverField } from "../river/field";
 import { counterOf, drawCounter, influenceTip } from "./counter";
 import { applyMoves, drawMoves, movesOf, moveTip } from "./moves";
 import { applyMarks, HOVER_BACKDROP, INFLUENCE_REST, type Highlight } from "./highlight";
-import { wireMap, type MapHandlers, type YearReport } from "./interact";
+import { wireMap, type MapHandlers, type Target, type YearReport } from "./interact";
 import { wireTip } from "./tip";
 import { NARROW, storeChoice, storedChoice } from "./display";
 import { workLabel } from "../works";
@@ -81,12 +81,12 @@ function setVar(el: HTMLElement | SVGElement, name: string, value: string): void
 }
 
 // the SVG's marks, found once per drawing
-const nodesOf = new WeakMap<SVGSVGElement, { bars: [number, SVGGElement][]; works: SVGGElement[]; links: SVGGElement[]; conns: SVGGElement[] }>();
+const nodesOf = new WeakMap<SVGSVGElement, { bars: [number, SVGGElement][]; works: SVGGElement[]; links: [SVGGElement, SVGElement[]][]; conns: SVGGElement[]; hits: SVGUseElement[] }>();
 function marksOf(svg: SVGSVGElement) {
   let n = nodesOf.get(svg);
   if (!n) {
     const all = <T extends Element>(sel: string) => [...svg.querySelectorAll<T>(sel)];
-    n = { bars: all<SVGGElement>(".pbar").map((node) => [Number(node.dataset.id), node]), works: all<SVGGElement>(".pwork"), links: all<SVGGElement>(".pwork-links"), conns: all<SVGGElement>(".pconn") };
+    n = { bars: all<SVGGElement>(".pbar").map((node) => [Number(node.dataset.id), node]), works: all<SVGGElement>(".pwork"), links: all<SVGGElement>(".pwork-links").map((node) => [node, [...node.querySelectorAll<SVGElement>("[data-to]")]]), conns: all<SVGGElement>(".pconn"), hits: all<SVGUseElement>(".phit use") };
     nodesOf.set(svg, n);
   }
   return n;
@@ -122,10 +122,9 @@ export function applyRiver(svg: SVGSVGElement, h: Highlight): void {
   for (const node of marks.works) node.classList.toggle("is-hot", h.work === Number(node.dataset.id));
   // a work's lines show while the work is hovered, or its anchor is hovered or selected, or with a
   // selection, when they reach it; a line to a hidden paradigm hides
-  for (const node of marks.links) {
+  for (const [node, lines] of marks.links) {
     const id = Number(node.dataset.id), anchor = h.paradigms.get(Number(node.dataset.anchor));
     if (!anchor) continue;
-    const lines = [...node.querySelectorAll<SVGElement>("[data-to]")];
     const ends = [Number(node.dataset.anchor), ...lines.map((t) => Number(t.dataset.to))];
     const on = h.work === id || anchor.hovered || anchor.focus || ends.some((e) => h.paradigms.get(e)?.focus);
     node.classList.toggle("is-on", on && !anchor.hidden);
@@ -139,6 +138,8 @@ export function applyRiver(svg: SVGSVGElement, h: Highlight): void {
   svg.classList.toggle("has-selection", [...h.paradigms.values()].some((s) => s.focus) || [...h.influences.values()].some((s) => s.focus));
   svg.classList.toggle("hover-band", [...h.paradigms.values()].some((s) => s.hovered));
   yearRule(svg, h.year);
+  // a hidden strand's hit area takes no pointer
+  for (const node of marks.hits) node.classList.toggle("is-hidden", h.influences.get(Number(node.dataset.id))?.hidden ?? false);
   const layer = svg.querySelector<SVGGElement>(".plift")!;
   const faded = new Set<number>();
   for (const node of marks.conns) {
@@ -172,6 +173,62 @@ export function applyRiver(svg: SVGSVGElement, h: Highlight): void {
     setVar(fade, "--fm", String(own / top));
     setVar(fade, "--fb", String(b / top));
   }
+}
+
+// What the pointer is on, outlined in an SVG of its own laid over the river at its size: a band's body
+// (its outline and windows) or a strand's ribbon, 1.5 px on screen outside the shape (a stroke twice
+// that, masked by the shape's fill, so the seams between a body's pieces show no line). It follows the
+// river's size as it zooms and comes back after a new drawing replaces the area's content
+function pointerOutline(area: HTMLElement, getSvg: () => SVGSVGElement | null): (t: Target) => void {
+  const NS = "http://www.w3.org/2000/svg";
+  const over = document.createElementNS(NS, "svg");
+  over.setAttribute("class", "river-pointed");
+  over.setAttribute("aria-hidden", "true");
+  let watched: SVGSVGElement | null = null;
+  const place = () => {
+    const svg = getSvg();
+    if (!svg || !over.isConnected) return;
+    const r = svg.getBoundingClientRect(), a = area.getBoundingClientRect(), view = svg.viewBox.baseVal;
+    over.setAttribute("viewBox", `${view.x} ${view.y} ${view.width} ${view.height}`);
+    over.style.left = `${r.left - a.left + area.scrollLeft}px`;
+    over.style.top = `${r.top - a.top + area.scrollTop}px`;
+    over.style.width = `${r.width}px`;
+    over.style.height = `${r.height}px`;
+    over.style.strokeWidth = String((3 * view.width) / Math.max(r.width, 1));
+  };
+  const resized = new ResizeObserver(place);
+  return (t) => {
+    const svg = getSvg();
+    const refs = !svg ? [] : t?.kind === "paradigm" ? [`river-ob-${t.id}`, `river-ow-${t.id}`] : t?.kind === "relationship" ? [`river-r-${t.id}`] : [];
+    const found = refs.filter((id) => svg!.getElementById(id));
+    const uses = (fill?: string) => found.map((id) => {
+      const u = document.createElementNS(NS, "use");
+      u.setAttribute("href", `#${id}`);
+      if (fill) u.setAttribute("fill", fill);
+      return u;
+    });
+    if (!found.length || !svg) return void over.replaceChildren();
+    const view = svg.viewBox.baseVal, box = { x: view.x - view.width, y: view.y - view.height, width: 3 * view.width, height: 3 * view.height };
+    const mask = document.createElementNS(NS, "mask"), ground = document.createElementNS(NS, "rect"), lines = document.createElementNS(NS, "g");
+    mask.id = "river-pointed-mask";
+    mask.setAttribute("maskUnits", "userSpaceOnUse");
+    for (const [k, v] of Object.entries(box)) {
+      mask.setAttribute(k, String(v));
+      ground.setAttribute(k, String(v));
+    }
+    ground.setAttribute("fill", "white");
+    mask.append(ground, ...uses("black"));
+    lines.setAttribute("mask", "url(#river-pointed-mask)");
+    lines.append(...uses());
+    over.replaceChildren(mask, lines);
+    if (!over.isConnected) area.append(over);
+    if (watched !== svg) {
+      resized.disconnect();
+      resized.observe(svg);
+      watched = svg;
+    }
+    place();
+  };
 }
 
 // The year pointed at on the axis, as a rule from one axis to the other, over everything and taking
@@ -289,6 +346,8 @@ function scrollZoom(area: HTMLElement, strips: HTMLElement[], getSvg: () => SVGS
     // the size as a style, over the stylesheet's automatic width and height
     svg.style.width = `${f.width * k}px`;
     svg.style.height = `${f.height * k}px`;
+    // the strands' hit areas keep their width on screen (river.css)
+    svg.querySelector<SVGGElement>(".phit")?.style.setProperty("--k", String(k));
     axes();
   };
   const at = (next: number, clientX?: number, clientY?: number) => {
@@ -604,7 +663,7 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     // the area's zoom, pointer and tooltip listeners, attached once, with the first drawing
     if (!zoom) {
       zoom = scrollZoom(area, strips, () => svg, () => last?.year ?? null);
-      wireMap(area, handlers);
+      wireMap(area, handlers, pointerOutline(area, () => svg));
       wireTip(area, workMap, (id) => influenceTip(id, data, geometry?.river.tubes.find((t) => t.id === id)?.entry.moved ?? false), (mark) => moveTip(mark, data));
       const z = zoom;
       // a year's place across the area's view, in pixels from its left edge, and a year stepped to by

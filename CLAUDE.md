@@ -14,7 +14,7 @@ influences as a force-directed graph in three dimensions, with the disciplines, 
 the ties of shared people under Show (all off at first); the third,
 Lifecycles, gives each programme a panel of its uptake and generativity over time. Hovering
 previews a paradigm, selecting one fades the map by influence distance and opens a reading panel
-that walks the graph. Tabs above the map switch between the three, and the hash carries the view
+that walks the graph, where a hover previews too, over a selection as well. Tabs above the map switch between the three, and the hash carries the view
 with the selection (`#p12` on the river, which a bare URL opens, `#network`, `#network/p12`,
 `#lifecycles/p12`, a person as `#network/q-reka-albert`; `#river/p12` and `#timeline/p12` open
 the river, `#3d` and `#graph`, the names the network view has carried, open it). A static site built with Astro, TypeScript, d3 v7 and, for
@@ -92,7 +92,7 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   page scrolling on past its edge, the year axis in the sticky head and along the area's foot, a year pointed at on either axis (its rule across the river and both axes at the pointer, exactly the programmes at 60 % or more of their own peak generativity then lit and the rest faded, also in a year that lights none, the panel listing them strongest first, leaving clearing it, a hidden category's programmes hidden and unlisted, a selection left as it was, a press or a key on the slider with a selection replacing it with the kept year (announced, the panel redrawn once), a click on the river's background letting go of a kept year, a press keeping the year until Escape, a second press leaving the rule under the pointer, the clear button naming the kept year, the head axis as a slider (its name, description, range, and value and text following the year shown), the keyboard stepping from the year shown and a keyed year kept as Tab reaches its list, no year from a touch scroll, a tap keeping a year lit from the SVG's own data, the year's label clear of the decade labels), lit strands over the bands in
   their colours at rest, a selection's strands and weak lines easing into the bands they join, a
   band and a strand pressed, a band reached by Tab, previewed on focus (fading the river by influence distance exactly as selecting it does, centred on it and drawn opaque and more saturated, none pressed; with the halo its pale halo kept around its core; its own lifted strands taking its filter, every other lit strand none), selected by Enter and cleared by Escape, a band selected by one tap and by one click (the tap where the band's
-  own strands cover it once lit, and with another band selected the click too), a press in a gap within 6 px of a band selecting the nearest band and the hover there previewing it, a press farther off clearing the selection, a hover a gap gave cleared on leaving the river, a selected band cleared by a click where its strands cover it and its strand selected off its bands, the reading switch across a reload and a failed one, the band heights (their legend and labels those
+  own strands cover it once lit, and with another band selected the click too), a press in a gap within 6 px of a band selecting the nearest band and the hover there previewing it, a pass across the bands previewing none of them with the band under the pointer outlined at once and previewed once the pointer rests, a thin strand reached and selected from 2 to 3 px beside it, a hovered strand previewed in the panel, with a band selected a hover previewed in the panel and the selection's panel given back where it was scrolled, a press farther off clearing the selection, a hover a gap gave cleared on leaving the river, a selected band cleared by a click where its strands cover it and its strand selected off its bands, the reading switch across a reload and a failed one, the band heights (their legend and labels those
   `lens.ts` gives, Readable the default from the plain file, both packed at the least gap in one order,
   True to scale each band as thick as its uptake on one scale and, after its programme's end, as much
   thinner as its uptake is, Readable's outline the one True to scale draws, both readings, an older
@@ -238,9 +238,12 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   selection, hover and filter state into opacities and classes, `interact.ts` wires the river's
   pointer, focus and keyboard events and holds the `MapHandlers` the network view reports through
   too (a press activates what it went down on, moving under 5 px; a press on a work never clears its
-  band's selection; the hover leaves a mark 100 ms after the pointer, so a sweep does not fall back
-  to rest between bands; a work's line or a lifted strand over a band gives the point to the band, and
-  the background within 6 px above or below a band gives it to the nearest band), `details.ts` builds the
+  band's selection; what the pointer is on is outlined at once in an overlay SVG of its own (`.river-pointed`,
+  `pointerOutline` in `river.ts`), and the river previews it only once the pointer rests, 120 ms after it
+  last moved 4 px, so a pass across bands redraws the river once, where it stops; a work's line, or a
+  strand where it lies on one of its own bands, gives the point to the band, the background within 6 px
+  above or below a band gives it to the nearest band, and a strand's hit area, its ribbon widened by 4 px
+  either side beneath the bands (`.phit`), gives the background beside it to the strand), `details.ts` builds the
   reading panel (`words.ts` holds how an influence reads, `cite.ts` a work's citation), `filters.ts` and `hash.ts` do what their names say, `display.ts` wires the Show
   flyout and its Influences switch with one child switch per relationship type, `graph.ts` walks
   lineages with distances, `layout3d.ts` and `space.ts` lay out and draw the network view,
@@ -494,7 +497,7 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   highlight to every `.pbar` and `.pconn` element with an id (a band's thread and labels and a
   strand's copies beneath and over other bands carry it too); the strands it lights move into the
   SVG's `plift` group, over the bands and cores and under every label (a point on a lifted strand
-  that lies on one of its own bands is that band's, for hover and press, `interact.ts`), in the colours they have at rest (which their
+  that lies on one of its own bands is that band's, for hover and press, at rest too, `interact.ts`), in the colours they have at rest (which their
   bands have where they join them), and back when no longer lit. In shape and shade
   a strand crossing another band is drawn over it or beneath it, decided once per crossing, so it
   never threads through a band (`src/lib/river/layering.ts`): over when the strand is more intense

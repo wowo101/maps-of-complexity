@@ -67,7 +67,7 @@ export const VIEW_SPECS = [
       [`<svg viewBox="0 0 56 22"><rect x="2" y="5" width="52" height="12" rx="6" fill="${c}" fill-opacity=".45"/><circle cx="14" cy="9" r="3.2" fill="currentColor"/><circle cx="28" cy="14" r="3.2" fill="var(--bg)" stroke="currentColor" stroke-width="1.4"/><rect x="38.8" y="7.8" width="6.4" height="6.4" fill="currentColor"/></svg>`, "A paper or book (circle), event (ring) or software (square); hover it for the reference."],
       [`<svg viewBox="0 0 56 22"><path d="M9 15 L47 7" stroke="var(--fg-2)" stroke-width="1.25" stroke-linecap="round"/><circle cx="9" cy="15" r="3.5" fill="none" stroke="var(--fg-2)" stroke-width="1.5"/><circle cx="47" cy="7" r="3.5" fill="none" stroke="var(--fg-2)" stroke-width="1.5"/></svg>`, "A person’s move from one programme to another, a ring at each entry. Select a person, or a programme with “People’s moves” under “Show”."],
     ],
-    how: "Zoom with the buttons, ctrl+wheel or a pinch; “Fit” fits the window. Hover a band to preview it, select it to trace its lineage. Point at the years to light the programmes near their generative peak then; press to keep the year.",
+    how: "Zoom with the buttons, ctrl+wheel or a pinch; “Fit” fits the window. Rest the pointer on a band or a strand to preview it, select it to trace its lineage. Point at the years to light the programmes near their generative peak then; press to keep the year.",
   },
   {
     kind: "network",

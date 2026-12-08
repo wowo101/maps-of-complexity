@@ -22,6 +22,9 @@ const check = (name, ok, saw) => {
   if (!ok) failures.push(name);
 };
 const hash = (page) => new URL(page.url()).hash;
+// The river previews a hover once the pointer has rested on it 120 ms (interact.ts); a check of a
+// hover waits this long after the pointer stops
+const REST = 300;
 const ready3d = (pg) => pg.waitForFunction(() => document.querySelector("#space")?.getAttribute("data-ready") === "true", null, { timeout: 40000 }).then(() => true, () => false);
 // The spread of the projected labels widens when the camera dollies in
 const labelSpread = (pg) =>
@@ -135,6 +138,7 @@ check("the Show button says what it does on hover", /^Choose what the map shows/
 
 // Hover, then switch: the hover must clear
 await page.mouse.move(...(await bandPoint(page, 7)));
+await page.waitForTimeout(REST);
 check("hover previews in the panel", (await page.textContent("#panel h2")) === p7.name, await page.textContent("#panel h2"));
 await page.click('.view-switch [data-view="network"]');
 check("hash is #network after switching", hash(page) === "#network", hash(page));
@@ -1161,6 +1165,7 @@ await darkCtx.close();
   await rp.waitForTimeout(200);
   const [bx, by] = await pointOn(rp, "#river-mid-10", 0.3);
   await rp.mouse.move(bx, by);
+  await rp.waitForTimeout(REST);
   check("hovering a band previews it", (await rp.textContent("#panel h2")) === data.paradigms.find((p) => p.id === 10).name, await rp.textContent("#panel h2"));
   await rp.mouse.click(bx, by);
   check("pressing a band selects it", hash(rp) === "#p10", hash(rp));
@@ -1647,10 +1652,12 @@ await darkCtx.close();
   await cp.click("#zoomReset");
   await cp.evaluate(() => document.getElementById("river-area").scrollIntoView({ block: "end" }));
   // a point on band `id` that its own strands cover once it is hovered, and a point on it they do not
-  const spots = (id) => cp.evaluate((id) => {
+  const spots = (id) => cp.evaluate(async (id) => {
     const a = document.getElementById("river-area"), svg = a.querySelector("svg.priver"), band = svg.querySelector(`.pbar[tabindex][data-id="${id}"]`);
     const view = a.getBoundingClientRect(), r = band.querySelector(".pbody").getBoundingClientRect(), inv = svg.getScreenCTM().inverse();
     band.dispatchEvent(new PointerEvent("pointerover", { bubbles: true, pointerType: "mouse" }));
+    // the hover lifts the band's strands once it has rested
+    await new Promise((f) => setTimeout(f, 300));
     const lifted = [...svg.querySelectorAll(`.plift .pconn[data-source="${id}"] path, .plift .pconn[data-target="${id}"] path`)];
     let covered = null, open = null;
     for (let x = Math.ceil(Math.max(r.left, view.left)); x < Math.min(r.right, view.right) && !(covered && open); x += 3)
@@ -1662,9 +1669,12 @@ await darkCtx.close();
         if (!under && !open && document.elementFromPoint(x, y).closest(".pbar, .pconn, .pwork, .pwork-links")?.matches(`.pbar[data-id="${id}"]`)) open = [x, y];
       }
     band.dispatchEvent(new PointerEvent("pointerout", { bubbles: true, pointerType: "mouse" }));
+    await new Promise((f) => setTimeout(f, 300));
     return covered && open ? { covered, open } : null;
   }, id);
   const pressAt = async (id) => {
+    // the pointer off the river, so nothing under it takes the hover while the spots are found
+    await cp.mouse.move(2, 2);
     const s = await spots(id);
     if (!s) return null;
     await cp.mouse.move(...s.open, { steps: 2 });
@@ -1712,7 +1722,7 @@ await darkCtx.close();
         if (ends.includes(document.elementsFromPoint(x, y).find((n) => n.closest(".pbody"))?.closest(".pbar")?.dataset.id)) { on = [x, y]; break; }
       }
     if (!on) return null;
-    const svg = document.querySelector("#river-area svg.priver"), frame = () => new Promise((f) => requestAnimationFrame(() => requestAnimationFrame(f)));
+    const svg = document.querySelector("#river-area svg.priver"), frame = () => new Promise((f) => setTimeout(() => requestAnimationFrame(() => requestAnimationFrame(f)), 300));
     const move = async ([x, y]) => { path.dispatchEvent(new PointerEvent("pointermove", { bubbles: true, clientX: x, clientY: y, pointerType: "mouse" })); await frame(); return svg.classList.contains("hover-band"); };
     path.dispatchEvent(new PointerEvent("pointerover", { bubbles: true, clientX: off[0], clientY: off[1], pointerType: "mouse" }));
     await frame();
@@ -1781,7 +1791,7 @@ await darkCtx.close();
     await reset();
     await gp.mouse.move(p.x - 15, p.y, { steps: 2 });
     await gp.mouse.move(p.x, p.y, { steps: 3 });
-    await gp.waitForTimeout(150);
+    await gp.waitForTimeout(REST);
     const hovered = await gp.evaluate(() => document.querySelector("svg.priver").classList.contains("hover-band"));
     await gp.mouse.click(p.x, p.y);
     await gp.waitForTimeout(150);
@@ -2347,13 +2357,14 @@ await darkCtx.close();
     await pg.click("#zoomReset");
     await pg.mouse.move(2, 2);
     await pg.waitForTimeout(200);
-    const spot = await pg.evaluate(() => {
+    const spot = await pg.evaluate(async () => {
       const a = document.getElementById("river-area"), svg = a.querySelector("svg.priver");
       a.scrollIntoView({ block: "end" });
       const view = a.getBoundingClientRect(), under = (x, y) => document.elementFromPoint(x, y);
       for (const band of svg.querySelectorAll(".pbar[tabindex]")) {
         const id = band.dataset.id, r = band.querySelector(".pbody").getBoundingClientRect();
         band.dispatchEvent(new PointerEvent("pointerover", { bubbles: true, pointerType: "mouse" }));
+        await new Promise((f) => setTimeout(f, 300));
         // where the band's lifted strands cover it, by geometry (while a band is hovered they let
         // the pointer through)
         const covered = [], inv = svg.getScreenCTM().inverse();
@@ -2364,6 +2375,7 @@ await darkCtx.close();
             if (lifted.some((p) => p.isPointInFill(u))) covered.push([x, y]);
           }
         band.dispatchEvent(new PointerEvent("pointerout", { bubbles: true, pointerType: "mouse" }));
+        await new Promise((f) => setTimeout(f, 300));
         const at = covered.find(([x, y]) => under(x, y)?.closest(".pbar")?.dataset.id === id);
         if (at) return { id: Number(id), at };
       }
@@ -2399,7 +2411,7 @@ await darkCtx.close();
       }, id);
       if (!start) continue;
       await pg.mouse.move(...start);
-      await pg.waitForTimeout(60);
+      await pg.waitForTimeout(REST);
       const target = await pg.evaluate((id) => {
         const svg = document.querySelector("#river-area svg.priver"), body = svg.querySelector(`#river-ob-${id}`), inv = svg.getScreenCTM().inverse();
         for (const g of svg.querySelectorAll(`.plift .pconn[data-source="${id}"]:not([mask]), .plift .pconn[data-target="${id}"]:not([mask])`)) {
@@ -2413,7 +2425,7 @@ await darkCtx.close();
       }, id);
       if (target) {
         await pg.mouse.move(...target, { steps: 4 });
-        await pg.waitForTimeout(100);
+        await pg.waitForTimeout(REST);
         tried.push({ id, heading: await pg.textContent("#panel h2"), name: data.paradigms.find((p) => p.id === id).name });
       }
       await pg.mouse.move(2, 2);
@@ -2426,6 +2438,116 @@ await darkCtx.close();
   check("a hover stays on its band over the band's own lifted strands", stays.length >= 3 && stays.every((t) => t.heading === t.name), stays.filter((t) => t.heading !== t.name).concat([{ tried: stays.length }]));
   const tapped = await tapOnce();
   check("a single tap on a river band selects it", tapped.spot !== null && tapped.hash === `#p${tapped.spot.id}` && tapped.heading === tapped.name, tapped);
+  // The hover rests before it previews: a pass across the bands previews none of them, the band under
+  // the pointer outlined at once, and the band the pointer stops on previewed once it rests
+  {
+    const pg = await browser.newPage({ viewport: { width: 1500, height: 1100 } });
+    pg.on("pageerror", (e) => errors.push(String(e)));
+    await pg.goto(`${base}#river`, { waitUntil: "load" });
+    await riverReady(pg);
+    await pg.click("#zoomReset");
+    await pg.evaluate(() => document.getElementById("river-area").scrollIntoView({ block: "end" }));
+    await pg.mouse.move(2, 2);
+    await pg.waitForTimeout(REST);
+    const col = await pg.evaluate(() => {
+      const a = document.getElementById("river-area").getBoundingClientRect(), x = Math.round(a.left + a.width * 0.6);
+      const on = [];
+      for (let y = Math.ceil(Math.max(a.top, 0)) + 4; y < Math.min(a.bottom, innerHeight) - 4; y += 2) {
+        const e = document.elementFromPoint(x, y);
+        if (e?.closest(".pbody")) on.push([y, e.closest(".pbar").dataset.id]);
+      }
+      return { x, top: on[0], bottom: on.at(-1), bands: new Set(on.map((o) => o[1])).size };
+    });
+    await pg.evaluate(() => {
+      window.__centres = [];
+      new MutationObserver(() => {
+        const id = document.querySelector("#river-area .pbar.is-centre")?.dataset.id ?? null;
+        if (id !== (window.__centres.at(-1) ?? null)) window.__centres.push(id);
+      }).observe(document.getElementById("river-area"), { subtree: true, attributes: true, attributeFilter: ["class"] });
+    });
+    await pg.mouse.move(col.x, col.top[0]);
+    await pg.mouse.move(col.x, col.bottom[0], { steps: 30 });
+    const passed = await pg.evaluate(() => ({ centres: [...window.__centres], pointed: [...document.querySelectorAll("#river-area .river-pointed > g use")].map((u) => u.getAttribute("href").match(/^#river-ob-(\d+)$/)?.[1]).filter(Boolean) }));
+    await pg.waitForTimeout(REST);
+    const rested = await pg.evaluate(() => document.querySelector("#river-area .pbar.is-centre")?.dataset.id ?? null);
+    check("a pass across the river's bands previews none of them, outlines the band under the pointer at once, and previews it once the pointer rests", col.bands >= 8 && passed.centres.length === 0 && passed.pointed.join() === col.bottom[1] && rested === col.bottom[1], { bands: col.bands, ...passed, end: col.bottom[1], rested });
+
+    // a thin strand is reached from the background 2 to 3 px beside it, where a press selects it
+    await pg.mouse.move(2, 2);
+    await pg.waitForTimeout(REST);
+    const beside = await pg.evaluate(() => {
+      const a = document.getElementById("river-area").getBoundingClientRect(), svg = document.querySelector("#river-area svg.priver"), inv = svg.getScreenCTM().inverse();
+      const ribbon = (c) => [...c.querySelectorAll("path")].at(-1);
+      const top = (x, y) => document.elementFromPoint(x, y);
+      for (let x = Math.ceil(a.left) + 40; x < a.right - 40; x += 11)
+        for (let y = Math.ceil(Math.max(a.top, 0)) + 10; y < Math.min(a.bottom, innerHeight) - 10; y++) {
+          const c = top(x, y)?.closest(".pconn:not(.pover)");
+          if (!c || !ribbon(c)) continue;
+          // the strand's own run at this x, at most 3 px thick, with background 2 and 3 px below it
+          let h = 1;
+          while (top(x, y + h)?.closest(".pconn") === c) h++;
+          const off = (d) => { const e = top(x, y + h - 1 + d); return e && (e.matches("svg.priver") || e.matches(".phit use")); };
+          const fill = (d) => ribbon(c).isPointInFill(new DOMPoint(x, y + h - 1 + d).matrixTransform(inv));
+          if (h <= 3 && off(2) && off(3) && !fill(2) && !fill(3)) return { id: c.dataset.id, at: [x, y + h + 2], thick: h };
+          y += h;
+        }
+      return null;
+    });
+    if (beside) {
+      await pg.mouse.move(beside.at[0] - 12, beside.at[1]);
+      await pg.mouse.move(...beside.at, { steps: 3 });
+      await pg.waitForTimeout(REST);
+      beside.pointed = await pg.evaluate(() => document.querySelector("#river-area .river-pointed > g use")?.getAttribute("href").match(/^#river-r-(\d+)$/)?.[1] ?? null);
+      await pg.mouse.click(...beside.at);
+      await pg.waitForTimeout(150);
+      beside.hash = hash(pg);
+    }
+    check("a thin strand is reached from 2 to 3 px beside it: outlined, and selected by a press", beside !== null && beside.pointed === beside.id && beside.hash === `#r${beside.id}`, beside);
+
+    // a hovered strand previews in the panel, as its selection would read
+    await pg.evaluate(() => (location.hash = ""));
+    await pg.mouse.move(2, 2);
+    await pg.waitForTimeout(REST);
+    const strandAt = await pg.evaluate(() => {
+      const a = document.getElementById("river-area").getBoundingClientRect();
+      for (let x = Math.ceil(a.left) + 40; x < a.right - 40; x += 7)
+        for (let y = Math.ceil(Math.max(a.top, 0)) + 10; y < Math.min(a.bottom, innerHeight) - 10; y += 2) {
+          const c = document.elementFromPoint(x, y)?.closest(".pconn:not(.pover)");
+          if (!c) continue;
+          const body = document.elementsFromPoint(x, y).find((n) => n.closest(".pbody"))?.closest(".pbar")?.dataset.id;
+          if (body !== c.dataset.source && body !== c.dataset.target) return { id: c.dataset.id, at: [x, y] };
+        }
+      return null;
+    });
+    const rest = await pg.textContent("#panel h2");
+    let strandPanel = null;
+    if (strandAt) {
+      await pg.mouse.move(...strandAt.at, { steps: 3 });
+      await pg.waitForTimeout(REST);
+      const hovered = await pg.textContent("#panel h2");
+      await pg.mouse.click(...strandAt.at);
+      await pg.waitForTimeout(150);
+      strandPanel = { ...strandAt, rest, hovered, selected: await pg.textContent("#panel h2"), hash: hash(pg) };
+    }
+    check("a hovered strand previews in the panel as its selection reads", strandPanel !== null && strandPanel.hash === `#r${strandPanel.id}` && strandPanel.hovered === strandPanel.selected && strandPanel.hovered !== strandPanel.rest, strandPanel);
+
+    // with a selection, a hover previews in the panel, and leaving the map gives the selection's panel
+    // back, scrolled where it was
+    const [sx, sy] = await bandPoint(pg, 7);
+    await pg.mouse.click(sx, sy);
+    await pg.waitForTimeout(150);
+    const scrolled = await pg.evaluate(() => { const p = document.getElementById("panel"); p.scrollTop = 120; return p.scrollTop; });
+    const other = data.paradigms.find((p) => p.id === 10);
+    await pg.mouse.move(...(await bandPoint(pg, 10)), { steps: 4 });
+    await pg.waitForTimeout(REST);
+    const over = await pg.textContent("#panel h2");
+    await pg.mouse.move(2, 2);
+    await pg.waitForTimeout(REST);
+    const back = { heading: await pg.textContent("#panel h2"), scroll: await pg.evaluate(() => document.getElementById("panel").scrollTop), hash: hash(pg) };
+    const name7 = data.paradigms.find((p) => p.id === 7).name;
+    check("with a band selected, a hover previews in the panel, and leaving the river gives back the selection's panel where it was scrolled", over === other.name && back.heading === name7 && back.hash === "#p7" && scrolled > 0 && back.scroll === scrolled, { over, want: other.name, back, scrolled });
+    await pg.close();
+  }
   // the mouse lights the band as it arrives, so it presses at a point where the band stays on top
   {
     const c = await browser.newContext({ viewport: { width: 1500, height: 1100 } });
@@ -3117,6 +3239,8 @@ await darkCtx.close();
     const after = await boxesOf(lp);
     const borders = await lp.evaluate((ids) => ids.map((id) => getComputedStyle(document.querySelector(`#lifecycles-area .lc-panel[data-id="${id}"]`)).borderTopColor), [withWorks, other, rest]);
     await lp.mouse.move(2, 2);
+    // the hover's preview in the reading panel gives way to the selection's
+    await lp.waitForTimeout(REST);
     const sel = await selectedIds(lp);
     const changed = moved(before, after);
     return [hash(lp) === `#lifecycles/p${withWorks}` && (await lp.textContent("#panel h2")) === nameOf(withWorks) && after.n === before.n && changed.length === 0 && sel.join() === String(withWorks) && borders[0] === borders[1] && borders[0] !== borders[2], { hash: hash(lp), panels: [before.n, after.n], changed: changed.slice(0, 3).map((id) => [before.at[id], after.at[id]]), sel, borders }];
@@ -3716,6 +3840,7 @@ await darkCtx.close();
     const named = [];
     for (let i = 1; i < 8; i++) {
       await rp.mouse.move(box.x + box.width * 0.6, box.y + (box.height * i) / 8);
+      await rp.waitForTimeout(REST);
       named.push(await rp.textContent("#panel h2"));
     }
     const hidden = await width();

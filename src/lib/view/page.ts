@@ -1,5 +1,5 @@
 // The page: select a paradigm to light its lineage and read about it in the panel; select an
-// influence to read about it. Hover previews when nothing is selected. The views in
+// influence to read about it. A hover on the map previews in the panel, over a selection too. The views in
 // the registry share the state; each is made the first time it is shown, by the URL or its tab.
 // Categories hide, search fades non-matches, each view zooms, and the hash deep-links the view
 // and the selection.
@@ -15,7 +15,7 @@ import type { NearPeak } from "../generative";
 import { computeHighlight } from "./highlight";
 import { parseSelection, sameSelection, type Selected } from "./selection";
 import type { DisplayState, Drawing, ViewContext, ViewData, ZoomControl } from "./types";
-import { announcer, wireDetailButtons, type MapHandlers } from "./interact";
+import { announcer, wireDetailButtons, type MapHandlers, type Target } from "./interact";
 import { openView } from "./lazy";
 import { wireTheme } from "./theme";
 import { VIEWS, viewSpec, type ViewKind } from "./registry";
@@ -55,6 +55,21 @@ let hovered: number | null = null;
 let hoveredInfluence: number | null = null;
 let hoveredPerson: number | null = null;
 let hoveredWork: number | null = null;
+// What the map reported as hovered, which the panel previews (a hover from the panel's own buttons
+// lights the map and leaves the panel as it is)
+let mapHover: Target = null;
+// The panel previews a hover at once with nothing selected, or once the view says the pointer rests
+// on it; over a selection, a hover a view reports as the pointer passes waits PANEL_REST ms, so the
+// selection's panel does not flicker while the pointer crosses the map on its way to the panel
+const PANEL_REST = 120;
+let panelTimer = 0;
+// Over a selection the panel previews only a hover the pointer moved into, on the view's own surface: a
+// page scrolled to bring a selection into sight, or a view drawn, slides marks under a still pointer,
+// which is no reader's choice
+let pointerMoved = -Infinity;
+addEventListener("pointermove", (e) => {
+  if (document.getElementById(viewSpec(views.current).surface.id)?.contains(e.target as Node)) pointerMoved = performance.now();
+}, { passive: true });
 // The year pointed at on the river's axis, and the one a press keeps, each with the programmes near
 // their peak then (which the river SVG carries); the pointed one wins
 let hoveredYear: number | null = null;
@@ -88,6 +103,8 @@ const views = wireViewSwitch(
     hoveredInfluence = null;
     hoveredPerson = null;
     hoveredWork = null;
+    mapHover = null;
+    clearTimeout(panelTimer);
     hoveredYear = null;
     hoveredRows = [];
     pinnedYear = null;
@@ -146,19 +163,32 @@ function clearAction(): HTMLElement {
   return actions;
 }
 
-// Rebuilds the panel. A hover preview leaves the panel alone while the keyboard is in
-// it; a selection made from inside the panel moves focus to the new heading.
+// Rebuilds the panel: a map's hover previewed, else the selection, else the year shown, else the
+// view's own text. A hover preview leaves the panel alone while the keyboard is in it; a selection
+// made from inside the panel moves focus to the new heading. The selection's panel, when a preview
+// replaces it, comes back scrolled where it was
+let showing: string | null = null;
+let selectionScroll = 0;
 function renderPanel(reason: "hover" | "select"): void {
   const focusInside = panel.contains(document.activeElement);
   // (only a keyboard's focus holds the panel: a press on its buttons leaves a focus too)
   if (reason === "hover" && focusInside && document.activeElement?.matches(":focus-visible")) return;
+  const selectionKey = selected ? `${selected.kind}:${selected.id}` : null;
+  // a hover of the selection itself shows the selection's panel
+  const preview = mapHover && !(selected && mapHover.kind === selected.kind && mapHover.id === selected.id) ? mapHover : null;
+  const next = preview ? `hover:${preview.kind}:${preview.id}` : selectionKey;
+  if (reason === "hover" && next !== null && next === showing) return;
+  if (selectionKey !== null && showing === selectionKey && next !== selectionKey) selectionScroll = panel.scrollTop;
+  const restore = reason === "hover" && selectionKey !== null && next === selectionKey && showing !== selectionKey;
+  showing = next;
   panel.replaceChildren();
-  if (selected?.kind === "paradigm") panel.append(paradigmDetails(ctx, paradigms.get(selected.id)!), clearAction());
+  if (preview?.kind === "paradigm") panel.append(paradigmDetails(ctx, paradigms.get(preview.id)!));
+  else if (preview?.kind === "relationship") panel.append(relationshipDetails(ctx, relationships.get(preview.id)!));
+  else if (preview?.kind === "person") panel.append(personDetails(ctx, people.get(preview.id)!));
+  else if (preview?.kind === "work") panel.append(paradigmDetails(ctx, paradigms.get(data.works.find((w) => w.id === preview!.id)!.anchorId)!));
+  else if (selected?.kind === "paradigm") panel.append(paradigmDetails(ctx, paradigms.get(selected.id)!), clearAction());
   else if (selected?.kind === "relationship") panel.append(relationshipDetails(ctx, relationships.get(selected.id)!), clearAction());
   else if (selected?.kind === "person") panel.append(personDetails(ctx, people.get(selected.id)!), clearAction());
-  else if (hovered !== null) panel.append(paradigmDetails(ctx, paradigms.get(hovered)!));
-  else if (hoveredPerson !== null) panel.append(personDetails(ctx, people.get(hoveredPerson)!));
-  else if (hoveredWork !== null) panel.append(paradigmDetails(ctx, paradigms.get(data.works.find((w) => w.id === hoveredWork)!.anchorId)!));
   else if (yearOn() !== null) {
     panel.append(yearDetails(ctx, yearOn()!, yearRows()!));
     if (pinnedYear !== null) {
@@ -167,6 +197,9 @@ function renderPanel(reason: "hover" | "select"): void {
       panel.append(actions);
     }
   } else panel.append(emptyPanel(ctx, views.current));
+  // a preview opens at its top
+  if (restore) panel.scrollTop = selectionScroll;
+  else if (preview) panel.scrollTop = 0;
   if (reason === "select" && focusInside) {
     const heading = panel.querySelector<HTMLElement>("h2");
     if (heading) {
@@ -212,17 +245,31 @@ function onFilter(): void {
     const r = relationships.get(hoveredInfluence)!;
     if (!filters.matches(paradigms.get(r.sourceId)!) || !filters.matches(paradigms.get(r.targetId)!)) hoveredInfluence = null;
   }
-  if (!selected) renderPanel("hover");
+  // a preview the filter leaves out goes
+  const dropped = (mapHover?.kind === "paradigm" && hovered === null) || (mapHover?.kind === "relationship" && hoveredInfluence === null);
+  if (dropped) mapHover = null;
+  if (!selected || dropped) renderPanel("hover");
   apply();
 }
 
+// what is hovered, on the map or in the panel
+function setHover(t: Target): void {
+  hovered = t?.kind === "paradigm" ? t.id : null;
+  hoveredInfluence = t?.kind === "relationship" ? t.id : null;
+  hoveredPerson = t?.kind === "person" ? t.id : null;
+  hoveredWork = t?.kind === "work" ? t.id : null;
+}
 const handlers: MapHandlers = {
-  onHover: (t) => {
-    hovered = t?.kind === "paradigm" ? t.id : null;
-    hoveredInfluence = t?.kind === "relationship" ? t.id : null;
-    hoveredPerson = t?.kind === "person" ? t.id : null;
-    hoveredWork = t?.kind === "work" ? t.id : null;
-    if (!selected) renderPanel("hover");
+  onHover: (t, settled = false) => {
+    setHover(t);
+    clearTimeout(panelTimer);
+    const shown = selected && t !== null && performance.now() - pointerMoved > 500 ? null : t;
+    const preview = () => {
+      mapHover = shown;
+      renderPanel("hover");
+    };
+    if (settled || !selected || shown === null) preview();
+    else panelTimer = window.setTimeout(preview, PANEL_REST);
     apply();
   },
   // a press anywhere on the map lets go of a kept year: on a band or a strand by selecting it, on the
@@ -268,12 +315,13 @@ wireDetailButtons(
     apply();
   },
   // a person's name in a selection's panel, while the river or the Lifecycles view is shown, is a hover of that person (the
-  // river draws their path, the Lifecycles view ticks their panels); with nothing selected the panel is itself a hover's preview, which this would redraw under the pointer
+  // river draws their path, the Lifecycles view ticks their panels), which lights the map and leaves the panel as it is
   (token) => {
     const person = token === null ? null : parseSelection(ctx, token);
     if (person && (!selected || views.current !== "river" && views.current !== "lifecycles")) return;
     if (!person && hoveredPerson === null) return;
-    handlers.onHover(person);
+    setHover(person);
+    apply();
   },
 );
 wireCategoryButtons(document.querySelectorAll<HTMLButtonElement>(".categories button"), filters, onFilter);

@@ -11,7 +11,8 @@ import type { Selected } from "./selection";
 export type Target = Selected | { kind: "work"; id: number };
 
 export interface MapHandlers {
-  onHover: (target: Target) => void;
+  // `settled`: reported only once the pointer has come to rest on it (the river), or by the keyboard
+  onHover: (target: Target, settled?: boolean) => void;
   // `keep`: a selection that is already made stays (a press on one of its works)
   onActivate: (target: Selected, keep?: boolean) => void;
   // the river's year axis: the year pointed at (null on leaving) with the programmes near their peak
@@ -27,10 +28,11 @@ export interface YearReport {
   hover?: boolean;
 }
 
-// A strand lifted over the bands (the river's `plift`) hands a point that lies on one of its own
-// bands to that band, so a press or hover meant for a band reaches it; elsewhere it is the strand
+// A strand hands a point that lies on one of its own bands to that band, lifted over the bands (the
+// river's `plift`) or at rest, where it joins them, so a press or hover meant for a band reaches it
+// whether or not the band's hover has lifted its strands yet; elsewhere it is the strand
 function ownBand(conn: SVGElement, at?: { clientX: number; clientY: number }): number | null {
-  if (!at || !conn.closest(".plift")) return null;
+  if (!at) return null;
   const bar = document.elementsFromPoint(at.clientX, at.clientY).find((n) => n.closest(".pbody"))?.closest<SVGGElement>(".pbar");
   return bar && (bar.dataset.id === conn.dataset.source || bar.dataset.id === conn.dataset.target) ? Number(bar.dataset.id) : null;
 }
@@ -54,7 +56,13 @@ function nearBand(e: Element, at?: { clientX: number; clientY: number }): number
     for (const y of [at.clientY - d, at.clientY + d]) {
       // any of a band's marks counts (its body, its thread, a halo's core), never its works' group, also
       // beneath a strand or a work's line over it (as bandUnderLine gives a point on one to the band);
-      // anything else on top, the background or the page's own head, ends the look
+      // anything else on top, the background or the page's own head, ends the look. The topmost
+      // element alone settles most points, and costs a fraction of the whole stack's hit test
+      const top = document.elementFromPoint(at.clientX, y);
+      if (!top) continue;
+      const bar = top.closest<SVGGElement>(".pbar:not(.pworks)");
+      if (bar) return Number(bar.dataset.id);
+      if (!top.closest(".pconn, .pwork, .pwork-links, .pworks")) continue;
       for (const el of document.elementsFromPoint(at.clientX, y)) {
         const bar = el.closest<SVGGElement>(".pbar:not(.pworks)");
         if (bar) return Number(bar.dataset.id);
@@ -76,6 +84,8 @@ function targetOf(t: EventTarget | null, at?: { clientX: number; clientY: number
   // a person's move on the river, its line or a dot, is the person
   const move = e?.closest<SVGElement>(".pmove-hit, .pmove, .pmove-dot");
   if (move) return { kind: "person", id: Number(move.dataset.person) };
+  // a strand's hit area beside it (the river's `phit`) is the strand
+  if (e?.matches(".phit use")) return { kind: "relationship", id: Number((e as SVGElement).dataset.id) };
   const bar = e?.closest<SVGGElement>(".pbar");
   if (bar) return { kind: "paradigm", id: Number(bar.dataset.id) };
   const conn = e?.closest<SVGGElement>(".pconn");
@@ -99,68 +109,78 @@ function selectionOf(t: EventTarget | null, at?: { clientX: number; clientY: num
   return { kind: "paradigm", id: Number(anchor) };
 }
 
-// `root` holds the SVGs a view draws; a press outside them activates nothing
-export function wireMap(root: HTMLElement, h: MapHandlers): void {
-  // what the pointer rests on, which the hover returns to when the focus leaves a mark (a press
-  // elsewhere moves the focus; clearing the hover then would let a lifted strand drop back
-  // beneath the bands between the press and the release)
+// `root` holds the SVGs a view draws; a press outside them activates nothing. `outline` marks what the
+// pointer is on, at once
+export function wireMap(root: HTMLElement, h: MapHandlers, outline?: (t: Target) => void): void {
+  // What the pointer is on (`pointed`) is outlined at once (`outline`). The hover it
+  // previews (`shown`, reported through onHover), which redraws the whole river, follows only once the
+  // pointer rests: REST ms after it last moved SETTLE px or more, or after what lies under it changed.
+  // A pass across bands on the way to another previews none of them, and the preview never runs behind
+  // the pointer. The keyboard's focus previews at once
+  const REST = 120;
+  const SETTLE = 4;
   let pointed: Target = null;
+  let shown: Target = null;
   // A touch has no hover, and a focus a press gave (no focus ring) previews nothing: between a
   // tap's mousedown and mouseup, a hover would light the mark, lift its strands over the point
   // pressed in the river and send the click to their common ancestor, selecting nothing
   const previews = (e: Event) => (e.type.startsWith("focus") ? (e.target as Element).matches(":focus-visible") : (e as PointerEvent).pointerType !== "touch");
-  // the hover last reported, so a repeat of it is not reported again
-  let shown: Target = null;
-  const hover = (t: Target) => {
-    clearTimeout(clearing);
+  let resting = 0;
+  // reports a hover, never a repeat of the one shown
+  const report = (t: Target) => {
+    clearTimeout(resting);
     if (sameTarget(t, shown)) return;
     shown = t;
-    h.onHover(t);
+    h.onHover(t, true);
   };
-  // Leaving a mark for the gap between marks clears the hover only after CLEAR_DELAY, so a sweep
-  // across bands passes from one to the next without falling back to rest in each gutter
-  let clearing = 0;
-  const CLEAR_DELAY = 100;
-  const enter = (e: Event) => {
-    if (!previews(e)) return;
-    const t = targetOf(e.target, e instanceof MouseEvent ? e : undefined);
-    if (e.type === "pointerover") pointed = t;
-    if (t) hover(t);
+  const settle = () => {
+    clearTimeout(resting);
+    resting = window.setTimeout(() => report(pointed), REST);
   };
-  // Leaving a mark for anything that is not a mark clears the hover, as does leaving the map's
-  // background, where a band's reach can have given the hover, for anything outside it
-  const leave = (e: Event & { relatedTarget?: EventTarget | null }) => {
-    if (e.type === "pointerout" && !previews(e)) return;
-    const fromReach = e.type === "pointerout" && e.target instanceof SVGSVGElement && shown !== null && !e.target.contains(e.relatedTarget as Node | null);
-    if ((!targetOf(e.target) && !fromReach) || targetOf(e.relatedTarget ?? null)) return;
-    if (e.type === "pointerout") pointed = null;
-    if (e.type === "focusout") return hover(pointed);
-    clearTimeout(clearing);
-    clearing = window.setTimeout(() => hover(null), CLEAR_DELAY);
+  const point = (t: Target) => {
+    if (sameTarget(t, pointed)) return;
+    pointed = t;
+    outline?.(t);
+    settle();
   };
-  // along a lifted strand the pointer passes on and off its own bands without leaving the element,
-  // and over the background it passes in and out of a band's reach, so the hover is read again
-  // there, once a frame, and follows what a press would select
+  root.addEventListener("pointerover", (e) => {
+    if (previews(e)) point(targetOf(e.target, e));
+  });
+  // leaving the map for anything outside it leaves nothing pointed at; within it, the pointerover
+  // that follows says what is
+  root.addEventListener("pointerout", (e) => {
+    if (previews(e) && !root.contains(e.relatedTarget as Node | null)) point(null);
+  });
+  root.addEventListener("focusin", (e) => {
+    if (previews(e)) report(targetOf(e.target));
+  });
+  // a mark's focus given up for anything that is not a mark hands the hover back to the pointer (a
+  // press elsewhere moves the focus; clearing the hover then would let a lifted strand drop back
+  // beneath the bands between the press and the release)
+  root.addEventListener("focusout", (e) => {
+    if (targetOf(e.target) && !targetOf(e.relatedTarget)) report(pointed);
+  });
+  // Each move SETTLE px or more from where the pointer last settled starts the rest again. Along a
+  // strand the pointer passes on and off its own bands without leaving the element, and over the
+  // background it passes in and out of a band's reach, so what it is on is read again there, once a
+  // frame, at the latest move, and follows what a press would select
+  let anchor: [number, number] | null = null;
   let frame = 0;
+  let latest: PointerEvent | null = null;
   root.addEventListener("pointermove", (e) => {
+    if (!previews(e)) return;
+    if (!anchor || Math.hypot(e.clientX - anchor[0], e.clientY - anchor[1]) >= SETTLE) {
+      anchor = [e.clientX, e.clientY];
+      settle();
+    }
     const el = e.target as Element;
-    if (frame || !previews(e) || !(el.closest(".plift .pconn") || el instanceof SVGSVGElement)) return;
-    frame = requestAnimationFrame(() => {
+    if (!(el.closest(".pconn") || el instanceof SVGSVGElement)) return;
+    latest = e;
+    frame ||= requestAnimationFrame(() => {
       frame = 0;
-      const t = targetOf(e.target, e);
-      if (sameTarget(t, pointed)) return;
-      pointed = t;
-      if (t) hover(t);
-      else {
-        clearTimeout(clearing);
-        clearing = window.setTimeout(() => hover(null), CLEAR_DELAY);
-      }
+      if (latest) point(targetOf(latest.target, latest));
     });
   });
-  root.addEventListener("pointerover", enter);
-  root.addEventListener("pointerout", leave);
-  root.addEventListener("focusin", enter);
-  root.addEventListener("focusout", leave);
   // A press activates what it went down on: the click's own target is where the button came up,
   // which a hand moving a pixel off a thin band, or a line the hover drew under the still pointer,
   // can change (the click then goes to the background and would clear the selection). A press that

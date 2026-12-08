@@ -191,7 +191,9 @@ export function applyMarks(marks: Iterable<readonly [number, Element]>, h: Highl
   for (const [id, node] of marks) {
     const s = h.paradigms.get(id);
     if (!s) continue;
-    (node as HTMLElement | SVGElement).style.setProperty("--o", String(s.opacity));
+    // written only when it changes, so an apply touches only what moved
+    const style = (node as HTMLElement | SVGElement).style, o = String(s.opacity);
+    if (style.getPropertyValue("--o") !== o) style.setProperty("--o", o);
     node.classList.toggle("is-hidden", s.hidden);
     node.classList.toggle("is-focus", s.focus);
     node.classList.toggle("is-lit", s.lit);
