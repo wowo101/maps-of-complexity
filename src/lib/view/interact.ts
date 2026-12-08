@@ -11,8 +11,9 @@ import type { Selected } from "./selection";
 export type Target = Selected | { kind: "work"; id: number };
 
 export interface MapHandlers {
-  // `settled`: reported only once the pointer has come to rest on it (the river), or by the keyboard
-  onHover: (target: Target, settled?: boolean) => void;
+  // `how`: reported once the pointer has come to rest on it (`rest`, the river) or by the keyboard's
+  // focus (`key`); nothing, as the pointer passes
+  onHover: (target: Target, how?: "rest" | "key") => void;
   // `keep`: a selection that is already made stays (a press on one of its works)
   onActivate: (target: Selected, keep?: boolean) => void;
   // the river's year axis: the year pointed at (null on leaving) with the programmes near their peak
@@ -28,12 +29,15 @@ export interface YearReport {
   hover?: boolean;
 }
 
+// the band whose body lies at a point, beneath whatever is over it
+const bodyAt = (at: { clientX: number; clientY: number }) => document.elementsFromPoint(at.clientX, at.clientY).find((n) => n.closest(".pbody"))?.closest<SVGGElement>(".pbar");
+
 // A strand hands a point that lies on one of its own bands to that band, lifted over the bands (the
 // river's `plift`) or at rest, where it joins them, so a press or hover meant for a band reaches it
 // whether or not the band's hover has lifted its strands yet; elsewhere it is the strand
 function ownBand(conn: SVGElement, at?: { clientX: number; clientY: number }): number | null {
   if (!at) return null;
-  const bar = document.elementsFromPoint(at.clientX, at.clientY).find((n) => n.closest(".pbody"))?.closest<SVGGElement>(".pbar");
+  const bar = bodyAt(at);
   return bar && (bar.dataset.id === conn.dataset.source || bar.dataset.id === conn.dataset.target) ? Number(bar.dataset.id) : null;
 }
 
@@ -41,7 +45,7 @@ function ownBand(conn: SVGElement, at?: { clientX: number; clientY: number }): n
 // a press or hover there means the band beneath, the line keeping the gaps between bands
 function bandUnderLine(e: Element, at?: { clientX: number; clientY: number }): number | null {
   if (!at || !e.matches(".pwork-hit")) return null;
-  const bar = document.elementsFromPoint(at.clientX, at.clientY).find((n) => n.closest(".pbody"))?.closest<SVGGElement>(".pbar");
+  const bar = bodyAt(at);
   return bar ? Number(bar.dataset.id) : null;
 }
 
@@ -50,6 +54,13 @@ function bandUnderLine(e: Element, at?: { clientX: number; clientY: number }): n
 // background. In the fitted river a quarter of the area between its outer bands is gap and a tenth of the bands
 // are 4 px or less, measured on 2026-10-23 (WORK/river/interaction-audit.md)
 const SNAP = 6;
+// an element at a point a band's reach looks at: a band's mark (its id), a strand or a work, which a band
+// can lie beneath ("under"), or anything else, which ends the look (null)
+function reach(el: Element): number | "under" | null {
+  const bar = el.closest<SVGGElement>(".pbar:not(.pworks)");
+  if (bar) return Number(bar.dataset.id);
+  return el.closest(".pconn, .pwork, .pwork-links, .pworks") ? "under" : null;
+}
 function nearBand(e: Element, at?: { clientX: number; clientY: number }): number | null {
   if (!at || !(e instanceof SVGSVGElement)) return null;
   for (let d = 1; d <= SNAP; d++)
@@ -58,15 +69,13 @@ function nearBand(e: Element, at?: { clientX: number; clientY: number }): number
       // beneath a strand or a work's line over it (as bandUnderLine gives a point on one to the band);
       // anything else on top, the background or the page's own head, ends the look. The topmost
       // element alone settles most points, and costs a fraction of the whole stack's hit test
-      const top = document.elementFromPoint(at.clientX, y);
-      if (!top) continue;
-      const bar = top.closest<SVGGElement>(".pbar:not(.pworks)");
-      if (bar) return Number(bar.dataset.id);
-      if (!top.closest(".pconn, .pwork, .pwork-links, .pworks")) continue;
+      const top = document.elementFromPoint(at.clientX, y), first = top && reach(top);
+      if (typeof first === "number") return first;
+      if (first !== "under") continue;
       for (const el of document.elementsFromPoint(at.clientX, y)) {
-        const bar = el.closest<SVGGElement>(".pbar:not(.pworks)");
-        if (bar) return Number(bar.dataset.id);
-        if (!el.closest(".pconn, .pwork, .pwork-links, .pworks")) break;
+        const r = reach(el);
+        if (typeof r === "number") return r;
+        if (r !== "under") break;
       }
     }
   return null;
@@ -127,15 +136,18 @@ export function wireMap(root: HTMLElement, h: MapHandlers, outline?: (t: Target)
   const previews = (e: Event) => (e.type.startsWith("focus") ? (e.target as Element).matches(":focus-visible") : (e as PointerEvent).pointerType !== "touch");
   let resting = 0;
   // reports a hover, never a repeat of the one shown
-  const report = (t: Target) => {
+  const report = (t: Target, how: "rest" | "key" = "rest") => {
     clearTimeout(resting);
     if (sameTarget(t, shown)) return;
     shown = t;
-    h.onHover(t, true);
+    h.onHover(t, how);
   };
+  // (a map hidden since, by a switch of view, reports nothing)
   const settle = () => {
     clearTimeout(resting);
-    resting = window.setTimeout(() => report(pointed), REST);
+    resting = window.setTimeout(() => {
+      if (root.getClientRects().length) report(pointed);
+    }, REST);
   };
   const point = (t: Target) => {
     if (sameTarget(t, pointed)) return;
@@ -149,10 +161,14 @@ export function wireMap(root: HTMLElement, h: MapHandlers, outline?: (t: Target)
   // leaving the map for anything outside it leaves nothing pointed at; within it, the pointerover
   // that follows says what is
   root.addEventListener("pointerout", (e) => {
-    if (previews(e) && !root.contains(e.relatedTarget as Node | null)) point(null);
+    if (!previews(e) || root.contains(e.relatedTarget as Node | null)) return;
+    cancelAnimationFrame(frame);
+    frame = 0;
+    latest = null;
+    point(null);
   });
   root.addEventListener("focusin", (e) => {
-    if (previews(e)) report(targetOf(e.target));
+    if (previews(e)) report(targetOf(e.target), "key");
   });
   // a mark's focus given up for anything that is not a mark hands the hover back to the pointer (a
   // press elsewhere moves the focus; clearing the hover then would let a lifted strand drop back

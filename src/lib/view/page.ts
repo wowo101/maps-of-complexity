@@ -113,7 +113,8 @@ const views = wireViewSwitch(
     open(view);
     fit.setAttribute("aria-label", viewSpec(view).fitLabel);
     showZoom();
-    if (!selected) renderPanel("select");
+    // (a selection's panel comes back from a preview the switch ended)
+    renderPanel(selected ? "hover" : "select");
     showHiddenCount();
     apply();
     // a view already made brings the selection into sight; one made now does on arrival
@@ -216,6 +217,10 @@ function renderPanel(reason: "hover" | "select"): void {
 function select(next: Selected, opts: { announce?: boolean; write?: boolean; reveal?: boolean } = {}): void {
   if (sameSelection(next, selected)) return;
   selected = next;
+  // a preview of something else, or one still to come, gives way to the new selection's panel, which opens at its top
+  clearTimeout(panelTimer);
+  if (!(mapHover && next && mapHover.kind === next.kind && mapHover.id === next.id)) mapHover = null;
+  selectionScroll = 0;
   // a selection lets go of a kept year
   if (next) {
     pinnedYear = null;
@@ -223,6 +228,7 @@ function select(next: Selected, opts: { announce?: boolean; write?: boolean; rev
   }
   if (opts.write !== false) writeHash(ctx, views.current, next);
   renderPanel("select");
+  panel.scrollTop = 0;
   apply();
   if (opts.reveal !== false) drawings[views.current]?.reveal?.(next);
   if (opts.announce === false) return;
@@ -246,7 +252,8 @@ function onFilter(): void {
     if (!filters.matches(paradigms.get(r.sourceId)!) || !filters.matches(paradigms.get(r.targetId)!)) hoveredInfluence = null;
   }
   // a preview the filter leaves out goes
-  const dropped = (mapHover?.kind === "paradigm" && hovered === null) || (mapHover?.kind === "relationship" && hoveredInfluence === null);
+  const r = mapHover?.kind === "relationship" ? relationships.get(mapHover.id)! : null;
+  const dropped = (mapHover?.kind === "paradigm" && !filters.matches(paradigms.get(mapHover.id)!)) || (r !== null && (!filters.matches(paradigms.get(r.sourceId)!) || !filters.matches(paradigms.get(r.targetId)!)));
   if (dropped) mapHover = null;
   if (!selected || dropped) renderPanel("hover");
   apply();
@@ -260,15 +267,15 @@ function setHover(t: Target): void {
   hoveredWork = t?.kind === "work" ? t.id : null;
 }
 const handlers: MapHandlers = {
-  onHover: (t, settled = false) => {
+  onHover: (t, how) => {
     setHover(t);
     clearTimeout(panelTimer);
-    const shown = selected && t !== null && performance.now() - pointerMoved > 500 ? null : t;
+    const shown = selected && t !== null && how !== "key" && performance.now() - pointerMoved > 500 ? null : t;
     const preview = () => {
       mapHover = shown;
       renderPanel("hover");
     };
-    if (settled || !selected || shown === null) preview();
+    if (how || !selected || shown === null) preview();
     else panelTimer = window.setTimeout(preview, PANEL_REST);
     apply();
   },

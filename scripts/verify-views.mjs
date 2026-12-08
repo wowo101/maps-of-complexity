@@ -2467,7 +2467,7 @@ await darkCtx.close();
     });
     await pg.mouse.move(col.x, col.top[0]);
     await pg.mouse.move(col.x, col.bottom[0], { steps: 30 });
-    const passed = await pg.evaluate(() => ({ centres: [...window.__centres], pointed: [...document.querySelectorAll("#river-area .river-pointed > g use")].map((u) => u.getAttribute("href").match(/^#river-ob-(\d+)$/)?.[1]).filter(Boolean) }));
+    const passed = await pg.evaluate(() => ({ centres: [...window.__centres], pointed: [...document.querySelectorAll('#river-area .river-pointed > g[data-kind="paradigm"]')].map((g) => g.dataset.id) }));
     await pg.waitForTimeout(REST);
     const rested = await pg.evaluate(() => document.querySelector("#river-area .pbar.is-centre")?.dataset.id ?? null);
     check("a pass across the river's bands previews none of them, outlines the band under the pointer at once, and previews it once the pointer rests", col.bands >= 8 && passed.centres.length === 0 && passed.pointed.join() === col.bottom[1] && rested === col.bottom[1], { bands: col.bands, ...passed, end: col.bottom[1], rested });
@@ -2497,7 +2497,7 @@ await darkCtx.close();
       await pg.mouse.move(beside.at[0] - 12, beside.at[1]);
       await pg.mouse.move(...beside.at, { steps: 3 });
       await pg.waitForTimeout(REST);
-      beside.pointed = await pg.evaluate(() => document.querySelector("#river-area .river-pointed > g use")?.getAttribute("href").match(/^#river-r-(\d+)$/)?.[1] ?? null);
+      beside.pointed = await pg.evaluate(() => document.querySelector('#river-area .river-pointed > g[data-kind="relationship"]')?.dataset.id ?? null);
       await pg.mouse.click(...beside.at);
       await pg.waitForTimeout(150);
       beside.hash = hash(pg);
@@ -2546,6 +2546,17 @@ await darkCtx.close();
     const back = { heading: await pg.textContent("#panel h2"), scroll: await pg.evaluate(() => document.getElementById("panel").scrollTop), hash: hash(pg) };
     const name7 = data.paradigms.find((p) => p.id === 7).name;
     check("with a band selected, a hover previews in the panel, and leaving the river gives back the selection's panel where it was scrolled", over === other.name && back.heading === name7 && back.hash === "#p7" && scrolled > 0 && back.scroll === scrolled, { over, want: other.name, back, scrolled });
+    // a press made while another band's preview shows, before the hover rests, opens the pressed band's
+    // panel at once, at its top
+    await pg.evaluate(() => (document.getElementById("panel").scrollTop = 120));
+    await pg.mouse.move(...(await bandPoint(pg, 10)), { steps: 4 });
+    await pg.waitForTimeout(REST);
+    const [qx, qy] = await bandPoint(pg, 12);
+    await pg.mouse.move(qx, qy, { steps: 2 });
+    await pg.mouse.click(qx, qy);
+    const pressed = { heading: await pg.textContent("#panel h2"), scroll: await pg.evaluate(() => document.getElementById("panel").scrollTop), hash: hash(pg) };
+    const name12 = data.paradigms.find((p) => p.id === 12).name;
+    check("a press before the hover rests opens the pressed band's panel at once, at its top", pressed.hash === "#p12" && pressed.heading === name12 && pressed.scroll === 0, { ...pressed, want: name12 });
     await pg.close();
   }
   // the mouse lights the band as it arrives, so it presses at a point where the band stays on top

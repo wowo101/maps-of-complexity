@@ -70,7 +70,7 @@
    a strand's ribbon drawn again in an SVG of its own over the river (river.ts), in a layer of its own, so
    the outline redraws only itself and the river stays as it was */
 .map .river svg.river-pointed { position: absolute; margin: 0; pointer-events: none; overflow: visible; will-change: transform; }
-.river-pointed g use { fill: none; stroke: var(--fg); }
+.river-pointed > g { stroke: var(--fg); }
 /* the decade lines take no pointer, so a press beside a band reaches it */
 .priver .paxis { pointer-events: none; }
 .priver .paxis line { stroke: var(--fg); stroke-opacity: 0.06; }

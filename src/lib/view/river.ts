@@ -176,15 +176,20 @@ export function applyRiver(svg: SVGSVGElement, h: Highlight): void {
 }
 
 // What the pointer is on, outlined in an SVG of its own laid over the river at its size: a band's body
-// (its outline and windows) or a strand's ribbon, 1.5 px on screen outside the shape (a stroke twice
-// that, masked by the shape's fill, so the seams between a body's pieces show no line). It follows the
-// river's size as it zooms and comes back after a new drawing replaces the area's content
-function pointerOutline(area: HTMLElement, getSvg: () => SVGSVGElement | null): (t: Target) => void {
+// (its outline and windows) or a strand's ribbon, copied without their fills, 1.5 px on screen outside
+// the shape (a stroke twice that, masked by the shape, so the seams between a body's pieces show no
+// line). It follows the river as it zooms or the area resizes, and `again` draws it anew after a new
+// drawing replaces the area's content
+interface Outliner {
+  show: (t: Target) => void;
+  again: () => void;
+}
+function pointerOutline(area: HTMLElement, getSvg: () => SVGSVGElement | null): Outliner {
   const NS = "http://www.w3.org/2000/svg";
   const over = document.createElementNS(NS, "svg");
   over.setAttribute("class", "river-pointed");
   over.setAttribute("aria-hidden", "true");
-  let watched: SVGSVGElement | null = null;
+  let watched: SVGSVGElement | null = null, current: Target = null;
   const place = () => {
     const svg = getSvg();
     if (!svg || !over.isConnected) return;
@@ -197,17 +202,19 @@ function pointerOutline(area: HTMLElement, getSvg: () => SVGSVGElement | null): 
     over.style.strokeWidth = String((3 * view.width) / Math.max(r.width, 1));
   };
   const resized = new ResizeObserver(place);
-  return (t) => {
+  const show = (t: Target) => {
+    current = t;
     const svg = getSvg();
     const refs = !svg ? [] : t?.kind === "paradigm" ? [`river-ob-${t.id}`, `river-ow-${t.id}`] : t?.kind === "relationship" ? [`river-r-${t.id}`] : [];
-    const found = refs.filter((id) => svg!.getElementById(id));
-    const uses = (fill?: string) => found.map((id) => {
-      const u = document.createElementNS(NS, "use");
-      u.setAttribute("href", `#${id}`);
-      if (fill) u.setAttribute("fill", fill);
-      return u;
-    });
+    const found = refs.flatMap((id) => svg!.getElementById(id) ?? []);
     if (!found.length || !svg) return void over.replaceChildren();
+    // the shapes again, without their ids and the paint the river gives them
+    const copies = (fill: string) => found.map((el) => {
+      const c = el.cloneNode(true) as SVGElement;
+      for (const n of [c, ...c.querySelectorAll("*")]) for (const k of ["id", "fill", "fill-opacity"]) n.removeAttribute(k);
+      c.setAttribute("fill", fill);
+      return c;
+    });
     const view = svg.viewBox.baseVal, box = { x: view.x - view.width, y: view.y - view.height, width: 3 * view.width, height: 3 * view.height };
     const mask = document.createElementNS(NS, "mask"), ground = document.createElementNS(NS, "rect"), lines = document.createElementNS(NS, "g");
     mask.id = "river-pointed-mask";
@@ -217,18 +224,22 @@ function pointerOutline(area: HTMLElement, getSvg: () => SVGSVGElement | null): 
       ground.setAttribute(k, String(v));
     }
     ground.setAttribute("fill", "white");
-    mask.append(ground, ...uses("black"));
+    mask.append(ground, ...copies("black"));
     lines.setAttribute("mask", "url(#river-pointed-mask)");
-    lines.append(...uses());
+    lines.dataset.kind = t!.kind;
+    lines.dataset.id = String(t!.id);
+    lines.append(...copies("none"));
     over.replaceChildren(mask, lines);
     if (!over.isConnected) area.append(over);
     if (watched !== svg) {
       resized.disconnect();
       resized.observe(svg);
+      resized.observe(area);
       watched = svg;
     }
     place();
   };
+  return { show, again: () => show(current) };
 }
 
 // The year pointed at on the axis, as a rule from one axis to the other, over everything and taking
@@ -629,6 +640,7 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
   });
   let request = 0;
   let zoom: ScrollZoom | null = null;
+  let outliner: Outliner | null = null;
   // the reading and the heights last asked for; only the latest request draws, both as asked for
   // then, and stores them when they were chosen (the first drawing stores nothing); one that fails
   // leaves the drawn river as it was and asks for it again, so a later choice starts from what is drawn
@@ -663,7 +675,8 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     // the area's zoom, pointer and tooltip listeners, attached once, with the first drawing
     if (!zoom) {
       zoom = scrollZoom(area, strips, () => svg, () => last?.year ?? null);
-      wireMap(area, handlers, pointerOutline(area, () => svg));
+      outliner = pointerOutline(area, () => svg);
+      wireMap(area, handlers, outliner.show);
       wireTip(area, workMap, (id) => influenceTip(id, data, geometry?.river.tubes.find((t) => t.id === id)?.entry.moved ?? false), (mark) => moveTip(mark, data));
       const z = zoom;
       // a year's place across the area's view, in pixels from its left edge, and a year stepped to by
@@ -678,6 +691,8 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     }
     svg.classList.toggle("works-on", worksOn);
     zoom.apply();
+    // the outline, which the new content replaced, drawn on the new drawing
+    outliner?.again();
     drawnKey = null;
     area.dataset.lens = l;
     area.dataset.heights = s;
