@@ -46,7 +46,8 @@ function peopleFigures() {
   const all = [...carried.values()];
   const bare = all.filter(([a, b]) => !linked.has(`${a}-${b}`));
   const across = (pairs: [number, number][]) => pairs.filter(([a, b]) => family.get(a) !== family.get(b)).length;
-  return { entries, measured, moves, carried: all.length, bare: bare.length, across: across(all), bareAcross: across(bare) };
+  const influenced = all.filter((x) => !bare.includes(x));
+  return { entries, measured, moves, carried: all.length, bare: bare.length, across: across(all), bareAcross: across(bare), influenced: influenced.length, influencedAcross: across(influenced) };
 }
 
 // The figures the text names in braces
@@ -83,6 +84,8 @@ export function methodValues(): Record<string, string | number> {
     peopleBare: people.bare,
     peopleAcross: people.across,
     peopleBareAcross: people.bareAcross,
+    peopleInfluenced: people.influenced,
+    peopleInfluencedAcross: people.influencedAcross,
     critiques: types.Critique!,
     evolutions: types.Evolution!,
     syntheses: types.Synthesis!,

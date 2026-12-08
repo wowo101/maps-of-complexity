@@ -1,7 +1,7 @@
 // People's moves in the river's SVG: which a highlight shows, and their drawing (the geometry is
 // src/lib/river/moves.ts). A selected person's path, or, while People's moves is on, a selected programme's directed
 // moves into and out of it, and over either a hovered person's path; nothing at rest, and no discipline, which has
-// no band. Lines are `.pmove` (with a wide transparent `.pmove-hit` for the pointer), dots `.pmove-dot`, in ink, each
+// no band. Lines are `.pmove` (with a wide transparent `.pmove-hit` for the pointer), rings `.pmove-dot`, in ink, each
 // carrying its person, which interact.ts reports and selects; every id the drawing adds starts with `river-moves-`
 import { arrivalsOf, departuresOf, riverPath } from "../people";
 import type { RiverField } from "../river/field";
@@ -43,8 +43,8 @@ export function movesOf(h: Highlight, data: ViewData, display: Pick<DisplayState
   const paths: MoveSet["paths"] = [], farEnds = new Set<number>(), people = new Set<number>();
   if (s?.kind === "person") paths.push(...pathOf(s.id));
   else if (s?.kind === "paradigm" && display.peopleMoves && shown(s.id)) {
-    // the directed moves the panel lists as Came from and Went on to, each a line from the person's dot on the other
-    // programme to their dot on this one
+    // the directed moves the panel lists as Came from and Went on to, each a line from the person's ring on the other
+    // programme to their ring on this one
     const walkers = data.people.map((q) => ({ id: q.id, entries: entriesOf(q) }));
     for (const m of [...arrivalsOf(s.id, walkers, placed), ...departuresOf(s.id, walkers, placed)]) {
       if (!shown(m.other)) continue;
@@ -67,7 +67,7 @@ function el<K extends keyof SVGElementTagNameMap>(name: K, attrs: Record<string,
 
 // Draws the moves into the river's SVG, over the counter-river and the lifted strands and under the labels and the
 // works: the selection's in one group and a hovered person's path over them in another, each with its lines first
-// and its dots over them, and each redrawn only when what it holds changes, so a mark under the pointer stays
+// and its rings over them, and each redrawn only when what it holds changes, so a mark under the pointer stays
 export function drawMoves(svg: SVGSVGElement, set: MoveSet, field: RiverField): void {
   let root = svg.querySelector<SVGGElement>(".pmoves");
   if (!root) {
@@ -106,7 +106,7 @@ export function applyMoves(svg: SVGSVGElement, h: Highlight): void {
 }
 
 // What the tooltip says of a move: the person, and “A 1990 → B 1995” for a line in the order of the years, or
-// “A since 1990” for a dot
+// “A since 1990” for a ring
 export function moveTip(mark: SVGElement, data: ViewData): HTMLElement {
   const name = (id: string | number | undefined) => data.paradigms.find((p) => p.id === Number(id))?.name ?? "";
   const box = document.createElement("span");

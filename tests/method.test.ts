@@ -113,12 +113,15 @@ describe("the method page's people figures", () => {
     expect([v.peopleEntries, v.peopleMeasured]).toEqual([entries.length, entries.filter((e) => e.source === "measured").length]);
     expect([v.peopleMoves, v.peopleCarried, v.peopleBare]).toEqual([carried.reduce((n, x) => n + x.carry.length, 0), carried.length, bare.length]);
     expect([v.peopleAcross, v.peopleBareAcross]).toEqual([across(carried), across(bare)]);
+    const influenced = carried.filter((x) => !bare.includes(x));
+    expect([v.peopleInfluenced, v.peopleInfluencedAcross]).toEqual([influenced.length, across(influenced)]);
   });
   test("state them in the text", () => {
     const v = methodValues();
     expect(method).toContain(`Of the ${v.peopleEntries} entry years, ${v.peopleMeasured} come from works`);
     expect(method).toContain(`The moves join ${v.peopleCarried} pairs of paradigms`);
-    expect(method).toContain(`${v.peopleAcross} of the ${v.peopleCarried} join two families, ${v.peopleBareAcross} of the ${v.peopleBare} among them`);
+    expect(method).toContain(`${v.peopleAcross} of the ${v.peopleCarried} join two families. Of those ${v.peopleBare}, ${v.peopleBareAcross} join two families; of the ${v.peopleInfluenced} that follow or run against an influence, ${v.peopleInfluencedAcross} do.`);
+    expect(method).toContain("mostly join two families, while those that run beside an influence mostly stay within one");
   });
 });
 

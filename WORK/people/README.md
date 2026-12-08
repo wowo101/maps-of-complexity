@@ -59,8 +59,8 @@ The 201 affiliations with the other 15 disciplines have no query and are not mea
   person-carries) and 36 are bridges. 73 carried pairs run along an influence, 24 against one, 89 have
   none. The carries most often shared run along influences (Resilience Thinking → Planetary Boundaries,
   six people; Cybernetics → Second-order Cybernetics, five), which supports the dating. 102 of the 186
-  carried pairs, and 62 of the 89 without an influence, join two categories: people tie the families
-  together where influences mostly stay inside them. Arrivals peak in the 1990s and 2000s.
+  carried pairs, and 62 of the 89 without an influence, join two categories, and of the 97 that follow or run against an influence, 40: the moves no influence
+  records mostly join two families, those that run beside an influence mostly stay within one. Arrivals peak in the 1990s and 2000s.
 - **Against an influence** is often a late entry into an older paradigm (Wiener into Information Theory
   in 1948, the year it began, five years after his first work in Cybernetics; Ostrom into Game Theory in 1994) or a late reception dated by a
   translation (Bogdanov), so a direction is shown only where the dates are clear, and a carry is read as

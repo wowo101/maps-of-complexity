@@ -7,7 +7,7 @@ description: Why Maps of Complexity exists and whose view it shows, how it delin
 # {endsByRule} {papers} {books} {events} {software} {works} {people} {biographies} {critiques}
 # {evolutions} {syntheses} {applications} {foundations} {weakest} {strongest} {firstYear}
 # {lastYear} {readable} {toScale} {peopleEntries} {peopleMeasured} {peopleMoves} {peopleCarried} {peopleBare}
-# {peopleAcross} {peopleBareAcross}. An image on a line of its own, ![alt text](name "Caption"), is
+# {peopleAcross} {peopleBareAcross} {peopleInfluenced} {peopleInfluencedAcross}. An image on a line of its own, ![alt text](name "Caption"), is
 # the screenshot detail public/method/<name>-light.webp and -dark.webp. A term on its own line
 # with “: definition” below it makes a definition list. Quotes, -- and a spaced hyphen are typeset as
 # they are read; a slip that would render wrong stops the build and says where.
@@ -160,7 +160,7 @@ Where the measured data and the editorial record can be compared, they agree or 
 - **Ends.** {endsByRule} of the {programmes} programmes end where the measured rule puts them; three depart, each for the reason given above.
 - **Influence strengths.** Citations pick out the strongest influences clearly but barely order the middle of the scale: when the editorial ratings were first set against citation reach, across 79 influences between programmes, their rank correlation was 0.15. That is why each strength combines the measurement with a judgement.
 - **Families.** Measured by which programmes’ key works are cited together and which topics their literatures share, the seven families group the programmes far better than chance: 15 to 19 standard deviations above random groupings of the same sizes, and 76 to 83 % of the best grouping a clustering algorithm finds. The literature alone forms four or five groups; the seven I kept also reflect conceptual connections or differences, lineages in the historical record, or a rule that uses influence strength to place programmes.
-- **People.** The moves join {peopleCarried} pairs of paradigms, each pair taken from the earlier paradigm to the later. {peopleBare} of the pairs have no influence between their paradigms in either direction, and {peopleAcross} of the {peopleCarried} join two families, {peopleBareAcross} of the {peopleBare} among them. People tie the families together where influences mostly stay inside them.
+- **People.** The moves join {peopleCarried} pairs of paradigms, each pair taken from the earlier paradigm to the later. {peopleBare} of the pairs have no influence of any kind between them, in either direction, and {peopleAcross} of the {peopleCarried} join two families. Of those {peopleBare}, {peopleBareAcross} join two families; of the {peopleInfluenced} that follow or run against an influence, {peopleInfluencedAcross} do. The moves that no influence records mostly join two families, while those that run beside an influence mostly stay within one.
 - **Works.** For 150 of the 168 landmark works of a programme, the works citing them lean most to that programme or to a paradigm the work is linked to. Four landmark works – one of a programme and three of disciplines – lean clearly to another family; three of them are older than the programme they lean to.
 
 ## Limits and corrections
@@ -219,7 +219,7 @@ A selected **discipline** appears as a translucent band entering from the left e
 
 ![A selected band at full strength with the strands that join it to its neighbours, while unrelated bands are faded, and the labels of its works beside their marks.](selection "A selected programme: its influences stay at full strength, the rest fades, and its works are labelled.")
 
-A selected or pointed-at **person** is drawn as a path: a dot on the band of each programme they entered, at the year they entered it, joined in order by thin lines in the page’s ink, so they do not look like influences. An entry in a discipline is left out, since a discipline has no band. With *People’s moves* on under Show, a selected programme shows every move into and out of it the same way, and lights the programmes at their far ends. Nothing is drawn at rest.
+A selected or pointed-at **person** is drawn as a path: a small ring on the band of each programme they entered, at the year they entered it, joined in order by thin lines in the page’s ink, so they do not look like influences. An entry in a discipline is left out, since a discipline has no band. With *People’s moves* on under Show, a selected programme shows every move into and out of it the same way, and lights the programmes at their far ends. Nothing is drawn at rest.
 
 Pointing at the **year axis** lights the programmes at 60 % or more of their own peak generativity that year and lists them, strongest first. A press keeps the year, the arrow keys step through the years, and a click on the timeline lets it go.
 

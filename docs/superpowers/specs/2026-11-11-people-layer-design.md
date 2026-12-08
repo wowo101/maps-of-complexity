@@ -12,7 +12,7 @@ shows is the path a person took: which paradigm they worked in first, where they
 Those paths are how ideas travel between fields as often as citations are, and the pass shows they
 travel differently: people tie 208 pairs of paradigms, 186 of them by someone who entered one three or
 more years after the other; 89 of those 186 pairs have no influence between them, and 62 of the 89 join
-two categories. Influences mostly stay inside a family; people tie the families together.
+two categories. Of the 186 carried pairs, 62 of the 89 with no influence join two families, against 40 of the 97 that follow or run against one.
 
 The layer makes a person a dated path through the paradigms, and a paradigm the place people came from
 and went on to. One mark carries it everywhere: the **move**, a person's step from one paradigm to
