@@ -4146,7 +4146,7 @@ await darkCtx.close();
   await mv.waitForTimeout(200);
   const dark = await ink();
   await mv.click('.theme-switch [data-theme-choice="auto"]');
-  check("a move's line and its dots' fill are the theme's --fg-2 in both themes, the dots unstroked", [light, dark].every((t) => t.stroke === t.want && t.fill === t.want && t.dotStroke === "none") && light.want !== dark.want, { light, dark });
+  check("a move's line and its rings are the theme's --fg-2 in both themes, the rings unfilled", [light, dark].every((t) => t.stroke === t.want && t.fill === "none" && t.dotStroke === t.want) && light.want !== dark.want, { light, dark });
 
   // another reading redraws the moves on its own field
   await mv.goto(`${base}#q-${slugOf.get(walker.name)}`, { waitUntil: "load" });

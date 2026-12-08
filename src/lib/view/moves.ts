@@ -90,7 +90,7 @@ export function drawMoves(svg: SVGSVGElement, set: MoveSet, field: RiverField): 
         el("path", { class: "pmove-hit", d, ...attrs }, lines);
         el("path", { class: "pmove", d, ...attrs }, lines);
       }
-      for (const dot of placed) el("circle", { class: "pmove-dot", cx: dot.x.toFixed(2), cy: dot.y.toFixed(2), r: 2.5, "data-person": person, "data-paradigm": dot.paradigmId, "data-year": dot.year }, dots);
+      for (const dot of placed) el("circle", { class: "pmove-dot", cx: dot.x.toFixed(2), cy: dot.y.toFixed(2), r: 3.5, "data-person": person, "data-paradigm": dot.paradigmId, "data-year": dot.year }, dots);
     }
   }
 }
