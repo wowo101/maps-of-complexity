@@ -3928,10 +3928,10 @@ await darkCtx.close();
     const t = panel.querySelectorAll(".lc-entry"), b = panel.querySelector(".lc-base");
     if (!t.length) return [];
     const x1 = Number(b.getAttribute("x1")), x2 = Number(b.getAttribute("x2")), y = Number(b.getAttribute("y1"));
-    return [...t].map((e) => ({ id: Number(panel.dataset.id), n: t.length, year: Number(e.dataset.year), x: Number(e.getAttribute("x1")), x1, x2, y1: Number(e.getAttribute("y1")), y2: Number(e.getAttribute("y2")), base: y }));
+    return [...t].map((e) => ({ id: Number(panel.dataset.id), n: t.length, year: Number(e.dataset.year), x: Number(e.getAttribute("x1")), x1, x2, y1: Number(e.getAttribute("y1")), y2: Number(e.getAttribute("y2")), base: y, scale: document.getElementById("lifecycles-area").dataset.scale, top: !!panel.querySelector(".lc-top") }));
   }));
   const want = new Map(own.map((e) => [e.paradigm_id, Math.max(span[0], Math.min(span[1], e.year))]));
-  const right = (got) => got.length === want.size && got.every((g) => g.n === 1 && want.get(g.id) === g.year && Math.abs(g.x - (g.x1 + ((g.year - span[0]) / (span[1] - span[0])) * (g.x2 - g.x1))) <= 1 && g.y2 === g.base && g.base - g.y1 === 5);
+  const right = (got) => got.length === want.size && got.every((g) => g.n === 1 && want.get(g.id) === g.year && Math.abs(g.x - (g.x1 + ((g.year - span[0]) / (span[1] - span[0])) * (g.x2 - g.x1))) <= 1 && g.y2 === g.base && g.base - g.y1 === 8);
   const waitTicks = (n) => lp.waitForFunction((k) => document.querySelectorAll("#lifecycles-area .lc-entry").length === k, n, { timeout: 15000 }).then(() => true, () => false);
   await lp.goto(`${base}#lifecycles`, { waitUntil: "load" });
   await lp.waitForFunction(() => document.getElementById("lifecycles-area")?.dataset.ready === "true", null, { timeout: 15000 });
@@ -3949,9 +3949,29 @@ await darkCtx.close();
   await lp.click("#displayButton");
   await lp.waitForTimeout(400);
   const scaled = await waitTicks(want.size);
-  check("the ticks survive a scale switch", scaled && right(await ticks()), { got: await ticks() });
+  const inWorks = await ticks();
+  check("the ticks survive a scale switch, drawn in the new scale", scaled && right(inWorks) && inWorks.every((g) => g.scale === "works" && g.top), { got: inWorks });
   await lp.evaluate(() => { location.hash = "#lifecycles"; });
   check("no ticks once the person is cleared", await waitTicks(0), { left: (await ticks()).length });
+  // a person's name in a selected programme's reading panel ticks their panels while hovered
+  await lp.goto(`${base}#lifecycles`, { waitUntil: "load" });
+  await lp.waitForFunction(() => document.getElementById("lifecycles-area")?.dataset.ready === "true", null, { timeout: 15000 });
+  const nameSel = `#panel button[data-select="q-${slugOf.get(name)}"]`;
+  let via = null;
+  for (const e of own) {
+    await lp.evaluate((h) => { location.hash = h; }, `#lifecycles/p${e.paradigm_id}`);
+    if (await lp.waitForSelector(nameSel, { timeout: 4000 }).then(() => true, () => false)) { via = e.paradigm_id; break; }
+  }
+  if (via === null) check("a programme's panel lists the person (to hover their name)", false, { name, tried: own.map((e) => e.paradigm_id) });
+  else {
+    const before = (await ticks()).length;
+    await lp.hover(nameSel);
+    const on = await waitTicks(want.size);
+    const got = await ticks();
+    await lp.mouse.move(5, 5);
+    const off = await waitTicks(0);
+    check("hovering a person's name in a selected programme's panel ticks their panels, and leaving clears them", before === 0 && on && right(got) && off, { name, via, before, on, got, off });
+  }
   await lp.close();
 }
 

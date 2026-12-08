@@ -267,11 +267,11 @@ wireDetailButtons(
     hoveredInfluence = id;
     apply();
   },
-  // a person's name in a selection's panel, while the river is shown, is a hover of that person (the river draws
-  // their path); with nothing selected the panel is itself a hover's preview, which this would redraw under the pointer
+  // a person's name in a selection's panel, while the river or the Lifecycles view is shown, is a hover of that person (the
+  // river draws their path, the Lifecycles view ticks their panels); with nothing selected the panel is itself a hover's preview, which this would redraw under the pointer
   (token) => {
     const person = token === null ? null : parseSelection(ctx, token);
-    if (person && (!selected || views.current !== "river")) return;
+    if (person && (!selected || views.current !== "river" && views.current !== "lifecycles")) return;
     if (!person && hoveredPerson === null) return;
     handlers.onHover(person);
   },

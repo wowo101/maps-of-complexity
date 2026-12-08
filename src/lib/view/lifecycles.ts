@@ -40,7 +40,7 @@ const MARK_GAP = 2 * MARK_R + 2;
 const KEY_STEP = 1;
 const KEY_LEAP = 10;
 // the height of a person's entry tick above the baseline
-const ENTRY_TICK = 5;
+const ENTRY_TICK = 8;
 
 interface Panel {
   p: ViewParadigm;
@@ -498,7 +498,9 @@ export async function mountLifecycles(env: ViewEnv): Promise<Drawing> {
 
   return {
     apply(h: Highlight) {
-      setPerson(h.selected?.kind === "person" ? h.selected.id : ([...h.people].find(([, s]) => s.hovered)?.[0] ?? null));
+      let person: number | null = h.selected?.kind === "person" ? h.selected.id : null;
+      if (person === null) for (const [id, s] of h.people) if (s.hovered) { person = id; break; }
+      setPerson(person);
       selectedId = h.selected?.kind === "paradigm" && panels.has(h.selected.id) ? h.selected.id : null;
       hotWork = h.work;
       // the page's hover cleared (a tab switch, say) clears the one reported from here
