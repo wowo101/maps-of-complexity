@@ -2,7 +2,7 @@
 
 Status: drafted on 2026-11-11 from the citation pass in `WORK/people/` (its README holds the method and
 the figures), Wolfgang's choices of the same day, and the builder check that followed; the choices
-marked “my call” are Claude's. Awaiting Wolfgang's approval; nothing is built.
+marked “my call” are Claude's. Approved by Wolfgang on 2026-12-08; nothing is built yet.
 
 ## Intent
 
@@ -70,16 +70,19 @@ same year are ordered by the paradigm's start year, then its id (my call).
 query), the key people are the affiliated people with the most citations in its literature (full credit
 per work; a tie broken by the citations divided among co-authors, then by name), as many as it has now
 (two to six), in that order as `rank`. A person the rule leaves out stays key only with a `key_note`
-saying why (a founder or organiser whose works predate the paradigm's words, as Gell-Mann in Complexity
-Science and Ulam in Cellular Automata); a person the rule ranks in but the judgement doubts gets a
+saying why: the paradigm's description names them, so they are named editorially for specific
+contributions relevant to the shape of the field (Wolfgang, 2026-12-08), or they are a founder or
+organiser whose works predate the paradigm's words (Gell-Mann in Complexity Science, Ulam in Cellular
+Automata); a person the rule ranks in but the judgement doubts gets a
 `key_note` to stay out. The count holds (my call): a note keeping someone in pushes the lowest-ranked
 person the rule admits out, a note keeping someone out lets the next one in, and a note-kept person takes
 the rank its note gives. A test holds every key flag and rank to the rule or to its note, as
 `tests/end-years.test.ts` does for end years. The other 15 disciplines keep their judged keys (82 flags),
 since nothing measures them.
 
-The rule and today's flags disagree in 93 of 260 cases (93 judged keys out, 93 people in). Each
-disagreement needs a ruling (change the flag, or keep it with a note): `WORK/people/key-rulings.md` lists
+The rule and today's flags disagree in 93 of 260 cases (93 judged keys out, 93 people in). The
+descriptions name 79 of the 93, and with the other notes 85 stay; 8 judged keys go and 12 people come
+in (four of them for people the notes keep out). Each disagreement needs a ruling (change the flag, or keep it with a note): `WORK/people/key-rulings.md` lists
 each case with its citations, the reason a note would give and a suggestion, and Wolfgang accepts or
 overturns each (Wolfgang, 2026-11-11). The flags change in one commit that also updates every doc naming a
 key person. The entries and the views do not wait for the rulings (my call).
