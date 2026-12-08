@@ -2,7 +2,7 @@
 
 Status: drafted on 2026-11-11 from the citation pass in `WORK/people/` (its README holds the method and
 the figures), Wolfgang's choices of the same day, and the builder check that followed; the choices
-marked “my call” are Claude's. Approved by Wolfgang on 2026-12-08; nothing is built yet.
+marked “my call” are Claude's. Approved by Wolfgang on 2026-12-08; built except key status, which waits for the rulings in `WORK/people/key-rulings.md`.
 
 ## Intent
 

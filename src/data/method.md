@@ -6,7 +6,8 @@ description: Why Maps of Complexity exists and whose view it shows, how it delin
 # build: {paradigms} {programmes} {disciplines} {families} {familyNames} {influences} {ended}
 # {endsByRule} {papers} {books} {events} {software} {works} {people} {biographies} {critiques}
 # {evolutions} {syntheses} {applications} {foundations} {weakest} {strongest} {firstYear}
-# {lastYear} {readable} {toScale}. An image on a line of its own, ![alt text](name "Caption"), is
+# {lastYear} {readable} {toScale} {peopleEntries} {peopleMeasured} {peopleMoves} {peopleCarried} {peopleBare}
+# {peopleAcross} {peopleBareAcross}. An image on a line of its own, ![alt text](name "Caption"), is
 # the screenshot detail public/method/<name>-light.webp and -dark.webp. A term on its own line
 # with “: definition” below it makes a definition list. Quotes, -- and a spaced hyphen are typeset as
 # they are read; a slip that would render wrong stops the build and says where.
@@ -145,6 +146,12 @@ The ranges come from measuring again with one key work left out at a time – on
 
 Key works older than a programme’s start, and the few judged precursors its own works cite, are its **ancestors**: part of its lineage, but not of its own output. Influences dated no later than three years after a programme’s start are its **founders**.
 
+### Dating a person’s entry
+
+Each person’s affiliation with a paradigm has an **entry year**, the year they began working in it. For a measured paradigm it is the first year of the person’s works among the programme’s most cited matched works and its canon, found by matching names against the authors OpenAlex lists, so it is only as good as that match. Where no such work was found, and for the disciplines, which are not measured, it is the earliest year the affiliation’s note names. It is never earlier than the paradigm’s start. Of the {peopleEntries} entry years, {peopleMeasured} come from works and the rest from notes. A person’s two paradigms make a **move** from the one entered first to the other only when the entries lie three years or more apart; within three years they are shared, without a direction. Together the people make {peopleMoves} moves.
+
+A move says that a person went somewhere. It does not say that ideas flowed that way: a move can follow an influence, run against one, or have none to follow.
+
 ## Comparing the two kinds of evidence
 
 Where the measured data and the editorial record can be compared, they agree or disagree as follows.
@@ -153,6 +160,7 @@ Where the measured data and the editorial record can be compared, they agree or 
 - **Ends.** {endsByRule} of the {programmes} programmes end where the measured rule puts them; three depart, each for the reason given above.
 - **Influence strengths.** Citations pick out the strongest influences clearly but barely order the middle of the scale: when the editorial ratings were first set against citation reach, across 79 influences between programmes, their rank correlation was 0.15. That is why each strength combines the measurement with a judgement.
 - **Families.** Measured by which programmes’ key works are cited together and which topics their literatures share, the seven families group the programmes far better than chance: 15 to 19 standard deviations above random groupings of the same sizes, and 76 to 83 % of the best grouping a clustering algorithm finds. The literature alone forms four or five groups; the seven I kept also reflect conceptual connections or differences, lineages in the historical record, or a rule that uses influence strength to place programmes.
+- **People.** The moves join {peopleCarried} pairs of paradigms, each pair taken from the earlier paradigm to the later. {peopleBare} of the pairs have no influence between their paradigms in either direction, and {peopleAcross} of the {peopleCarried} join two families, {peopleBareAcross} of the {peopleBare} among them. People tie the families together where influences mostly stay inside them.
 - **Works.** For 150 of the 168 landmark works of a programme, the works citing them lean most to that programme or to a paradigm the work is linked to. Four landmark works – one of a programme and three of disciplines – lean clearly to another family; three of them are older than the programme they lean to.
 
 ## Limits and corrections
@@ -211,6 +219,8 @@ A selected **discipline** appears as a translucent band entering from the left e
 
 ![A selected band at full strength with the strands that join it to its neighbours, while unrelated bands are faded, and the labels of its works beside their marks.](selection "A selected programme: its influences stay at full strength, the rest fades, and its works are labelled.")
 
+A selected or pointed-at **person** is drawn as a path: a dot on the band of each programme they entered, at the year they entered it, joined in order by thin lines in the page’s ink, so they do not look like influences. An entry in a discipline is left out, since a discipline has no band. With *People’s moves* on under Show, a selected programme shows every move into and out of it the same way, and lights the programmes at their far ends. Nothing is drawn at rest.
+
 Pointing at the **year axis** lights the programmes at 60 % or more of their own peak generativity that year and lists them, strongest first. A press keeps the year, the arrow keys step through the years, and a click on the timeline lets it go.
 
 The **order of the bands** is found by a search and then kept, so the timeline keeps its shape when the data change a little. The search favours few strand crossings, linked programmes close together, and a programme that grew out of another starting beside it; an influence at a programme’s start weighs three times as much as one ten years later. Strands leaving one side of a band at about the same time nest, the one travelling farther leaving first, so they do not cross.
@@ -219,13 +229,13 @@ The timeline needs Chrome 111, Edge 111, Safari 16.2, Firefox 113 or a later ver
 
 ## The network
 
-The network view draws the paradigms and their influences in three dimensions. Each programme is a sphere sized by its significance, and each influence a link that narrows from source to target. The layout is computed once, with linked paradigms pulled together and all others pushed apart. Under Show, the disciplines can be added, each a transparent balloon around a small core, and with them their influences, so that all {influences} are shown; so can the people, drawn beside the paradigms they worked in. Each kind of influence can be hidden. The view needs WebGL.
+The network view draws the paradigms and their influences in three dimensions. Each programme is a sphere sized by its significance, and each influence a link that narrows from source to target. The layout is computed once, with linked paradigms pulled together and all others pushed apart. Under Show, the disciplines can be added, each a transparent balloon around a small core, and with them their influences, so that all {influences} are shown; so can the people, drawn beside the paradigms they worked in. Each kind of influence can be hidden. With *Shared people* on under Show, a dashed line joins every two paradigms that share a person, wider where more people do; a head on it points to the later paradigm only where every one of them entered it three years or more after the other. A tie records that people worked in both, not that ideas flowed between them, so it is drawn apart from the influences. The view needs WebGL.
 
 ![The network view: coloured spheres of different sizes for the programmes, joined by tapering links, with each programme's name beside its sphere.](network "The network view. Drag to turn it, scroll or pinch to zoom.")
 
 ## Lifecycles
 
-The Lifecycles view gives each of the {programmes} research programmes a panel of its own, on one time axis from {firstYear} to {lastYear}, the last year measured. The solid line is uptake, the dashed line generativity; the shaded band is the peak stated in the data, and ticks below the baseline mark the programme’s first and last years, so the record can be read against the measurement. Selecting a programme outlines its panel and marks its works and events below its baseline at their years. The panels start in one column per family, ordered by first year; the tools above the view group them by decade or not at all, sort them by either peak, by the uptake kept today or by name, and fit them into one column per group, one row per group or lines.
+The Lifecycles view gives each of the {programmes} research programmes a panel of its own, on one time axis from {firstYear} to {lastYear}, the last year measured. The solid line is uptake, the dashed line generativity; the shaded band is the peak stated in the data, and ticks below the baseline mark the programme’s first and last years, so the record can be read against the measurement. Selecting a programme outlines its panel and marks its works and events below its baseline at their years. A selected or pointed-at person is ticked on the baseline of each of their programmes’ panels, at the year they entered it. The panels start in one column per family, ordered by first year; the tools above the view group them by decade or not at all, sort them by either peak, by the uptake kept today or by name, and fit them into one column per group, one row per group or lines.
 
 The lines can be read on two scales. **Relative to peak**, the default, draws each line against its own highest value up to {lastYear}. Every programme fills its panel, which shows the shape and timing of its life – when it emerged, peaked and declined, and whether its uptake outlasted its generativity – but not its size.
 
@@ -237,7 +247,7 @@ The lines can be read on two scales. **Relative to peak**, the default, draws ea
 
 Because the series are smoothed, a rise or a fall is spread out, and a date read from a line is good to a few years. The lines stop at {lastYear}: a line that ends high may still be rising or already falling.
 
-In every view, the reading panel gives a paradigm’s description, years, people, ideas, works and influences; an influence’s kind, strength and the work that dates it; or a person’s part in each paradigm.
+In every view, the reading panel gives a paradigm’s description, years, people, ideas, works and influences; an influence’s kind, strength and the work that dates it; or a person’s part in each paradigm, in the order they entered them, each with its year; a note-dated year says so in its tooltip. A paradigm’s panel lists beside its people those who came from another paradigm and those who went on to one, each with the year of their entry.
 
 ## Sources
 

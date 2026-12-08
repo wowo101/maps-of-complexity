@@ -14,6 +14,7 @@ import { parse } from "yaml";
 import { z } from "zod";
 import { CATEGORIES } from "./config";
 import { loadModel, RELATIONSHIP_TYPES } from "./model";
+import { pairsOf, type Placed } from "./people";
 import { loadProse, typeset } from "./prose";
 import { loadImportance } from "./river/importance";
 import { HEIGHTS_LABELS } from "./river/lens";
@@ -21,6 +22,32 @@ import paradigmsJson from "../data/paradigms.json";
 import source from "../data/method.md?raw";
 
 const header = z.strictObject({ title: z.string().trim().min(1), description: z.string().trim().min(1) });
+
+// The people layer's figures: entry years and their sources, the moves (a person's two paradigms entered three
+// or more years apart), the ordered pairs of paradigms those moves carry from the earlier to the later, of
+// these the pairs with no influence either way, and those joining two families
+function peopleFigures() {
+  const model = loadModel();
+  const places = new Map<number, Placed>(model.paradigms.map((p) => [p.id, { id: p.id, startYear: p.startYear, kind: p.kind }]));
+  const linked = new Set(model.relationships.flatMap((r) => [`${r.source.id}-${r.target.id}`, `${r.target.id}-${r.source.id}`]));
+  const family = new Map(model.paradigms.map((p) => [p.id, p.category]));
+  const carried = new Map<string, [number, number]>();
+  let moves = 0, entries = 0, measured = 0;
+  for (const q of model.people) {
+    const own = q.affiliations.flatMap((a) => (a.entry ? [{ paradigmId: a.paradigm.id, ...a.entry }] : []));
+    entries += own.length;
+    measured += own.filter((e) => e.source === "measured").length;
+    for (const pr of pairsOf(own, places)) {
+      if (!pr.directed) continue;
+      moves++;
+      carried.set(`${pr.a}-${pr.b}`, [pr.a, pr.b]);
+    }
+  }
+  const all = [...carried.values()];
+  const bare = all.filter(([a, b]) => !linked.has(`${a}-${b}`));
+  const across = (pairs: [number, number][]) => pairs.filter(([a, b]) => family.get(a) !== family.get(b)).length;
+  return { entries, measured, moves, carried: all.length, bare: bare.length, across: across(all), bareAcross: across(bare) };
+}
 
 // The figures the text names in braces
 export function methodValues(): Record<string, string | number> {
@@ -31,6 +58,7 @@ export function methodValues(): Record<string, string | number> {
   const strengths = model.relationships.map((r) => r.strength);
   const importance = loadImportance();
   const types = Object.fromEntries(RELATIONSHIP_TYPES.map((t) => [t, count(t)]));
+  const people = peopleFigures();
   return {
     paradigms: model.paradigms.length,
     programmes: programmes.length,
@@ -48,6 +76,13 @@ export function methodValues(): Record<string, string | number> {
     works: model.works.length,
     people: model.people.length,
     biographies: loadProse().bios.size,
+    peopleEntries: people.entries,
+    peopleMeasured: people.measured,
+    peopleMoves: people.moves,
+    peopleCarried: people.carried,
+    peopleBare: people.bare,
+    peopleAcross: people.across,
+    peopleBareAcross: people.bareAcross,
     critiques: types.Critique!,
     evolutions: types.Evolution!,
     syntheses: types.Synthesis!,

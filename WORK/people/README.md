@@ -1,8 +1,9 @@
 # People across paradigms: the citation pass
 
-**Status: done. Two pages of each paradigm's most-cited matched works (three for the two literatures under
-600 works, all 108 of Complexity Sociology's), 1 090 anonymous credits over two days. Nothing here reaches the
-site yet; the key flags wait for Wolfgang's rulings in `key-rulings.md`.**
+**Status: the layer is built on the branch `people-layer` (entry years, a person's path, moves on the river, entry
+ticks in the Lifecycles view, shared-people ties in the network view, the method page's text). Key flags still wait for
+Wolfgang's rulings: 56 open cases in `key-rulings.md`. The pass: two pages of each paradigm's most-cited matched works
+(three for the two literatures under 600 works, all 108 of Complexity Sociology's), 1 090 anonymous credits over two days.**
 
 ## What it measures
 

@@ -100,6 +100,28 @@ describe("the method page's dating ranges", () => {
   });
 });
 
+describe("the method page's people figures", () => {
+  // WORK/people/patterns.py reads the same entries and relationships in Python
+  const pass = read("WORK/people/patterns.json") as { entries: Record<string, { source: string }[]>; pairs: { a: number; b: number; carry: unknown[]; influence: unknown[]; reverse_influence: unknown[] }[] };
+  const family = new Map(loadModel().paradigms.map((p) => [p.id, p.category]));
+  const carried = pass.pairs.filter((x) => x.carry.length);
+  const bare = carried.filter((x) => !x.influence.length && !x.reverse_influence.length);
+  const across = (xs: typeof carried) => xs.filter((x) => family.get(x.a) !== family.get(x.b)).length;
+  test("count the entry years, the moves and the pairs they carry as the pass does", () => {
+    const entries = Object.values(pass.entries).flat();
+    const v = methodValues();
+    expect([v.peopleEntries, v.peopleMeasured]).toEqual([entries.length, entries.filter((e) => e.source === "measured").length]);
+    expect([v.peopleMoves, v.peopleCarried, v.peopleBare]).toEqual([carried.reduce((n, x) => n + x.carry.length, 0), carried.length, bare.length]);
+    expect([v.peopleAcross, v.peopleBareAcross]).toEqual([across(carried), across(bare)]);
+  });
+  test("state them in the text", () => {
+    const v = methodValues();
+    expect(method).toContain(`Of the ${v.peopleEntries} entry years, ${v.peopleMeasured} come from works`);
+    expect(method).toContain(`The moves join ${v.peopleCarried} pairs of paradigms`);
+    expect(method).toContain(`${v.peopleAcross} of the ${v.peopleCarried} join two families, ${v.peopleBareAcross} of the ${v.peopleBare} among them`);
+  });
+});
+
 describe("the method page's Markdown", () => {
   const source = readFileSync("src/data/method.md", "utf8");
   const ids = [...page.html.matchAll(/ id="([^"]+)"/g)].map((m) => m[1]);
