@@ -10,9 +10,9 @@ The maps show paradigms and the documented influences between them. People appea
 paradigm's panel and, in the network view, as nodes joined to their paradigms. What none of the views
 shows is the path a person took: which paradigm they worked in first, where they went on to, and when.
 Those paths are how ideas travel between fields as often as citations are, and the pass shows they
-travel differently: people tie 208 pairs of paradigms, 186 of them by someone who entered one three or
-more years after the other; 89 of those 186 pairs have no influence between them, and 62 of the 89 join
-two categories. Of the 186 carried pairs, 62 of the 89 with no influence join two families, against 40 of the 97 that follow or run against one.
+travel differently: people tie 208 ordered pairs of paradigms (187 pairs), 186 of them by someone who
+entered one three or more years after the other; 89 of those 186 have no influence between them, and 62
+of the 89 join two categories, against 40 of the 97 that follow or run against one.
 
 The layer makes a person a dated path through the paradigms, and a paradigm the place people came from
 and went on to. One mark carries it everywhere: the **move**, a person's step from one paradigm to
@@ -99,32 +99,33 @@ who entered this paradigm three or more years after another, grouped by that oth
 group first is the builder's call), each with the year they arrived; and “Went on to”, the same the
 other way. A person in both lists appears in both. Names are the existing person buttons.
 
-**River.** The move is drawn as a thin line in the page's ink, from a dot on band A at the person's
-entry year to a dot on band B at their entry year there, both dots on the band's centreline (the
+**River.** The move is drawn as a thin line in the page's ink, from a ring on band A at the person's
+entry year to a ring on band B at their entry year there, both rings on the band's centreline (the
 halo's core), the line curving between them. It is drawn in the browser from the drawing's field
 (`/timeline/field/<file>.json`, which the counter-river already fetches), under the labels and over the
 bands, like the counter-river's wedges. It shows:
 
-- for a hovered or selected person, their path: every entry on a programme as a dot and every
+- for a hovered or selected person, their path: every entry on a programme as a small ring and every
   consecutive pair of those as a line, an entry on a discipline between them skipped (my call);
-- for a selected programme, while the river-only Show switch “People's moves” is on (off at first),
+- for a selected programme, while the river-only Show switch “People’s moves” is on (off at first),
   every move into and out of it, each line's far end on the other programme's band. The programmes at
   the far ends are lit at full opacity, as the counter-river lights the programmes it feeds, and the rest
   keep the selection's fading; with Discipline influences on as well, the lit set is the union of both
   (my call);
 - never at rest. Moves to and from disciplines have no band to land on and are left to the panel.
 
-A hovered line or dot shows the person and the two years in the works' tooltip and highlights the
+A hovered line or ring shows the person and the two years in the works' tooltip and highlights the
 person's other marks; a press selects the person.
 
 **Lifecycles.** For a hovered or selected person, a short tick at their entry year in each of their
 panels, in ink, on the baseline.
 
 **Network.** A Show switch “Shared people” (network only, off at first) draws one tie per pair of
-paradigms that share people: a dashed line in ink, its width by the number of people on a curve of its
-own (one person thin, the most shared pair, six, at about the width of a strength-6 influence), an
-arrowhead toward the later paradigm only where every person on the pair moved that way, a tie under
-three years counting against it (my call). Ties hide with a
+paradigms that share people, an undated affiliation included: a dashed line in ink, its width by the
+number of people on a curve of its own (one person thin, the most shared pair, six, at about the width of
+a strength-6 influence), an arrowhead toward the later paradigm only where every person on the pair has
+both entries dated and moved that way, a tie under three years counting against it (my call). A tie the
+selection fades takes no pointer. Ties hide with a
 hidden category and, between disciplines, with the disciplines switch. Hovering a tie lists its people.
 
 ## Constraints
@@ -139,6 +140,6 @@ hidden category and, between disciplines, with the disciplines switch. Hovering 
 
 ## Left to the builder
 
-The curve of a move (a smooth S from dot to dot, bending clear of the bands between is preferred, a
-crossing allowed), its width and the dots' size; the tooltip's wording; the order inside the panel's
+The curve of a move (a smooth S from ring to ring, bending clear of the bands between is preferred, a
+crossing allowed), its width and the rings' size; the tooltip's wording; the order inside the panel's
 groups; the width curve of the network ties within the bounds above; the script's name.

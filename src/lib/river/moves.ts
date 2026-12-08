@@ -1,5 +1,5 @@
-// A person's moves on a drawing's field: a dot on each programme's band at the entry year and a cubic
-// between consecutive dots
+// A person's moves on a drawing's field: a ring on each programme's band at the entry year and a cubic
+// between consecutive rings
 import type { FieldBand, RiverField } from "./field";
 import { xOf } from "./config";
 
@@ -17,7 +17,7 @@ export function centreAt(band: FieldBand, step: number, x: number): number | nul
   return i >= last ? a : a + (band.centre[i + 1]! - a) * f;
 }
 
-// Each entry on a band of the field as a dot on its centreline; a year off the band's columns takes the
+// Each entry on a band of the field as a ring on its centreline; a year off the band's columns takes the
 // nearest column, an entry on a programme with no band none.
 export function moveDots(field: RiverField, person: number, path: { paradigmId: number; year: number }[]): MoveDot[] {
   const dots: MoveDot[] = [];
@@ -33,7 +33,7 @@ export function moveDots(field: RiverField, person: number, path: { paradigmId: 
 
 const n = (v: number) => String(Number(v.toFixed(2)));
 
-// A cubic from dot to dot with horizontal handles at a third of the run (vertical where the run is under 12 px).
+// A cubic from ring to ring with horizontal handles at a third of the run (vertical where the run is under 12 px).
 export function moveLine(from: MoveDot, to: MoveDot): MoveLine {
   const dx = to.x - from.x, dy = to.y - from.y;
   const c = Math.abs(dx) < SHORT_RUN

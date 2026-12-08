@@ -320,6 +320,8 @@ check("a hash change never writes a hash without the new selection", handledRel 
   }
   // readers know the first view as the Timeline: no empty panel calls it the river
   check("no view's empty panel names the river", Object.values(keys).every((t) => t.length > 100 && !/\briver\b/i.test(t)), Object.fromEntries(Object.entries(keys).map(([k, t]) => [k, /\briver\b/i.test(t)])));
+  // the timeline's key names a person's move as the network's names a tie
+  check("the timeline's key has a row for a person's move, and the network's one for a tie", keys.river.includes("A person’s move from one programme to another") && keys.network.includes("People who worked in both paradigms"), { river: keys.river.includes("move"), network: keys.network.includes("both paradigms") });
 }
 {
   // A programme's panel gives its record's years and no measured ranges (the method page states the rules)
@@ -887,25 +889,26 @@ await darkCtx.close();
   await wp.close();
 }
 
-// Shared people in the network: one tie per pair of paradigms that share people (read from the people's entry
-// years), off at first; on, the ties between shown paradigms (between programmes with the disciplines off, all
+// Shared people in the network: one tie per pair of paradigms that share people (read from their affiliations, a
+// head from their entry years), off at first; on, the ties between shown paradigms (between programmes with the disciplines off, all
 // with them on), a hidden category dropping its ties, a head where everyone moved one way, the ties fading with a
 // selection as influences do, the frame not refitting, a tie found under the pointer
-// listing exactly its people in the tooltip (and the way they moved where all moved one way), a press on it
-// keeping the selection, and the ink the theme's --fg-2 in both themes
+// listing exactly its people in the tooltip (and the way they moved where all moved one way), a faded tie taking no
+// pointer, a press on it keeping the selection, and the ink the theme's --fg-2 in both themes
 {
   const base = url.replace(/#.*$/, "");
   const byId = new Map(data.paradigms.map((p) => [p.id, p]));
   const ties = new Map();
   for (const q of data.people) {
-    const es = q.affiliations.filter((a) => a.entry).map((a) => ({ id: a.paradigmId, year: a.entry.year }));
+    // every affiliation, an undated one too; a head only from two dated entries three years apart or more
+    const es = q.affiliations.map((a) => ({ id: a.paradigmId, year: a.entry?.year ?? null }));
     for (let i = 0; i < es.length; i++)
       for (let j = i + 1; j < es.length; j++) {
         const [a, b] = [Math.min(es[i].id, es[j].id), Math.max(es[i].id, es[j].id)];
         const t = ties.get(`${a}-${b}`) ?? { a, b, people: [], heads: new Set() };
         const [x, y] = [es[i], es[j]];
         t.people.push(q.name);
-        t.heads.add(Math.abs(x.year - y.year) >= 3 ? (x.year > y.year ? x.id : y.id) : null);
+        t.heads.add(x.year !== null && y.year !== null && Math.abs(x.year - y.year) >= 3 ? (x.year > y.year ? x.id : y.id) : null);
         ties.set(`${a}-${b}`, t);
       }
   }
@@ -1032,9 +1035,32 @@ await darkCtx.close();
   check("a tie under the pointer lists exactly its people, and the way they moved where all moved one way, and previews nothing",
     !!tie && JSON.stringify([...found.people].sort()) === JSON.stringify([...tie.people].sort()) && names(tie).every((n) => found.text.includes(n)) && (moved === null ? !found.text.includes("moved") : found.text.includes(moved)) && found.h2 === "How to read the network",
     found ? { ...found, want: tie?.people, moved } : { tried: Math.min(60, Math.ceil(light.px.length / 7)) });
-  // a press on a tie keeps the selection (a paradigm at neither end)
+  // a tie the selection fades takes no pointer: over the same point, with a programme selected at neither end and
+  // not a neighbour of both, no tooltip, and the tooltip back once the selection is cleared
   if (found) {
-    const other = data.paradigms.find((p) => p.kind === "programme" && p.id !== found.a && p.id !== found.b);
+    const near = (id) => new Set(data.relationships.flatMap((r) => (r.sourceId === id ? [r.targetId] : r.targetId === id ? [r.sourceId] : [])));
+    const [na, nb] = [near(found.a), near(found.b)];
+    const away = data.paradigms.find((p) => p.kind === "programme" && p.id !== found.a && p.id !== found.b && !(na.has(p.id) && nb.has(p.id)));
+    const wiggle = async () => {
+      await tp.mouse.move(found.x + 1, found.y);
+      await tp.mouse.move(found.x, found.y);
+      return tip();
+    };
+    await tp.mouse.move(rect.x + 3, rect.y + 3);
+    await tp.evaluate((id) => (location.hash = `#network/p${id}`), away.id);
+    await tp.waitForFunction((n) => document.querySelector("#panel h2")?.textContent === n, away.name, { timeout: 3000 }).catch(() => {});
+    const fadedTip = await wiggle();
+    const fadedCount = await tp.evaluate(() => document.getElementById("space").dataset.tiesFaded);
+    await tp.mouse.move(rect.x + 3, rect.y + 3);
+    await tp.evaluate(() => (location.hash = "#network"));
+    await tp.waitForFunction(() => document.querySelector("#panel h2")?.textContent === "How to read the network", null, { timeout: 3000 }).catch(() => {});
+    const backTip = await wiggle();
+    check("a tie the selection fades takes no pointer: no tooltip over it while faded, and the tooltip back once the selection is cleared", fadedTip === null && Number(fadedCount) > 0 && backTip?.a === found.a && backTip?.b === found.b, { away: away.name, fadedTip, fadedCount, backTip });
+  }
+  // a press on a tie keeps the selection (the tie's own end, which keeps it whole and so under the pointer)
+  if (found) {
+    const other = byId.get(found.a);
+    await tp.mouse.move(rect.x + 3, rect.y + 3);
     await tp.evaluate((id) => (location.hash = `#network/p${id}`), other.id);
     await tp.waitForFunction((n) => document.querySelector("#panel h2")?.textContent === n, other.name, { timeout: 3000 }).catch(() => {});
     await tp.mouse.move(found.x + 1, found.y);
@@ -4149,8 +4175,8 @@ await darkCtx.close();
 
 // People's moves on the river: nothing at rest or under a band's hover; a selected person's path (the person with
 // the most programme entries, read at run time) as a dot per programme entry on its band's centre and a line between
-// consecutive dots; a programme's directed pairs under the People's moves switch, their far ends at 1; the union with
-// the counter-river; a hidden category; a reading switch; a hovered mark's tooltip and its person's marks hot, a
+// consecutive dots; a programme's directed pairs under the People's moves switch, their far ends at 1 and every other
+// band as the selection fades it; with the counter-river, the union of both at 1 and the rest at 0.1; a hidden category; a reading switch; a hovered mark's tooltip and its person's marks hot, a
 // press selecting the person; a person's link waiting for the people; no pointer while hidden; the ink in both themes
 {
   const base = url.replace(/#.*$/, "");
@@ -4225,6 +4251,12 @@ await darkCtx.close();
   await riverReady(mv);
   await mv.waitForTimeout(800);
   const offCount = await moves(mv);
+  // (the hover leaves 100 ms after the pointer)
+  await mv.mouse.move(5, 5);
+  await mv.waitForTimeout(400);
+  const fades = () => mv.evaluate(() => { const o = {}; for (const b of document.querySelectorAll("#river-area .pbar[data-id]")) (o[b.dataset.id] ??= new Set()).add(b.style.getPropertyValue("--o")); return Object.fromEntries(Object.entries(o).map(([k, s]) => [k, [...s].join("|")])); });
+  // the selection's own fading, without the switch
+  const f0 = await fades();
   await openDisplay(mv);
   const hiddenBefore = await mv.textContent("#displayHidden");
   await movesSwitch(mv, true);
@@ -4234,12 +4266,16 @@ await darkCtx.close();
   const hiddenOff = await mv.textContent("#displayHidden");
   await movesSwitch(mv, true);
   await waitMoves(mv, want1.length);
-  const fades = () => mv.evaluate(() => { const o = {}; for (const b of document.querySelectorAll("#river-area .pbar[data-id]")) (o[b.dataset.id] ??= new Set()).add(b.style.getPropertyValue("--o")); return Object.fromEntries(Object.entries(o).map(([k, s]) => [k, [...s].join("|")])); });
   const far = new Set(want1.map((m) => String(m.other)));
   const f1 = await fades();
   const lit = new Set([...far, "1"]);
-  const wrong = Object.entries(f1).filter(([id, v]) => v !== (lit.has(id) ? "1" : "0.1"));
-  check("a programme's moves show only under People's moves: its directed pairs with a programme at the far end, those far ends and the selection at 1, the rest at 0.1, and Show not counting the switch", offCount === "0" && progOn && wrong.length === 0 && hiddenBefore === hiddenAfter && hiddenAfter === hiddenOff && (await mv.locator("#optPeopleMoves[data-adds]").count()) === 1, { offCount, moves: await moves(mv), want: want1.length, wrong: wrong.slice(0, 4), hiddenBefore, hiddenAfter, hiddenOff });
+  // the far ends at 1, every other band as the selection fades it without the switch (some of them below 1)
+  const wrong = Object.entries(f1).filter(([id, v]) => v !== (far.has(id) ? "1" : f0[id]));
+  const kept = Object.keys(f1).filter((id) => !far.has(id) && f0[id] !== "1" && f0[id] !== "0.1");
+  check("a programme's moves show only under People's moves: its directed pairs with a programme at the far end, those far ends at 1, every other band as the selection fades it, and Show not counting the switch", offCount === "0" && progOn && wrong.length === 0 && kept.length > 0 && f0["1"] === "1" && hiddenBefore === hiddenAfter && hiddenAfter === hiddenOff && (await mv.locator("#optPeopleMoves[data-adds]").count()) === 1, { offCount, moves: await moves(mv), want: want1.length, wrong: wrong.slice(0, 4).map(([id, v]) => [id, v, f0[id]]), kept: kept.length, hiddenBefore, hiddenAfter, hiddenOff });
+
+  const movesLabel = await mv.evaluate(() => document.getElementById("optPeopleMoves")?.closest("label")?.textContent.trim() ?? null);
+  check("the People’s moves switch is labelled with a curly apostrophe", movesLabel === "People’s moves", { movesLabel });
 
   // with the counter-river too, every band either lights stands at 1
   await mv.check("#optDisciplineInfluences");
@@ -4369,6 +4405,42 @@ await darkCtx.close();
     panelBack = await moves(mv);
   }
   check("hovering a person's name in the panel draws their path over the selection's moves, and leaving takes it away", !!token && panelCount === String(want1.length + pathLength.get(bySlug.get(token).name) - 1) && panelBack === String(want1.length), { token, panelCount, panelBack });
+
+  // moving from a person's name straight onto an influence row previews that influence, as reaching the row from
+  // outside the panel does (on a page tall enough to show the nearest name and row together)
+  const tall = await browser.newPage({ viewport: { width: 1500, height: 1800 } });
+  await tall.goto(`${base}#p1`, { waitUntil: "load" });
+  await riverReady(tall);
+  await tall.waitForTimeout(600);
+  const [nameAt, rowAt] = await tall.evaluate(() => {
+    const p = document.getElementById("panel"), all = (sel) => [...p.querySelectorAll(sel)];
+    let best = null;
+    for (const n of all('[data-select^="q-"]')) for (const r of all("button[data-rel]")) { const d = Math.abs(n.getBoundingClientRect().top - r.getBoundingClientRect().top); if (!best || d < best.d) best = { n, r, d }; }
+    if (!best) return [null, null];
+    const box = p.getBoundingClientRect();
+    p.scrollTop += (best.n.getBoundingClientRect().top + best.r.getBoundingClientRect().top) / 2 - (box.top + p.clientHeight / 2);
+    const mid = (e) => { const r = e.getBoundingClientRect(), at = [r.left + r.width / 2, r.top + r.height / 2]; return document.elementFromPoint(...at)?.closest("[data-select], button[data-rel]") === e ? at : null; };
+    return [mid(best.n), mid(best.r)];
+  });
+  const panelFades = () => tall.evaluate(() => [...document.querySelectorAll("#river-area .pbar[data-id]")].map((b) => b.style.getPropertyValue("--o")).join(","));
+  let direct = null, viaName = null, atRest = null;
+  if (rowAt && nameAt) {
+    await tall.mouse.move(5, 5);
+    await tall.waitForTimeout(300);
+    atRest = await panelFades();
+    await tall.mouse.move(...rowAt);
+    await tall.waitForTimeout(300);
+    direct = await panelFades();
+    await tall.mouse.move(5, 5);
+    await tall.waitForTimeout(300);
+    await tall.mouse.move(...nameAt);
+    await tall.waitForTimeout(300);
+    await tall.mouse.move(...rowAt);
+    await tall.waitForTimeout(300);
+    viaName = await panelFades();
+  }
+  await tall.close();
+  check("moving from a person's name straight onto an influence row previews the influence", !!direct && direct !== atRest && viaName === direct, { found: !!rowAt && !!nameAt, previewed: direct !== atRest, same: viaName === direct });
 
   await mv.fill("#search", byId.get(1).name);
   await mv.waitForTimeout(300);

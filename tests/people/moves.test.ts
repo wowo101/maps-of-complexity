@@ -46,23 +46,32 @@ describe("arrivals, departures and ties", () => {
     expect(departuresOf(2, people, ps)).toEqual([{ person: 8, other: 3, year: 1955, otherYear: 1970 }]);
   });
 
+  // a person affiliated with the paradigms of their entries, and with any others given
+  const q = (id: number, entries: Entry[], also: number[] = []) => ({ id, entries, paradigms: [...entries.map((x) => x.paradigmId), ...also] });
   it("a tie points only where every person moved one way", () => {
     const mixed = sharedTies([
-      { id: 1, entries: [e(1, 1950), e(2, 1960)] },
-      { id: 2, entries: [e(1, 1950), e(2, 1960)] },
-      { id: 3, entries: [e(1, 1960), e(2, 1961)] },
-    ], ps);
+      q(1, [e(1, 1950), e(2, 1960)]),
+      q(2, [e(1, 1950), e(2, 1960)]),
+      q(3, [e(1, 1960), e(2, 1961)]),
+    ]);
     expect(mixed).toEqual([{ a: 1, b: 2, people: [1, 2, 3], toward: null }]);
     const clean = sharedTies([
-      { id: 1, entries: [e(1, 1950), e(2, 1960)] },
-      { id: 2, entries: [e(1, 1950), e(2, 1970)] },
-    ], ps);
+      q(1, [e(1, 1950), e(2, 1960)]),
+      q(2, [e(1, 1950), e(2, 1970)]),
+    ]);
     expect(clean[0].toward).toBe(2);
     const opposed = sharedTies([
-      { id: 1, entries: [e(1, 1950), e(2, 1960)] },
-      { id: 2, entries: [e(2, 1950), e(1, 1960)] },
-    ], ps);
+      q(1, [e(1, 1950), e(2, 1960)]),
+      q(2, [e(2, 1950), e(1, 1960)]),
+    ]);
     expect(opposed[0].toward).toBeNull();
+  });
+
+  it("an undated affiliation ties its paradigms and leaves the tie without a head", () => {
+    expect(sharedTies([q(1, [e(1, 1950)], [2])])).toEqual([{ a: 1, b: 2, people: [1], toward: null }]);
+    expect(sharedTies([q(1, [], [3, 2])])).toEqual([{ a: 2, b: 3, people: [1], toward: null }]);
+    const half = sharedTies([q(1, [e(1, 1950), e(2, 1960)]), q(2, [e(1, 1950)], [2])]);
+    expect(half).toEqual([{ a: 1, b: 2, people: [1, 2], toward: null }]);
   });
 });
 
@@ -93,5 +102,22 @@ describe("the data", () => {
     expect(want.size).toBe(186);
     expect(found).toEqual(want);
     expect([...found.values()].reduce((s, n) => s + n, 0)).toBe(249);
+  });
+
+  it("every pair of paradigms a person is affiliated with has a tie, an undated affiliation's too", () => {
+    const model = loadModel();
+    const people = model.people.map((p, id) => ({
+      id,
+      paradigms: p.affiliations.map((a) => a.paradigm.id),
+      entries: p.affiliations.flatMap((a) => (a.entry ? [{ paradigmId: a.paradigm.id, year: a.entry.year, source: a.entry.source }] : [])),
+    }));
+    const want = new Set<string>(), dated = new Set<string>();
+    for (const p of people) {
+      for (const x of p.paradigms) for (const y of p.paradigms) if (x < y) want.add(`${x}-${y}`);
+      for (const x of p.entries) for (const y of p.entries) if (x.paradigmId < y.paradigmId) dated.add(`${x.paradigmId}-${y.paradigmId}`);
+    }
+    const ties = sharedTies(people);
+    expect(new Set(ties.map((t) => `${t.a}-${t.b}`))).toEqual(want);
+    expect(want.size).toBeGreaterThan(dated.size);
   });
 });

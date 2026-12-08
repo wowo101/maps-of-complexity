@@ -54,17 +54,22 @@ export function departuresOf(id: number, people: Walker[], paradigms: Map<number
   return moves(id, people, paradigms, false);
 }
 
-// One tie per pair of paradigms with a shared person; toward is the later paradigm where all moved that way.
-export function sharedTies(people: Walker[], paradigms: Map<number, Placed>): Tie[] {
+// One tie per pair of paradigms a person is affiliated with, dated or not; toward is the later paradigm where every
+// person on the pair has both ends dated and moved that way, GAP years or more apart.
+export function sharedTies(people: (Walker & { paradigms: number[] })[]): Tie[] {
   const ties = new Map<string, { a: number; b: number; people: number[]; heads: Set<number | null> }>();
   for (const p of people) {
-    for (const pr of pairsOf(p.entries, paradigms)) {
-      const a = Math.min(pr.a, pr.b), b = Math.max(pr.a, pr.b);
-      const key = `${a}-${b}`;
-      const tie = ties.get(key) ?? { a, b, people: [], heads: new Set() };
-      tie.people.push(p.id);
-      tie.heads.add(pr.directed ? pr.b : null);
-      ties.set(key, tie);
+    const year = new Map(p.entries.map((e) => [e.paradigmId, e.year]));
+    const ids = [...new Set(p.paradigms)].sort((x, y) => x - y);
+    for (let i = 0; i < ids.length; i++) {
+      for (let j = i + 1; j < ids.length; j++) {
+        const [a, b] = [ids[i], ids[j]], ya = year.get(a), yb = year.get(b);
+        const key = `${a}-${b}`;
+        const tie = ties.get(key) ?? { a, b, people: [], heads: new Set() };
+        tie.people.push(p.id);
+        tie.heads.add(ya !== undefined && yb !== undefined && Math.abs(yb - ya) >= GAP ? (yb > ya ? b : a) : null);
+        ties.set(key, tie);
+      }
     }
   }
   return [...ties.values()].map((t) => {

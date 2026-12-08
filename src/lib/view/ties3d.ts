@@ -1,8 +1,8 @@
 // Shared people in the network view: one dashed tie in the page's soft ink (`--fg-2`) per pair of
 // paradigms that share people, from core to core, as wide as its number of people allows (tieWidth),
 // with a short, wide cone at the later paradigm where everyone on the pair moved that way. Each tie is
-// one mesh of its dashes, so the layer costs a draw call or two a tie; an invisible tube around it is
-// what the pointer finds, gaps included.
+// one mesh of its dashes, made the first time the switch is on, so the layer costs a draw call or two a tie;
+// an invisible tube around a tie drawn whole is what the pointer finds, gaps included, and a faded tie takes none.
 
 import * as THREE from "three";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
@@ -26,7 +26,7 @@ type Point = { x: number; y: number; z: number; core: number };
 export interface TieMeshes {
   // Shows the ties whose ends are both shown, while the switch is on, and fades them with the selection
   update(display: Pick<DisplayState, "sharedPeople" | "disciplines">, h: Highlight): void;
-  // The nearest tie shown along the ray, if any
+  // The nearest tie drawn whole along the ray, if any; a faded tie takes no pointer
   pick(raycaster: THREE.Raycaster): Tie | null;
   // Re-reads the ink
   setTheme(): void;
@@ -52,7 +52,7 @@ export function drawTies(scene: THREE.Scene, ties: Tie[], positions: Map<number,
     head: THREE.Mesh<THREE.ConeGeometry, THREE.MeshBasicMaterial> | null;
     hit: THREE.Mesh;
   }
-  const drawn: Drawn[] = ties.map((tie) => {
+  const build = (tie: Tie): Drawn => {
     // from core to core, as an influence runs
     const { from, dir, length } = coreToCore(positions.get(tie.a)!, positions.get(tie.b)!);
     // along local y from the a end (0) to the b end (length), the head's length kept clear at its end
@@ -85,17 +85,28 @@ export function drawTies(scene: THREE.Scene, ties: Tie[], positions: Map<number,
     hit.userData = { tie };
     place(hit);
     return { tie, dashes, head, hit };
-  });
+  };
 
+  // the meshes, made the first time the switch is on
+  let drawn: Drawn[] = [];
+  let built = false;
   let shown = new Set<Drawn>();
+  // the ties drawn whole, the only ones the pointer finds
+  let whole = new Set<Drawn>();
   let faded = 0;
-  const byTie = new Map(drawn.map((d) => [d.tie, d]));
+  const byTie = new Map<Tie, Drawn>();
   return {
     update(display, h) {
+      if (display.sharedPeople && !built) {
+        drawn = ties.map(build);
+        for (const d of drawn) byTie.set(d.tie, d);
+        built = true;
+      }
       const off = (id: number) => h.paradigms.get(id)!.hidden || (!display.disciplines && discipline(id));
       shown = new Set(display.sharedPeople ? drawn.filter((d) => !off(d.tie.a) && !off(d.tie.b)) : []);
       const max = Math.max(1, ...[...shown].map((d) => d.tie.people.length));
       faded = 0;
+      whole = new Set();
       for (const d of drawn) {
         const visible = shown.has(d);
         d.dashes.visible = d.hit.visible = visible;
@@ -107,15 +118,17 @@ export function drawTies(scene: THREE.Scene, ties: Tie[], positions: Map<number,
         // as an influence: whole with an end selected or hovered, or both ends lit; otherwise as faint as
         // its fainter sphere, and as an unconnected influence while something is selected
         const [sa, sb] = [h.paradigms.get(d.tie.a)!, h.paradigms.get(d.tie.b)!];
-        const whole = sa.focus || sa.hovered || sb.focus || sb.hovered || (sa.lit && sb.lit);
-        const opacity = whole ? 1 : Math.min(sphereOpacity(sa.opacity), sphereOpacity(sb.opacity)) * (h.selected ? INFLUENCE_UNCONNECTED : 1);
+        const full = sa.focus || sa.hovered || sb.focus || sb.hovered || (sa.lit && sb.lit);
+        const opacity = full ? 1 : Math.min(sphereOpacity(sa.opacity), sphereOpacity(sb.opacity)) * (h.selected ? INFLUENCE_UNCONNECTED : 1);
         faded += Number(opacity < 1);
+        if (opacity >= 1) whole.add(d);
         d.dashes.material.opacity = opacity;
         d.dashes.material.depthWrite = opacity >= SOLID;
       }
     },
     pick(raycaster) {
-      const hit = raycaster.intersectObjects(drawn.map((d) => d.hit), false).find((x) => x.object.visible);
+      if (!whole.size) return null;
+      const hit = raycaster.intersectObjects([...whole].map((d) => d.hit), false)[0];
       return hit ? (hit.object.userData.tie as Tie) : null;
     },
     setTheme() {

@@ -16,7 +16,7 @@ import { drawTies, tieTip } from "./ties3d";
 import { coreToCore } from "./core3d";
 import { hideTip, showTip } from "./tip";
 import { sharedTies, type Tie } from "../people";
-import { entriesOf, placedOf } from "./entries";
+import { entriesOf } from "./entries";
 import { networkEdgeWidth } from "../influence-width";
 import { currentTheme } from "./theme";
 
@@ -213,7 +213,7 @@ function drawSpace(container: HTMLElement, data: ViewData, layout: NetworkLayout
   const people = drawPeople(scene, data, layout.people, positions, () => [inkFaint, ink], colour);
   const pickable = [...solids, ...edges.values(), ...people.pickable];
   // One tie per pair of paradigms that share people, as wide as a strength-6 influence at the most shared
-  const ties = drawTies(scene, sharedTies(data.people.map((q) => ({ id: q.id, entries: entriesOf(q) })), placedOf(data.paradigms)), positions, () => inkSoft, networkEdgeWidth(6), isDiscipline, opacityOf);
+  const ties = drawTies(scene, sharedTies(data.people.map((q) => ({ id: q.id, entries: entriesOf(q), paradigms: q.affiliations.map((a) => a.paradigmId) }))), positions, () => inkSoft, networkEdgeWidth(6), isDiscipline, opacityOf);
   const personName = new Map(data.people.map((q) => [q.id, q.name]));
 
   // Edge vertex colours run from the source's colour to the target's, in the theme

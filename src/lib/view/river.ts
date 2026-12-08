@@ -548,13 +548,15 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     for (const id of [...lit]) if (h.paradigms.get(id)?.hidden) lit.delete(id);
     return lit;
   };
-  // The highlight the river draws: its own, and while a counter-river or a programme's moves show the bands either
-  // lights at 1 and the rest at 0.1, written through the one highlight so the strands' ends and the works follow
+  // The highlight the river draws: its own; while a counter-river shows, the bands it or a programme's moves light at
+  // 1 and the rest at 0.1; while only a programme's moves show, their far ends at 1 and the rest as the selection
+  // fades them; written through the one highlight so the strands' ends and the works follow
   const painted = (h: Highlight): Highlight => {
     const r = riverHighlight(h), counter = counterLit(h), moves = movesLit(h);
     if (!counter && !moves) return r;
     const lit = new Set([...(counter ?? []), ...(moves ?? [])]);
-    const paradigms = new Map([...r.paradigms].map(([id, s]) => [id, s.hidden ? s : { ...s, opacity: lit.has(id) ? 1 : 0.1 }]));
+    const opacity = (id: number, o: number) => (lit.has(id) ? 1 : counter ? 0.1 : o);
+    const paradigms = new Map([...r.paradigms].map(([id, s]) => [id, s.hidden ? s : { ...s, opacity: opacity(id, s.opacity) }]));
     return { ...r, paradigms };
   };
   let worksOn = true;

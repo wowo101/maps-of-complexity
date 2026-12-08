@@ -218,9 +218,10 @@ export function wireDetailButtons(root: HTMLElement, onSelect: (token: string) =
     onHoverPerson?.(token);
   };
   root.addEventListener("pointerover", (e) => {
+    // the person first, so leaving a name for an influence row clears the person before the row's influence is set
+    setPerson((e.target as Element).closest<HTMLElement>('[data-select^="q-"]')?.dataset.select ?? null);
     const b = (e.target as Element).closest<HTMLButtonElement>("button[data-rel]");
     set(b ? Number(b.dataset.rel) : null);
-    setPerson((e.target as Element).closest<HTMLElement>('[data-select^="q-"]')?.dataset.select ?? null);
   });
   root.addEventListener("pointerleave", () => {
     set(null);
