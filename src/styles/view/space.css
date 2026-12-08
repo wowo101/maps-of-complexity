@@ -17,3 +17,7 @@
 .p3d-person { font-family: var(--sans); font-size: 10px; font-style: italic; color: var(--fg-2); white-space: nowrap; transform: translateY(8px); text-shadow: 0 0 3px var(--bg), 0 0 2px var(--bg); }
 /* A lit person gains weight but keeps the softer ink, so names never outrank the paradigms */
 .p3d-person.is-lit { font-weight: 500; }
+/* A tie of shared people in the tooltip: its two paradigms, its people one a line, the way they moved */
+.work-tip .tie-tip { display: flex; flex-direction: column; gap: 2px; }
+.work-tip .tie-tip strong { font-weight: 600; }
+.work-tip .tie-tip-moved { margin-top: 2px; color: var(--fg-2); }

@@ -68,6 +68,7 @@ const switches: { id: string; label: string; views: ViewKind[]; on: boolean; add
     { id: "optPeopleMoves", label: "People's moves", views: ["river"], on: false, adds: true },
     { id: "optWorks", label: "Works and events", views: ["river", "lifecycles"], on: true },
     { id: "optPeople", label: "People", views: ["network"], on: false },
+    { id: "optSharedPeople", label: "Shared people", views: ["network"], on: false },
 ];
 const influenceViews: ViewKind[] = ["network"];
 for (const [name, views] of [...switches.map((s) => [s.id, s.views] as const), ["optConnections", influenceViews] as const])

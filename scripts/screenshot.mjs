@@ -1,6 +1,6 @@
 // Screenshots the visualisation and reports what was drawn in the view the URL opens (the river
 // on a bare URL), with the wedges of a counter-river and the lines of people's moves, for visual review.
-// Usage: node scripts/screenshot.mjs [url] [outfile] [--dark] [--zoom=N] [--scale=works] [--group=G] [--fit=F] [--width=N] [--height=N] [--latency=ms] [--kbps=N] [--lens=shade|halo] [--heights=total|scale] [--moves] [--clip=x,y,w,h]
+// Usage: node scripts/screenshot.mjs [url] [outfile] [--dark] [--zoom=N] [--scale=works] [--group=G] [--fit=F] [--width=N] [--height=N] [--latency=ms] [--kbps=N] [--lens=shade|halo] [--heights=total|scale] [--moves] [--shared] [--clip=x,y,w,h]
 // Defaults: the astro preview URL and screenshots/latest.png; --dark emulates a system
 // dark colour scheme; --zoom presses the zoom button N times; --scale chooses the Lifecycles
 // view's scale (peak or works), --group its grouping (none, category or decade) and --fit
@@ -8,7 +8,7 @@
 // sets the viewport's width (1500 px) and --height its height (2400 px, so a long view is captured whole; a laptop's
 // height shows what a reader first sees); --latency adds that many milliseconds to every request and
 // --kbps caps the download rate (kilobytes a second), so the request chain's round trips show in
-// the time to drawn; --moves turns on the river's People's moves before the capture; --clip captures that page rectangle instead of the full page. Exit code 1 if the page
+// the time to drawn; --moves turns on the river's People's moves and --shared the network's Shared people before the capture; --clip captures that page rectangle instead of the full page. Exit code 1 if the page
 // logged errors or nothing was drawn.
 import { chromium } from "@playwright/test";
 import { mkdirSync } from "node:fs";
@@ -18,6 +18,7 @@ const args = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 const flag = (name) => process.argv.find((a) => a === `--${name}` || a.startsWith(`--${name}=`))?.split("=")[1] ?? process.argv.includes(`--${name}`);
 const dark = flag("dark") === true;
 const movesOn = flag("moves") === true;
+const sharedOn = flag("shared") === true;
 const url = args[0] ?? "http://localhost:4321/";
 const out = args[1] ?? "screenshots/latest.png";
 mkdirSync(dirname(out), { recursive: true });
@@ -55,7 +56,7 @@ await page
   .waitForFunction((sel) => !document.querySelector(`${sel} #lifecycles-area`) || document.querySelector(`${sel} #lifecycles-area`)?.getAttribute("data-ready") === "true", visible, { timeout: 40000 })
   .catch(() => errors.push("the Lifecycles view did not report ready within 40 s"));
 await page.waitForLoadState("networkidle");
-if (movesOn) await page.evaluate(() => { const box = document.getElementById("optPeopleMoves"); if (box && !box.checked) box.click(); });
+for (const [on, id] of [[movesOn, "optPeopleMoves"], [sharedOn, "optSharedPeople"]]) if (on) await page.evaluate((id) => { const box = document.getElementById(id); if (box && !box.checked) box.click(); }, id);
 // a counter-river and people's moves are drawn once their field arrives
 await page.waitForFunction(() => { const a = document.getElementById("river-area"); return !a || a.offsetParent === null || a.dataset.counter !== undefined || !document.querySelector("#river-area svg"); }, null, { timeout: 5000 }).catch(() => {});
 // (moves are expected for --moves and for a link to a person; elsewhere their count is read as it is)
@@ -76,6 +77,7 @@ const shown = await page.evaluate((sel) => ({
   works: [...document.querySelectorAll(`${sel} .pwork`)].filter((w) => getComputedStyle(w).display !== "none").length,
   labels: [...document.querySelectorAll(`${sel} .pwork-label`)].filter((w) => getComputedStyle(w).display !== "none").length,
   people: document.getElementById("space")?.dataset.peopleShown,
+  ties: document.getElementById("space")?.dataset.tiesShown,
   wedges: document.querySelectorAll(`${sel} .pcounter .pwedge`).length,
   moves: document.getElementById("river-area")?.dataset.moves,
 }), visible);
@@ -83,6 +85,6 @@ const clip = typeof flag("clip") === "string" ? Object.fromEntries(flag("clip").
 await page.screenshot({ path: out, fullPage: !clip, clip });
 await browser.close();
 
-console.log(`${out}: ${counts.view} view, ${dark ? "dark" : "light"} scheme, ${counts.paradigms} paradigms, ${counts.connections} connections, ${counts.requests} requests, drawn after ${drawn} ms; works shown ${shown.works}, labels ${shown.labels}, people ${shown.people ?? "-"}, wedges drawn ${shown.wedges}, moves drawn ${shown.moves ?? "-"}`);
+console.log(`${out}: ${counts.view} view, ${dark ? "dark" : "light"} scheme, ${counts.paradigms} paradigms, ${counts.connections} connections, ${counts.requests} requests, drawn after ${drawn} ms; works shown ${shown.works}, labels ${shown.labels}, people ${shown.people ?? "-"}, ties ${shown.ties ?? "-"}, wedges drawn ${shown.wedges}, moves drawn ${shown.moves ?? "-"}`);
 for (const e of errors) console.log(`  ERROR ${e}`);
 process.exit(errors.length ? 1 : 0);

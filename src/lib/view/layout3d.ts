@@ -4,7 +4,7 @@
 import { extent, randomLcg, scaleLinear, scaleSqrt } from "d3";
 import { forceCollide, forceLink, forceManyBody, forceSimulation, forceX, forceY, forceZ, type Node3D } from "d3-force-3d";
 import { CONFIG } from "../config";
-import { widthWeight } from "../influence-width";
+import { networkEdgeWidth } from "../influence-width";
 import type { ParadigmKind } from "../model";
 import type { ViewParadigm, ViewPerson, ViewRelationship } from "./types";
 import { influenceScale } from "./influence";
@@ -29,14 +29,13 @@ function graphScales(paradigms: ViewParadigm[]) {
   const programmes = paradigms.filter((p) => p.kind === "programme");
   const [minSig, maxSig] = extent(programmes, (p) => p.significance) as [number, number];
   const radius = scaleSqrt().domain([minSig, maxSig]).range(g.radiusRange).clamp(true);
-  const edgeWidth = (strength: number) => g.edgeWidth[0] + (g.edgeWidth[1] - g.edgeWidth[0]) * widthWeight(strength);
   const linkDistance = scaleLinear().domain([1, 10]).range(g.linkDistance).clamp(true);
   return {
     radius: (p: ViewParadigm) => (p.kind === "discipline" ? g.disciplineRadius : radius(p.significance)),
     core: (p: ViewParadigm) => (p.kind === "discipline" ? g.disciplineCoreRadius : radius(p.significance)),
     // What the layout keeps clear of other nodes
     collide: (p: ViewParadigm) => (p.kind === "discipline" ? g.disciplineCollideRadius : radius(p.significance)),
-    edgeWidth: (source: ViewParadigm, strength: number) => (source.kind === "discipline" ? g.disciplineEdgeWidth : edgeWidth(strength)),
+    edgeWidth: (source: ViewParadigm, strength: number) => (source.kind === "discipline" ? g.disciplineEdgeWidth : networkEdgeWidth(strength)),
     linkDistance: (source: ViewParadigm, strength: number) => (source.kind === "discipline" ? g.disciplineLinkDistance : linkDistance(strength)),
   };
 }

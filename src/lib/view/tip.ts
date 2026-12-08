@@ -1,5 +1,5 @@
-// The page's one tooltip for works, shared by the river and the Lifecycles view: a work's full
-// citation, or a precursor's title, following the pointer.
+// The page's one tooltip, shared by the river, the Lifecycles view and the network: a work's full
+// citation, or a precursor's title, following the pointer; the network's ties show theirs through showTip.
 
 import { citationNode } from "./cite";
 import type { ViewWork } from "./types";
@@ -14,6 +14,21 @@ function tipElement(): HTMLDivElement {
   tipNode.hidden = true;
   document.body.append(tipNode);
   return tipNode;
+}
+
+// The tooltip holding `content` beside a point on the screen, and hidden
+export function showTip(content: Node, x: number, y: number): void {
+  const tip = tipElement();
+  tip.replaceChildren(content);
+  placeAt(tip, x, y);
+}
+function placeAt(tip: HTMLDivElement, x: number, y: number): void {
+  tip.hidden = false;
+  tip.style.left = `${x + 14}px`;
+  tip.style.top = `${y + 16}px`;
+}
+export function hideTip(): void {
+  if (tipNode) tipNode.hidden = true;
 }
 
 function precursorNode(node: SVGElement): HTMLSpanElement {
@@ -35,11 +50,7 @@ export function wireTip(root: HTMLElement, works: Map<number, ViewWork>, influen
   const workAt = (t: EventTarget | null) => (t as Element | null)?.closest<SVGElement>(".pwork, .pwork-links, .pancestor");
   let wedgeShown: number | null = null;
   let moveShown: SVGElement | null = null;
-  const place = (e: PointerEvent) => {
-    tip.hidden = false;
-    tip.style.left = `${e.clientX + 14}px`;
-    tip.style.top = `${e.clientY + 16}px`;
-  };
+  const place = (e: PointerEvent) => placeAt(tip, e.clientX, e.clientY);
   root.addEventListener("pointermove", (e) => {
     const mark = move ? (e.target as Element | null)?.closest<SVGElement>(".pmove-hit, .pmove, .pmove-dot") : null;
     if (mark) {

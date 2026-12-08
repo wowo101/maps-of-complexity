@@ -81,7 +81,7 @@ export const DIRECT = 0.68;
 const UNCONNECTED = 0.16;
 const HIDDEN = 0.1;
 export const INFLUENCE_REST = 0.72;
-const INFLUENCE_UNCONNECTED = 0.06;
+export const INFLUENCE_UNCONNECTED = 0.06;
 // While something is hovered, everything outside its neighbourhood steps back by this
 // factor so the hovered group comes forward, and the group itself is at least this
 export const HOVER_BACKDROP = 0.7;

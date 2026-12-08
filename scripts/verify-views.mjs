@@ -5,7 +5,7 @@
 // Show flyout opens and closes, its switches hide influences by type in the network and the
 // Show button counts the current view's switches, the theme follows the system or a stored
 // choice and repaints the river, the panel and the network canvas, the works and people layers
-// switch, filter and select, a programme's panel prints its measured ranges (an ongoing one's no end), the search field's clear button empties it, the river scrolls,
+// switch, filter and select, the network's ties of shared people count, hide, show their people and take the ink, a programme's panel prints its measured ranges (an ongoing one's no end), the search field's clear button empties it, the river scrolls,
 // zooms, selects by pointer and keyboard and reads two ways, its year axes light the programmes near
 // their peak of generativity in the year pointed at and draws people's moves, and the Lifecycles view
 // rules a year across its panels, marks a selected one and its works in place, clears on a press
@@ -491,11 +491,12 @@ await page.reload({ waitUntil: "load" });
 await ready3d(page);
 check("display flyout is closed on load", (await page.isHidden("#displayPanel")) && (await page.getAttribute("#displayButton", "aria-expanded")) === "false");
 check("display flyout lists one switch per type in the data", (await page.locator("#displayPanel input[data-type]").count()) === types.length, await page.locator("#displayPanel input[data-type]").count());
-check("the network starts with people and disciplines off, counted as hidden", (await buttonText(page)) === hiddenLabel(2), await buttonText(page));
+check("the network starts with people, disciplines and shared people off, counted as hidden", (await buttonText(page)) === hiddenLabel(3), await buttonText(page));
 // the flyout's checks below start with every switch on
 await openDisplay(page);
 await page.click("#optDisciplines");
 await page.click("#optPeople");
+await page.click("#optSharedPeople");
 await page.keyboard.press("Escape");
 await page.focus("#displayButton");
 await page.keyboard.press("Enter");
@@ -826,7 +827,7 @@ await darkCtx.close();
   await setSwitch(wp, "#optPeople", true);
   check("people on, with the disciplines, draws everyone of several paradigms", (await peopleShown()) === bridges, { shown: await peopleShown(), bridges });
   await setSwitch(wp, "#optPeople", false);
-  check("people off hides them and counts as hidden in the network", (await peopleShown()) === 0 && (await buttonText(wp)) === hiddenLabel(1), { shown: await peopleShown(), button: await buttonText(wp) });
+  check("people off hides them and counts as hidden in the network (beside shared people, off)", (await peopleShown()) === 0 && (await buttonText(wp)) === hiddenLabel(2), { shown: await peopleShown(), button: await buttonText(wp) });
   await setSwitch(wp, "#optPeople", true);
   // A labelled person's sphere sits just above their label
   await wp.evaluate(() => document.activeElement?.blur());
@@ -884,6 +885,146 @@ await darkCtx.close();
   const deep = await wp.evaluate(() => ({ on: document.getElementById("optPeople").checked, h2: document.querySelector("#panel h2")?.textContent, hash: location.hash }));
   check("a person deep link opens the person with People on", deep.on && deep.h2 === vn.name && deep.hash === `#network/q-${vn.slug}`, deep);
   await wp.close();
+}
+
+// Shared people in the network: one tie per pair of paradigms that share people (read from the people's entry
+// years), off at first; on, the ties between shown paradigms (between programmes with the disciplines off, all
+// with them on), a hidden category dropping its ties, the frame not refitting, a tie found under the pointer
+// listing exactly its people in the tooltip (and the way they moved where all moved one way), a press on it
+// keeping the selection, and the ink the theme's --fg-2 in both themes
+{
+  const base = url.replace(/#.*$/, "");
+  const byId = new Map(data.paradigms.map((p) => [p.id, p]));
+  const ties = new Map();
+  for (const q of data.people) {
+    const es = q.affiliations.filter((a) => a.entry).map((a) => ({ id: a.paradigmId, year: a.entry.year }));
+    for (let i = 0; i < es.length; i++)
+      for (let j = i + 1; j < es.length; j++) {
+        const [a, b] = [Math.min(es[i].id, es[j].id), Math.max(es[i].id, es[j].id)];
+        const t = ties.get(`${a}-${b}`) ?? { a, b, people: [], heads: new Set() };
+        const [x, y] = [es[i], es[j]];
+        t.people.push(q.name);
+        t.heads.add(Math.abs(x.year - y.year) >= 3 ? (x.year > y.year ? x.id : y.id) : null);
+        ties.set(`${a}-${b}`, t);
+      }
+  }
+  for (const t of ties.values()) t.toward = t.heads.size === 1 && [...t.heads][0] !== null ? [...t.heads][0] : null;
+  const programme = (id) => byId.get(id).kind === "programme";
+  const tiesShown = (pg) => pg.evaluate(() => document.getElementById("space").dataset.tiesShown ?? "missing");
+  const setSwitch = async (pg, id, on) => {
+    await openDisplay(pg);
+    if ((await pg.isChecked(id, { timeout: 3000 }).catch(() => null)) !== on) await pg.click(id, { timeout: 3000 }).catch(() => {});
+    await pg.keyboard.press("Escape");
+  };
+  const tp = await browser.newPage({ viewport: { width: 1500, height: 1100 } });
+  tp.on("pageerror", (e) => errors.push(String(e)));
+  await tp.goto(`${base}#network`, { waitUntil: "load" });
+  await ready3d(tp);
+  const hiddenAtRest = await buttonText(tp);
+  check("shared people start off in the network and draw no tie", (await tp.locator("#optSharedPeople").count()) === 1 && !(await tp.isChecked("#optSharedPeople").catch(() => true)) && (await tiesShown(tp)) === "0", { ties: await tiesShown(tp) });
+  // the frame stays: every label where it was
+  const placed = () => tp.evaluate(() => [...document.querySelectorAll("#space .p3d-label")].map((el) => el.style.transform).join("|"));
+  const before = await placed();
+  await setSwitch(tp, "#optSharedPeople", true);
+  const between = [...ties.values()].filter((t) => programme(t.a) && programme(t.b)).length;
+  check("shared people on, disciplines off: a tie for each pair of programmes that share people, counted as hidden when off", (await tiesShown(tp)) === String(between) && between > 50 && (await buttonText(tp)) === hiddenLabel(2) && hiddenAtRest === hiddenLabel(3), { shown: await tiesShown(tp), want: between, button: await buttonText(tp), hiddenAtRest });
+  const after = await placed();
+  check("the shared people switch does not refit the frame", before === after && before.length > 0);
+  await setSwitch(tp, "#optDisciplines", true);
+  check("with the disciplines on, a tie for every pair of paradigms that share people", (await tiesShown(tp)) === String(ties.size), { shown: await tiesShown(tp), want: ties.size });
+  const cat = byId.get(7).category;
+  await tp.click(`.categories button[data-category="${cat}"]`);
+  const kept = [...ties.values()].filter((t) => byId.get(t.a).category !== cat && byId.get(t.b).category !== cat).length;
+  check("a hidden category drops its ties", (await tiesShown(tp)) === String(kept) && kept < ties.size, { shown: await tiesShown(tp), want: kept });
+  await tp.click(`.categories button[data-category="${cat}"]`);
+  await setSwitch(tp, "#optDisciplines", false);
+
+  // the ties' pixels: those that change when the ties are drawn, the names hidden, closer in
+  await tp.evaluate(() => document.activeElement?.blur());
+  for (let i = 0; i < 3; i++) await tp.click("#zoomIn");
+  const noLabels = await tp.addStyleTag({ content: "#space .p3d-label, #space .p3d-person { visibility: hidden !important; }" });
+  const shot = async () => (await tp.locator("#space canvas").screenshot()).toString("base64");
+  const tiePixels = async () => {
+    await setSwitch(tp, "#optSharedPeople", false);
+    const off = await shot();
+    await setSwitch(tp, "#optSharedPeople", true);
+    const on = await shot();
+    return tp.evaluate(async ([off, on]) => {
+      const read = async (b64) => {
+        const img = new Image();
+        img.src = "data:image/png;base64," + b64;
+        await img.decode();
+        const c = document.createElement("canvas");
+        [c.width, c.height] = [img.width, img.height];
+        const g = c.getContext("2d");
+        g.drawImage(img, 0, 0);
+        return { d: g.getImageData(0, 0, c.width, c.height).data, w: c.width };
+      };
+      const [a, b] = [await read(off), await read(on)];
+      const out = [];
+      for (let i = 0; i < a.d.length; i += 4) {
+        const diff = Math.abs(a.d[i] - b.d[i]) + Math.abs(a.d[i + 1] - b.d[i + 1]) + Math.abs(a.d[i + 2] - b.d[i + 2]);
+        if (diff > 30) out.push({ x: (i / 4) % a.w, y: Math.floor(i / 4 / a.w), diff, rgb: [b.d[i], b.d[i + 1], b.d[i + 2]] });
+      }
+      return out.sort((p, q) => q.diff - p.diff);
+    }, [off, on]);
+  };
+  const median = (xs) => [...xs].sort((p, q) => p - q)[Math.floor(xs.length / 2)];
+  // the ink: the median of the pixels the ties change most, against the theme's --fg-2
+  const inkOf = async () => {
+    const px = await tiePixels();
+    // a pixel inside a dash: its neighbours either side along a row or a column changed too
+    const at = new Set(px.map((p) => `${p.x},${p.y}`));
+    const inner = px.filter((p) => (at.has(`${p.x - 1},${p.y}`) && at.has(`${p.x + 1},${p.y}`)) || (at.has(`${p.x},${p.y - 1}`) && at.has(`${p.x},${p.y + 1}`)));
+    const got = inner.length >= 20 ? [0, 1, 2].map((k) => median(inner.map((p) => p.rgb[k]))) : null;
+    const want = hexRgb(await tp.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue("--fg-2").trim()));
+    return { got, want, n: px.length, inner: inner.length, ok: !!got && got.every((v, k) => Math.abs(v - want[k]) <= 12), px };
+  };
+  const light = await inkOf();
+  await tp.click('.theme-switch [data-theme-choice="dark"]');
+  const dark = await inkOf();
+  await tp.click('.theme-switch [data-theme-choice="auto"]');
+  await noLabels.evaluate((el) => el.remove());
+  check("the ties are drawn in the theme's --fg-2 in both themes", light.ok && dark.ok && light.want.join() !== dark.want.join(), { light: { got: light.got, want: light.want, n: light.n, inner: light.inner }, dark: { got: dark.got, want: dark.want, n: dark.n, inner: dark.inner } });
+
+  // a tie under the pointer lists its people, and where all moved one way, which; the panel previews nothing
+  const tip = () => tp.evaluate(() => {
+    const t = document.querySelector(".work-tip");
+    const box = t && !t.hidden ? t.querySelector(".tie-tip") : null;
+    return box ? { a: Number(box.dataset.a), b: Number(box.dataset.b), people: [...box.querySelectorAll("[data-person]")].map((p) => p.textContent), text: box.textContent } : null;
+  });
+  const rect = await tp.locator("#space canvas").boundingBox();
+  let found = null;
+  for (const p of light.px.filter((_, i) => i % 7 === 0).slice(0, 60)) {
+    await tp.mouse.move(Math.round(rect.x + p.x), Math.round(rect.y + p.y));
+    const t = await tip();
+    if (t) {
+      found = { ...t, x: Math.round(rect.x + p.x), y: Math.round(rect.y + p.y), h2: await tp.textContent("#panel h2") };
+      break;
+    }
+  }
+  const tie = found && ties.get(`${found.a}-${found.b}`);
+  const names = (t) => [byId.get(t.a).name, byId.get(t.b).name];
+  const moved = tie && tie.toward !== null ? `moved ${byId.get(tie.toward === tie.a ? tie.b : tie.a).name} → ${byId.get(tie.toward).name}` : null;
+  check("a tie under the pointer lists exactly its people, and the way they moved where all moved one way, and previews nothing",
+    !!tie && JSON.stringify([...found.people].sort()) === JSON.stringify([...tie.people].sort()) && names(tie).every((n) => found.text.includes(n)) && (moved === null ? !found.text.includes("moved") : found.text.includes(moved)) && found.h2 === "How to read the network",
+    found ? { ...found, want: tie?.people, moved } : { tried: Math.min(60, Math.ceil(light.px.length / 7)) });
+  // a press on a tie keeps the selection (a paradigm at neither end)
+  if (found) {
+    const other = data.paradigms.find((p) => p.kind === "programme" && p.id !== found.a && p.id !== found.b);
+    await tp.evaluate((id) => (location.hash = `#network/p${id}`), other.id);
+    await tp.waitForFunction((n) => document.querySelector("#panel h2")?.textContent === n, other.name, { timeout: 3000 }).catch(() => {});
+    await tp.mouse.move(found.x + 1, found.y);
+    await tp.mouse.move(found.x, found.y);
+    const over = await tip();
+    await tp.mouse.click(found.x, found.y);
+    await tp.waitForTimeout(200);
+    check("a press on a tie does nothing: the selection stays", !!over && hash(tp) === `#network/p${other.id}`, { over: !!over, hash: hash(tp) });
+    await tp.mouse.move(rect.x + 3, rect.y + 3);
+    await tp.waitForTimeout(100);
+    check("leaving the tie hides its tooltip", (await tip()) === null);
+  }
+  await tp.close();
 }
 
 // Scrolled under the sticky bars, nothing of the network shows through them: the bars look

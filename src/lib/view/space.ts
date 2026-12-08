@@ -12,10 +12,15 @@ import type { DisplayState, Drawing, NetworkLayout, ViewData, ViewEnv, ZoomContr
 import { DIRECT, type Highlight } from "./highlight";
 import type { MapHandlers } from "./interact";
 import { drawPeople } from "./people3d";
+import { drawTies, tieTip } from "./ties3d";
+import { hideTip, showTip } from "./tip";
+import { sharedTies, type Tie } from "../people";
+import { entriesOf, placedOf } from "./entries";
+import { networkEdgeWidth } from "../influence-width";
 import { currentTheme } from "./theme";
 
 interface SpaceDrawing extends Drawing {
-  // the influence types, the disciplines and the people
+  // the influence types, the disciplines, the people and the ties of shared people
   setDisplay(d: DisplayState): void;
   // Re-reads the theme's palette and surface and recolours everything
   setTheme(): void;
@@ -61,12 +66,14 @@ function drawSpace(container: HTMLElement, data: ViewData, layout: NetworkLayout
   // colour from the page's custom properties
   const colour = (id: number) => new THREE.Color(data.colors[currentTheme()][paradigms.get(id)!.category]);
   const ink = new THREE.Color();
+  const inkSoft = new THREE.Color();
   const inkFaint = new THREE.Color();
   const ground = new THREE.Color();
   const readTheme = () => {
     const style = getComputedStyle(container);
     const token = (name: string, fallback: string) => style.getPropertyValue(name).trim() || fallback;
     ink.set(token("--fg", "#000000"));
+    inkSoft.set(token("--fg-2", "#555555"));
     inkFaint.set(token("--fg-3", "#808080"));
     ground.set(token("--fg-3", "#808080"));
   };
@@ -212,6 +219,8 @@ function drawSpace(container: HTMLElement, data: ViewData, layout: NetworkLayout
   const solids = [...[...nodes.values()].filter((m) => !cores.has(m.userData.id as number)), ...cores.values()];
   const people = drawPeople(scene, data, layout.people, positions, () => [inkFaint, ink], colour);
   const pickable = [...solids, ...edges.values(), ...people.pickable];
+  // One tie per pair of paradigms that share people, as wide as a strength-6 influence at the most shared
+  const ties = drawTies(scene, sharedTies(data.people.map((q) => ({ id: q.id, entries: entriesOf(q) })), placedOf(data.paradigms)), positions, () => inkSoft, networkEdgeWidth(6), isDiscipline);
 
   // Edge vertex colours run from the source's colour to the target's, in the theme
   const paintEdges = () => {
@@ -407,15 +416,30 @@ function drawSpace(container: HTMLElement, data: ViewData, layout: NetworkLayout
 
   const raycaster = new THREE.Raycaster();
   const pointer = new THREE.Vector2();
-  const targetAt = (e: MouseEvent): Selected => {
+  // What lies under the pointer: a solid (a sphere, a core, an influence or a person), else a tie of
+  // shared people, else a balloon
+  const targetAt = (e: MouseEvent): { target: Selected; tie: Tie | null } => {
     const rect = renderer.domElement.getBoundingClientRect();
     pointer.set(((e.clientX - rect.left) / rect.width) * 2 - 1, -((e.clientY - rect.top) / rect.height) * 2 + 1);
     raycaster.setFromCamera(pointer, camera);
-    const hit = raycaster.intersectObjects(pickable, false).find((h) => h.object.visible) ?? raycaster.intersectObjects(balloons, false).find((h) => h.object.visible);
-    return hit ? (hit.object.userData as Selected) : null;
+    const solid = raycaster.intersectObjects(pickable, false).find((h) => h.object.visible);
+    const tie = solid ? null : ties.pick(raycaster);
+    const hit = solid ?? (tie ? undefined : raycaster.intersectObjects(balloons, false).find((h) => h.object.visible));
+    return { target: hit ? (hit.object.userData as Selected) : null, tie };
   };
   let hovered: Selected = null;
-  const hover = (t: Selected) => {
+  // A tie under the pointer shows its people in the tooltip and previews nothing
+  let tipped: Tie | null = null;
+  let tipNode: HTMLElement | null = null;
+  const hover = ({ target: t, tie }: { target: Selected; tie: Tie | null }, e?: MouseEvent) => {
+    if (tie && e) {
+      if (tie !== tipped) tipNode = tieTip(tie, data);
+      tipped = tie;
+      showTip(tipNode!, e.clientX, e.clientY);
+    } else if (tipped) {
+      tipped = tipNode = null;
+      hideTip();
+    }
     if (sameSelection(t, hovered)) return;
     hovered = t;
     handlers.onHover(t);
@@ -426,29 +450,33 @@ function drawSpace(container: HTMLElement, data: ViewData, layout: NetworkLayout
   const travelled = (e: MouseEvent) => (pressed ? Math.hypot(e.clientX - pressed[0], e.clientY - pressed[1]) : 0);
   renderer.domElement.addEventListener("pointermove", (e) => {
     if (pressed && travelled(e) > CLICK_SLACK) orbiting = true;
-    if (!orbiting) hover(targetAt(e));
+    if (!orbiting) hover(targetAt(e), e);
+    else hover({ target: hovered, tie: null });
   });
-  renderer.domElement.addEventListener("pointerleave", () => hover(null));
+  renderer.domElement.addEventListener("pointerleave", () => hover({ target: null, tie: null }));
   renderer.domElement.addEventListener("pointerdown", (e) => {
     pressed = [e.clientX, e.clientY];
     orbiting = false;
   });
   renderer.domElement.addEventListener("pointerup", (e) => {
     orbiting = false;
-    hover(targetAt(e));
+    hover(targetAt(e), e);
   });
   renderer.domElement.addEventListener("click", (e) => {
     if (e.detail > 1) return;
     const moved = travelled(e);
     pressed = null;
     if (moved > CLICK_SLACK) return;
-    handlers.onActivate(targetAt(e));
+    // a press on a tie does nothing
+    const { target, tie } = targetAt(e);
+    if (!tie) handlers.onActivate(target);
   });
 
   // -- highlight ------------------------------------------------------------------------
 
   let typesShown: ReadonlySet<string> = new Set(data.relationships.map((r) => r.type));
   let disciplinesShown = true;
+  let sharedShown = false;
   const touchesDiscipline = (id: number) => {
     const r = relationships.get(id)!;
     return cores.has(r.sourceId) || cores.has(r.targetId);
@@ -490,10 +518,12 @@ function drawSpace(container: HTMLElement, data: ViewData, layout: NetworkLayout
       edgesShown += Number(mesh.visible);
     }
     people.apply(h, disciplinesShown);
-    // The counts of drawn paradigms, influences and people, which the page's checks read
+    ties.update({ sharedPeople: sharedShown, disciplines: disciplinesShown }, h);
+    // The counts of drawn paradigms, influences, people and ties, which the page's checks read
     container.dataset.paradigmsShown = String(paradigmsShown);
     container.dataset.edgesShown = String(edgesShown);
     container.dataset.peopleShown = String(people.shown());
+    container.dataset.tiesShown = String(ties.shown());
     render();
   };
 
@@ -504,10 +534,11 @@ function drawSpace(container: HTMLElement, data: ViewData, layout: NetworkLayout
       reset: toFrame,
     },
     // A change of the disciplines or people refits the frame, and moves the camera to it unless the
-    // reader has moved it since; Fit goes to the frame of what is shown
+    // reader has moved it since; Fit goes to the frame of what is shown. The ties refit nothing
     setDisplay(d) {
       typesShown = d.types;
       disciplinesShown = d.disciplines;
+      sharedShown = d.sharedPeople;
       if (d.disciplines !== framed[0] || d.people !== framed[1]) {
         framed = [d.disciplines, d.people];
         frame = frameOf(...framed);
@@ -519,6 +550,7 @@ function drawSpace(container: HTMLElement, data: ViewData, layout: NetworkLayout
     setTheme() {
       readTheme();
       people.setTheme();
+      ties.setTheme();
       sky.groundColor.copy(ground);
       for (const ring of rings.values()) (ring.material as THREE.MeshBasicMaterial).color.copy(ink);
       paintEdges();
