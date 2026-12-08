@@ -34,14 +34,14 @@ Suggested: Ralph Gerard, Ludwig von Bertalanffy, Kenneth Boulding, Anatol Rapopo
 
 Today: Murray Gell-Mann (1), Philip Anderson (2), Stuart Kauffman (3), George Cowan (4), Melanie Mitchell (5)
 Rule: Stuart Kauffman (21,743), Philip Anderson (6,194), Herbert A. Simon (4,473), Melanie Mitchell (2,979), Stephen Wolfram (1,932)
-Suggested: Murray Gell-Mann, George Cowan, Stuart Kauffman, Philip Anderson, Melanie Mitchell, Stephen Wolfram
+Suggested: Murray Gell-Mann, George Cowan, Stuart Kauffman, Philip Anderson, Melanie Mitchell
 
 | Case | Person | Citations | Works | First | Note | Suggestion | Your ruling |
 |---|---|---|---|---|---|---|---|
 | Drop (judged 4, rule –) | George Cowan | 0 | 0 | – | SFI co-founder and first president from 1984 (Cowan 1995, Complexity 1(3)) | Keep, note: no work of theirs in its literature uses its words; the affiliation's note gives a founding or organising part | |
 | Drop (judged 1, rule –) | Murray Gell-Mann | 0 | 1 | 1995 | SFI co-founder 1984; *The Quark and the Jaguar* 1994 | Keep, note: no work of theirs in its literature uses its words; the affiliation's note gives a founding or organising part | |
 | Add (rule 3) | Herbert A. Simon | 4,473 | 1 | 1962 | “The Architecture of Complexity” 1962 (Proc. Am. Phil. Soc. 106); a precursor | Keep out, note: a precursor, by the note | |
-| Add (rule 5) | Stephen Wolfram | 1,932 | 1 | 1984 | “Complex systems theory” talk at the SFI founding workshop 1984 (Pines (ed.) 1988); founded the journal Complex Systems 1987 | Add | |
+| Add (rule 5) | Stephen Wolfram | 1,932 | 1 | 1984 | “Complex systems theory” talk at the SFI founding workshop 1984 (Pines (ed.) 1988); founded the journal Complex Systems 1987 | Keep out, note: the count holds | |
 
 ### Complex Adaptive Systems (9)
 

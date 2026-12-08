@@ -111,12 +111,13 @@ def main():
         side = lambda r: SIDE.search(notes[(r["person"], pid)])
         keep_in = [r for r in drops if r["person"] in reasons]
         keep_out = [r for r in adds if side(r)]
-        # the count holds: each judged key kept in displaces the lowest-ranked addition still in
+        # the count holds: the places left once the keys that stay and the judged keys kept in are counted go to
+        # the rule's additions by rank, the lowest-ranked kept out where there are too few
+        stay = [r for r in rs if r["key"] and r not in drops]
         accepted_adds = [r for r in adds if r not in keep_out]
-        free = len(drops) - len(keep_in) + len(keep_out)  # places the rule's additions can take
+        free = k - len(stay) - len(keep_in)  # places the rule's additions can take
         while len(accepted_adds) > free and accepted_adds:
             keep_out.append(accepted_adds.pop())
-        stay = [r for r in rs if r["key"] and r not in drops]
         promoted = []
         # a place left by a note keeping someone out goes to the next person by citations
         while len(stay) + len(keep_in) + len(accepted_adds) + len(promoted) < k:
@@ -125,6 +126,8 @@ def main():
                 break
             promoted.append(nxt)
         final = sorted(keep_in, key=lambda r: r["rank_judged"] or 99) + sorted(stay + accepted_adds + promoted, key=lambda r: rs.index(r))
+        if len(final) != k:
+            sys.exit(f"{paradigms[pid]['name']} ({pid}): the suggested list has {len(final)} key people, not {k}")
 
         # settled by the description rule: the keys it keeps, and the additions left with no place to contest
         named_in = [r for r in drops if NAMED in reasons.get(r["person"], [])]
