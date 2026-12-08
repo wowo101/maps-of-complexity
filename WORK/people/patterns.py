@@ -1,8 +1,6 @@
 """The ties people make between paradigms, from people-pass.json and the data.
 
-A person enters a paradigm in the first year of their works in its literature (people-pass.json), or, where
-none was found or the paradigm is a discipline (unmeasured), in the earliest year their affiliation's note
-names; an entry before the paradigm's start counts from its start. Two paradigms of one person are a carry,
+Reads each person's entries from entries.py. Two paradigms of one person are a carry,
 A → B, when B was entered at least GAP years after A, and a bridge when within GAP years of each other.
 Writes patterns.json: per person their entries, per pair of paradigms the people who carry or bridge it and
 whether an influence joins the two, and prints a summary.
@@ -17,17 +15,15 @@ import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from entries import entries_of  # noqa: E402
+from entries import entries_of, load  # noqa: E402
 
 REPO = HERE.parents[1]
 GAP = 3
 
 
 def main():
-    paradigms = {p["id"]: p for p in json.loads((REPO / "src/data/paradigms.json").read_text())}
-    people = json.loads((REPO / "src/data/people.json").read_text())
+    people, paradigms, passed = load()
     rels = json.loads((REPO / "src/data/relationships.json").read_text())
-    passed = {(r["person"], r["paradigm_id"]): r for r in json.loads((HERE / "people-pass.json").read_text())["affiliations"]}
     edges = collections.defaultdict(list)
     for r in rels:
         edges[(r["source_id"], r["target_id"])].append(r)
