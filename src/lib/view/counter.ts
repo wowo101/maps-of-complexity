@@ -87,7 +87,7 @@ function entryColour(svg: SVGSVGElement, t: CounterTube, lens: Lens, cat: number
 
 const pathOf = (pts: [number, number][]) => pts.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join("L");
 
-// Draws the counter-river into the river's SVG, under its lifted strands and labels, cutting out the lit bands
+// Draws the counter-river into the river's SVG, under the people's moves, its lifted strands and labels, cutting out the lit bands
 // (their cores with the halo), and clears it when `c` has no tube
 export function drawCounter(svg: SVGSVGElement, c: CounterRiver | null, lit: ReadonlySet<number>, data: ViewData, lens: Lens): void {
   svg.querySelector(".pcounter")?.remove();
@@ -96,7 +96,8 @@ export function drawCounter(svg: SVGSVGElement, c: CounterRiver | null, lit: Rea
   const catOf = new Map(data.paradigms.map((p) => [p.id, p.category]));
   const catIndex = (id: number) => categoryIndex(catOf.get(id)!);
   const root = el("g", { class: "pcounter" });
-  svg.querySelector(".plift")!.before(root);
+  // under the people's moves, where they are drawn, else under the lifted strands
+  (svg.querySelector(".pmoves") ?? svg.querySelector(".plift")!).before(root);
   const defs = el("defs", {}, root);
   const mask = el("mask", { id: "river-counter-mask", maskUnits: "userSpaceOnUse", x: 0, y: 0, width: svg.viewBox.baseVal.width, height: svg.viewBox.baseVal.height }, defs);
   el("rect", { x: 0, y: 0, width: svg.viewBox.baseVal.width, height: svg.viewBox.baseVal.height, fill: "white" }, mask);

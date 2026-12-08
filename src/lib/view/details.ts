@@ -7,7 +7,8 @@ import type { ViewContext, ViewData, ViewParadigm, ViewPerson, ViewRelationship,
 import { viewSpec, type ViewKind } from "./registry";
 import { linkPhrase, typeLabel } from "./words";
 import { NEAR_PEAK, type NearPeak } from "../generative";
-import { arrivalsOf, departuresOf, pathOf, type Arrival, type Placed } from "../people";
+import { arrivalsOf, departuresOf, pathOf, type Arrival } from "../people";
+import { entriesOf, placedOf } from "./entries";
 
 export function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string): HTMLElementTagNameMap[K] {
   const e = document.createElement(tag);
@@ -104,7 +105,7 @@ export function paradigmDetails(ctx: ViewContext, p: ViewParadigm): DocumentFrag
   }
   if (ctx.people.size) {
     const walkers = [...ctx.people.values()].map((q) => ({ id: q.id, entries: entriesOf(q) }));
-    const placed = placedOf(ctx);
+    const placed = placedOf(ctx.paradigms.values());
     const came = arrivalsOf(p.id, walkers, placed), went = departuresOf(p.id, walkers, placed);
     if (came.length) f.append(el("h3", undefined, "Came from"), movesList(ctx, came, "from"));
     if (went.length) f.append(el("h3", undefined, "Went on to"), movesList(ctx, went, "to"));
@@ -179,15 +180,10 @@ export function personDetails(ctx: ViewContext, person: ViewPerson): DocumentFra
   return f;
 }
 
-const placedOf = (ctx: ViewContext): Map<number, Placed> =>
-  new Map([...ctx.paradigms.values()].map((p) => [p.id, { id: p.id, startYear: p.startYear, kind: p.kind }]));
-
-const entriesOf = (q: ViewPerson) => q.affiliations.flatMap((a) => (a.entry ? [{ paradigmId: a.paradigmId, ...a.entry }] : []));
-
 // A person's affiliations by year of entry, those with no entry after them in their own order
 function inPathOrder(ctx: ViewContext, person: ViewPerson): ViewPerson["affiliations"] {
   const byId = new Map(person.affiliations.map((a) => [a.paradigmId, a]));
-  const dated = pathOf(entriesOf(person), placedOf(ctx)).map((e) => byId.get(e.paradigmId)!);
+  const dated = pathOf(entriesOf(person), placedOf(ctx.paradigms.values())).map((e) => byId.get(e.paradigmId)!);
   return [...dated, ...person.affiliations.filter((a) => !a.entry)];
 }
 

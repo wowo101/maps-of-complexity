@@ -18,6 +18,7 @@ import type { DisplayState, Drawing, ViewData, ViewEnv, ViewWork, ZoomControl } 
 import { counterRiver, type CounterRiver } from "../river/counter";
 import { decodeField, type RiverField } from "../river/field";
 import { counterOf, drawCounter, influenceTip } from "./counter";
+import { applyMoves, drawMoves, movesOf, moveTip } from "./moves";
 import { applyMarks, HOVER_BACKDROP, INFLUENCE_REST, type Highlight } from "./highlight";
 import { wireMap, type MapHandlers, type YearReport } from "./interact";
 import { wireTip } from "./tip";
@@ -515,11 +516,46 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     for (const id of [...lit]) if (h.paradigms.get(id)?.hidden) lit.delete(id);
     return lit;
   };
-  // The highlight the river draws: its own, and while a counter-river shows the bands it lights at 1 and the
-  // rest at 0.1, written through the one highlight so the strands' ends and the works follow the bands
+  // People's moves: a person's path, or a selected programme's moves under the switch, drawn on the same field as
+  // the counter-river once it is in (`data-moves`, the lines drawn), and their highlight written on every apply
+  let movesKey: string | null = null;
+  const updateMoves = (): void => {
+    const h = last, s = svg;
+    if (!s || !h || !display) return;
+    const set = movesOf(h, data, display);
+    if (!set) {
+      if (movesKey !== null) s.querySelector(".pmoves")?.remove();
+      movesKey = null;
+      area.dataset.moves = "0";
+      return;
+    }
+    const file = riverFile(area.dataset.lens as Lens, area.dataset.heights as HeightScale), field = fields.get(file);
+    if (!field) {
+      void fieldOf(file).then((f) => { if (f && svg === s) updateMoves(); });
+      return;
+    }
+    const key = `${file}:${JSON.stringify(set.paths)}`;
+    if (movesKey !== key || !s.querySelector(".pmoves")) drawMoves(s, set, field);
+    movesKey = key;
+    applyMoves(s, h);
+    area.dataset.moves = String(s.querySelectorAll(".pmoves .pmove").length);
+  };
+  // The bands a programme's moves light, following the selection alone: the programme and the far ends of its
+  // moves; null when none show (a person's path keeps the person's highlight)
+  const movesLit = (h: Highlight): Set<number> | null => {
+    if (!display || h.selected?.kind !== "paradigm") return null;
+    const set = movesOf(h, data, display);
+    if (!set) return null;
+    const lit = new Set([h.selected.id, ...set.farEnds]);
+    for (const id of [...lit]) if (h.paradigms.get(id)?.hidden) lit.delete(id);
+    return lit;
+  };
+  // The highlight the river draws: its own, and while a counter-river or a programme's moves show the bands either
+  // lights at 1 and the rest at 0.1, written through the one highlight so the strands' ends and the works follow
   const painted = (h: Highlight): Highlight => {
-    const r = riverHighlight(h), lit = counterLit(h);
-    if (!lit) return r;
+    const r = riverHighlight(h), counter = counterLit(h), moves = movesLit(h);
+    if (!counter && !moves) return r;
+    const lit = new Set([...(counter ?? []), ...(moves ?? [])]);
     const paradigms = new Map([...r.paradigms].map(([id, s]) => [id, s.hidden ? s : { ...s, opacity: lit.has(id) ? 1 : 0.1 }]));
     return { ...r, paradigms };
   };
@@ -569,7 +605,7 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     if (!zoom) {
       zoom = scrollZoom(area, strips, () => svg, () => last?.year ?? null);
       wireMap(area, handlers);
-      wireTip(area, workMap, (id) => influenceTip(id, data, geometry?.river.tubes.find((t) => t.id === id)?.entry.moved ?? false));
+      wireTip(area, workMap, (id) => influenceTip(id, data, geometry?.river.tubes.find((t) => t.id === id)?.entry.moved ?? false), (mark) => moveTip(mark, data));
       const z = zoom;
       // a year's place across the area's view, in pixels from its left edge, and a year stepped to by
       // the keyboard scrolled into the middle of the area when out of view
@@ -584,12 +620,14 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     svg.classList.toggle("works-on", worksOn);
     zoom.apply();
     drawnKey = null;
+    movesKey = null;
     area.dataset.lens = l;
     area.dataset.heights = s;
     if (last) {
       applyRiver(svg, painted(last));
       labelWorks(svg, workMap);
       updateCounter();
+      updateMoves();
     }
     if (focused) svg.querySelector<SVGGElement>(`.pbar[data-id="${focused}"][tabindex]`)?.focus({ preventScroll: true });
     area.dataset.lens = l;
@@ -649,6 +687,7 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
       applyRiver(svg, painted(h));
       labelWorks(svg, workMap);
       updateCounter();
+      updateMoves();
       if (moved) drawn.axes();
       // the slider's value is the year shown, however it came: pointed at, kept or stepped
       const head = strips[0]!;
@@ -673,9 +712,10 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
       worksOn = d.works;
       display = d;
       svg?.classList.toggle("works-on", worksOn);
-      // the switches decide whether a counter-river shows, and so the bands' fade
+      // the switches decide whether a counter-river or a programme's moves show, and so the bands' fade
       if (svg && last) applyRiver(svg, painted(last));
       updateCounter();
+      updateMoves();
     },
     // the counter-river's entry colours are read from the theme's colours, so a theme change redraws it
     setTheme() {

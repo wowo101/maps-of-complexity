@@ -7,7 +7,7 @@
 // choice and repaints the river, the panel and the network canvas, the works and people layers
 // switch, filter and select, a programme's panel prints its measured ranges (an ongoing one's no end), the search field's clear button empties it, the river scrolls,
 // zooms, selects by pointer and keyboard and reads two ways, its year axes light the programmes near
-// their peak of generativity in the year pointed at, and the Lifecycles view
+// their peak of generativity in the year pointed at and draws people's moves, and the Lifecycles view
 // rules a year across its panels, marks a selected one and its works in place, clears on a press
 // off the panels, scales, groups, sorts, fits its groups into rows or columns and filters. Prints what it saw and exits 1 on any failure.
 // Usage: node scripts/verify-views.mjs [url]
@@ -3908,6 +3908,205 @@ await darkCtx.close();
   check("a person in both lists appears in both", found[0] && found[1], { both, found });
   }
   await mp.close();
+}
+
+// People's moves on the river: nothing at rest or under a band's hover; a selected person's path (the person with
+// the most programme entries, read at run time) as a dot per programme entry on its band's centre and a line between
+// consecutive dots; a programme's directed pairs under the People's moves switch, their far ends at 1; the union with
+// the counter-river; a hidden category; a reading switch; a hovered mark's tooltip and its person's marks hot, a
+// press selecting the person; a person's link waiting for the people; no pointer while hidden; the ink in both themes
+{
+  const base = url.replace(/#.*$/, "");
+  const entries = JSON.parse(readFileSync(new URL("../src/data/entries.json", import.meta.url), "utf8"));
+  const byId = new Map(data.paradigms.map((p) => [p.id, p]));
+  const isProgramme = (id) => byId.get(id)?.kind === "programme";
+  const slugOf = new Map(data.people.map((q) => [q.name, q.slug]));
+  const order = (a, b) => a.year - b.year || byId.get(a.paradigm_id).startYear - byId.get(b.paradigm_id).startYear || a.paradigm_id - b.paradigm_id;
+  const byPerson = new Map();
+  for (const e of entries) byPerson.set(e.person, [...(byPerson.get(e.person) ?? []), e]);
+  const walker = [...byPerson].map(([name, es]) => ({ name, path: es.filter((e) => isProgramme(e.paradigm_id)).sort(order) })).sort((a, b) => b.path.length - a.path.length || a.name.localeCompare(b.name))[0];
+  // a programme's directed pairs (three years or more apart) with a programme at the far end
+  const pairsOf = (id, shown = () => true) => {
+    const out = [];
+    for (const [name, es] of byPerson) {
+      const own = es.find((e) => e.paradigm_id === id);
+      if (!own) continue;
+      for (const e of es) if (e !== own && isProgramme(e.paradigm_id) && shown(e.paradigm_id) && Math.abs(e.year - own.year) >= 3) out.push({ name, other: e.paradigm_id });
+    }
+    return out;
+  };
+  const decode = (o) => ({ step: o.s, bands: new Map(o.b.map(([id, , , k0, , c]) => { let v = 0; return [id, { k0, centre: c.map((d) => (v += d) / 4) }]; })) });
+  const fieldOf = async (pg, file) => decode(await pg.evaluate(async (u) => (await fetch(u)).json(), `${base}timeline/field/${file}.json`));
+  // each dot on its band's centreline at its year (the band's nearest column where the year is off it), within 1 px
+  const dotsOnField = async (pg, file) => {
+    const f = await fieldOf(pg, file);
+    const { dots, frame } = await pg.evaluate(() => {
+      const svg = document.querySelector("#river-area svg.priver"), [, , w] = svg.getAttribute("viewBox").split(" ").map(Number), [y0, y1] = svg.dataset.years.split(" ").map(Number), [ml, mr] = svg.dataset.margins.split(" ").map(Number);
+      return { frame: { ml, per: (w - ml - mr) / (y1 - y0), y0 }, dots: [...document.querySelectorAll("#river-area .pmove-dot")].map((d) => ({ id: Number(d.dataset.paradigm), year: Number(d.dataset.year), x: Number(d.getAttribute("cx")), y: Number(d.getAttribute("cy")) })) };
+    });
+    const off = dots.filter((d) => {
+      const b = f.bands.get(d.id);
+      if (!b) return true;
+      const lo = b.k0 * f.step, hi = (b.k0 + b.centre.length - 1) * f.step, x = Math.min(hi, Math.max(lo, frame.ml + (d.year - frame.y0) * frame.per));
+      const t = x / f.step - b.k0, i = Math.min(Math.floor(t), b.centre.length - 2), y = b.centre[i] + (b.centre[i + 1] - b.centre[i]) * (t - i);
+      return Math.abs(d.x - x) > 1 || Math.abs(d.y - y) > 1;
+    });
+    return { n: dots.length, off };
+  };
+  const moves = (pg) => pg.evaluate(() => document.getElementById("river-area").dataset.moves);
+  const waitMoves = (pg, n) => pg.waitForFunction((k) => document.getElementById("river-area")?.dataset.moves === String(k), n, { timeout: 15000 }).then(() => true, () => false);
+  // (a switch that is missing fails the checks after it, not the run)
+  const movesSwitch = (pg, on) => (on ? pg.check("#optPeopleMoves", { timeout: 3000 }) : pg.uncheck("#optPeopleMoves", { timeout: 3000 })).catch(() => {});
+  const mv = await browser.newPage({ viewport: { width: 1500, height: 1100 } });
+  mv.setDefaultTimeout(15000);
+
+  // nothing at rest, nothing for a hovered band
+  await mv.goto(base, { waitUntil: "load" });
+  await riverReady(mv);
+  await mv.waitForTimeout(600);
+  const rest = await moves(mv);
+  await mv.hover('#river-area .pbar[data-id="17"] .pbody', { force: true });
+  await mv.waitForTimeout(400);
+  check("no moves at rest or for a hovered band", rest === "0" && (await moves(mv)) === "0" && (await mv.locator("#river-area .pmove, #river-area .pmove-dot").count()) === 0, { rest, hovered: await moves(mv) });
+
+  // a selected person's path
+  const want = walker.path.length;
+  await mv.goto(`${base}#q-${slugOf.get(walker.name)}`, { waitUntil: "load" });
+  const drawnPath = await waitMoves(mv, want - 1);
+  const onField = await dotsOnField(mv, "shade");
+  const order1 = await mv.evaluate(() => [...document.querySelectorAll("#river-area .pmove-dot")].map((d) => Number(d.dataset.paradigm)));
+  check("a selected person's path: a dot per programme entry on its band's centre at its year, and a line between consecutive dots", drawnPath && onField.n === want && onField.off.length === 0 && JSON.stringify(order1) === JSON.stringify(walker.path.map((e) => e.paradigm_id)), { person: walker.name, moves: await moves(mv), dots: onField.n, want, off: onField.off.slice(0, 3), order1 });
+
+  // a programme's moves under the switch
+  const want1 = pairsOf(1);
+  await mv.goto(`${base}#p1`, { waitUntil: "load" });
+  await riverReady(mv);
+  await mv.waitForTimeout(800);
+  const offCount = await moves(mv);
+  await openDisplay(mv);
+  const hiddenBefore = await mv.textContent("#displayHidden");
+  await movesSwitch(mv, true);
+  const progOn = await waitMoves(mv, want1.length);
+  const hiddenAfter = await mv.textContent("#displayHidden");
+  await movesSwitch(mv, false);
+  const hiddenOff = await mv.textContent("#displayHidden");
+  await movesSwitch(mv, true);
+  await waitMoves(mv, want1.length);
+  const fades = () => mv.evaluate(() => { const o = {}; for (const b of document.querySelectorAll("#river-area .pbar[data-id]")) (o[b.dataset.id] ??= new Set()).add(b.style.getPropertyValue("--o")); return Object.fromEntries(Object.entries(o).map(([k, s]) => [k, [...s].join("|")])); });
+  const far = new Set(want1.map((m) => String(m.other)));
+  const f1 = await fades();
+  const lit = new Set([...far, "1"]);
+  const wrong = Object.entries(f1).filter(([id, v]) => v !== (lit.has(id) ? "1" : "0.1"));
+  check("a programme's moves show only under People's moves: its directed pairs with a programme at the far end, those far ends and the selection at 1, the rest at 0.1, and Show not counting the switch", offCount === "0" && progOn && wrong.length === 0 && hiddenBefore === hiddenAfter && hiddenAfter === hiddenOff && (await mv.locator("#optPeopleMoves[data-adds]").count()) === 1, { offCount, moves: await moves(mv), want: want1.length, wrong: wrong.slice(0, 4), hiddenBefore, hiddenAfter, hiddenOff });
+
+  // with the counter-river too, every band either lights stands at 1
+  await mv.check("#optDisciplineInfluences");
+  await mv.waitForFunction(() => Number(document.getElementById("river-area").dataset.counter) > 0).catch(() => {});
+  await mv.waitForTimeout(300);
+  const f2 = await fades();
+  const counterLit = new Set(["1", ...data.relationships.filter((r) => r.sourceId === 1 || r.targetId === 1).map((r) => String(r.sourceId === 1 ? r.targetId : r.sourceId))]);
+  const both = new Set([...lit, ...counterLit]);
+  const wrong2 = Object.entries(f2).filter(([id, v]) => v !== (both.has(id) ? "1" : "0.1"));
+  check("with Discipline influences on too, every band the moves or the counter-river light stands at 1 and the rest at 0.1", wrong2.length === 0 && [...far].every((id) => f2[id] === "1"), { wrong: wrong2.slice(0, 4), counter: await mv.evaluate(() => document.getElementById("river-area").dataset.counter) });
+  await mv.uncheck("#optDisciplineInfluences");
+  await mv.keyboard.press("Escape").catch(() => {});
+
+  // a hidden category drops the moves with an end in it
+  const hideCat = [...new Set(want1.map((m) => byId.get(m.other).category))].find((c) => c !== byId.get(1).category);
+  const keep = pairsOf(1, (id) => byId.get(id).category !== hideCat).length;
+  await mv.click(`.categories button[data-category="${hideCat}"]`);
+  const dropped = await waitMoves(mv, keep);
+  const leftover = await mv.evaluate((c) => [...document.querySelectorAll("#river-area .pmove-dot")].map((d) => Number(d.dataset.paradigm)), hideCat);
+  await mv.click(`.categories button[data-category="${hideCat}"]`);
+  check("a hidden category drops the moves with an end in it", dropped && keep < want1.length && leftover.every((id) => byId.get(id).category !== hideCat) && (await waitMoves(mv, want1.length)), { hideCat, moves: await moves(mv), keep });
+
+  // a hovered line shows the person and both years, and makes their marks hot; a hovered dot says since when; a press selects the person
+  const topmost = (sel) => mv.evaluate((sel) => {
+    for (const el of document.querySelectorAll(sel)) {
+      const svg = el.ownerSVGElement, m = el.getScreenCTM();
+      const pts = el.tagName === "circle" ? [[Number(el.getAttribute("cx")), Number(el.getAttribute("cy"))]] : [0.5, 0.4, 0.6, 0.3, 0.7].map((f) => { const q = el.getPointAtLength(el.getTotalLength() * f); return [q.x, q.y]; });
+      for (const [x, y] of pts) {
+        const sc = new DOMPoint(x, y).matrixTransform(m);
+        const a = document.getElementById("river-area").getBoundingClientRect();
+        if (sc.x < a.left || sc.x > a.right || sc.y < a.top || sc.y > a.bottom) continue;
+        const top = document.elementFromPoint(sc.x, sc.y);
+        if (top?.closest(".pmove, .pmove-hit, .pmove-dot")?.dataset.person === el.dataset.person) return { x: sc.x, y: sc.y, person: Number(el.dataset.person), from: el.dataset.from, to: el.dataset.to, paradigm: el.dataset.paradigm, year: el.dataset.year };
+      }
+    }
+    return null;
+  }, sel);
+  await mv.evaluate(() => document.querySelector(".pmove")?.scrollIntoView({ block: "center", inline: "center" }));
+  const line = await topmost("#river-area .pmove");
+  if (line) await mv.mouse.move(line.x, line.y);
+  await mv.waitForTimeout(300);
+  const tipText = () => mv.evaluate(() => { const t = document.querySelector(".work-tip"); return t && !t.hidden ? t.textContent : null; });
+  const hotState = (person) => mv.evaluate((p) => { const all = [...document.querySelectorAll("#river-area .pmove, #river-area .pmove-dot")]; return { mine: all.filter((e) => e.dataset.person === String(p)).every((e) => e.classList.contains("is-hot")), others: all.filter((e) => e.dataset.person !== String(p) && e.classList.contains("is-hot")).length }; }, person);
+  const lineTip = await tipText(), lineHot = line ? await hotState(line.person) : null;
+  const pname = line ? data.people.find((q) => q.id === line.person)?.name : null;
+  const years = line ? [line.from, line.to].map((id) => entries.find((e) => e.person === pname && e.paradigm_id === Number(id))?.year) : [];
+  check("a hovered line names the person and both years with an arrow, and makes that person's marks, and theirs alone, hot", !!line && !!lineTip && lineTip.includes(pname) && years.every((y) => y && lineTip.includes(String(y))) && lineTip.includes("→") && lineHot.mine && lineHot.others === 0, { line, lineTip, years, lineHot });
+  await mv.mouse.move(5, 5);
+  await mv.waitForTimeout(300);
+  const dot = await topmost("#river-area .pmove-dot");
+  if (dot) await mv.mouse.move(dot.x, dot.y);
+  await mv.waitForTimeout(300);
+  const dotTip = await tipText(), dotHot = dot ? await hotState(dot.person) : null;
+  const dname = dot ? data.people.find((q) => q.id === dot.person)?.name : null;
+  check("a hovered dot names the person and since when, and makes their other marks hot", !!dot && !!dotTip && dotTip.includes(dname) && dotTip.includes(`${byId.get(Number(dot.paradigm)).name} since ${dot.year}`) && dotHot.mine && dotHot.others === 0, { dot, dotTip, dotHot });
+  if (dot) await mv.mouse.click(dot.x, dot.y);
+  await mv.waitForTimeout(300);
+  const dslug = dname ? slugOf.get(dname) : null;
+  check("a press on a move's dot selects its person", !!dslug && hash(mv).endsWith(`q-${dslug}`), { hash: hash(mv), want: dslug });
+
+  // moves take no pointer while hidden: a search that leaves out a far end fades its moves and lets the pointer through
+  await mv.goto(`${base}#p1`, { waitUntil: "load" });
+  await riverReady(mv);
+  await openDisplay(mv);
+  await movesSwitch(mv, true);
+  await waitMoves(mv, want1.length);
+  await mv.keyboard.press("Escape").catch(() => {});
+  await mv.fill("#search", byId.get(1).name);
+  await mv.waitForTimeout(300);
+  const hiddenMarks = await mv.evaluate(() => { const all = [...document.querySelectorAll("#river-area .pmove, #river-area .pmove-hit, #river-area .pmove-dot")], hid = all.filter((e) => e.classList.contains("is-hidden")); return { all: all.length, hidden: hid.length, pointer: [...new Set(hid.map((e) => getComputedStyle(e).pointerEvents))] }; });
+  await mv.fill("#search", "");
+  check("moves whose far end a search leaves out take no pointer", hiddenMarks.hidden > 0 && JSON.stringify(hiddenMarks.pointer) === '["none"]', hiddenMarks);
+
+  // the ink: a line's stroke is the theme's --fg-2, in both themes
+  const ink = () => mv.evaluate(() => { const probe = document.createElement("span"); probe.style.color = "var(--fg-2)"; document.body.append(probe); const want = getComputedStyle(probe).color; probe.remove(); const l = document.querySelector("#river-area .pmove"); return { stroke: l ? getComputedStyle(l).stroke : null, want }; });
+  const light = await ink();
+  await mv.click('.theme-switch [data-theme-choice="dark"]');
+  await mv.waitForTimeout(200);
+  const dark = await ink();
+  await mv.click('.theme-switch [data-theme-choice="auto"]');
+  check("a move's line is in the theme's --fg-2 in both themes", light.stroke === light.want && dark.stroke === dark.want && light.want !== dark.want, { light, dark });
+
+  // another reading redraws the moves on its own field
+  await mv.goto(`${base}#q-${slugOf.get(walker.name)}`, { waitUntil: "load" });
+  await waitMoves(mv, want - 1);
+  await openDisplay(mv);
+  await mv.check('input[name="riverLens"][value="halo"]');
+  await mv.waitForFunction(() => document.getElementById("river-area").dataset.lens === "halo");
+  await mv.waitForTimeout(500);
+  const haloField = await dotsOnField(mv, "halo");
+  check("moves follow a reading switch: the same count, the dots on the new reading's field", (await moves(mv)) === String(want - 1) && haloField.n === want && haloField.off.length === 0, { moves: await moves(mv), dots: haloField.n, off: haloField.off.slice(0, 3) });
+  await mv.check('input[name="riverLens"][value="shade"]');
+  await mv.waitForFunction(() => document.getElementById("river-area").dataset.lens === "shade");
+  await mv.close();
+
+  // a person's link draws their moves once the people arrive, a second late
+  const late = await browser.newPage({ viewport: { width: 1500, height: 1100 } });
+  let arrived = 0;
+  await late.route("**/data/details.json", async (route) => {
+    await new Promise((r) => setTimeout(r, 1000));
+    const res = await route.fetch();
+    arrived = Date.now();
+    await route.fulfill({ response: res });
+  });
+  await late.goto(`${base}#q-${slugOf.get(walker.name)}`, { waitUntil: "load" });
+  const ok = await waitMoves(late, want - 1);
+  const drawnAt = Date.now();
+  check("a person's link draws their moves once the people arrive", ok && arrived > 0 && drawnAt >= arrived, { ok, moves: await moves(late) });
+  await late.close();
 }
 
 await browser.close();

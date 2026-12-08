@@ -25,25 +25,38 @@ function precursorNode(node: SVGElement): HTMLSpanElement {
 
 // A tooltip with the full citation, following the pointer over a work's mark, label or line, or
 // over a precursor's mark on the river, anywhere inside `root`; with `influence`, also over a wedge of the
-// river's counter-river or its year, showing what `influence` writes for the relationship
-export function wireTip(root: HTMLElement, works: Map<number, ViewWork>, influence?: (id: number) => Node): void {
+// river's counter-river or its year, showing what `influence` writes for the relationship; with `move`, also over a
+// person's move on the river, showing what `move` writes for the mark
+export function wireTip(root: HTMLElement, works: Map<number, ViewWork>, influence?: (id: number) => Node, move?: (mark: SVGElement) => Node): void {
   if (tipped.has(root)) return;
   tipped.add(root);
   const tip = tipElement();
   let shown: number | null = null;
   const workAt = (t: EventTarget | null) => (t as Element | null)?.closest<SVGElement>(".pwork, .pwork-links, .pancestor");
   let wedgeShown: number | null = null;
+  let moveShown: SVGElement | null = null;
+  const place = (e: PointerEvent) => {
+    tip.hidden = false;
+    tip.style.left = `${e.clientX + 14}px`;
+    tip.style.top = `${e.clientY + 16}px`;
+  };
   root.addEventListener("pointermove", (e) => {
+    const mark = move ? (e.target as Element | null)?.closest<SVGElement>(".pmove-hit, .pmove, .pmove-dot") : null;
+    if (mark) {
+      if (mark !== moveShown) tip.replaceChildren(move!(mark));
+      moveShown = mark;
+      wedgeShown = null;
+      shown = null;
+      return place(e);
+    }
+    moveShown = null;
     const wedge = influence ? (e.target as Element | null)?.closest<SVGElement>(".pwedge, .pwedge-year") : null;
     if (wedge) {
       const id = Number(wedge.dataset.id);
       if (id !== wedgeShown) tip.replaceChildren(influence!(id));
       wedgeShown = id;
       shown = null;
-      tip.hidden = false;
-      tip.style.left = `${e.clientX + 14}px`;
-      tip.style.top = `${e.clientY + 16}px`;
-      return;
+      return place(e);
     }
     wedgeShown = null;
     const node = workAt(e.target);
@@ -61,13 +74,12 @@ export function wireTip(root: HTMLElement, works: Map<number, ViewWork>, influen
       shown = Number(node.dataset.id);
       tip.replaceChildren(citationNode(works.get(shown)!));
     }
-    tip.hidden = false;
-    tip.style.left = `${e.clientX + 14}px`;
-    tip.style.top = `${e.clientY + 16}px`;
+    place(e);
   });
   root.addEventListener("pointerleave", () => {
     tip.hidden = true;
     shown = null;
     wedgeShown = null;
+    moveShown = null;
   });
 }

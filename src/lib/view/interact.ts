@@ -1,7 +1,8 @@
 // Wires pointer, focus and keyboard events on a drawn map to two callbacks: what is
 // under the pointer or focus, and what was activated. Enter and Space activate the
 // focused band or strand the same way a click does. A work's mark or line is its own
-// hover target; activating it selects the paradigm it sits on, and never clears that selection.
+// hover target; activating it selects the paradigm it sits on, and never clears that selection. A person's
+// move on the river, its line or a dot, is its person.
 
 import type { NearPeak } from "../generative";
 import type { Selected } from "./selection";
@@ -72,6 +73,9 @@ function targetOf(t: EventTarget | null, at?: { clientX: number; clientY: number
   // a wedge of the disciplines' counter-river, or its year, is its influence
   const wedge = e?.closest<SVGElement>(".pwedge, .pwedge-year");
   if (wedge) return { kind: "relationship", id: Number(wedge.dataset.id) };
+  // a person's move on the river, its line or a dot, is the person
+  const move = e?.closest<SVGElement>(".pmove-hit, .pmove, .pmove-dot");
+  if (move) return { kind: "person", id: Number(move.dataset.person) };
   const bar = e?.closest<SVGGElement>(".pbar");
   if (bar) return { kind: "paradigm", id: Number(bar.dataset.id) };
   const conn = e?.closest<SVGGElement>(".pconn");

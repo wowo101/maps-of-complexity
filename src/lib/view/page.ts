@@ -46,7 +46,7 @@ const present = (): Drawing[] => VIEWS.flatMap((v) => drawings[v] ?? []);
 // What the Show switches set, pushed to every present drawing on each change and to a view on
 // arrival; wireToggle and wireStoredRadios (below) set it from the switches at once, so these
 // starting values only stand until then
-const display: DisplayState = { types: new Set(data.relationships.map((r) => r.type)), works: true, people: false, disciplines: false, disciplineInfluences: false, scale: SCALES[0]! };
+const display: DisplayState = { types: new Set(data.relationships.map((r) => r.type)), works: true, people: false, disciplines: false, disciplineInfluences: false, peopleMoves: false, scale: SCALES[0]! };
 const filters = new Filters(data.categories);
 const announce = announcer();
 
@@ -277,7 +277,7 @@ wireSearch(search, document.getElementById("searchClear") as HTMLButtonElement, 
 // The Show button counts the switches that are off among those the current view shows, as each
 // declares in `data-views` (one declaring none shows, and counts, in every view); a group's own
 // switch (Influences) counts through its members; a switch that only adds to a selection (`data-adds`,
-// Discipline influences) hides nothing when off and is not counted
+// Discipline influences, People's moves) hides nothing when off and is not counted
 const typeBoxes = [...document.querySelectorAll<HTMLInputElement>("#displayPanel input[data-type]")];
 const counted = [...document.querySelectorAll<HTMLInputElement>('#displayPanel input[type="checkbox"]:not([data-group]):not([data-adds])')].map((box) => ({
   box,
@@ -308,6 +308,7 @@ wireToggle("optPeople", (on) => {
 });
 wireToggle("optDisciplines", (disciplines) => setDisplay({ disciplines }));
 wireToggle("optDisciplineInfluences", (disciplineInfluences) => setDisplay({ disciplineInfluences }));
+wireToggle("optPeopleMoves", (peopleMoves) => setDisplay({ peopleMoves }));
 wireStoredRadios("lifecyclesScale", "lifecycles-scale", SCALES, (scale) => setDisplay({ scale }));
 // The category bar and the map tools stick to the top; the tools and the panel sit below
 // the bar at its current height, which changes as the chips wrap

@@ -65,6 +65,7 @@ const typeCounts = RELATIONSHIP_TYPES.map(
 const switches: { id: string; label: string; views: ViewKind[]; on: boolean; adds?: boolean }[] = [
     { id: "optDisciplines", label: "Disciplines", views: ["network"], on: false },
     { id: "optDisciplineInfluences", label: "Discipline influences", views: ["river"], on: false, adds: true },
+    { id: "optPeopleMoves", label: "People's moves", views: ["river"], on: false, adds: true },
     { id: "optWorks", label: "Works and events", views: ["river", "lifecycles"], on: true },
     { id: "optPeople", label: "People", views: ["network"], on: false },
 ];
