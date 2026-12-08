@@ -33,8 +33,11 @@ The 201 affiliations with the other 15 disciplines have no query and are not mea
 - `rulings.py` writes `key-rulings.md`: every case where the citation rule (the people-layer design,
   “Key status”) and today's key flags disagree, 93 judged keys the rule drops and the 93 it adds in their
   place, each with its citations, works, first year, note and a suggestion, for Wolfgang to rule on. A judged
-  key whom the paradigm's description names stays (79 of the 93), named editorially for specific
-  contributions relevant to the shape of the field; with the other notes 85 stay, 8 go and 12 people come in.
+  key whom the paradigm's description names for a specific contribution (a concept, a theory, an application
+  or an empirical finding) stays, named editorially for specific contributions relevant to the shape of the
+  field: 66 of the 93. A mention in a citation alone, as a critic or for an organising part does not count;
+  `named.json` holds the verdict on each of the 79 mentions. With the other notes 78 stay, 15 go and 19
+  people come in.
 
 ## Findings
 

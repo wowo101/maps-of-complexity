@@ -70,8 +70,10 @@ same year are ordered by the paradigm's start year, then its id (my call).
 query), the key people are the affiliated people with the most citations in its literature (full credit
 per work; a tie broken by the citations divided among co-authors, then by name), as many as it has now
 (two to six), in that order as `rank`. A person the rule leaves out stays key only with a `key_note`
-saying why: the paradigm's description names them, so they are named editorially for specific
-contributions relevant to the shape of the field (Wolfgang, 2026-12-08), or they are a founder or
+saying why: the paradigm's description names them for a specific contribution (a concept, a theory,
+an application or an empirical finding; a citation alone, a critic or an organising part is none), so
+they are named editorially for specific contributions relevant to the shape of the field (Wolfgang,
+2026-12-08), or they are a founder or
 organiser whose works predate the paradigm's words (Gell-Mann in Complexity Science, Ulam in Cellular
 Automata); a person the rule ranks in but the judgement doubts gets a
 `key_note` to stay out. The count holds (my call): a note keeping someone in pushes the lowest-ranked
@@ -81,8 +83,8 @@ the rank its note gives. A test holds every key flag and rank to the rule or to 
 since nothing measures them.
 
 The rule and today's flags disagree in 93 of 260 cases (93 judged keys out, 93 people in). The
-descriptions name 79 of the 93, and with the other notes 85 stay; 8 judged keys go and 12 people come
-in (four of them for people the notes keep out). Each disagreement needs a ruling (change the flag, or keep it with a note): `WORK/people/key-rulings.md` lists
+descriptions name 66 of the 93 for a contribution, and with the other notes 78 stay; 15 judged keys go
+and 19 people come in (four of them for people the notes keep out). Each disagreement needs a ruling (change the flag, or keep it with a note): `WORK/people/key-rulings.md` lists
 each case with its citations, the reason a note would give and a suggestion, and Wolfgang accepts or
 overturns each (Wolfgang, 2026-11-11). The flags change in one commit that also updates every doc naming a
 key person. The entries and the views do not wait for the rulings (my call).
