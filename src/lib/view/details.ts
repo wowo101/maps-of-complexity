@@ -69,7 +69,7 @@ function linkButton(p: ViewParadigm, meta: string | (string | Node)[], relId?: n
   bar.style.background = categoryVar(p.category);
   const m = el("span", "meta");
   m.append(...(typeof meta === "string" ? [meta] : meta));
-  b.append(bar, el("span", undefined, p.name), m);
+  b.append(bar, el("span", "paradigm-name", p.name), m);
   return b;
 }
 
@@ -191,11 +191,13 @@ function inPathOrder(ctx: ViewContext, person: ViewPerson): ViewPerson["affiliat
   return [...dated, ...person.affiliations.filter((a) => !a.entry)];
 }
 
-// The people who came from, or went on to, another paradigm, in groups of that paradigm, the newest arrival first
+// The people who came from, or went on to, another paradigm, in groups of that paradigm, the newest arrival first;
+// each is dated by the year they arrived, in this paradigm for “from” and in the other for “to”
 function movesList(ctx: ViewContext, moves: Arrival[], attr: "from" | "to"): HTMLUListElement {
+  const arrived = (m: Arrival) => (attr === "from" ? m.year : m.otherYear);
   const groups = new Map<number, Arrival[]>();
   for (const m of moves) groups.set(m.other, [...(groups.get(m.other) ?? []), m]);
-  const newest = (g: Arrival[]) => Math.max(...g.map((m) => m.year));
+  const newest = (g: Arrival[]) => Math.max(...g.map(arrived));
   const ul = el("ul", "panel-moves");
   for (const [other, group] of [...groups].sort((a, b) => newest(b[1]) - newest(a[1]) || a[0] - b[0])) {
     const li = el("li");
@@ -203,10 +205,10 @@ function movesList(ctx: ViewContext, moves: Arrival[], attr: "from" | "to"): HTM
     const head = el("p", "move-head");
     head.append(selectButton(ctx.paradigms.get(other)!.name, `p${other}`));
     const people = el("p", "move-people");
-    const rows = group.map((m) => ({ m, q: ctx.people.get(m.person)! })).sort((a, b) => a.m.year - b.m.year || a.q.name.localeCompare(b.q.name));
+    const rows = group.map((m) => ({ m, q: ctx.people.get(m.person)! })).sort((a, b) => arrived(a.m) - arrived(b.m) || a.q.name.localeCompare(b.q.name));
     for (const { m, q } of rows) {
       const b = selectButton("", `q-${q.slug}`, "name");
-      b.append(el("span", undefined, q.name), el("span", "meta", String(m.year)));
+      b.append(el("span", undefined, q.name), el("span", "meta", String(arrived(m))));
       people.append(b);
     }
     li.append(head, people);

@@ -3842,7 +3842,7 @@ await darkCtx.close();
 
   // a person's paradigms in entry order, each with its year
   const pathReady = () => document.querySelector("#panel .panel-links .panel-since");
-  const personPath = () => mp.evaluate(() => [...document.querySelectorAll("#panel ul.panel-links > li")].map((li) => ({ name: li.querySelector("button > span:nth-child(2)")?.textContent, since: li.querySelector(".panel-since")?.textContent, title: li.querySelector(".panel-since")?.getAttribute("title") })));
+  const personPath = () => mp.evaluate(() => [...document.querySelectorAll("#panel ul.panel-links > li")].map((li) => ({ name: li.querySelector(".paradigm-name")?.textContent, since: li.querySelector(".panel-since")?.textContent, title: li.querySelector(".panel-since")?.getAttribute("title") })));
   const wiener = entries.filter((e) => e.person === "Norbert Wiener").sort((a, b) => a.year - b.year || byId.get(a.paradigm_id).startYear - byId.get(b.paradigm_id).startYear || a.paradigm_id - b.paradigm_id);
   await open("q-norbert-wiener", pathReady);
   const got = await personPath();
@@ -3867,16 +3867,17 @@ await darkCtx.close();
     for (const x of patterns.pairs) {
       for (const c of x.carry) {
         if (x.b === id) into.set(x.a, [...(into.get(x.a) ?? []), `${c.person} ${c.to}`]);
-        if (x.a === id) out.set(x.b, [...(out.get(x.b) ?? []), `${c.person} ${c.from}`]);
+        if (x.a === id) out.set(x.b, [...(out.get(x.b) ?? []), `${c.person} ${c.to}`]);
       }
     }
     const norm = (m) => JSON.stringify([...m].map(([k, v]) => [k, v.sort()]).sort((a, b) => a[0] - b[0]));
     return { came: norm(into), went: norm(out) };
   };
-  const movesReady = () => [...document.querySelectorAll("#panel h3")].some((h) => h.textContent === "Came from");
+  const movesReady = () => [...document.querySelectorAll("#panel h3")].some((h) => h.textContent === "Came from" || h.textContent === "Went on to");
   const movesOf = (heading, attr) =>
     mp.evaluate(([heading, attr]) => {
       const h = [...document.querySelectorAll("#panel h3")].find((e) => e.textContent === heading);
+      if (!h) return "absent";
       const ul = h?.nextElementSibling;
       if (!ul?.matches("ul.panel-moves")) return null;
       return [...ul.querySelectorAll(`:scope > li[${attr}]`)].map((li) => [Number(li.getAttribute(attr)), [...li.querySelectorAll("button[data-select^='q-']")].map((b) => `${b.querySelector("span:not(.meta)")?.textContent ?? b.firstChild.textContent} ${b.querySelector(".meta")?.textContent}`)]);
@@ -3885,9 +3886,11 @@ await darkCtx.close();
   await open(`p${busiest}`, movesReady);
   const want2 = expectedMoves(busiest);
   const came = await movesOf("Came from", "data-from"), went = await movesOf("Went on to", "data-to");
-  check("a paradigm's arrivals and departures", (want2.came === "[]" || (came && domNorm(came) === want2.came)) && (want2.went === "[]" || (went && domNorm(went) === want2.went)) && came !== null && went !== null, { busiest, came: came && domNorm(came), want: want2.came, went: went && domNorm(went), wantWent: want2.went });
+  const listOk = (got, want) => (want === "[]" ? got === "absent" : Array.isArray(got) && domNorm(got) === want);
+  check("a paradigm's arrivals and departures, each dated by its arrival; an empty list has no heading", listOk(came, want2.came) && listOk(went, want2.went), { busiest, came: Array.isArray(came) ? domNorm(came) : came, want: want2.came, went: Array.isArray(went) ? domNorm(went) : went, wantWent: want2.went });
   const headings = await mp.evaluate(() => [...document.querySelectorAll("#panel h3")].map((h) => h.textContent));
-  check("Came from and Went on to follow the people and come before Ideas", headings.indexOf("Came from") > headings.indexOf("People") && headings.indexOf("Came from") < headings.indexOf("Went on to") && (headings.indexOf("Ideas") === -1 || headings.indexOf("Went on to") < headings.indexOf("Ideas")), headings);
+  const at = (t) => headings.indexOf(t), after = headings.indexOf("People"), ideas = headings.indexOf("Ideas");
+  check("Came from and Went on to follow the people and come before Ideas", ["Came from", "Went on to"].every((t) => at(t) === -1 || (at(t) > after && (ideas === -1 || at(t) < ideas))) && (at("Came from") === -1 || at("Went on to") === -1 || at("Came from") < at("Went on to")), headings);
 
   // a person in both lists appears in both
   let both = null;
@@ -3897,10 +3900,13 @@ await darkCtx.close();
     const person = [...inn].find((n) => outt.has(n));
     if (person) { both = { id, person }; break; }
   }
+  if (!both) check("a person in both lists appears in both", false, "no programme has a person who both came and went");
+  else {
   await open(`p${both.id}`, movesReady);
   const sel = `button[data-select="q-${slugOf.get(both.person)}"]`;
   const found = await mp.evaluate((sel) => ["Came from", "Went on to"].map((t) => !!([...document.querySelectorAll("#panel h3")].find((h) => h.textContent === t)?.nextElementSibling?.querySelector(sel))), sel);
   check("a person in both lists appears in both", found[0] && found[1], { both, found });
+  }
   await mp.close();
 }
 
