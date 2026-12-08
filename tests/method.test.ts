@@ -122,6 +122,9 @@ describe("the method page's people figures", () => {
     expect(method).toContain(`The moves join ${v.peopleCarried} pairs of paradigms`);
     expect(method).toContain(`${v.peopleAcross} of the ${v.peopleCarried} join two families. Of those ${v.peopleBare}, ${v.peopleBareAcross} join two families; of the ${v.peopleInfluenced} that follow or run against an influence, ${v.peopleInfluencedAcross} do.`);
     expect(method).toContain("mostly join two families, while those that run beside an influence mostly stay within one");
+    // the facts behind that sentence: most bare pairs join two families, most influenced ones do not
+    expect(Number(v.peopleBareAcross) / Number(v.peopleBare)).toBeGreaterThan(0.5);
+    expect(Number(v.peopleInfluencedAcross) / Number(v.peopleInfluenced)).toBeLessThan(0.5);
   });
 });
 

@@ -55,12 +55,13 @@ The 201 affiliations with the other 15 disciplines have no query and are not mea
   psychopathology). Richard A. Watson: no work on Basal Cognition's query (his papers with Levin use
   none of its terms), one on the Extended Evolutionary Synthesis's (Uller et al. 2018, 286 citations,
   12th of 15), none measurable for the discipline Evolutionary Computation.
-- **Ties.** People tie 208 pairs of paradigms; 186 pairs carry someone from one to the other (249
-  person-carries) and 36 are bridges. 73 carried pairs run along an influence, 24 against one, 89 have
-  none. The carries most often shared run along influences (Resilience Thinking → Planetary Boundaries,
-  six people; Cybernetics → Second-order Cybernetics, five), which supports the dating. 102 of the 186
-  carried pairs, and 62 of the 89 without an influence, join two categories, and of the 97 that follow or run against an influence, 40: the moves no influence
-  records mostly join two families, those that run beside an influence mostly stay within one. Arrivals peak in the 1990s and 2000s.
+- **Ties.** People tie 208 ordered pairs of paradigms (187 pairs); 186 of the ordered pairs carry someone
+  from one to the other (249 person-carries) and 36 are bridges. 73 carried pairs run along an influence,
+  24 against one, 89 have none. The carries most often shared run along influences (Resilience Thinking →
+  Planetary Boundaries, six people; Cybernetics → Second-order Cybernetics, five), which supports the
+  dating. 102 of the 186 carried pairs join two categories: 62 of the 89 without an influence, and 40 of
+  the 97 that follow or run against one. The moves no influence records mostly join two families; those
+  that run beside an influence mostly stay within one. Arrivals peak in the 1990s and 2000s.
 - **Against an influence** is often a late entry into an older paradigm (Wiener into Information Theory
   in 1948, the year it began, five years after his first work in Cybernetics; Ostrom into Game Theory in 1994) or a late reception dated by a
   translation (Bogdanov), so a direction is shown only where the dates are clear, and a carry is read as
