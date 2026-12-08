@@ -516,36 +516,34 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     for (const id of [...lit]) if (h.paradigms.get(id)?.hidden) lit.delete(id);
     return lit;
   };
-  // People's moves: a person's path, or a selected programme's moves under the switch, drawn on the same field as
-  // the counter-river once it is in (`data-moves`, the lines drawn), and their highlight written on every apply
-  let movesKey: string | null = null;
+  // People's moves: a person's path, or a selected programme's moves under the switch, and a hovered person's path,
+  // drawn on the same field as the counter-river once it is in (`data-moves`, the lines drawn, "pending" while the
+  // field loads), and their highlight written on every apply
   const updateMoves = (): void => {
     const h = last, s = svg;
     if (!s || !h || !display) return;
     const set = movesOf(h, data, display);
     if (!set) {
-      if (movesKey !== null) s.querySelector(".pmoves")?.remove();
-      movesKey = null;
+      s.querySelector(".pmoves")?.remove();
       area.dataset.moves = "0";
       return;
     }
     const file = riverFile(area.dataset.lens as Lens, area.dataset.heights as HeightScale), field = fields.get(file);
     if (!field) {
+      area.dataset.moves = "pending";
       void fieldOf(file).then((f) => { if (f && svg === s) updateMoves(); });
       return;
     }
-    const key = `${file}:${JSON.stringify(set.paths)}`;
-    if (movesKey !== key || !s.querySelector(".pmoves")) drawMoves(s, set, field);
-    movesKey = key;
+    drawMoves(s, set, field);
     applyMoves(s, h);
     area.dataset.moves = String(s.querySelectorAll(".pmoves .pmove").length);
   };
   // The bands a programme's moves light, following the selection alone: the programme and the far ends of its
-  // moves; null when none show (a person's path keeps the person's highlight)
+  // moves; null when none show (a person's path, selected or hovered, keeps the highlight as it is)
   const movesLit = (h: Highlight): Set<number> | null => {
     if (!display || h.selected?.kind !== "paradigm") return null;
     const set = movesOf(h, data, display);
-    if (!set) return null;
+    if (!set?.farEnds.size) return null;
     const lit = new Set([h.selected.id, ...set.farEnds]);
     for (const id of [...lit]) if (h.paradigms.get(id)?.hidden) lit.delete(id);
     return lit;
@@ -620,7 +618,6 @@ async function loadRiver(area: HTMLElement, strips: HTMLElement[], base: string,
     svg.classList.toggle("works-on", worksOn);
     zoom.apply();
     drawnKey = null;
-    movesKey = null;
     area.dataset.lens = l;
     area.dataset.heights = s;
     if (last) {

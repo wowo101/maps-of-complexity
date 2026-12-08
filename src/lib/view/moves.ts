@@ -1,9 +1,9 @@
 // People's moves in the river's SVG: which a highlight shows, and their drawing (the geometry is
-// src/lib/river/moves.ts). A selected person's path, else, while People's moves is on, a selected programme's
-// directed pairs into and out of it, else a hovered person's path; nothing at rest, and no discipline, which has no
-// band. Lines are `.pmove` (with a wide transparent `.pmove-hit` for the pointer), dots `.pmove-dot`, in ink, each
+// src/lib/river/moves.ts). A selected person's path, or, while People's moves is on, a selected programme's directed
+// moves into and out of it, and over either a hovered person's path; nothing at rest, and no discipline, which has
+// no band. Lines are `.pmove` (with a wide transparent `.pmove-hit` for the pointer), dots `.pmove-dot`, in ink, each
 // carrying its person, which interact.ts reports and selects; every id the drawing adds starts with `river-moves-`
-import { pairsOf, riverPath } from "../people";
+import { arrivalsOf, departuresOf, riverPath } from "../people";
 import type { RiverField } from "../river/field";
 import { moveDots, moveLine } from "../river/moves";
 import { entriesOf, placedOf } from "./entries";
@@ -14,46 +14,48 @@ const NS = "http://www.w3.org/2000/svg";
 
 export interface MoveSet {
   people: number[];
+  // the selection's moves, and a hovered person's path drawn over them
   paths: { person: number; path: { paradigmId: number; year: number }[] }[];
+  hovered: { person: number; path: { paradigmId: number; year: number }[] }[];
   // the programmes at the far ends of a selected programme's moves (none for a person's path)
   farEnds: Set<number>;
 }
 
 const hoveredPerson = (h: Highlight): number | null => [...h.people].find(([, s]) => s.hovered)?.[0] ?? null;
 
-// What the highlight shows: a selected person's path, a selected programme's moves under the switch, or a hovered
-// person's path with nothing selected; null when nothing shows. An entry in a hidden category drops out, and the
-// lines to it with it
+// What the highlight shows: a selected person's path, or a selected programme's moves under the switch, and over
+// either a hovered person's path; null when nothing shows. An entry in a hidden category drops out, and the lines
+// to it with it
 export function movesOf(h: Highlight, data: ViewData, display: Pick<DisplayState, "peopleMoves">): MoveSet | null {
   const s = h.selected, placed = placedOf(data.paradigms);
   const shown = (id: number) => placed.get(id)?.kind === "programme" && !h.paradigms.get(id)?.off;
-  const personId = s?.kind === "person" ? s.id : s ? null : hoveredPerson(h);
-  if (personId !== null) {
+  // a person's path, cut where an entry is hidden, so no line joins two entries that were not consecutive
+  const pathOf = (personId: number): MoveSet["paths"] => {
     const person = data.people.find((q) => q.id === personId);
-    if (!person) return null;
-    // the path cut where an entry is hidden, so no line joins two entries that were not consecutive
+    if (!person) return [];
     const runs: { paradigmId: number; year: number }[][] = [[]];
     for (const e of riverPath(entriesOf(person), placed)) {
       if (shown(e.paradigmId)) runs[runs.length - 1]!.push({ paradigmId: e.paradigmId, year: e.year });
       else if (runs[runs.length - 1]!.length) runs.push([]);
     }
-    const paths = runs.filter((r) => r.length).map((path) => ({ person: personId, path }));
-    return paths.length ? { people: [personId], paths, farEnds: new Set() } : null;
-  }
-  if (s?.kind !== "paradigm" || !display.peopleMoves || !shown(s.id)) return null;
+    return runs.filter((r) => r.length).map((path) => ({ person: personId, path }));
+  };
   const paths: MoveSet["paths"] = [], farEnds = new Set<number>(), people = new Set<number>();
-  for (const person of data.people) {
-    for (const p of pairsOf(entriesOf(person), placed)) {
-      if (!p.directed || (p.a !== s.id && p.b !== s.id)) continue;
-      const [other, otherYear, year] = p.a === s.id ? [p.b, p.toYear, p.fromYear] : [p.a, p.fromYear, p.toYear];
-      if (!shown(other)) continue;
-      // each line from the person's dot on the other programme to their dot on this one
-      paths.push({ person: person.id, path: [{ paradigmId: other, year: otherYear }, { paradigmId: s.id, year }] });
-      farEnds.add(other);
-      people.add(person.id);
+  if (s?.kind === "person") paths.push(...pathOf(s.id));
+  else if (s?.kind === "paradigm" && display.peopleMoves && shown(s.id)) {
+    // the directed moves the panel lists as Came from and Went on to, each a line from the person's dot on the other
+    // programme to their dot on this one
+    const walkers = data.people.map((q) => ({ id: q.id, entries: entriesOf(q) }));
+    for (const m of [...arrivalsOf(s.id, walkers, placed), ...departuresOf(s.id, walkers, placed)]) {
+      if (!shown(m.other)) continue;
+      paths.push({ person: m.person, path: [{ paradigmId: m.other, year: m.otherYear }, { paradigmId: s.id, year: m.year }] });
+      farEnds.add(m.other);
     }
   }
-  return paths.length ? { people: [...people], paths, farEnds } : null;
+  const hovered = hoveredPerson(h);
+  const over = hovered !== null && !(s?.kind === "person" && s.id === hovered) ? pathOf(hovered) : [];
+  for (const p of [...paths, ...over]) people.add(p.person);
+  return paths.length || over.length ? { people: [...people], paths, hovered: over, farEnds } : null;
 }
 
 function el<K extends keyof SVGElementTagNameMap>(name: K, attrs: Record<string, string | number>, parent: Element): SVGElementTagNameMap[K] {
@@ -63,22 +65,33 @@ function el<K extends keyof SVGElementTagNameMap>(name: K, attrs: Record<string,
   return e;
 }
 
-// Draws the moves into the river's SVG, over the counter-river and under the lifted strands and the labels (the
-// lines first, the dots over them), in place of any drawn before
+// Draws the moves into the river's SVG, over the counter-river and the lifted strands and under the labels and the
+// works: the selection's in one group and a hovered person's path over them in another, each with its lines first
+// and its dots over them, and each redrawn only when what it holds changes, so a mark under the pointer stays
 export function drawMoves(svg: SVGSVGElement, set: MoveSet, field: RiverField): void {
-  svg.querySelector(".pmoves")?.remove();
-  const root = el("g", { class: "pmoves", id: "river-moves-layer" }, svg);
-  svg.querySelector(".plift")!.before(root);
-  const lines = el("g", { class: "pmoves-lines" }, root), dots = el("g", { class: "pmoves-dots" }, root);
-  for (const { person, path } of set.paths) {
-    const placed = moveDots(field, person, path);
-    for (let i = 1; i < placed.length; i++) {
-      const { from, to, d } = moveLine(placed[i - 1]!, placed[i]!);
-      const attrs = { "data-person": person, "data-from": from.paradigmId, "data-to": to.paradigmId, "data-years": `${from.year} ${to.year}` };
-      el("path", { class: "pmove-hit", d, ...attrs }, lines);
-      el("path", { class: "pmove", d, ...attrs }, lines);
+  let root = svg.querySelector<SVGGElement>(".pmoves");
+  if (!root) {
+    root = el("g", { class: "pmoves", id: "river-moves-layer" }, svg);
+    svg.querySelector(".plift")!.after(root);
+    el("g", { class: "pmoves-base" }, root);
+    el("g", { class: "pmoves-hover" }, root);
+  }
+  for (const [group, paths] of [[root.querySelector<SVGGElement>(".pmoves-base")!, set.paths], [root.querySelector<SVGGElement>(".pmoves-hover")!, set.hovered]] as const) {
+    const key = JSON.stringify(paths);
+    if (group.dataset.key === key) continue;
+    group.dataset.key = key;
+    group.replaceChildren();
+    const lines = el("g", {}, group), dots = el("g", {}, group);
+    for (const { person, path } of paths) {
+      const placed = moveDots(field, person, path);
+      for (let i = 1; i < placed.length; i++) {
+        const { from, to, d } = moveLine(placed[i - 1]!, placed[i]!);
+        const attrs = { "data-person": person, "data-from": from.paradigmId, "data-to": to.paradigmId, "data-years": `${from.year} ${to.year}` };
+        el("path", { class: "pmove-hit", d, ...attrs }, lines);
+        el("path", { class: "pmove", d, ...attrs }, lines);
+      }
+      for (const dot of placed) el("circle", { class: "pmove-dot", cx: dot.x.toFixed(2), cy: dot.y.toFixed(2), r: 2.5, "data-person": person, "data-paradigm": dot.paradigmId, "data-year": dot.year }, dots);
     }
-    for (const dot of placed) el("circle", { class: "pmove-dot", cx: dot.x.toFixed(2), cy: dot.y.toFixed(2), r: 2.5, "data-person": person, "data-paradigm": dot.paradigmId, "data-year": dot.year }, dots);
   }
 }
 

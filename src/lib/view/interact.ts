@@ -2,7 +2,7 @@
 // under the pointer or focus, and what was activated. Enter and Space activate the
 // focused band or strand the same way a click does. A work's mark or line is its own
 // hover target; activating it selects the paradigm it sits on, and never clears that selection. A person's
-// move on the river, its line or a dot, is its person.
+// move on the river, its line or a dot, is its person, and a press on one never clears that person.
 
 import type { NearPeak } from "../generative";
 import type { Selected } from "./selection";
@@ -87,6 +87,9 @@ function targetOf(t: EventTarget | null, at?: { clientX: number; clientY: number
   return band !== null ? { kind: "paradigm", id: band } : { kind: "relationship", id: Number(conn.dataset.id) };
 }
 
+// a press that keeps a selection already made: on a work (its band) or on a person's move (its person)
+const keeps = (t: EventTarget | null, target: Target) => target?.kind === "work" || !!(t as Element | null)?.closest?.(".pmove-hit, .pmove, .pmove-dot");
+
 const sameTarget = (a: Target, b: Target) => a?.kind === b?.kind && a?.id === b?.id;
 
 // A work activates the paradigm it sits on
@@ -164,21 +167,21 @@ export function wireMap(root: HTMLElement, h: MapHandlers): void {
   // travels CLICK_SLACK px or more activates nothing; a second click of a double one repeats the
   // first's target and is ignored
   const CLICK_SLACK = 5;
-  let down: { at: [number, number]; target: Selected; inSvg: boolean; work: boolean } | null = null;
+  let down: { at: [number, number]; target: Selected; inSvg: boolean; keep: boolean } | null = null;
   let last: Selected | undefined;
   root.addEventListener("pointerdown", (e) => {
     const target = e.button === 0 ? targetOf(e.target, e) : null;
-    down = e.button === 0 ? { at: [e.clientX, e.clientY], target: selectionOf(e.target, e, target), inSvg: !!(e.target as Element).closest("svg"), work: target?.kind === "work" } : null;
+    down = e.button === 0 ? { at: [e.clientX, e.clientY], target: selectionOf(e.target, e, target), inSvg: !!(e.target as Element).closest("svg"), keep: keeps(e.target, target) } : null;
   });
   root.addEventListener("click", (e: MouseEvent) => {
     // (a click no press went before, as a script sends, activates its own target)
-    const d = down ?? { at: [e.clientX, e.clientY] as [number, number], target: selectionOf(e.target, e), inSvg: !!(e.target as Element).closest("svg"), work: targetOf(e.target, e)?.kind === "work" };
+    const d = down ?? { at: [e.clientX, e.clientY] as [number, number], target: selectionOf(e.target, e), inSvg: !!(e.target as Element).closest("svg"), keep: keeps(e.target, targetOf(e.target, e)) };
     down = null;
     if (!d.inSvg || Math.hypot(e.clientX - d.at[0], e.clientY - d.at[1]) >= CLICK_SLACK) return;
     if (e.detail > 1 && last !== undefined && sameTarget(d.target, last)) return;
     last = d.target;
-    // a press on a work selects its band and never clears it
-    h.onActivate(d.target, d.work);
+    // a press on a work selects its band, and one on a move its person, and never clears it
+    h.onActivate(d.target, d.keep);
   });
   root.addEventListener("keydown", (e: KeyboardEvent) => {
     if (e.key !== "Enter" && e.key !== " ") return;
@@ -190,8 +193,9 @@ export function wireMap(root: HTMLElement, h: MapHandlers): void {
 }
 
 // Clicks on `button[data-select]` inside `root`, and on `a[data-select]`, a link in the prose, which
-// selects in place unless a modifier asks the browser to open it elsewhere; hover on `button[data-rel]`
-export function wireDetailButtons(root: HTMLElement, onSelect: (token: string) => void, onHoverEdge: (id: number | null) => void): void {
+// selects in place unless a modifier asks the browser to open it elsewhere; hover on `button[data-rel]`, and on a
+// person's name (`[data-select^="q-"]`), reported by its token
+export function wireDetailButtons(root: HTMLElement, onSelect: (token: string) => void, onHoverEdge: (id: number | null) => void, onHoverPerson?: (token: string | null) => void): void {
   root.addEventListener("click", (e) => {
     const b = (e.target as Element).closest<HTMLElement>("button[data-select], a[data-select]");
     if (!b) return;
@@ -207,11 +211,21 @@ export function wireDetailButtons(root: HTMLElement, onSelect: (token: string) =
     last = id;
     onHoverEdge(id);
   };
+  let person: string | null = null;
+  const setPerson = (token: string | null) => {
+    if (token === person) return;
+    person = token;
+    onHoverPerson?.(token);
+  };
   root.addEventListener("pointerover", (e) => {
     const b = (e.target as Element).closest<HTMLButtonElement>("button[data-rel]");
     set(b ? Number(b.dataset.rel) : null);
+    setPerson((e.target as Element).closest<HTMLElement>('[data-select^="q-"]')?.dataset.select ?? null);
   });
-  root.addEventListener("pointerleave", () => set(null));
+  root.addEventListener("pointerleave", () => {
+    set(null);
+    setPerson(null);
+  });
 }
 
 // A polite live region for announcing selection changes to assistive technology

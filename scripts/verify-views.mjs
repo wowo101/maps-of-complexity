@@ -3924,6 +3924,8 @@ await darkCtx.close();
   const order = (a, b) => a.year - b.year || byId.get(a.paradigm_id).startYear - byId.get(b.paradigm_id).startYear || a.paradigm_id - b.paradigm_id;
   const byPerson = new Map();
   for (const e of entries) byPerson.set(e.person, [...(byPerson.get(e.person) ?? []), e]);
+  // each person's programme entries, the length of the path the river draws for them
+  const pathLength = new Map([...byPerson].map(([name, es]) => [name, es.filter((e) => isProgramme(e.paradigm_id)).length]));
   const walker = [...byPerson].map(([name, es]) => ({ name, path: es.filter((e) => isProgramme(e.paradigm_id)).sort(order) })).sort((a, b) => b.path.length - a.path.length || a.name.localeCompare(b.name))[0];
   // a programme's directed pairs (three years or more apart) with a programme at the far end
   const pairsOf = (id, shown = () => true) => {
@@ -3953,7 +3955,8 @@ await darkCtx.close();
     });
     return { n: dots.length, off };
   };
-  const moves = (pg) => pg.evaluate(() => document.getElementById("river-area").dataset.moves);
+  // the lines drawn, once the count is a number (it reads "pending" while a field loads)
+  const moves = (pg) => pg.waitForFunction(() => /^\d+$/.test(document.getElementById("river-area")?.dataset.moves ?? ""), null, { timeout: 15000 }).then(() => pg.evaluate(() => document.getElementById("river-area").dataset.moves), () => pg.evaluate(() => document.getElementById("river-area")?.dataset.moves));
   const waitMoves = (pg, n) => pg.waitForFunction((k) => document.getElementById("river-area")?.dataset.moves === String(k), n, { timeout: 15000 }).then(() => true, () => false);
   // (a switch that is missing fails the checks after it, not the run)
   const movesSwitch = (pg, on) => (on ? pg.check("#optPeopleMoves", { timeout: 3000 }) : pg.uncheck("#optPeopleMoves", { timeout: 3000 })).catch(() => {});
@@ -3965,9 +3968,11 @@ await darkCtx.close();
   await riverReady(mv);
   await mv.waitForTimeout(600);
   const rest = await moves(mv);
-  await mv.hover('#river-area .pbar[data-id="17"] .pbody', { force: true });
+  const [bx, by] = await bandPoint(mv, 17);
+  await mv.mouse.move(bx, by);
   await mv.waitForTimeout(400);
-  check("no moves at rest or for a hovered band", rest === "0" && (await moves(mv)) === "0" && (await mv.locator("#river-area .pmove, #river-area .pmove-dot").count()) === 0, { rest, hovered: await moves(mv) });
+  const landed = (await mv.locator('#river-area .pbar[data-id="17"].is-centre').count()) > 0;
+  check("no moves at rest or for a hovered band (the hover landed)", landed && rest === "0" && (await moves(mv)) === "0" && (await mv.locator("#river-area .pmove, #river-area .pmove-dot").count()) === 0, { landed, rest, hovered: await moves(mv) });
 
   // a selected person's path
   const want = walker.path.length;
@@ -4057,6 +4062,12 @@ await darkCtx.close();
   await mv.waitForTimeout(300);
   const dslug = dname ? slugOf.get(dname) : null;
   check("a press on a move's dot selects its person", !!dslug && hash(mv).endsWith(`q-${dslug}`), { hash: hash(mv), want: dslug });
+  // a second press on that person's mark keeps the selection
+  await waitMoves(mv, Math.max(0, (pathLength.get(dname) ?? 1) - 1));
+  const again = await topmost("#river-area .pmove-dot");
+  if (again) await mv.mouse.click(again.x, again.y);
+  await mv.waitForTimeout(300);
+  check("a press on a mark of the person selected keeps the selection", !!again && hash(mv).endsWith(`q-${dslug}`), { again, hash: hash(mv) });
 
   // moves take no pointer while hidden: a search that leaves out a far end fades its moves and lets the pointer through
   await mv.goto(`${base}#p1`, { waitUntil: "load" });
@@ -4065,6 +4076,63 @@ await darkCtx.close();
   await movesSwitch(mv, true);
   await waitMoves(mv, want1.length);
   await mv.keyboard.press("Escape").catch(() => {});
+
+  // every dot is on top where it is drawn: over the lifted strands (a dot of another move at the same place counts)
+  const covered = await mv.evaluate(() => {
+    const a = document.getElementById("river-area"), out = [];
+    for (const d of document.querySelectorAll("#river-area .pmove-dot")) {
+      const r0 = d.getBoundingClientRect(), box = a.getBoundingClientRect();
+      a.scrollLeft += r0.left + r0.width / 2 - box.left - a.clientWidth / 2;
+      a.scrollTop += r0.top + r0.height / 2 - box.top - a.clientHeight / 2;
+      const r = d.getBoundingClientRect(), top = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+      // (the labels and the works lie over the moves by design; a lifted strand or anything else does not)
+      const same = top === d || (top?.matches(".pmove-dot") && top.getAttribute("cx") === d.getAttribute("cx") && top.getAttribute("cy") === d.getAttribute("cy")) || (top?.matches(".pmove-hit, .pmove") && top.dataset.person === d.dataset.person) || !!top?.closest(".plabels, .plabel, .pwork, .pwork-links");
+      if (!same) out.push({ person: d.dataset.person, paradigm: d.dataset.paradigm, top: top ? `${top.tagName}.${top.getAttribute("class")}` : null });
+    }
+    return out;
+  });
+  check("every move's dot is on top where it is drawn, over the lifted strands (under only the labels and the works)", covered.length === 0 && (await mv.locator("#river-area .pmove-dot").count()) > 0, covered.slice(0, 4));
+
+  // hovering a dot of a person with three or more programme entries draws their whole path over the selection's moves
+  const walkerDot = await mv.evaluate((names) => {
+    const a = document.getElementById("river-area");
+    for (const d of document.querySelectorAll("#river-area .pmove-dot")) {
+      if (!names.includes(Number(d.dataset.person))) continue;
+      d.scrollIntoView({ block: "center", inline: "center" });
+      const r = d.getBoundingClientRect(), b = a.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+      if (x < b.left || x > b.right || y < b.top || y > b.bottom) continue;
+      if (document.elementFromPoint(x, y)?.closest(".pmove-dot, .pmove-hit")?.dataset.person === d.dataset.person) return { x, y, person: Number(d.dataset.person) };
+    }
+    return null;
+  }, data.people.filter((q) => (pathLength.get(q.name) ?? 0) >= 3).map((q) => q.id));
+  const walkerName = walkerDot ? data.people.find((q) => q.id === walkerDot.person).name : null;
+  let hoveredCount = null, restored = null, hoverHot = null;
+  if (walkerDot) {
+    await mv.mouse.move(walkerDot.x, walkerDot.y);
+    await waitMoves(mv, want1.length + pathLength.get(walkerName) - 1);
+    hoveredCount = await moves(mv);
+    hoverHot = await mv.evaluate((p) => document.querySelectorAll(`#river-area .pmove-dot.is-hot[data-person="${p}"]`).length, walkerDot.person);
+    await mv.mouse.move(5, 5);
+    await waitMoves(mv, want1.length);
+    restored = await moves(mv);
+  }
+  check("hovering a move's dot draws the person's whole path, hot, over the programme's moves, and leaving restores them", !!walkerDot && hoveredCount === String(want1.length + pathLength.get(walkerName) - 1) && hoverHot >= pathLength.get(walkerName) && restored === String(want1.length), { walkerName, hoveredCount, want: walkerDot ? want1.length + pathLength.get(walkerName) - 1 : null, hoverHot, restored });
+
+  // hovering a person's name in the panel draws their path too, and leaving it takes it away
+  const named = await mv.evaluate(() => [...document.querySelectorAll('#panel [data-select^="q-"]')].filter((b) => b.offsetParent !== null).map((b) => b.dataset.select));
+  const bySlug = new Map(data.people.map((q) => [`q-${q.slug}`, q]));
+  const token = named.find((t) => (pathLength.get(bySlug.get(t)?.name) ?? 0) >= 3);
+  let panelCount = null, panelBack = null;
+  if (token) {
+    await mv.hover(`#panel [data-select="${token}"]`);
+    await waitMoves(mv, want1.length + pathLength.get(bySlug.get(token).name) - 1);
+    panelCount = await moves(mv);
+    await mv.mouse.move(5, 5);
+    await waitMoves(mv, want1.length);
+    panelBack = await moves(mv);
+  }
+  check("hovering a person's name in the panel draws their path over the selection's moves, and leaving takes it away", !!token && panelCount === String(want1.length + pathLength.get(bySlug.get(token).name) - 1) && panelBack === String(want1.length), { token, panelCount, panelBack });
+
   await mv.fill("#search", byId.get(1).name);
   await mv.waitForTimeout(300);
   const hiddenMarks = await mv.evaluate(() => { const all = [...document.querySelectorAll("#river-area .pmove, #river-area .pmove-hit, #river-area .pmove-dot")], hid = all.filter((e) => e.classList.contains("is-hidden")); return { all: all.length, hidden: hid.length, pointer: [...new Set(hid.map((e) => getComputedStyle(e).pointerEvents))] }; });
@@ -4072,13 +4140,13 @@ await darkCtx.close();
   check("moves whose far end a search leaves out take no pointer", hiddenMarks.hidden > 0 && JSON.stringify(hiddenMarks.pointer) === '["none"]', hiddenMarks);
 
   // the ink: a line's stroke is the theme's --fg-2, in both themes
-  const ink = () => mv.evaluate(() => { const probe = document.createElement("span"); probe.style.color = "var(--fg-2)"; document.body.append(probe); const want = getComputedStyle(probe).color; probe.remove(); const l = document.querySelector("#river-area .pmove"); return { stroke: l ? getComputedStyle(l).stroke : null, want }; });
+  const ink = () => mv.evaluate(() => { const probe = document.createElement("span"); probe.style.color = "var(--fg-2)"; document.body.append(probe); const want = getComputedStyle(probe).color; probe.remove(); const l = document.querySelector("#river-area .pmove"), d = document.querySelector("#river-area .pmove-dot"); return { stroke: l ? getComputedStyle(l).stroke : null, fill: d ? getComputedStyle(d).fill : null, dotStroke: d ? getComputedStyle(d).stroke : null, want }; });
   const light = await ink();
   await mv.click('.theme-switch [data-theme-choice="dark"]');
   await mv.waitForTimeout(200);
   const dark = await ink();
   await mv.click('.theme-switch [data-theme-choice="auto"]');
-  check("a move's line is in the theme's --fg-2 in both themes", light.stroke === light.want && dark.stroke === dark.want && light.want !== dark.want, { light, dark });
+  check("a move's line and its dots' fill are the theme's --fg-2 in both themes, the dots unstroked", [light, dark].every((t) => t.stroke === t.want && t.fill === t.want && t.dotStroke === "none") && light.want !== dark.want, { light, dark });
 
   // another reading redraws the moves on its own field
   await mv.goto(`${base}#q-${slugOf.get(walker.name)}`, { waitUntil: "load" });
