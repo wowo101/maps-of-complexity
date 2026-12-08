@@ -25,9 +25,11 @@ The 201 affiliations with the other 15 disciplines have no query and are not mea
   paradigm its 25 most-cited authors (affiliated or not); and a review list (a person matched to several
   OpenAlex author ids, which is mostly OpenAlex splitting one person, as with Ashby). A work more than 25
   years before the earliest year the person's notes name is a namesake's and is left out (a 1920 D. Noble).
-- `patterns.py` dates each person's entry into each paradigm: the first year of their works in its
+- `entries.py` dates each person's entry into each paradigm: the first year of their works in its
   literature, or the note's earliest year where none was found or the paradigm is a discipline, and
-  never before the paradigm's start. Two paradigms of one person are a carry, A → B, when B was entered
+  never before the paradigm's start. It writes `src/data/entries.json` (`--json` prints it instead);
+  rerun it after editing `people.json` or the pass.
+- `patterns.py` reads those entries. Two paradigms of one person are a carry, A → B, when B was entered
   three or more years after A, and a bridge when within three years. It writes `patterns.json` and
   compares the carries with the influences.
 - `rulings.py` writes `key-rulings.md`: every case where the citation rule (the people-layer design,

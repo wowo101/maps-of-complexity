@@ -13,16 +13,14 @@ import collections
 import itertools
 import json
 import pathlib
+import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from entries import entries_of  # noqa: E402
+
 REPO = HERE.parents[1]
 GAP = 3
-
-
-def note_year(note):
-    import re
-    ys = [int(y) for y in re.findall(r"\b(1[6-9]\d\d|20[0-2]\d)\b", note or "")]
-    return min(ys) if ys else None
 
 
 def main():
@@ -34,19 +32,7 @@ def main():
     for r in rels:
         edges[(r["source_id"], r["target_id"])].append(r)
 
-    entries = {}
-    for p in people:
-        es = []
-        for f in p["affiliations"]:
-            pid = f["paradigm_id"]
-            m = passed.get((p["name"], pid))
-            measured = m["first_year"] if m and m["works"] else None
-            year, source = (measured, "measured") if measured else (note_year(f.get("note")), "note")
-            if year is None:
-                continue
-            year = max(year, paradigms[pid]["start_year"])
-            es.append({"paradigm_id": pid, "year": year, "source": source, "key": f["key"]})
-        entries[p["name"]] = sorted(es, key=lambda e: (e["year"], e["paradigm_id"]))
+    entries = entries_of(people, paradigms, passed)
 
     pairs = collections.defaultdict(lambda: {"carry": [], "bridge": []})
     for name, es in entries.items():

@@ -183,6 +183,13 @@ describe("people", () => {
     const twice = [{ paradigm_id: 1, key: true, note: "x" }, { paradigm_id: 1, key: false, note: "y" }];
     expect(() => buildModel({ paradigms: two(), relationships: [], people: [person({ affiliations: twice })] })).toThrow(/twice/);
   });
+  test("attach an entry to its affiliation and reject one naming none", () => {
+    const row = { person: "Norbert Wiener", paradigm_id: 1, year: 1943, source: "measured" };
+    const m = buildModel({ paradigms: two(), relationships: [], people: [person()], entries: [row] });
+    expect(m.people[0]!.affiliations[0]!.entry).toEqual({ year: 1943, source: "measured" });
+    expect(() => buildModel({ paradigms: two(), relationships: [], people: [person()], entries: [{ ...row, paradigm_id: 2 }] })).toThrow(/entries/);
+    expect(() => buildModel({ paradigms: two(), relationships: [], people: [person()], entries: [row, row] })).toThrow(/entries.*twice/);
+  });
   test("bundled: every paradigm has a key person", () => {
     const m = loadModel();
     expect(m.paradigms.filter((p) => !m.people.some((q) => q.affiliations.some((a) => a.key && a.paradigm === p))).map((p) => p.name)).toEqual([]);

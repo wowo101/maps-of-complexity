@@ -10,6 +10,7 @@ import { CONFIG, CATEGORIES, type Category } from "./config";
 import paradigmsJson from "../data/paradigms.json";
 import relationshipsJson from "../data/relationships.json";
 import peopleJson from "../data/people.json";
+import entriesJson from "../data/entries.json";
 import worksJson from "../data/works.json";
 
 export const RELATIONSHIP_TYPES = ["Foundation", "Evolution", "Application", "Synthesis", "Critique"] as const;
@@ -104,15 +105,24 @@ const rawPersonSchema = z.object({
   affiliations: z.array(z.object({ paradigm_id: z.number().int(), key: z.boolean(), rank: z.number().int().positive().optional(), note: z.string().min(1) })).min(1),
 });
 
+// The year a person entered a paradigm, derived by WORK/people/entries.py
+const rawEntrySchema = z.object({
+  person: z.string().min(1),
+  paradigm_id: z.number().int(),
+  year: z.number().int(),
+  source: z.enum(["measured", "note"]),
+});
+
 const datasetSchema = z
   .object({
     paradigms: z.array(rawParadigmSchema),
     relationships: z.array(rawRelationshipSchema),
     works: z.array(rawWorkSchema).default([]),
     people: z.array(rawPersonSchema).default([]),
+    entries: z.array(rawEntrySchema).default([]),
   })
   .check((ctx) => {
-    const { paradigms, relationships, works, people } = ctx.value;
+    const { paradigms, relationships, works, people, entries } = ctx.value;
     const ids = new Set<number>();
     for (const p of paradigms) {
       if (ids.has(p.id)) ctx.issues.push({ code: "custom", input: p, message: `duplicate paradigm id ${p.id}` });
@@ -156,6 +166,14 @@ const datasetSchema = z
         if (seen.has(a.paradigm_id)) ctx.issues.push({ code: "custom", input: person, message: `${person.name} is affiliated to paradigm ${a.paradigm_id} twice` });
         seen.add(a.paradigm_id);
       }
+    }
+    const affiliated = new Set(people.flatMap((p) => p.affiliations.map((a) => `${p.name}|${a.paradigm_id}`)));
+    const entered = new Set<string>();
+    for (const e of entries) {
+      const k = `${e.person}|${e.paradigm_id}`;
+      if (!affiliated.has(k)) ctx.issues.push({ code: "custom", input: e, message: `entries: ${e.person} has no affiliation to paradigm ${e.paradigm_id}` });
+      if (entered.has(k)) ctx.issues.push({ code: "custom", input: e, message: `entries: ${e.person} enters paradigm ${e.paradigm_id} twice` });
+      entered.add(k);
     }
     const workIds = new Set<number>();
     for (const w of works) {
@@ -243,6 +261,8 @@ interface Affiliation {
   paradigm: Paradigm;
   key: boolean;
   note: string;
+  // The year the person entered the paradigm, where one was found
+  entry?: { year: number; source: "measured" | "note" };
 }
 
 export interface Person {
@@ -305,11 +325,15 @@ export function buildModel(raw: unknown): Model {
     touches: w.touches.map((id) => paradigmMap.get(id)!),
     note: w.note,
   }));
+  const entryOf = new Map(result.data.entries.map((e) => [`${e.person}|${e.paradigm_id}`, { year: e.year, source: e.source }]));
   const people = result.data.people.map((person, id) => ({
     id,
     name: person.name,
     slug: slugOf(person.name),
-    affiliations: person.affiliations.map((a) => ({ paradigm: paradigmMap.get(a.paradigm_id)!, key: a.key, note: a.note })),
+    affiliations: person.affiliations.map((a) => {
+      const entry = entryOf.get(`${person.name}|${a.paradigm_id}`);
+      return { paradigm: paradigmMap.get(a.paradigm_id)!, key: a.key, note: a.note, ...(entry ? { entry } : {}) };
+    }),
   }));
   return { paradigms, relationships, paradigmMap, works, people };
 }
@@ -334,5 +358,5 @@ function toParadigm(p: RawParadigm, keyProponents: string[], otherPeople: string
 
 // The bundled dataset, validated and linked
 export function loadModel(): Model {
-  return buildModel({ paradigms: paradigmsJson, relationships: relationshipsJson, works: worksJson, people: peopleJson });
+  return buildModel({ paradigms: paradigmsJson, relationships: relationshipsJson, works: worksJson, people: peopleJson, entries: entriesJson });
 }

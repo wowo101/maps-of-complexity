@@ -18,8 +18,10 @@ with the selection (`#p12` on the river, which a bare URL opens, `#network`, `#n
 `#lifecycles/p12`, a person as `#network/q-reka-albert`; `#river/p12` and `#timeline/p12` open
 the river, `#3d` and `#graph`, the names the network view has carried, open it). A static site built with Astro, TypeScript, d3 v7 and, for
 the network view, three.js loaded on demand: the map, a method page (`/method/`), the river's
-four SVGs under `/timeline/`, and the data files served under `/data/`; the data are four JSON files
-under `src/data/`: paradigms, relationships, people (with their affiliations to paradigms) and
+four SVGs under `/timeline/`, and the data files served under `/data/`; the data are five JSON files
+under `src/data/`: paradigms, relationships, people (with their affiliations to paradigms), the year each
+person entered each paradigm (`entries.json`, derived by `WORK/people/entries.py` and held by
+`tests/people/entries.test.ts`; rerun it after editing `people.json` or the pass) and
 works (landmark papers, books and events); the prose in Markdown, each paradigm's summary and
 description in `src/data/paradigms/` and each biography in `src/data/people/`, served as
 `/data/descriptions.json` and inside `/data/people.json`, and the method page's text in `src/data/method.md`; plus `importance.json`, the measured
