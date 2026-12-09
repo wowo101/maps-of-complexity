@@ -14,6 +14,11 @@ lowest-ranked person the rule adds. Writes key-rulings.md for Wolfgang to rule o
 key-rulings.json for the review page (review/serve.py), which keeps his rulings in my-rulings.json.
 
     python3 -I WORK/people/rulings.py
+
+`--json` prints `{"paradigms": {id: {"k": key people, "order": the affiliated people in the rule's order}}}` for
+every measured paradigm and writes nothing; `--people=file` reads another people.json (k is counted from its key
+flags). tests/key-status.test.ts holds the flags to that output. Once apply-rulings.py has set the flags, a plain
+run would measure the rulings against the new flags: key-rulings.* record the cases as ruled and are not rerun.
 """
 import gzip
 import json
@@ -70,7 +75,29 @@ def pages_of(entry):
     return n, body["meta"]["count"]
 
 
+def in_rule_order(rs):
+    """A paradigm's pass rows in the rule's order: most citations, then the larger share, then name."""
+    return sorted(rs, key=lambda r: (-r["cited"], -r["cited_frac"], r["person"]))
+
+
+def rule_json(people_file):
+    """Each measured paradigm's key count in the people file and its affiliated people in the rule's order."""
+    people = json.loads(pathlib.Path(people_file).read_text())
+    flags = {(p["name"], f["paradigm_id"]): f["key"] for p in people for f in p["affiliations"]}
+    rows = json.loads((HERE / "people-pass.json").read_text())["affiliations"]
+    out = {}
+    for pid in sorted({r["paradigm_id"] for r in rows}):
+        rs = in_rule_order([r for r in rows if r["paradigm_id"] == pid])
+        out[str(pid)] = {"k": sum(flags[(r["person"], pid)] for r in rs), "order": [r["person"] for r in rs]}
+    return {"paradigms": out}
+
+
 def main():
+    args = sys.argv[1:]
+    people_file = next((a[9:] for a in args if a.startswith("--people=")), str(REPO / "src/data/people.json"))
+    if "--json" in args:
+        print(json.dumps(rule_json(people_file), ensure_ascii=False))
+        return
     queries = json.loads(fetch.QUERIES.read_text())
     paradigms = {p["id"]: p for p in json.loads((REPO / "src/data/paradigms.json").read_text())}
     people = json.loads((REPO / "src/data/people.json").read_text())
@@ -99,7 +126,7 @@ def main():
     open_json, settled_json = [], []
     total = settled_n = open_n = 0
     for pid in sorted({r["paradigm_id"] for r in rows}):
-        rs = sorted([r for r in rows if r["paradigm_id"] == pid], key=lambda r: (-r["cited"], -r["cited_frac"], r["person"]))
+        rs = in_rule_order([r for r in rows if r["paradigm_id"] == pid])
         k = sum(r["key"] for r in rs)
         rule = rs[:k]
         drops = [r for r in rs if r["key"] and r not in rule]

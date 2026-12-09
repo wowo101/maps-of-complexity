@@ -820,8 +820,8 @@ All sixteen are ongoing and keep peak and significance; no view draws a discipli
   which is community ecology, is carried in its description and works. Kept apart from Population
   Genetics (other founders and debts) and from Systems Ecology (ecosystem ecology, a programme).
   Significance 8.0, not drawn. May 1974 (work 212) is anchored here, touching Dynamical Systems
-  (`WORK/landscape/refactoring.md`, case 4); May has a key affiliation, Hutchinson and Holling
-  affiliations. Edges 165–167 and 204, Population Ecology → Resilience Thinking (Holling 1973 grew
+  (`WORK/landscape/refactoring.md`, case 4); May and Hutchinson have key affiliations, Holling
+  an affiliation. Edges 165–167 and 204, Population Ecology → Resilience Thinking (Holling 1973 grew
   from his predator–prey work; drawn under the cap of seven sources, with 133, Complex Thought →
   Resilience).
 
@@ -1365,7 +1365,7 @@ composed of.
   Complexity Economics keeps the El Farol bar problem, and the two queries share no work. Mandelbrot is
   affiliated here (1963, the founding paper's starting point) and with Chaos Theory; Farmer has affiliations
   on both.
-  Stanley, Mantegna, Bouchaud, Galam, Zhang and Sornette are key. Edges 215–220.
+  Stanley, Mantegna, Bouchaud, Galam, Zhang and Castellano are key. Edges 215–220.
 
 - **Embodied & Extended Cognition, id 67, Mind & Cognition, 1991–, peak 2002–2013, significance 7.5, measured in
   phase 3** (section 1: uptake rank 16). The embodied, embedded, extended and distributed camps of the 4E
@@ -1450,7 +1450,7 @@ composed of.
   (diagnostic features, interfaces, endocrinology, training) application. In Dynamics & Self-Organisation,
   which holds 0.81 of its evidence (Chaos Theory, Dynamical Systems and Statistical Mechanics). Its query shares
   685 works with Chaos Theory's (7.8 % of the smaller: heart-rate chaos and fractal work), above phase 3's
-  largest (6.4 %, Embodied & Extended Cognition with Autopoiesis & Enactivism) and far from a double count. Glass, Mackey, Goldberger, Lipsitz, Peng and Ivanov are key; Stanley has
+  largest (6.4 %, Embodied & Extended Cognition with Autopoiesis & Enactivism) and far from a double count. Glass, Mackey, Goldberger, Peng, Ivanov and Stanley are key; Stanley has
   affiliations here and on Econophysics & Sociophysics. Edges 235–239.
 
 - **Sustainability Transitions, id 72, Ecology & Earth Systems, 2002–, peak 2008–2015, significance 7.0,
@@ -1856,6 +1856,19 @@ the record of a review (`WORK/landscape/phase2a.md`, `WORK/landscape/phase3.md`,
   Information Theory. Luhmann ranks first in Social Systems Theory, Barad and Bennett above
   Braidotti in Assemblage Theory, Greenhalgh and Uhl-Bien above Zimmerman in Complexity &
   Organisation, and Deleuze third in Process Philosophy, after Whitehead and Bergson.
+- Key status in the 51 measured paradigms follows the citation rule (`WORK/people/rulings.py`): the key people
+  are the affiliated people with the most citations in the paradigm's literature, as many as it has. A key
+  person outside the rule's top k and a person inside it who is not key each carry a
+  `key_note`, and no one else does; `tests/key-status.test.ts` holds this. 162 departures: 66 keys kept because
+  the description names them for a contribution (named editorially for specific contributions relevant to the
+  shape of the field; the verdicts are in `WORK/people/named.json`), 12 kept for the notes' reasons (no work of
+  theirs uses the paradigm's words, or the affiliation's note gives a founding or organising part), 2 kept and 2
+  left out by editorial judgement (Baecker over Teubner in Social Systems Theory, Schellnhuber over Folke in
+  Planetary Boundaries & Tipping Points; Wolfgang, 2026-12-09), 1 who takes a place a precursor's note left, 76
+  left out to hold the count and 3 left out as a precursor or a critic. The people who were key before and stay key
+  keep their relative order by their judged rank, and those made key follow them in the rule's order (Wolfgang,
+  2026-12-09). The 56 cases that were open are
+  ruled in `WORK/people/my-rulings.json`; the 82 key flags of the 15 unmeasured disciplines stay as judged.
 - People who worked before a paradigm began (Bogdanov, Hartley, Schelling, McCulloch and Pitts,
   Mereschkowski, and Deleuze and Guattari in Assemblage Theory) are listed as non-key
   affiliations, as sources.

@@ -239,7 +239,7 @@ Start only when `WORK/people/key-rulings.md` carries Wolfgang's rulings.
   - `every key person of a measured paradigm is in the rule's top k or carries a key_note` (k = the paradigm's number of key people).
   - `every person in the rule's top k is key or carries a key_note`.
   - `no key_note where the flag follows the rule`.
-  - `ranks run 1…k`: note-kept people first by their note's rank, then the rule's order.
+  - `ranks run 1…k`: the people key before in their old order, then those made key in the rule's order.
   - `the unmeasured disciplines keep their judged keys` (82 flags) and carry no `key_note`.
   - Prove the first can fail: flip one key flag in a scratch copy (as `end-years.test.ts` does with `--paradigms=`), so `rulings.py --json` takes `--people=<file>`.
 - [ ] **Step 2: Run** — expect FAIL on today's flags.

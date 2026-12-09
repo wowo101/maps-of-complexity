@@ -2,7 +2,7 @@
 
 Status: drafted on 2026-11-11 from the citation pass in `WORK/people/` (its README holds the method and
 the figures), Wolfgang's choices of the same day, and the builder check that followed; the choices
-marked “my call” are Claude's. Approved by Wolfgang on 2026-12-08; built except key status, which waits for the rulings in `WORK/people/key-rulings.md`.
+marked “my call” are Claude's. Approved by Wolfgang on 2026-12-08; built, key status included: Wolfgang's rulings on the 56 open cases (`WORK/people/my-rulings.json`) are applied.
 
 ## Intent
 
@@ -66,10 +66,10 @@ without direction when less. A person of n paradigms has n(n−1)/2 pairs; the p
 the chain of consecutive entries, and the moves listed for a paradigm are all its pairs. Entries in the
 same year are ordered by the paradigm's start year, then its id (my call).
 
-**Key status.** Within each measured paradigm (the 50 programmes and Operations Research, which has a
+**Key status (built).** Within each measured paradigm (the 50 programmes and Operations Research, which has a
 query), the key people are the affiliated people with the most citations in its literature (full credit
 per work; a tie broken by the citations divided among co-authors, then by name), as many as it has now
-(two to six), in that order as `rank`. A person the rule leaves out stays key only with a `key_note`
+(two to six). A person the rule leaves out stays key only with a `key_note`
 saying why: the paradigm's description names them for a specific contribution (a concept, a theory,
 an application or an empirical finding; a citation alone, a critic or an organising part is none), so
 they are named editorially for specific contributions relevant to the shape of the field (Wolfgang,
@@ -77,17 +77,17 @@ they are named editorially for specific contributions relevant to the shape of t
 organiser whose works predate the paradigm's words (Gell-Mann in Complexity Science, Ulam in Cellular
 Automata); a person the rule ranks in but the judgement doubts gets a
 `key_note` to stay out. The count holds (my call): a note keeping someone in pushes the lowest-ranked
-person the rule admits out, a note keeping someone out lets the next one in, and a note-kept person takes
-the rank its note gives. A test holds every key flag and rank to the rule or to its note, as
-`tests/end-years.test.ts` does for end years. The other 15 disciplines keep their judged keys (82 flags),
+person the rule admits out, a note keeping someone out lets the next one in, and the people key before keep
+their relative order by their old `rank`, and those made key follow them in the rule's order. `tests/key-status.test.ts` holds every key flag and rank to the rule or to its note, as
+`tests/end-years.test.ts` does for end years; `WORK/people/apply-rulings.py` applied the rulings. The other 15 disciplines keep their judged keys (82 flags),
 since nothing measures them.
 
-The rule and today's flags disagree in 93 of 260 cases (93 judged keys out, 93 people in). The
-descriptions name 66 of the 93 for a contribution, and with the other notes 78 stay; 15 judged keys go
-and 19 people come in (four of them for people the notes keep out). Each disagreement needs a ruling (change the flag, or keep it with a note): `WORK/people/key-rulings.md` lists
-each case with its citations, the reason a note would give and a suggestion, and Wolfgang accepts or
-overturns each (Wolfgang, 2026-11-11). The flags change in one commit that also updates every doc naming a
-key person. The entries and the views do not wait for the rulings (my call).
+The rule and the flags before the rulings disagreed in 93 of 260 cases (93 judged keys out, 93 people in).
+The descriptions name 66 of the 93 for a contribution, and with the other notes 78 stay; 15 judged keys go
+and 19 people come in (four of them for people the notes keep out). `WORK/people/key-rulings.md` lists each
+case with its citations, the reason a note would give and a suggestion; Wolfgang ruled on each (2026-12-09,
+`my-rulings.json`) and the flags now follow the rule, with 162 `key_note`s on the departures. The entries and
+the views did not wait for the rulings (my call).
 
 ## The views
 
