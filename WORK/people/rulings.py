@@ -10,7 +10,8 @@ shows a founding or organising part (founded, coined, organised, convened, presi
 work of theirs uses the paradigm's words; a person the rule adds stays out with a note where the note calls them a
 precursor or a critic. Which mentions name a contribution is judged by hand in named.json, one verdict for each
 mention `named` finds; a mention with none stops the script. The count holds, so a key kept in pushes out the
-lowest-ranked person the rule adds. Writes key-rulings.md for Wolfgang to rule on.
+lowest-ranked person the rule adds. Writes key-rulings.md for Wolfgang to rule on, and the open cases as
+key-rulings.json for the review page (review/serve.py), which keeps his rulings in my-rulings.json.
 
     python3 -I WORK/people/rulings.py
 """
@@ -51,6 +52,16 @@ def named(person, text, others):
     return f" {sur} " in text and not any(parts(o)[0] == sur for o in others if o != person)
 
 
+def description_of(pid):
+    """A paradigm's description as the panel shows it, its link marks dropped."""
+    for f in (REPO / "src/data/paradigms").glob("*.md"):
+        t = f.read_text()
+        if int(re.search(r"^id: (\d+)$", t, re.M).group(1)) == pid:
+            body = t.split("---", 2)[2].strip()
+            return re.sub(r"\[\[!?(?:[^|\]]*\|)?([^\]]+)\]\]", r"\1", body)
+    return ""
+
+
 def pages_of(entry):
     n = 0
     while fetch.path_for(fetch.url_for(entry, n + 1)).exists():
@@ -84,6 +95,8 @@ def main():
              "still have written the founding work under other words. The suggested list orders the people kept by",
              "note first, by their judged rank, then the rule's order.", ""]
     open_lines, settled_lines = [], []
+    wiki = json.loads((REPO / "src/data/wikipedia.json").read_text())
+    open_json, settled_json = [], []
     total = settled_n = open_n = 0
     for pid in sorted({r["paradigm_id"] for r in rows}):
         rs = sorted([r for r in rows if r["paradigm_id"] == pid], key=lambda r: (-r["cited"], -r["cited_frac"], r["person"]))
@@ -144,6 +157,9 @@ def main():
         open_n += len(open_drops) + len(open_adds) + len(promoted)
         name = f"{paradigms[pid]['name']} ({pid})"
         if named_in or out_by_count:
+            settled_json.append({"paradigm_id": pid, "name": paradigms[pid]["name"],
+                                 "stay_key": [r["person"] for r in named_in],
+                                 "stay_out": [{"person": r["person"], "cited": r["cited"]} for r in out_by_count]})
             settled_lines.append(f"- **{name}**: " + "; ".join(filter(None, [
                 ("stay key: " + ", ".join(r["person"] for r in named_in)) if named_in else "",
                 ("stay out, the count holds: " + ", ".join(f"{r['person']} ({r['cited']:,})" for r in out_by_count)) if out_by_count else ""])))
@@ -156,6 +172,12 @@ def main():
                        "Suggested: " + ", ".join(r["person"] for r in final), "",
                        "| Case | Person | Citations | Works | First | Note | Suggestion | Your ruling |",
                        "|---|---|---|---|---|---|---|---|"]
+        cases_json = []
+        open_json.append({"paradigm_id": pid, "name": paradigms[pid]["name"], "category": paradigms[pid]["category"],
+                          "description": description_of(pid),
+                          "today": [{"person": r["person"], "rank": r["rank_judged"]} for r in sorted([r for r in rs if r["key"]], key=lambda r: r["rank_judged"] or 99)],
+                          "rule": [{"person": r["person"], "cited": r["cited"]} for r in rule],
+                          "suggested": [r["person"] for r in final], "cases": cases_json})
         for r in cases:
             note = notes[(r["person"], pid)].replace("|", "/")
             if r in drops:
@@ -167,11 +189,17 @@ def main():
             else:
                 case = f"Add in a freed place (rule {r['rank_cited']})"
                 sug = "Add"
+            cases_json.append({"person": r["person"], "case": case, "kind": "drop" if r in drops else ("add" if r in adds else "freed"),
+                               "cited": r["cited"], "works": r["works"], "first_year": r["first_year"], "note": notes[(r["person"], pid)],
+                               "suggestion": sug, "wikipedia": wiki.get(r["person"])})
             open_lines.append(f"| {case} | {r['person']} | {r['cited']:,} | {r['works']} | {r['first_year'] or '–'} | {note} | {sug} | |")
         open_lines.append("")
     intro = [l.format(total=total, settled=settled_n, open=open_n) for l in intro]
     lines = intro + [f"## Open: {open_n} cases", ""] + open_lines + [f"## Settled: {settled_n} cases", ""] + settled_lines
     (HERE / "key-rulings.md").write_text("\n".join(lines) + "\n")
+    (HERE / "key-rulings.json").write_text(json.dumps({"total": total, "settled": settled_n, "open": open_n, "intro": intro[2:],
+                                                       "paradigms": open_json, "settled_paradigms": settled_json},
+                                                      indent=1, ensure_ascii=False) + "\n")
     print(f"{total} cases: {settled_n} settled, {open_n} open")
 
 

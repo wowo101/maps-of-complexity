@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Key status: rulings</title>
+<style>
+  :root { --bg: #f6f4ef; --bg-2: #fffdf8; --fg: #1d1b17; --fg-2: #57524a; --fg-3: #8a847a; --line: #ddd8cd; --accent: #2a5db0; --yes: #2f7d4a; --no: #b0432a; --warn: #a86a00; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #17161a; --bg-2: #201f24; --fg: #ece9e2; --fg-2: #b4afa5; --fg-3: #7f7a72; --line: #34323a; --accent: #7aa7ff; --yes: #6cc48a; --no: #ee8a70; --warn: #e0a84a; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.45 system-ui, sans-serif; }
+  header { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding: 12px 28px; background: var(--bg); border-bottom: 1px solid var(--line); }
+  header h1 { margin: 0; font: 600 18px/1.2 Georgia, serif; }
+  .progress { color: var(--fg-2); }
+  .bar { width: 160px; height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--yes); }
+  .status { margin-left: auto; color: var(--fg-3); font-size: 13px; }
+  .status.err { color: var(--no); font-weight: 600; }
+  label.filter { color: var(--fg-2); font-size: 14px; cursor: pointer; }
+  .layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 28px; padding: 20px 28px 80px; }
+  nav { position: sticky; top: 64px; align-self: start; max-height: calc(100vh - 80px); overflow-y: auto; font-size: 13.5px; }
+  nav a { display: flex; justify-content: space-between; gap: 8px; padding: 3px 6px; border-radius: 4px; color: var(--fg-2); text-decoration: none; }
+  nav a:hover { background: var(--bg-2); color: var(--fg); }
+  nav a.done { color: var(--fg-3); }
+  nav a.done .n { color: var(--yes); }
+  .intro { max-width: 80ch; color: var(--fg-2); font-size: 14px; margin: 0 0 18px; }
+  section.p { margin: 0 0 26px; padding: 18px 22px; background: var(--bg-2); border: 1px solid var(--line); border-radius: 8px; scroll-margin-top: 70px; }
+  section.p h2 { margin: 0 0 2px; font: 600 21px/1.25 Georgia, serif; }
+  .cat { color: var(--fg-3); font-size: 13px; margin-bottom: 10px; }
+  .lists { display: grid; grid-template-columns: max-content 1fr; gap: 5px 14px; margin: 8px 0 10px; font-size: 14px; }
+  .lists dt { color: var(--fg-3); padding-top: 2px; }
+  .lists dd { margin: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { padding: 1px 8px; border: 1px solid var(--line); border-radius: 10px; white-space: nowrap; }
+  .chip.case { border-color: var(--accent); }
+  .chip small { color: var(--fg-3); margin-left: 4px; }
+  .chip.pending { border-style: dashed; color: var(--fg-2); }
+  .count { color: var(--fg-3); font-size: 13px; align-self: center; }
+  .count.off { color: var(--warn); font-weight: 600; }
+  details.desc { margin: 4px 0 12px; font-size: 14px; color: var(--fg-2); }
+  details.desc summary { cursor: pointer; color: var(--fg-3); }
+  details.desc p { margin: 6px 0 0; max-width: 90ch; }
+  .case { }
+  .cases { display: grid; gap: 10px; }
+  .c { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 6px 22px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 6px; }
+  .c.ruled { border-left: 4px solid var(--yes); }
+  .c.ruled.no { border-left-color: var(--no); }
+  .c h3 { margin: 0; font-size: 16px; }
+  .c h3 a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }
+  .kind { display: inline-block; margin-left: 8px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--fg-3); }
+  .facts { color: var(--fg-2); font-size: 13.5px; margin: 3px 0; }
+  .note { font-size: 14px; margin: 4px 0 0; }
+  .sug { font-size: 13.5px; color: var(--fg-2); margin: 6px 0 0; }
+  .sug b { color: var(--fg); }
+  .choose { display: flex; flex-wrap: wrap; gap: 6px; }
+  .choose button { flex: 1 1 140px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 5px; background: var(--bg); color: var(--fg); font: inherit; font-size: 14px; cursor: pointer; text-align: left; }
+  .choose button small { display: block; color: var(--fg-3); font-size: 12px; }
+  .choose button:hover { border-color: var(--fg-3); }
+  .choose button[aria-pressed="true"].yes { border-color: var(--yes); background: color-mix(in srgb, var(--yes) 14%, var(--bg)); }
+  .choose button[aria-pressed="true"].no { border-color: var(--no); background: color-mix(in srgb, var(--no) 14%, var(--bg)); }
+  textarea { width: 100%; margin-top: 6px; min-height: 36px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 5px; background: var(--bg); color: var(--fg); font: inherit; font-size: 14px; resize: vertical; }
+  .hidden { display: none !important; }
+  details.settled { margin-top: 30px; }
+  details.settled summary { cursor: pointer; font: 600 18px Georgia, serif; }
+  details.settled li { margin: 4px 0; font-size: 14px; color: var(--fg-2); }
+  @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } nav { display: none; } .c { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Key status: rulings</h1>
+  <span class="progress" id="progress"></span>
+  <span class="bar"><i id="bar"></i></span>
+  <label class="filter"><input type="checkbox" id="onlyOpen"> Only cases without a ruling</label>
+  <span class="status" id="status">Loading…</span>
+</header>
+<div class="layout">
+  <nav id="nav"></nav>
+  <main>
+    <p class="intro">Each case shows the suggestion. Choose what should happen; the buttons say the outcome. A note is optional and goes with the ruling (for a key kept with a note, it replaces the suggested note). “With your rulings” shows the key people that result, unruled cases counted as suggested (dashed). Everything saves as you go, to <code>WORK/people/my-rulings.json</code>.</p>
+    <div id="list"></div>
+    <details class="settled" id="settled"><summary></summary><ul></ul></details>
+  </main>
+</div>
+<script>
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const prose = (s) => esc(s).replace(/\*([^*]+)\*/g, "<em>$1</em>");
+const keyOf = (p, c) => `${p.paradigm_id}/${c.person}`;
+const wiki = (t) => `https://en.wikipedia.org/wiki/${encodeURIComponent(t.replace(/ /g, "_"))}`;
+
+// What “yes” and “no” mean for a case, and whether each leaves the person key
+function outcomes(c) {
+  const s = c.suggestion, note = s.includes("note:") ? s.slice(s.indexOf("note:") + 5).trim() : "";
+  if (c.kind === "drop") return s.startsWith("Keep")
+    ? { yes: ["Keep key, with the note", note], no: ["Drop from key", ""], yesKey: true }
+    : { yes: ["Drop from key", ""], no: ["Keep key", "write why in the note"], yesKey: false };
+  return s.startsWith("Keep out")
+    ? { yes: ["Leave out", note === "the count holds" ? "the count holds" : `note: ${note}`], no: ["Make key", ""], yesKey: false }
+    : { yes: ["Make key", ""], no: ["Leave out", ""], yesKey: true };
+}
+
+let data, rulings = new Map(), saveTimer = null;
+const status = document.getElementById("status");
+
+async function load() {
+  const [cases, saved] = await Promise.all([fetch("/cases").then((r) => r.json()), fetch("/rulings").then((r) => r.json())]);
+  data = cases;
+  for (const r of saved.rulings ?? []) rulings.set(`${r.paradigm_id}/${r.person}`, { ruling: r.ruling ?? "", note: r.note ?? "" });
+  render();
+  status.textContent = saved.saved_at ? `Last saved ${new Date(saved.saved_at).toLocaleString("en-GB")}` : "Nothing saved yet";
+}
+
+function payload() {
+  const out = [];
+  for (const p of data.paradigms) for (const c of p.cases) {
+    const r = rulings.get(keyOf(p, c));
+    if (!r || (!r.ruling && !r.note)) continue;
+    const o = outcomes(c);
+    out.push({ paradigm_id: p.paradigm_id, paradigm: p.name, person: c.person, case: c.case, suggestion: c.suggestion,
+      ruling: r.ruling, outcome: r.ruling ? o[r.ruling][0] : "", key: r.ruling ? (r.ruling === "yes") === o.yesKey : null, note: r.note });
+  }
+  return { saved_at: new Date().toISOString(), rulings: out };
+}
+
+function save() {
+  clearTimeout(saveTimer);
+  status.className = "status";
+  status.textContent = "Saving…";
+  saveTimer = setTimeout(async () => {
+    try {
+      const res = await fetch("/rulings", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload()) });
+      if (!res.ok) throw new Error(res.status);
+      status.textContent = `Saved ${new Date().toLocaleTimeString("en-GB")}`;
+    } catch (e) {
+      status.className = "status err";
+      status.textContent = "Not saved: is serve.py running?";
+    }
+  }, 400);
+}
+
+function resultOf(p) {
+  const key = new Map(p.today.map((t) => [t.person, false]));
+  for (const c of p.cases) {
+    const r = rulings.get(keyOf(p, c))?.ruling, o = outcomes(c);
+    const isKey = r ? (r === "yes") === o.yesKey : o.yesKey;
+    if (isKey) key.set(c.person, !r); else key.delete(c.person);
+  }
+  return key;
+}
+
+function render() {
+  const list = document.getElementById("list"), nav = document.getElementById("nav");
+  list.innerHTML = nav.innerHTML = "";
+  for (const p of data.paradigms) {
+    const casePeople = new Set(p.cases.map((c) => c.person));
+    const sec = document.createElement("section");
+    sec.className = "p";
+    sec.id = `p${p.paradigm_id}`;
+    sec.innerHTML = `<h2>${esc(p.name)}</h2><div class="cat">${esc(p.category)} · ${p.cases.length} open ${p.cases.length === 1 ? "case" : "cases"}</div>
+      <dl class="lists">
+        <dt>Today</dt><dd>${p.today.map((t) => `<span class="chip${casePeople.has(t.person) ? " case" : ""}">${esc(t.person)}<small>${t.rank ?? ""}</small></span>`).join("")}</dd>
+        <dt>Citation rule</dt><dd>${p.rule.map((t) => `<span class="chip${casePeople.has(t.person) ? " case" : ""}">${esc(t.person)}<small>${t.cited.toLocaleString("en-GB")}</small></span>`).join("")}</dd>
+        <dt>Suggested</dt><dd>${p.suggested.map((n) => `<span class="chip${casePeople.has(n) ? " case" : ""}">${esc(n)}</span>`).join("")}</dd>
+        <dt>With your rulings</dt><dd class="result"></dd>
+      </dl>
+      <details class="desc"><summary>Description</summary>${p.description.split(/\n\n/).map((x) => `<p>${prose(x)}</p>`).join("")}</details>
+      <div class="cases"></div>`;
+    const box = sec.querySelector(".cases");
+    for (const c of p.cases) {
+      const k = keyOf(p, c), o = outcomes(c);
+      const div = document.createElement("div");
+      div.className = "c";
+      div.dataset.key = k;
+      div.innerHTML = `<div>
+          <h3>${c.wikipedia ? `<a href="${wiki(c.wikipedia)}" target="_blank" rel="noopener">${esc(c.person)}</a>` : esc(c.person)}<span class="kind">${esc(c.case)}</span></h3>
+          <div class="facts">${c.cited.toLocaleString("en-GB")} citations · ${c.works} ${c.works === 1 ? "work" : "works"} found · first ${c.first_year ?? "–"}</div>
+          <p class="note">${prose(c.note)}</p>
+          <p class="sug">Suggestion: <b>${esc(o.yes[0])}</b>${o.yes[1] ? ` – ${esc(o.yes[1])}` : ""}</p>
+        </div>
+        <div>
+          <div class="choose">
+            <button type="button" class="yes" data-r="yes">${esc(o.yes[0])}<small>take the suggestion</small></button>
+            <button type="button" class="no" data-r="no">${esc(o.no[0])}<small>the opposite${o.no[1] ? `; ${esc(o.no[1])}` : ""}</small></button>
+          </div>
+          <textarea placeholder="Note (optional)" rows="1"></textarea>
+        </div>`;
+      const r = rulings.get(k) ?? { ruling: "", note: "" };
+      div.querySelector("textarea").value = r.note;
+      div.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
+        const cur = rulings.get(k) ?? { ruling: "", note: "" };
+        cur.ruling = cur.ruling === b.dataset.r ? "" : b.dataset.r;
+        rulings.set(k, cur);
+        update();
+        save();
+      }));
+      div.querySelector("textarea").addEventListener("input", (e) => {
+        const cur = rulings.get(k) ?? { ruling: "", note: "" };
+        cur.note = e.target.value;
+        rulings.set(k, cur);
+        save();
+      });
+      box.append(div);
+    }
+    list.append(sec);
+    const a = document.createElement("a");
+    a.href = `#${sec.id}`;
+    a.innerHTML = `<span>${esc(p.name)}</span><span class="n"></span>`;
+    nav.append(a);
+  }
+  const st = document.getElementById("settled");
+  st.querySelector("summary").textContent = `Settled by the description rule: ${data.settled} cases`;
+  st.querySelector("ul").innerHTML = data.settled_paradigms.map((s) => `<li><b>${esc(s.name)}</b>: ${[
+    s.stay_key.length ? `stay key: ${s.stay_key.map(esc).join(", ")}` : "",
+    s.stay_out.length ? `stay out, the count holds: ${s.stay_out.map((o) => `${esc(o.person)} (${o.cited.toLocaleString("en-GB")})`).join(", ")}` : ""].filter(Boolean).join("; ")}</li>`).join("");
+  update();
+}
+
+function update() {
+  const only = document.getElementById("onlyOpen").checked;
+  let done = 0, total = 0;
+  data.paradigms.forEach((p, i) => {
+    const sec = document.getElementById(`p${p.paradigm_id}`);
+    let pd = 0;
+    for (const c of p.cases) {
+      const r = rulings.get(keyOf(p, c))?.ruling ?? "", div = sec.querySelector(`.c[data-key="${CSS.escape(keyOf(p, c))}"]`);
+      div.classList.toggle("ruled", !!r);
+      div.classList.toggle("no", r === "no");
+      div.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.r === r)));
+      div.classList.toggle("hidden", only && !!r);
+      if (r) pd++;
+    }
+    done += pd;
+    total += p.cases.length;
+    sec.classList.toggle("hidden", only && pd === p.cases.length);
+    const res = resultOf(p), want = p.today.length;
+    sec.querySelector(".result").innerHTML = [...res].map(([n, pending]) => `<span class="chip${pending ? " pending" : ""}">${esc(n)}</span>`).join("")
+      + `<span class="count${res.size !== want ? " off" : ""}">${res.size} of ${want}${res.size !== want ? " – today has " + want : ""}</span>`;
+    const a = document.getElementById("nav").children[i];
+    a.classList.toggle("done", pd === p.cases.length);
+    a.querySelector(".n").textContent = `${pd}/${p.cases.length}`;
+  });
+  document.getElementById("progress").textContent = `${done} of ${total} ruled`;
+  document.getElementById("bar").style.width = `${(100 * done) / total}%`;
+}
+
+document.getElementById("onlyOpen").addEventListener("change", update);
+load().catch((e) => { status.className = "status err"; status.textContent = `Could not load the cases: ${e.message}`; });
+</script>
+</body>
+</html>

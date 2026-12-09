@@ -2,7 +2,7 @@
 
 **Status: the layer is built on the branch `people-layer` (entry years, a person's path, moves on the river, entry
 ticks in the Lifecycles view, shared-people ties in the network view, the method page's text). Key flags still wait for
-Wolfgang's rulings: 56 open cases in `key-rulings.md`. The pass: two pages of each paradigm's most-cited matched works
+Wolfgang's rulings: 56 open cases in `key-rulings.md`, ruled on the review page (`python3 -I WORK/people/review/serve.py`, then http://127.0.0.1:8765/), which saves them to `my-rulings.json`. The pass: two pages of each paradigm's most-cited matched works
 (three for the two literatures under 600 works, all 108 of Complexity Sociology's), 1 090 anonymous credits over two days.**
 
 ## What it measures
@@ -42,6 +42,10 @@ The 201 affiliations with the other 15 disciplines have no query and are not mea
   `named.json` holds the verdict on each of the 79 mentions. With the other notes 78 stay, 15 go and 19
   people come in. That rule settles 131 of the 186 cases (the keys it keeps and the additions
   they leave no place for); the file lists them apart, and the 56 open cases wait for Wolfgang.
+- `review/serve.py` serves `review/index.html` on 127.0.0.1:8765, the open cases from `key-rulings.json`
+  (which `rulings.py` writes beside the Markdown) with the people the rulings leave key, and writes each
+  ruling to `my-rulings.json` as it is entered: the case, yes or no, its outcome, whether the person ends up
+  key, and a note.
 
 ## Findings
 
