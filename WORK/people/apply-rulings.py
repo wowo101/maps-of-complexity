@@ -4,7 +4,7 @@ Each measured paradigm (those in people-pass.json) starts from the key flags the
 rule's settled cases keep them (key-rulings.json, `settled_paradigms`), and each ruling in my-rulings.json sets its
 person's flag (`key`). A key person outside the rule's top k, or a person in the top k who is not key, departs from
 the rule and gets a `key_note` saying why; no one else has one. Ranks run 1..k over a paradigm's key people: those
-kept by a note take their judged rank (at most k), the rest fill the remaining ranks in the rule's order. The
+key before and still key keep their judged order, those made key follow in the rule's order. The
 unmeasured disciplines are left as they are. The result depends on the pass and the rulings alone, so a second run
 changes nothing.
 
@@ -35,6 +35,7 @@ def main():
     people = json.loads(PEOPLE.read_text())
 
     flag = {(r["person"], r["paradigm_id"]): r["key"] for r in rows}
+    pass_key = {(r["person"], r["paradigm_id"]): r["key"] for r in rows}
     judged = {(r["person"], r["paradigm_id"]): r["rank_judged"] for r in rows}
     measured = {r["paradigm_id"] for r in rows}
     how = {}  # (person, paradigm) -> (kind, text)
@@ -58,7 +59,8 @@ def main():
         elif sug == "Keep out, note: the count holds":
             how[(person, pid)] = ("count", None)
         elif sug.startswith("Keep out, note: a "):
-            how[(person, pid)] = ("side", f"Kept out as a {sug.split('a ')[1].split(',')[0]}, by the affiliation's note.")
+            side = rulings.SIDE.search(sug)
+            how[(person, pid)] = ("side", f"Kept out as a {side.group(0).lower()}, by the affiliation's note.")
         elif r["case"].startswith("Add in a freed place"):
             how[(person, pid)] = ("freed", None)
 
@@ -86,7 +88,7 @@ def main():
                 text = f"Kept out to hold the count: {joined(out_top)} keep{'s' if len(out_top) == 1 else ''} the place."
             elif kind == "freed" and key:
                 gone = [q for q in in_top_out if how.get((q, pid), (None,))[0] == "side"]
-                text = f"Takes the place left by {joined(gone)}, kept out by its note."
+                text = f"Takes the place left by {joined(gone)}, kept out by {'its note' if len(gone) == 1 else 'their notes'}."
             elif kind in ("named", "other") and key:
                 pass
             elif kind == "side" and not key:
@@ -94,16 +96,11 @@ def main():
             else:
                 sys.exit(f"paradigm {pid}: no text for {p} (kind {kind}, key {key})")
             notes[(p, pid)] = text
-        # ranks: note-kept people at their judged rank (at most k), the others in the rule's order
-        taken = {}
-        for p in sorted(out_top, key=lambda p: (judged[(p, pid)] or 99, p)):
-            r = min(judged[(p, pid)] or 99, k)
-            while r in taken:
-                r -= 1
-            taken[r] = p
-        rest = iter(p for p in ordered if flag[(p, pid)] and p not in out_top)
-        for r in range(1, k + 1):
-            ranks[(taken.get(r) or next(rest), pid)] = r
+        # ranks: those key before and still key keep their judged order, those made key follow in the rule's order
+        before = sorted([p for p in keys if pass_key[(p, pid)]], key=lambda p: (judged[(p, pid)] or 99, p))
+        after = [p for p in ordered if flag[(p, pid)] and not pass_key[(p, pid)]]
+        for r, p in enumerate(before + after, 1):
+            ranks[(p, pid)] = r
 
     for person in people:
         for a in person["affiliations"]:
@@ -119,6 +116,7 @@ def main():
                 new["key_note"] = notes[ident]
             if before != flag[ident]:
                 changed.append((person["name"], pid, flag[ident]))
+            new.update({f: v for f, v in a.items() if f not in new})
             a.clear()
             a.update(new)
     PEOPLE.write_text("[\n" + ",\n".join("  " + json.dumps(p, ensure_ascii=False, separators=(",", ":")) for p in people) + "\n]\n")

@@ -75,6 +75,11 @@ def pages_of(entry):
     return n, body["meta"]["count"]
 
 
+def in_rule_order(rs):
+    """A paradigm's pass rows in the rule's order: most citations, then the larger share, then name."""
+    return sorted(rs, key=lambda r: (-r["cited"], -r["cited_frac"], r["person"]))
+
+
 def rule_json(people_file):
     """Each measured paradigm's key count in the people file and its affiliated people in the rule's order."""
     people = json.loads(pathlib.Path(people_file).read_text())
@@ -82,7 +87,7 @@ def rule_json(people_file):
     rows = json.loads((HERE / "people-pass.json").read_text())["affiliations"]
     out = {}
     for pid in sorted({r["paradigm_id"] for r in rows}):
-        rs = sorted([r for r in rows if r["paradigm_id"] == pid], key=lambda r: (-r["cited"], -r["cited_frac"], r["person"]))
+        rs = in_rule_order([r for r in rows if r["paradigm_id"] == pid])
         out[str(pid)] = {"k": sum(flags[(r["person"], pid)] for r in rs), "order": [r["person"] for r in rs]}
     return {"paradigms": out}
 
@@ -121,7 +126,7 @@ def main():
     open_json, settled_json = [], []
     total = settled_n = open_n = 0
     for pid in sorted({r["paradigm_id"] for r in rows}):
-        rs = sorted([r for r in rows if r["paradigm_id"] == pid], key=lambda r: (-r["cited"], -r["cited_frac"], r["person"]))
+        rs = in_rule_order([r for r in rows if r["paradigm_id"] == pid])
         k = sum(r["key"] for r in rs)
         rule = rs[:k]
         drops = [r for r in rs if r["key"] and r not in rule]

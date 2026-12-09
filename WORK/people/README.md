@@ -35,7 +35,7 @@ The 201 affiliations with the other 15 disciplines have no query and are not mea
   three or more years after A, and a bridge when within three years. It writes `patterns.json` and
   compares the carries with the influences.
 - `rulings.py` writes `key-rulings.md`: every case where the citation rule (the people-layer design,
-  “Key status”) and today's key flags disagree, 93 judged keys the rule drops and the 93 it adds in their
+  “Key status”) and the key flags before the rulings disagreed, 93 judged keys the rule drops and the 93 it adds in their
   place, each with its citations, works, first year, note and a suggestion, for Wolfgang to rule on. A judged
   key whom the paradigm's description names for a specific contribution (a concept, a theory, an application
   or an empirical finding) stays, named editorially for specific contributions relevant to the shape of the
@@ -48,7 +48,7 @@ The 201 affiliations with the other 15 disciplines have no query and are not mea
   `key-rulings.md` and `key-rulings.json` record the cases as ruled against the flags before the rulings were
   applied: do not rerun the plain mode, which would measure the rulings against the new flags.
 - `apply-rulings.py` sets `key`, `rank` and `key_note` in `src/data/people.json` from the pass, the settled cases and
-  `my-rulings.json` (idempotent; it prints the flags it changed). Rerun it after editing a ruling.
+  `my-rulings.json` (idempotent; it prints the flags it changed). Rerun it after editing a ruling; it starts from the pass's flags and ranks, so a later hand edit of a measured flag in `people.json` is overwritten.
 - `review/serve.py` serves `review/index.html` on 127.0.0.1:8765, the open cases from `key-rulings.json`
   (which `rulings.py` writes beside the Markdown) with the people the rulings leave key, and writes each
   ruling to `my-rulings.json` as it is entered: the case, yes or no, its outcome, whether the person ends up

@@ -820,8 +820,8 @@ All sixteen are ongoing and keep peak and significance; no view draws a discipli
   which is community ecology, is carried in its description and works. Kept apart from Population
   Genetics (other founders and debts) and from Systems Ecology (ecosystem ecology, a programme).
   Significance 8.0, not drawn. May 1974 (work 212) is anchored here, touching Dynamical Systems
-  (`WORK/landscape/refactoring.md`, case 4); May has a key affiliation, Hutchinson and Holling
-  affiliations. Edges 165–167 and 204, Population Ecology → Resilience Thinking (Holling 1973 grew
+  (`WORK/landscape/refactoring.md`, case 4); May and Hutchinson have key affiliations, Holling
+  an affiliation. Edges 165–167 and 204, Population Ecology → Resilience Thinking (Holling 1973 grew
   from his predator–prey work; drawn under the cap of seven sources, with 133, Complex Thought →
   Resilience).
 
@@ -1381,7 +1381,7 @@ composed of.
   Ongoing. In Mind & Cognition, which holds 0.87 of its evidence. Its query shares 750 works with Autopoiesis
   & Enactivism's (6.4 % of the smaller) and 156 with the Dynamic Systems Approach's (6.1 %), and excludes
   cognitive radio, since stemming takes “distributed cognition” to “distributed cognitive radio”. Andy Clark
-  is key here (rank 4) and on Predictive Processing. Edges 221–225.
+  is key here (rank 1) and on Predictive Processing. Edges 221–225.
 
 - **Cultural Evolution, id 68, Complex Systems, 1981–, peak 2004–2010, significance 7.0,
   measured in phase 3** (section 1: uptake rank 38). Culture as a second system of inheritance, modelled with
@@ -1865,8 +1865,9 @@ the record of a review (`WORK/landscape/phase2a.md`, `WORK/landscape/phase3.md`,
   theirs uses the paradigm's words, or the affiliation's note gives a founding or organising part), 2 kept and 2
   left out by editorial judgement (Baecker over Teubner in Social Systems Theory, Schellnhuber over Folke in
   Planetary Boundaries & Tipping Points; Wolfgang, 2026-12-09), 1 who takes a place a precursor's note left, 76
-  left out to hold the count and 3 left out as a precursor or a critic. A note-kept person takes their judged
-  rank (at most k) and the others fill the remaining ranks in the rule's order. The 56 cases that were open are
+  left out to hold the count and 3 left out as a precursor or a critic. The people who were key before and stay key
+  keep their relative order by their judged rank, and those made key follow them in the rule's order (Wolfgang,
+  2026-12-09). The 56 cases that were open are
   ruled in `WORK/people/my-rulings.json`; the 82 key flags of the 15 unmeasured disciplines stay as judged.
 - People who worked before a paradigm began (Bogdanov, Hartley, Schelling, McCulloch and Pitts,
   Mereschkowski, and Deleuze and Guattari in Assemblage Theory) are listed as non-key

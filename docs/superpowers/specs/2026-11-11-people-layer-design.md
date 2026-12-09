@@ -2,7 +2,7 @@
 
 Status: drafted on 2026-11-11 from the citation pass in `WORK/people/` (its README holds the method and
 the figures), Wolfgang's choices of the same day, and the builder check that followed; the choices
-marked “my call” are Claude's. Approved by Wolfgang on 2026-12-08; built except key status, which waits for the rulings in `WORK/people/key-rulings.md`.
+marked “my call” are Claude's. Approved by Wolfgang on 2026-12-08; built, key status included: Wolfgang's rulings on the 56 open cases (`WORK/people/my-rulings.json`) are applied.
 
 ## Intent
 
@@ -77,17 +77,17 @@ they are named editorially for specific contributions relevant to the shape of t
 organiser whose works predate the paradigm's words (Gell-Mann in Complexity Science, Ulam in Cellular
 Automata); a person the rule ranks in but the judgement doubts gets a
 `key_note` to stay out. The count holds (my call): a note keeping someone in pushes the lowest-ranked
-person the rule admits out, a note keeping someone out lets the next one in, and a note-kept person takes
-the rank its note gives. `tests/key-status.test.ts` holds every key flag and rank to the rule or to its note, as
+person the rule admits out, a note keeping someone out lets the next one in, and the people key before keep
+their relative order by their old `rank`, and those made key follow them in the rule's order. `tests/key-status.test.ts` holds every key flag and rank to the rule or to its note, as
 `tests/end-years.test.ts` does for end years; `WORK/people/apply-rulings.py` applied the rulings. The other 15 disciplines keep their judged keys (82 flags),
 since nothing measures them.
 
-The rule and today's flags disagree in 93 of 260 cases (93 judged keys out, 93 people in). The
-descriptions name 66 of the 93 for a contribution, and with the other notes 78 stay; 15 judged keys go
-and 19 people come in (four of them for people the notes keep out). Each disagreement needs a ruling (change the flag, or keep it with a note): `WORK/people/key-rulings.md` lists
-each case with its citations, the reason a note would give and a suggestion, and Wolfgang accepts or
-overturns each (Wolfgang, 2026-11-11). The flags change in one commit that also updates every doc naming a
-key person. The entries and the views do not wait for the rulings (my call).
+The rule and the flags before the rulings disagreed in 93 of 260 cases (93 judged keys out, 93 people in).
+The descriptions name 66 of the 93 for a contribution, and with the other notes 78 stay; 15 judged keys go
+and 19 people come in (four of them for people the notes keep out). `WORK/people/key-rulings.md` lists each
+case with its citations, the reason a note would give and a suggestion; Wolfgang ruled on each (2026-12-09,
+`my-rulings.json`) and the flags now follow the rule, with 162 `key_note`s on the departures. The entries and
+the views did not wait for the rulings (my call).
 
 ## The views
 
