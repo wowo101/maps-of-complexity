@@ -248,7 +248,7 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   implements, `selection.ts` what can be selected and its hash tokens, `highlight.ts` turns
   selection, hover and filter state into opacities and classes, `interact.ts` wires the river's
   pointer, focus and keyboard events and holds the `MapHandlers` the network view reports through
-  too (a press activates what it went down on, moving under 5 px; a press on a work never clears its
+  too (a press activates what it went down on, moving under 5 px, and no hover is previewed between its press and release; a press on a work never clears its
   band's selection; the river previews what the pointer is on only once the pointer rests (nothing marks it before,
   by Wolfgang's choice), 100 ms after it
   last moved 4 px, so a pass across bands redraws the river once, where it stops; a work's line, or a

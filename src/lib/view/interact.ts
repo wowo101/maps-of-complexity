@@ -140,11 +140,13 @@ export function wireMap(root: HTMLElement, h: MapHandlers): void {
     shown = t;
     h.onHover(t, how);
   };
-  // (a map hidden since, by a switch of view, reports nothing)
+  // (a map hidden since, by a switch of view, reports nothing; during a press nothing is reported, and
+  // the release starts the rest again, below)
+  let pressing = false;
   const settle = () => {
     clearTimeout(resting);
     resting = window.setTimeout(() => {
-      if (root.getClientRects().length) report(pointed);
+      if (!pressing && root.getClientRects().length) report(pointed);
     }, REST);
   };
   const point = (t: Target) => {
@@ -167,12 +169,23 @@ export function wireMap(root: HTMLElement, h: MapHandlers): void {
   root.addEventListener("focusin", (e) => {
     if (previews(e)) report(targetOf(e.target), "key");
   });
-  // a mark's focus given up for anything that is not a mark hands the hover back to the pointer (a
-  // press elsewhere moves the focus; clearing the hover then would let a lifted strand drop back
-  // beneath the bands between the press and the release)
+  // a mark's focus given up for anything that is not a mark hands the hover back to the pointer; a
+  // press moves the focus, and the hover it hands back waits for the release, since a preview drawn
+  // between the press and the release moves the marks under the pointer (a lifted strand drops back
+  // beneath the bands, a strand pressed is lifted) and Chromium then sends no click
   root.addEventListener("focusout", (e) => {
-    if (targetOf(e.target) && !targetOf(e.relatedTarget)) report(pointed);
+    if (targetOf(e.target) && !targetOf(e.relatedTarget)) {
+      if (pressing) settle();
+      else report(pointed);
+    }
   });
+  const released = () => {
+    if (!pressing) return;
+    pressing = false;
+    settle();
+  };
+  window.addEventListener("pointerup", released);
+  window.addEventListener("pointercancel", released);
   // Each move SETTLE px or more from where the pointer last settled starts the rest again. Along a
   // strand the pointer passes on and off its own bands without leaving the element, and over the
   // background it passes in and out of a band's reach, so what it is on is read again there, once a
@@ -203,6 +216,7 @@ export function wireMap(root: HTMLElement, h: MapHandlers): void {
   let down: { at: [number, number]; target: Selected; inSvg: boolean; keep: boolean } | null = null;
   let last: Selected | undefined;
   root.addEventListener("pointerdown", (e) => {
+    pressing = e.button === 0;
     const target = e.button === 0 ? targetOf(e.target, e) : null;
     down = e.button === 0 ? { at: [e.clientX, e.clientY], target: selectionOf(e.target, e, target), inSvg: !!(e.target as Element).closest("svg"), keep: keeps(e.target, target) } : null;
   });
