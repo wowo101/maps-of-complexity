@@ -500,9 +500,10 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   never threads through a band (`src/lib/river/layering.ts`): over when the strand is more intense
   than the band (OKLab distance from the light surface, by `OVER_MARGIN`) over more than half the
   area where they overlap. A band's body is its outline and the stubs of its strands, closed round
-  their junctions in windows (`render.ts`); a strand that comes within its half-width, its fillet
-  radius and the least gap of another band before it is clear of its source, or after it leaves the
-  open for its target, has no stub at that end, its ribbon cut along the body's edge from where its
+  their junctions in windows (`render.ts`); a strand whose centre, outside its own band and short of
+  clear of it, comes within its half-width, its fillet radius and the least gap of another band (at
+  its source, or likewise at its target) has no stub at that end (57 of the 80 strands in shape and
+  shade, at one end or both; 9 of the 10 evolutions keep theirs at the source), its ribbon cut along the body's edge from where its
   outer edge leaves it (to where its far edge enters it), its colour following the body's shade to
   where the stub would have ended, so no body fills part of the gap beside another band and ends in
   it with a step. A copy of the strand (`pover`) over the bodies is masked by the whole of

@@ -62,7 +62,7 @@ export interface StrandGeometry {
   source: number;
   target: number;
   ribbon: string;
-  // null for an evolution, which is part of its parent's body
+  // null for an evolution, which grows out of its parent's body (at an end with a stub)
   casing: string | null;
   casingOpacity: number;
   opacity: number;
@@ -324,15 +324,16 @@ export function renderRiver(lens: Lens, model = loadModel(), { pinned = PINNED_R
     let srcHi = Math.min(mid, farS ? farS[0] : mid), tgtLo = s.founding ? Math.min(xsT, Math.max(x0 + 0.4 * (x1 - x0), xsT - FOUNDER_STUB, passed ?? -Infinity)) : Math.max(mid, farT ? farT[0] : mid);
     const minGap = Math.min(FOUNDER_STUB, (x1 - x0) / 3);
     if (tgtLo - srcHi < minGap) { const c = (srcHi + tgtLo) / 2; srcHi = Math.max(x0, c - minGap / 2); tgtLo = Math.min(x1, c + minGap / 2); }
-    // a stub that would come within its half-width, its closing radius and the least gap of another
-    // band before it is clear is no stub: the body would fill part of that gap and end in it with a
+    // a stub that, once its centre is outside its own band and before it is clear, comes within its
+    // half-width, its closing radius and the least gap of another band is no stub (outside, so a
+    // neighbour across the edge it starts inside does not count): the body would fill part of that gap and end in it with a
     // blunt edge. The ribbon starts (ribA) where its outer edge leaves the body, or ends (ribB) where
     // its far edge enters it, cut along the body's edge (below), so it crosses the gap in its own
     // shape; its colour keeps to the stubs' ends (srcHi, tgtLo), following the body's shade from ribA
     // and into the target's to ribB. A founder's target stub is the front's and stays
     const near = (q: Pt, own: number) => paradigms.some((o) => o.id !== own && lines.has(o.id) && inside(o, q, w / 2 + r + RIVER.gap));
-    const blockedS = pts.some((q) => q[0] >= x0 && q[0] < srcHi && near(q, src.id));
-    const blockedT = !s.founding && pts.some((q) => q[0] > tgtLo && q[0] <= x1 && near(q, tgt.id));
+    const blockedS = pts.some((q) => q[0] >= x0 && q[0] < srcHi && fS(q[0])(q[1]) > 0 && near(q, src.id));
+    const blockedT = !s.founding && pts.some((q) => q[0] > tgtLo && q[0] <= x1 && fT(q[0])(q[1]) > 0 && near(q, tgt.id));
     const ribA = blockedS ? Math.max(x0, Math.min(srcHi, pts.find((q) => fS(q[0])(q[1]) > -w / 2)?.[0] ?? srcHi)) : srcHi;
     const ribB = blockedT ? Math.min(x1, Math.max(tgtLo, [...pts].reverse().find((q) => fT(q[0])(q[1]) > -w / 2)?.[0] ?? tgtLo)) : tgtLo;
     curves.set(s, { pts, w, xa: srcHi, xb: tgtLo, side });
@@ -356,7 +357,7 @@ export function renderRiver(lens: Lens, model = loadModel(), { pinned = PINNED_R
     const along: [number, Mix, number][] = [[ribA, cA0, 1], ...(ribA < srcHi ? [[srcHi, cA, 1] as [number, Mix, number]] : []), ...midStops, ...(ribB > tgtLo ? [[tgtLo, cB, 1] as [number, Mix, number]] : []), [ribB, cB0, 1]];
     const fill: Gradient = { x1: ribA - 2, x2: ribB + 2, stops: [{ offset: 0, color: cA0, opacity: 0 }, ...along.map(([x, c, o]) => ({ offset: sp(x), color: c, opacity: o })), { offset: 1, color: cB0, opacity: 0 }] };
     const casingFade: Gradient = { x1: ribA - 2, x2: ribB + 2, stops: [{ offset: sp(srcHi), color: SURFACE, opacity: 0 }, { offset: sp(srcHi + fadeIn), color: SURFACE, opacity: 1 }, { offset: sp(tgtLo - fadeIn), color: SURFACE, opacity: 1 }, { offset: sp(tgtLo), color: SURFACE, opacity: 0 }] };
-    // the ribbon between the stubs, 2 px into each, offset vertically so it cannot fold; its
+    // the ribbon between the stubs, 2 px into each (or from the body's edge at an end with none), offset vertically so it cannot fold; its
     // casing is the same ribbon 0.8 px wider in the surface colour. With `cut`, only its part outside
     // the body it leaves with no stub and the one it joins with none, sampled every 2 px near those
     // ends so the cut follows the body's edge
