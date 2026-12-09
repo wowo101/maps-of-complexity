@@ -118,12 +118,10 @@ function selectionOf(t: EventTarget | null, at?: { clientX: number; clientY: num
   return { kind: "paradigm", id: Number(anchor) };
 }
 
-// `root` holds the SVGs a view draws; a press outside them activates nothing. `outline` marks what the
-// pointer is on, at once
-export function wireMap(root: HTMLElement, h: MapHandlers, outline?: (t: Target) => void): void {
-  // What the pointer is on (`pointed`) is outlined at once (`outline`). The hover it
-  // previews (`shown`, reported through onHover), which redraws the whole river, follows only once the
-  // pointer rests: REST ms after it last moved SETTLE px or more, or after what lies under it changed.
+// `root` holds the SVGs a view draws; a press outside them activates nothing
+export function wireMap(root: HTMLElement, h: MapHandlers): void {
+  // The preview of what the pointer is on (`pointed`), reported through onHover (`shown`), redraws the
+  // whole river, so it follows only once the pointer rests: REST ms after it last moved SETTLE px or more, or after what lies under it changed.
   // A pass across bands on the way to another previews none of them, and the preview never runs behind
   // the pointer. The keyboard's focus previews at once
   const REST = 100;
@@ -152,7 +150,6 @@ export function wireMap(root: HTMLElement, h: MapHandlers, outline?: (t: Target)
   const point = (t: Target) => {
     if (sameTarget(t, pointed)) return;
     pointed = t;
-    outline?.(t);
     settle();
   };
   root.addEventListener("pointerover", (e) => {

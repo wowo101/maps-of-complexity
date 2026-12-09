@@ -297,8 +297,8 @@ over a selection, leaves the panel alone (Wolfgang).
   Switching off masks, filters or gradients changes this little: the cost is the number of marks changed.
   The hover logic itself ends on the right band (60 of 60 quick moves in Chromium, 59 of 60 in Firefox);
   the flip-back is each band crossed on the way drawn in turn, at that cost.
-- **Fix.** What the pointer is on is outlined at once in an overlay SVG of its own (a layer apart, so the
-  river is not redrawn); the preview follows only once the pointer rests, 100 ms after it last moved 4 px
+- **Fix.** The preview of what the pointer is on follows only once the pointer rests (nothing marks it
+  before: an outline drawn at once, white in the dark theme, was tried and dropped, Wolfgang 2026-12-09), 100 ms after it last moved 4 px
   (`interact.ts`). The panel previews a hover over a selection too, and a hovered strand; over a selection
   only a hover the pointer moved into on the view's surface previews, and a hover from a view that reports
   as the pointer passes (Lifecycles, network) waits 100 ms (`page.ts`). A strand's ribbon, widened by 4 px

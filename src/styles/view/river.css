@@ -66,11 +66,6 @@
 .priver .pweak.is-lit:not(.is-hidden) { display: inline; }
 .priver .pbar:focus { outline: none; }
 .priver .pbar:focus-visible .pbody { stroke: var(--fg); stroke-width: 1.5; }
-/* what the pointer is on, outlined at once before its hover is previewed (interact.ts): a band's body or
-   a strand's ribbon drawn again in an SVG of its own over the river (river.ts), in a layer of its own, so
-   the outline redraws only itself and the river stays as it was */
-.map .river svg.river-pointed { position: absolute; margin: 0; pointer-events: none; overflow: visible; will-change: transform; }
-.river-pointed > g { stroke: var(--fg); }
 /* the decade lines take no pointer, so a press beside a band reaches it */
 .priver .paxis { pointer-events: none; }
 .priver .paxis line { stroke: var(--fg); stroke-opacity: 0.06; }

@@ -2438,8 +2438,8 @@ await darkCtx.close();
   check("a hover stays on its band over the band's own lifted strands", stays.length >= 3 && stays.every((t) => t.heading === t.name), stays.filter((t) => t.heading !== t.name).concat([{ tried: stays.length }]));
   const tapped = await tapOnce();
   check("a single tap on a river band selects it", tapped.spot !== null && tapped.hash === `#p${tapped.spot.id}` && tapped.heading === tapped.name, tapped);
-  // The hover rests before it previews: a pass across the bands previews none of them, the band under
-  // the pointer outlined at once, and the band the pointer stops on previewed once it rests
+  // The hover rests before it previews: a pass across the bands previews none of them, and the band the
+  // pointer stops on is previewed once it rests
   {
     const pg = await browser.newPage({ viewport: { width: 1500, height: 1100 } });
     pg.on("pageerror", (e) => errors.push(String(e)));
@@ -2467,10 +2467,10 @@ await darkCtx.close();
     });
     await pg.mouse.move(col.x, col.top[0]);
     await pg.mouse.move(col.x, col.bottom[0], { steps: 30 });
-    const passed = await pg.evaluate(() => ({ centres: [...window.__centres], pointed: [...document.querySelectorAll('#river-area .river-pointed > g[data-kind="paradigm"]')].map((g) => g.dataset.id) }));
+    const passed = await pg.evaluate(() => ({ centres: [...window.__centres] }));
     await pg.waitForTimeout(REST);
     const rested = await pg.evaluate(() => document.querySelector("#river-area .pbar.is-centre")?.dataset.id ?? null);
-    check("a pass across the river's bands previews none of them, outlines the band under the pointer at once, and previews it once the pointer rests", col.bands >= 8 && passed.centres.length === 0 && passed.pointed.join() === col.bottom[1] && rested === col.bottom[1], { bands: col.bands, ...passed, end: col.bottom[1], rested });
+    check("a pass across the river's bands previews none of them, and the band the pointer stops on once it rests", col.bands >= 8 && passed.centres.length === 0 && rested === col.bottom[1], { bands: col.bands, ...passed, end: col.bottom[1], rested });
 
     // a thin strand is reached from the background 2 to 3 px beside it, where a press selects it
     await pg.mouse.move(2, 2);
@@ -2497,12 +2497,11 @@ await darkCtx.close();
       await pg.mouse.move(beside.at[0] - 12, beside.at[1]);
       await pg.mouse.move(...beside.at, { steps: 3 });
       await pg.waitForTimeout(REST);
-      beside.pointed = await pg.evaluate(() => document.querySelector('#river-area .river-pointed > g[data-kind="relationship"]')?.dataset.id ?? null);
       await pg.mouse.click(...beside.at);
       await pg.waitForTimeout(150);
       beside.hash = hash(pg);
     }
-    check("a thin strand is reached from 2 to 3 px beside it: outlined, and selected by a press", beside !== null && beside.pointed === beside.id && beside.hash === `#r${beside.id}`, beside);
+    check("a thin strand is reached from 2 to 3 px beside it and selected by a press", beside !== null && beside.hash === `#r${beside.id}`, beside);
 
     // a hovered strand previews in the panel, as its selection would read
     await pg.evaluate(() => (location.hash = ""));
