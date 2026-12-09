@@ -40,6 +40,25 @@ describe.each(RIVER_FILES)("the $file reading", ({ lens, heights }) => {
     });
     expect(early).toEqual([]);
   });
+  // a body's window (its stubs closed round their junctions) ends where it meets the band's outline,
+  // so the band's edge shows no step where a window ends: no stub runs into the gap beside another
+  // band and stops there (a founded band's front, at its first x, is its windows' own)
+  test("a body's windows end on its outline", () => {
+    const yAt = (ring: number[][], x: number) => ring.flatMap((p, i) => { const q = ring[(i + 1) % ring.length]!; return (p[0]! - x) * (q[0]! - x) <= 0 && p[0] !== q[0] ? [p[1]! + ((q[1]! - p[1]!) * (x - p[0]!)) / (q[0]! - p[0]!)] : []; });
+    const ringsOf = (d: string) => d.split("M").filter(Boolean).map((r) => r.replace("Z", "").split("L").map((q) => q.split(",").map(Number)));
+    const steps = g.bands.flatMap((b) => {
+      const outline = ringsOf(b.body[0]!)[0]!, xa = Math.min(...outline.map((p) => p[0]!)), xb = Math.max(...outline.map((p) => p[0]!));
+      return b.body.slice(1).flatMap(ringsOf).flatMap((ring) => {
+        const xs = ring.map((p) => p[0]!);
+        return [Math.min(...xs) + 0.3, Math.max(...xs) - 0.3].filter((x) => x > xa + 6 && x < xb - 6).flatMap((x) => {
+          const wy = yAt(ring, x), by = yAt(outline, x);
+          const step = Math.max(Math.min(...by) - Math.min(...wy), Math.max(...wy) - Math.max(...by));
+          return step > 1 ? [`${b.name} at ${x.toFixed(0)}: ${step.toFixed(1)} px`] : [];
+        });
+      });
+    });
+    expect(steps).toEqual([]);
+  });
   // an influence of strength 6 and up is a strand unless it has no room: to leave its source (it
   // would have to split before its source's start plus `dwell`), or to cross the gap between
   // neighbours too close for it (render.ts), on each file's own geometry: Chaos Theory (1975) founds

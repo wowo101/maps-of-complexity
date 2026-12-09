@@ -499,7 +499,13 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   a strand crossing another band is drawn over it or beneath it, decided once per crossing, so it
   never threads through a band (`src/lib/river/layering.ts`): over when the strand is more intense
   than the band (OKLab distance from the light surface, by `OVER_MARGIN`) over more than half the
-  area where they overlap. A copy of the strand (`pover`) over the bodies is masked by the whole of
+  area where they overlap. A band's body is its outline and the stubs of its strands, closed round
+  their junctions in windows (`render.ts`); a strand that comes within its half-width, its fillet
+  radius and the least gap of another band before it is clear of its source, or after it leaves the
+  open for its target, has no stub at that end, its ribbon cut along the body's edge from where its
+  outer edge leaves it (to where its far edge enters it), its colour following the body's shade to
+  where the stub would have ended, so no body fills part of the gap beside another band and ends in
+  it with a step. A copy of the strand (`pover`) over the bodies is masked by the whole of
   each band it crosses over (outline `river-ob-N` and windows `river-ow-N`) and hidden while the
   strand is lit; crossing strands are drawn weakest first; the labels lie in groups of their own
   (`plabels`) over the copies, opaque, their ink blended into the surface by the band's `--o`
