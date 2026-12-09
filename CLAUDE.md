@@ -176,6 +176,16 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   Gaia Theory's and Complexity Economics', ongoing, and Second-order Cybernetics', 1985 (`docs/data-review.md`,
   section 1).
   An influence's year may not lie after its target's end, so a moved end can break the data.
+- A person's key status in the 51 measured paradigms follows the citation rule (Wolfgang, 2026-12-09):
+  the key people are the affiliated people with the most citations in the paradigm's literature, as many as
+  it has, as `rank` (`WORK/people/rulings.py --json` gives the rule; `rulings.py` itself and its outputs
+  `key-rulings.*` record the cases as ruled and are not rerun, since a plain run would measure them against the
+  new flags). `WORK/people/apply-rulings.py` sets the flags, ranks and `key_note`s from `my-rulings.json` and is
+  idempotent. `tests/key-status.test.ts` requires a `key_note` on each key person outside the rule's top k and each
+  person inside it who is not key, and none elsewhere; there are 162 (66 named for a contribution, 12 kept by
+  the notes' reasons, 4 by editorial judgement, 1 in a freed place, 76 kept out to hold the count, 3 as a
+  precursor or critic; `docs/data-review.md`, section 6). The 15 unmeasured disciplines keep their judged keys
+  (82) and carry none.
 - A programme's start and peak follow their measured ranges (Wolfgang, 2026-10-21):
   `WORK/importance/composite/dates.py`, run inside `composite.py`, leaves each canon work out in turn and
   redraws the end rule's samples (the yearly counts and each era's core share), and stores the emergence and peak with their ranges under

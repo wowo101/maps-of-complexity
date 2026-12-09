@@ -1,8 +1,9 @@
 # People across paradigms: the citation pass
 
-**Status: the layer is built on the branch `people-layer` (entry years, a person's path, moves on the river, entry
-ticks in the Lifecycles view, shared-people ties in the network view, the method page's text). Key flags still wait for
-Wolfgang's rulings: 56 open cases in `key-rulings.md`, ruled on the review page (`python3 -I WORK/people/review/serve.py`, then http://127.0.0.1:8765/), which saves them to `my-rulings.json`. The pass: two pages of each paradigm's most-cited matched works
+**Status: the layer is built (entry years, a person's path, moves on the river, entry
+ticks in the Lifecycles view, shared-people ties in the network view, the method page's text). Key flags follow the
+citation rule, with a `key_note` on each of the 162 departures: `apply-rulings.py` set them from Wolfgang's rulings on the 56
+open cases (`my-rulings.json`, entered on the review page, `python3 -I WORK/people/review/serve.py`) and the settled ones. The pass: two pages of each paradigm's most-cited matched works
 (three for the two literatures under 600 works, all 108 of Complexity Sociology's), 1 090 anonymous credits over two days.**
 
 ## What it measures
@@ -41,7 +42,13 @@ The 201 affiliations with the other 15 disciplines have no query and are not mea
   field: 66 of the 93. A mention in a citation alone, as a critic or for an organising part does not count;
   `named.json` holds the verdict on each of the 79 mentions. With the other notes 78 stay, 15 go and 19
   people come in. That rule settles 131 of the 186 cases (the keys it keeps and the additions
-  they leave no place for); the file lists them apart, and the 56 open cases wait for Wolfgang.
+  they leave no place for); the file lists them apart, and Wolfgang ruled the 56 open cases (`my-rulings.json`).
+- `rulings.py --json` prints each measured paradigm's key count and its affiliated people in the rule's order and
+  writes nothing (`--people=file` reads another people.json); `tests/key-status.test.ts` holds the flags to it.
+  `key-rulings.md` and `key-rulings.json` record the cases as ruled against the flags before the rulings were
+  applied: do not rerun the plain mode, which would measure the rulings against the new flags.
+- `apply-rulings.py` sets `key`, `rank` and `key_note` in `src/data/people.json` from the pass, the settled cases and
+  `my-rulings.json` (idempotent; it prints the flags it changed). Rerun it after editing a ruling.
 - `review/serve.py` serves `review/index.html` on 127.0.0.1:8765, the open cases from `key-rulings.json`
   (which `rulings.py` writes beside the Markdown) with the people the rulings leave key, and writes each
   ruling to `my-rulings.json` as it is entered: the case, yes or no, its outcome, whether the person ends up

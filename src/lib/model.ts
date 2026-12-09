@@ -99,10 +99,11 @@ const rawWorkSchema = z.object({
 });
 
 // A person and every paradigm they had a documented part in; `key` marks the names the
-// panel shows first for that paradigm, in `rank` order. A biography is in `src/data/people/`
+// panel shows first for that paradigm, in `rank` order; `key_note` says why a flag departs from the
+// citation rule (WORK/people/rulings.py, tests/key-status.test.ts). A biography is in `src/data/people/`
 const rawPersonSchema = z.object({
   name: z.string().min(1),
-  affiliations: z.array(z.object({ paradigm_id: z.number().int(), key: z.boolean(), rank: z.number().int().positive().optional(), note: z.string().min(1) })).min(1),
+  affiliations: z.array(z.object({ paradigm_id: z.number().int(), key: z.boolean(), rank: z.number().int().positive().optional(), note: z.string().min(1), key_note: z.string().min(1).optional() })).min(1),
 });
 
 // The year a person entered a paradigm, derived by WORK/people/entries.py

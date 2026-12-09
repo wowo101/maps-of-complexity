@@ -66,7 +66,7 @@ without direction when less. A person of n paradigms has n(n−1)/2 pairs; the p
 the chain of consecutive entries, and the moves listed for a paradigm are all its pairs. Entries in the
 same year are ordered by the paradigm's start year, then its id (my call).
 
-**Key status.** Within each measured paradigm (the 50 programmes and Operations Research, which has a
+**Key status (built).** Within each measured paradigm (the 50 programmes and Operations Research, which has a
 query), the key people are the affiliated people with the most citations in its literature (full credit
 per work; a tie broken by the citations divided among co-authors, then by name), as many as it has now
 (two to six), in that order as `rank`. A person the rule leaves out stays key only with a `key_note`
@@ -78,8 +78,8 @@ organiser whose works predate the paradigm's words (Gell-Mann in Complexity Scie
 Automata); a person the rule ranks in but the judgement doubts gets a
 `key_note` to stay out. The count holds (my call): a note keeping someone in pushes the lowest-ranked
 person the rule admits out, a note keeping someone out lets the next one in, and a note-kept person takes
-the rank its note gives. A test holds every key flag and rank to the rule or to its note, as
-`tests/end-years.test.ts` does for end years. The other 15 disciplines keep their judged keys (82 flags),
+the rank its note gives. `tests/key-status.test.ts` holds every key flag and rank to the rule or to its note, as
+`tests/end-years.test.ts` does for end years; `WORK/people/apply-rulings.py` applied the rulings. The other 15 disciplines keep their judged keys (82 flags),
 since nothing measures them.
 
 The rule and today's flags disagree in 93 of 260 cases (93 judged keys out, 93 people in). The
