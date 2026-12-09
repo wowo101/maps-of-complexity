@@ -1857,8 +1857,8 @@ the record of a review (`WORK/landscape/phase2a.md`, `WORK/landscape/phase3.md`,
   Braidotti in Assemblage Theory, Greenhalgh and Uhl-Bien above Zimmerman in Complexity &
   Organisation, and Deleuze third in Process Philosophy, after Whitehead and Bergson.
 - Key status in the 51 measured paradigms follows the citation rule (`WORK/people/rulings.py`): the key people
-  are the affiliated people with the most citations in the paradigm's literature, as many as it has, in that
-  order as `rank`. A key person outside the rule's top k and a person inside it who is not key each carry a
+  are the affiliated people with the most citations in the paradigm's literature, as many as it has. A key
+  person outside the rule's top k and a person inside it who is not key each carry a
   `key_note`, and no one else does; `tests/key-status.test.ts` holds this. 162 departures: 66 keys kept because
   the description names them for a contribution (named editorially for specific contributions relevant to the
   shape of the field; the verdicts are in `WORK/people/named.json`), 12 kept for the notes' reasons (no work of

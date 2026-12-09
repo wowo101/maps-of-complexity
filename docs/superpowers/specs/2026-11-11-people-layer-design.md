@@ -69,7 +69,7 @@ same year are ordered by the paradigm's start year, then its id (my call).
 **Key status (built).** Within each measured paradigm (the 50 programmes and Operations Research, which has a
 query), the key people are the affiliated people with the most citations in its literature (full credit
 per work; a tie broken by the citations divided among co-authors, then by name), as many as it has now
-(two to six), in that order as `rank`. A person the rule leaves out stays key only with a `key_note`
+(two to six). A person the rule leaves out stays key only with a `key_note`
 saying why: the paradigm's description names them for a specific contribution (a concept, a theory,
 an application or an empirical finding; a citation alone, a critic or an organising part is none), so
 they are named editorially for specific contributions relevant to the shape of the field (Wolfgang,

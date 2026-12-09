@@ -116,7 +116,7 @@ def main():
                 new["key_note"] = notes[ident]
             if before != flag[ident]:
                 changed.append((person["name"], pid, flag[ident]))
-            new.update({f: v for f, v in a.items() if f not in new})
+            new.update({f: v for f, v in a.items() if f not in new and f not in ("rank", "key_note")})
             a.clear()
             a.update(new)
     PEOPLE.write_text("[\n" + ",\n".join("  " + json.dumps(p, ensure_ascii=False, separators=(",", ":")) for p in people) + "\n]\n")
