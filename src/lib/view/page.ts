@@ -61,7 +61,7 @@ let mapHover: Target = null;
 // The panel previews a hover at once with nothing selected, or once the view says the pointer rests
 // on it; over a selection, a hover a view reports as the pointer passes waits PANEL_REST ms, so the
 // selection's panel does not flicker while the pointer crosses the map on its way to the panel
-const PANEL_REST = 120;
+const PANEL_REST = 100;
 let panelTimer = 0;
 // Over a selection the panel previews only a hover the pointer moved into, on the view's own surface: a
 // page scrolled to bring a selection into sight, or a view drawn, slides marks under a still pointer,

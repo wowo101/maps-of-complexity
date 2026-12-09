@@ -298,14 +298,14 @@ over a selection, leaves the panel alone (Wolfgang).
   The hover logic itself ends on the right band (60 of 60 quick moves in Chromium, 59 of 60 in Firefox);
   the flip-back is each band crossed on the way drawn in turn, at that cost.
 - **Fix.** What the pointer is on is outlined at once in an overlay SVG of its own (a layer apart, so the
-  river is not redrawn); the preview follows only once the pointer rests, 120 ms after it last moved 4 px
+  river is not redrawn); the preview follows only once the pointer rests, 100 ms after it last moved 4 px
   (`interact.ts`). The panel previews a hover over a selection too, and a hovered strand; over a selection
   only a hover the pointer moved into on the view's surface previews, and a hover from a view that reports
-  as the pointer passes (Lifecycles, network) waits 120 ms (`page.ts`). A strand's ribbon, widened by 4 px
+  as the pointer passes (Lifecycles, network) waits 100 ms (`page.ts`). A strand's ribbon, widened by 4 px
   either side beneath the bands, takes the pointer beside it.
 - **Measured** (headless Chromium, 1920 × 1200, one vertical sweep across the fitted river ending at rest,
   before → after): at 300 px/s main thread 2.7 → 1.1 s, raster 5.6 → 0.7 s; at 100 px/s main thread 5.2 →
-  2.4 s, raster 10.5 → 0.6 s; full previews 18–24 → 1. A settled hover costs what it did. At 30 px/s and
+  2.4 s, raster 10.5 → 0.6 s; full previews 18–24 → 1. A settled hover costs what it did. At 40 px/s and
   slower the pointer counts as resting and each band previews. Strands under 160 px² of their own area on
   screen gain 2.7 times their pointer area; a press 3 px beside a 1 px strand selected the band below it
   before and selects the strand now.

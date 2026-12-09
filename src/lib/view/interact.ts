@@ -126,7 +126,7 @@ export function wireMap(root: HTMLElement, h: MapHandlers, outline?: (t: Target)
   // pointer rests: REST ms after it last moved SETTLE px or more, or after what lies under it changed.
   // A pass across bands on the way to another previews none of them, and the preview never runs behind
   // the pointer. The keyboard's focus previews at once
-  const REST = 120;
+  const REST = 100;
   const SETTLE = 4;
   let pointed: Target = null;
   let shown: Target = null;

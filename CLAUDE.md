@@ -239,7 +239,7 @@ pnpm wikipedia                    # Wikipedia candidates for new names; queries 
   pointer, focus and keyboard events and holds the `MapHandlers` the network view reports through
   too (a press activates what it went down on, moving under 5 px; a press on a work never clears its
   band's selection; what the pointer is on is outlined at once in an overlay SVG of its own (`.river-pointed`,
-  `pointerOutline` in `river.ts`), and the river previews it only once the pointer rests, 120 ms after it
+  `pointerOutline` in `river.ts`), and the river previews it only once the pointer rests, 100 ms after it
   last moved 4 px, so a pass across bands redraws the river once, where it stops; a work's line, or a
   strand where it lies on one of its own bands, gives the point to the band, the background within 6 px
   above or below a band gives it to the nearest band, and a strand's hit area, its ribbon widened by 4 px

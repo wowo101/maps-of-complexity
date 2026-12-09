@@ -22,7 +22,7 @@ const check = (name, ok, saw) => {
   if (!ok) failures.push(name);
 };
 const hash = (page) => new URL(page.url()).hash;
-// The river previews a hover once the pointer has rested on it 120 ms (interact.ts); a check of a
+// The river previews a hover once the pointer has rested on it 100 ms (interact.ts); a check of a
 // hover waits this long after the pointer stops
 const REST = 300;
 const ready3d = (pg) => pg.waitForFunction(() => document.querySelector("#space")?.getAttribute("data-ready") === "true", null, { timeout: 40000 }).then(() => true, () => false);
@@ -3049,7 +3049,7 @@ await darkCtx.close();
   // the selected panels (class and aria-pressed together)
   const selectedIds = (pg) => pg.evaluate(() => [...document.querySelectorAll("#lifecycles-area .lc-panel.is-selected")].filter((p) => p.getAttribute("aria-pressed") === "true").map((p) => Number(p.dataset.id)));
   // a panel's shown works (their starts, from their pointer targets, in drawing order) and every
-  // glyph they draw (a multi-year event's end ring too), against its plot's baseline, size and
+  // glyph they draw (a multi-year event's end tick too), against its plot's baseline, size and
   // year labels
   const MARK_R = 3.2; // src/lib/view/lifecycles.ts
   const worksOf = (pg, id) =>
@@ -3057,7 +3057,7 @@ await darkCtx.close();
       const svg = document.querySelector(`#lifecycles-area .lc-panel[data-id="${id}"] .lc-plot`), b = svg.getBoundingClientRect();
       const shown = [...svg.querySelectorAll(".pwork")].filter((w) => getComputedStyle(w).display !== "none");
       const marks = shown.map((w) => { const hit = w.querySelector(".lc-hit"); return { id: Number(w.dataset.id), x: Number(hit.getAttribute("cx")), y: Number(hit.getAttribute("cy")) }; });
-      const glyphs = shown.flatMap((w) => [...w.querySelectorAll(".pwork-mark")].map((g) => (g.tagName === "rect" ? { x: Number(g.getAttribute("x")) + Number(g.getAttribute("width")) / 2, y: Number(g.getAttribute("y")) + Number(g.getAttribute("height")) / 2 } : { x: Number(g.getAttribute("cx")), y: Number(g.getAttribute("cy")) })));
+      const glyphs = shown.flatMap((w) => [...w.querySelectorAll(".pwork-mark")].map((g) => (g.tagName === "rect" ? { x: Number(g.getAttribute("x")) + Number(g.getAttribute("width")) / 2, y: Number(g.getAttribute("y")) + Number(g.getAttribute("height")) / 2 } : g.tagName === "line" ? { x: Number(g.getAttribute("x1")), y: (Number(g.getAttribute("y1")) + Number(g.getAttribute("y2"))) / 2 } : { x: Number(g.getAttribute("cx")), y: Number(g.getAttribute("cy")) })));
       return { base: Number(svg.querySelector(".lc-base").getAttribute("y1")), h: b.height, w: b.width, labels: svg.querySelectorAll(".lc-label").length, marks, glyphs };
     }, id);
   // all n works in the row below the baseline, inside the plot, in year order, every glyph at least
@@ -3172,7 +3172,7 @@ await darkCtx.close();
       "Uptake: how much the wider literature uses the programme – its name, its founding works and books about it. On the works scale: all works on it.",
       "Generativity: how much new work of note the programme produces – its own work among the most cited in its field – and when its key works appeared. On the works scale: its core top works.",
       "The programme’s peak years, shaded. Ticks below the line mark its first and last year.",
-      "In a selected panel: a paper or book (circle), event (ring) or software (square) in the year it appeared. Hover it for the reference.",
+      "In a selected panel: a paper or book (circle), event (ring, a line to a tick at its last year when it ran for years) or software (square) in the year it appeared. Hover it for the reference.",
       "Hover a panel to see that year in every panel and to read about the programme here. Click a panel to keep it selected and show its works and events; click it again, or anywhere off the panels, to clear it. From the keyboard, Tab to a panel: Enter selects it and the arrow keys read a year (Shift by ten, Home and End the first and last). Under “Show”, choose each line relative to its own peak, or all works and core top works per million in the programme’s fields, on a square-root axis.",
     ];
     const missing = want.filter((w) => !text.includes(w));
