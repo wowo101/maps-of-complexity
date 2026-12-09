@@ -94,10 +94,8 @@ key person. The entries and the views do not wait for the rulings (my call).
 **Person panel.** The person's paradigms in order of entry, each with its year (“since 1943”), a
 note-dated year marked as such in its tooltip. The existing notes stay.
 
-**Paradigm panel.** Under People, two lists after the key and other people: “Came from”, the people
-who entered this paradigm three or more years after another, grouped by that other paradigm (newest
-group first is the builder's call), each with the year they arrived; and “Went on to”, the same the
-other way. A person in both lists appears in both. Names are the existing person buttons.
+**Paradigm panel.** No list of who came from or went on where (Wolfgang, 2026-12-09): hovering a person's
+name in it draws their path on the river.
 
 **River.** The move is drawn as a thin line in the page's ink, from a ring on band A at the person's
 entry year to a ring on band B at their entry year there, both rings on the band's centreline (the

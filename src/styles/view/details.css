@@ -44,9 +44,9 @@ button.text:hover { background: var(--hover-bg); }
 .panel-list a { color: inherit; text-decoration-color: var(--line-2); text-underline-offset: 3px; }
 .panel-list a:hover { text-decoration-color: currentColor; }
 /* A person's name selects them: set like the links beside it */
-.panel-list button.name, .panel-moves button.name, .panel a.link { padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 3px; }
-.panel-list button.name:hover, .panel-moves button.name:hover, .panel a.link:hover { text-decoration-color: currentColor; }
-.panel-list button.name:focus-visible, .panel-moves button.name:focus-visible, .panel a.link:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.panel-list button.name, .panel a.link { padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 3px; }
+.panel-list button.name:hover, .panel a.link:hover { text-decoration-color: currentColor; }
+.panel-list button.name:focus-visible, .panel a.link:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 
 /* Works: title over a line of year, type and authors; works from elsewhere are quieter */
 .panel-works { list-style: none; margin: 0; padding: 0; }
@@ -61,11 +61,3 @@ button.text:hover { background: var(--hover-bg); }
 .panel-more summary { cursor: pointer; font-family: var(--sans); font-size: 12px; color: var(--fg-3); }
 .panel-more summary:hover { color: var(--fg-2); }
 .panel-more[open] summary { margin-bottom: 4px; }
-
-/* a paradigm's “Came from” and “Went on to”: a group per other paradigm, its people with the year they arrived */
-.panel-moves { list-style: none; margin: 0; padding: 0; }
-.panel-moves li { padding: 6px 0; border-top: 1px solid var(--line); }
-.panel-moves li:last-child { border-bottom: 1px solid var(--line); }
-.panel-moves p { margin: 0; font-family: var(--sans); font-size: 13.5px; }
-.panel-moves .move-people { display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 2px; }
-.panel-moves .move-people .meta { margin-left: 4px; color: var(--fg-3); font-size: 12px; }

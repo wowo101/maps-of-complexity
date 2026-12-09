@@ -43,7 +43,7 @@ export function movesOf(h: Highlight, data: ViewData, display: Pick<DisplayState
   const paths: MoveSet["paths"] = [], farEnds = new Set<number>(), people = new Set<number>();
   if (s?.kind === "person") paths.push(...pathOf(s.id));
   else if (s?.kind === "paradigm" && display.peopleMoves && shown(s.id)) {
-    // the directed moves the panel lists as Came from and Went on to, each a line from the person's ring on the other
+    // the directed moves into and out of it, each a line from the person's ring on the other
     // programme to their ring on this one
     const walkers = data.people.map((q) => ({ id: q.id, entries: entriesOf(q) }));
     for (const m of [...arrivalsOf(s.id, walkers, placed), ...departuresOf(s.id, walkers, placed)]) {

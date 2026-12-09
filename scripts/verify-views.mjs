@@ -104,8 +104,8 @@ check("on a bare URL the panel reads the river's key", (await page.textContent("
   // programme's own generative peak, the core as the share of new core work of note
   const text = (await page.textContent("#panel")) ?? "";
   const want = [
-    "Shape and shade: larger means more uptake (how much the wider literature uses and writes about it; “True to scale” under “Show” draws it in proportion), darker the nearer it is to its own generative peak (when it produced the most new work of note).",
-    "Core and halo: the pale halo is uptake, the same size as the band in shape and shade; the solid core is the share of the work on the programme that is new core work of note.",
+    "Shape and shade: thicker means more uptake (how much the wider literature uses it), darker nearer its own generative peak (when it produced the most new work of note).",
+    "Core and halo: the pale halo is uptake; the solid core is the share of new core work of note.",
   ];
   const missing = want.filter((w) => !text.includes(w));
   check("the river's key says the band is uptake in both readings and the core the share of new core work", missing.length === 0 && !/solid core generativity|darker more generative/.test(text), missing);
@@ -3040,7 +3040,7 @@ await darkCtx.close();
       "Generativity: how much new work of note the programme produces – its own work among the most cited in its field – and when its key works appeared. On the works scale: its core top works.",
       "The programme’s peak years, shaded. Ticks below the line mark its first and last year.",
       "In a selected panel: a paper or book (circle), event (ring) or software (square) in the year it appeared. Hover it for the reference.",
-      "Hover a panel to see that year in every panel and to read about the programme here. Click a panel to keep it selected and show its works and events; click it again, or anywhere off the panels, to clear it. From the keyboard, Tab to a panel: Enter selects it and the arrow keys read a year (Shift by ten, Home and End the first and last). Under “Show”, choose each line relative to its own peak, or all works and core top works per million in the programme’s fields, on a square-root axis. Group, sort and fit the panels with the tools above.",
+      "Hover a panel to see that year in every panel and to read about the programme here. Click a panel to keep it selected and show its works and events; click it again, or anywhere off the panels, to clear it. From the keyboard, Tab to a panel: Enter selects it and the arrow keys read a year (Shift by ten, Home and End the first and last). Under “Show”, choose each line relative to its own peak, or all works and core top works per million in the programme’s fields, on a square-root axis.",
     ];
     const missing = want.filter((w) => !text.includes(w));
     return [missing.length === 0 && !/share of the field|In rows|enlarge|faint|Or start/.test(text), missing];
@@ -4024,12 +4024,10 @@ await darkCtx.close();
   await cr.close();
 }
 
-// A person's path and a paradigm's arrivals and departures in the reading panel, from the entries and the carried
-// pairs read from the repository at run time
+// A person's path in the reading panel, from the entries read from the repository at run time
 {
   const base = url.replace(/#.*$/, "");
   const entries = JSON.parse(readFileSync(new URL("../src/data/entries.json", import.meta.url), "utf8"));
-  const patterns = JSON.parse(readFileSync(new URL("../WORK/people/patterns.json", import.meta.url), "utf8"));
   const byId = new Map(data.paradigms.map((p) => [p.id, p]));
   const slugOf = new Map(data.people.map((q) => [q.name, q.slug]));
   const mp = await browser.newPage({ viewport: { width: 1500, height: 1100 } });
@@ -4055,56 +4053,6 @@ await darkCtx.close();
   const others = entries.filter((e) => e.person === noted.person && e.source === "measured").map((e) => byId.get(e.paradigm_id).name);
   check("a note-dated entry says so", mine?.title === "dated by its note" && mine.since === `since ${noted.year}` && items.filter((i) => others.includes(i.name)).every((i) => !i.title), { noted, items });
 
-  // a programme's Came from and Went on to: the carried pairs in and out of it
-  const programmes = new Set(data.paradigms.filter((p) => p.kind === "programme").map((p) => p.id));
-  const count = new Map();
-  for (const x of patterns.pairs) for (const id of [x.a, x.b]) if (programmes.has(id)) count.set(id, (count.get(id) ?? 0) + x.carry.length);
-  const busiest = [...count].sort((a, b) => b[1] - a[1] || a[0] - b[0])[0][0];
-  const expectedMoves = (id) => {
-    const into = new Map(), out = new Map();
-    for (const x of patterns.pairs) {
-      for (const c of x.carry) {
-        if (x.b === id) into.set(x.a, [...(into.get(x.a) ?? []), `${c.person} ${c.to}`]);
-        if (x.a === id) out.set(x.b, [...(out.get(x.b) ?? []), `${c.person} ${c.to}`]);
-      }
-    }
-    const norm = (m) => JSON.stringify([...m].map(([k, v]) => [k, v.sort()]).sort((a, b) => a[0] - b[0]));
-    return { came: norm(into), went: norm(out) };
-  };
-  const movesReady = () => [...document.querySelectorAll("#panel h3")].some((h) => h.textContent === "Came from" || h.textContent === "Went on to");
-  const movesOf = (heading, attr) =>
-    mp.evaluate(([heading, attr]) => {
-      const h = [...document.querySelectorAll("#panel h3")].find((e) => e.textContent === heading);
-      if (!h) return "absent";
-      const ul = h?.nextElementSibling;
-      if (!ul?.matches("ul.panel-moves")) return null;
-      return [...ul.querySelectorAll(`:scope > li[${attr}]`)].map((li) => [Number(li.getAttribute(attr)), [...li.querySelectorAll("button[data-select^='q-']")].map((b) => `${b.querySelector("span:not(.meta)")?.textContent ?? b.firstChild.textContent} ${b.querySelector(".meta")?.textContent}`)]);
-    }, [heading, attr]);
-  const domNorm = (rows) => JSON.stringify(rows.map(([k, v]) => [k, v.sort()]).sort((a, b) => a[0] - b[0]));
-  await open(`p${busiest}`, movesReady);
-  const want2 = expectedMoves(busiest);
-  const came = await movesOf("Came from", "data-from"), went = await movesOf("Went on to", "data-to");
-  const listOk = (got, want) => (want === "[]" ? got === "absent" : Array.isArray(got) && domNorm(got) === want);
-  check("a paradigm's arrivals and departures, each dated by its arrival; an empty list has no heading", listOk(came, want2.came) && listOk(went, want2.went), { busiest, came: Array.isArray(came) ? domNorm(came) : came, want: want2.came, went: Array.isArray(went) ? domNorm(went) : went, wantWent: want2.went });
-  const headings = await mp.evaluate(() => [...document.querySelectorAll("#panel h3")].map((h) => h.textContent));
-  const at = (t) => headings.indexOf(t), after = headings.indexOf("People"), ideas = headings.indexOf("Ideas");
-  check("Came from and Went on to follow the people and come before Ideas", ["Came from", "Went on to"].every((t) => at(t) === -1 || (at(t) > after && (ideas === -1 || at(t) < ideas))) && (at("Came from") === -1 || at("Went on to") === -1 || at("Came from") < at("Went on to")), headings);
-
-  // a person in both lists appears in both
-  let both = null;
-  for (const id of programmes) {
-    const inn = new Set(), outt = new Set();
-    for (const x of patterns.pairs) for (const c of x.carry) { if (x.b === id) inn.add(c.person); if (x.a === id) outt.add(c.person); }
-    const person = [...inn].find((n) => outt.has(n));
-    if (person) { both = { id, person }; break; }
-  }
-  if (!both) check("a person in both lists appears in both", false, "no programme has a person who both came and went");
-  else {
-  await open(`p${both.id}`, movesReady);
-  const sel = `button[data-select="q-${slugOf.get(both.person)}"]`;
-  const found = await mp.evaluate((sel) => ["Came from", "Went on to"].map((t) => !!([...document.querySelectorAll("#panel h3")].find((h) => h.textContent === t)?.nextElementSibling?.querySelector(sel))), sel);
-  check("a person in both lists appears in both", found[0] && found[1], { both, found });
-  }
   await mp.close();
 }
 
@@ -4408,14 +4356,14 @@ await darkCtx.close();
 
   // moving from a person's name straight onto an influence row previews that influence, as reaching the row from
   // outside the panel does (on a page tall enough to show the nearest name and row together)
-  const tall = await browser.newPage({ viewport: { width: 1500, height: 1800 } });
+  const tall = await browser.newPage({ viewport: { width: 1500, height: 3200 } });
   await tall.goto(`${base}#p1`, { waitUntil: "load" });
   await riverReady(tall);
   await tall.waitForTimeout(600);
   const [nameAt, rowAt] = await tall.evaluate(() => {
-    const p = document.getElementById("panel"), all = (sel) => [...p.querySelectorAll(sel)];
+    const p = document.getElementById("panel"), all = (sel) => [...p.querySelectorAll(sel)].filter((e) => e.checkVisibility());
     let best = null;
-    for (const n of all('[data-select^="q-"]')) for (const r of all("button[data-rel]")) { const d = Math.abs(n.getBoundingClientRect().top - r.getBoundingClientRect().top); if (!best || d < best.d) best = { n, r, d }; }
+    for (const n of all('button[data-select^="q-"]')) for (const r of all("button[data-rel]")) { const d = Math.abs(n.getBoundingClientRect().top - r.getBoundingClientRect().top); if (!best || d < best.d) best = { n, r, d }; }
     if (!best) return [null, null];
     const box = p.getBoundingClientRect();
     p.scrollTop += (best.n.getBoundingClientRect().top + best.r.getBoundingClientRect().top) / 2 - (box.top + p.clientHeight / 2);

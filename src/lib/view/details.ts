@@ -7,7 +7,7 @@ import type { ViewContext, ViewData, ViewParadigm, ViewPerson, ViewRelationship,
 import { viewSpec, type ViewKind } from "./registry";
 import { linkPhrase, typeLabel } from "./words";
 import { NEAR_PEAK, type NearPeak } from "../generative";
-import { arrivalsOf, departuresOf, pathOf, type Arrival } from "../people";
+import { pathOf } from "../people";
 import { entriesOf, placedOf } from "./entries";
 
 export function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string): HTMLElementTagNameMap[K] {
@@ -103,13 +103,6 @@ export function paradigmDetails(ctx: ViewContext, p: ViewParadigm): DocumentFrag
     more.append(el("summary", undefined, `${p.otherPeople.length} more`), peopleList(ctx, p.otherPeople));
     f.append(more);
   }
-  if (ctx.people.size) {
-    const walkers = [...ctx.people.values()].map((q) => ({ id: q.id, entries: entriesOf(q) }));
-    const placed = placedOf(ctx.paradigms.values());
-    const came = arrivalsOf(p.id, walkers, placed), went = departuresOf(p.id, walkers, placed);
-    if (came.length) f.append(el("h3", undefined, "Came from"), movesList(ctx, came, "from"));
-    if (went.length) f.append(el("h3", undefined, "Went on to"), movesList(ctx, went, "to"));
-  }
   if (p.keyConcepts.length) f.append(el("h3", undefined, "Ideas"), namedList(p.keyConcepts, ctx.data.wikipedia));
   const { anchored, touching } = worksOf(ctx.data, p.id);
   if (anchored.length) f.append(el("h3", undefined, "Key works and events"), workList(anchored));
@@ -185,32 +178,6 @@ function inPathOrder(ctx: ViewContext, person: ViewPerson): ViewPerson["affiliat
   const byId = new Map(person.affiliations.map((a) => [a.paradigmId, a]));
   const dated = pathOf(entriesOf(person), placedOf(ctx.paradigms.values())).map((e) => byId.get(e.paradigmId)!);
   return [...dated, ...person.affiliations.filter((a) => !a.entry)];
-}
-
-// The people who came from, or went on to, another paradigm, in groups of that paradigm, the newest arrival first;
-// each is dated by the year they arrived, in this paradigm for “from” and in the other for “to”
-function movesList(ctx: ViewContext, moves: Arrival[], attr: "from" | "to"): HTMLUListElement {
-  const arrived = (m: Arrival) => (attr === "from" ? m.year : m.otherYear);
-  const groups = new Map<number, Arrival[]>();
-  for (const m of moves) groups.set(m.other, [...(groups.get(m.other) ?? []), m]);
-  const newest = (g: Arrival[]) => Math.max(...g.map(arrived));
-  const ul = el("ul", "panel-moves");
-  for (const [other, group] of [...groups].sort((a, b) => newest(b[1]) - newest(a[1]) || a[0] - b[0])) {
-    const li = el("li");
-    li.dataset[attr] = String(other);
-    const head = el("p", "move-head");
-    head.append(selectButton(ctx.paradigms.get(other)!.name, `p${other}`));
-    const people = el("p", "move-people");
-    const rows = group.map((m) => ({ m, q: ctx.people.get(m.person)! })).sort((a, b) => arrived(a.m) - arrived(b.m) || a.q.name.localeCompare(b.q.name));
-    for (const { m, q } of rows) {
-      const b = selectButton("", `q-${q.slug}`, "name");
-      b.append(el("span", undefined, q.name), el("span", "meta", String(arrived(m))));
-      people.append(b);
-    }
-    li.append(head, people);
-    ul.append(li);
-  }
-  return ul;
 }
 
 // The English Wikipedia URL of an article title, which may carry a "#Section"

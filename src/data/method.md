@@ -247,7 +247,7 @@ The lines can be read on two scales. **Relative to peak**, the default, draws ea
 
 Because the series are smoothed, a rise or a fall is spread out, and a date read from a line is good to a few years. The lines stop at {lastYear}: a line that ends high may still be rising or already falling.
 
-In every view, the reading panel gives a paradigm’s description, years, people, ideas, works and influences; an influence’s kind, strength and the work that dates it; or a person’s part in each paradigm, in the order they entered them, each with its year; a note-dated year says so in its tooltip. A paradigm’s panel lists beside its people those who came from another paradigm and those who went on to one, each with the year of their entry.
+In every view, the reading panel gives a paradigm’s description, years, people, ideas, works and influences; an influence’s kind, strength and the work that dates it; or a person’s part in each paradigm, in the order they entered them, each with its year; a note-dated year says so in its tooltip. Hovering a person’s name in a programme’s panel draws their path on the timeline.
 
 ## Sources
 
