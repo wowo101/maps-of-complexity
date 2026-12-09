@@ -76,5 +76,5 @@ export function spreadMarks(xs: number[], gap: number, lo: number, hi: number): 
 // at `end` for one that runs on to a later year; `num` writes the coordinates
 export function workGlyph(type: string, x: number, y: number, r: number, end?: readonly [number, number], num: (v: number) => string = (v) => String(+v.toFixed(1))): string {
   const mark = type === "software" ? `<rect class="pwork-mark" x="${num(x - r)}" y="${num(y - r)}" width="${num(2 * r)}" height="${num(2 * r)}"/>` : `<circle class="pwork-mark" cx="${num(x)}" cy="${num(y)}" r="${num(r)}"/>`;
-  return end ? `${mark}<circle class="pwork-mark" cx="${num(end[0])}" cy="${num(end[1])}" r="${num(r)}"/>` : mark;
+  return end ? `${mark}<line class="pwork-mark pwork-stop" x1="${num(end[0])}" x2="${num(end[0])}" y1="${num(end[1] - r)}" y2="${num(end[1] + r)}"/>` : mark;
 }

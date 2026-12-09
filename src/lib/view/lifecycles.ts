@@ -219,7 +219,7 @@ export async function mountLifecycles(env: ViewEnv): Promise<Drawing> {
   }
 
   // The works and events anchored on a programme, in a row at `cy` in the river's glyphs (`workGlyph`),
-  // an event over several years trailing a line to a second ring at its last; every glyph, a
+  // an event over several years trailing a line to a tick at its last; every glyph, a
   // start or such an end, spread apart with the others in year order; each work with a wider
   // target for the pointer
   function worksMarks(id: number, x: (t: number) => number, cy: number): string {

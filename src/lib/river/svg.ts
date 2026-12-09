@@ -184,7 +184,7 @@ export function riverSvg(g: RiverGeometry): string {
   // (their citation is the page's tooltip, from the data attributes; their ring is river.css's)
   const marks = g.bands.filter((b) => b.ancestors.length).map((b) => `<g class="pbar" data-id="${b.id}" fill="var(--cat-${b.cat})">${b.ancestors.map((a) => `<circle class="pancestor" cx="${num(a.x)}" cy="${num(a.y)}" r="3" data-title="${esc(a.title)}" data-year="${a.year}" data-band="${esc(b.name)}"/>`).join("")}</g>`);
   // works and events, in a group per band that fades with it: a paper or book a dot, software a
-  // square, an event a ring trailing a line to its last year (the classes in works.css). Each
+  // square, an event a ring trailing a line to a tick at its last year (the classes in works.css). Each
   // carries where its label goes (`data-l`: x and y, then `e` when it ends there, `d` when the
   // band's selection leaves it out), which the page writes from its works data when it is first
   // shown, on the band's selection or the work's own hover
