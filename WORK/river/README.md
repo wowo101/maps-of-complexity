@@ -76,7 +76,11 @@ Works and events are marks inside their bands.
   slot-weighted mean of the bands' own moves), and Readable fills that stack's outline.
 - **Drawing**: each band is one body with the stubs of its strands, closed so only inner corners
   round (fillet 0.2 × strand width + 2 px, 2.5 times that for Evolution; a founded front a
-  quarter of its founders' stack). Strands are ribbons over a surface-coloured casing, matched in
+  quarter of its founders' stack). A strand whose centre, outside its source and short of clear of it,
+  comes within its half-width, its fillet radius and the least gap of another band (or likewise at
+  its target) has no stub at that end: its ribbon starts where its outer edge leaves the body (ends
+  where its far edge enters it), cut along the body's edge, so no body fills part of a gap between
+  bands and ends in it with a blunt edge or a step. Strands are ribbons over a surface-coloured casing, matched (where they have stubs) in
   colour and opacity to their stubs; cores and threads are drawn at 0.92 opacity, halos and strands
   at 0.4. A strand leaves the side of its source that faces its target where it arrives. Evolution
   has no casing; Application is 0.6 as wide and lighter; Critique is drawn like any strand. In shape

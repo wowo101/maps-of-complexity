@@ -62,7 +62,7 @@ export interface StrandGeometry {
   source: number;
   target: number;
   ribbon: string;
-  // null for an evolution, which is part of its parent's body
+  // null for an evolution, which grows out of its parent's body (at an end with a stub)
   casing: string | null;
   casingOpacity: number;
   opacity: number;
@@ -264,8 +264,9 @@ export function renderRiver(lens: Lens, model = loadModel(), { pinned = PINNED_R
   // a strand as the bodies see it: its centreline, width and fillet radius; srcHi is where its stub
   // in the source's body ends, tgtLo where its stub in the target's body begins (for a founder up
   // to 1.5 years before the seed), and Rs, Rt their closing radii; frontLo, where a founded band's
-  // first founder stub begins
-  type Join = { s: Strand | null; pts: Pt[]; w: number; x0: number; x1: number; cosAt: (x: number) => number; srcHi: number; tgtLo: number; Rs: number; Rt: number };
+  // first founder stub begins; stubS and stubT, whether the source's and the target's bodies hold
+  // a stub (not where it would meet another band, below)
+  type Join = { s: Strand | null; pts: Pt[]; w: number; x0: number; x1: number; cosAt: (x: number) => number; srcHi: number; tgtLo: number; Rs: number; Rt: number; stubS: boolean; stubT: boolean };
   const FOUNDER_STUB = 1.5 * PX_PER_YEAR;
   const frontLo = new Map<number, number>();
   const joins: Join[] = [];
@@ -302,7 +303,7 @@ export function renderRiver(lens: Lens, model = loadModel(), { pinned = PINNED_R
     // the stubs: in the source's body up to where its centre is w + 2r clear of the source, in the
     // target's body from where it comes within w + 2r of it (a founder's from 1.5 years before the
     // seed, but in its last 60 % and past the bands it crosses); at least min(1.5 years, a third of its run) of ribbon stays
-    // between them, so its colour can change
+    // between them, so its colour can change; an end that meets another band first has none (below)
     const fS = bandCol(src), fT = bandCol(tgt), mid = (x0 + x1) / 2, clear = (f: typeof fS, q: Pt) => f(q[0])(q[1]) > w + 2 * r;
     const farS = pts.find((q) => clear(fS, q)), farT = [...pts].reverse().find((q) => clear(fT, q));
     // between neighbours too close for it to cross their gap (its ends less than its width and the
@@ -323,34 +324,64 @@ export function renderRiver(lens: Lens, model = loadModel(), { pinned = PINNED_R
     let srcHi = Math.min(mid, farS ? farS[0] : mid), tgtLo = s.founding ? Math.min(xsT, Math.max(x0 + 0.4 * (x1 - x0), xsT - FOUNDER_STUB, passed ?? -Infinity)) : Math.max(mid, farT ? farT[0] : mid);
     const minGap = Math.min(FOUNDER_STUB, (x1 - x0) / 3);
     if (tgtLo - srcHi < minGap) { const c = (srcHi + tgtLo) / 2; srcHi = Math.max(x0, c - minGap / 2); tgtLo = Math.min(x1, c + minGap / 2); }
+    // a stub that, once its centre is outside its own band and before it is clear, comes within its
+    // half-width, its closing radius and the least gap of another band is no stub (outside, so a
+    // neighbour across the edge it starts inside does not count): the body would fill part of that gap and end in it with a
+    // blunt edge. The ribbon starts (ribA) where its outer edge leaves the body, or ends (ribB) where
+    // its far edge enters it, cut along the body's edge (below), so it crosses the gap in its own
+    // shape; its colour keeps to the stubs' ends (srcHi, tgtLo), following the body's shade from ribA
+    // and into the target's to ribB. A founder's target stub is the front's and stays
+    const near = (q: Pt, own: number) => paradigms.some((o) => o.id !== own && lines.has(o.id) && inside(o, q, w / 2 + r + RIVER.gap));
+    const blockedS = pts.some((q) => q[0] >= x0 && q[0] < srcHi && fS(q[0])(q[1]) > 0 && near(q, src.id));
+    const blockedT = !s.founding && pts.some((q) => q[0] > tgtLo && q[0] <= x1 && fT(q[0])(q[1]) > 0 && near(q, tgt.id));
+    const ribA = blockedS ? Math.max(x0, Math.min(srcHi, pts.find((q) => fS(q[0])(q[1]) > -w / 2)?.[0] ?? srcHi)) : srcHi;
+    const ribB = blockedT ? Math.min(x1, Math.max(tgtLo, [...pts].reverse().find((q) => fT(q[0])(q[1]) > -w / 2)?.[0] ?? tgtLo)) : tgtLo;
     curves.set(s, { pts, w, xa: srcHi, xb: tgtLo, side });
     if (s.founding) frontLo.set(tgt.id, Math.min(frontLo.get(tgt.id) ?? Infinity, tgtLo));
     const stack = d3.sum(b.founders(tgt), (f) => wpx.get(f)!);
-    joins.push({ s, pts, w, x0, x1, cosAt, srcHi, tgtLo, Rs: r, Rt: s.founding ? Math.max(r, RIVER.frontR * stack) : r });
+    joins.push({ s, pts, w, x0, x1, cosAt, srcHi, tgtLo, Rs: r, Rt: s.founding ? Math.max(r, RIVER.frontR * stack) : r, stubS: !blockedS, stubT: !blockedT });
     // its colour runs from the source's at srcHi to the target's at tgtLo, matching the bodies
-    // there (with the halo, the category colours); it fades in over 2 px under the source's stub
-    // and out under the target's, so its ends leave no edge beneath the translucent bodies; an
-    // application lightens to 0.6 beyond its stubs; its casing fades in and out over fadeIn
-    const sp = (x: number) => Number(Math.max(0, Math.min(1, (x - (srcHi - 2)) / Math.max(1, tgtLo + 2 - (srcHi - 2)))).toFixed(4));
+    // there (with the halo, the category colours); it fades in over 2 px from its start and out
+    // over 2 px to its end, under the stubs, so its ends leave no edge beneath the translucent
+    // bodies; an application lightens to 0.6 beyond its stubs; its casing fades in and out over fadeIn
+    const sp = (x: number) => Number(Math.max(0, Math.min(1, (x - (ribA - 2)) / Math.max(1, ribB + 2 - (ribA - 2)))).toFixed(4));
     const cA = lens === "halo" ? color(src) : bandColourAt(src, srcHi), cB = lens === "halo" ? color(tgt) : bandColourAt(tgt, tgtLo), fadeIn = Math.min(1.5 * PX_PER_YEAR, (tgtLo - srcHi) / 3);
+    const cA0 = lens === "halo" || ribA >= srcHi ? cA : bandColourAt(src, ribA), cB0 = lens === "halo" || ribB <= tgtLo ? cB : bandColourAt(tgt, ribB);
     const cMid = (x: number): Mix => ({ of: [cA, cB], f: Math.max(0, Math.min(1, (x - srcHi) / Math.max(1, tgtLo - srcHi))) });
     // with the halo a strand keeps its source's colour until fadeIn before its target, so two
     // categories' colours blend only where it merges (a blend across its length greys out midway
     // between complementary colours)
     const midStops: [number, Mix, number][] = appl ? [[srcHi + fadeIn, cMid(srcHi + fadeIn), 0.6], [tgtLo - fadeIn, cMid(tgtLo - fadeIn), 0.6]] : lens === "halo" ? [[tgtLo - fadeIn, cA, 1]] : [];
-    const fill: Gradient = { x1: srcHi - 2, x2: tgtLo + 2, stops: [{ offset: 0, color: cA, opacity: 0 }, { offset: sp(srcHi), color: cA, opacity: 1 }, ...midStops.map(([x, c, o]) => ({ offset: sp(x), color: c, opacity: o })), { offset: sp(tgtLo), color: cB, opacity: 1 }, { offset: 1, color: cB, opacity: 0 }] };
-    const casingFade: Gradient = { x1: srcHi - 2, x2: tgtLo + 2, stops: [{ offset: sp(srcHi), color: SURFACE, opacity: 0 }, { offset: sp(srcHi + fadeIn), color: SURFACE, opacity: 1 }, { offset: sp(tgtLo - fadeIn), color: SURFACE, opacity: 1 }, { offset: sp(tgtLo), color: SURFACE, opacity: 0 }] };
-    // the ribbon between the stubs, 2 px into each, offset vertically so it cannot fold; its
-    // casing is the same ribbon 0.8 px wider in the surface colour
-    const ribbon = (hw: number, xs = srcHi - 2, xe = tgtLo + 2) => {
-      const sel = [[xs, lineY(pts, xs)] as Pt, ...pts.filter(([x]) => x > xs && x < xe), [xe, lineY(pts, xe)] as Pt];
-      const up = sel.map(([x, yy]) => [x, yy - hw / cosAt(x)]), lo = sel.map(([x, yy]) => [x, yy + hw / cosAt(x)]);
-      return "M" + [...up, ...lo.reverse()].map(([x, yy]) => `${x!.toFixed(1)},${yy!.toFixed(1)}`).join("L") + "Z";
+    // the stops from its start to its end, at full opacity: the body's shade from ribA to srcHi, the
+    // middle, and into the target's from tgtLo to ribB
+    const along: [number, Mix, number][] = [[ribA, cA0, 1], ...(ribA < srcHi ? [[srcHi, cA, 1] as [number, Mix, number]] : []), ...midStops, ...(ribB > tgtLo ? [[tgtLo, cB, 1] as [number, Mix, number]] : []), [ribB, cB0, 1]];
+    const fill: Gradient = { x1: ribA - 2, x2: ribB + 2, stops: [{ offset: 0, color: cA0, opacity: 0 }, ...along.map(([x, c, o]) => ({ offset: sp(x), color: c, opacity: o })), { offset: 1, color: cB0, opacity: 0 }] };
+    const casingFade: Gradient = { x1: ribA - 2, x2: ribB + 2, stops: [{ offset: sp(srcHi), color: SURFACE, opacity: 0 }, { offset: sp(srcHi + fadeIn), color: SURFACE, opacity: 1 }, { offset: sp(tgtLo - fadeIn), color: SURFACE, opacity: 1 }, { offset: sp(tgtLo), color: SURFACE, opacity: 0 }] };
+    // the ribbon between the stubs, 2 px into each (or from the body's edge at an end with none), offset vertically so it cannot fold; its
+    // casing is the same ribbon 0.8 px wider in the surface colour. With `cut`, only its part outside
+    // the body it leaves with no stub and the one it joins with none, sampled every 2 px near those
+    // ends so the cut follows the body's edge
+    const xm = (ribA + ribB) / 2, csEnd = cs[cs.length - 1]![0], ctStart = ct[0]![0], reach = 3 * (w + 2 * r) + 20;
+    const ribbon = (hw: number, xs: number, xe: number, cut = false) => {
+      const dense = cut ? [...(blockedS ? d3.range(xs, Math.min(xm, xs + reach), 2) : []), ...(blockedT ? d3.range(xe, Math.max(xm, xe - reach), -2) : [])] : [];
+      const at = [...new Set([xs, ...pts.map(([x]) => x), ...dense].filter((x) => x > xs && x < xe)), xe].sort((a, c) => a - c);
+      const up: Pt[] = [], lo: Pt[] = [];
+      for (const x of [xs, ...at]) {
+        const yy = lineY(pts, x), h = hw / cosAt(x);
+        let a = yy - h, z = yy + h;
+        // the body below the strand (its top edge) or above it (its bottom edge) takes its part away,
+        // the cut overlapping the body by 0.5 px so their shared edge shows no seam
+        const cutBy = (p: Paradigm, below: boolean) => { if (below) { z = Math.min(z, edgeY(p, -1, x) + 0.5); a = Math.min(a, z); } else { a = Math.max(a, edgeY(p, 1, x) - 0.5); z = Math.max(z, a); } };
+        if (cut && blockedS && x <= xm && x <= csEnd) cutBy(src, side < 0);
+        if (cut && blockedT && x >= xm && x >= ctStart) cutBy(tgt, side > 0);
+        up.push([x, a]); lo.push([x, z]);
+      }
+      return "M" + [...up, ...lo.reverse()].map(([x, yy]) => `${x.toFixed(1)},${yy.toFixed(1)}`).join("L") + "Z";
     };
     // its full length inside the other bands it passes beneath, so it does not break off where a
     // stub was cut from its body
     const crossed = paradigms.filter((q) => q.id !== src.id && q.id !== tgt.id && lines.has(q.id) && pts.some((pt) => inside(q, pt, w / 2)));
-    const hiddenFill: Gradient = { x1: x0, x2: x1, stops: ([[x0, cA, 1], [srcHi, cA, 1], ...midStops, [tgtLo, cB, 1], [x1, cB, 1]] as [number, Mix, number][]).map(([x, c, o]) => ({ offset: Number(((x - x0) / Math.max(1, x1 - x0)).toFixed(4)), color: c, opacity: o })) };
+    const hiddenFill: Gradient = { x1: x0, x2: x1, stops: ([[x0, cA0, 1], ...along, [x1, cB0, 1]] as [number, Mix, number][]).map(([x, c, o]) => ({ offset: Number(((x - x0) / Math.max(1, x1 - x0)).toFixed(4)), color: c, opacity: o })) };
     // each crossing's x-range, from every 2 px and the curve's own points where the strand runs
     // inside the band (a graze can fall between two samples; `crossed` found one of the points), and,
     // in shape and shade, its side (layering.ts): at the 2 px samples, or at the points for a graze,
@@ -370,7 +401,7 @@ export function renderRiver(lens: Lens, model = loadModel(), { pinned = PINNED_R
     // opacity, so where strands overlap (a band's founders merge) they do not darken
     const solid = (gr: Gradient): Gradient => ({ ...gr, stops: gr.stops.map((st) => ({ ...st, color: overSurface(st.color, STRAND_OP * (st.opacity || 1)), opacity: st.opacity > 0 ? 1 : 0 })) });
     const halo = lens === "halo";
-    const g: StrandGeometry = { id: s.r.id, type: s.r.type, strength: s.r.strength, source: src.id, target: tgt.id, ribbon: ribbon(w / 2), casing: evo ? null : ribbon(w / 2 + 0.8), casingOpacity: appl ? 0.6 : 1, opacity: halo ? 1 : STRAND_OP, fill: halo ? solid(fill) : fill, casingFade, hidden: halo && hidden ? { ...hidden, fill: solid(hidden.fill) } : hidden };
+    const g: StrandGeometry = { id: s.r.id, type: s.r.type, strength: s.r.strength, source: src.id, target: tgt.id, ribbon: ribbon(w / 2, ribA - 2, ribB + 2, true), casing: evo ? null : ribbon(w / 2 + 0.8, ribA - 2, ribB + 2, true), casingOpacity: appl ? 0.6 : 1, opacity: halo ? 1 : STRAND_OP, fill: halo ? solid(fill) : fill, casingFade, hidden: halo && hidden ? { ...hidden, fill: solid(hidden.fill) } : hidden };
     strands.push(g);
     geometryOf.set(s, g);
   }
@@ -400,14 +431,14 @@ export function renderRiver(lens: Lens, model = loadModel(), { pinned = PINNED_R
     const fB = bandCol(p);
     const stubs: { j: Join; R: number; lo: number; hi: number }[] = [];
     for (const j of joins) {
-      if (j.s!.r.source.id === p.id) stubs.push({ j, R: j.Rs, lo: j.x0, hi: j.srcHi });
-      if (j.s!.r.target.id === p.id) stubs.push({ j, R: j.Rt, lo: j.tgtLo, hi: j.x1 });
+      if (j.s!.r.source.id === p.id && j.stubS) stubs.push({ j, R: j.Rs, lo: j.x0, hi: j.srcHi });
+      if (j.s!.r.target.id === p.id && j.stubT) stubs.push({ j, R: j.Rt, lo: j.tgtLo, hi: j.x1 });
     }
     const th = threadOf.get(p.id);
     let thread: BandGeometry["thread"] = null;
     if (th) {
       const xs = X(p.startYear), pts = th.pts, cosAt = (x: number) => 1 / Math.hypot(1, (lineY(pts, x + 1) - lineY(pts, x - 1)) / 2);
-      const j: Join = { s: null, pts, w: th.w, x0: pts[0]![0], x1: xs, cosAt, srcHi: xs, tgtLo: xs, Rs: RIVER.threadR, Rt: RIVER.threadR };
+      const j: Join = { s: null, pts, w: th.w, x0: pts[0]![0], x1: xs, cosAt, srcHi: xs, tgtLo: xs, Rs: RIVER.threadR, Rt: RIVER.threadR, stubS: true, stubT: true };
       const x00 = pts[0]![0], covered = Math.max(x00, b.founded.has(p.id) ? (frontLo.get(p.id) ?? xs - FOUNDER_STUB) : xs - THREAD_STUB);
       // on a founded front the thread closes with the founders' radius: the thread's own, larger,
       // would fill the gutter between it and founders arriving from either side
